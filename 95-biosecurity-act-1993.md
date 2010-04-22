@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2010-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 22 April 2010
 
 **Assent:** 26 August 1993
 
@@ -41,236 +41,146 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Approved** means approved by the Director-General
+**approved** means approved by the Director-General
 
-**Approved identification** means any method of identifying animals or animal products approved under section [50](#DLM315356) of this Act or prescribed under this Act
+**approved identification** means any method of identifying animals or animal products approved under section [50](#DLM315356) of this Act or prescribed under this Act
 
-**Arrive in New Zealand**,—
+**arrive in New Zealand**,—
 
-- (a) In relation to an aircraft, means to land (whether or not on land) in New Zealand territory after a flight originating outside New Zealand territory:
-- (b) In relation to any other craft, means to anchor, berth, or come ashore in New Zealand territory after a voyage originating outside New Zealand territory:
-- (c) In relation to a person, means to reach land within New Zealand territory after a flight or voyage originating outside New Zealand territory:
+- (a) in relation to an aircraft, means to land (whether or not on land) in New Zealand territory after a flight originating outside New Zealand territory:
+- (b) in relation to any other craft, means to anchor, berth, or come ashore in New Zealand territory after a voyage originating outside New Zealand territory:
+- (c) in relation to a person, means to reach land within New Zealand territory after a flight or voyage originating outside New Zealand territory
 
-**Authorised person** means a person for the time being appointed an authorised person under section [103](#DLM316059) of this Act
+**authorised person** means a person for the time being appointed an authorised person under [section 103](#DLM316059) of this Act
 
 **Authority** means the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
-<details><summary>Amendment history</summary>
+**biosecurity clearance** means a clearance under [section 26](#DLM315292) of this Act for the entry of goods into New Zealand
 
-- Authority: this definition was inserted, as from 29 July 1998, with application to new organisms, by section [128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+**biosecurity control area** means a place that is—
 
-</details>
+- (a) part of a port approved as a place of first arrival in accordance with [section 37(1)](#DLM315317); and
+- (b) by written agreement with the port's operator, under the control of the Director-General for the purposes of this Act
 
-**Biosecurity clearance** means a clearance under section [26](#DLM315292) of this Act for the entry of goods into New Zealand
+**border infringement offence** means an infringement offence specified as a border infringement offence by regulations made under this Act
 
-**Biosecurity control area** means a place that is—
+**chief executive** means the head of a Department; and includes a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-- (a) Part of a port approved as a place of first arrival in accordance with section [37(1)](#DLM315317); and
-- (b) By written agreement with the port's operator, under the control of the Director-General for the purposes of this Act:
+**chief technical officer** means a person appointed a chief technical officer under [section 101](#DLM316050) of this Act
 
-<details><summary>Amendment history</summary>
+**consultation** includes actions taken before the enactment of this Act in anticipation of its enactment; and **consult** has a corresponding meaning
 
-- Biosecurity control area: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Biosecurity control area: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+**containment condition that is still operative**, at any time, means a condition of a kind authorised by section 13(2)(ab)(i) of the Animals Act 1967—
 
-</details>
+- (a) in the case of a condition requiring an organism to be held indefinitely, where the condition has not before that time been revoked; and
+- (b) in the case of a condition requiring an organism to be held for a specified period, where the period has not before that time expired; and
+- (c) in the case of a condition requiring an organism to be held until the happening of a specified event, where the event has not before that time happened
 
-**Chief executive** means the head of a Department; and includes a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**containment facility** means a place approved in accordance with [section 39](#DLM315329) for holding organisms that should not, whether for the time being or ever, become established in New Zealand
 
-**Chief technical officer** means a person appointed a chief technical officer under section [101](#DLM316050) of this Act
+**controlled area** means an area for the time being declared under subsection (2) of [section 131](#DLM316356) of this Act to be an area that is controlled for the purposes of that section
 
-**Confine**
+**conveyance** includes any craft, truck, cargo container, horse-box, wagon, cart, dray, cage, kennel, or vehicle that is or has been used for the conveyance of, or has come into contact with, any organism or organic material
 
-<details><summary>Amendment history</summary>
+**costs and benefits** includes costs and benefits of any kind, whether monetary or non-monetary
 
-- Confine: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Consultation** includes actions taken before the enactment of this Act in anticipation of its enactment; and **consult** has a corresponding meaning
-
-**Containment condition that is still operative**, at any time, means a condition of a kind authorised by section 13(2)(ab)(i) of the Animals Act 1967—
-
-- (a) In the case of a condition requiring an organism to be held indefinitely, where the condition has not before that time been revoked; and
-- (b) In the case of a condition requiring an organism to be held for a specified period, where the period has not before that time expired; and
-- (c) In the case of a condition requiring an organism to be held until the happening of a specified event, where the event has not before that time happened:
-
-**Containment facility** means a place approved in accordance with section [39](#DLM315329) for holding organisms that should not, whether for the time being or ever, become established in New Zealand
-
-<details><summary>Amendment history</summary>
-
-- Containment facility: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Containment facility: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Controlled area** means an area for the time being declared under subsection [(2)](#DLM316356) of section 131 of this Act to be an area that is controlled for the purposes of that section
-
-**Conveyance** includes any craft, truck, cargo container, horse-box, wagon, cart, dray, cage, kennel, or vehicle that is or has been used for the conveyance of, or has come into contact with, any organism or organic material
-
-**Costs and benefits** includes costs and benefits of any kind, whether monetary or non-monetary
-
-**Craft** includes any aircraft, ship, boat, or other machine or vessel used or able to be used for the transportation of people or goods, or both, by air or sea
+**craft** includes any aircraft, ship, boat, or other machine or vessel used or able to be used for the transportation of people or goods, or both, by air or sea
 
 **Department** has the same meaning as in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-**Designated port of entry**
-
-<details><summary>Amendment history</summary>
-
-- Designated port of entry: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
 **Director-General** means the chief executive of the Ministry
 
-**Environment** includes—
+**environment** includes—
 
-- (a) Ecosystems and their constituent parts, including people and their communities; and
-- (b) All natural and physical resources; and
-- (c) Amenity values; and
-- (d) The aesthetic, cultural, economic, and social conditions that affect or are affected by any matter referred to in paragraphs (a) to (c) of this definition:
+- (a) ecosystems and their constituent parts, including people and their communities; and
+- (b) all natural and physical resources; and
+- (c) amenity values; and
+- (d) the aesthetic, cultural, economic, and social conditions that affect or are affected by any matter referred to in paragraphs (a) to (c) of this definition
 
-**Exclusive economic zone** means the zone of that name described in section [9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the [Territorial Sea and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578)
+**exclusive economic zone** means the zone of that name described in [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea and Exclusive Economic Zone Act 1977
 
-**Goods** means all kinds of moveable personal property
+**goods** means all kinds of moveable personal property
 
-**Import**, subject to section [4](#DLM315223) of this Act, means bring within New Zealand territory from outside that territory; and **imported** has a corresponding meaning
+**import**, subject to [section 4](#DLM315223) of this Act, means bring within New Zealand territory from outside that territory; and **imported** has a corresponding meaning
 
-**Import health permit**
-
-<details><summary>Amendment history</summary>
-
-- Import health permit: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Import health standard** means a document issued under section [22](#DLM315282)
-
-<details><summary>Amendment history</summary>
-
-- Import health standard: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Import health standard: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
+**import health standard** means a document issued under [section 22](#DLM315282)
 
 **incidentally imported new organism** has the same meaning as in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
-**Inspector** means a person who is appointed an inspector under section [103](#DLM316059) of this Act
+**infringement fee** means the amount prescribed by regulations made under this Act as the infringement fee for an infringement offence
 
-**Local authority** means a regional council or territorial authority
+**infringement offence** means an offence prescribed by regulations made under this Act as an infringement offence
 
-**Management agency** means the Department, authority, or body corporate specified in a pest management strategy as the agency given the task of implementing the strategy
+**inspector** means a person who is appointed an inspector under [section 103](#DLM316059) of this Act
 
-**Marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
+**local authority** means a regional council or territorial authority
+
+**management agency** means the Department, authority, or body corporate specified in a pest management strategy as the agency given the task of implementing the strategy
+
+**marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
 
 **Minister** means a Minister of the Crown; and
 
-- (a) In relation to a national pest management strategy, means the Minister who recommended the making of the order under section [68](#DLM315704) making the strategy; and
-- (b) In relation to a proposal for a national pest management strategy that has been notified, means the Minister who notified the proposal:
-
-<details><summary>Amendment history</summary>
-
-- Minister: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Minister: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
+- (a) in relation to a national pest management strategy, means the Minister who recommended the making of the order under [section 68](#DLM315704) making the strategy; and
+- (b) in relation to a proposal for a national pest management strategy that has been notified, means the Minister who notified the proposal
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**Natural resources**
+**natural and physical resources** means—
 
-<details><summary>Amendment history</summary>
+- (a) organisms of all kinds; and
+- (b) the air, water, and soil in or on which any organism lives or may live; and
+- (c) landscape and land form; and
+- (d) geological features; and
+- (e) structures of all kinds; and
+- (f) systems of interacting living organisms and their environment
 
-- Natural resources: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+**new organism** has the same meaning as in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
-</details>
+**New Zealand territory** means the land and the waters enclosed by the outer limits of the territorial sea (as described in [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea and Exclusive Economic Zone Act 1977)
 
-**Natural and physical resources** means—
+**occupier**,—
 
-- (a) Organisms of all kinds; and
-- (b) The air, water, and soil in or on which any organism lives or may live; and
-- (c) Landscape and land form; and
-- (d) Geological features; and
-- (e) Structures of all kinds; and
-- (f) Systems of interacting living organisms and their environment:
+- (a) in relation to any place physically occupied by any person, means that person; and
+- (b) in relation to any other place, means the owner of the place; and
+- (c) in relation to any place, includes any agent, employee, or other person, acting or apparently acting in the general management or control of the place
 
-<details><summary>Amendment history</summary>
+**organic material**, subject to subsection (2) of this section, means any material that is or contains—
 
-- Natural and physical resources: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**New organism** has the same meaning as in section [2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
-
-<details><summary>Amendment history</summary>
-
-- New organism: this definition was inserted, as from 29 July 1998, with application to new organisms, by section [128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-
-</details>
-
-**New Zealand territory** means the land and the waters enclosed by the outer limits of the territorial sea (as described in section [3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the [Territorial Sea and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578))
-
-<details><summary>Amendment history</summary>
-
-- New Zealand territory: this definition was amended, as from 26 November 1997, by section [2(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “land and the waters” for the word “territory”.
-
-</details>
-
-**Occupier**,—
-
-- (a) In relation to any place physically occupied by any person, means that person; and
-- (b) In relation to any other place, means the owner of the place; and
-- (c) In relation to any place, includes any agent, employee, or other person, acting or apparently acting in the general management or control of the place:
-
-**Organic material**, subject to subsection [(2)](#DLM314629) of this section, means any material that is or contains—
-
-- (a) Material derived from an organism; or
-- (b) An excretion or secretion of an organism,—
+- (a) material derived from an organism; or
+- (b) an excretion or secretion of an organism,—
 
 (whether or not it also contains material derived from a human being or contains the secretions of a human being)
 
-**Organism**—
+**organism**—
 
-- (a) Does not include a human being or a genetic structure derived from a human being:
-- (b) Includes a micro-organism:
-- (c) Subject to paragraph (a) of this definition, includes a genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity):
-- (d) Includes an entity (other than a human being) declared by the Governor-General by Order in Council to be an organism for the purposes of this Act:
-- (e) Includes a reproductive cell or developmental stage of an organism:
-- (f) Includes any particle that is a prion:
+- (a) does not include a human being or a genetic structure derived from a human being:
+- (b) includes a micro-organism:
+- (c) subject to paragraph (a) of this definition, includes a genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity):
+- (d) includes an entity (other than a human being) declared by the Governor-General by Order in Council to be an organism for the purposes of this Act:
+- (e) includes a reproductive cell or developmental stage of an organism:
+- (f) includes any particle that is a prion
 
-<details><summary>Amendment history</summary>
+**other department** means a department of State other than the Ministry
 
-- Organism: paragraph (f) of this definition was inserted, as from 26 November 1997, by section [2(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+**other Minister** means a Minister other than the responsible Minister
 
-</details>
+**person** includes the Crown, a corporation sole, and a body of persons (whether corporate or unincorporate)
 
-**Other department** means a department of State other than the Ministry
+**pest** means an organism specified as a pest in a pest management strategy
 
-**Other Minister** means a Minister other than the responsible Minister
+**pest agent**, in relation to any pest, means any organism capable of—
 
-**Person** includes the Crown, a corporation sole, and a body of persons (whether corporate or unincorporate)
+- (a) helping the pest replicate, spread, or survive; or
+- (b) interfering with the management of the pest
 
-**Pest** means an organism specified as a pest in a pest management strategy
+**pest management strategy** and **strategy** mean a strategy, made under [Part 5](#DLM315367) of this Act, for the management or eradication of a particular pest or pests
 
-**Pest agent**, in relation to any pest, means any organism capable of—
+**place** includes any building, conveyance, craft, land, or structure, and the bed and waters of the sea and any canal, lake, pond, river, or stream
 
-- (a) Helping the pest replicate, spread, or survive; or
-- (b) Interfering with the management of the pest:
+**port** includes an airport, anchorage, harbour, and wharf
 
-**Pest management strategy** and **strategy** mean a strategy, made under Part [5](#DLM315367) of this Act, for the management or eradication of a particular pest or pests
-
-<details><summary>Amendment history</summary>
-
-- Pest management strategy: this definition was amended, as from 26 November 1997, by section [2(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “made” for the word “approved”.
-
-</details>
-
-**Place** includes any building, conveyance, craft, land, or structure, and the bed and waters of the sea and any canal, lake, pond, river, or stream
-
-**Port** includes an airport, anchorage, harbour, and wharf
-
-**Prescribed** means prescribed by regulations made under this Act
+**prescribed** means prescribed by regulations made under this Act
 
 **principal officer** means,—
 
@@ -279,209 +189,136 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 
 and includes an acting chief executive
 
-<details><summary>Amendment history</summary>
+**quarantine** means confinement of organisms or organic material that may be harbouring pests or unwanted organisms
 
-- Principal officer: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+**quarantine area** means a place so designated under [section 41](#DLM315336) of this Act
 
-</details>
+**reasonable charge** means a charge calculated by the Director-General having regard to the direct and indirect costs of performing the activity concerned
 
-**Quarantine** means confinement of organisms or organic material that may be harbouring pests or unwanted organisms
+**region**, in relation to a unitary authority, means the region in respect of which it has the functions, duties, and powers of a regional council
 
-<details><summary>Amendment history</summary>
+**regional council** includes the Chatham Islands Council and a unitary authority
 
-- Quarantine: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89)
+**regulations** means regulations made under this Act
 
-</details>
+**responsible Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**Quarantine area** means a place so designated under section [41](#DLM315336) of this Act
+**restricted organism** means any organism for which a containment approval has been granted in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (including any approval deemed to have been granted under [sections 254(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [254(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [254(8)(a)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [255(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385736), [255(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385736), [256](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385738), [258(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385744), and [258(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385744))
 
-**Quarantine facility**
+**restricted place** means any place that an inspector or an authorised person has declared to be a restricted place under [section 130](#DLM316351) of this Act
 
-<details><summary>Amendment history</summary>
+**risk goods** means any organism, organic material, or other thing, or substance, that (by reason of its nature, origin, or other relevant factors) it is reasonable to suspect constitutes, harbours, or contains an organism that may—
 
-- Quarantine facility: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+- (a) cause unwanted harm to natural and physical resources or human health in New Zealand; or
+- (b) interfere with the diagnosis, management, or treatment, in New Zealand, of pests or unwanted organisms
 
-</details>
+**road** includes all bridges, culverts, and fords forming part of any road
 
-**Reasonable charge** means a charge calculated by the Director-General having regard to the direct and indirect costs of performing the activity concerned
+**rule** means a rule included in a pest management strategy in accordance with [section 69B](#DLM315713) or [section 80B](#DLM315766)
 
-**Region**, in relation to a unitary authority, means the region in respect of which it has the functions, duties, and powers of a regional council
+**small-scale management programme** means a small-scale management programme declared under [section 100](#DLM316044)
 
-**Regional council** includes the Chatham Islands Council and a unitary authority
-
-<details><summary>Amendment history</summary>
-
-- Regional Council: this definition was amended, as from 1 November 1995, by section [36](../1995/41-chatham-islands-council-act-1995.md#DLM368053) Chatham Islands Council Act 1995 (1995 No 41) by omitting the word “County”.
-
-</details>
-
-**Regulations** means regulations made under this Act
-
-**Responsible Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-**Restricted organism** means any organism for which a containment approval has been granted in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (including any approval deemed to have been granted under sections [254(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [254(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [254(8)(a)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385733), [255(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385736), [255(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385736), [256](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385738), [258(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385744), and [258(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385744))
-
-<details><summary>Amendment history</summary>
-
-- Restricted organism: this definition was repealed, as from 29 July 1998 with application to new organisms, by section [128(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89).
-- Restricted organism: a new definition was inserted, as from 29 July 1998, with application to new organisms, by section [128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-
-</details>
-
-**Restricted place** means any place that an inspector or an authorised person has declared to be a restricted place under section [130](#DLM316351) of this Act
-
-<details><summary>Amendment history</summary>
-
-- Restricted place: this definition was amended, as from 26 November 1997, by section [2(5)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “place” for the word “premises”.
-
-</details>
-
-**Risk goods** means any organism, organic material, or other thing, or substance, that (by reason of its nature, origin, or other relevant factors) it is reasonable to suspect constitutes, harbours, or contains an organism that may—
-
-- (a) Cause unwanted harm to natural and physical resources or human health in New Zealand; or
-- (b) Interfere with the diagnosis, management, or treatment, in New Zealand, of pests or unwanted organisms:
-
-<details><summary>Amendment history</summary>
-
-- Risk goods: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Risk goods: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Road** includes all bridges, culverts, and fords forming part of any road
-
-<details><summary>Amendment history</summary>
-
-- Road: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Rule** means a rule included in a pest management strategy in accordance with section [69B](#DLM315713) or section [80B](#DLM315766)
-
-<details><summary>Amendment history</summary>
-
-- Rule: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Small-scale management programme** means a small-scale management programme declared under section [100](#DLM316044)
-
-<details><summary>Amendment history</summary>
-
-- Small-scale management programme: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Threatened species** includes any species within the meaning given to the terms **extinct in the wild**, **critically endangered**, **endangered**, and **vulnerable** by the International Union for Conservation of Nature and Natural Resources
-
-<details><summary>Amendment history</summary>
-
-- Threatened species: this definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
+**threatened species** includes any species within the meaning given to the terms **extinct in the wild**, **critically endangered**, **endangered**, and **vulnerable** by the International Union for Conservation of Nature and Natural Resources
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-<details><summary>Amendment history</summary>
+**transitional facility** means:
 
-- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- (a) any place approved as a transitional facility in accordance with [section 39](#DLM315329) for the purpose of inspection, storage, treatment, quarantine, holding, or destruction of uncleared goods; or
+- (b) a part of a port declared to be a transitional facility in accordance with [section 39](#DLM315329)
 
-</details>
+**unauthorised goods** means any goods that are—
 
-**Transitional facility** means
+- (a) uncleared goods in a place that is not a transitional facility or a biosecurity control area (other than goods that, in accordance with the authority of an inspector, are—
+  - (i) proceeding from a transitional facility or a biosecurity control area to a transitional facility, biosecurity control area, or a containment facility; or
+  - (ii) being exported from New Zealand); or
+- (b) uncleared goods that are in a transitional facility or a biosecurity control area to which those goods proceeded, other than in accordance with the authority of an inspector, from some other transitional facility, or biosecurity control area, and have not later received the authority of an inspector to remain there; or
+- (c) goods which have been given a biosecurity clearance by an inspector following receipt by that inspector of false, incomplete, or misleading information concerning the goods; or
+- (d) a restricted organism in a place that is not a containment facility (other than an organism that,—
+  - (i) in accordance with the authority of an inspector, is proceeding from a transitional facility, biosecurity control area, or a containment facility to another transitional facility, biosecurity control area, or containment facility; or
+  - (ii) is in a transitional facility or biosecurity control area to which it has proceeded in accordance with the authority of an inspector; or
+  - (iii) in accordance with the authority of an inspector, is being exported from New Zealand); or
+- (e) a restricted organism that is in a containment facility to which it proceeded other than in accordance with the authority of an inspector, and has not later received the authority of an inspector to remain there
 
-- (a) Any place approved as a transitional facility in accordance with section [39](#DLM315329) for the purpose of inspection, storage, treatment, quarantine, holding, or destruction of uncleared goods; or
-- (b) A part of a port declared to be a transitional facility in accordance with section [39](#DLM315329):
+**uncleared goods** means imported goods for which no biosecurity clearance has been given
 
-<details><summary>Amendment history</summary>
+**unitary authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-- Transitional facility: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Transitional facility: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+**unwanted organism** means any organism that a chief technical officer believes is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health; and
 
-</details>
+- (a) includes—
+  - (i) any new organism, if the Authority has declined approval to import that organism; and
+  - (ii) any organism specified in [Schedule 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the Hazardous Substances and New Organisms Act 1996; but
+- (b) does not include any organism approved for importation under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), unless—
+  - (i) the organism is an organism which has escaped from a containment facility; or
+  - (ii) a chief technical officer, after consulting the Authority and taking into account any comments made by the Authority concerning the organism, believes that the organism is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health
 
-**Treatment**
+**working day** means any day except—
 
-<details><summary>Amendment history</summary>
-
-- Treatment: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Unauthorised goods** means any goods that are—
-
-- (a) Uncleared goods in a place that is not a transitional facility or a biosecurity control area (other than goods that, in accordance with the authority of an inspector, are—
-  - (i) Proceeding from a transitional facility or a biosecurity control area to a transitional facility, biosecurity control area, or a containment facility; or
-  - (ii) Being exported from New Zealand); or
-- (b) Uncleared goods that are in a transitional facility or a biosecurity control area to which those goods proceeded, other than in accordance with the authority of an inspector, from some other transitional facility, or biosecurity control area, and have not later received the authority of an inspector to remain there; or
-- (c) Goods which have been given a biosecurity clearance by an inspector following receipt by that inspector of false, incomplete, or misleading information concerning the goods; or
-- (d) A restricted organism in a place that is not a containment facility (other than an organism that,—
-  - (i) In accordance with the authority of an inspector, is proceeding from a transitional facility, biosecurity control area, or a containment facility to another transitional facility, biosecurity control area, or containment facility; or
-  - (ii) Is in a transitional facility or biosecurity control area to which it has proceeded in accordance with the authority of an inspector; or
-  - (iii) In accordance with the authority of an inspector, is being exported from New Zealand); or
-- (e) A restricted organism that is in a containment facility to which it proceeded other than in accordance with the authority of an inspector, and has not later received the authority of an inspector to remain there:
-
-<details><summary>Amendment history</summary>
-
-- Unauthorised goods: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Unauthorised goods: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
-
-**Uncleared goods** means imported goods for which no biosecurity clearance has been given
-
-**unitary authority** has the meaning given to it by section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-<details><summary>Amendment history</summary>
-
-- unitary authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
-
-</details>
-
-**Unwanted organism** means any organism that a chief technical officer believes is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health; and
-
-- (a) Includes—
-  - (i) Any new organism, if the Authority has declined approval to import that organism; and
-  - (ii) Any organism specified in Schedule [2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); but
-- (b) Does not include any organism approved for importation under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), unless—
-  - (i) The organism is an organism which has escaped from a containment facility; or
-  - (ii) A chief technical officer, after consulting the Authority and taking into account any comments made by the Authority concerning the organism, believes that the organism is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health:
-
-<details><summary>Amendment history</summary>
-
-- Unwanted organism: this definition was repealed, as from 26 November 1997, by section [2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Unwanted organism: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-- Unwanted organism: this definition was repealed, as from 29 July 1998, with application to new organisms, by section [128(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-- Unwanted organism: a new definition was inserted, as from 29 July 1998 with application to new organisms, by section [128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-
-</details>
-
-**Working day** means any day except—
-
-- (a) A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (ab) The day observed in the region of a regional council as the anniversary day of the province of which the region forms part; and
-- (b) A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
-
-<details><summary>Amendment history</summary>
-
-- Working day: paragraph (ab) of this definition was inserted, as from 26 November 1997, by section [2(6)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
-
-</details>
+- (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) the day observed in the region of a regional council as the anniversary day of the province of which the region forms part; and
+- (b) a day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
 
 (2) No goods are an organic material by virtue only of being or containing cardboard, coal, paper, petroleum oil, or a substance derived from coal or petroleum oil.
 
 (3) For the purposes of this Act any organism may be specified, whether in a pest management strategy or for any other purpose, by reference to—
 
-- (a) Its scientific name; or
-- (b) The name of a disease it causes; or
-- (c) Both.
+- (a) its scientific name; or
+- (b) the name of a disease it causes; or
+- (c) both.
 
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Authority**: inserted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **biosecurity control area**: this definition was repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **biosecurity control area**: a new definition was inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **border infringement offence**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) **confine**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **containment facility**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **containment facility**: a new definition was inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **designated port of entry**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **import health permit**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **import health standard**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **import health standard**: a new definition was inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147715) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
-- Subsection (4) was repealed, as from 8 July 2003, by section [3](../2003/38-biosecurity-amendment-act-2003.md#DLM199734) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 2(1) **infringement fee**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) **infringement offence**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) **minister**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **minister**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **natural resources**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **natural and physical resources**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **new organism**: inserted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **New Zealand territory**: amended, on 26 November 1997, by [section 2(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **organism** paragraph (f): inserted, on 26 November 1997, by [section 2(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **pest management strategy**: amended, on 26 November 1997, by [section 2(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **principal officer**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84)..
+- Section 2(1) **quarantine**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **quarantine facility**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **regional Council**: amended, on 1 November 1995, by [section 36](../1995/41-chatham-islands-council-act-1995.md#DLM368053) of the Chatham Islands Council Act 1995 (1995 No 41).
+- Section 2(1) **restricted organism**: repealed, on 29 July 1998 with application to new organisms, by [section 128(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **restricted organism**: inserted, on 29 July 1998, with application to new organisms, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **restricted place**: amended, on 26 November 1997, by [section 2(5)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **risk goods**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **risk goods**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **road**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **rule**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **small-scale management programme**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **threatened species**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **transitional facility**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **transitional facility**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **treatment**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unauthorised goods**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unauthorised goods**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unitary authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **unwanted organism**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unwanted organism**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unwanted organism**: repealed, on 29 July 1998, with application to new organisms, by [section 128(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unwanted organism**: inserted, on 29 July 1998 with application to new organisms, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **working day** paragraph (ab): inserted, on 26 November 1997, by [section 2(6)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(4): repealed, on 8 July 2003, by [section 3](../2003/38-biosecurity-amendment-act-2003.md#DLM199734) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -491,14 +328,14 @@ and includes an acting chief executive
 
 (1) This subsection applies to a syndrome if—
 
-- (a) The scientific community generally accepts that—
-  - (i) It is probably caused by an organism; but
-  - (ii) There is no satisfactory proof that it is in fact caused by an organism; or
-- (b) The scientific community generally accepts that—
-  - (i) It is caused by an organism; but
-  - (ii) There is no satisfactory evidence available as to the identity or nature of the organism causing it.
+- (a) the scientific community generally accepts that—
+  - (i) it is probably caused by an organism; but
+  - (ii) there is no satisfactory proof that it is in fact caused by an organism; or
+- (b) the scientific community generally accepts that—
+  - (i) it is caused by an organism; but
+  - (ii) there is no satisfactory evidence available as to the identity or nature of the organism causing it.
 
-(2) This Act shall have effect as if every syndrome to which subsection [(1)](#DLM315221) of this section applies is in fact caused by an organism, which may be specified (in a pest management strategy or for any other purpose) by reference to the name generally accepted by the scientific community for that syndrome.
+(2) This Act shall have effect as if every syndrome to which subsection (1) of this section applies is in fact caused by an organism, which may be specified (in a pest management strategy or for any other purpose) by reference to the name generally accepted by the scientific community for that syndrome.
 
 (3) In this section, **syndrome** means a group of characteristic symptoms, behaviours, or symptoms and behaviours, generally recognised by the scientific community as proceeding or being likely to proceed from a single cause.
 
@@ -506,10 +343,10 @@ and includes an acting chief executive
 
 #### 4 Application of Act to fish and mammals taken in exclusive economic zone
 
-This Act shall have effect in relation to fish (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)) and marine mammals (within the meaning of section [2](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)),—
+This Act shall have effect in relation to fish (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983) and marine mammals (within the meaning of [section 2](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) of the Marine Mammals Protection Act 1978),—
 
-- (a) Taken in the exclusive economic zone; and
-- (b) Carried on board a foreign licensed vessel, a vessel registered under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), or a vessel operated by the Crown,—
+- (a) taken in the exclusive economic zone; and
+- (b) carried on board a foreign licensed vessel, a vessel registered under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), or a vessel operated by the Crown,—
 
 as if they are not imported goods.
 
@@ -517,7 +354,7 @@ as if they are not imported goods.
 
 #### 5 Act binds the Crown
 
-Except as is provided in section [87](#DLM315786) of this Act, this Act binds the Crown.
+Except as is provided in [section 87](#DLM315786) of this Act, this Act binds the Crown.
 
 <a id="DLM315225"></a>
 
@@ -525,17 +362,17 @@ Except as is provided in section [87](#DLM315786) of this Act, this Act binds th
 
 (1) Where any pest management strategy applies to land adjoining a road, that strategy may state that the land includes, for the purposes of the strategy, all or any of the portions of road bounded by—
 
-- (a) The boundary of that land abutting that road; and
-- (b) Lines extended from the end of that portion of boundary to the middle line of the road; and
-- (c) The middle line of the road connecting those extended lines.
+- (a) the boundary of that land abutting that road; and
+- (b) lines extended from the end of that portion of boundary to the middle line of the road; and
+- (c) the middle line of the road connecting those extended lines.
 
-(2) Any person required or authorised by or under any pest management strategy to do anything on or in relation to land, where the pest management strategy provides that the land includes portions of road in accordance with subsection [(1)](#DLM315225), is also required or authorised to do that thing on those portions of the road.
+(2) Any person required or authorised by or under any pest management strategy to do anything on or in relation to land, where the pest management strategy provides that the land includes portions of road in accordance with subsection (1), is also required or authorised to do that thing on those portions of the road.
 
-(3) Nothing in subsection [(2)](#DLM315225) authorises any person to damage any road.
+(3) Nothing in subsection (2) authorises any person to damage any road.
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted, as from 26 November 1997, by section [3](../1997/89-biosecurity-amendment-act-1997.md#DLM415919) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 6: substituted, on 26 November 1997, by [section 3](../1997/89-biosecurity-amendment-act-1997.md#DLM415919) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -543,23 +380,23 @@ Except as is provided in section [87](#DLM315786) of this Act, this Act binds th
 
 #### 7 Relationship with other enactments
 
-(1) Nothing in any enactment specified in this section affects the performance or exercise of any power, function, or duty conferred by Part [7](#DLM316393) of this Act.
+(1) Nothing in any enactment specified in this section affects the performance or exercise of any power, function, or duty conferred by [Part 7](#DLM316393) of this Act.
 
 (2) Except—
 
-- (a) To the extent provided in subsections [(1)](#DLM315227), [(5)](#DLM315227), and [(6)](#DLM315227) of this section and section [7A](#DLM315235) of this Act; and
-- (b) To the extent that those enactments are expressly amended by section [168(1)](#DLM316769) of this Act,—
+- (a) to the extent provided in subsections (1), (5), and (6) of this section and [section 7A](#DLM315235) of this Act; and
+- (b) to the extent that those enactments are expressly amended by [section 168(1)](#DLM316769) of this Act,—
 
 this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and, in particular, the provisions of this Act do not affect the obligations of any person under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in relation to goods.
 
-(4) The provisions of this Act in so far as they relate to risk goods must not be construed to take precedence over the powers provided under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) in relation to any controlled drug (as defined in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of that Act).
+(4) The provisions of this Act in so far as they relate to risk goods must not be construed to take precedence over the powers provided under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) in relation to any controlled drug (as defined in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of that Act).
 
-(5) The provisions of the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) do not apply to prevent or inhibit the exercise of any powers under the Biosecurity Act 1993 on any land (other than land administered under the Acts listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)) when those powers are used in respect of—
+(5) The provisions of the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) do not apply to prevent or inhibit the exercise of any powers under the Biosecurity Act 1993 on any land (other than land administered under the Acts listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of the Conservation Act 1987) when those powers are used in respect of—
 
-- (a) A pest; or
-- (b) An unwanted organism—
+- (a) a pest; or
+- (b) an unwanted organism—
 
 that may be transmitted by any animal to which the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) applies.
 
@@ -570,51 +407,51 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) of the original section 7 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 no 27) by substituting the words “Customs and Excise Act 1996” for the words “Customs Act 1966”.
-- Subsection (2)(a) of the original section 7 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 no 27) by substituting the words “Customs and Excise Act 1996” for the words “Customs Act 1966”.
-- Section 7 was substituted, as from 26 November 1997, by section [4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was amended, as from 1 January 2000, by section [194](../1999/142-animal-welfare-act-1999.md#DLM51965) Animal Welfare Act 1999 (1999 No 142) by substituting the words “Animal Welfare Act 1999” for the words “Animals Protection Act 1960”.
-- Subsection (2)(a) was amended, as from 8 July 2003, by section [4(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the expression “(1), (5), and (6)” for the expression “(1) and (5)”.
-- Subsection (5) was amended, as from 8 July 2003, by section [4(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “prevent or inhibit” after the words “do not apply to”.
-- Subsection (6) was inserted, as from 8 July 2003, by section [4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(1) of the original section 7: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 no 27).
+- Section 7(2)(a) of the original section 7: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 no 27).
+- Section 7: substituted, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 7(2)(a): amended, on 8 July 2003, by [section 4(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(5): amended, on 8 July 2003, by [section 4(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(6): inserted, on 8 July 2003, by [section 4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
 <a id="DLM315235"></a>
 
-#### 7A Relationship with [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+#### 7A Relationship with Resource Management Act 1991
 
-(1) Where any action taken in accordance with any provision in Part [6](#DLM316048) of this Act in an attempt to eradicate any organism would be in breach of the provisions of Part [3](../1991/69-resource-management-act-1991.md#DLM231916) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the responsible Minister may exempt the actions taken in relation to that organism from the provisions of Part [3](../1991/69-resource-management-act-1991.md#DLM231916) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for up to 20 working days if that Minister is satisfied that it is likely that—
+(1) Where any action taken in accordance with any provision in [Part 6](#DLM316048) of this Act in an attempt to eradicate any organism would be in breach of the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991, the responsible Minister may exempt the actions taken in relation to that organism from the provisions of Part 3 of the Resource Management Act 1991 for up to 20 working days if that Minister is satisfied that it is likely that—
 
-- (a) The organism is not established in New Zealand, the organism is not known to be established in New Zealand, or the organism is established in New Zealand but is restricted to certain parts of New Zealand; and
-- (b) The organism has the potential to cause all or any of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in New Zealand or if it becomes established throughout New Zealand; and
-- (c) It is in the public interest that action be taken immediately in an attempt to eradicate the organism.
+- (a) the organism is not established in New Zealand, the organism is not known to be established in New Zealand, or the organism is established in New Zealand but is restricted to certain parts of New Zealand; and
+- (b) the organism has the potential to cause all or any of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in New Zealand or if it becomes established throughout New Zealand; and
+- (c) it is in the public interest that action be taken immediately in an attempt to eradicate the organism.
 
-(2) Before making a decision under subsection [(1)](#DLM315235), the responsible Minister must consult the relevant consent authority (to the extent that is possible in the circumstances), and may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication attempt.
+(2) Before making a decision under subsection (1), the responsible Minister must consult the relevant consent authority (to the extent that is possible in the circumstances), and may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication attempt.
 
-(3) After making a decision under subsection [(1)](#DLM315235), the responsible Minister must give public notice of the Minister's decision in such a manner as the Minister thinks fit.
+(3) After making a decision under subsection (1), the responsible Minister must give public notice of the Minister's decision in such a manner as the Minister thinks fit.
 
 (4) The public notice must specify—
 
-- (a) The organism to be eradicated; and
-- (b) The principal actions that may be taken in the attempt to eradicate the organism; and
-- (c) The areas affected by the action.
+- (a) the organism to be eradicated; and
+- (b) the principal actions that may be taken in the attempt to eradicate the organism; and
+- (c) the areas affected by the action.
 
-(5) A failure to comply with the provisions of subsections [(2)](#DLM315235) and [(3)](#DLM315235) does not affect the validity of any exemption given under this section.
+(5) A failure to comply with the provisions of subsections (2) and (3) does not affect the validity of any exemption given under this section.
 
-(6) Where any action has been exempted from Part [3](../1991/69-resource-management-act-1991.md#DLM231916) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) under subsection [(1)](#DLM315235) and the responsible Minister considers that it is necessary to continue action beyond the duration of the exemption to attempt to eradicate the organism, that Minister may recommend that regulations be made continuing the exemption and the Governor-General may from time to time, by Order in Council, make regulations for that purpose.
+(6) Where any action has been exempted from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 under subsection (1) and the responsible Minister considers that it is necessary to continue action beyond the duration of the exemption to attempt to eradicate the organism, that Minister may recommend that regulations be made continuing the exemption and the Governor-General may from time to time, by Order in Council, make regulations for that purpose.
 
 (7) Regulations made under this section come into force on the date of notification in the *Gazette*, or at the time specified in the regulations, whichever is the later, and continue in force until revoked or until a date not later than the day 2 years after the regulations came into force when the regulations expire and are deemed to have been revoked.
 
-(8) Where an exemption is granted under subsection [(1)](#DLM315235) or by regulations made under subsection [(6)](#DLM315235), the provisions of Part [3](../1991/69-resource-management-act-1991.md#DLM231916) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply to the actions taken to eradicate the organism while the exemption is in force.
+(8) Where an exemption is granted under subsection (1) or by regulations made under subsection (6), the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 do not apply to the actions taken to eradicate the organism while the exemption is in force.
 
-(9) Where an exemption from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has been granted under subsection [(1)](#DLM315235) or by regulations made under subsection [(6)](#DLM315235) and that exemption has ended (either by the expiry of the exemption under subsection [(1)](#DLM315235) or by the revocation of the regulations, as the case may be), the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) then apply and the responsible Minister must remedy or mitigate the adverse effects of any actions taken under Part [6](#DLM316048) and to which the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but for the exemption under this section, would otherwise have applied.
+(9) Where an exemption from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has been granted under subsection (1) or by regulations made under subsection (6) and that exemption has ended (either by the expiry of the exemption under subsection (1) or by the revocation of the regulations, as the case may be), the provisions of the Resource Management Act 1991 then apply and the responsible Minister must remedy or mitigate the adverse effects of any actions taken under [Part 6](#DLM316048) and to which the provisions of the Resource Management Act 1991, but for the exemption under this section, would otherwise have applied.
 
-(10) For the purposes of this section, **consent authority** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(10) For the purposes of this section, **consent authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 7A was inserted, as from 26 November 1997, by section [4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7A: inserted, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -630,11 +467,11 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (1) In addition to being responsible for the administration of this Act, the responsible Minister has responsibility for—
 
-- (a) Providing for the co-ordinated implementation of this Act:
-- (b) Recording and co-ordinating reports of suspected new organisms:
-- (c) Managing appropriate responses to such reports.
+- (a) providing for the co-ordinated implementation of this Act:
+- (b) recording and co-ordinating reports of suspected new organisms:
+- (c) managing appropriate responses to such reports.
 
-(2) Section [9](#DLM315241) of this Act does not limit or affect the generality of subsection [(1)](#DLM315240) of this section.
+(2) [Section 9](#DLM315241) of this Act does not limit or affect the generality of subsection (1) of this section.
 
 <a id="DLM315241"></a>
 
@@ -642,19 +479,19 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (1) The responsible Minister has power to—
 
-- (a) Perform the functions in section [7A](#DLM315235):
-- (b) Perform the functions specified in section [10](#DLM315243) in relation to those national pest management strategies,—
-  - (i) Where the responsible Minister has prepared a proposal under section [56](#DLM315373); or
-  - (ii) Where some other person has requested the responsible Minister to notify a proposal:
-- (c) Recommend to the Governor-General the making of Orders in Council under section [45(3)](#DLM315346):
-- (d) Recommend to the Governor-General under section [137(1)](#DLM316373) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
-- (e) Recommend to the Governor-General under section [165](#DLM316753) the making of regulations.
+- (a) perform the functions in [section 7A](#DLM315235):
+- (b) perform the functions specified in [section 10](#DLM315243) in relation to those national pest management strategies,—
+  - (i) where the responsible Minister has prepared a proposal under [section 56](#DLM315373); or
+  - (ii) where some other person has requested the responsible Minister to notify a proposal:
+- (c) recommend to the Governor-General the making of Orders in Council under [section 45(3)](#DLM315346):
+- (d) recommend to the Governor-General under [section 137(1)](#DLM316373) the making of Orders in Council imposing levies, and perform other functions in relation to levies:
+- (e) recommend to the Governor-General under [section 165](#DLM316753) the making of regulations.
 
-(2) The responsible Minister must not delegate to any person the exercise of any of the powers specified in subsection [(1)(a)](#DLM315241), [(c)](#DLM315241), [(d)](#DLM315241), and [(e)](#DLM315241).
+(2) The responsible Minister must not delegate to any person the exercise of any of the powers specified in subsection (1)(a), (c), (d), and (e).
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, as from 26 November 1997, by section [5](../1997/89-biosecurity-amendment-act-1997.md#DLM415926) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 9: substituted, on 26 November 1997, by [section 5](../1997/89-biosecurity-amendment-act-1997.md#DLM415926) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -662,29 +499,29 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 #### 10 Functions of Ministers in relation to proposed national pest management strategies
 
-(1) Any Minister who prepares a proposal for a national pest management strategy under section [56](#DLM315373), or who has been requested to notify a proposal for a national pest management strategy, has the function of—
+(1) Any Minister who prepares a proposal for a national pest management strategy under [section 56](#DLM315373), or who has been requested to notify a proposal for a national pest management strategy, has the function of—
 
-- (a) Publicly notifying the proposed strategy under section [62(1)](#DLM315390):
-- (b) Deciding under section [63](#DLM315394) whether to appoint a board of inquiry to inquire into and report on the proposed strategy:
-- (c) Where this Act requires the appointment of a board of inquiry to inquire into and report on the proposed strategy,—
-  - (i) Appointing the board under section [63(1)](#DLM315394):
-  - (ii) Causing under section [67(3)](#DLM315703) copies of the report, and all recommendations (if any) on the proposed strategy, made to the Minister by the board under section [67(2)](#DLM315703), to be sent to every person who made a submission to the board, and every other person or body the Minister thinks appropriate, and to be published:
-  - (iii) Causing public notice to be given under section [67(3)](#DLM315703) of where and how persons can obtain copies of the report and recommendations:
-  - (iv) Considering under section [69(1)(a)(i)](#DLM315706) the report made by the board under section [67(2)](#DLM315703) on the proposed strategy:
-- (d) Considering whether or not to recommend to the Governor-General under section [68](#DLM315704), the making of an Order making the strategy concerned, and if so, doing so:
-- (e) If an Order under [68](#DLM315704) has been made that makes the proposed strategy,—
-  - (i) Laying a copy before the House of Representatives under section [70](#DLM315719); and
-  - (ii) Appointing a management agency in respect of the strategy under section [84(4)](#DLM315780); and
-  - (iii) Disallowing under section [85(4)](#DLM315781) the operational plan or any part of that plan; and
-  - (iv) Reviewing the strategy in accordance with this Act; and
-  - (v) Under this Act, amending or revoking the strategy:
-- (f) Recommending under section [90](#DLM315795) the making of Orders in Council imposing levies payable to the management agency that is responsible for implementing the strategy and performing other functions in relation to levies.
+- (a) publicly notifying the proposed strategy under [section 62(1)](#DLM315390):
+- (b) deciding under [section 63](#DLM315394) whether to appoint a board of inquiry to inquire into and report on the proposed strategy:
+- (c) where this Act requires the appointment of a board of inquiry to inquire into and report on the proposed strategy,—
+  - (i) appointing the board under [section 63(1)](#DLM315394):
+  - (ii) causing under [section 67(3)](#DLM315703) copies of the report, and all recommendations (if any) on the proposed strategy, made to the Minister by the board under section 67(2), to be sent to every person who made a submission to the board, and every other person or body the Minister thinks appropriate, and to be published:
+  - (iii) causing public notice to be given under [section 67(3)](#DLM315703) of where and how persons can obtain copies of the report and recommendations:
+  - (iv) considering under [section 69(1)(a)(i)](#DLM315706) the report made by the board under [section 67(2)](#DLM315703) on the proposed strategy:
+- (d) considering whether or not to recommend to the Governor-General under [section 68](#DLM315704), the making of an Order making the strategy concerned, and if so, doing so:
+- (e) if an Order under [section 68](#DLM315704) has been made that makes the proposed strategy,—
+  - (i) laying a copy before the House of Representatives under [section 70](#DLM315719); and
+  - (ii) appointing a management agency in respect of the strategy under [section 84(4)](#DLM315780); and
+  - (iii) disallowing under [section 85(4)](#DLM315781) the operational plan or any part of that plan; and
+  - (iv) reviewing the strategy in accordance with this Act; and
+  - (v) under this Act, amending or revoking the strategy:
+- (f) recommending under [section 90](#DLM315795) the making of Orders in Council imposing levies payable to the management agency that is responsible for implementing the strategy and performing other functions in relation to levies.
 
-(2) No Minister may delegate to any person the performance of any of the functions specified in subsection [(1)(c)(i)](#DLM315243), [(d)](#DLM315243), [(e)](#DLM315243), and [(f)](#DLM315243).
+(2) No Minister may delegate to any person the performance of any of the functions specified in subsection (1)(c)(i), (d), (e), and (f).
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was substituted, as from 26 November 1997, by section [6](../1997/89-biosecurity-amendment-act-1997.md#DLM415928) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 10: substituted, on 26 November 1997, by [section 6](../1997/89-biosecurity-amendment-act-1997.md#DLM415928) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -694,19 +531,19 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (1) Any Minister has power to—
 
-- (a) Direct the forfeiture of organisms and organic material under section [134(3)](#DLM316365):
-- (b) Take action under sections [144](#DLM316395) and [147](#DLM316700) in relation to biosecurity emergencies:
-- (c) Take action under section [145](#DLM316397) in relation to biosecurity emergencies:
-- (d) Recommend to the Governor-General under section [150(1)](#DLM316704) the making of biosecurity emergency regulations, and where such regulations are made, the Minister has the duty of laying them before the House of Representatives under section [150(5)](#DLM316704):
-- (e) Declare a provisional control programme under section [152(1)](#DLM316708):
-- (f) Extend under subsection [(3)](#DLM316708) of section 152 a provisional control programme.
+- (a) direct the forfeiture of organisms and organic material under [section 134(3)](#DLM316365):
+- (b) take action under [sections 144](#DLM316395) and [147](#DLM316700) in relation to biosecurity emergencies:
+- (c) take action under [section 145](#DLM316397) in relation to biosecurity emergencies:
+- (d) recommend to the Governor-General under [section 150(1)](#DLM316704) the making of biosecurity emergency regulations, and where such regulations are made, the Minister has the duty of laying them before the House of Representatives under section 150(5):
+- (e) declare a provisional control programme under [section 152(1)](#DLM316708):
+- (f) extend under subsection (3) of [section 152](#DLM316708) a provisional control programme.
 
-(2) A Minister must not delegate to any person the exercise of the powers specified in subsection [(1)(b)](#DLM315245), [(d)](#DLM315245), [(e)](#DLM315245), and [(f)](#DLM315245).
+(2) A Minister must not delegate to any person the exercise of the powers specified in subsection (1)(b), (d), (e), and (f).
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was substituted, as from 26 November 1997, by section [7](../1997/89-biosecurity-amendment-act-1997.md#DLM415930) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was amended, as from 7 May 1999, by section [2](../1999/29-biosecurity-amendment-act-1999.md#DLM23929) Biosecurity Amendment Act 1999 (1999 No 29) by substituting the expression “subsection (1)(b), (d), (e), and (f)” for the expression “subsection (1)(b), (d), (e), and (g)”.
+- Section 11: substituted, on 26 November 1997, by [section 7](../1997/89-biosecurity-amendment-act-1997.md#DLM415930) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 11(2): amended, on 7 May 1999, by [section 2](../1999/29-biosecurity-amendment-act-1999.md#DLM23929) of the Biosecurity Amendment Act 1999 (1999 No 29).
 
 </details>
 
@@ -716,12 +553,12 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (1) The responsible Minister may ask any regional council or management agency to give the responsible Minister, in a form the responsible Minister specifies, any information relating to the exercise or performance of any of its functions, powers, or duties under this Act or under any pest management strategy—
 
-- (a) In the possession of the council or agency; or
-- (b) Capable of being obtained by the council or agency without unreasonable difficulty or expense,—
+- (a) in the possession of the council or agency; or
+- (b) capable of being obtained by the council or agency without unreasonable difficulty or expense,—
 
 that the responsible Minister reasonably requires.
 
-(2) A regional council or management agency shall give the responsible Minister any information the responsible Minister has asked for under subsection [(1)](#DLM315248) of this section as soon as is reasonably practicable after being asked to do so.
+(2) A regional council or management agency shall give the responsible Minister any information the responsible Minister has asked for under subsection (1) of this section as soon as is reasonably practicable after being asked to do so.
 
 ### Local authorities
 
@@ -731,32 +568,32 @@ that the responsible Minister reasonably requires.
 
 (1) Every regional council has, in relation to its region, power to—
 
-- (a) Cause to be carried out, for the purposes of Part [5](#DLM315367),—
-  - (i) Monitoring to determine whether or not there are present; and
-  - (ii) Surveillance of—
+- (a) cause to be carried out, for the purposes of [Part 5](#DLM315367),—
+  - (i) monitoring to determine whether or not there are present; and
+  - (ii) surveillance of—
 
   pests, pest agents, and unwanted organisms:
 
-- (b) Provide, in accordance with relevant pest management strategies, for the assessment and management or eradication of pests:
-- (c) Prepare proposals for, notify, make, and implement pest management strategies:
-- (d) If a regional pest management strategy notified by the council has been made under this Act,—
-  - (i) Appoint a management agency in respect of the strategy under section [84(4)](#DLM315780):
-  - (ii) Disallow the operational plan or any part of that plan under section [85(4)](#DLM315781):
-  - (iii) Review, amend, or revoke a strategy in accordance with this Act:
-- (e) Declare and implement a small-scale management programme under section [100](#DLM316044):
-- (f) Where the council has, under section [100](#DLM316044), agreed or arranged that steps to bring an organism under control should be taken by some person or persons other than the council, to meet (in part or in whole) the costs to that person or those persons of the taking of those steps:
-- (g) Gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
-- (h) Take any action contemplated by or necessary for giving effect to any provision of this Act.
+- (b) provide, in accordance with relevant pest management strategies, for the assessment and management or eradication of pests:
+- (c) prepare proposals for, notify, make, and implement pest management strategies:
+- (d) if a regional pest management strategy notified by the council has been made under this Act,—
+  - (i) appoint a management agency in respect of the strategy under [section 84(4)](#DLM315780):
+  - (ii) disallow the operational plan or any part of that plan under [section 85(4)](#DLM315781):
+  - (iii) review, amend, or revoke a strategy in accordance with this Act:
+- (e) declare and implement a small-scale management programme under [section 100](#DLM316044):
+- (f) where the council has, under [section 100](#DLM316044), agreed or arranged that steps to bring an organism under control should be taken by some person or persons other than the council, to meet (in part or in whole) the costs to that person or those persons of the taking of those steps:
+- (g) gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
+- (h) take any action contemplated by or necessary for giving effect to any provision of this Act.
 
-(2) Subject to sections [97](#DLM316025) and [97A](#DLM316030), every regional council has all the powers of a territorial authority under section [14](#DLM315256); and every reference in that section to a territorial authority (or territorial authorities) must be read as including a reference to a regional council (or regional councils).
+(2) Subject to [sections 97](#DLM316025) and [97A](#DLM316030), every regional council has all the powers of a territorial authority under [section 14](#DLM315256); and every reference in that section to a territorial authority (or territorial authorities) must be read as including a reference to a regional council (or regional councils).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(e) of the original section 13 was repealed, as from 1 July 1994, by section [2(1)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) Biosecurity Amendment Act 1994 (1994 No 24).
-- Subsection (1)(ff) of the original section 13 was inserted, as from 1 July 1994, by section [2(2)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) Biosecurity Amendment Act 1994 (1994 No 24).
-- Subsection (2) of the original section 13 was inserted, as from 1 July 1994, by section [2(3)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 13(e) was repealed, as from 1 July 1994, by section [2(1)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 13 was substituted, as from 26 November 1997, by section [8](../1997/89-biosecurity-amendment-act-1997.md#DLM415932) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 13(1)(e): of the original section 13 repealed, on 1 July 1994, by [section 2(1)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 13(1)(ff): of the original section 13 inserted, on 1 July 1994, by [section 2(2)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 13(2): of the original section 13 inserted, on 1 July 1994, by [section 2(3)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 13(e): repealed, on 1 July 1994, by [section 2(1)](../1994/24-biosecurity-amendment-act-1994.md#DLM331025) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 13: substituted, on 26 November 1997, by [section 8](../1997/89-biosecurity-amendment-act-1997.md#DLM415932) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -766,31 +603,33 @@ that the responsible Minister reasonably requires.
 
 Every territorial authority has power to—
 
-- (a) Take any action any natural person could take under Part [5](#DLM315367) of this Act:
-- (b) Act as a management agency under a pest management strategy:
-- (c) Take any action provided for or required by any pest management strategy:
-- (d) If, and only if,—
-  - (i) A pest management strategy provides for certain actions to be taken; but does not expressly provide for them to be taken by territorial authorities, territorial authorities of a class or description to which the authority belongs, or the authority; and
-  - (ii) The management agency for the strategy agrees with the authority that the authority will take those actions and the agency will meet the authority's costs in doing so,—
+- (a) take any action any natural person could take under [Part 5](#DLM315367) of this Act:
+- (b) act as a management agency under a pest management strategy:
+- (c) take any action provided for or required by any pest management strategy:
+- (d) if, and only if,—
+  - (i) a pest management strategy provides for certain actions to be taken; but does not expressly provide for them to be taken by territorial authorities, territorial authorities of a class or description to which the authority belongs, or the authority; and
+  - (ii) the management agency for the strategy agrees with the authority that the authority will take those actions and the agency will meet the authority's costs in doing so,—
 
   to take those actions:
 
-- (da) To the extent only that any national pest management strategy provides for—
-  - (i) Territorial authorities; or
-  - (ii) Territorial authorities of a class or description to which the authority belongs; or
-  - (iii) The authority,—
+- (da) to the extent only that any national pest management strategy provides for—
+  - (i) territorial authorities; or
+  - (ii) territorial authorities of a class or description to which the authority belongs; or
+  - (iii) the authority,—
 
   to make contributions towards the costs of the implementation of that strategy, to make such contributions (from the authority's general funds or from any fund dedicated for the purpose):
 
-- (db) to set and assess rates under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) for the purpose of making any contributions that the authority is empowered by paragraph [(da)](#DLM315256) to make:
-- (e) Gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
-- (f) Perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under section [15](#DLM315259) of this Act:
-- (g) Perform or exercise any other function, power, or duty conferred on it by this Act.
+- (db) to set and assess rates under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) for the purpose of making any contributions that the authority is empowered by paragraph (da) to make:
+- (e) gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
+- (f) perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under [section 15](#DLM315259) of this Act:
+- (g) perform or exercise any other function, power, or duty conferred on it by this Act.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was substituted, and paras (da) and (db) were inserted, as from 1 July 1994, by section [3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) Biosecurity Amendment Act 1994 (1994 No 24).
-- Paragraph (db) was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision.
+- Section 14(d): substituted, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(da): inserted, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(db): inserted, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(db): substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -798,47 +637,47 @@ Every territorial authority has power to—
 
 #### 15 Transfer of powers, etc, by local authorities
 
-(1) Subject to subsections [(2)](#DLM315259) and [(3)](#DLM315259) of this section, a local authority that has an operation under this Act (in this section referred to as the transferor) may transfer the performance of the operation to another local authority (in this section referred to as the transferee), if—
+(1) Subject to subsections (2) and (3) of this section, a local authority that has an operation under this Act (in this section referred to as the transferor) may transfer the performance of the operation to another local authority (in this section referred to as the transferee), if—
 
-- (a) it has used the special consultative procedure specified in section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
-- (b) In the case of an operation under or relating to a national pest management strategy, before using that procedure it has served notice on the Minister of its intention to do so; and
-- (c) In the case of an operation under or relating to a regional pest management strategy,—
-  - (i) It is a regional council, and no other regional council is involved in the plan; or
-  - (ii) Before using that procedure it has served notice on every regional council involved in the plan (other than itself, if it is a regional council) of its intention to do so; and
-- (d) It agrees with the transferee that the transfer is desirable on the grounds of—
-  - (i) Efficiency; and
-  - (ii) Technical or special capability or expertise on the part of the transferee,—
+- (a) it has used the special consultative procedure specified in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002; and
+- (b) in the case of an operation under or relating to a national pest management strategy, before using that procedure it has served notice on the Minister of its intention to do so; and
+- (c) in the case of an operation under or relating to a regional pest management strategy,—
+  - (i) it is a regional council, and no other regional council is involved in the plan; or
+  - (ii) before using that procedure it has served notice on every regional council involved in the plan (other than itself, if it is a regional council) of its intention to do so; and
+- (d) it agrees with the transferee that the transfer is desirable on the grounds of—
+  - (i) efficiency; and
+  - (ii) technical or special capability or expertise on the part of the transferee,—
 
 by (and subject to any terms and conditions contained in) a written agreement with the transferee.
 
 (2) The transferor shall not transfer—
 
-- (a) The performance of the function of notifying or making any regional pest management strategy under Part [5](#DLM315367) of this Act; or
-- (b) The exercise of the power of transfer conferred by subsection [(1)](#DLM315259) of this section.
+- (a) the performance of the function of notifying or making any regional pest management strategy under [Part 5](#DLM315367) of this Act; or
+- (b) the exercise of the power of transfer conferred by subsection (1) of this section.
 
 (3) The agreement shall contain provisions dealing with the revocation and relinquishment of the transfer; and
 
-- (a) The transferor may change or revoke the transfer; and
-- (b) The transferee may relinquish the transfer,—
+- (a) the transferor may change or revoke the transfer; and
+- (b) the transferee may relinquish the transfer,—
 
 accordingly.
 
 (4) While the operation remains transferred to the transferee,—
 
-- (a) The transferee's functions, powers, and duties shall be deemed to be extended to the extent necessary to enable it to undertake the operation; but
-- (b) The transferor shall continue to be responsible for the operation.
+- (a) the transferee's functions, powers, and duties shall be deemed to be extended to the extent necessary to enable it to undertake the operation; but
+- (b) the transferor shall continue to be responsible for the operation.
 
 (5) In this section—
 
-**Operation** means a function, power, or duty
+**operation** means a function, power, or duty
 
-**Perform** includes exercise.
+**perform** includes exercise.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [9](../1997/89-biosecurity-amendment-act-1997.md#DLM415934) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “transfer the operation to the transferee”.
-- Subsection (1)(a) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
-- Subsection (2)(a) was amended, as from 26 November 1997, by section [9](../1997/89-biosecurity-amendment-act-1997.md#DLM415934) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “notifying or making” for the words “proposing or approving”.
+- Section (1): amended, on 26 November 1997, by [section 9](../1997/89-biosecurity-amendment-act-1997.md#DLM415934) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section (1)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section (2)(a): amended, on 26 November 1997, by [section 9](../1997/89-biosecurity-amendment-act-1997.md#DLM415934) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -848,13 +687,13 @@ accordingly.
 
 <a id="DLM315268"></a>
 
-#### 16 Purpose of Part [3](#DLM315267)
+#### 16 Purpose of Part 3
 
 The purpose of this Part of this Act is to provide for the effective management of risks associated with the importation of risk goods.
 
 <details><summary>Amendment history</summary>
 
-- Section 16 was amended, as from 26 November 1997, by section [10](../1997/89-biosecurity-amendment-act-1997.md#DLM415936) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “or introduction”.
+- Section 16: amended, on 26 November 1997, by [section 10](../1997/89-biosecurity-amendment-act-1997.md#DLM415936) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -866,34 +705,34 @@ The purpose of this Part of this Act is to provide for the effective management 
 
 (1) The person in charge of any craft proceeding to New Zealand territory from outside New Zealand territory shall, unless there are reasonable grounds for not doing so,—
 
-- (a) Give the Director-General notice of when and where, approximately, the craft will enter New Zealand territory, and—
-  - (i) The designated port of entry where it is intended that the craft will first arrive in New Zealand; or
-  - (ii) If it is impossible or impracticable to proceed to any designated port of entry, the destination where it is intended that the craft will first arrive in New Zealand; and
-- (b) Proceed directly to, and arrive in New Zealand at, that port or destination.
+- (a) give the Director-General notice of when and where, approximately, the craft will enter New Zealand territory, and—
+  - (i) the designated port of entry where it is intended that the craft will first arrive in New Zealand; or
+  - (ii) if it is impossible or impracticable to proceed to any designated port of entry, the destination where it is intended that the craft will first arrive in New Zealand; and
+- (b) proceed directly to, and arrive in New Zealand at, that port or destination.
 
 (2) Where—
 
-- (a) Any person in charge of any craft has given the Director-General notice under subsection [(1)](#DLM315271) of this section or this subsection; and
-- (b) The craft has not arrived in New Zealand since the notice was given; and
-- (c) The person learns that it is impossible or impracticable to proceed to the designated port of entry or destination notified,—
+- (a) any person in charge of any craft has given the Director-General notice under subsection (1) of this section or this subsection; and
+- (b) the craft has not arrived in New Zealand since the notice was given; and
+- (c) the person learns that it is impossible or impracticable to proceed to the designated port of entry or destination notified,—
 
 the person shall, unless there are reasonable grounds for not doing so,—
 
-- (d) Give the Director-General notice of where, approximately, the craft is, and—
-  - (i) Notice of a designated port of entry where it is now intended that the craft will first arrive in New Zealand, if it is possible and practicable to proceed to such a port; or
-  - (ii) Notice of the destination where it is now intended that the craft will first arrive in New Zealand, if it is impossible or impracticable to proceed to any designated port of entry; and
-- (e) Proceed directly to, and arrive in New Zealand at, that port or destination.
+- (d) give the Director-General notice of where, approximately, the craft is, and—
+  - (i) notice of a designated port of entry where it is now intended that the craft will first arrive in New Zealand, if it is possible and practicable to proceed to such a port; or
+  - (ii) notice of the destination where it is now intended that the craft will first arrive in New Zealand, if it is impossible or impracticable to proceed to any designated port of entry; and
+- (e) proceed directly to, and arrive in New Zealand at, that port or destination.
 
 (3) For the purposes of this section, **designated port of entry** means—
 
-- (a) A port of entry approved under this Act as a place of first arrival—
-  - (i) For all craft; or
-  - (ii) For craft of the kind and description of the craft and, where applicable, arriving for the purposes of the craft; or
-- (b) A port approved under section [37A](#DLM315320) for the arrival of the craft.
+- (a) a port of entry approved under this Act as a place of first arrival—
+  - (i) for all craft; or
+  - (ii) for craft of the kind and description of the craft and, where applicable, arriving for the purposes of the craft; or
+- (b) a port approved under [section 37A](#DLM315320) for the arrival of the craft.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 26 November 1997, by section [11](../1997/89-biosecurity-amendment-act-1997.md#DLM415937) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section (3): inserted, on 26 November 1997, by [section 11](../1997/89-biosecurity-amendment-act-1997.md#DLM415937) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -903,15 +742,15 @@ the person shall, unless there are reasonable grounds for not doing so,—
 
 (1) The person in charge of any craft that arrives at a place in New Zealand—
 
-- (a) Shall, if—
-  - (i) The person has not notified the Director-General under section [17](#DLM315271) of this Act; or
-  - (ii) The place is not the port or destination notified (or, as the case may be, last notified) under section [17](#DLM315271) of this Act,—
+- (a) shall, if—
+  - (i) the person has not notified the Director-General under [section 17](#DLM315271) of this Act; or
+  - (ii) the place is not the port or destination notified (or, as the case may be, last notified) under [section 17](#DLM315271) of this Act,—
 
   give the Director-General notice of where and (approximately) when the craft arrived; and
 
-- (b) Shall prevent risk goods from leaving the craft without the permission of an inspector.
+- (b) shall prevent risk goods from leaving the craft without the permission of an inspector.
 
-(2) The person in charge of any such craft shall, if so required by an inspector, pay a bond for such amount not exceeding $10,000 as the inspector may require to secure due compliance with subsection [(1)(b)](#DLM315274) of this section.
+(2) The person in charge of any such craft shall, if so required by an inspector, pay a bond for such amount not exceeding $10,000 as the inspector may require to secure due compliance with subsection (1)(b) of this section.
 
 1967 No 50 s 18
 
@@ -921,17 +760,17 @@ the person shall, unless there are reasonable grounds for not doing so,—
 
 (1) This section applies to a craft, and place in New Zealand, if—
 
-- (a) The craft arrives in New Zealand there; or
-- (b) The craft is carrying risk goods that it was carrying when it arrived in New Zealand at some other place.
+- (a) the craft arrives in New Zealand there; or
+- (b) the craft is carrying risk goods that it was carrying when it arrived in New Zealand at some other place.
 
 (2) Where this section applies to a craft and place, the person in charge of the craft shall—
 
-- (a) Obey every reasonable direction given by an inspector as to—
-  - (i) The movement of the craft in the place; or
-  - (ii) The unloading or discharge of risk goods or the disembarkation of crew or passengers from the craft; or
-  - (iii) Measures (including any bond required under section [18(2)](#DLM315274) of this Act) to ensure that any risk goods not intended to be unloaded or discharged from the craft are maintained in a secure place under the control of that person; and
-- (b) Within the required time or times, deliver to an inspector a report, in such manner and form, and containing such particulars verified by declaration, and with such supporting documents, as may be required; and
-- (c) Answer all questions relating to the craft or its cargo, crew, passengers, stores, or voyage, asked by an inspector;—
+- (a) obey every reasonable direction given by an inspector as to—
+  - (i) the movement of the craft in the place; or
+  - (ii) the unloading or discharge of risk goods or the disembarkation of crew or passengers from the craft; or
+  - (iii) measures (including any bond required under [section 18(2)](#DLM315274) of this Act) to ensure that any risk goods not intended to be unloaded or discharged from the craft are maintained in a secure place under the control of that person; and
+- (b) within the required time or times, deliver to an inspector a report, in such manner and form, and containing such particulars verified by declaration, and with such supporting documents, as may be required; and
+- (c) answer all questions relating to the craft or its cargo, crew, passengers, stores, or voyage, asked by an inspector;—
 
 and every person disembarking from the craft shall, on request by an inspector, make his or her baggage available for inspection by the inspector.
 
@@ -939,7 +778,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- This heading was substituted for the heading Import Health Permits, as from 26 November 1997, by section [12(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) Biosecurity Amendment Act 1997 (1997 No 89).
+- Heading: substituted, on 26 November 1997, by [section 12(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -949,7 +788,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Sections 20 and 21 were repealed, as from 26 November 1997, by section [12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [115](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) of that Act as to the transition of import health permits.
+- Section 20: repealed, on 26 November 1997, by [section 12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -961,7 +800,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Sections 20 and 21 were repealed, as from 26 November 1997, by section [12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [115](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) of that Act as to the transition of import health permits.
+- Section 20: repealed, on 26 November 1997, by [section 12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -981,17 +820,17 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (4) An import health standard issued under this section may apply to goods of a certain kind or description imported from—
 
-- (a) A country or countries specified in the import health standard; or
-- (b) Countries of a kind or description specified in the import health standard; or
-- (c) All countries; or
-- (d) A location or locations specified in the import health standard.
+- (a) a country or countries specified in the import health standard; or
+- (b) countries of a kind or description specified in the import health standard; or
+- (c) all countries; or
+- (d) a location or locations specified in the import health standard.
 
 (5) When making a recommendation to the Director-General in accordance with this section, the chief technical officer must have regard to the following matters:
 
-- (a) The likelihood that goods of the kind or description to be specified in the import health standard may bring organisms into New Zealand:
-- (b) The nature and possible effect on people, the New Zealand environment, and the New Zealand economy of any organisms that goods of the kind or description specified in the import health standard may bring into New Zealand:
+- (a) the likelihood that goods of the kind or description to be specified in the import health standard may bring organisms into New Zealand:
+- (b) the nature and possible effect on people, the New Zealand environment, and the New Zealand economy of any organisms that goods of the kind or description specified in the import health standard may bring into New Zealand:
 - (c) New Zealand's international obligations:
-- (d) Such other matters as the chief technical officer considers relevant to the purpose of this Part.
+- (d) such other matters as the chief technical officer considers relevant to the purpose of this Part.
 
 (6) Before making a recommendation to the Director-General on the issue or amendment of an import health standard, the chief technical officer must, unless the standard needs to be issued or amended urgently, or unless the chief technical officer considers that the amendment is minor, consult with those persons considered by the chief technical officer to be representative of the classes of persons having an interest in the standard.
 
@@ -1005,7 +844,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was substituted, as from 26 November 1997, by section [13](../1997/89-biosecurity-amendment-act-1997.md#DLM415940) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 22: substituted, on 26 November 1997, by [section 13](../1997/89-biosecurity-amendment-act-1997.md#DLM415940) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 22(1A): inserted, on 9 April 2008, by [section 5](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147718) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 
 </details>
@@ -1041,7 +880,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Sections 23 and 24 were repealed, as from 26 November 1997, by section [12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [115](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) of that Act as to the transition of import health permits.
+- Section 23: repealed, on 26 November 1997, by [section 12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1053,7 +892,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Sections 23 and 24 were repealed, as from 26 November 1997, by section [12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [115](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) of that Act as to the transition of import health permits.
+- Section 23: repealed, on 26 November 1997, by [section 12(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1069,14 +908,14 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (2) No person may cause or permit any uncleared goods that are in a transitional facility or biosecurity control area to leave that facility or area, except—
 
-- (a) To proceed, in accordance with the authority of an inspector, to another transitional facility, containment facility, or biosecurity control area; or
-- (b) In accordance with the authority of an inspector, to be exported from New Zealand.
+- (a) to proceed, in accordance with the authority of an inspector, to another transitional facility, containment facility, or biosecurity control area; or
+- (b) in accordance with the authority of an inspector, to be exported from New Zealand.
 
 (3) Authority to move uncleared goods given by an inspector in accordance with this section, may be given subject to conditions.
 
 <details><summary>Amendment history</summary>
 
-- Section 25 was substituted, as from 26 November 1997, by section [14](../1997/89-biosecurity-amendment-act-1997.md#DLM415942) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 25: substituted, on 26 November 1997, by [section 14](../1997/89-biosecurity-amendment-act-1997.md#DLM415942) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1090,7 +929,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 #### 26 Clearances
 
-Subject to sections [27](#DLM315293) and [28](#DLM315295) of this Act, any inspector may give a clearance for the entry into New Zealand of any goods.
+Subject to [sections 27](#DLM315293) and [28](#DLM315295) of this Act, any inspector may give a clearance for the entry into New Zealand of any goods.
 
 <a id="DLM315293"></a>
 
@@ -1098,15 +937,15 @@ Subject to sections [27](#DLM315293) and [28](#DLM315295) of this Act, any inspe
 
 An inspector shall not give a biosecurity clearance for any goods unless satisfied that the goods are not risk goods; or satisfied—
 
-- (a) That the goods comply with the requirements specified in an import health standard in force for the goods (or goods of the kind or description to which the goods belong); and
-- (b) That there are no discrepancies in the documentation accompanying the goods (or between that documentation and those goods) that suggest that it may be unwise to rely on that documentation; and
-- (c) In the case of an organism, that the goods display no symptoms that may be a consequence of harbouring unwanted organisms; and
-- (d) That the goods display no signs of harbouring organisms that may be unwanted organisms; and
-- (e) There has been no recent change in circumstances, or in the state of knowledge, that makes it unwise to issue a clearance.
+- (a) that the goods comply with the requirements specified in an import health standard in force for the goods (or goods of the kind or description to which the goods belong); and
+- (b) that there are no discrepancies in the documentation accompanying the goods (or between that documentation and those goods) that suggest that it may be unwise to rely on that documentation; and
+- (c) in the case of an organism, that the goods display no symptoms that may be a consequence of harbouring unwanted organisms; and
+- (d) that the goods display no signs of harbouring organisms that may be unwanted organisms; and
+- (e) there has been no recent change in circumstances, or in the state of knowledge, that makes it unwise to issue a clearance.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 26 November 1997, by section [15](../1997/89-biosecurity-amendment-act-1997.md#DLM415944) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [115](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) of that Act as to the transition of import health permits.
+- Section 27(a): substituted, on 26 November 1997, by [section 15](../1997/89-biosecurity-amendment-act-1997.md#DLM415944) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1114,21 +953,21 @@ An inspector shall not give a biosecurity clearance for any goods unless satisfi
 
 #### 28 Restrictions on giving clearances
 
-(1) An inspector must not give a biosecurity clearance for goods that are or contain an organism specified in Schedule [2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) or for a new organism.
+(1) An inspector must not give a biosecurity clearance for goods that are or contain an organism specified in [Schedule 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the Hazardous Substances and New Organisms Act 1996 or for a new organism.
 
 (1A) However, subsection (1) does not prohibit an inspector from giving a biosecurity clearance for goods the importation of which involves, or might involve, an incidentally imported new organism.
 
 (2) Where any new organism is an organism for which—
 
-- (a) The Authority has given approval for importation into containment in accordance with sections [42](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383571) or [45](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221): and
-- (b) There is in existence a containment facility approved as meeting the standard set by the Authority; and
-- (c) The organism is able to go to that facility,—
+- (a) the Authority has given approval for importation into containment in accordance with [sections 42](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383571) or [45](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996: and
+- (b) there is in existence a containment facility approved as meeting the standard set by the Authority; and
+- (c) the organism is able to go to that facility,—
 
 any inspector may authorise that organism to go to that containment facility.
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was substituted, and section 28A was inserted, as from 29 July 1998, with application to new organisms, by section [130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 28: substituted, on 29 July 1998, with application to new organisms, by [section 130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) of the Biosecurity Amendment Act 1997 (1997 No 89)..
 - Section 28(1A): inserted, on 9 April 2008, by [section 7](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147719) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 
 </details>
@@ -1139,22 +978,22 @@ any inspector may authorise that organism to go to that containment facility.
 
 (1) Any inspector may seize any organism which the inspector has reason to believe may be a new organism.
 
-(2) The provisions of sections [116](#DLM316315) and [117](#DLM316317) apply to any organism seized under subsection [(1)](#DLM315297) as if that organism were unauthorised goods.
+(2) The provisions of [sections 116](#DLM316315) and [117](#DLM316317) apply to any organism seized under subsection (1) as if that organism were unauthorised goods.
 
-(3) A chief technical officer may permit an organism seized under this section to be held in the custody of the Director-General for so long as is necessary for the importer to apply to the Authority for a determination under section [26](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383179) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) that the organism is, or is not, a new organism.
+(3) A chief technical officer may permit an organism seized under this section to be held in the custody of the Director-General for so long as is necessary for the importer to apply to the Authority for a determination under [section 26](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383179) of the Hazardous Substances and New Organisms Act 1996 that the organism is, or is not, a new organism.
 
 (4) Where an organism is held in accordance with this section, the estimated costs and expenses of the custody and maintenance of the organism must be paid in advance to the Director-General by the importer.
 
 (5) When the Director-General's custody of an organism ceases, the Director-General must calculate the actual and reasonable costs and expenses of holding the organism and, if those actual and reasonable costs—
 
-- (a) Exceed the amount paid in accordance with subsection [(4)](#DLM315297), the balance of the costs and expenses are recoverable as a debt due to the Crown from the importer:
-- (b) Are less than the amount paid in accordance with subsection [(4)](#DLM315297), the overpayment must be refunded to the importer.
+- (a) exceed the amount paid in accordance with subsection (4), the balance of the costs and expenses are recoverable as a debt due to the Crown from the importer:
+- (b) are less than the amount paid in accordance with subsection (4), the overpayment must be refunded to the importer.
 
-(6) Where any organism held under subsection [(3)](#DLM315297) is declared to be a new organism, the chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, or any other dealing with, that organism, but must not give a biosecurity clearance for that organism.
+(6) Where any organism held under subsection (3) is declared to be a new organism, the chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, or any other dealing with, that organism, but must not give a biosecurity clearance for that organism.
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was substituted, and section 28A was inserted, as from 29 July 1998, with application to new organisms, by section [130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 28A: inserted, on 29 July 1998, with application to new organisms, by [section 130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1162,14 +1001,14 @@ any inspector may authorise that organism to go to that containment facility.
 
 #### 28B Biosecurity clearance for certain new organisms and qualifying organisms
 
-Section [28](#DLM315295) does not apply to—
+[Section 28](#DLM315295) does not apply to—
 
-- (a) a new organism that is subject to a conditional release approval granted under section [38C](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383539) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
-- (b) a qualifying organism approved for importation for release with controls under section [38I](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383553) of that Act.
+- (a) a new organism that is subject to a conditional release approval granted under [section 38C](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383539) of the Hazardous Substances and New Organisms Act 1996; or
+- (b) a qualifying organism approved for importation for release with controls under [section 38I](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383553) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 28B was inserted, as from 30 October 2003, by section [3](../2003/57-biosecurity-amendment-act-no-2-2003.md#DLM215883) Biosecurity Amendment Act (No 2) 2003 (2003 No 57).
+- Section 28B: inserted, on 30 October 2003, by [section 3](../2003/57-biosecurity-amendment-act-no-2-2003.md#DLM215883) of the Biosecurity Amendment Act (No 2) 2003 (2003 No 57).
 
 </details>
 
@@ -1179,14 +1018,14 @@ Section [28](#DLM315295) does not apply to—
 
 (1) No person may cause or permit any restricted organism that is in a transitional facility, a biosecurity control area, or a containment facility to leave that facility or area, except—
 
-- (a) To proceed, in accordance with the authority of an inspector, to a transitional facility, a biosecurity control area, or a containment facility; or
-- (b) In accordance with the authority of an inspector, to be exported from New Zealand.
+- (a) to proceed, in accordance with the authority of an inspector, to a transitional facility, a biosecurity control area, or a containment facility; or
+- (b) in accordance with the authority of an inspector, to be exported from New Zealand.
 
 (2) Authority to move a restricted organism given by an inspector in accordance with this section may be given subject to conditions.
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was substituted, as from 26 November 1997, by section [16](../1997/89-biosecurity-amendment-act-1997.md#DLM415945) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 29: substituted, on 26 November 1997, by [section 16](../1997/89-biosecurity-amendment-act-1997.md#DLM415945) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1198,8 +1037,8 @@ Section [28](#DLM315295) does not apply to—
 
 (1) An inspector may require people arriving in New Zealand—
 
-- (a) To make declarations in a specified manner as to whether they have any specified goods in their possession as part of their personal effects or baggage; and
-- (b) To surrender to an inspector control of any uncleared imported risk goods to enable them to be disposed of in accordance with this Act.
+- (a) to make declarations in a specified manner as to whether they have any specified goods in their possession as part of their personal effects or baggage; and
+- (b) to surrender to an inspector control of any uncleared imported risk goods to enable them to be disposed of in accordance with this Act.
 
 (2) Every person arriving in New Zealand shall permit any inspector to inspect and examine any specified goods in his or her possession as part of his or her personal effects or baggage, and afford to the inspector all reasonable facilities and assistance in carrying out the inspection and examination.
 
@@ -1209,20 +1048,22 @@ Section [28](#DLM315295) does not apply to—
 
 #### 30A Processing unaccompanied goods
 
-(1) Where any imported goods other than goods inspected, examined, or surrendered in accordance with section [30](#DLM315304) or section [35](#DLM315314), are in a transitional facility or biosecurity control area, an inspector may, for the purpose of determining whether the goods are, or contain, risk goods,—
+(1) Where any imported goods other than goods inspected, examined, or surrendered in accordance with [section 30](#DLM315304) or [section 35](#DLM315314), are in a transitional facility or biosecurity control area, an inspector may, for the purpose of determining whether the goods are, or contain, risk goods,—
 
-- (a) Open any bag, box, parcel, container, or other thing containing the goods:
-- (b) Inspect the goods.
+- (a) open any bag, box, parcel, container, or other thing containing the goods:
+- (b) inspect the goods.
 
-(2) Where any goods in a transitional facility or biosecurity control area are, or contain, risk goods or unauthorised goods, section [116](#DLM316315) applies to those goods as if the goods were unauthorised goods seized in accordance with that section.
+(2) Where any goods in a transitional facility or biosecurity control area are, or contain, risk goods or unauthorised goods, [section 116](#DLM316315) applies to those goods as if the goods were unauthorised goods seized in accordance with that section.
 
-(3) For the purposes of this section an inspector may, at any reasonable time or times, enter any transitional facility or biosecurity control area and the provisions of section [112](#DLM316304) apply.
+(3) For the purposes of this section an inspector may, at any reasonable time or times, enter any transitional facility or biosecurity control area and the provisions of [section 112](#DLM316304) apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 30A(2): amended, on 20 September 2007, by [section 4](../2007/41-biosecurity-amendment-act-2007.md#DLM968026) of the Biosecurity Amendment Act 2007 (2007 No 41).
-- Section 30A was inserted, as from 26 November 1997, by section [17](../1997/89-biosecurity-amendment-act-1997.md#DLM415947) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsections (1) to (3) were amended, as from 8 July 2003, by section [5](../2003/38-biosecurity-amendment-act-2003.md#DLM199736) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or biosecurity control area” after the words “transitional facility”.
+- Section 30A: inserted, on 26 November 1997, by [section 17](../1997/89-biosecurity-amendment-act-1997.md#DLM415947) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 30A(1): amended, on 8 July 2003, by [section 5](../2003/38-biosecurity-amendment-act-2003.md#DLM199736) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 30A(2): amended, on 8 July 2003, by [section 5](../2003/38-biosecurity-amendment-act-2003.md#DLM199736) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 30A(3): amended, on 8 July 2003, by [section 5](../2003/38-biosecurity-amendment-act-2003.md#DLM199736) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -1230,21 +1071,21 @@ Section [28](#DLM315295) does not apply to—
 
 #### 31 Boarding of craft
 
-(1) Subject to subsection [(2)](#DLM315308) of this section, an inspector may, for the purpose of ascertaining the presence of risk goods, require the person in charge of—
+(1) Subject to subsection (2) of this section, an inspector may, for the purpose of ascertaining the presence of risk goods, require the person in charge of—
 
-- (a) Any craft, used for the transportation of people or goods, or both, by air, that is within New Zealand territory; or
-- (b) Any craft, used for the transportation of people or goods, or both, by sea, that is within the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand—
+- (a) any craft, used for the transportation of people or goods, or both, by air, that is within New Zealand territory; or
+- (b) any craft, used for the transportation of people or goods, or both, by sea, that is within the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand—
 
 to—
 
-- (c) Bring the craft to for boarding on being so directed by an inspector; and
-- (d) By all reasonable means, facilitate the boarding of the craft by an inspector.
+- (c) bring the craft to for boarding on being so directed by an inspector; and
+- (d) by all reasonable means, facilitate the boarding of the craft by an inspector.
 
 (2) A craft carrying an inspector who gives a direction under this section must be clearly identifiable as being a craft in the service of the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 August 1996, by section 2 Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
+- Section 31(1): substituted, on 1 August 1996, by section 2 of the Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
 
 </details>
 
@@ -1252,20 +1093,20 @@ to—
 
 #### 32 Powers relating to craft
 
-(1) Subject to subsection [(2)](#DLM315310) of this section, any person who has the power under any provision in this Act to enter any craft and who has reasonable grounds to suspect that a craft in New Zealand territory contains any unwanted organism may direct the master or other person in charge of the craft to—
+(1) Subject to subsection (2) of this section, any person who has the power under any provision in this Act to enter any craft and who has reasonable grounds to suspect that a craft in New Zealand territory contains any unwanted organism may direct the master or other person in charge of the craft to—
 
-- (a) Move it to and stop it at any place within New Zealand territory; or
-- (b) Move it and keep it outside New Zealand territory; or
-- (c) Take any specified action on or in respect of the craft.
+- (a) move it to and stop it at any place within New Zealand territory; or
+- (b) move it and keep it outside New Zealand territory; or
+- (c) take any specified action on or in respect of the craft.
 
-(2) Before exercising a power conferred by subsection [(1)](#DLM315310) of this section, the person who proposes to exercise the power shall consult the chief executives of—
+(2) Before exercising a power conferred by subsection (1) of this section, the person who proposes to exercise the power shall consult the chief executives of—
 
-- (a) The New Zealand Customs Service; and
-- (b) The Ministry of Agriculture and Forestry.
+- (a) the New Zealand Customs Service; and
+- (b) the Ministry of Agriculture and Forestry.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “New Zealand Customs Service” for the words “Customs Department”.
+- Section 32(2)(a): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
 
@@ -1275,23 +1116,23 @@ to—
 
 (1) Where there are any risk goods on board a craft that has entered New Zealand territory from outside New Zealand territory, an inspector may direct the master or other person in charge of the craft to take (as the master or person thinks fit) 1 of the following steps:
 
-- (a) Deal with the goods in a manner specified by the inspector while the craft is in New Zealand territory; or
-- (b) Move the craft outside New Zealand territory (immediately, or within a period specified by the inspector); or
-- (c) Destroy the goods in a place and manner approved by the inspector for the purpose.
+- (a) deal with the goods in a manner specified by the inspector while the craft is in New Zealand territory; or
+- (b) move the craft outside New Zealand territory (immediately, or within a period specified by the inspector); or
+- (c) destroy the goods in a place and manner approved by the inspector for the purpose.
 
-(2) Subject to subsection [(3)](#DLM315312) of this section, where the master or person in charge of a craft fails or refuses to comply with a direction under subsection [(1)](#DLM315312) of this section, any inspector may—
+(2) Subject to subsection (3) of this section, where the master or person in charge of a craft fails or refuses to comply with a direction under subsection (1) of this section, any inspector may—
 
-- (a) Direct the master or other person in charge of the craft to move the craft outside New Zealand territory (immediately, or within a period specified by the inspector); or
-- (b) Seize and destroy the risk goods concerned.
+- (a) direct the master or other person in charge of the craft to move the craft outside New Zealand territory (immediately, or within a period specified by the inspector); or
+- (b) seize and destroy the risk goods concerned.
 
 (3) Where—
 
-- (a) An inspector gives a direction under subsection [(1)](#DLM315312) of this section in respect of goods of a particular kind or description on board a craft of a particular kind or description; and
-- (b) There are for the time being in force under this Act regulations prescribing the manner in which risk goods of that kind or description should be dealt with while on board a craft of that kind or description,—
+- (a) an inspector gives a direction under subsection (1) of this section in respect of goods of a particular kind or description on board a craft of a particular kind or description; and
+- (b) there are for the time being in force under this Act regulations prescribing the manner in which risk goods of that kind or description should be dealt with while on board a craft of that kind or description,—
 
 compliance with those regulations shall be deemed to be a sufficient compliance with the direction.
 
-(4) Nothing in this section limits or affects the generality of section [32](#DLM315310) of this Act.
+(4) Nothing in this section limits or affects the generality of [section 32](#DLM315310) of this Act.
 
 <a id="DLM315313"></a>
 
@@ -1299,30 +1140,30 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 
 (1) For the purpose of ascertaining the presence of or controlling any risk goods, a person on board a craft that has arrived in New Zealand shall obey every reasonable direction given to the person concerning disembarkation—
 
-- (a) By an inspector; or
-- (b) On the direction of an inspector, by the person in charge of the craft or a crew member of the craft.
+- (a) by an inspector; or
+- (b) on the direction of an inspector, by the person in charge of the craft or a crew member of the craft.
 
 (2) Unless otherwise directed by an inspector, every person arriving in New Zealand shall—
 
-- (a) Go directly to a biosecurity control area; and
-- (b) Remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
+- (a) go directly to a biosecurity control area; and
+- (b) remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
 
-(3) This subsection applies to a person and a biosecurity control area if the person is required by subsection [(2)](#DLM315313) of this section to go directly to the biosecurity control area and remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
+(3) This subsection applies to a person and a biosecurity control area if the person is required by subsection (2) of this section to go directly to the biosecurity control area and remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
 
 (4) An inspector, and any person the inspector calls to the inspector's assistance, may use such force as is reasonably necessary to—
 
-- (a) Compel to go to the biosecurity control area concerned a person to whom subsection [(3)](#DLM315313) of this section applies who has been directed by the inspector to go directly there; but—
-  - (i) Has failed or refused to do so within a reasonable time of being so directed; or
-  - (ii) Has attempted to go instead to some other place; or
-- (b) Detain in the biosecurity control area concerned a person to whom subsection [(3)](#DLM315313) of this section applies who—
-  - (i) Has been required by the inspector to remain there for a reasonable time to ascertain the presence of any risk goods; but
-  - (ii) Has attempted to leave the biosecurity control area in contravention of the requirement; or
-- (c) Stop, return to, and detain in the biosecurity control area concerned a person to whom subsection [(3)](#DLM315313) of this section applies who has gone to the biosecurity control area, and—
-  - (i) Has been required by the inspector to remain there for a reasonable time to ascertain the presence of any risk goods; but
-  - (ii) Has left the biosecurity control area in contravention of the requirement; or
-- (d) Stop, return to, and detain in the biosecurity control area concerned a person to whom subsection [(3)](#DLM315313) of this section applies who has gone to the biosecurity control area, but left before the inspector has—
-  - (i) Required the person to remain there; or
-  - (ii) Had a reasonable time to ascertain the presence of any risk goods.
+- (a) compel to go to the biosecurity control area concerned a person to whom subsection (3) of this section applies who has been directed by the inspector to go directly there; but—
+  - (i) has failed or refused to do so within a reasonable time of being so directed; or
+  - (ii) has attempted to go instead to some other place; or
+- (b) detain in the biosecurity control area concerned a person to whom subsection (3) of this section applies who—
+  - (i) has been required by the inspector to remain there for a reasonable time to ascertain the presence of any risk goods; but
+  - (ii) has attempted to leave the biosecurity control area in contravention of the requirement; or
+- (c) stop, return to, and detain in the biosecurity control area concerned a person to whom subsection (3) of this section applies who has gone to the biosecurity control area, and—
+  - (i) has been required by the inspector to remain there for a reasonable time to ascertain the presence of any risk goods; but
+  - (ii) has left the biosecurity control area in contravention of the requirement; or
+- (d) stop, return to, and detain in the biosecurity control area concerned a person to whom subsection (3) of this section applies who has gone to the biosecurity control area, but left before the inspector has—
+  - (i) required the person to remain there; or
+  - (ii) had a reasonable time to ascertain the presence of any risk goods.
 
 (5) Every person who has disembarked from a craft that has arrived in New Zealand, whether or not the person boarded the craft in New Zealand, shall make his or her accompanying baggage available for inspection by an inspector.
 
@@ -1334,9 +1175,9 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 
 Every person who is at any time in a biosecurity control area shall, for the purposes of this Part of this Act,—
 
-- (a) Obey any reasonable direction of an inspector in relation to risk goods; and
-- (b) Answer all questions asked by an inspector that are necessary for the inspector to ascertain the presence, nature, origin, or itinerary of any risk goods; and
-- (c) Make available for examination by an inspector any goods in his or her possession or under his or her immediate control so that the inspector may ascertain the presence of risk goods.
+- (a) obey any reasonable direction of an inspector in relation to risk goods; and
+- (b) answer all questions asked by an inspector that are necessary for the inspector to ascertain the presence, nature, origin, or itinerary of any risk goods; and
+- (c) make available for examination by an inspector any goods in his or her possession or under his or her immediate control so that the inspector may ascertain the presence of risk goods.
 
 1967 No 50 s 22
 
@@ -1348,7 +1189,7 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 <details><summary>Amendment history</summary>
 
-- Section 36 was amended, as from 26 November 1997, by section [18](../1997/89-biosecurity-amendment-act-1997.md#DLM415949) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “biosecurity control” for the word “controlled”.
+- Section 36: amended, on 26 November 1997, by [section 18](../1997/89-biosecurity-amendment-act-1997.md#DLM415949) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1358,24 +1199,24 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 (1) The Director-General may, by written notice to the operator of a port, approve a port as a place of first arrival for all craft or craft of specified kinds or descriptions if satisfied that there are available, and capable of operating to approved standards, all arrangements, facilities (other than office and parking facilities), and systems that the Director-General for the time being reasonably requires, in relation to that port, for the purposes of this Part.
 
-(2) An approval given under subsection [(1)](#DLM315317) may limit the arrival of craft to arrivals for the purposes specified in the approval.
+(2) An approval given under subsection (1) may limit the arrival of craft to arrivals for the purposes specified in the approval.
 
-(3) The Director-General must, when considering the arrangements, facilities, and systems available at a port in accordance with subsection [(1)](#DLM315317), have regard to—
+(3) The Director-General must, when considering the arrangements, facilities, and systems available at a port in accordance with subsection (1), have regard to—
 
-- (a) The alternative arrangements, facilities, and systems that are or could be made available; and
-- (b) The cost to the port operator of each alternative arrangement, facility, and system; and
-- (c) The extent to which each alternative arrangement, facility, and system would assist the Director-General in managing the risks associated with the importation of risk goods.
+- (a) the alternative arrangements, facilities, and systems that are or could be made available; and
+- (b) the cost to the port operator of each alternative arrangement, facility, and system; and
+- (c) the extent to which each alternative arrangement, facility, and system would assist the Director-General in managing the risks associated with the importation of risk goods.
 
-(4) All arrangements, facilities (other than office or parking facilities), and systems required in accordance with subsection [(1)](#DLM315317) are available for use by the Crown at no expense to the Crown.
+(4) All arrangements, facilities (other than office or parking facilities), and systems required in accordance with subsection (1) are available for use by the Crown at no expense to the Crown.
 
 (5) The Director-General must,—
 
-- (a) Within 28 days after approving a port in accordance with subsection [(1)](#DLM315317), publish in the *Gazette* a notice specifying the name of the port, the day on which it was so approved, any limitation on the kind or description of craft for which the port was approved, any limitation on arrivals to specified purposes, and a place where the notice of approval may be inspected; and
-- (b) At all reasonable times make the written notice available for inspection at the place specified in the *Gazette* notice.
+- (a) within 28 days after approving a port in accordance with subsection (1), publish in the *Gazette* a notice specifying the name of the port, the day on which it was so approved, any limitation on the kind or description of craft for which the port was approved, any limitation on arrivals to specified purposes, and a place where the notice of approval may be inspected; and
+- (b) at all reasonable times make the written notice available for inspection at the place specified in the *Gazette* notice.
 
-(6) The Director-General must be satisfied of the matters referred to in subsection [(1)](#DLM315317), whether or not all of the arrangements, facilities, and systems are under the control of the operator of the port concerned.
+(6) The Director-General must be satisfied of the matters referred to in subsection (1), whether or not all of the arrangements, facilities, and systems are under the control of the operator of the port concerned.
 
-(7) Before taking any action under this section, the Director-General must consult in accordance with section [37D](#DLM315326).
+(7) Before taking any action under this section, the Director-General must consult in accordance with [section 37D](#DLM315326).
 
 (8) Where approval is declined under this section, the Director-General must give reasons for his or her decision.
 
@@ -1383,8 +1224,8 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 <details><summary>Amendment history</summary>
 
-- Subsection (7)(a) of the original section 37 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “New Zealand Customs Service” for the words “Customs Department”.
-- Section 37 was substituted, and sections 37A to 37D were inserted, as from 26 November 1997, by section [19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [116](../1997/89-biosecurity-amendment-act-1997.md#DLM417029) of that Act as to the transition of approval of ports.
+- Section 37(7)(a) of the original section 37: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 37: substituted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1392,18 +1233,18 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 #### 37A Approval of arrival of craft at port not approved as place of first arrival
 
-(1) The Director-General may approve the arrival of a craft at a port that is not approved under section [37](#DLM315317) as a place of first arrival for any craft, for craft of the kind or description of that craft, or for craft arriving for the purpose of that craft, if—
+(1) The Director-General may approve the arrival of a craft at a port that is not approved under [section 37](#DLM315317) as a place of first arrival for any craft, for craft of the kind or description of that craft, or for craft arriving for the purpose of that craft, if—
 
-- (a) A person has requested approval for that craft to arrive in New Zealand at that port; and
-- (b) The Director-General is satisfied that the risks associated with the importation of risk goods can be managed by imposing conditions on the arrival of the craft at that port.
+- (a) a person has requested approval for that craft to arrive in New Zealand at that port; and
+- (b) the Director-General is satisfied that the risks associated with the importation of risk goods can be managed by imposing conditions on the arrival of the craft at that port.
 
 (2) The approval of the Director-General may be given subject to those conditions that the Director-General considers will manage the risks associated with the importation of risk goods.
 
-(3) Before taking action under this section, the Director-General must consult in accordance with section [37D](#DLM315326).
+(3) Before taking action under this section, the Director-General must consult in accordance with [section 37D](#DLM315326).
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, and sections 37A to 37D were inserted, as from 26 November 1997, by section [19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [116](../1997/89-biosecurity-amendment-act-1997.md#DLM417029) of that Act as to the transition of approval of ports.
+- Section 37A: inserted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1411,13 +1252,13 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 #### 37B Suspension of approval
 
-(1) If the Director-General is no longer satisfied that the provisions of section [37(1)](#DLM315317) are being met for a port, the Director-General may,—
+(1) If the Director-General is no longer satisfied that the provisions of [section 37(1)](#DLM315317) are being met for a port, the Director-General may,—
 
-- (a) By written notice to its operator, suspend the port's approval under section [37(1)](#DLM315317) for a specified period or until a specified action is taken; or
-- (b) By written notice in the *Gazette*, revoke the port's approval under section [37(1)](#DLM315317); or
-- (c) By written notice in the *Gazette* and written notice to the port's operator, vary the port's approval under section [37(1)](#DLM315317) by varying the kind or description of craft for which the port is approved as a place of first arrival, or by varying the purposes of arrival for which the port is approved as a place of first arrival.
+- (a) by written notice to its operator, suspend the port's approval under [section 37(1)](#DLM315317) for a specified period or until a specified action is taken; or
+- (b) by written notice in the *Gazette*, revoke the port's approval under [section 37(1)](#DLM315317); or
+- (c) by written notice in the *Gazette* and written notice to the port's operator, vary the port's approval under [section 37(1)](#DLM315317) by varying the kind or description of craft for which the port is approved as a place of first arrival, or by varying the purposes of arrival for which the port is approved as a place of first arrival.
 
-(2) Before taking action under this section, the Director-General must consult in accordance with section [37D](#DLM315326).
+(2) Before taking action under this section, the Director-General must consult in accordance with [section 37D](#DLM315326).
 
 (3) In exercising a power under this section, the Director-General must observe the rules of natural justice.
 
@@ -1425,7 +1266,7 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, and sections 37A to 37D were inserted, as from 26 November 1997, by section [19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [116](../1997/89-biosecurity-amendment-act-1997.md#DLM417029) of that Act as to the transition of approval of ports.
+- Section 37B: inserted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1433,10 +1274,10 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 #### 37C Port operators
 
-(1) Nothing in section [37](#DLM315317) authorises a port operator to require any user of a port—
+(1) Nothing in [section 37](#DLM315317) authorises a port operator to require any user of a port—
 
-- (a) To use or patronise facilities under the operator's control; or
-- (b) To contribute, directly or indirectly, towards the expense of operating facilities under the operator's control that the user has not used or patronised.
+- (a) to use or patronise facilities under the operator's control; or
+- (b) to contribute, directly or indirectly, towards the expense of operating facilities under the operator's control that the user has not used or patronised.
 
 (2) No operator of a port may wilfully or recklessly represent that the port is an approved place of first arrival for any craft other than craft specified in the approval.
 
@@ -1444,7 +1285,7 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, and sections 37A to 37D were inserted, as from 26 November 1997, by section [19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [116](../1997/89-biosecurity-amendment-act-1997.md#DLM417029) of that Act as to the transition of approval of ports.
+- Section 37C: inserted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1452,17 +1293,17 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 #### 37D Director-General to consult chief executives
 
-The Director-General must not take any action under sections [37](#DLM315317), [37A](#DLM315320), or [37B](#DLM315322) without consulting the chief executives of—
+The Director-General must not take any action under [sections 37](#DLM315317), [37A](#DLM315320), or [37B](#DLM315322) without consulting the chief executives of—
 
-- (a) The New Zealand Customs Service; and
-- (b) The Ministry of Health; and
-- (c) The New Zealand Police; and
-- (d) The Ministry of Transport; and
-- (e) Every other department of State whose operations may, in the Director-General's opinion, be affected by the action.
+- (a) the New Zealand Customs Service; and
+- (b) the Ministry of Health; and
+- (c) the New Zealand Police; and
+- (d) the Ministry of Transport; and
+- (e) every other department of State whose operations may, in the Director-General's opinion, be affected by the action.
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, and sections 37A to 37D were inserted, as from 26 November 1997, by section [19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [116](../1997/89-biosecurity-amendment-act-1997.md#DLM417029) of that Act as to the transition of approval of ports.
+- Section 37D: inserted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1480,17 +1321,17 @@ Every person who by way of commerce imports or causes to be imported any risk go
 
 (2) Any person may apply in an approved form to the Director-General for the approval of any place as a transitional facility or a containment facility.
 
-(2A) The Director-General must consider every application for approval of a place as a containment facility made under subsection [(2)](#DLM315329) and,—
+(2A) The Director-General must consider every application for approval of a place as a containment facility made under subsection (2) and,—
 
-- (a) If the application complies with the requirements of this Act; and
-- (b) If the place meets the relevant standards approved by the Authority in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221),—
+- (a) if the application complies with the requirements of this Act; and
+- (b) if the place meets the relevant standards approved by the Authority in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221),—
 
 the Director-General may approve the place as a containment facility.
 
-(3) The Director-General must consider every application for approval of a place as a transitional facility made under subsection [(2)](#DLM315329) and—
+(3) The Director-General must consider every application for approval of a place as a transitional facility made under subsection (2) and—
 
-- (a) If the application complies with the requirements of this Act; and
-- (b) If the place meets the relevant standards approved under subsection [(1)](#DLM315329),—
+- (a) if the application complies with the requirements of this Act; and
+- (b) if the place meets the relevant standards approved under subsection (1),—
 
 the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
@@ -1500,21 +1341,21 @@ the Director-General may approve the place as a transitional facility for the pu
 
 (6) A containment facility approval given in accordance with this section may specify the organisms that may be held in the facility.
 
-(7) The Director-General may, by written notice to the operator of a transitional facility, or a containment facility, cancel an approval for a transitional facility, or a containment facility, or a part of an approval relating to one or more uses of a transitional facility, where—
+(7) The Director-General may, by written notice to the operator of a transitional facility, or a containment facility, cancel an approval for a transitional facility, or a containment facility, or a part of an approval relating to 1 or more uses of a transitional facility, where—
 
-- (a) The facility no longer complies with the relevant standards; or
-- (b) The Director-General is satisfied that the facility is no longer used for the purpose or one or more of the purposes specified in the approval.
+- (a) the facility no longer complies with the relevant standards; or
+- (b) the Director-General is satisfied that the facility is no longer used for the purpose or 1 or more of the purposes specified in the approval.
 
-(8) In exercising a power under subsection [(7)](#DLM315329), the Director-General must observe the rules of natural justice.
+(8) In exercising a power under subsection (7), the Director-General must observe the rules of natural justice.
 
 (9) The Director-General may, if he or she thinks fit and without an application from any person, declare specified parts of ports approved as places of first arrival to be transitional facilities.
 
 <details><summary>Amendment history</summary>
 
-- Section 39 was substituted, as from 26 November 1997, by section [20](../1997/89-biosecurity-amendment-act-1997.md#DLM415956) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [117](../1997/89-biosecurity-amendment-act-1997.md#DLM417030) of that Act as to the transition for transitional facilities.
-- Subsection (1) was amended, as from 29 July 1998, with application to new organisms, by section [131(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “or for building, maintaining, or operating containment facilities”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-- Subsection (2A) was inserted, as from 29 July 1998, with application to new organisms, by section [131(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “or for building, maintaining, or operating containment facilities”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-- Subsection (3) was amended, as from 29 July 1998, with application to new organisms, by section [131(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) and [(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “for approval of a place as a transitional facility”, and by omitting the words “or as a containment facility, as the case may be”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 39: substituted, on 26 November 1997, by [section 20](../1997/89-biosecurity-amendment-act-1997.md#DLM415956) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(1): amended, on 29 July 1998, with application to new organisms, by [section 131(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(2A): inserted, on 29 July 1998, with application to new organisms, by [section 131(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, with application to new organisms, by [section 131(1)(b) and (c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1526,26 +1367,26 @@ the Director-General may approve the place as a transitional facility for the pu
 
 (2) Every application must be accompanied by such further information as the Director-General may require.
 
-(3) The Director-General must consider every application made under subsection [(1)](#DLM315334) and, if satisfied—
+(3) The Director-General must consider every application made under subsection (1) and, if satisfied—
 
-- (a) That the applicant is a fit and proper person to be the operator of the transitional facility or containment facility specified in the application; and
-- (b) The applicant is able to comply with the operating standards for that facility,—
+- (a) that the applicant is a fit and proper person to be the operator of the transitional facility or containment facility specified in the application; and
+- (b) the applicant is able to comply with the operating standards for that facility,—
 
 may approve the applicant as the operator of that facility.
 
 (4) The Director-General may, by written notice to a person, cancel that person's approval to operate a specified transitional facility or a specified containment facility where—
 
-- (a) The person is no longer operating the facility in compliance with the operating standards for the facility; or
-- (b) The person has ceased to act as operator of the facility; or
-- (c) The person is no longer a fit and proper person to operate the facility.
+- (a) the person is no longer operating the facility in compliance with the operating standards for the facility; or
+- (b) the person has ceased to act as operator of the facility; or
+- (c) the person is no longer a fit and proper person to operate the facility.
 
-(5) In exercising a power under subsection [(4)](#DLM315334), the Director-General must observe the rules of natural justice.
+(5) In exercising a power under subsection (4), the Director-General must observe the rules of natural justice.
 
 (6) No person may operate or purport to operate a transitional facility or a containment facility unless the person is approved as an operator of that facility.
 
 <details><summary>Amendment history</summary>
 
-- Section 40 was substituted, as from 26 November 1997, by section [21](../1997/89-biosecurity-amendment-act-1997.md#DLM415958) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [118](../1997/89-biosecurity-amendment-act-1997.md#DLM417031) of that Act as to the transition of facility operators.
+- Section 40: substituted, on 26 November 1997, by [section 21](../1997/89-biosecurity-amendment-act-1997.md#DLM415958) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1557,7 +1398,7 @@ may approve the applicant as the operator of that facility.
 
 (2) An inspector may, by the display of a clearly visible notice within a biosecurity control area, designate any place within that biosecurity control area to be a quarantine area.
 
-(3) A designation under subsection [(2)](#DLM315336) of this section shall ordinarily expire after 48 hours, or when sooner revoked; but it may be extended once by an inspector for a further period of not more than 48 hours.
+(3) A designation under subsection (2) of this section shall ordinarily expire after 48 hours, or when sooner revoked; but it may be extended once by an inspector for a further period of not more than 48 hours.
 
 (4) Every quarantine area shall be under the direct control of an inspector.
 
@@ -1569,36 +1410,36 @@ may approve the applicant as the operator of that facility.
 
 <a id="DLM315338"></a>
 
-#### 42 Purpose of Part [4](#DLM315337)
+#### 42 Purpose of Part 4
 
 The purpose of this Part of this Act is to provide for the continuous monitoring of New Zealand's status in regard to pests and unwanted organisms—
 
-- (a) To facilitate the provision of assurances and certificates in relation to exports of organisms and their products; and
-- (b) As a basis for the proper administration of this Act, including the institution of precautionary actions, emergency and exigency arrangements, and pest management strategies; and
-- (c) To monitor the effect of pest management strategies; and
-- (d) Otherwise to enable any of New Zealand's international reporting obligations and trading requirements to be met.
+- (a) to facilitate the provision of assurances and certificates in relation to exports of organisms and their products; and
+- (b) as a basis for the proper administration of this Act, including the institution of precautionary actions, emergency and exigency arrangements, and pest management strategies; and
+- (c) to monitor the effect of pest management strategies; and
+- (d) otherwise to enable any of New Zealand's international reporting obligations and trading requirements to be met.
 
 <a id="DLM315339"></a>
 
 #### 43 Duty to provide information
 
-(1) For the purposes of this Part of this Act, an inspector or authorised person may require any person referred to in subsection [(2)](#DLM315339) of this section—
+(1) For the purposes of this Part of this Act, an inspector or authorised person may require any person referred to in subsection (2) of this section—
 
-- (a) To provide any information held by the person concerning pests, pest agents, unwanted organisms, or risk goods that the inspector or authorised person believes on reasonable grounds is necessary to ascertain the presence or distribution in New Zealand of pests, pest agents, or unwanted organisms (or pests or unwanted organisms of a particular kind or description); and
-- (b) To provide such assistance as the inspector or authorised person reasonably requests to enable or facilitate the acquisition, collection, and recording of any such information ascertained.
+- (a) to provide any information held by the person concerning pests, pest agents, unwanted organisms, or risk goods that the inspector or authorised person believes on reasonable grounds is necessary to ascertain the presence or distribution in New Zealand of pests, pest agents, or unwanted organisms (or pests or unwanted organisms of a particular kind or description); and
+- (b) to provide such assistance as the inspector or authorised person reasonably requests to enable or facilitate the acquisition, collection, and recording of any such information ascertained.
 
-(2) The persons referred to for the purposes of subsection [(1)](#DLM315339) of this section are—
+(2) The persons referred to for the purposes of subsection (1) of this section are—
 
-- (a) Every person who owns, manages, or otherwise controls the means by which and the sources from which information required under subsection [(1)](#DLM315339) of this section may be generated; and
-- (b) Every person who owns, manages, or otherwise controls any organism, organic material, or risk goods that may be monitored for the purposes of this Part of this Act.
+- (a) every person who owns, manages, or otherwise controls the means by which and the sources from which information required under subsection (1) of this section may be generated; and
+- (b) every person who owns, manages, or otherwise controls any organism, organic material, or risk goods that may be monitored for the purposes of this Part of this Act.
 
 1969 No 53 s 6
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 26 November 1997, by section [22](../1997/89-biosecurity-amendment-act-1997.md#DLM415961) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “To provide any information held by the person concerning pests, pest agents, or unwanted organisms” for the words “To provide any information concerning pests, pest agents, or unwanted organisms held by the person”.
-- Subsection (1)(a) was amended, as from 1 January 2005, by section [3(1)](../2004/106-biosecurity-amendment-act-2004.md#DLM324344) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the words “unwanted organisms, or risk goods” for the words “or unwanted organisms” where they first occur.
-- Subsection (2)(b) was amended, as from 1 January 2005, by section [3(2)](../2004/106-biosecurity-amendment-act-2004.md#DLM324344) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the words “, organic material, or risk goods” for the words “or organic material”.
+- Section 43(1)(a): amended, on 26 November 1997, by [section 22](../1997/89-biosecurity-amendment-act-1997.md#DLM415961) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 43(1)(a): amended, on 1 January 2005, by [section 3(1)](../2004/106-biosecurity-amendment-act-2004.md#DLM324344) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 43(2)(b): amended, on 1 January 2005, by [section 3(2)](../2004/106-biosecurity-amendment-act-2004.md#DLM324344) of the Biosecurity Amendment Act 2004 (2004 No 106).
 
 </details>
 
@@ -1612,8 +1453,8 @@ The purpose of this Part of this Act is to provide for the continuous monitoring
 
 <details><summary>Amendment history</summary>
 
-- The original section 44 was repealed, as from 26 November 1997, by section [23](../1997/89-biosecurity-amendment-act-1997.md#DLM415962) Biosecurity Amendment Act 1997 (1997 No 89).
-- A new section 44 was inserted, as from 8 July 2003, by section [6](../2003/38-biosecurity-amendment-act-2003.md#DLM199737) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 44: repealed, on 26 November 1997, by [section 23](../1997/89-biosecurity-amendment-act-1997.md#DLM415962) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 44: inserted, on 8 July 2003, by [section 6](../2003/38-biosecurity-amendment-act-2003.md#DLM199737) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -1627,17 +1468,17 @@ The purpose of this Part of this Act is to provide for the continuous monitoring
 
 (3) The Governor-General may, by Order in Council, made on the recommendation of the responsible Minister, declare any pest to which a regional pest management strategy relates to be an organism notifiable within the region, or within any specified part of the region, of the regional council or regional councils concerned.
 
-(4) The responsible Minister shall not recommend the making of an order under subsection [(3)](#DLM315346) of this section, unless—
+(4) The responsible Minister shall not recommend the making of an order under subsection (3) of this section, unless—
 
-- (a) The regional council or regional councils concerned have asked the Minister to do so; and
-- (b) The Minister is satisfied that it is in the public interest to do so.
+- (a) the regional council or regional councils concerned have asked the Minister to do so; and
+- (b) the Minister is satisfied that it is in the public interest to do so.
 
-(5) The responsible Minister must not recommend the making of an order under subsection [(2)](#DLM315346) in respect of any organism which has been approved for release in New Zealand by the Authority in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) unless that Minister has first consulted with the Authority.
+(5) The responsible Minister must not recommend the making of an order under subsection (2) in respect of any organism which has been approved for release in New Zealand by the Authority in accordance with the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) unless that Minister has first consulted with the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 26 November 1997, by section [35(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was inserted, as from 29 July 1998, with application to new organisms, by section [132](../1997/89-biosecurity-amendment-act-1997.md#DLM417049) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 45(1): repealed, on 26 November 1997, by [section 35(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(5): inserted, on 29 July 1998, with application to new organisms, by [section 132](../1997/89-biosecurity-amendment-act-1997.md#DLM417049) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1647,25 +1488,25 @@ The purpose of this Part of this Act is to provide for the continuous monitoring
 
 (1) Every person who—
 
-- (a) At any time suspects the presence of an organism in any place in New Zealand; and
-- (b) Suspects that it is for the time being declared to be a notifiable organism under subsection [(2)](#DLM315346) of section 45 of this Act; and
-- (c) Believes that it is not at the time established in that place; and
-- (d) Has no reasonable grounds for believing that the chief technical officer is aware of its presence or possible presence in that place at that time,—
+- (a) at any time suspects the presence of an organism in any place in New Zealand; and
+- (b) suspects that it is for the time being declared to be a notifiable organism under subsection (2) of [section 45](#DLM315346) of this Act; and
+- (c) believes that it is not at the time established in that place; and
+- (d) has no reasonable grounds for believing that the chief technical officer is aware of its presence or possible presence in that place at that time,—
 
 shall without unreasonable delay report to the chief technical officer its presence or possible presence in that place at that time.
 
 (2) Every person who—
 
-- (a) At any time suspects the presence of an organism in a place in the region, or in any part of the region, of a regional council; and
-- (b) Suspects that it is for the time being declared to be an organism notifiable within the region or part under subsection [(3)](#DLM315346) of section 45 of this Act; and
-- (c) Believes that it is not at that time established in that place; and
-- (d) Has no reasonable grounds for believing that the chief technical officer is aware of its presence or possible presence in that place at that time,—
+- (a) at any time suspects the presence of an organism in a place in the region, or in any part of the region, of a regional council; and
+- (b) suspects that it is for the time being declared to be an organism notifiable within the region or part under subsection (3) of [section 45](#DLM315346) of this Act; and
+- (c) believes that it is not at that time established in that place; and
+- (d) has no reasonable grounds for believing that the chief technical officer is aware of its presence or possible presence in that place at that time,—
 
 shall without unreasonable delay report to the chief technical officer its presence or possible presence in that place at that time.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [35(2)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “subsection (1) or”.
+- Section 46(1): amended, on 26 November 1997, by [section 35(2)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1675,7 +1516,7 @@ shall without unreasonable delay report to the chief technical officer its prese
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was repealed, as from 26 November 1997, by section [24](../1997/89-biosecurity-amendment-act-1997.md#DLM415963) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 47: repealed, on 26 November 1997, by [section 24](../1997/89-biosecurity-amendment-act-1997.md#DLM415963) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1687,8 +1528,8 @@ shall without unreasonable delay report to the chief technical officer its prese
 
 (1) A chief technical officer may, by notice in writing, require the person in charge of premises used for investigating organisms or organic material, or any person employed in a professional or technical capacity in any area of biological science, to—
 
-- (a) Supply the chief technical officer with information held by that person on the incidence, prevalence, or distribution of specified organisms; or
-- (b) Permit the chief technical officer, or a person authorised in writing by that officer, to have access to, inspect, and test or sample specimens of any organism or tissues or parts of an organism or organic material held by that person or on those premises.
+- (a) supply the chief technical officer with information held by that person on the incidence, prevalence, or distribution of specified organisms; or
+- (b) permit the chief technical officer, or a person authorised in writing by that officer, to have access to, inspect, and test or sample specimens of any organism or tissues or parts of an organism or organic material held by that person or on those premises.
 
 (1A) A chief technical officer may, by notice in writing, require any person who has expertise or knowledge in an area of biological science to supply the chief technical officer with information held by that person on the incidence, prevalence, or distribution of specified organisms.
 
@@ -1696,7 +1537,8 @@ shall without unreasonable delay report to the chief technical officer its prese
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, and subsection (1A) was inserted, as from 26 November 1997, by section [25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 48(1): substituted, on 26 November 1997, by [section 25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 48(1A): inserted, on 26 November 1997, by [section 25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1714,23 +1556,24 @@ Any information acquired by a chief technical officer under this Part of this Ac
 
 (2) The Director-General may approve identification systems under this section for any of the following purposes:
 
-- (a) Facilitating pest management:
-- (b) Marking the presence or absence in organisms of particular qualities relating to the purposes of this Act:
-- (c) Meeting the certification requirements of overseas authorities in respect of New Zealand exports.
+- (a) facilitating pest management:
+- (b) marking the presence or absence in organisms of particular qualities relating to the purposes of this Act:
+- (c) meeting the certification requirements of overseas authorities in respect of New Zealand exports.
 
 (3) When considering the approval of an identification system under this section, the Director-General shall ensure that the identifications to be used—
 
-- (a) Provide unique, clear, and lasting identification having regard to the purpose for which the identifications are needed; and
-- (b) Do not create confusion with any other generally used system of identification.
+- (a) provide unique, clear, and lasting identification having regard to the purpose for which the identifications are needed; and
+- (b) do not create confusion with any other generally used system of identification.
 
-(4) Regulations made under this Act may require persons of any kind or description to use 1 of any 1 or more identification systems approved under this section and notified in the *Gazette* in accordance with subsection [(5)](#DLM315356).
+(4) Regulations made under this Act may require persons of any kind or description to use 1 of any 1 or more identification systems approved under this section and notified in the *Gazette* in accordance with subsection (5).
 
 (5) The Director-General may, by notice in the *Gazette*, specify the identification systems that may be used to comply with regulations made under this Act; and must keep, and make publicly available, a register of all *Gazette* notices made under this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 26 November 1997, by section [26(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (4) was substituted, and subsection (5) was inserted, as from 26 November 1997, by section [26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(1): substituted, on 26 November 1997, by [section 26(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(4): substituted, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(5): inserted, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1742,14 +1585,14 @@ Any information acquired by a chief technical officer under this Part of this Ac
 
 (2) No person shall knowingly use in relation to any organism—
 
-- (a) An identification forming part of an approved identification system that the person is not entitled to use in relation to that organism; or
-- (b) Any mark that is likely to be mistaken for or confused with an identification forming part of an approved identification system.
+- (a) an identification forming part of an approved identification system that the person is not entitled to use in relation to that organism; or
+- (b) any mark that is likely to be mistaken for or confused with an identification forming part of an approved identification system.
 
 (3) No person required by regulations made under this Act to use 1 of any 1 or more identification systems notified in the *Gazette* shall fail to do so.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 26 November 1997, by section [26(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “1 of any 1 or more identification systems notified in the *Gazette*” for the words “an approved identification system”.
+- Section 51(3): amended, on 26 November 1997, by [section 26(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1759,17 +1602,17 @@ Any information acquired by a chief technical officer under this Part of this Ac
 
 No person shall knowingly communicate, cause to be communicated, release, or cause to be released, or otherwise spread any pest or unwanted organism except—
 
-- (a) In the course of and in accordance with a pest management strategy; or
-- (b) As provided in an emergency regulation made under section [150](#DLM316704) of this Act; or
-- (c) For a scientific purpose carried out with the authority of the Minister.
-- (d) As permitted either generally or specifically by a chief technical officer.
+- (a) in the course of and in accordance with a pest management strategy; or
+- (b) as provided in an emergency regulation made under [section 150](#DLM316704) of this Act; or
+- (c) for a scientific purpose carried out with the authority of the Minister.
+- (d) as permitted either generally or specifically by a chief technical officer.
 
 1967 No 50 s 38; 1967 No 147 s 111
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was amended, as from 26 November 1997, by section [27(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “unwanted” for the word “notifiable”.
-- Paragraph (d) was inserted, as from 26 November 1997, by section [27(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52: amended, on 26 November 1997, by [section 27(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52(d): inserted, on 26 November 1997, by [section 27(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1777,22 +1620,23 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 
 #### 53 Duties of owners of organisms
 
-(1) Subject to subsection [(2)](#DLM315364), the owner or person in charge of an organism which that person knows or suspects constitutes, contains, or harbours a pest or unwanted organism must not—
+(1) Subject to subsection (2), the owner or person in charge of an organism which that person knows or suspects constitutes, contains, or harbours a pest or unwanted organism must not—
 
-- (a) Cause or permit that organism to be in a place where organisms are offered for sale or are exhibited; or
-- (b) Sell or offer that organism for sale; or
-- (c) Propagate, breed, or multiply the pest or unwanted organism or otherwise act in such a manner as is likely to encourage or cause the propagation, breeding, or multiplication of the pest or unwanted organism.
+- (a) cause or permit that organism to be in a place where organisms are offered for sale or are exhibited; or
+- (b) sell or offer that organism for sale; or
+- (c) propagate, breed, or multiply the pest or unwanted organism or otherwise act in such a manner as is likely to encourage or cause the propagation, breeding, or multiplication of the pest or unwanted organism.
 
 (2) A chief technical officer may permit an owner or person in charge of an organism to carry out an act otherwise prohibited by this section.
 
 (3) Permission given under this section must be given either by notice in the *Gazette* or in writing to the owner or person in charge of an organism.
 
-1967 No 50 s 49; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 49
+1967 No 50 s 49; 1970 No 151 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 49
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 26 November 1997, by section [28(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 26 November 1997, by section [28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(1): substituted, on 26 November 1997, by [section 28(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(2): substituted, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(3): inserted, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1802,13 +1646,13 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 
 <a id="DLM315368"></a>
 
-#### 54 Purpose of Part [5](#DLM315367)
+#### 54 Purpose of Part 5
 
 The purpose of this Part is to provide for the effective management or eradication of pests and unwanted organisms.
 
 <details><summary>Amendment history</summary>
 
-- Section 54 was substituted, as from 26 November 1997, by section [29](../1997/89-biosecurity-amendment-act-1997.md#DLM415969) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 54: substituted, on 26 November 1997, by [section 29](../1997/89-biosecurity-amendment-act-1997.md#DLM415969) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1818,15 +1662,15 @@ The purpose of this Part is to provide for the effective management or eradicati
 
 (1) The management or eradication of pests must be in accordance with pest management strategies made in accordance with this Part.
 
-(2) Every pest management strategy or notice declaring a small-scale management programme must specify which of the powers in Part [6](#DLM316048) may be exercised in the implementation of that strategy or programme and only those powers may be used to implement the strategy or programme.
+(2) Every pest management strategy or notice declaring a small-scale management programme must specify which of the powers in [Part 6](#DLM316048) may be exercised in the implementation of that strategy or programme and only those powers may be used to implement the strategy or programme.
 
-(3) Where any provision in Part [6](#DLM316048) confers a power on a management agency, that power may be exercised by a management agency only if it is acting in the implementation of a pest management strategy for which it is the management agency, and that strategy specifies the power as one which may be exercised to implement the strategy.
+(3) Where any provision in [Part 6](#DLM316048) confers a power on a management agency, that power may be exercised by a management agency only if it is acting in the implementation of a pest management strategy for which it is the management agency, and that strategy specifies the power as one which may be exercised to implement the strategy.
 
-(4) An authorised person may exercise a power conferred on an authorised person by Part [6](#DLM316048) to implement a pest management strategy or small-scale management programme only if the strategy or notice declaring the programme specifies the power as one which may be exercised to implement the strategy or programme and that authorised person was appointed for the purposes of that strategy or programme.
+(4) An authorised person may exercise a power conferred on an authorised person by [Part 6](#DLM316048) to implement a pest management strategy or small-scale management programme only if the strategy or notice declaring the programme specifies the power as one which may be exercised to implement the strategy or programme and that authorised person was appointed for the purposes of that strategy or programme.
 
 <details><summary>Amendment history</summary>
 
-- Section 55 was substituted, as from 26 November 1997, by section [30](../1997/89-biosecurity-amendment-act-1997.md#DLM415971) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 55: substituted, on 26 November 1997, by [section 30](../1997/89-biosecurity-amendment-act-1997.md#DLM415971) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1840,7 +1684,7 @@ A Minister or any person may prepare a proposal for a national pest management s
 
 <details><summary>Amendment history</summary>
 
-- Section 56 was substituted, as from 26 November 1997, by section [31](../1997/89-biosecurity-amendment-act-1997.md#DLM415973) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 56: substituted, on 26 November 1997, by [section 31](../1997/89-biosecurity-amendment-act-1997.md#DLM415973) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1848,37 +1692,37 @@ A Minister or any person may prepare a proposal for a national pest management s
 
 #### 57 Notification of proposal by Minister
 
-(1) A Minister may notify, in accordance with section [62](#DLM315390), a proposal for a national pest management strategy only if the Minister is of the opinion that—
+(1) A Minister may notify, in accordance with [section 62](#DLM315390), a proposal for a national pest management strategy only if the Minister is of the opinion that—
 
-- (a) The benefits of having a pest management strategy or strategies in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
-- (b) The net benefits of national intervention exceed the net benefits of regional intervention; and
-- (ba) Where funding proposals for the strategy require persons to meet directly the costs of implementing the strategy,—
-  - (i) The benefits that will accrue to those persons as a group will outweigh the costs; or
-  - (ii) Those persons contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy; and
-- (c) Each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to New Zealand on one or more of the following:
-  - (i) Economic wellbeing; or
-  - (ii) The viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
-  - (iii) Soil resources or water quality; or
-  - (iv) Human health or enjoyment of the recreational value of the natural environment; or
-  - (v) The relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga; and
-- (d) The implementation of the proposed strategy would not be contrary to New Zealand's international obligations.
+- (a) the benefits of having a pest management strategy or strategies in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
+- (b) the net benefits of national intervention exceed the net benefits of regional intervention; and
+- (ba) where funding proposals for the strategy require persons to meet directly the costs of implementing the strategy,—
+  - (i) the benefits that will accrue to those persons as a group will outweigh the costs; or
+  - (ii) those persons contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy; and
+- (c) each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to New Zealand on 1 or more of the following:
+  - (i) economic wellbeing; or
+  - (ii) the viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
+  - (iii) soil resources or water quality; or
+  - (iv) human health or enjoyment of the recreational value of the natural environment; or
+  - (v) the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga; and
+- (d) the implementation of the proposed strategy would not be contrary to New Zealand's international obligations.
 
-(2) In addition to the requirements in subsection [(1)](#DLM315375) of this section, a Minister may notify, in accordance with section [62](#DLM315390), a proposal for a national pest management strategy only if the Minister is of the opinion that each organism in respect of which the strategy is under consideration—
+(2) In addition to the requirements in subsection (1) of this section, a Minister may notify, in accordance with [section 62](#DLM315390), a proposal for a national pest management strategy only if the Minister is of the opinion that each organism in respect of which the strategy is under consideration—
 
-- (a) Is not known to be established in New Zealand, but if the organism were so established, it would have the potential to cause significant economic loss or environmental degradation, or both, and it could be eradicated or effectively managed; or
-- (b) Is of restricted distribution or abundance, or restricted distribution and abundance, in New Zealand, but the organism has the potential to cause significant economic loss or environmental degradation, or both, and it could be eradicated or effectively managed; or
-- (c) Is of widespread distribution in all or part of New Zealand and—
-  - (i) Effective action in respect of the organism would be impracticable without a national strategy; and
-  - (ii) The potential economic, social, or environmental damage or loss of not taking action on a national basis would be significant.
+- (a) is not known to be established in New Zealand, but if the organism were so established, it would have the potential to cause significant economic loss or environmental degradation, or both, and it could be eradicated or effectively managed; or
+- (b) is of restricted distribution or abundance, or restricted distribution and abundance, in New Zealand, but the organism has the potential to cause significant economic loss or environmental degradation, or both, and it could be eradicated or effectively managed; or
+- (c) is of widespread distribution in all or part of New Zealand and—
+  - (i) effective action in respect of the organism would be impracticable without a national strategy; and
+  - (ii) the potential economic, social, or environmental damage or loss of not taking action on a national basis would be significant.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) (that part before paragraph (a)) was amended, as from 26 November 1997, by section [32(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “A Minister may notify, in accordance with section 62, a proposal for” for the words “A Minister shall propose”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(a) was amended, as from 26 November 1997, by section [32(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “each organism to which the strategy would apply” for the words “the organism concerned”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(ba) was inserted, as from 26 November 1997, by section [32(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(c) was amended, as from 26 November 1997, by section [32(1)(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “each” for the word “the”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies.
-- Subsection (1)(c)(ii) was amended, as from 26 November 1997, by section [32(1)(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “threatened” for the words “rare or endangered”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2) (that part before paragraph (a)) was amended, as from 26 November 1997, by section [32(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) and [(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister may notify, in accordance with section 62, a proposal for” for the words “A Minister shall propose”, and by substituting the words “each organism” for the words “the organism”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 57(1) (that part before paragraph (a)): amended, on26 November 1997, by [section 32(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(1)(a): amended, on 26 November 1997, by [section 32(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(1)(ba): inserted, on 26 November 1997, by [section 32(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(1)(c): amended, on 26 November 1997, by [section 32(1)(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(1)(c)(ii): amended, on 26 November 1997, by [section 32(1)(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 57(2) (that part before paragraph (a)): amended, on 26 November 1997, by [section 32(2)(a) and (b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415975) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1886,18 +1730,18 @@ A Minister or any person may prepare a proposal for a national pest management s
 
 #### 58 Request to notify national proposal
 
-(1) Any person may, by notice in writing to a Minister whose responsibilities might be adversely affected by an organism, request that Minister to notify in accordance with section [62](#DLM315390) a proposal for a national pest management strategy in relation to that organism.
+(1) Any person may, by notice in writing to a Minister whose responsibilities might be adversely affected by an organism, request that Minister to notify in accordance with [section 62](#DLM315390) a proposal for a national pest management strategy in relation to that organism.
 
-(2) Where a Minister is requested to notify a proposal in accordance with this section, the Minister must do so unless section [59](#DLM315384) applies, and if,—
+(2) Where a Minister is requested to notify a proposal in accordance with this section, the Minister must do so unless [section 59](#DLM315384) applies, and if,—
 
-- (a) In the Minister's opinion, the proposal complies with section [57](#DLM315375); and
-- (b) In the Minister's opinion, the person making the request has consulted with persons likely to be affected by the strategy, or representatives of persons likely to be affected by the strategy.
+- (a) in the Minister's opinion, the proposal complies with [section 57](#DLM315375); and
+- (b) in the Minister's opinion, the person making the request has consulted with persons likely to be affected by the strategy, or representatives of persons likely to be affected by the strategy.
 
-(3) Where a proposal is notified after a request made in accordance with this section, the Minister may, if he or she thinks fit, require the person who has given notice in writing to pay all or part of the costs of processing the proposal in accordance with sections [62 to 69](#DLM315390), and the strategy may be processed only to the extent that the person meets his or her share of the costs.
+(3) Where a proposal is notified after a request made in accordance with this section, the Minister may, if he or she thinks fit, require the person who has given notice in writing to pay all or part of the costs of processing the proposal in accordance with [sections 62 to 69](#DLM315390), and the strategy may be processed only to the extent that the person meets his or her share of the costs.
 
 <details><summary>Amendment history</summary>
 
-- Section 58 was substituted, as from 26 November 1997, by section [33](../1997/89-biosecurity-amendment-act-1997.md#DLM415976) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 58: substituted, on 26 November 1997, by [section 33](../1997/89-biosecurity-amendment-act-1997.md#DLM415976) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1905,20 +1749,20 @@ A Minister or any person may prepare a proposal for a national pest management s
 
 #### 59 Minister may refuse to notify suggested strategy in certain circumstances
 
-The Minister may refuse to notify a proposal under section [62](#DLM315390) of this Act, if satisfied on reasonable grounds that—
+The Minister may refuse to notify a proposal under [section 62](#DLM315390) of this Act, if satisfied on reasonable grounds that—
 
-- (a) It does not comply with this Part of this Act; or
-- (b) It has not been described clearly enough to be readily understood; or
+- (a) it does not comply with this Part of this Act; or
+- (b) it has not been described clearly enough to be readily understood; or
 - (c) *\[Repealed\]*
-- (d) Both—
-  - (i) At a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part of this Act into a proposal whose substance was broadly the same as its substance; and
-  - (ii) There is not available any significant evidence relating to it that was not available at that time; or
-- (e) It has little or no merit in relation to the management or eradication of the organism to which it relates; or
-- (f) It is frivolous or vexatious.
+- (d) both—
+  - (i) at a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part of this Act into a proposal whose substance was broadly the same as its substance; and
+  - (ii) there is not available any significant evidence relating to it that was not available at that time; or
+- (e) it has little or no merit in relation to the management or eradication of the organism to which it relates; or
+- (f) it is frivolous or vexatious.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph 59(c) was repealed, as from 26 November 1997, by section [34](../1997/89-biosecurity-amendment-act-1997.md#DLM415978) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 59(c): repealed, on 26 November 1997, by [section 34](../1997/89-biosecurity-amendment-act-1997.md#DLM415978) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1928,30 +1772,30 @@ The Minister may refuse to notify a proposal under section [62](#DLM315390) of t
 
 A proposal for a national pest management strategy must specify the following matters:
 
-- (a) The proposer of the strategy:
-- (b) The organism or organisms to which the strategy is to apply and any other organisms intended to be controlled:
-- (c) In relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the reasons for the strategy including a description of the adverse effects of the organism, or the class or description of organism:
-- (d) The management agency that is to be responsible for implementing the strategy:
-- (e) The proposed period for which the strategy will remain in force:
-- (f) In relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the objectives of the strategy and the principal measures proposed to be taken to achieve those objectives:
-- (g) Any alternative measures that it would be reasonable to take to achieve the objectives of the strategy, and the reasons for preferring the measures specified in accordance with paragraph [(f)](#DLM315386) as the measures proposed to be taken:
-- (h) The intended scope and purpose of each proposed strategy rule, and the rules for which it is proposed that a breach of the rule will be an offence under this Act:
-- (i) Whether any land will include portions of adjoining road for the purposes of the strategy in accordance with section [6](#DLM315225), and if so, the portions of road that are proposed to be included:
-- (j) The actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga:
-- (k) The actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on—
-  - (i) The environment; and
-  - (ii) The marketing overseas of New Zealand products:
-- (l) An analysis of the benefits and costs of the strategy in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, and the reasons why a national strategy is more appropriate than a regional strategy or regional strategies:
-- (m) The anticipated costs of implementing the strategy, how those costs are to be funded, and the funding information required to be included by section [61](#DLM315388):
-- (n) The basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the implementation of the strategy, and information concerning the disposal of the proceeds of any receipts arising in the course of implementing the strategy:
-- (o) The powers to be used in accordance with section [55](#DLM315370) to implement the strategy:
-- (p) Where the proposed strategy would affect another pest management strategy, the proposed means of co-ordination:
-- (q) The proposed means for measuring the extent to which the objectives of the strategy are being achieved:
-- (r) The actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- (a) the proposer of the strategy:
+- (b) the organism or organisms to which the strategy is to apply and any other organisms intended to be controlled:
+- (c) in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the reasons for the strategy including a description of the adverse effects of the organism, or the class or description of organism:
+- (d) the management agency that is to be responsible for implementing the strategy:
+- (e) the proposed period for which the strategy will remain in force:
+- (f) in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the objectives of the strategy and the principal measures proposed to be taken to achieve those objectives:
+- (g) any alternative measures that it would be reasonable to take to achieve the objectives of the strategy, and the reasons for preferring the measures specified in accordance with paragraph (f) as the measures proposed to be taken:
+- (h) the intended scope and purpose of each proposed strategy rule, and the rules for which it is proposed that a breach of the rule will be an offence under this Act:
+- (i) whether any land will include portions of adjoining road for the purposes of the strategy in accordance with [section 6](#DLM315225), and if so, the portions of road that are proposed to be included:
+- (j) the actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga:
+- (k) the actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on—
+  - (i) the environment; and
+  - (ii) the marketing overseas of New Zealand products:
+- (l) an analysis of the benefits and costs of the strategy in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, and the reasons why a national strategy is more appropriate than a regional strategy or regional strategies:
+- (m) the anticipated costs of implementing the strategy, how those costs are to be funded, and the funding information required to be included by [section 61](#DLM315388):
+- (n) the basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the implementation of the strategy, and information concerning the disposal of the proceeds of any receipts arising in the course of implementing the strategy:
+- (o) the powers to be used in accordance with [section 55](#DLM315370) to implement the strategy:
+- (p) where the proposed strategy would affect another pest management strategy, the proposed means of co-ordination:
+- (q) the proposed means for measuring the extent to which the objectives of the strategy are being achieved:
+- (r) the actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was substituted, as from 26 November 1997, by section [35(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 60: substituted, on 26 November 1997, by [section 35(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1961,16 +1805,16 @@ A proposal for a national pest management strategy must specify the following ma
 
 A proposal for a national pest management strategy must specify, in relation to each organism to which the strategy would apply, or in relation to each class or description of organism to which the strategy would apply, the following matters:
 
-- (a) The extent to which any persons, or persons of any class, kind, or description are likely to benefit from the strategy:
-- (b) The extent (if any) to which any persons, or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
-- (c) The rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with sections [90 to 96](#DLM315795),—
-  - (i) The matters required to be specified in accordance with section [93(1)](#DLM316003); and
-  - (ii) How the proposed levy will comply with section [92(1)(d)](#DLM315798), [(e)](#DLM315798), [(f)](#DLM315798), and [(g)](#DLM315798):
-- (d) Whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
+- (a) the extent to which any persons, or persons of any class, kind, or description are likely to benefit from the strategy:
+- (b) the extent (if any) to which any persons, or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
+- (c) the rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with [sections 90 to 96](#DLM315795),—
+  - (i) the matters required to be specified in accordance with [section 93(1)](#DLM316003); and
+  - (ii) how the proposed levy will comply with [section 92(1)(d), (e), (f), and (g)](#DLM315798):
+- (d) whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
 
 <details><summary>Amendment history</summary>
 
-- Section 61 was substituted, as from 26 November 1997, by section [36](../1997/89-biosecurity-amendment-act-1997.md#DLM415981) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 61: substituted, on 26 November 1997, by [section 36](../1997/89-biosecurity-amendment-act-1997.md#DLM415981) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1980,32 +1824,33 @@ A proposal for a national pest management strategy must specify, in relation to 
 
 (1) The Minister shall publicly notify a proposed national pest management strategy by—
 
-- (a) Publishing a notice in the *Gazette*; and
-- (aa) Publishing a notice in 1 or more daily newspapers circulating in the major metropolitan areas; and
-- (b) Giving such other notification as the Minister considers appropriate having regard to the nature and distribution of the organism concerned and the persons (including regional councils) likely to have an interest in the proposal; and
-- (c) If the responsible Minister is not the proposer of the strategy, sending a copy to the responsible Minister for co-ordination purposes.
+- (a) publishing a notice in the *Gazette*; and
+- (aa) publishing a notice in 1 or more daily newspapers circulating in the major metropolitan areas; and
+- (b) giving such other notification as the Minister considers appropriate having regard to the nature and distribution of the organism concerned and the persons (including regional councils) likely to have an interest in the proposal; and
+- (c) if the responsible Minister is not the proposer of the strategy, sending a copy to the responsible Minister for co-ordination purposes.
 
 (2) Every notice under this section must include—
 
-- (a) A description of the proposed strategy:
-- (b) A statement that submissions on the proposed strategy may be made in writing to the Minister by any person:
-- (c) A closing date for submissions (which must not be earlier than 20 working days after notification under this section):
-- (d) A statement that every submission should state—
-  - (i) Those aspects of the proposed strategy that the submission supports; and
-  - (ii) Those aspects of the proposed strategy that the submission opposes; and
-  - (iii) The reasons for the support and opposition identified; and
-  - (iv) Any specific alternatives to the proposed strategy that the person making the submission wishes to recommend; and
-  - (v) Whether the person making the submission wishes to be heard in respect of that submission if an inquiry is held:
-- (e) A list of the places where a copy of the proposal for the strategy may be obtained or inspected:
-- (f) An address for submissions.
+- (a) a description of the proposed strategy:
+- (b) a statement that submissions on the proposed strategy may be made in writing to the Minister by any person:
+- (c) a closing date for submissions (which must not be earlier than 20 working days after notification under this section):
+- (d) a statement that every submission should state—
+  - (i) those aspects of the proposed strategy that the submission supports; and
+  - (ii) those aspects of the proposed strategy that the submission opposes; and
+  - (iii) the reasons for the support and opposition identified; and
+  - (iv) any specific alternatives to the proposed strategy that the person making the submission wishes to recommend; and
+  - (v) whether the person making the submission wishes to be heard in respect of that submission if an inquiry is held:
+- (e) a list of the places where a copy of the proposal for the strategy may be obtained or inspected:
+- (f) an address for submissions.
 
-(3) Any person may make a submission to the Minister about a proposed national pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection [(2)(d)](#DLM315390).
+(3) Any person may make a submission to the Minister about a proposed national pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
 
 <details><summary>Amendment history</summary>
 
-- Section 62 was amended, as from 26 November 1997, by section [37(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “responsible Minister” for the words “Minister of Agriculture”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(aa) was inserted, as from 26 November 1997, by section [37(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 26 November 1997, by section [37(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. See section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. See section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 62: amended, on 26 November 1997, by [section 37(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(1)(aa): inserted, on 26 November 1997, by [section 37(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(2): substituted, on 26 November 1997, by [section 37(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(3): inserted, on 26 November 1997, by [section 37(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2013,29 +1858,29 @@ A proposal for a national pest management strategy must specify, in relation to 
 
 #### 63 Board of inquiry
 
-(1) The Minister must appoint a board of inquiry to inquire into and report on every proposal for a pest management strategy notified in accordance with section [62](#DLM315390), unless, after having regard to the submissions made to the Minister, the Minister is satisfied that there is no significant body of persons who—
+(1) The Minister must appoint a board of inquiry to inquire into and report on every proposal for a pest management strategy notified in accordance with [section 62](#DLM315390), unless, after having regard to the submissions made to the Minister, the Minister is satisfied that there is no significant body of persons who—
 
-- (a) Would be affected by the implementation of the proposed strategy; and
-- (b) Are opposed to a significant element of the proposed strategy.
+- (a) would be affected by the implementation of the proposed strategy; and
+- (b) are opposed to a significant element of the proposed strategy.
 
 (2) A board of inquiry shall—
 
-- (a) Comprise not fewer than 3 and not more than 5 members; and
-- (b) Have a presiding member appointed either by the Minister or, if the Minister declines to do so, by the members.
+- (a) comprise not fewer than 3 and not more than 5 members; and
+- (b) have a presiding member appointed either by the Minister or, if the Minister declines to do so, by the members.
 
-(2A) Where the Minister appoints a board of inquiry in accordance with subsection [(1)](#DLM315394), the Minister must forward all submissions received under section [62](#DLM315390) to that board.
+(2A) Where the Minister appoints a board of inquiry in accordance with subsection (1), the Minister must forward all submissions received under [section 62](#DLM315390) to that board.
 
 (3) Every board of inquiry shall be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) and there may, if the Minister so directs, be paid to any member of the board of inquiry, out of money appropriated by Parliament for the purpose,—
 
-- (a) Remuneration by way of fees, salary, or allowances in accordance with the Act; and
-- (b) Travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of the board of inquiry,—
+- (a) remuneration by way of fees, salary, or allowances in accordance with the Act; and
+- (b) travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of the board of inquiry,—
 
 and the provisions of that Act apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 26 November 1997, by section [38(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415984) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2A) was inserted, as from 26 November 1997, by section [38(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415984) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 63(1): substituted, on 26 November 1997, by [section 38(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415984) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 63(2A): inserted, on 26 November 1997, by [section 38(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415984) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2045,7 +1890,7 @@ and the provisions of that Act apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Sections 64 and 65 were repealed, as from 26 November 1997, by section [37(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 64: repealed, on 26 November 1997, by [section 37(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2057,7 +1902,7 @@ and the provisions of that Act apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Sections 64 and 65 were repealed, as from 26 November 1997, by section [37(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 65: repealed, on 26 November 1997, by [section 37(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM415983) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2067,11 +1912,11 @@ and the provisions of that Act apply accordingly.
 
 #### 66 Summary of submissions, notification and conduct of hearing
 
-Schedule [2](#DLM317115) to this Act shall apply in respect of an inquiry by a board of inquiry into a proposed national pest management strategy; and the proposer of the strategy and every person who made a submission under section [62](#DLM315390) of this Act shall have the right to be heard at any such inquiry.
+[Schedule 2](#DLM317115) to this Act shall apply in respect of an inquiry by a board of inquiry into a proposed national pest management strategy; and the proposer of the strategy and every person who made a submission under [section 62](#DLM315390) of this Act shall have the right to be heard at any such inquiry.
 
 <details><summary>Amendment history</summary>
 
-- Section 66 was amended, as from 26 November 1997, by section [39](../1997/89-biosecurity-amendment-act-1997.md#DLM415985) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “proposer of the strategy” for the words “proposing Minister”, and by substituting the expression “62” for the expression “65”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 66: amended, on 26 November 1997, by [section 39](../1997/89-biosecurity-amendment-act-1997.md#DLM415985) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2081,31 +1926,31 @@ Schedule [2](#DLM317115) to this Act shall apply in respect of an inquiry by a b
 
 (1) In considering a proposed national pest management strategy, a board of inquiry shall have regard to—
 
-- (a) All submissions; and
-- (b) All relevant provisions of this Part of this Act; and
-- (c) Any other matters it thinks fit.
+- (a) all submissions; and
+- (b) all relevant provisions of this Part of this Act; and
+- (c) any other matters it thinks fit.
 
 (2) On completion of its inquiry, the board of inquiry shall prepare a written report on the proposed national pest management strategy and the matters raised by the inquiry, and shall make such recommendations to the Minister as it determines are appropriate in the circumstances.
 
 (3) After receiving a report from a board of inquiry, the Minister shall ensure that—
 
-- (a) A copy of the report is sent to every person who made a submission to the board of inquiry and to every other person the Minister considers appropriate having regard to the nature and distribution of the organism concerned; and
-- (b) The report is published; and
-- (c) Public notice is given of where and how copies of the report can be obtained.
+- (a) a copy of the report is sent to every person who made a submission to the board of inquiry and to every other person the Minister considers appropriate having regard to the nature and distribution of the organism concerned; and
+- (b) the report is published; and
+- (c) public notice is given of where and how copies of the report can be obtained.
 
 <a id="DLM315704"></a>
 
 #### 68 Making of national pest management strategy
 
-(1) Subject to section [69](#DLM315706), the Governor-General may, by Order in Council made on the recommendation of a Minister, make a national pest management strategy.
+(1) Subject to [section 69](#DLM315706), the Governor-General may, by Order in Council made on the recommendation of a Minister, make a national pest management strategy.
 
-(2) The Order in Council made under this section must include all the matters required in a national pest management strategy by section [69A](#DLM315710).
+(2) The Order in Council made under this section must include all the matters required in a national pest management strategy by [section 69A](#DLM315710).
 
 (3) The strategy rules in an order made under this section are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was substituted, as from 26 November 1997, by section [40](../1997/89-biosecurity-amendment-act-1997.md#DLM415986) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 68: substituted, on 26 November 1997, by [section 40](../1997/89-biosecurity-amendment-act-1997.md#DLM415986) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2113,26 +1958,26 @@ Schedule [2](#DLM317115) to this Act shall apply in respect of an inquiry by a b
 
 #### 69 Duties of Ministers in relation to proposed national pest management strategies
 
-(1) The Minister shall not recommend the making of an order under section [68](#DLM315704) of this Act making a national pest management strategy—
+(1) The Minister shall not recommend the making of an order under [section 68](#DLM315704) of this Act making a national pest management strategy—
 
-- (a) Where the Minister has appointed a board of inquiry to inquire into and report on the proposed strategy, without considering—
-  - (i) The report, and any recommendations, of the board; and
-  - (ii) A report on that report, any such recommendations, and the strategy itself, made to the Minister by the appropriate chief executive:
-- (b) In any other case, without considering a report on the strategy made to the Minister by the appropriate chief executive.
+- (a) where the Minister has appointed a board of inquiry to inquire into and report on the proposed strategy, without considering—
+  - (i) the report, and any recommendations, of the board; and
+  - (ii) a report on that report, any such recommendations, and the strategy itself, made to the Minister by the appropriate chief executive:
+- (b) in any other case, without considering a report on the strategy made to the Minister by the appropriate chief executive.
 
-(1A) Where the proposed strategy has not been considered by a board of inquiry, the Minister must not recommend the making of a strategy if that strategy differs significantly in its effect from the relevant provisions in the proposal notified in accordance with section [62](#DLM315390).
+(1A) Where the proposed strategy has not been considered by a board of inquiry, the Minister must not recommend the making of a strategy if that strategy differs significantly in its effect from the relevant provisions in the proposal notified in accordance with [section 62](#DLM315390).
 
-(2) The Minister shall not recommend the making of an order under section [68](#DLM315704) of this Act making a national pest management strategy unless satisfied, on reasonable grounds,—
+(2) The Minister shall not recommend the making of an order under [section 68](#DLM315704) of this Act making a national pest management strategy unless satisfied, on reasonable grounds,—
 
-- (a) Of the matters specified in section [57(1)](#DLM315375) of this Act; and
-- (b) That there is likely to be adequate funding for the implementation of the strategy for its proposed duration or 5 years (whichever is the shorter); and
+- (a) of the matters specified in [section 57(1)](#DLM315375) of this Act; and
+- (b) that there is likely to be adequate funding for the implementation of the strategy for its proposed duration or 5 years (whichever is the shorter); and
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 26 November 1997, by section [41(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Section 69 was amended, as from 26 November 1997, by section [41(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “making” for the word “approving” wherever it appears. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2)(c) was repealed, as from 26 November 1997, by section [41(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 69(1A): inserted, on 26 November 1997, by [section 41(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69: amended, on 26 November 1997, by [section 41(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69(2)(c): repealed, on 26 November 1997, by [section 41(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415988) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2142,21 +1987,21 @@ Schedule [2](#DLM317115) to this Act shall apply in respect of an inquiry by a b
 
 A national pest management strategy must specify the following matters:
 
-- (a) The pest or pests to be managed or eradicated:
+- (a) the pest or pests to be managed or eradicated:
 - (b) the objectives of the strategy, and a general description of the principal measures to be taken to implement the strategy:
-- (c) The management agency that is responsible for implementing the strategy:
-- (d) The period for which the strategy will remain in force:
-- (e) The powers to be used in accordance with section [55](#DLM315370) to implement the strategy:
-- (f) The strategy rules, if any, made in accordance with this Act:
-- (g) The portions of road, if any, that are included as adjoining land, in accordance with section [6](#DLM315225), for the purposes of the strategy:
-- (h) The basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the strategy:
-- (i) The sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources may be used to implement the strategy:
-- (j) The actions (including the making of contributions towards the costs of implementation) that may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- (c) the management agency that is responsible for implementing the strategy:
+- (d) the period for which the strategy will remain in force:
+- (e) the powers to be used in accordance with [section 55](#DLM315370) to implement the strategy:
+- (f) the strategy rules, if any, made in accordance with this Act:
+- (g) the portions of road, if any, that are included as adjoining land, in accordance with [section 6](#DLM315225), for the purposes of the strategy:
+- (h) the basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the strategy:
+- (i) the sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources may be used to implement the strategy:
+- (j) the actions (including the making of contributions towards the costs of implementation) that may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A to 69D were inserted, as from 26 November 1997, by section [42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Paragraph (b) was substituted by section [7(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199739) Biosecurity Amendment Act 2003 (2003 No 38) with application only to national pest management strategies made as from 8 July 2003.
+- Section 69A: inserted, on 26 November 1997, by [section 42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69A(b): substituted, on 8 July 2003, by [section 7(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199739) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -2164,42 +2009,42 @@ A national pest management strategy must specify the following matters:
 
 #### 69B Strategy rules
 
-(1) A national pest management strategy made by Order in Council under section [68](#DLM315704), may include rules made for all or any of the following purposes:
+(1) A national pest management strategy made by Order in Council under [section 68](#DLM315704), may include rules made for all or any of the following purposes:
 
-- (a) Requiring any person to take specified actions which will enable the management agency to determine or monitor the presence or distribution of the pest or any pest agent:
-- (b) Requiring any person to keep records of actions taken in accordance with rules made under this section and to send specified information based on those records to the management agency:
-- (c) Requiring the identification of specified goods:
-- (d) Prohibiting or regulating specified methods that may be used in the management of the pest:
-- (e) Prohibiting or regulating activities which may affect measures taken to implement the strategy:
-- (f) Requiring audits or inspections of specified actions:
-- (g) Specifying, for the purposes of section [52(a)](#DLM315361), the circumstances in which the pest may be communicated, released, or otherwise spread:
-- (h) Requiring the occupier of any place to take specified actions to control or eradicate the pest or a specified pest agent on that place:
-- (i) Requiring the occupier of any place to take specified actions to control or eradicate the habitat of the pest or the habitat of a specified pest agent on that place:
-- (j) Prohibiting or regulating specified activities by the occupier of a place where those activities will promote the habitat of the pest on that place:
-- (k) Requiring the occupier of a place to carry out specified activities to promote the presence of organisms that assist in the control of the pest on that place:
-- (l) Prohibiting or regulating specified activities by the occupier of a place, which deter the presence on that place of organisms that assist in the control of the pest:
-- (m) Requiring the occupier of any place to carry out specified treatments or procedures to assist in preventing the spread of the pest:
-- (n) Requiring the owners or persons in charge of goods to carry out specified treatments or procedures to assist in preventing the spread of the pest:
-- (o) Requiring the destruction of goods in circumstances where the goods may contain or harbour the pest, or otherwise pose a risk of spreading the pest:
-- (p) Prohibiting or regulating specified uses of goods that may promote the spread or survival of the pest:
-- (q) Prohibiting or regulating the holding or disposal of organic material:
-- (r) Prohibiting or regulating the use of specified practices in the management of organisms that may promote the spread or survival of the pest:
-- (s) Prohibiting or regulating the movement of goods that may contain or harbour the pest or otherwise pose a risk of spreading the pest.
+- (a) requiring any person to take specified actions which will enable the management agency to determine or monitor the presence or distribution of the pest or any pest agent:
+- (b) requiring any person to keep records of actions taken in accordance with rules made under this section and to send specified information based on those records to the management agency:
+- (c) requiring the identification of specified goods:
+- (d) prohibiting or regulating specified methods that may be used in the management of the pest:
+- (e) prohibiting or regulating activities which may affect measures taken to implement the strategy:
+- (f) requiring audits or inspections of specified actions:
+- (g) specifying, for the purposes of [section 52(a)](#DLM315361), the circumstances in which the pest may be communicated, released, or otherwise spread:
+- (h) requiring the occupier of any place to take specified actions to control or eradicate the pest or a specified pest agent on that place:
+- (i) requiring the occupier of any place to take specified actions to control or eradicate the habitat of the pest or the habitat of a specified pest agent on that place:
+- (j) prohibiting or regulating specified activities by the occupier of a place where those activities will promote the habitat of the pest on that place:
+- (k) requiring the occupier of a place to carry out specified activities to promote the presence of organisms that assist in the control of the pest on that place:
+- (l) prohibiting or regulating specified activities by the occupier of a place, which deter the presence on that place of organisms that assist in the control of the pest:
+- (m) requiring the occupier of any place to carry out specified treatments or procedures to assist in preventing the spread of the pest:
+- (n) requiring the owners or persons in charge of goods to carry out specified treatments or procedures to assist in preventing the spread of the pest:
+- (o) requiring the destruction of goods in circumstances where the goods may contain or harbour the pest, or otherwise pose a risk of spreading the pest:
+- (p) prohibiting or regulating specified uses of goods that may promote the spread or survival of the pest:
+- (q) prohibiting or regulating the holding or disposal of organic material:
+- (r) prohibiting or regulating the use of specified practices in the management of organisms that may promote the spread or survival of the pest:
+- (s) prohibiting or regulating the movement of goods that may contain or harbour the pest or otherwise pose a risk of spreading the pest.
 
-(2) A Minister must not recommend the making of an Order in Council under section [68](#DLM315704) unless the Minister has had regard to—
+(2) A Minister must not recommend the making of an Order in Council under [section 68](#DLM315704) unless the Minister has had regard to—
 
-- (a) The extent to which each rule included in the strategy is likely to assist in achieving the objectives of the strategy; and
-- (b) The extent to which each rule included in the strategy is likely to restrict the rights of individuals.
+- (a) the extent to which each rule included in the strategy is likely to assist in achieving the objectives of the strategy; and
+- (b) the extent to which each rule included in the strategy is likely to restrict the rights of individuals.
 
-(3) A rule may specify that a breach of the rule creates an offence under section [154(q)](#DLM316713).
+(3) A rule may specify that a breach of the rule creates an offence under [section 154(q)](#DLM316713).
 
-(4) A rule may provide that no exemptions from any requirement of the rule may be granted under section [69D](#DLM315717).
+(4) A rule may provide that no exemptions from any requirement of the rule may be granted under [section 69D](#DLM315717).
 
 (5) A rule may—
 
-- (a) Apply generally throughout New Zealand or within a specified part or parts of New Zealand:
-- (b) Apply generally or with respect to different classes of persons, places, goods, or other things:
-- (c) Apply generally or at any specified time of each year.
+- (a) apply generally throughout New Zealand or within a specified part or parts of New Zealand:
+- (b) apply generally or with respect to different classes of persons, places, goods, or other things:
+- (c) apply generally or at any specified time of each year.
 
 (6) Where a rule applies to a specified part or parts of New Zealand, other rules relating to the same subject matter may be made for other specified parts of New Zealand.
 
@@ -2207,7 +2052,7 @@ A national pest management strategy must specify the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A to 69D were inserted, as from 26 November 1997, by section [42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 69B: inserted, on 26 November 1997, by [section 42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2223,7 +2068,7 @@ A national pest management strategy must specify the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A to 69D were inserted, as from 26 November 1997, by section [42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 69C: inserted, on 26 November 1997, by [section 42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2235,10 +2080,10 @@ A national pest management strategy must specify the following matters:
 
 (2) Before granting an exemption under this section, the Minister must be satisfied in the circumstances of each case that—
 
-- (a) The requirement has been substantially complied with and that further compliance is unnecessary; or
-- (b) The action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
-- (c) The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-- (d) Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
+- (a) the requirement has been substantially complied with and that further compliance is unnecessary; or
+- (b) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
+- (c) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
+- (d) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
 
 and that the granting of the exemption will not significantly prejudice the attainment of the objectives of the strategy.
 
@@ -2250,7 +2095,7 @@ and that the granting of the exemption will not significantly prejudice the atta
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A to 69D were inserted, as from 26 November 1997, by section [42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 69D: inserted, on 26 November 1997, by [section 42](../1997/89-biosecurity-amendment-act-1997.md#DLM415989) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2258,7 +2103,7 @@ and that the granting of the exemption will not significantly prejudice the atta
 
 #### 70 Orders to be laid before House of Representatives
 
-As soon as is practicable after an order has been made under section [68](#DLM315704) of this Act, the Minister who recommended its making shall lay a copy before the House of Representatives.
+As soon as is practicable after an order has been made under [section 68](#DLM315704) of this Act, the Minister who recommended its making shall lay a copy before the House of Representatives.
 
 ### Regional pest management strategies
 
@@ -2270,7 +2115,7 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 <details><summary>Amendment history</summary>
 
-- Section 71 was substituted, as from 26 November 1997, by section [43](../1997/89-biosecurity-amendment-act-1997.md#DLM415994) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 71: substituted, on 26 November 1997, by [section 43](../1997/89-biosecurity-amendment-act-1997.md#DLM415994) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2278,19 +2123,19 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 #### 72 Prerequisites for proposal
 
-(1) A regional council may notify, in accordance with section [78](#DLM315743) of this Act, a proposal for a regional pest management strategy only if it is of the opinion that—
+(1) A regional council may notify, in accordance with [section 78](#DLM315743) of this Act, a proposal for a regional pest management strategy only if it is of the opinion that—
 
-- (a) The benefits of having a regional pest management strategy in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
-- (b) The net benefits of regional intervention exceed the net benefits of an individual's intervention; and
-- (ba) Where funding proposals for the strategy require persons to meet directly the costs of implementing the strategy—
-  - (i) The benefits that will accrue to those persons as a group will outweigh the costs; or
-  - (ii) Those persons contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy; and
-- (c) Each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to the region on one or more of the following:
-  - (i) Economic wellbeing; or
-  - (ii) The viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
-  - (iii) Soil resources or water quality; or
-  - (iv) Human health or enjoyment of the recreational value of the natural environment; or
-  - (v) The relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga.
+- (a) the benefits of having a regional pest management strategy in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
+- (b) the net benefits of regional intervention exceed the net benefits of an individual's intervention; and
+- (ba) where funding proposals for the strategy require persons to meet directly the costs of implementing the strategy—
+  - (i) the benefits that will accrue to those persons as a group will outweigh the costs; or
+  - (ii) those persons contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy; and
+- (c) each organism in respect of which the strategy is under consideration is capable of causing at some time a serious adverse and unintended effect in relation to the region on 1 or more of the following:
+  - (i) economic wellbeing; or
+  - (ii) the viability of threatened species of organisms, the survival and distribution of indigenous plants or animals, or the sustainability of natural and developed ecosystems, ecological processes, and biological diversity; or
+  - (iii) soil resources or water quality; or
+  - (iv) human health or enjoyment of the recreational value of the natural environment; or
+  - (v) the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga.
 
 (2) *\[Repealed\]*
 
@@ -2298,12 +2143,13 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [44(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “A regional council may notify, in accordance with section 78 of this Act, a proposal for” for the words “A regional council shall propose”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(a) was amended, as from 26 November 1997, by section [44(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words by substituting the words “each organism to which the strategy would apply” for the words “the organism concerned”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(ba) was inserted, as from 26 November 1997, by section [44(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(c) was amended, as from 26 November 1997, by section [44(1)(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “each” for the word “the”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(c)(ii) was amended, as from 26 November 1997, by section [44(1)(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “threatened” for the words “rare or endangered”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsections (2) and (3) were repealed, as from 26 November 1997, by section [44(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 72(1): amended, on 26 November 1997, by [section 44(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(a): amended, on 26 November 1997, by [section 44(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(ba): inserted, on 26 November 1997, by [section 44(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(c): amended, on 26 November 1997, by [section 44(1)(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(c)(ii): amended, on 26 November 1997, by [section 44(1)(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(2): repealed, on 26 November 1997, by [section 44(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(3): repealed, on 26 November 1997, by [section 44(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415996) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2313,9 +2159,9 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 (1) During the preparation of a proposed regional pest management strategy, a regional council shall consult—
 
-- (a) Those Ministers whose responsibilities may be affected by the strategy; and
-- (b) Local authorities that may be so affected; and
-- (c) The tangata whenua of the area who may be so affected, through iwi authorities and tribal runanga.
+- (a) those Ministers whose responsibilities may be affected by the strategy; and
+- (b) local authorities that may be so affected; and
+- (c) the tangata whenua of the area who may be so affected, through iwi authorities and tribal runanga.
 
 (2) A regional council may consult any other person during the preparation of a proposed regional pest management strategy.
 
@@ -2323,18 +2169,18 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 #### 74 Request to notify regional proposal
 
-(1) Any person may, by notice in writing to a regional council, request that council to notify a proposal for a regional pest management strategy under section [78](#DLM315743).
+(1) Any person may, by notice in writing to a regional council, request that council to notify a proposal for a regional pest management strategy under [section 78](#DLM315743).
 
-(2) Where a regional council is requested to notify a proposal in accordance with this section, the council must do so unless section [75](#DLM315733) applies, and if,—
+(2) Where a regional council is requested to notify a proposal in accordance with this section, the council must do so unless [section 75](#DLM315733) applies, and if,—
 
-- (a) In the opinion of the council, the proposal complies with the provisions of section [72](#DLM315723); and
-- (b) In the council's opinion, the person making the request has consulted with persons likely to be affected by the strategy, or representatives of persons likely to be affected by the strategy.
+- (a) in the opinion of the council, the proposal complies with the provisions of [section 72](#DLM315723); and
+- (b) in the council's opinion, the person making the request has consulted with persons likely to be affected by the strategy, or representatives of persons likely to be affected by the strategy.
 
-(3) Where a proposal is notified after a request made in accordance with this section, the regional council may, if it thinks fit, require the person who has given notice in writing to pay all or part of the costs of processing the proposal in accordance with sections [78 to 79F](#DLM315743), and the strategy may be processed only to the extent that the person meets his or her share of the costs.
+(3) Where a proposal is notified after a request made in accordance with this section, the regional council may, if it thinks fit, require the person who has given notice in writing to pay all or part of the costs of processing the proposal in accordance with [sections 78 to 79F](#DLM315743), and the strategy may be processed only to the extent that the person meets his or her share of the costs.
 
 <details><summary>Amendment history</summary>
 
-- Section 74 was substituted, as from 26 November 1997, by section [45](../1997/89-biosecurity-amendment-act-1997.md#DLM415997) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 74: substituted, on 26 November 1997, by [section 45](../1997/89-biosecurity-amendment-act-1997.md#DLM415997) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2342,22 +2188,22 @@ A regional council or any other person may prepare a proposal for a regional pes
 
 #### 75 Council may refuse to notify suggested strategy in certain circumstances
 
-A regional council may refuse to notify a proposal for a strategy under section [78](#DLM315743) of this Act, if satisfied on reasonable grounds that—
+A regional council may refuse to notify a proposal for a strategy under [section 78](#DLM315743) of this Act, if satisfied on reasonable grounds that—
 
-- (a) It does not comply with this Part of this Act; or
-- (b) It has not been described clearly enough to be readily understood; or
+- (a) it does not comply with this Part of this Act; or
+- (b) it has not been described clearly enough to be readily understood; or
 - (c) *\[Repealed\]*
-- (d) Both—
-  - (i) At a time within the 3 years before the proposal for the strategy was submitted to the council, an inquiry was completed into a proposal for a regional pest management strategy whose substance was broadly the same as its substance; and
-  - (ii) There is not available any significant evidence relating to it that was not available at that time; or
-- (e) It has little or no merit in relation to the management or eradication of the organism to which it relates; or
-- (f) It is frivolous or vexatious.
+- (d) both—
+  - (i) at a time within the 3 years before the proposal for the strategy was submitted to the council, an inquiry was completed into a proposal for a regional pest management strategy whose substance was broadly the same as its substance; and
+  - (ii) there is not available any significant evidence relating to it that was not available at that time; or
+- (e) it has little or no merit in relation to the management or eradication of the organism to which it relates; or
+- (f) it is frivolous or vexatious.
 
 <details><summary>Amendment history</summary>
 
-- Section 75 was amended, as from 26 November 1997, by section [46(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “proposal for a” for the word “suggested”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies. *See* section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies. *See* section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Paragraph (c) was repealed, as from 26 November 1997, by section [46(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Paragraph (d)(i) was substituted, as from 26 November 1997, by section [46(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 75: amended, on 26 November 1997, by [section 46(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 75(c): repealed, on 26 November 1997, by [section 46(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 75(d)(i): substituted, on 26 November 1997, by [section 46(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM415999) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2367,26 +2213,26 @@ A regional council may refuse to notify a proposal for a strategy under section 
 
 (1) A proposal for a regional pest management strategy must specify the following matters:
 
-- (a) The proposer of the strategy:
-- (b) The organism or organisms to which the strategy is to apply and any other organisms intended to be controlled:
-- (c) In relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the reasons for the strategy, including a description of the adverse effects of the organism, or the class or description of organism:
-- (d) The management agency that is to be responsible for implementing the strategy:
-- (e) The proposed period for which the strategy will remain in force:
-- (f) In relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the objectives of the strategy and the principal measures proposed to be taken to achieve those objectives:
-- (g) Any alternative measures that it would be reasonable to take to achieve the objectives of the strategy and the reasons for preferring the measures specified in accordance with paragraph [(f)](#DLM315737) as the measures proposed to be taken:
-- (h) Each proposed strategy rule, an explanation of each proposed rule, and, if it is proposed that a breach of the rule will be an offence under this Act, a statement to that effect:
-- (i) Whether land will include portions of adjoining road for the purposes of the strategy in accordance with section [6](#DLM315225), and if so, the portions of road that are proposed to be included:
-- (j) The actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga:
-- (k) The actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on—
-  - (i) The environment; and
-  - (ii) The marketing overseas of New Zealand products:
-- (l) An analysis of the benefits and costs of the strategy (including the reasons why the strategy is more appropriate than relying on the voluntary actions of persons) in relation to each organism to which the strategy would apply:
-- (m) The anticipated costs of implementing the strategy, how those costs are to be funded, and the funding information required to be included by section [77](#DLM315739):
-- (n) The basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the implementation of the strategy, and information concerning the disposal of the proceeds of any receipts arising in the course of implementing the strategy:
-- (o) The powers to be used in accordance with section [55](#DLM315370) to implement the strategy:
-- (p) Where the proposed strategy would affect another pest management strategy, the proposed means of co-ordination:
-- (q) The proposed means for measuring the extent to which the objectives of the strategy are being achieved:
-- (r) The actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- (a) the proposer of the strategy:
+- (b) the organism or organisms to which the strategy is to apply and any other organisms intended to be controlled:
+- (c) in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the reasons for the strategy, including a description of the adverse effects of the organism, or the class or description of organism:
+- (d) the management agency that is to be responsible for implementing the strategy:
+- (e) the proposed period for which the strategy will remain in force:
+- (f) in relation to each organism to which the strategy would apply, or each class or description of organism to which the strategy would apply, the objectives of the strategy and the principal measures proposed to be taken to achieve those objectives:
+- (g) any alternative measures that it would be reasonable to take to achieve the objectives of the strategy and the reasons for preferring the measures specified in accordance with paragraph (f) as the measures proposed to be taken:
+- (h) each proposed strategy rule, an explanation of each proposed rule, and, if it is proposed that a breach of the rule will be an offence under this Act, a statement to that effect:
+- (i) whether land will include portions of adjoining road for the purposes of the strategy in accordance with [section 6](#DLM315225), and if so, the portions of road that are proposed to be included:
+- (j) the actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on the relationship of Maori and their culture and traditions with their ancestral lands, waters, sites, waahi tapu, and taonga:
+- (k) the actual or potential effects, beneficial or detrimental, that the implementation of the strategy might (in the proposer's opinion) have on—
+  - (i) the environment; and
+  - (ii) the marketing overseas of New Zealand products:
+- (l) an analysis of the benefits and costs of the strategy (including the reasons why the strategy is more appropriate than relying on the voluntary actions of persons) in relation to each organism to which the strategy would apply:
+- (m) the anticipated costs of implementing the strategy, how those costs are to be funded, and the funding information required to be included by [section 77](#DLM315739):
+- (n) the basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the implementation of the strategy, and information concerning the disposal of the proceeds of any receipts arising in the course of implementing the strategy:
+- (o) the powers to be used in accordance with [section 55](#DLM315370) to implement the strategy:
+- (p) where the proposed strategy would affect another pest management strategy, the proposed means of co-ordination:
+- (q) the proposed means for measuring the extent to which the objectives of the strategy are being achieved:
+- (r) the actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 (2) *\[Repealed\]*
 
@@ -2394,13 +2240,14 @@ A regional council may refuse to notify a proposal for a strategy under section 
 
 (4) A proposal for a regional pest management strategy shall not be inconsistent with—
 
-- (a) Any national or regional pest management strategy (whether relating to the same region or any other region or regions) concerning the same organism; or
-- (b) Any regulation; or
-- (c) Any regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (a) any national or regional pest management strategy (whether relating to the same region or any other region or regions) concerning the same organism; or
+- (b) any regulation; or
+- (c) any regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, and subsection (2) was repealed, as from 26 November 1997, by section [47](../1997/89-biosecurity-amendment-act-1997.md#DLM416500) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 76(1): substituted, on 26 November 1997, by [section 47](../1997/89-biosecurity-amendment-act-1997.md#DLM416500) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 76(2): repealed, on 26 November 1997, by [section 47](../1997/89-biosecurity-amendment-act-1997.md#DLM416500) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2410,18 +2257,16 @@ A regional council may refuse to notify a proposal for a strategy under section 
 
 A proposal for a regional pest management strategy must specify, in relation to each organism or in relation to each class or description of organism to which the strategy would apply, the following matters:
 
-- (a) The extent to which any persons or persons of any class, kind, or description are likely to benefit from the strategy:
-- (b) The extent (if any) to which any persons or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
-- (c) The rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with sections [90 to 96](#DLM315795),—
-  - (i) The matters required to be specified in accordance with section [93(1)](#DLM316003); and
-  - (ii) How the proposed levy will comply with section [92(1)(d)](#DLM315798), [(e)](#DLM315798), [(f)](#DLM315798), and [(g)](#DLM315798):
-- (d) Whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
+- (a) the extent to which any persons or persons of any class, kind, or description are likely to benefit from the strategy:
+- (b) the extent (if any) to which any persons or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
+- (c) the rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with [sections 90 to 96](#DLM315795),—
+  - (i) the matters required to be specified in accordance with [section 93(1)](#DLM316003); and
+  - (ii) how the proposed levy will comply with [section 92(1)(d), (e), (f), and (g)](#DLM315798):
+- (d) whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c)(i) of the original section 77 was repealed, as from 1 July 1996, by section [3(c)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23). *See* section [6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
-- Paragraph (d) of the original section 77 was repealed, as from 1 July 1996, by section [3(c)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23). *See* section [6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
-- Section 77 was substituted, as from 26 November 1997, by section [48](../1997/89-biosecurity-amendment-act-1997.md#DLM416502) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 77: substituted, on 26 November 1997, by [section 48](../1997/89-biosecurity-amendment-act-1997.md#DLM416502) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2431,38 +2276,40 @@ A proposal for a regional pest management strategy must specify, in relation to 
 
 (1) A regional council must publicly notify a proposed regional pest management strategy—
 
-- (a) By publishing a notice in 1 or more daily newspapers circulating within the council's region; and
-- (b) By giving such further notice, if any, as the regional council considers appropriate having regard to the nature and distribution of the organism concerned and the persons likely to have an interest in the proposal.
+- (a) by publishing a notice in 1 or more daily newspapers circulating within the council's region; and
+- (b) by giving such further notice, if any, as the regional council considers appropriate having regard to the nature and distribution of the organism concerned and the persons likely to have an interest in the proposal.
 
 (2) Every notice under this section must include—
 
-- (a) A description of the proposed strategy:
-- (b) A statement that submissions on the proposed strategy may be made in writing to the regional council by any person:
-- (c) A closing date for submissions (which must not be earlier than 20 working days after notification under this section):
-- (d) A statement that every submission should state—
-  - (i) Those aspects of the proposed strategy that the submission supports; and
-  - (ii) Those aspects of the proposed strategy that the submission opposes; and
-  - (iii) The reasons for the support and opposition identified; and
-  - (iv) Any specific alternatives to the proposed strategy that the person making the submission wishes to recommend; and
-  - (v) Whether the person making the submission wishes to be heard in respect of that submission:
-- (e) A list of the places where a copy of the proposed strategy may be obtained or inspected:
-- (f) An address for submissions.
+- (a) a description of the proposed strategy:
+- (b) a statement that submissions on the proposed strategy may be made in writing to the regional council by any person:
+- (c) a closing date for submissions (which must not be earlier than 20 working days after notification under this section):
+- (d) a statement that every submission should state—
+  - (i) those aspects of the proposed strategy that the submission supports; and
+  - (ii) those aspects of the proposed strategy that the submission opposes; and
+  - (iii) the reasons for the support and opposition identified; and
+  - (iv) any specific alternatives to the proposed strategy that the person making the submission wishes to recommend; and
+  - (v) whether the person making the submission wishes to be heard in respect of that submission:
+- (e) a list of the places where a copy of the proposed strategy may be obtained or inspected:
+- (f) an address for submissions.
 
-(2A) Any person may make a submission to the regional council about a proposed regional pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection [(2)(d)](#DLM315743).
+(2A) Any person may make a submission to the regional council about a proposed regional pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
 
-(3) A regional council shall provide one copy of a proposed pest management strategy without charge to—
+(3) A regional council shall provide 1 copy of a proposed pest management strategy without charge to—
 
-- (a) The responsible Minister and every other Minister whose responsibilities may be affected by the strategy; and
-- (b) All territorial authorities in the region and adjacent local authorities that may be so affected; and
-- (c) The tangata whenua of the area that may be so affected, through iwi authorities and tribal runanga.
+- (a) the responsible Minister and every other Minister whose responsibilities may be affected by the strategy; and
+- (b) all territorial authorities in the region and adjacent local authorities that may be so affected; and
+- (c) the tangata whenua of the area that may be so affected, through iwi authorities and tribal runanga.
 
 (4) A regional council shall make a proposed regional pest management strategy that it has notified available in every place in its region that it considers appropriate, having regard to the nature and distribution of the organism concerned and the persons likely to have an interest in the proposal.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, and subsection (2A) was inserted, as from 26 November 1997, by section [49(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (3)(a) was amended, as from 26 November 1997, by section [49(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “responsible Minister” for the words “Minister of Agriculture”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (4) was amended, as from 26 November 1997, by section [49(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “that it has notified” for the words “prepared by it”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 78(1): substituted, on 26 November 1997, by [section 49(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(2):substituted, on 26 November 1997, by [section 49(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(2A): inserted, on 26 November 1997, by [section 49(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(3)(a): amended, on 26 November 1997, by [section 49(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(4): amended, on 26 November 1997, by [section 49(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416504) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2474,8 +2321,8 @@ A proposal for a regional pest management strategy must specify, in relation to 
 
 (2) The council shall pay the hearings commissioner—
 
-- (a) Remuneration by way of fees, salary, or allowances; and
-- (b) Travelling allowances and travelling expenses in respect of time spent travelling for the purposes of the inquiry,—
+- (a) remuneration by way of fees, salary, or allowances; and
+- (b) travelling allowances and travelling expenses in respect of time spent travelling for the purposes of the inquiry,—
 
 as the council agrees with the commissioner.
 
@@ -2483,11 +2330,11 @@ as the council agrees with the commissioner.
 
 #### 79A Summary of submission, notification, and conduct of hearing
 
-Every proposal for a regional pest management strategy must be subject to an inquiry, Schedule [2](#DLM317115) applies in respect of that inquiry as though the inquiry were undertaken by a board of inquiry, and every person who made a submission on that proposed regional pest management strategy has the right to be heard at the inquiry.
+Every proposal for a regional pest management strategy must be subject to an inquiry, [Schedule 2](#DLM317115) applies in respect of that inquiry as though the inquiry were undertaken by a board of inquiry, and every person who made a submission on that proposed regional pest management strategy has the right to be heard at the inquiry.
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 79A: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2497,17 +2344,17 @@ Every proposal for a regional pest management strategy must be subject to an inq
 
 (1) In considering a proposed regional pest management strategy, a regional council—
 
-- (a) Must have regard to—
-  - (i) All submissions; and
-  - (ii) All relevant provisions of this Part; and
-  - (iii) A report on the proposed regional pest management strategy made to it by its principal officer; and
-  - (iv) Any report and any recommendations of a hearings commissioner; and
-- (b) Where the strategy includes provision for funding, the strategy in accordance with section [97](#DLM316025) must have regard to—
-  - (i) The extent to which the proposal for the pest management strategy gave notice of the intention to provide in the strategy for wholly or partially funding the strategy in accordance with section [97](#DLM316025); and
+- (a) must have regard to—
+  - (i) all submissions; and
+  - (ii) all relevant provisions of this Part; and
+  - (iii) a report on the proposed regional pest management strategy made to it by its principal officer; and
+  - (iv) any report and any recommendations of a hearings commissioner; and
+- (b) where the strategy includes provision for funding, the strategy in accordance with [section 97](#DLM316025) must have regard to—
+  - (i) the extent to which the proposal for the pest management strategy gave notice of the intention to provide in the strategy for wholly or partially funding the strategy in accordance with [section 97](#DLM316025); and
   - (ii) the extent of consultation with the ratepayers for the rating units on which the rate or rates are likely to be assessed and the views of those ratepayers; and
-  - (iii) All views expressed to the regional council by any other person concerning the proposal to fund the strategy in accordance with section [97](#DLM316025); and
-  - (iv) All other relevant matters known to the council; and
-- (c) Must be satisfied on reasonable grounds of the matters in section [72(1)](#DLM315723).
+  - (iii) all views expressed to the regional council by any other person concerning the proposal to fund the strategy in accordance with [section 97](#DLM316025); and
+  - (iv) all other relevant matters known to the council; and
+- (c) must be satisfied on reasonable grounds of the matters in [section 72(1)](#DLM315723).
 
 (2) On completion of its consideration, the council must prepare a written report on the proposed regional pest management strategy and the matters raised by the submissions, and must give its decision which must include the regional pest management strategy and the reasons for accepting or rejecting any submissions or group of submissions.
 
@@ -2517,8 +2364,8 @@ Every proposal for a regional pest management strategy must be subject to an inq
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(b)(ii) was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision.
+- Section 79B: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 79B(1)(b)(ii): substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -2530,7 +2377,7 @@ At the same time as a regional council gives public notice of its decision, it m
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 79C: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2540,25 +2387,25 @@ At the same time as a regional council gives public notice of its decision, it m
 
 (1) Any person who made a submission on a proposed regional pest management strategy may refer to the Environment Court—
 
-- (a) Any provision included in the proposed regional pest management strategy, or a provision which the decision on submissions proposes to include in the regional pest management strategy; or
-- (b) Any matter excluded from the proposed regional pest management strategy, or a provision which the decision on submissions proposes to exclude from the regional pest management strategy,—
+- (a) any provision included in the proposed regional pest management strategy, or a provision which the decision on submissions proposes to include in the regional pest management strategy; or
+- (b) any matter excluded from the proposed regional pest management strategy, or a provision which the decision on submissions proposes to exclude from the regional pest management strategy,—
 
 if that person referred to that provision or matter in that person's submission on the proposed regional pest management strategy.
 
 (2) Any reference to the Environment Court under this section must be lodged with the Environment Court within 15 working days of service of the decision of the regional council and must state—
 
-- (a) The reasons for the reference and relief sought; and
-- (b) The address for service of the person who made the reference; and
-- (c) Any other matters required by regulations.
+- (a) the reasons for the reference and relief sought; and
+- (b) the address for service of the person who made the reference; and
+- (c) any other matters required by regulations.
 
 (3) A person who makes a reference to the Environment Court under this section must serve a copy of the notice within 5 working days after the reference is lodged with the Environment Court, on—
 
-- (a) The regional council; and
-- (b) Every person who made a submission on that provision or matter.
+- (a) the regional council; and
+- (b) every person who made a submission on that provision or matter.
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 79D: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2572,7 +2419,7 @@ if that person referred to that provision or matter in that person's submission 
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 79E: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2588,7 +2435,7 @@ if that person referred to that provision or matter in that person's submission 
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 79F: inserted, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2598,7 +2445,7 @@ if that person referred to that provision or matter in that person's submission 
 
 <details><summary>Amendment history</summary>
 
-- Sections 79A to 79F were inserted, and section 80 was repealed, as from 26 November 1997, by section [50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 80: repealed, on 26 November 1997, by [section 50(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2610,21 +2457,21 @@ if that person referred to that provision or matter in that person's submission 
 
 A regional pest management strategy must specify the following matters:
 
-- (a) The pest or pests to be managed or eradicated:
+- (a) the pest or pests to be managed or eradicated:
 - (b) the objectives of the strategy, and a general description of the principal measures to be taken to implement the strategy:
-- (c) The management agency that is responsible for implementing the strategy:
-- (d) The period for which the strategy will remain in force:
-- (e) The powers to be used in accordance with section [55](#DLM315370) to implement the strategy:
-- (f) The strategy rules, if any, made in accordance with this Act:
-- (g) The portions of road, if any, that are included as adjoining land, in accordance with section [6](#DLM315225), for the purposes of the strategy:
-- (h) The basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the strategy:
-- (i) The sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources may be used to implement the strategy:
-- (j) The actions (including the making of contributions towards the costs of implementation) that may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- (c) the management agency that is responsible for implementing the strategy:
+- (d) the period for which the strategy will remain in force:
+- (e) the powers to be used in accordance with [section 55](#DLM315370) to implement the strategy:
+- (f) the strategy rules, if any, made in accordance with this Act:
+- (g) the portions of road, if any, that are included as adjoining land, in accordance with [section 6](#DLM315225), for the purposes of the strategy:
+- (h) the basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the strategy:
+- (i) the sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources may be used to implement the strategy:
+- (j) the actions (including the making of contributions towards the costs of implementation) that may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 <details><summary>Amendment history</summary>
 
-- Sections 80A to 80D were inserted, as from 26 November 1997, by section [51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Paragraph (b) was substituted by section [8(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199740) Biosecurity Amendment Act 2003 (2003 No 38) with application only to regional pest management strategies made as from 8 July 2003.
+- Section 80A: inserted, on 26 November 1997, by [section 51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 80A(b): substituted by [section 8(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199740) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -2632,35 +2479,35 @@ A regional pest management strategy must specify the following matters:
 
 #### 80B Strategy rules
 
-(1) A pest management strategy made under section [79F](#DLM315759) may include rules for all or any of the following purposes:
+(1) A pest management strategy made under [section 79F](#DLM315759) may include rules for all or any of the following purposes:
 
-- (a) Requiring any person to take specified actions which will enable the management agency to determine or monitor the presence or distribution of the pest or any pest agent:
-- (b) Requiring any person to keep records of actions taken in accordance with rules made under this section and to send specified information based on those records to the management agency:
-- (c) Requiring the identification of specified goods:
-- (d) Prohibiting or regulating specified methods that may be used in the management of the pest:
-- (e) Prohibiting or regulating activities which may affect measures taken to implement the strategy:
-- (f) Requiring audits or inspections of specified actions:
-- (g) Specifying, for the purposes of section [52(a)](#DLM315361), the circumstances in which the pest may be communicated, released, or otherwise spread:
-- (h) Requiring the occupier of any place to take specified actions to control or eradicate the pest or a specified pest agent on that place:
-- (i) Requiring the occupier of any place to take specified actions to control or eradicate the habitat of the pest or the habitat of a specified pest agent on that place:
-- (j) Prohibiting or regulating specified activities by the occupier of a place where those activities will promote the habitat of the pest on that place:
-- (k) Requiring the occupier of a place to carry out specified activities to promote the presence of organisms that assist in the control of the pest on that place:
-- (l) Prohibiting or regulating specified activities by the occupier of a place, which deter the presence on that place of organisms that assist in the control of the pest:
-- (m) Requiring the occupier of any place to carry out specified treatments or procedures to assist in preventing the spread of the pest:
-- (n) Requiring the owners or persons in charge of goods to carry out specified treatments or procedures to assist in preventing the spread of the pest:
-- (o) Requiring the destruction of goods in circumstances where the goods may contain or harbour the pest, or otherwise pose a risk of spreading the pest:
-- (p) Prohibiting or regulating specified uses of goods that may promote the spread or survival of the pest:
-- (q) Prohibiting or regulating the holding or disposal of organic material:
-- (r) Prohibiting or regulating the use of specified practices in the management of organisms that may promote the spread or survival of the pest:
-- (s) Prohibiting or regulating the movement of goods that may contain or harbour the pest or otherwise pose a risk of spreading the pest.
+- (a) requiring any person to take specified actions which will enable the management agency to determine or monitor the presence or distribution of the pest or any pest agent:
+- (b) requiring any person to keep records of actions taken in accordance with rules made under this section and to send specified information based on those records to the management agency:
+- (c) requiring the identification of specified goods:
+- (d) prohibiting or regulating specified methods that may be used in the management of the pest:
+- (e) prohibiting or regulating activities which may affect measures taken to implement the strategy:
+- (f) requiring audits or inspections of specified actions:
+- (g) specifying, for the purposes of [section 52(a)](#DLM315361), the circumstances in which the pest may be communicated, released, or otherwise spread:
+- (h) requiring the occupier of any place to take specified actions to control or eradicate the pest or a specified pest agent on that place:
+- (i) requiring the occupier of any place to take specified actions to control or eradicate the habitat of the pest or the habitat of a specified pest agent on that place:
+- (j) prohibiting or regulating specified activities by the occupier of a place where those activities will promote the habitat of the pest on that place:
+- (k) requiring the occupier of a place to carry out specified activities to promote the presence of organisms that assist in the control of the pest on that place:
+- (l) prohibiting or regulating specified activities by the occupier of a place, which deter the presence on that place of organisms that assist in the control of the pest:
+- (m) requiring the occupier of any place to carry out specified treatments or procedures to assist in preventing the spread of the pest:
+- (n) requiring the owners or persons in charge of goods to carry out specified treatments or procedures to assist in preventing the spread of the pest:
+- (o) requiring the destruction of goods in circumstances where the goods may contain or harbour the pest, or otherwise pose a risk of spreading the pest:
+- (p) prohibiting or regulating specified uses of goods that may promote the spread or survival of the pest:
+- (q) prohibiting or regulating the holding or disposal of organic material:
+- (r) prohibiting or regulating the use of specified practices in the management of organisms that may promote the spread or survival of the pest:
+- (s) prohibiting or regulating the movement of goods that may contain or harbour the pest or otherwise pose a risk of spreading the pest.
 
-(2) A rule may provide that no exemptions from any requirement of the rule may be granted under section [80D](#DLM315770).
+(2) A rule may provide that no exemptions from any requirement of the rule may be granted under [section 80D](#DLM315770).
 
 (3) A rule may—
 
-- (a) Apply generally throughout the region or within a specified part or parts of the region:
-- (b) Apply generally or with respect to different classes of persons, places, goods, or other things:
-- (c) Apply generally or at any specified time of each year.
+- (a) apply generally throughout the region or within a specified part or parts of the region:
+- (b) apply generally or with respect to different classes of persons, places, goods, or other things:
+- (c) apply generally or at any specified time of each year.
 
 (4) Where a rule applies to a specified part or parts of the region, other rules relating to the same subject matter may be made for other specified parts of the region.
 
@@ -2668,13 +2515,13 @@ A regional pest management strategy must specify the following matters:
 
 (6) In the event of an inconsistency between regulations made under this or any other Act or the rules in a national pest management strategy, and the rules in a regional pest management strategy, the regulations or rules in a national pest management strategy prevail.
 
-(7) A rule may specify that a breach of the rule creates an offence under section [154(r)](#DLM316713).
+(7) A rule may specify that a breach of the rule creates an offence under [section 154(r)](#DLM316713).
 
 (8) Notwithstanding any rule of law to the contrary, a strategy rule may not be declared invalid for unreasonableness.
 
 <details><summary>Amendment history</summary>
 
-- Sections 80A to 80D were inserted, as from 26 November 1997, by section [51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 80B: inserted, on 26 November 1997, by [section 51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2690,7 +2537,7 @@ A regional pest management strategy must specify the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Sections 80A to 80D were inserted, as from 26 November 1997, by section [51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 80C: inserted, on 26 November 1997, by [section 51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2702,10 +2549,10 @@ A regional pest management strategy must specify the following matters:
 
 (2) Before granting an exemption under this section, the regional council must be satisfied in the circumstances of each case that—
 
-- (a) The requirement has been substantially complied with and that further compliance is unnecessary; or
-- (b) The action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
-- (c) The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
-- (d) Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
+- (a) the requirement has been substantially complied with and that further compliance is unnecessary; or
+- (b) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
+- (c) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
+- (d) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case,—
 
 and that the granting of the exemption will not significantly prejudice the attainment of the objectives of the strategy.
 
@@ -2717,7 +2564,7 @@ and that the granting of the exemption will not significantly prejudice the atta
 
 <details><summary>Amendment history</summary>
 
-- Sections 80A to 80D were inserted, as from 26 November 1997, by section [51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 80D: inserted, on 26 November 1997, by [section 51](../1997/89-biosecurity-amendment-act-1997.md#DLM416512) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2729,7 +2576,7 @@ Except as otherwise provided in this Act, the [Local Government Act 2002](../200
 
 <details><summary>Amendment history</summary>
 
-- Section 81 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Government Act 2002” for the words “Part 16A of the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- Section 81: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2737,16 +2584,16 @@ Except as otherwise provided in this Act, the [Local Government Act 2002](../200
 
 #### 82 Powers that may not be delegated
 
-A regional council is not capable of delegating (whether under clause [32](../2002/84-local-government-act-2002.md#DLM176007) of Schedule 7 of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or any other provision of that Act or any other Act)—
+A regional council is not capable of delegating (whether under [clause 32](../2002/84-local-government-act-2002.md#DLM176007) of Schedule 7 of the Local Government Act 2002 or any other provision of that Act or any other Act)—
 
 - (a) the power to appoint a hearings commissioner to inquire into and report on a proposal for a regional pest management strategy it has notified; or
 - (b) the power to make, review, amend, or revoke a regional pest management strategy; or
-- (c) the power to declare a small-scale management programme under section [100](#DLM316044)
+- (c) the power to declare a small-scale management programme under [section 100](#DLM316044)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) and (c) were substituted, as from 26 November 1997, by section [52](../1997/89-biosecurity-amendment-act-1997.md#DLM416517) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Section 82 was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- Section 82(2)(b): substituted, on 26 November 1997, by [section 52](../1997/89-biosecurity-amendment-act-1997.md#DLM416517) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 82: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2756,24 +2603,24 @@ A regional council is not capable of delegating (whether under clause [32](../20
 
 (1) Any 2 or more regional councils may separately notify and make a joint regional pest management strategy; and in that case,—
 
-- (a) The strategy shall indicate—
-  - (i) Whether it is to be implemented by all the councils, some of them only, or only 1 of them; and
-  - (ii) If it is to be implemented by 2 or more councils, the extent (if any) to which those councils are to be empowered to implement it outside their own regions; and
-- (b) The strategy shall not have effect unless made by all the councils; and
-- (c) Subject to subsection [(2)](#DLM315777) of this section, if the strategy is made, it shall have effect, and this Act shall have effect in relation to it,—
-  - (i) In the case of a strategy to be implemented by 1 council only, as if the regions of the councils are a single region, whose council that 1 council is; and
+- (a) the strategy shall indicate—
+  - (i) whether it is to be implemented by all the councils, some of them only, or only 1 of them; and
+  - (ii) if it is to be implemented by 2 or more councils, the extent (if any) to which those councils are to be empowered to implement it outside their own regions; and
+- (b) the strategy shall not have effect unless made by all the councils; and
+- (c) subject to subsection (2) of this section, if the strategy is made, it shall have effect, and this Act shall have effect in relation to it,—
+  - (i) in the case of a strategy to be implemented by 1 council only, as if the regions of the councils are a single region, whose council that 1 council is; and
   - (ii) In the case of a strategy to be administered by 2 or more councils, as if each of those councils, and the principal officer of each of those councils, is, to the extent specified in the strategy, capable of exercising in the region of another of the councils that jointly proposed it the powers that would be exercisable under or in respect of the strategy if it were a strategy to be implemented by that council only; and
-- (d) Except as provided in paragraphs [(a) to (c)](#DLM315777) of this subsection,—
-  - (i) This Act shall have effect; and
-  - (ii) If made, the strategy shall be implemented,—
+- (d) except as provided in paragraphs (a) to (c) of this subsection,—
+  - (i) this Act shall have effect; and
+  - (ii) if made, the strategy shall be implemented,—
 
   accordingly.
 
-(2) Nothing in subsection [(1)(c)](#DLM315777) of this section limits or affects the powers of a regional council in relation to the amendment or revocation of a regional pest management strategy.
+(2) Nothing in subsection (1)(c) of this section limits or affects the powers of a regional council in relation to the amendment or revocation of a regional pest management strategy.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [53](../1997/89-biosecurity-amendment-act-1997.md#DLM416519) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “notify and make” for the words “propose and approve”, by omitting from subs (1)(b) the word “proposed”, and by substituting the word “made” for the word “approved”, wherever it occurs. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 83(1): amended, on 26 November 1997, by [section 53](../1997/89-biosecurity-amendment-act-1997.md#DLM416519) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2789,9 +2636,9 @@ A regional council is not capable of delegating (whether under clause [32](../20
 
 (3) In determining who shall be the management agency for a pest management strategy, the Minister or regional council, as the case may be, shall take into consideration—
 
-- (a) The need for accountability to those persons who will provide the funds to implement the strategy; and
-- (b) The acceptability of the agency to those persons who will provide the funds to implement the strategy and those who will be subject to management provisions under the strategy; and
-- (c) The capacity of the agency, including the competence and expertise of its employees and contractors available to it, to manage the strategy.
+- (a) the need for accountability to those persons who will provide the funds to implement the strategy; and
+- (b) the acceptability of the agency to those persons who will provide the funds to implement the strategy and those who will be subject to management provisions under the strategy; and
+- (c) the capacity of the agency, including the competence and expertise of its employees and contractors available to it, to manage the strategy.
 
 (4) If a management agency for a pest management strategy resigns by notice in writing to the Minister or regional council, or goes into liquidation, or ceases to exist, the Minister or regional council, as the case may be, may, without following the required procedure for amending the strategy, appoint some other qualified body to be the management agency for that strategy and shall publicly notify any such appointment.
 
@@ -2801,36 +2648,38 @@ A regional council is not capable of delegating (whether under clause [32](../20
 
 (1) The management agency for every pest management strategy shall—
 
-- (a) Within 3 months after the strategy is made, prepare an operational plan for its implementation; and
-- (b) Review the operational plan annually, and, if the agency thinks fit, amend it; and
-- (c) Prepare a report on the operational plan and its implementation not later than 5 months after the end of each financial year; and
-- (d) Make copies of the operational plan and report on its implementation available to the public at cost.
+- (a) within 3 months after the strategy is made, prepare an operational plan for its implementation; and
+- (b) review the operational plan annually, and, if the agency thinks fit, amend it; and
+- (c) prepare a report on the operational plan and its implementation not later than 5 months after the end of each financial year; and
+- (d) make copies of the operational plan and report on its implementation available to the public at cost.
 
-(2) The report required by subsection [(1)(c)](#DLM315781) of this section to be prepared in respect of an operational plan may form part of a regional council's annual report; but in that case—
+(2) The report required by subsection (1)(c) of this section to be prepared in respect of an operational plan may form part of a regional council's annual report; but in that case—
 
-- (a) The council may make it available to the public by supplying only an extract from the annual report; and
-- (b) Whatever form it may be made available in, the council shall charge the public no more than the cost of supplying such an extract.
+- (a) the council may make it available to the public by supplying only an extract from the annual report; and
+- (b) whatever form it may be made available in, the council shall charge the public no more than the cost of supplying such an extract.
 
-(3) The management agency for a pest management strategy shall supply copies of every operational plan prepared under subsection [(1)(a)](#DLM315781) of this section, every operational plan amended under subsection [(1)(b)](#DLM315781) of this section, and every report prepared under subsection [(1)(c)](#DLM315781) of this section, to—
+(3) The management agency for a pest management strategy shall supply copies of every operational plan prepared under subsection (1)(a) of this section, every operational plan amended under subsection (1)(b) of this section, and every report prepared under subsection (1)(c) of this section, to—
 
-- (a) The responsible Minister; and
-- (b) In the case of a national pest management strategy, the Minister who recommended the Order in Council making the pest management strategy; and
-- (c) In the case of a regional pest management strategy, every regional council that made it.
+- (a) the responsible Minister; and
+- (b) in the case of a national pest management strategy, the Minister who recommended the Order in Council making the pest management strategy; and
+- (c) in the case of a regional pest management strategy, every regional council that made it.
 
 (4) The Minister who recommended the making of the Order in Council making the strategy (in the case of a national pest management strategy) and the regional council that made the strategy (in the case of a regional pest management strategy) may,—
 
-- (a) At any time before being notified under subsection [(3)](#DLM315781) of the preparation or amendment of an operational plan; or
-- (b) Not later than 20 working days after being so notified,—
+- (a) at any time before being notified under subsection (3) of the preparation or amendment of an operational plan; or
+- (b) not later than 20 working days after being so notified,—
 
 give the management agency written notice that the Minister or the regional council (as the case may be) intends to disallow the plan or any part of the plan on the grounds that the Minister or the regional council believes that the plan or that part of the plan is inconsistent with the strategy.
 
-(5) Unless the Minister or regional council later gives the management agency concerned written notice that the Minister or regional council is now prepared to allow the plan, or a part of a plan, in respect of which the Minister or the regional council gave the agency notice under subsection [(4)](#DLM315781), the plan or part of a plan is of no effect.
+(5) Unless the Minister or regional council later gives the management agency concerned written notice that the Minister or regional council is now prepared to allow the plan, or a part of a plan, in respect of which the Minister or the regional council gave the agency notice under subsection (4), the plan or part of a plan is of no effect.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [54(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “made” for the word “approved”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (3)(b) was substituted, and subsection (3)(c) was amended by substituting the word “made” for the word “approved”, as from 26 November 1997, by section [54(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsections (4) and (5) were substituted, as from 26 November 1997, by section [54(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) and [(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 85(1): amended, on 26 November 1997, by [section 54(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(3)(b): substituted, on 26 November 1997, by [section 54(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(3)(c): amended, on 26 November 1997, by [section 54(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(4): substituted, on 26 November 1997, by [section 54(3) and (4)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 85(5): substituted, on 26 November 1997, by [section 54(3) and (4)](../1997/89-biosecurity-amendment-act-1997.md#DLM416520) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2840,28 +2689,28 @@ give the management agency written notice that the Minister or the regional coun
 
 (1) A pest management strategy shall not provide for or permit the payment of compensation to a person—
 
-- (a) In respect of income derived from feral or wild organisms and adversely affected by the implementation of the strategy; or
-- (b) Who fails to comply with the strategy; or
-- (c) In respect of loss suffered before the time when an inspector or authorised person establishes the presence of the pest on the premises of the person.
+- (a) in respect of income derived from feral or wild organisms and adversely affected by the implementation of the strategy; or
+- (b) who fails to comply with the strategy; or
+- (c) in respect of loss suffered before the time when an inspector or authorised person establishes the presence of the pest on the premises of the person.
 
 (2) A pest management strategy may provide for or permit the payment of compensation to a person who at the time an organism is declared to be a pest is deriving income from domesticated organisms of the species whose feral or wild population is a pest and whose organisms are necessarily destroyed in the course of implementing the strategy.
 
-(3) Subject to subsection [(4)](#DLM315785) of this section, where—
+(3) Subject to subsection (4) of this section, where—
 
-- (a) Any person owns domesticated organisms—
-  - (i) That are infected by a pest to which a pest management strategy relates; or
-  - (ii) That are pest agents in relation to such a pest; or
-  - (iii) Whose feral or wild population is such a pest; and
-- (b) Any of those organisms are necessarily destroyed in the course of implementing the strategy; and
-- (c) There are net proceeds available from the disposal of the organisms destroyed,—
+- (a) any person owns domesticated organisms—
+  - (i) that are infected by a pest to which a pest management strategy relates; or
+  - (ii) that are pest agents in relation to such a pest; or
+  - (iii) whose feral or wild population is such a pest; and
+- (b) any of those organisms are necessarily destroyed in the course of implementing the strategy; and
+- (c) there are net proceeds available from the disposal of the organisms destroyed,—
 
-subsection [(4)](#DLM315785) of this section applies to those net proceeds.
+subsection (4) of this section applies to those net proceeds.
 
 (4) Net proceeds to which this subsection applies—
 
-- (a) If the pest management strategy concerned does not provide for the payment of compensation to the owner of organisms destroyed, shall be paid to the owner:
-- (b) If the compensation payable to the owner under the strategy is less than those proceeds, shall be paid to the owner instead of compensation:
-- (c) Except as provided in paragraphs [(a)](#DLM315785) and [(b)](#DLM315785) of this subsection, shall be retained by the management agency concerned.
+- (a) if the pest management strategy concerned does not provide for the payment of compensation to the owner of organisms destroyed, shall be paid to the owner:
+- (b) if the compensation payable to the owner under the strategy is less than those proceeds, shall be paid to the owner instead of compensation:
+- (c) except as provided in paragraphs (a) and (b) of this subsection, shall be retained by the management agency concerned.
 
 (5) Any dispute concerning the eligibility for or amount of compensation shall be submitted to arbitration.
 
@@ -2873,8 +2722,8 @@ subsection [(4)](#DLM315785) of this section applies to those net proceeds.
 
 (2) The Governor-General may, by Order in Council, approve the application of a regional pest management strategy or any part of it to the Crown; and—
 
-- (a) Except to the extent that such an order so provides, the strategy shall not have the effect of imposing costs or obligations on the Crown; and
-- (b) Where a strategy has been amended, it shall not have the effect of imposing costs or obligations on the Crown in addition to those previously provided for except to the extent that a further such order so provides.
+- (a) except to the extent that such an order so provides, the strategy shall not have the effect of imposing costs or obligations on the Crown; and
+- (b) where a strategy has been amended, it shall not have the effect of imposing costs or obligations on the Crown in addition to those previously provided for except to the extent that a further such order so provides.
 
 <a id="DLM315787"></a>
 
@@ -2884,44 +2733,44 @@ subsection [(4)](#DLM315785) of this section applies to those net proceeds.
 
 (2) A pest management strategy ceases to have effect—
 
-- (a) When the Minister or regional council declares by public notice that the purpose of the strategy has been achieved; or
-- (b) After the expiry of the period specified in the strategy; or
-- (c) When, following a review carried out in accordance with this section, the strategy is revoked,—
+- (a) when the Minister or regional council declares by public notice that the purpose of the strategy has been achieved; or
+- (b) after the expiry of the period specified in the strategy; or
+- (c) when, following a review carried out in accordance with this section, the strategy is revoked,—
 
 whichever event occurs first.
 
 (3) The Minister or a regional council may review a pest management strategy in accordance with this section at any time—
 
-- (a) If the Minister or regional council has reason to believe that the strategy is failing to achieve its purposes; or
-- (b) If the Minister or regional council has reason to believe that relevant circumstances have changed to a significant extent since the strategy commenced; or
-- (c) If the strategy is due to expire in less than 12 months and—
-  - (i) Any person requests the Minister or regional council to notify a proposal to extend the duration of the strategy; or
-  - (ii) The Minister or regional council proposes to extend the duration of the strategy—
+- (a) if the Minister or regional council has reason to believe that the strategy is failing to achieve its purposes; or
+- (b) if the Minister or regional council has reason to believe that relevant circumstances have changed to a significant extent since the strategy commenced; or
+- (c) if the strategy is due to expire in less than 12 months and—
+  - (i) any person requests the Minister or regional council to notify a proposal to extend the duration of the strategy; or
+  - (ii) the Minister or regional council proposes to extend the duration of the strategy—
 
 and may, following the review, amend or revoke the strategy in accordance with this section, or leave the strategy unchanged.
 
 (4) Where the review of a pest management strategy has commenced in accordance with this section and that strategy would otherwise expire in accordance with the terms of the strategy during the review, that strategy continues in force until amended or revoked on completion of the review, including the completion of any rights of appeal.
 
-(5) Where any person requests the Minister or regional council to notify a proposal to extend the duration of a strategy in accordance with subsection [(3)(c)(i)](#DLM315787)—
+(5) Where any person requests the Minister or regional council to notify a proposal to extend the duration of a strategy in accordance with subsection (3)(c)(i)—
 
-- (a) The Minister or regional council may refuse to notify a proposal if the provisions of sections [59](#DLM315384) or [75](#DLM315733) (as the case may be) apply:
-- (b) The review may be processed only so far as the costs of the review are met by that person.
+- (a) the Minister or regional council may refuse to notify a proposal if the provisions of [sections 59](#DLM315384) or [75](#DLM315733) (as the case may be) apply:
+- (b) the review may be processed only so far as the costs of the review are met by that person.
 
 (6) Where a pest management strategy has been in force for 5 years or more and it is more than 5 years since the strategy has been reviewed in accordance with this section, the Minister or regional council must proceed to review the strategy in accordance with this section and may, following the review, amend or revoke the strategy in accordance with this section, or leave the strategy unchanged; and this review is a cost of the strategy.
 
-(7) A review of a national pest management strategy is commenced by a proposal notified in accordance with section [62](#DLM315390) and the provisions of sections [63 to 70](#DLM315394) apply to that review with any necessary modifications.
+(7) A review of a national pest management strategy is commenced by a proposal notified in accordance with [section 62](#DLM315390) and the provisions of [sections 63 to 70](#DLM315394) apply to that review with any necessary modifications.
 
-(8) A review of a regional pest management strategy is commenced by a proposal notified in accordance with section [78](#DLM315743) and the provisions of sections [79 to 83](#DLM315747) apply to that review with any necessary modifications.
+(8) A review of a regional pest management strategy is commenced by a proposal notified in accordance with [section 78](#DLM315743) and the provisions of [sections 79 to 83](#DLM315747) apply to that review with any necessary modifications.
 
 (9) A proposal must state whether it is proposed that the strategy be amended or revoked or left unchanged, the proposed amendments, if any, in full, and the reasons for the proposed result of the review.
 
 (10) Every notification of a proposal for a review must—
 
-- (a) Describe the proposed result of the review; and
-- (b) State where the proposal can be inspected; and
-- (c) Include a statement that submissions on the proposal may be made in writing by any person to the Minister or regional council, as the case may be; and
-- (d) Include a closing date for submissions (which is not earlier than 20 working days after public notice of the proposal is given); and
-- (e) Include a statement that every submission should state whether the person making the submission wishes to be heard in respect of that submission if an inquiry is held.
+- (a) describe the proposed result of the review; and
+- (b) state where the proposal can be inspected; and
+- (c) include a statement that submissions on the proposal may be made in writing by any person to the Minister or regional council, as the case may be; and
+- (d) include a closing date for submissions (which is not earlier than 20 working days after public notice of the proposal is given); and
+- (e) include a statement that every submission should state whether the person making the submission wishes to be heard in respect of that submission if an inquiry is held.
 
 (11) On completion of the review the Governor-General may, by Order in Council made on the recommendation of a Minister, amend or revoke a national pest management strategy; and in that event the Minister must present a copy of the order, and where appropriate the strategy as amended, to the House of Representatives.
 
@@ -2929,11 +2778,11 @@ and may, following the review, amend or revoke the strategy in accordance with t
 
 (13) On completion of the review a regional council may, by affixing the common seal of the council, amend or revoke a regional pest management strategy.
 
-(14) The regional council must provide one copy of each amended regional pest management strategy made by the regional council to every public library in its area.
+(14) The regional council must provide 1 copy of each amended regional pest management strategy made by the regional council to every public library in its area.
 
 <details><summary>Amendment history</summary>
 
-- Section 88 was substituted, as from 26 November 1997, by section [55](../1997/89-biosecurity-amendment-act-1997.md#DLM416521) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies.
+- Section 88: substituted, on 26 November 1997, by [section 55](../1997/89-biosecurity-amendment-act-1997.md#DLM416521) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2941,11 +2790,11 @@ and may, following the review, amend or revoke the strategy in accordance with t
 
 #### 88A Minor changes to strategy
 
-(1) Subject to subsection [(4)](#DLM315791), a national pest management strategy may be amended from time to time, on the recommendation of the Minister, by the Governor-General by Order in Council without a review of the strategy under section [88](#DLM315787).
+(1) Subject to subsection (4), a national pest management strategy may be amended from time to time, on the recommendation of the Minister, by the Governor-General by Order in Council without a review of the strategy under [section 88](#DLM315787).
 
 (2) An order made under this section is deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-(3) Subject to subsection [(4)](#DLM315791), a regional pest management strategy may be amended from time to time by a regional council by resolution without a review of the strategy in accordance with section [88](#DLM315787).
+(3) Subject to subsection (4), a regional pest management strategy may be amended from time to time by a regional council by resolution without a review of the strategy in accordance with [section 88](#DLM315787).
 
 (4) A strategy may be amended in accordance with this section only if the Minister or regional council is satisfied that the amendment will not have any significant effect on the rights and obligations (including obligations to contribute to the costs of the strategy) of any person.
 
@@ -2953,7 +2802,7 @@ and may, following the review, amend or revoke the strategy in accordance with t
 
 <details><summary>Amendment history</summary>
 
-- Section 88A was inserted, as from 26 November 1997, by section [56](../1997/89-biosecurity-amendment-act-1997.md#DLM416525) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies.
+- Section 88A: inserted, on 26 November 1997, by [section 56](../1997/89-biosecurity-amendment-act-1997.md#DLM416525) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2969,13 +2818,13 @@ A pest management strategy may relate to 2 or more pests, and may provide for di
 
 #### 90 Strategy may impose levy
 
-(1) Subject to section [92](#DLM315798) of this Act, the Governor-General may, by Order in Council made on the recommendation of **a Minister**, impose a levy payable to a management agency for the purposes of wholly or partially funding the implementation of a pest management strategy.
+(1) Subject to [section 92](#DLM315798) of this Act, the Governor-General may, by Order in Council made on the recommendation of **a Minister**, impose a levy payable to a management agency for the purposes of wholly or partially funding the implementation of a pest management strategy.
 
-(2) Every order under subsection [(1)](#DLM315795) of this section shall be deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(2) Every order under subsection (1) of this section shall be deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [57](../1997/89-biosecurity-amendment-act-1997.md#DLM416529) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the responsible Minister”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, and section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies.
+- Section 90(1): amended, on 26 November 1997, by [section 57](../1997/89-biosecurity-amendment-act-1997.md#DLM416529) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2983,17 +2832,17 @@ A pest management strategy may relate to 2 or more pests, and may provide for di
 
 #### 91 Orders to be confirmed
 
-(1) Where in any year an order under section [90(1)](#DLM315795) of this Act has been made on or after the 1st day of January and before the 1st day of July, and—
+(1) Where in any year an order under [section 90(1)](#DLM315795) of this Act has been made on or after the 1st day of January and before the 1st day of July, and—
 
-- (a) Has not been revoked with effect on or before the 1st day of July in the next year; and
-- (b) Has not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) has not been revoked with effect on or before the 1st day of July in the next year; and
+- (b) has not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 it shall be deemed to have been revoked with the close of the 30th day of June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-(2) Where in any year an order under section [90(1)](#DLM315795) of this Act has been made after the 30th day of June and on or before the 31st day of December, and—
+(2) Where in any year an order under [section 90(1)](#DLM315795) of this Act has been made after the 30th day of June and on or before the 31st day of December, and—
 
-- (a) Has not been revoked with effect on or before the 1st day of January in the year after the next year; and
-- (b) Has not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) has not been revoked with effect on or before the 1st day of January in the year after the next year; and
+- (b) has not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 it shall be deemed to have been revoked with the close of the 31st day of December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
@@ -3001,29 +2850,31 @@ it shall be deemed to have been revoked with the close of the 31st day of Decemb
 
 #### 92 Restrictions on levies
 
-(1) A Minister shall not recommend the making of an order under section [90(1)](#DLM315795) of this Act in respect of the management agency under any pest management strategy unless the Minister is satisfied, on the basis of information and evidence that the Minister regards as satisfactory, that—
+(1) A Minister shall not recommend the making of an order under [section 90(1)](#DLM315795) of this Act in respect of the management agency under any pest management strategy unless the Minister is satisfied, on the basis of information and evidence that the Minister regards as satisfactory, that—
 
-- (a) Persons likely to be affected by the payment or collection of the levy have been consulted; and
-- (b) Persons opposing the levy's imposition have had a reasonable opportunity to put their views to the Minister; and
-- (c) All views put to the Minister about the proposed imposition of the levy have been given due regard; and
+- (a) persons likely to be affected by the payment or collection of the levy have been consulted; and
+- (b) persons opposing the levy's imposition have had a reasonable opportunity to put their views to the Minister; and
+- (c) all views put to the Minister about the proposed imposition of the levy have been given due regard; and
 - (d) the imposition of the levy is the most appropriate means of funding the pest management strategy, or the part of the strategy concerned, having regard to the extent to which the levy would target—
   - (i) persons likely to benefit from the implementation of the strategy; and
   - (ii) persons who by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy; and
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
-- (h) If the levy is imposed on quantities of a commodity imported into New Zealand, its imposition will not constitute a non-tariff barrier and will not be contrary to New Zealand's international legal obligations; and
-- (i) The management agency will have in place adequate systems of accounting to persons who will be responsible for paying the levy; and
-- (j) All other relevant matters known to the Minister have been properly considered.
+- (h) if the levy is imposed on quantities of a commodity imported into New Zealand, its imposition will not constitute a non-tariff barrier and will not be contrary to New Zealand's international legal obligations; and
+- (i) the management agency will have in place adequate systems of accounting to persons who will be responsible for paying the levy; and
+- (j) all other relevant matters known to the Minister have been properly considered.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [58](../1997/89-biosecurity-amendment-act-1997.md#DLM416530) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the responsible Minister”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (1)(d) was substituted, as from 8 July 2003, by section [9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (1)(e) to (1)(g) were repealed, as from 8 July 2003, by section [9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (2) was repealed, as from 8 July 2003, by section [9(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1): amended, on 26 November 1997, by [section 58](../1997/89-biosecurity-amendment-act-1997.md#DLM416530) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 92(1)(d): substituted, on 8 July 2003, by [section 9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(e): repealed, on 8 July 2003, by [section 9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(f): repealed, on 8 July 2003, by [section 9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(g): repealed, on 8 July 2003, by [section 9(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(2): repealed, on 8 July 2003, by [section 9(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199741) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3031,35 +2882,37 @@ it shall be deemed to have been revoked with the close of the 31st day of Decemb
 
 #### 93 Contents of levy provisions in strategy
 
-(1) Every order under section [90](#DLM315795) providing for the imposition of a levy payable to a management agency for the purposes of the strategy shall specify—
+(1) Every order under [section 90](#DLM315795) providing for the imposition of a levy payable to a management agency for the purposes of the strategy shall specify—
 
-- (a) The persons responsible for paying the levy; and
-- (b) The basis on which the amount of levy is to be calculated or ascertained; and
-- (c) The persons (if any) to be exempt from paying the levy; and
-- (d) The persons responsible for collecting the levy from those responsible for paying it; and
-- (e) How the management agency is to spend the levy and consult with those persons responsible for paying the levy; and
-- (f) When and how the levy is to be paid; and
-- (g) Whether the levy is to be paid at a single rate or 2 or more different rates; and if at different rates, the places, goods, or other things to which the different rates may apply; and
-- (h) In respect of each rate of levy, the maximum rate of levy; and
-- (ha) How the management agency is to set the actual rate or rates of levy; and
-- (i) How the rates of the levy and variations of rates are to be notified; and
-- (j) Whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
+- (a) the persons responsible for paying the levy; and
+- (b) the basis on which the amount of levy is to be calculated or ascertained; and
+- (c) the persons (if any) to be exempt from paying the levy; and
+- (d) the persons responsible for collecting the levy from those responsible for paying it; and
+- (e) how the management agency is to spend the levy and consult with those persons responsible for paying the levy; and
+- (f) when and how the levy is to be paid; and
+- (g) whether the levy is to be paid at a single rate or 2 or more different rates; and if at different rates, the places, goods, or other things to which the different rates may apply; and
+- (h) in respect of each rate of levy, the maximum rate of levy; and
+- (ha) how the management agency is to set the actual rate or rates of levy; and
+- (i) how the rates of the levy and variations of rates are to be notified; and
+- (j) whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
 
-(2) An order under section [90](#DLM315795) providing for the imposition of a levy may prescribe any of the following matters:
+(2) An order under [section 90](#DLM315795) providing for the imposition of a levy may prescribe any of the following matters:
 
-- (a) The making of returns to the management agency or some other person or body for the purpose of enabling or assisting the determination of amounts of levy payable:
-- (b) The circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
-- (c) The payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all.
-- (d) The holding of funds from which payments of levy are to be made, on trust in separate accounts.
+- (a) the making of returns to the management agency or some other person or body for the purpose of enabling or assisting the determination of amounts of levy payable:
+- (b) the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
+- (c) the payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all.
+- (d) the holding of funds from which payments of levy are to be made, on trust in separate accounts.
 - (e) a method of paying the levy that may be used by persons who object on conscientious or religious grounds to paying the levy in the manner otherwise provided in the order.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [59(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “order under section 90” for the words “pest management strategy”.
-- Subsection (1)(g) to (h) was substituted, and subsection (ha) was inserted, as from 26 November 1997, by section [59(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2) was amended, as from 26 November 1997, by section [59(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “An order under section 90” for the words “A pest management strategy”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2)(d) was inserted, as from 26 November 1997, by section [59(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
-- Subsection (2)(e) was inserted, as from 8 July 2003, by section [10](../2003/38-biosecurity-amendment-act-2003.md#DLM199742) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 93(1): amended, on 26 November 1997, by [section 59(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(1)(g): substituted, on 26 November 1997, by [section 59(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(1)(h): substituted, on 26 November 1997, by [section 59(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(1)(ha): inserted, on 26 November 1997, by [section 59(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(2): amended, on 26 November 1997, by [section 59(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(2)(d): inserted, on 26 November 1997, by [section 59(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM416531) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 93(2)(e): inserted, on 8 July 2003, by [section 10](../2003/38-biosecurity-amendment-act-2003.md#DLM199742) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3067,39 +2920,39 @@ it shall be deemed to have been revoked with the close of the 31st day of Decemb
 
 #### 93A Trust accounts for levy money payable to management agency
 
-(1) Where an order under section [90](#DLM315795) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+(1) Where an order under [section 90](#DLM315795) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
 
-- (a) Ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
-- (b) Take all practicable steps to ensure that—
-  - (i) The account is used only for holding amounts required to be deposited by subsection [(3)](#DLM316009); and
-  - (ii) The balance in the account on any day is not less than the amount outstanding to the management agency on that day by the person responsible for collecting the levy.
+- (a) ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
+- (b) take all practicable steps to ensure that—
+  - (i) the account is used only for holding amounts required to be deposited by subsection (3); and
+  - (ii) the balance in the account on any day is not less than the amount outstanding to the management agency on that day by the person responsible for collecting the levy.
 
 (2) For the purpose of this section, the amount outstanding to the management agency by a person responsible for collecting the levy on any day is the remainder obtained by subtracting—
 
-- (a) The total of all amounts of levy paid by that person to the management agency before that day calculated on the basis specified in the order under section [90](#DLM315795); from
-- (b) The total of all amounts required by subsection [(3)](#DLM316009) to be deposited in the trust account by the person responsible for collecting the levy not later than a day before that day.
+- (a) the total of all amounts of levy paid by that person to the management agency before that day calculated on the basis specified in the order under [section 90](#DLM315795); from
+- (b) the total of all amounts required by subsection (3) to be deposited in the trust account by the person responsible for collecting the levy not later than a day before that day.
 
-(3) Where a person is responsible for collecting a levy that person must deposit an amount equal to the levy calculated on the basis provided for in the order under section [90](#DLM315795) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
+(3) Where a person is responsible for collecting a levy that person must deposit an amount equal to the levy calculated on the basis provided for in the order under [section 90](#DLM315795) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
 
 (4) There is deemed to be held on trust for the management agency as levy money—
 
-- (a) The amount outstanding to the management agency by the person responsible for collecting the levy held in the trust account specified in the order under section [90](#DLM315795); or
-- (b) Where the amount held in the account is less than the amount outstanding, all the money in the account.
+- (a) the amount outstanding to the management agency by the person responsible for collecting the levy held in the trust account specified in the order under [section 90](#DLM315795); or
+- (b) where the amount held in the account is less than the amount outstanding, all the money in the account.
 
-(5) Money deemed by subsection [(4)](#DLM316009) to be held on trust—
+(5) Money deemed by subsection (4) to be held on trust—
 
-- (a) Is not available for the payment of; and
-- (b) Is not liable to be attached or taken in execution at the instance of—
+- (a) is not available for the payment of; and
+- (b) is not liable to be attached or taken in execution at the instance of—
 
 any creditor of the person responsible for collecting the levy (other than the management agency).
 
 (6) A person who ceases to be a person responsible for collecting a levy must continue to maintain the trust account referred to in this section until all the levy money payable to the management agency in respect of the period during which that person was responsible for collecting the levy has been paid.
 
-(7) Nothing in subsection [(6)](#DLM316009) limits or affects any obligation or liability under this Act of any person who has become responsible for collecting the levy.
+(7) Nothing in subsection (6) limits or affects any obligation or liability under this Act of any person who has become responsible for collecting the levy.
 
 <details><summary>Amendment history</summary>
 
-- Section 93A was inserted, as from 26 November 1997, by section [60](../1997/89-biosecurity-amendment-act-1997.md#DLM416532) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 93A: inserted, on 26 November 1997, by [section 60](../1997/89-biosecurity-amendment-act-1997.md#DLM416532) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3111,11 +2964,11 @@ Where a levy is imposed under this Part of this Act, the following provisions ap
 
 - (a) Every person responsible for paying the levy to the management agency shall do so; and
 - (b) The management agency may recover the levy from any person responsible for paying it as a debt due in a Court of competent jurisdiction.
-- (c) The levy may be spent by the management agency only for those purposes set out in the levy order made under section [90](#DLM315795).
+- (c) The levy may be spent by the management agency only for those purposes set out in the levy order made under [section 90](#DLM315795).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was inserted, as from 26 November 1997, by section [61](../1997/89-biosecurity-amendment-act-1997.md#DLM416534) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 94(c): inserted, on 26 November 1997, by [section 61](../1997/89-biosecurity-amendment-act-1997.md#DLM416534) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3125,26 +2978,26 @@ Where a levy is imposed under this Part of this Act, the following provisions ap
 
 (1) As soon as practicable after the end of a financial year during which a levy has been paid to a management agency under a pest management strategy, the management agency shall prepare in respect of the year—
 
-- (a) Statements (relating only to money paid to the agency as levy, and assets acquired or built up with or out of, or by virtue of spending, money paid under the levy) of the management agency's financial position at the end of the year; and
-- (b) Statements of the management agency's receipt and expenditure of money paid as levy under the strategy; and
-- (c) All other statements necessary to show fully—
-  - (i) The agency's financial position as required by this section; and
-  - (ii) The financial results of all of the management agency's activities involving the use of the money paid to the agency as levy, or the use of assets acquired or built up with or out of, or by virtue of spending, money paid as levy.
+- (a) statements (relating only to money paid to the agency as levy, and assets acquired or built up with or out of, or by virtue of spending, money paid under the levy) of the management agency's financial position at the end of the year; and
+- (b) statements of the management agency's receipt and expenditure of money paid as levy under the strategy; and
+- (c) all other statements necessary to show fully—
+  - (i) the agency's financial position as required by this section; and
+  - (ii) the financial results of all of the management agency's activities involving the use of the money paid to the agency as levy, or the use of assets acquired or built up with or out of, or by virtue of spending, money paid as levy.
 
-(2) A management agency shall ensure that the statements required to be prepared by subsection [(1)](#DLM316013) of this section are audited within 5 months of the end of the year.
+(2) A management agency shall ensure that the statements required to be prepared by subsection (1) of this section are audited within 5 months of the end of the year.
 
 <a id="DLM316014"></a>
 
 #### 95A Orders to provide for statements, accounts, and records to be kept
 
-For the purpose of ascertaining whether or not an order under section [90](#DLM315795) is being complied with, the order must provide for—
+For the purpose of ascertaining whether or not an order under [section 90](#DLM315795) is being complied with, the order must provide for—
 
-- (a) The keeping of statements, accounts, and records of specified classes or descriptions by the management agency, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
-- (b) Any such statements, accounts, or records to be retained for a specified period.
+- (a) the keeping of statements, accounts, and records of specified classes or descriptions by the management agency, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
+- (b) any such statements, accounts, or records to be retained for a specified period.
 
 <details><summary>Amendment history</summary>
 
-- Sections 95A to 95D were inserted, as from 26 November 1997, by section [62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 95A: inserted, on 26 November 1997, by [section 62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3152,28 +3005,28 @@ For the purpose of ascertaining whether or not an order under section [90](#DLM3
 
 #### 95B Compliance audits
 
-(1) While an order under section [90](#DLM315795) is in force, the Minister who recommended its making may, at the request of the management agency, appoint 1 or more Auditors to conduct an audit of the affairs of all or any of the following:
+(1) While an order under [section 90](#DLM315795) is in force, the Minister who recommended its making may, at the request of the management agency, appoint 1 or more Auditors to conduct an audit of the affairs of all or any of the following:
 
-- (a) Some or all of the persons responsible for collecting the levy:
-- (b) Some or all of the persons responsible for paying the levy.
+- (a) some or all of the persons responsible for collecting the levy:
+- (b) some or all of the persons responsible for paying the levy.
 
-(2) While an order under section [90](#DLM315795) is in force, the Minister who recommended its making may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
+(2) While an order under [section 90](#DLM315795) is in force, the Minister who recommended its making may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
 
-(3) No person is qualified for appointment as an Auditor unless the person is a chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), by notice published in the *Gazette*.
+(3) No person is qualified for appointment as an Auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), by notice published in the *Gazette*.
 
 (4) No officer or employee of any of the following persons or organisations may be appointed an Auditor:
 
-- (a) Any management agency:
-- (b) Any person responsible for collecting the levy under the order concerned:
-- (c) Any person responsible for paying the levy under the order concerned.
+- (a) any management agency:
+- (b) any person responsible for collecting the levy under the order concerned:
+- (c) any person responsible for paying the levy under the order concerned.
 
 (5) Every person appointed as an Auditor is entitled to remuneration (paid by the management agency concerned) as provided in the relevant levy order.
 
-(6) For the purposes of sections [95C](#DLM316019) and [95D](#DLM316021), **Auditor** means a person for the time being appointed under subsection [(1)](#DLM316016) or subsection [(2)](#DLM316016).
+(6) For the purposes of [sections 95C](#DLM316019) and [95D](#DLM316021), **auditor** means a person for the time being appointed under subsection (1) or subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Sections 95A to 95D were inserted, as from 26 November 1997, by section [62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 95B: inserted, on 26 November 1997, by [section 62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3181,20 +3034,20 @@ For the purpose of ascertaining whether or not an order under section [90](#DLM3
 
 #### 95C Purpose of compliance audits
 
-(1) The purpose of an audit conducted by an Auditor appointed under section [95B(1)](#DLM316016) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the pest management strategy, on as many of the following matters as are relevant to those affairs:
+(1) The purpose of an audit conducted by an Auditor appointed under [section 95B(1)](#DLM316016) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the pest management strategy, on as many of the following matters as are relevant to those affairs:
 
-- (a) The extent to which persons responsible for paying the levy concerned are doing and have done so:
-- (b) The extent to which appropriate amounts of the levy concerned are being and have been paid:
-- (c) The extent to which appropriate amounts of the levy concerned are being and have been collected:
-- (d) The extent to which appropriate amounts of the levy concerned are being and have been paid over to the management agency by persons collecting it:
-- (e) The extent to which statements, accounts, and records are being and have been kept:
-- (f) The extent to which statements, accounts, and records that are being and have been kept are being and have been properly kept.
+- (a) the extent to which persons responsible for paying the levy concerned are doing and have done so:
+- (b) the extent to which appropriate amounts of the levy concerned are being and have been paid:
+- (c) the extent to which appropriate amounts of the levy concerned are being and have been collected:
+- (d) the extent to which appropriate amounts of the levy concerned are being and have been paid over to the management agency by persons collecting it:
+- (e) the extent to which statements, accounts, and records are being and have been kept:
+- (f) the extent to which statements, accounts, and records that are being and have been kept are being and have been properly kept.
 
-(2) The purpose of an audit conducted by an Auditor appointed under section [95B(2)](#DLM316016) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the pest management strategy, and those parties, on the matters of fact that are in dispute.
+(2) The purpose of an audit conducted by an Auditor appointed under [section 95B(2)](#DLM316016) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the pest management strategy, and those parties, on the matters of fact that are in dispute.
 
 <details><summary>Amendment history</summary>
 
-- Sections 95A to 95D were inserted, as from 26 November 1997, by section [62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 95C: inserted, on 26 November 1997, by [section 62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3204,19 +3057,19 @@ For the purpose of ascertaining whether or not an order under section [90](#DLM3
 
 (1) For the purposes of conducting an audit, any Auditor specifically or generally authorised in writing in that behalf by a Minister may from time to time require any person (being a management agency, a person responsible for collecting levies, a person responsible for paying levies, or any employee or officer of a management agency or of any such person) to produce for inspection within a reasonable period specified by the Auditor any statements, accounts, and records in the possession or under the control of that person (being statements, accounts, or records that are required to be kept under this Act or by an order), and may take copies of or extracts from any such document.
 
-(2) Every authorisation under subsection [(1)](#DLM316021) must contain—
+(2) Every authorisation under subsection (1) must contain—
 
-- (a) A reference to this section; and
-- (b) The full name of the Auditor; and
-- (c) A statement of the powers conferred on the Auditor by subsection [(1)](#DLM316021).
+- (a) a reference to this section; and
+- (b) the full name of the Auditor; and
+- (c) a statement of the powers conferred on the Auditor by subsection (1).
 
-(3) Subject to section [95C(2)](#DLM316019), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section may disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
+(3) Subject to [section 95C(2)](#DLM316019), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section may disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
 
-(4) Notwithstanding subsection [(3)](#DLM316021), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in respect of any information held by a Minister that was obtained pursuant to this section.
+(4) Notwithstanding subsection (3), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in respect of any information held by a Minister that was obtained pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 95A to 95D were inserted, as from 26 November 1997, by section [62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 95D: inserted, on 26 November 1997, by [section 62](../1997/89-biosecurity-amendment-act-1997.md#DLM416535) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3224,20 +3077,23 @@ For the purpose of ascertaining whether or not an order under section [90](#DLM3
 
 #### 96 Resolution of disputes
 
-Every Order under section [90](#DLM315795) that provides for the imposition of a levy shall provide for—
+Every order under [section 90](#DLM315795) that provides for the imposition of a levy shall provide for—
 
-- (a) The appointment of arbitrators to resolve disputes as to—
-  - (i) Whether or not any person is required to pay the levy; or
-  - (ii) The amount of levy any person is required to pay; and
-- (b) The procedures to be followed by arbitrators; and
-- (c) Remuneration of arbitrators; and
-- (d) The payment of arbitration costs; and
-- (e) A right of appeal to a District Court Judge against decisions of arbitrators; and
-- (f) Any other matters relating to the resolution of such disputes.
+- (a) the appointment of arbitrators to resolve disputes as to—
+  - (i) whether or not any person is required to pay the levy; or
+  - (ii) the amount of levy any person is required to pay; and
+- (b) the procedures to be followed by arbitrators; and
+- (c) remuneration of arbitrators; and
+- (d) the payment of arbitration costs; and
+- (e) a right of appeal to a District Court Judge against decisions of arbitrators; and
+- (f) any other matters relating to the resolution of such disputes.
 
 <details><summary>Amendment history</summary>
 
-- Section 96 was amended, as from 26 November 1997, by section [63(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Order under section 90” for the words “pest management strategy”. Section 96 was further amended by section [63(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of that Act by substituting the words “arbitrators” for the word “mediators”. Paragraph (d) of section 96 was amended by section [63(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of that section by section 63(3) of that Act by substituting the word “arbitration” for the word “mediation”. *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 96: amended, on 26 November 1997, by [section 63(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96: amended, on 26 November 1997, by [section 63(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(d): amended, on 26 November 1997, by [section 63(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96: amended, on 26 November 1997, by [section 63(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of the Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Order under section 90” for the words “pest management strategy”. Section 96 was further amended by [section 63(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of that Act by substituting the words “arbitrators” for the word “mediators”. Paragraph (d) of section 96 was amended by [section 63(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416541) of that section by section 63(3) of that Act by substituting the word “arbitration” for the word “mediation”. *See* [section 119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, [section 120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and [section 121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
 
 </details>
 
@@ -3253,23 +3109,23 @@ Every Order under section [90](#DLM315795) that provides for the imposition of a
 
 (2) In determining—
 
-- (a) The extent (if any) to which it should fund a regional pest management strategy from the proceeds of a general rate; or
-- (b) The extent (if any) to which it should fund a regional pest management strategy from the proceeds of a targeted rates rate; or
-- (c) How to set and assess a works and services rate from the proceeds of which a regional pest management strategy is to be funded,—
+- (a) the extent (if any) to which it should fund a regional pest management strategy from the proceeds of a general rate; or
+- (b) the extent (if any) to which it should fund a regional pest management strategy from the proceeds of a targeted rates rate; or
+- (c) how to set and assess a works and services rate from the proceeds of which a regional pest management strategy is to be funded,—
 
 a regional council shall have regard to—
 
-- (d) The extent to which the strategy or the part of the strategy to be funded from the proceeds of the rate relates to the interests of the occupiers of properties on which the rate is to be levied:
-- (e) The extent to which direct or indirect benefits from the expenditure of the rate (or that portion of the rate that is to be used to fund the strategy) are likely to accrue to the occupiers of the properties on which the rate is to be levied:
-- (f) The collective benefits from the strategy to the occupiers of the properties on which the rate is to be levied relative to the collective costs to them of the payment of the rate or that portion of the rate that is to be used to fund the strategy:
-- (g) The extent to which the characteristics of the properties on which the rate is to be levied and the uses to which they are put contribute to the presence or prevalence of the pest or pests concerned.
+- (d) the extent to which the strategy or the part of the strategy to be funded from the proceeds of the rate relates to the interests of the occupiers of properties on which the rate is to be levied:
+- (e) the extent to which direct or indirect benefits from the expenditure of the rate (or that portion of the rate that is to be used to fund the strategy) are likely to accrue to the occupiers of the properties on which the rate is to be levied:
+- (f) the collective benefits from the strategy to the occupiers of the properties on which the rate is to be levied relative to the collective costs to them of the payment of the rate or that portion of the rate that is to be used to fund the strategy:
+- (g) the extent to which the characteristics of the properties on which the rate is to be levied and the uses to which they are put contribute to the presence or prevalence of the pest or pests concerned.
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was substituted, as from 1 July 1996, by section [2](../1996/23-biosecurity-amendment-act-1996.md#DLM376804) Biosecurity Amendment Act 1996 (1996 No 23).
-- Subsection 1 was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6).
-- Subsection (2)(b) was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “targeted rate” for the words “works and services rate”.
-- Subsection (2)(c) was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “set and assess” for the words “make and levy”.
+- Section 97 was substituted, as from 1 July 1996, by [section 2](../1996/23-biosecurity-amendment-act-1996.md#DLM376804) Biosecurity Amendment Act 1996 (1996 No 23).
+- Subsection 1 was substituted, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6).
+- Subsection (2)(b) was amended, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “targeted rate” for the words “works and services rate”.
+- Subsection (2)(c) was amended, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “set and assess” for the words “make and levy”.
 
 </details>
 
@@ -3279,8 +3135,8 @@ a regional council shall have regard to—
 
 <details><summary>Amendment history</summary>
 
-- Section 97A was inserted, as from 1 July 1996, by section [4](../1996/23-biosecurity-amendment-act-1996.md#DLM376806) Biosecurity Amendment Act 1996 (1996 No 23). *See* section [6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
-- Section 97A was repealed, as from 26 November 1997, by section [50(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 97A was inserted, as from 1 July 1996, by [section 4](../1996/23-biosecurity-amendment-act-1996.md#DLM376806) Biosecurity Amendment Act 1996 (1996 No 23). *See* [section 6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
+- Section 97A was repealed, as from 26 November 1997, by [section 50(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416505) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, [section 120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and [section 121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
 
 </details>
 
@@ -3292,7 +3148,7 @@ a regional council shall have regard to—
 
 <details><summary>Amendment history</summary>
 
-- Sections 98 and 99 were repealed, as from 1 July 1996, by section [3(a)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23).
+- Sections 98 and 99 were repealed, as from 1 July 1996, by [section 3(a)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23).
 
 </details>
 
@@ -3304,7 +3160,7 @@ a regional council shall have regard to—
 
 <details><summary>Amendment history</summary>
 
-- Sections 98 and 99 were repealed, as from 1 July 1996, by section [3(a)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23).
+- Sections 98 and 99 were repealed, as from 1 July 1996, by [section 3(a)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23).
 
 </details>
 
@@ -3314,16 +3170,16 @@ a regional council shall have regard to—
 
 #### 99A Funding powers of regional councils for national pest management strategies
 
-The powers of a regional council under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) to set and assess rates for the purpose of exercising any of the powers conferred on it by this Act in relation to national pest management strategies, or for the purpose of exercising any of the powers conferred on it by section [13(1)(f)](#DLM315250) or section [100](#DLM316044) of this Act, are not limited or affected by—
+The powers of a regional council under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) to set and assess rates for the purpose of exercising any of the powers conferred on it by this Act in relation to national pest management strategies, or for the purpose of exercising any of the powers conferred on it by [section 13(1)(f)](#DLM315250) or [section 100](#DLM316044) of this Act, are not limited or affected by—
 
-- (a) section [97](#DLM316025); or
-- (b) section [6](../1994/24-biosecurity-amendment-act-1994.md#DLM331029) of the [Biosecurity Amendment Act 1994](../1994/24-biosecurity-amendment-act-1994.md#DLM331019).
+- (a) [section 97](#DLM316025); or
+- (b) [section 6](../1994/24-biosecurity-amendment-act-1994.md#DLM331029) of the Biosecurity Amendment Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Section 99A was inserted, as from 1 July 1994, by section [4](../1994/24-biosecurity-amendment-act-1994.md#DLM331027) Biosecurity Amendment Act 1994 (1994 No 24).
-- Paragraph (a) was substituted, and paragraph (b) was repealed, as from 1 July 1996, by section [5](../1996/23-biosecurity-amendment-act-1996.md#DLM376807) Biosecurity Amendment Act 1996 (1996 No 23). *See* section [6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
-- Section 99A was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6).
+- Section 99A was inserted, as from 1 July 1994, by [section 4](../1994/24-biosecurity-amendment-act-1994.md#DLM331027) Biosecurity Amendment Act 1994 (1994 No 24).
+- Paragraph (a) was substituted, and paragraph (b) was repealed, as from 1 July 1996, by [section 5](../1996/23-biosecurity-amendment-act-1996.md#DLM376807) Biosecurity Amendment Act 1996 (1996 No 23). *See* [section 6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
+- Section 99A was substituted, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -3335,7 +3191,7 @@ A management agency must not spend funds to meet the costs of implementing a pes
 
 <details><summary>Amendment history</summary>
 
-- Section 99B was inserted, as from 26 November 1997, by section [64](../1997/89-biosecurity-amendment-act-1997.md#DLM416542) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
+- Section 99B was inserted, as from 26 November 1997, by [section 64](../1997/89-biosecurity-amendment-act-1997.md#DLM416542) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, [section 120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, and [section 121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies.
 
 </details>
 
@@ -3347,34 +3203,34 @@ A management agency must not spend funds to meet the costs of implementing a pes
 
 (1) If satisfied that—
 
-- (a) An unwanted organism that is present in the region could cause serious adverse and unintended effects unless early action to control it is taken; and
-- (b) The organism can be eradicated or controlled effectively by small-scale measures within 3 years of commencing measures to control the organism, because—
-  - (i) Distribution of the organism is limited; and
-  - (ii) Technical means to control the organism are available; and
-- (c) The taking of all the measures (including the payment of any amount to a person for the purpose of compensating that person for a loss) is likely to cost less than an amount for the time being prescribed for the purposes of this section by the Governor-General by Order in Council; and
-- (d) The taking of those measures is unlikely to result in significant monetary loss to any person, other than a person who has contributed to the presence or spread of the organism by failing to comply with this Act or any pest management strategy,—
+- (a) an unwanted organism that is present in the region could cause serious adverse and unintended effects unless early action to control it is taken; and
+- (b) the organism can be eradicated or controlled effectively by small-scale measures within 3 years of commencing measures to control the organism, because—
+  - (i) distribution of the organism is limited; and
+  - (ii) technical means to control the organism are available; and
+- (c) the taking of all the measures (including the payment of any amount to a person for the purpose of compensating that person for a loss) is likely to cost less than an amount for the time being prescribed for the purposes of this section by the Governor-General by Order in Council; and
+- (d) the taking of those measures is unlikely to result in significant monetary loss to any person, other than a person who has contributed to the presence or spread of the organism by failing to comply with this Act or any pest management strategy,—
 
 a regional council may, by giving such public notice as the regional council thinks fit having regard to the distribution of the unwanted organism and the persons likely to be affected by the measures taken, declare a small-scale management programme.
 
 (2) Every public notice declaring a small-scale management programme must specify—
 
-- (a) The unwanted organism that is the subject of the small-scale management programme; and
-- (b) The objectives of the small-scale management programme; and
-- (c) The powers to be exercised in accordance with section [55](#DLM315370) to implement the small-scale management programme.
+- (a) the unwanted organism that is the subject of the small-scale management programme; and
+- (b) the objectives of the small-scale management programme; and
+- (c) the powers to be exercised in accordance with [section 55](#DLM315370) to implement the small-scale management programme.
 
-(3) Before any powers to enter a place and carry out work are exercised in accordance with a small-scale management programme, a notice specifying the matters in subsection [(2)](#DLM316044) and the work to be carried out on the place must be given to the occupier of the place not less than 5 working days before the work is carried out.
+(3) Before any powers to enter a place and carry out work are exercised in accordance with a small-scale management programme, a notice specifying the matters in subsection (2) and the work to be carried out on the place must be given to the occupier of the place not less than 5 working days before the work is carried out.
 
-(4) Subsection [(3)](#DLM316044) does not apply where the regional council is satisfied that there are reasonable grounds to believe that the unwanted organism may spread beyond the place before the expiry of 5 working days.
+(4) Subsection (3) does not apply where the regional council is satisfied that there are reasonable grounds to believe that the unwanted organism may spread beyond the place before the expiry of 5 working days.
 
 (5) A small-scale management programme ceases to have effect—
 
-- (a) When the regional council declares by public notice that the programme is failing to control the organism; or
-- (b) When the regional council declares by public notice that the organism has been eradicated or brought under control; or
-- (c) After the expiry of 5 years from the declaration of the programme.
+- (a) when the regional council declares by public notice that the programme is failing to control the organism; or
+- (b) when the regional council declares by public notice that the organism has been eradicated or brought under control; or
+- (c) after the expiry of 5 years from the declaration of the programme.
 
 <details><summary>Amendment history</summary>
 
-- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by section [65](../1997/89-biosecurity-amendment-act-1997.md#DLM416544) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, section [120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, section [121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies, and section [122](../1997/89-biosecurity-amendment-act-1997.md#DLM417036) of that Act as to the transition for small-scale management of unwanted organisms.
+- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by [section 65](../1997/89-biosecurity-amendment-act-1997.md#DLM416544) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 119](../1997/89-biosecurity-amendment-act-1997.md#DLM417032) of that Act as to the transition for notified pest management strategies, [section 120](../1997/89-biosecurity-amendment-act-1997.md#DLM417033) of that Act as to the transition for specified notified pest management strategies, [section 121](../1997/89-biosecurity-amendment-act-1997.md#DLM417034) of that Act as to the transition for approved pest management strategies, and [section 122](../1997/89-biosecurity-amendment-act-1997.md#DLM417036) of that Act as to the transition for small-scale management of unwanted organisms.
 
 </details>
 
@@ -3382,18 +3238,18 @@ a regional council may, by giving such public notice as the regional council thi
 
 #### 100A Exercise of powers in respect of unwanted organism
 
-(1) The powers under Part [6](#DLM316048) in relation to an unwanted organism may be exercised by—
+(1) The powers under [Part 6](#DLM316048) in relation to an unwanted organism may be exercised by—
 
-- (a) The Director-General:
-- (b) A chief technical officer appointed by the Director-General, or the chief executive of any department:
-- (c) An inspector or authorised person appointed under section [103(1)(a)](#DLM316059):
-- (d) An inspector or authorised person appointed under section [103(2)(a)](#DLM316059):
+- (a) the Director-General:
+- (b) a chief technical officer appointed by the Director-General, or the chief executive of any department:
+- (c) an inspector or authorised person appointed under [section 103(1)(a)](#DLM316059):
+- (d) an inspector or authorised person appointed under [section 103(2)(a)](#DLM316059):
 
-(2) Where a small-scale management programme has been declared under section [100](#DLM316044) by a regional council in respect of an organism, that declaration does not prevent the exercise of Part [6](#DLM316048) powers by the persons specified in subsection [(1)](#DLM316046) in relation to that organism.
+(2) Where a small-scale management programme has been declared under [section 100](#DLM316044) by a regional council in respect of an organism, that declaration does not prevent the exercise of [Part 6](#DLM316048) powers by the persons specified in subsection (1) in relation to that organism.
 
 <details><summary>Amendment history</summary>
 
-- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by section [65](../1997/89-biosecurity-amendment-act-1997.md#DLM416544) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 100 was substituted, and section 100A was inserted, as from 26 November 1997, by [section 65](../1997/89-biosecurity-amendment-act-1997.md#DLM416544) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3413,7 +3269,7 @@ a regional council may, by giving such public notice as the regional council thi
 
 (2A) A person appointed as a chief technical officer must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(3) A chief technical officer appointed under subsection [(2)](#DLM316050) may exercise all the powers and perform all the functions and duties conferred on a chief technical officer by this Act except those powers conferred under sections [103(1)](#DLM316059), [116](#DLM316315), [126](#DLM316337), and [127](#DLM316341).
+(3) A chief technical officer appointed under subsection (2) may exercise all the powers and perform all the functions and duties conferred on a chief technical officer by this Act except those powers conferred under [sections 103(1)](#DLM316059), [116](#DLM316315), [126](#DLM316337), and [127](#DLM316341).
 
 (4) The chief executive (including the Director-General) may not delegate to any person the power to appoint chief technical officers.
 
@@ -3421,10 +3277,10 @@ a regional council may, by giving such public notice as the regional council thi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 26 November 1997, by section [66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [123](../1997/89-biosecurity-amendment-act-1997.md#DLM417038) of that Act as to the transition for chief technical officers.
-- Subsection (2A) was inserted, as from 8 July 2003, by section [11](../2003/38-biosecurity-amendment-act-2003.md#DLM199743) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (3) was inserted, as from 26 November 1997, by section [66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [123](../1997/89-biosecurity-amendment-act-1997.md#DLM417038) of that Act as to the transition for chief technical officers.
-- Subsection (4) was inserted, as from 15 December 2005, by section [3](../2005/91-biosecurity-amendment-act-2005.md#DLM361113) Biosecurity Amendment Act 2005 (2005 No 91).
+- Subsection (2) was substituted, as from 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 123](../1997/89-biosecurity-amendment-act-1997.md#DLM417038) of that Act as to the transition for chief technical officers.
+- Subsection (2A) was inserted, as from 8 July 2003, by [section 11](../2003/38-biosecurity-amendment-act-2003.md#DLM199743) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (3) was inserted, as from 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 123](../1997/89-biosecurity-amendment-act-1997.md#DLM417038) of that Act as to the transition for chief technical officers.
+- Subsection (4) was inserted, as from 15 December 2005, by [section 3](../2005/91-biosecurity-amendment-act-2005.md#DLM361113) Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -3442,10 +3298,10 @@ a regional council may, by giving such public notice as the regional council thi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 26 November 1997, by section [67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1A) was inserted, as from 8 July 2003, by section [12](../2003/38-biosecurity-amendment-act-2003.md#DLM199744) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (1) was substituted, as from 26 November 1997, by [section 67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1A) was inserted, as from 8 July 2003, by [section 12](../2003/38-biosecurity-amendment-act-2003.md#DLM199744) Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 102(2): amended, on 27 March 2008, by [section 4](../2008/6-biosecurity-amendment-act-2008.md#DLM1207823) of the Biosecurity Amendment Act 2008 (2008 No 6).
-- Subsection (3) was inserted, as from 15 December 2005, by section [4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) Biosecurity Amendment Act 2005 (2005 No 91).
+- Subsection (3) was inserted, as from 15 December 2005, by [section 4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -3455,13 +3311,13 @@ a regional council may, by giving such public notice as the regional council thi
 
 (1) A chief technical officer appointed as such by the Director-General may from time to time—
 
-- (a) Appoint inspectors and authorised persons for the purposes of administering and enforcing the provisions of this Act:
-- (b) Appoint authorised persons for the purposes of a national pest management strategy.
+- (a) appoint inspectors and authorised persons for the purposes of administering and enforcing the provisions of this Act:
+- (b) appoint authorised persons for the purposes of a national pest management strategy.
 
 (2) A chief technical officer appointed as such by the chief executive of a department may from time to time—
 
-- (a) Appoint inspectors and authorised persons for the purposes of administering and enforcing all or any of the provisions of this Act except the provisions of Part [3](#DLM315267):
-- (b) Appoint authorised persons for the purposes of a national pest management strategy.
+- (a) appoint inspectors and authorised persons for the purposes of administering and enforcing all or any of the provisions of this Act except the provisions of [Part 3](#DLM315267):
+- (b) appoint authorised persons for the purposes of a national pest management strategy.
 
 (3) The principal officer of a region may from time to time appoint authorised persons for the purpose of exercising functions, powers, and duties under this Act in relation to any regional pest management strategy in force in the region or any small-scale management programme declared by the council for that region, or to ascertain the presence or distribution of any pest, pest agent, or unwanted organism.
 
@@ -3480,16 +3336,16 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (8) Every inspector, authorised person, and accredited person shall in the performance of functions, powers, and duties for the purposes of this Act use his or her best endeavours to comply with and give effect to any relevant performance or technical standards.
 
-1967 No 50 s 5; 1967 No 147 s 100; 1968 No 13 s 5; 1969 No 53 ss 36, 39A; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 41; 1982 No 42 s 9
+1967 No 50 s 5; 1967 No 147 s 100; 1968 No 13 s 5; 1969 No 53 ss 36, 39A; 1970 No 151 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 41; 1982 No 42 s 9
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 26 November 1997, by section [68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [124](../1997/89-biosecurity-amendment-act-1997.md#DLM417039) of that Act as to the transition for inspectors and authorised persons.
-- Subsection (3) was amended, as from 26 November 1997, by section [68(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “or any small-scale management programme declared by the council for that region, or to ascertain the presence or distribution of any pest, pest agent, or unwanted organism”.
-- Subsection (4) was amended, as from 8 July 2003, by section [13(1)(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “an inspector or” before the words “an authorised person”. *See* section [13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
-- Subsection (5) was amended, as from 8 July 2003, by section [13(1)(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “Inspectors or”. *See* section [13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
-- Subsection (6) was amended, as from 26 November 1997, by section [68(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “or the regulations” for the words “the regulations, or a pest management strategy”.
-- Subsection (7) was substituted, as from 8 July 2003, by section [13(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38). *See* section [13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
+- Subsections (1) and (2) were substituted, as from 26 November 1997, by [section 68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 124](../1997/89-biosecurity-amendment-act-1997.md#DLM417039) of that Act as to the transition for inspectors and authorised persons.
+- Subsection (3) was amended, as from 26 November 1997, by [section 68(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “or any small-scale management programme declared by the council for that region, or to ascertain the presence or distribution of any pest, pest agent, or unwanted organism”.
+- Subsection (4) was amended, as from 8 July 2003, by [section 13(1)(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “an inspector or” before the words “an authorised person”. *See* [section 13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
+- Subsection (5) was amended, as from 8 July 2003, by [section 13(1)(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “Inspectors or”. *See* [section 13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
+- Subsection (6) was amended, as from 26 November 1997, by [section 68(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “or the regulations” for the words “the regulations, or a pest management strategy”.
+- Subsection (7) was substituted, as from 8 July 2003, by [section 13(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) Biosecurity Amendment Act 2003 (2003 No 38). *See* [section 13(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of that Act as to the savings provision.
 
 </details>
 
@@ -3501,14 +3357,14 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (2) All authorised persons appointed by a principal officer must comply with any lawful direction or instruction given by that officer in relation to the exercise and performance of the powers, duties, and functions conferred or imposed on authorised persons by this Act.
 
-(3) For the purposes of this section, **relevant chief technical officer** means any one or more of the chief technical officers appointed by the chief executive who appointed the chief technical officer responsible for the appointment of the inspector or authorised person.
+(3) For the purposes of this section, **relevant chief technical officer** means any 1 or more of the chief technical officers appointed by the chief executive who appointed the chief technical officer responsible for the appointment of the inspector or authorised person.
 
 <details><summary>Amendment history</summary>
 
-- Section 104 was substituted, as from 26 November 1997, by section [69](../1997/89-biosecurity-amendment-act-1997.md#DLM416551) Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 104 was amended, as from 8 July 2003, by section [14(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspectors and” after the word “All”.
-- Section 104 was amended, as from 8 July 2003, by section [14(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspectors or” after the words “conferred or imposed on”.
-- Section 104 was amended, as from 8 July 2003, by section [14(c)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspector or” after the words “appointment of the”.
+- Section 104 was substituted, as from 26 November 1997, by [section 69](../1997/89-biosecurity-amendment-act-1997.md#DLM416551) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 104 was amended, as from 8 July 2003, by [section 14(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspectors and” after the word “All”.
+- Section 104 was amended, as from 8 July 2003, by [section 14(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspectors or” after the words “conferred or imposed on”.
+- Section 104 was amended, as from 8 July 2003, by [section 14(c)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “inspector or” after the words “appointment of the”.
 
 </details>
 
@@ -3531,9 +3387,9 @@ but may not accredit a person for a particular function unless satisfied that th
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [70(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416554) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “Subject to sections 9, 10, and 11”.
-- Subsection (1)(b), (d), and (e) were repealed, as from 26 November 1997, by section [70(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416554) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1) was substituted, as from 15 December 2005, by section [5](../2005/91-biosecurity-amendment-act-2005.md#DLM361115) Biosecurity Amendment Act 2005 (2005 No 91).
+- Subsection (1) was amended, as from 26 November 1997, by [section 70(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416554) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “Subject to sections 9, 10, and 11”.
+- Subsection (1)(b), (d), and (e) were repealed, as from 26 November 1997, by [section 70(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416554) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1) was substituted, as from 15 December 2005, by [section 5](../2005/91-biosecurity-amendment-act-2005.md#DLM361115) Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -3547,11 +3403,11 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (2) A person employed or requested to assist an inspector or authorised person has the same powers as that inspector or authorised person while that person is under the immediate direction and control of that inspector or authorised person.
 
-1967 No 50 s 7; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
+1967 No 50 s 7; 1970 No 151 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 26 November 1997, by section [71](../1997/89-biosecurity-amendment-act-1997.md#DLM416555) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2) was inserted, as from 26 November 1997, by [section 71](../1997/89-biosecurity-amendment-act-1997.md#DLM416555) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3561,22 +3417,22 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (1) This subsection applies to—
 
-- (a) A person required by section [34(2)](#DLM315313) of this Act to go directly to a biosecurity control area and remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods, who—
-  - (i) Has disembarked from a craft on which the person arrived in New Zealand, and is not proceeding directly to a biosecurity control area; or
-  - (ii) Has gone to a biosecurity control area, but failed or refused to remain there for sufficient time to enable an inspector to ascertain the presence of any risk goods; and
-- (b) Any person who is in a biosecurity control area.
+- (a) a person required by [section 34(2)](#DLM315313) of this Act to go directly to a biosecurity control area and remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods, who—
+  - (i) has disembarked from a craft on which the person arrived in New Zealand, and is not proceeding directly to a biosecurity control area; or
+  - (ii) has gone to a biosecurity control area, but failed or refused to remain there for sufficient time to enable an inspector to ascertain the presence of any risk goods; and
+- (b) any person who is in a biosecurity control area.
 
-(2) An inspector who suspects on reasonable grounds that a person to whom subsection [(1)](#DLM316079) of this section applies may be in possession of any uncleared risk goods may detain the person for any period (not exceeding 4 hours) that is reasonable in the circumstances, for search by a member of the Police; and—
+(2) An inspector who suspects on reasonable grounds that a person to whom subsection (1) of this section applies may be in possession of any uncleared risk goods may detain the person for any period (not exceeding 4 hours) that is reasonable in the circumstances, for search by a member of the Police; and—
 
-- (a) Where the person is moving, may use such force as is reasonably necessary to stop the person:
-- (b) Where the person is not near a biosecurity control area, may use such force as is reasonably necessary to bring the person to the biosecurity control area:
-- (c) May use such force as is reasonably necessary to detain the person.
+- (a) where the person is moving, may use such force as is reasonably necessary to stop the person:
+- (b) where the person is not near a biosecurity control area, may use such force as is reasonably necessary to bring the person to the biosecurity control area:
+- (c) may use such force as is reasonably necessary to detain the person.
 
 (3) An inspector who suspects on reasonable grounds that any person is in possession of unauthorised goods may detain the person for any period (not exceeding 4 hours) that is reasonable in the circumstances, for search by a member of the Police, using such force as is reasonably necessary to do so.
 
 <details><summary>Amendment history</summary>
 
-- Section 107 was amended, as from 26 November 1997, by section [72](../1997/89-biosecurity-amendment-act-1997.md#DLM416556) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “biosecurity control” for the word “controlled”. A proposed change to be made, as from a date to be appointed by Order in Council, by section [149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30) by substituting the words “biosecurity control area” for the words “controlled area” wherever they occur would now appear to be redundant.
+- Section 107 was amended, as from 26 November 1997, by [section 72](../1997/89-biosecurity-amendment-act-1997.md#DLM416556) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “biosecurity control” for the word “controlled”. A proposed change to be made, as from a date to be appointed by Order in Council, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30) by substituting the words “biosecurity control area” for the words “controlled area” wherever they occur would now appear to be redundant.
 
 </details>
 
@@ -3584,32 +3440,32 @@ but may not accredit a person for a particular function unless satisfied that th
 
 #### 108 Power to search people
 
-(1) Subject to subsections [(2)](#DLM316081) and [(3)](#DLM316081) of this section, a member of the Police who—
+(1) Subject to subsections (2) and (3) of this section, a member of the Police who—
 
-- (a) Suspects on reasonable grounds that a person to whom section [107(1)](#DLM316079) of this Act applies may be in possession of any uncleared risk goods; or
-- (b) Has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
-  - (i) Is a person to whom section [107(1)](#DLM316079) of this Act applies; and
-  - (ii) May be in possession of any uncleared risk goods; or
-- (c) Suspects on reasonable grounds that any person is in possession of any unauthorised goods; or
-- (d) Has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that any person is in possession of any unauthorised goods,—
+- (a) suspects on reasonable grounds that a person to whom [section 107(1)](#DLM316079) of this Act applies may be in possession of any uncleared risk goods; or
+- (b) has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
+  - (i) is a person to whom [section 107(1)](#DLM316079) of this Act applies; and
+  - (ii) may be in possession of any uncleared risk goods; or
+- (c) suspects on reasonable grounds that any person is in possession of any unauthorised goods; or
+- (d) has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that any person is in possession of any unauthorised goods,—
 
 may search the person, and take possession of any uncleared risk goods or unauthorised goods found.
 
-(2) No member of the Police shall search a person under the authority of subsection [(1)](#DLM316081) of this section without first—
+(2) No member of the Police shall search a person under the authority of subsection (1) of this section without first—
 
-- (a) Telling the person that he or she proposes to do so under the authority of that subsection; and
-- (b) Telling the person that he or she is a member of the Police; and
-- (c) If not in uniform, producing to the person evidence that he or she is a member of the Police.
+- (a) telling the person that he or she proposes to do so under the authority of that subsection; and
+- (b) telling the person that he or she is a member of the Police; and
+- (c) if not in uniform, producing to the person evidence that he or she is a member of the Police.
 
-(3) Nothing in subsection [(1)](#DLM316081) of this section authorises any member of the Police to conduct an internal search of any part of a person's body.
+(3) Nothing in subsection (1) of this section authorises any member of the Police to conduct an internal search of any part of a person's body.
 
-(4) A member of the Police who takes possession of any goods under subsection [(1)](#DLM316081) of this section shall give them into the custody of an inspector.
+(4) A member of the Police who takes possession of any goods under subsection (1) of this section shall give them into the custody of an inspector.
 
-(5) Within 3 days of searching a person under the authority of subsection [(1)](#DLM316081) of this section, a member of the Police shall give the Commissioner of Police a written report on the search, and the circumstances in which it came to be conducted.
+(5) Within 3 days of searching a person under the authority of subsection (1) of this section, a member of the Police shall give the Commissioner of Police a written report on the search, and the circumstances in which it came to be conducted.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) (that part after paragraph (d)) was amended, as from 8 July 2003, by section [15](../2003/38-biosecurity-amendment-act-2003.md#DLM199747) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “uncleared risk goods or” before the words “unauthorised goods found”.
+- Subsection (1) (that part after paragraph (d)) was amended, as from 8 July 2003, by [section 15](../2003/38-biosecurity-amendment-act-2003.md#DLM199747) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “uncleared risk goods or” before the words “unauthorised goods found”.
 
 </details>
 
@@ -3617,42 +3473,42 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 #### 109 Power of inspection
 
-(1) Subject to subsections [(2)](#DLM316083) and [(3)](#DLM316083) of this section,—
+(1) Subject to subsections (2) and (3) of this section,—
 
-- (a) An inspector may, at any reasonable time or times, enter and inspect any place for the purpose of confirming the presence, former presence, or absence of—
-  - (i) Any pest, pest agent, or unwanted organism; or
-  - (ii) Any unauthorised goods; or
-  - (iii) Any risk goods:
+- (a) an inspector may, at any reasonable time or times, enter and inspect any place for the purpose of confirming the presence, former presence, or absence of—
+  - (i) any pest, pest agent, or unwanted organism; or
+  - (ii) any unauthorised goods; or
+  - (iii) any risk goods:
   - (iv) *\[Repealed\]*
-- (b) An inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of—
-  - (i) Confirming the presence, former presence, or absence, of any pest, pest agent, or unwanted organism; or
-  - (ii) Managing or eradicating any pest, pest agent, or unwanted organism.
+- (b) an inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of—
+  - (i) confirming the presence, former presence, or absence, of any pest, pest agent, or unwanted organism; or
+  - (ii) managing or eradicating any pest, pest agent, or unwanted organism.
 - (c) an inspector or authorised person may, at any reasonable time or times, enter and inspect any place for the purpose of determining whether or not any person is complying with this Act, the regulations, or any pest management strategy.
 
-(2) An inspector or authorised person shall not enter and inspect a dwellinghouse, a marae, or a building associated with a marae, under subsection [(1)](#DLM316083) of this section, except with—
+(2) An inspector or authorised person shall not enter and inspect a dwellinghouse, a marae, or a building associated with a marae, under subsection (1) of this section, except with—
 
-- (a) The consent of an occupier; or
-- (b) A warrant issued under section [110](#DLM316094) of this Act.
+- (a) the consent of an occupier; or
+- (b) a warrant issued under [section 110](#DLM316094) of this Act.
 
-(3) Where a warrant under section [110](#DLM316094) of this Act has been issued to an inspector or authorised person subject to conditions, the inspector or authorised person—
+(3) Where a warrant under [section 110](#DLM316094) of this Act has been issued to an inspector or authorised person subject to conditions, the inspector or authorised person—
 
-- (a) Shall not enter the dwellinghouse, marae, or building associated with a marae, specified in the warrant otherwise than in accordance with the conditions; and
-- (b) Shall in all other respects comply with the conditions.
+- (a) shall not enter the dwellinghouse, marae, or building associated with a marae, specified in the warrant otherwise than in accordance with the conditions; and
+- (b) shall in all other respects comply with the conditions.
 
-(4) Subject to subsection [(3)](#DLM316083) of this section, an inspector or authorised person exercising the powers of entry and inspection conferred by subsection [(1)(a)](#DLM316083) and [(b)](#DLM316083) of this section may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+(4) Subject to subsection (3) of this section, an inspector or authorised person exercising the powers of entry and inspection conferred by subsection (1)(a) and (b) of this section may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
-- Subsection (1)(a) was amended, as from 26 November 1997, by section [73(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “authorised in writing by the Director-General to exercise the powers of inspection conferred by this paragraph”.
-- Subsection (1)(a)(iii) was substituted, and subsection (1)(a)(iv) was repealed, as from 26 November 1997, by section [73(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1)(b) was amended, as from 26 November 1997, by section [73(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “authorised in writing (by the Director-General, other chief executive, or principal officer, by whom the inspector or authorised person was appointed) to exercise the powers of inspection conferred by this paragraph”.
-- Subsection (1)(c) was inserted, as from 8 July 2003, by section [16(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (2) was amended, as from 26 November 1997, by section [73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
-- Subsection (2)(b) was amended, as from 26 November 1997, by section [73(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “110” for the expression “110(1)”.
-- Subsection (3) was amended, as from 26 November 1997, by section [73(f)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “110” for the expression “110(1)”.
-- Subsection (4) was amended, as from 26 November 1997, by section [73(g)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “entry and”.
-- Subsection (4) was amended, as from 8 July 2003, by section [16(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the expression “subsection (1)(a) and (b)” for the expression “subsection (1)”.
+- Subsection (1) was amended, as from 26 November 1997, by [section 73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
+- Subsection (1)(a) was amended, as from 26 November 1997, by [section 73(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “authorised in writing by the Director-General to exercise the powers of inspection conferred by this paragraph”.
+- Subsection (1)(a)(iii) was substituted, and subsection (1)(a)(iv) was repealed, as from 26 November 1997, by [section 73(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1)(b) was amended, as from 26 November 1997, by [section 73(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “authorised in writing (by the Director-General, other chief executive, or principal officer, by whom the inspector or authorised person was appointed) to exercise the powers of inspection conferred by this paragraph”.
+- Subsection (1)(c) was inserted, as from 8 July 2003, by [section 16(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (2) was amended, as from 26 November 1997, by [section 73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
+- Subsection (2)(b) was amended, as from 26 November 1997, by [section 73(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “110” for the expression “110(1)”.
+- Subsection (3) was amended, as from 26 November 1997, by [section 73(f)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “110” for the expression “110(1)”.
+- Subsection (4) was amended, as from 26 November 1997, by [section 73(g)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “entry and”.
+- Subsection (4) was amended, as from 8 July 2003, by [section 16(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the expression “subsection (1)(a) and (b)” for the expression “subsection (1)”.
 
 </details>
 
@@ -3674,11 +3530,11 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 <details><summary>Amendment history</summary>
 
-- The original section 110 was amended, as from 26 November 1997, by section [74(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Justice of the Peace” for the words “duly authorised Justice”.
-- The original section 110 was amended, as from 26 November 1997, by section [74(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “(iii)” for the expression “(v)”.
-- The original section 110 was amended, as from 26 November 1997, by section [74(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
-- The original section 110 was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “a Community Magistrate”.
-- Section 110 was substituted, as from 8 July 2003, by section [17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) Biosecurity Amendment Act 2003 (2003 No 38).
+- The original section 110 was amended, as from 26 November 1997, by [section 74(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Justice of the Peace” for the words “duly authorised Justice”.
+- The original section 110 was amended, as from 26 November 1997, by [section 74(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “(iii)” for the expression “(v)”.
+- The original section 110 was amended, as from 26 November 1997, by [section 74(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416558) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and inspect”.
+- The original section 110 was amended, as from 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “a Community Magistrate”.
+- Section 110 was substituted, as from 8 July 2003, by [section 17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3686,40 +3542,40 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 #### 111 Entry in respect of offences
 
-(1) Subject to subsection [(2)](#DLM316300) of this section, a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the Police), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
+(1) Subject to subsection (2) of this section, a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the Police), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
 
-- (a) In respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
-- (b) That is or may be evidence of the commission of an offence against this Act punishable by imprisonment; or
-- (c) That is intended to be used for the commission of an offence against this Act punishable by imprisonment,—
+- (a) in respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
+- (b) that is or may be evidence of the commission of an offence against this Act punishable by imprisonment; or
+- (c) that is intended to be used for the commission of an offence against this Act punishable by imprisonment,—
 
-may issue, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising the entry and search of the place, at any reasonable time on one occasion within 14 days of the issue of the warrant.
+may issue, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
 
-(2) The inspector or authorised person applying for a warrant under subsection [(1)](#DLM316300) of this section—
+(2) The inspector or authorised person applying for a warrant under subsection (1) of this section—
 
-- (a) Shall first make reasonable inquiries as to whether any other applications for such a warrant (or a similar warrant under a provision of any enactment repealed by this Act) have been made in respect of the place concerned, and (if so) the following matters:
-  - (i) The offence or offences alleged in respect of each application:
-  - (ii) The result of each application; and
-- (b) Shall disclose on the application for the warrant the results of the inquiries.
+- (a) shall first make reasonable inquiries as to whether any other applications for such a warrant (or a similar warrant under a provision of any enactment repealed by this Act) have been made in respect of the place concerned, and (if so) the following matters:
+  - (i) the offence or offences alleged in respect of each application:
+  - (ii) the result of each application; and
+- (b) shall disclose on the application for the warrant the results of the inquiries.
 
-(3) Every warrant under subsection [(1)](#DLM316300) of this section shall be directed to and exercisable only by—
+(3) Every warrant under subsection (1) of this section shall be directed to and exercisable only by—
 
-- (a) A member of the Police specified in the warrant; or
-- (b) An inspector or authorised person specified in the warrant, if accompanied by a member of the Police; or
-- (c) Any member of the Police; or
-- (d) Any inspector or authorised person, if accompanied by a member of the Police.
+- (a) a member of the Police specified in the warrant; or
+- (b) an inspector or authorised person specified in the warrant, if accompanied by a member of the Police; or
+- (c) any member of the Police; or
+- (d) any inspector or authorised person, if accompanied by a member of the Police.
 
-(4) Where a warrant under subsection [(1)](#DLM316300) of this section has been issued subject to conditions, the person exercising it—
+(4) Where a warrant under subsection (1) of this section has been issued subject to conditions, the person exercising it—
 
-- (a) Shall not enter or search the place specified in it otherwise than in accordance with the conditions; and
-- (b) Shall in all other respects comply with the conditions.
+- (a) shall not enter or search the place specified in it otherwise than in accordance with the conditions; and
+- (b) shall in all other respects comply with the conditions.
 
-(5) Subject to subsection [(4)](#DLM316300) of this section, a person exercising a warrant under subsection [(1)](#DLM316300) of this section may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+(5) Subject to subsection (4) of this section, a person exercising a warrant under subsection (1) of this section may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 111 was amended, as from 26 November 1997, by section [75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “or authorised person”.
-- Subsection (1) was amended, as from 26 November 1997, by section [75(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Justice of the Peace” for the words “duly authorised Justice”.
-- Subsection (1) was further amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “a Community Magistrate”.
+- Section 111 was amended, as from 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “or authorised person”.
+- Subsection (1) was amended, as from 26 November 1997, by [section 75(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “Justice of the Peace” for the words “duly authorised Justice”.
+- Subsection (1) was further amended, as from 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “a Community Magistrate”.
 
 </details>
 
@@ -3727,26 +3583,26 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 #### 112 Duties on exercising power of entry
 
-(1) An inspector, authorised person, or member of the Police, exercising a power of entry conferred by sections [30A](#DLM315305), [109](#DLM316083), [111](#DLM316300), or [126](#DLM316337)—
+(1) An inspector, authorised person, or member of the Police, exercising a power of entry conferred by [sections 30A](#DLM315305), [109](#DLM316083), [111](#DLM316300), or [126](#DLM316337)—
 
-- (a) Must have with him or her—
-  - (i) Evidence of his or her identity and appointment as an inspector, authorised person, or member of the Police; and
-  - (ii) In the case of entry under section [109](#DLM316083) to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant under section [110](#DLM316094) or in the case of entry under section [111](#DLM316300), the warrant authorising the entry; and
-- (b) Must produce them to any person appearing to be in charge of the place entered—
-  - (i) On entering the place (if such a person is then present); and
-  - (ii) At any reasonable time thereafter, if asked to do so by the person; and
-- (c) If there is no person appearing to be in charge of the place at any time between the time of entry and the time the inspector, authorised person, or member of the Police leaves the place, must, as soon as is practicable upon leaving the place, give an occupier or person in charge of the place written notice stating that the place has been entered, and specifying the following matters:
-  - (i) The time and date of entry:
-  - (ii) The circumstances and purpose of entry:
-  - (iii) The name, office or position, and employer of every person entering:
-  - (iv) If entry was under warrant, the principal contents of the warrant:
-  - (v) Every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
+- (a) must have with him or her—
+  - (i) evidence of his or her identity and appointment as an inspector, authorised person, or member of the Police; and
+  - (ii) in the case of entry under [section 109](#DLM316083) to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant under [section 110](#DLM316094) or in the case of entry under [section 111](#DLM316300), the warrant authorising the entry; and
+- (b) must produce them to any person appearing to be in charge of the place entered—
+  - (i) on entering the place (if such a person is then present); and
+  - (ii) at any reasonable time thereafter, if asked to do so by the person; and
+- (c) if there is no person appearing to be in charge of the place at any time between the time of entry and the time the inspector, authorised person, or member of the Police leaves the place, must, as soon as is practicable upon leaving the place, give an occupier or person in charge of the place written notice stating that the place has been entered, and specifying the following matters:
+  - (i) the time and date of entry:
+  - (ii) the circumstances and purpose of entry:
+  - (iii) the name, office or position, and employer of every person entering:
+  - (iv) if entry was under warrant, the principal contents of the warrant:
+  - (v) every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
 
-(2) An inspector, authorised person, or member of the Police exercising a power of entry conferred by sections [30A](#DLM315305), [109](#DLM316083), [111](#DLM316300), or [126](#DLM316337) in relation to a marae or a building associated with a marae must have regard to the kawa of the marae.
+(2) An inspector, authorised person, or member of the Police exercising a power of entry conferred by [sections 30A](#DLM315305), [109](#DLM316083), [111](#DLM316300), or [126](#DLM316337) in relation to a marae or a building associated with a marae must have regard to the kawa of the marae.
 
 <details><summary>Amendment history</summary>
 
-- Section 112 was substituted, as from 26 November 1997, by section [76](../1997/89-biosecurity-amendment-act-1997.md#DLM416560) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 112 was substituted, as from 26 November 1997, by [section 76](../1997/89-biosecurity-amendment-act-1997.md#DLM416560) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3754,17 +3610,17 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 #### 113 Power to record information
 
-A person lawfully exercising the powers conferred by section [109](#DLM316083) or section [111](#DLM316300) of this Act may make or take copies of any document or any information recorded or stored in a computer or other device, and for that purpose may take possession of and remove any document, tape, or disc from the place where it is kept for such period of time as is reasonable in the circumstances, or may require a person to reproduce, or assist the inspector or authorised person to reproduce, in usable form information recorded or stored in a computer or other device.
+A person lawfully exercising the powers conferred by [section 109](#DLM316083) or [section 111](#DLM316300) of this Act may make or take copies of any document or any information recorded or stored in a computer or other device, and for that purpose may take possession of and remove any document, tape, or disc from the place where it is kept for such period of time as is reasonable in the circumstances, or may require a person to reproduce, or assist the inspector or authorised person to reproduce, in usable form information recorded or stored in a computer or other device.
 
 <a id="DLM316307"></a>
 
 #### 114 General powers
 
-An inspector or authorised person who has lawfully entered a place under section [109](#DLM316083) or section [111](#DLM316300) may do on or in respect of that place all such acts and things as appear to the inspector or authorised person to be necessary or expedient for eradicating or managing a pest or unwanted organism on the place or preventing the spread of a pest or unwanted organism from or to the place.
+An inspector or authorised person who has lawfully entered a place under [section 109](#DLM316083) or [section 111](#DLM316300) may do on or in respect of that place all such acts and things as appear to the inspector or authorised person to be necessary or expedient for eradicating or managing a pest or unwanted organism on the place or preventing the spread of a pest or unwanted organism from or to the place.
 
 <details><summary>Amendment history</summary>
 
-- Section 114 was substituted, as from 26 November 1997, by section [77](../1997/89-biosecurity-amendment-act-1997.md#DLM416562) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114 was substituted, as from 26 November 1997, by [section 77](../1997/89-biosecurity-amendment-act-1997.md#DLM416562) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3774,29 +3630,29 @@ An inspector or authorised person who has lawfully entered a place under section
 
 (1) A chief technical officer or principal officer may, by notice in writing, give approval for a specified person or any specified class of persons to apply any article or substance to any place from the airspace above that place for the purposes of—
 
-- (a) Eradicating or managing any pest or unwanted organism; or
-- (b) Ascertaining the presence or absence of any pest or unwanted organism.
+- (a) eradicating or managing any pest or unwanted organism; or
+- (b) ascertaining the presence or absence of any pest or unwanted organism.
 
-(2) An approval given under subsection [(1)](#DLM316309) may be given subject to any conditions that the chief technical officer or principal officer thinks fit.
+(2) An approval given under subsection (1) may be given subject to any conditions that the chief technical officer or principal officer thinks fit.
 
-(3) Any person specified in an approval or person of the class specified in an approval given in accordance with subsection [(1)](#DLM316309) may, after public notice has been given in accordance with this section, act in accordance with that approval.
+(3) Any person specified in an approval or person of the class specified in an approval given in accordance with subsection (1) may, after public notice has been given in accordance with this section, act in accordance with that approval.
 
 (4) Nothing in this section derogates from any provision of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or any rule or regulation made under that Act.
 
-(5) Subject to subsection [(6)](#DLM316309), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
+(5) Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
 
-- (a) The date on which, or as soon as practicable after which, it is intended to apply the article or substance:
-- (b) The article or substance to be applied:
-- (c) A clear description by reference to its boundaries (including districts, roads, and other commonly known features) of the place to which the article or substance is to be applied:
-- (d) The name and address of the person or body responsible for the application of the article or substance.
+- (a) the date on which, or as soon as practicable after which, it is intended to apply the article or substance:
+- (b) the article or substance to be applied:
+- (c) a clear description by reference to its boundaries (including districts, roads, and other commonly known features) of the place to which the article or substance is to be applied:
+- (d) the name and address of the person or body responsible for the application of the article or substance.
 
-(6) If the chief technical officer is satisfied that compliance with the 2 weeks' notice requirement under subsection [(5)](#DLM316309) would significantly prejudice the chances of eradicating or containing an organism of a kind described in subsection [(7)](#DLM316059),—
+(6) If the chief technical officer is satisfied that compliance with the 2 weeks' notice requirement under subsection (5) would significantly prejudice the chances of eradicating or containing an organism of a kind described in subsection (7),—
 
 - (a) the chief technical officer must notify the responsible Minister of that fact, and, unless the urgency of the situation makes it impracticable, obtain the approval of the Minister to a forgoing of the 2 weeks' notice requirement; and
-- (b) the 2 weeks' notice requirement does not then apply, but the chief technical officer must give as much public notice of the matters specified in subsection [(5)(a) to (d)](#DLM316309) as is consistent with avoiding prejudice to the chances of eradicating or containing the organism; and
+- (b) the 2 weeks' notice requirement does not then apply, but the chief technical officer must give as much public notice of the matters specified in subsection (5)(a) to (d) as is consistent with avoiding prejudice to the chances of eradicating or containing the organism; and
 - (c) the public notice may be given by whatever means the chief technical officer considers effective and appropriate to inform the persons who may be affected (including by radio or television announcement).
 
-(7) The kinds of organism in respect of which shorter notification may be given under subsection [(6)](#DLM316309) are organisms that—
+(7) The kinds of organism in respect of which shorter notification may be given under subsection (6) are organisms that—
 
 - (a) are not established or not known to be established in New Zealand, or are established in New Zealand but restricted to certain parts of New Zealand; and
 - (b) have the potential to cause all or any of the following if they become established in New Zealand, or established throughout New Zealand:
@@ -3806,9 +3662,9 @@ An inspector or authorised person who has lawfully entered a place under section
 
 <details><summary>Amendment history</summary>
 
-- Section 114A was inserted, as from 26 November 1997, by section [78](../1997/89-biosecurity-amendment-act-1997.md#DLM416564) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was amended, as from 8 July 2003, by section [18(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the words “Subject to subsection (6), public notice for the purposes of this section is given” for the words “For the purposes of this section, public notice is given”.
-- Subsections (6) and (7) were inserted, as from 8 July 2003, by section [18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A was inserted, as from 26 November 1997, by [section 78](../1997/89-biosecurity-amendment-act-1997.md#DLM416564) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (5) was amended, as from 8 July 2003, by [section 18(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the words “Subject to subsection (6), public notice for the purposes of this section is given” for the words “For the purposes of this section, public notice is given”.
+- Subsections (6) and (7) were inserted, as from 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3816,16 +3672,16 @@ An inspector or authorised person who has lawfully entered a place under section
 
 #### 115 Use of dogs and devices
 
-Any person lawfully exercising a power under any of sections [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) of this Act may—
+Any person lawfully exercising a power under any of [sections 109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) of this Act may—
 
-- (a) Be accompanied by a dog; or
-- (b) Bring and use any thing,—
+- (a) be accompanied by a dog; or
+- (b) bring and use any thing,—
 
 to assist in the exercise of the power.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 26 November 1997, by section [79](../1997/89-biosecurity-amendment-act-1997.md#DLM416566) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “thing” for the words “machine or device”.
+- Paragraph (b) was amended, as from 26 November 1997, by [section 79](../1997/89-biosecurity-amendment-act-1997.md#DLM416566) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “thing” for the words “machine or device”.
 
 </details>
 
@@ -3833,27 +3689,27 @@ to assist in the exercise of the power.
 
 #### 116 Power to seize and dispose of unauthorised goods
 
-(1) Any inspector lawfully exercising a power under any of sections [19(2)](#DLM315275), [30A](#DLM315305), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
+(1) Any inspector lawfully exercising a power under any of [sections 19(2)](#DLM315275),[30A](#DLM316315), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
 
-- (a) Any unauthorised goods:
-- (b) Any goods where an inspector has reasonable grounds to suspect—
-  - (i) Those goods are in contact with, or have been in contact with, unauthorised goods; and
-  - (ii) Pests or unwanted organisms could have been transmitted from the unauthorised goods to those goods.
+- (a) any unauthorised goods:
+- (b) any goods where an inspector has reasonable grounds to suspect—
+  - (i) those goods are in contact with, or have been in contact with, unauthorised goods; and
+  - (ii) pests or unwanted organisms could have been transmitted from the unauthorised goods to those goods.
 
-(2) A chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, the treatment of, or any other dealing with, any goods seized in accordance with subsection [(1)](#DLM316315); and any person may dispose of, treat, or otherwise deal with any such goods accordingly.
+(2) A chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, the treatment of, or any other dealing with, any goods seized in accordance with subsection (1); and any person may dispose of, treat, or otherwise deal with any such goods accordingly.
 
-(3) A chief technical officer may offer the importer or owner of any goods imported into New Zealand and seized under subsection [(1)](#DLM316315) the option of exporting or returning the goods to their place of origin provided that the importer or owner undertakes the payment of any costs associated with the export or return of the goods.
+(3) A chief technical officer may offer the importer or owner of any goods imported into New Zealand and seized under subsection (1) the option of exporting or returning the goods to their place of origin provided that the importer or owner undertakes the payment of any costs associated with the export or return of the goods.
 
 (4) A chief technical officer may permit goods seized under this section to be held in the custody of the Director-General for so long as is necessary for the importer to obtain a biosecurity clearance and in such a case the estimated costs and expenses of the custody and maintenance of the goods must be paid in advance to the Director-General.
 
-(5) If an organism seized in accordance with subsection [(1)](#DLM316315) is an endangered species, as defined in section [3](../1989/18-trade-in-endangered-species-act-1989.md#DLM145972) of the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), a chief technical officer must, after consulting the Director-General of Conservation concerning the disposal of the organism, dispose of it as he or she thinks fit.
+(5) If an organism seized in accordance with subsection (1) is an endangered species, as defined in [section 3](../1989/18-trade-in-endangered-species-act-1989.md#DLM145972) of the Trade in Endangered Species Act 1989, a chief technical officer must, after consulting the Director-General of Conservation concerning the disposal of the organism, dispose of it as he or she thinks fit.
 
-(6) In exercising the powers of a chief technical officer in accordance with subsections [(2)](#DLM316315), [(3)](#DLM316315), and [(4)](#DLM316315), a chief technical officer must, so far as is practicable while achieving the purpose of Part [3](#DLM315267), act in a manner that is consistent with avoiding or minimising loss to the importer or owner of goods seized in accordance with subsection [(1)](#DLM316315).
+(6) In exercising the powers of a chief technical officer in accordance with subsections (2), (3), and (4), a chief technical officer must, so far as is practicable while achieving the purpose of [Part 3](#DLM315267), act in a manner that is consistent with avoiding or minimising loss to the importer or owner of goods seized in accordance with subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 116(1): amended, on 20 September 2007, by [section 5](../2007/41-biosecurity-amendment-act-2007.md#DLM968027) of the Biosecurity Amendment Act 2007 (2007 No 41).
-- Section 116 was substituted, as from 26 November 1997, by section [80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 116 was substituted, as from 26 November 1997, by [section 80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3861,20 +3717,20 @@ to assist in the exercise of the power.
 
 #### 117 Expenses and compensation
 
-(1) All costs and expenses attendant upon the custody and disposal of goods seized under section [116](#DLM316315) of this Act and forfeited to the Crown shall be borne by the owner or any other person in possession of the goods immediately before seizure; and shall be recoverable from that person as a debt due to the Crown.
+(1) All costs and expenses attendant upon the custody and disposal of goods seized under [section 116](#DLM316315) of this Act and forfeited to the Crown shall be borne by the owner or any other person in possession of the goods immediately before seizure; and shall be recoverable from that person as a debt due to the Crown.
 
-(2) If satisfied that the person in possession of any goods seized under section [116](#DLM316315) of this Act was not aware that they were unauthorised goods, the Director-General may, at the Director-General's absolute discretion waive or reduce the amount otherwise recoverable in respect of those goods under subsection [(1)](#DLM316317) of this section.
+(2) If satisfied that the person in possession of any goods seized under [section 116](#DLM316315) of this Act was not aware that they were unauthorised goods, the Director-General may, at the Director-General's absolute discretion waive or reduce the amount otherwise recoverable in respect of those goods under subsection (1) of this section.
 
 <a id="DLM316318"></a>
 
 #### 118 Power to seize evidence
 
-(1) Any person exercising the power of search conferred by section [111](#DLM316300) of this Act,—
+(1) Any person exercising the power of search conferred by [section 111](#DLM316300) of this Act,—
 
-- (a) May search for, and if it is found seize, any thing that is, or is a thing of a kind or description, specified in the warrant concerned; and
-- (b) While at the place specified in the warrant, may seize any other thing that the person believes on reasonable grounds to be a thing in respect of which the person could have obtained a warrant under that section.
+- (a) may search for, and if it is found seize, any thing that is, or is a thing of a kind or description, specified in the warrant concerned; and
+- (b) while at the place specified in the warrant, may seize any other thing that the person believes on reasonable grounds to be a thing in respect of which the person could have obtained a warrant under that section.
 
-(2) Section [199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall, with any necessary modifications, apply to any thing seized under subsection [(1)](#DLM316318) of this section.
+(2) [Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 shall, with any necessary modifications, apply to any thing seized under subsection (1) of this section.
 
 <a id="DLM316319"></a>
 
@@ -3892,8 +3748,8 @@ to assist in the exercise of the power.
 
 Any inspector or authorised person who believes on reasonable grounds that—
 
-- (a) Any of sections [25](#DLM315289), [130](#DLM316351), [131](#DLM316356), [132](#DLM316359), or [134(1)](#DLM316365) of this Act has been contravened in respect of any risk goods; and
-- (b) Any bag, baggage, box, container, conveyance, craft, mail, parcel, receptacle, or thing contains, or is likely to contain, those risk goods (or any of them or any part of them),—
+- (a) any of [sections 25](#DLM315289), [130](#DLM316351), [131](#DLM316356), [132](#DLM316359), or [134(1)](#DLM316365) of this Act has been contravened in respect of any risk goods; and
+- (b) any bag, baggage, box, container, conveyance, craft, mail, parcel, receptacle, or thing contains, or is likely to contain, those risk goods (or any of them or any part of them),—
 
 may open it (using such force as is reasonable in the circumstances) and inspect the contents for the presence of risk goods; and may stop any conveyance or craft for the purpose.
 
@@ -3912,31 +3768,31 @@ may open it (using such force as is reasonable in the circumstances) and inspect
 
 examine, inspect, apply tests to, destroy, sample, autopsy, section, take specimens or samples of, or apply any other treatment or procedure to organisms or organic material, or any goods or material that the inspector or authorised person believes on reasonable grounds may harbour pests or unwanted organisms.
 
-(2) Every owner or person in control of any organism, and every occupier of a place in which any organism is present, shall, whenever required by an inspector or authorised person by written notice to do so, submit the organism specified in the notice for the purposes of subsection [(1)](#DLM316321) of this section.
+(2) Every owner or person in control of any organism, and every occupier of a place in which any organism is present, shall, whenever required by an inspector or authorised person by written notice to do so, submit the organism specified in the notice for the purposes of subsection (1) of this section.
 
-(3) Where an inspector or authorised person has under subsection [(2)](#DLM316321) of this section required the submission of any organism an inspector or authorised person may direct the owner or person in control of the organism, or the occupier of any place where it is present, to bring it—
+(3) Where an inspector or authorised person has under subsection (2) of this section required the submission of any organism an inspector or authorised person may direct the owner or person in control of the organism, or the occupier of any place where it is present, to bring it—
 
-- (a) In a specified manner:
-- (b) To a specified place:
-- (c) On a specified day:
-- (d) For a specified purpose.
+- (a) in a specified manner:
+- (b) to a specified place:
+- (c) on a specified day:
+- (d) for a specified purpose.
 
 (4) If the owner or person in control of any animal or the occupier of any place in which an animal is present fails to comply with a direction under this section, an inspector or authorised person may—
 
-- (a) Undertake any of the actions specified in subsection [(1)](#DLM316321) of this section; and
-- (b) In the case of any animal or animals,—
-  - (i) To the extent that it is necessary to enable those actions to be taken (or taken efficiently), capture, pen, or muster it or them or any of them; or
-  - (ii) If for any reason it is not practicable to capture, pen, or muster it or them or any of them, kill or destroy it or them or any of them if the inspector or authorised person believes on reasonable grounds that it is necessary to do so for the purpose of controlling pests or unwanted organisms.
+- (a) undertake any of the actions specified in subsection (1) of this section; and
+- (b) in the case of any animal or animals,—
+  - (i) to the extent that it is necessary to enable those actions to be taken (or taken efficiently), capture, pen, or muster it or them or any of them; or
+  - (ii) if for any reason it is not practicable to capture, pen, or muster it or them or any of them, kill or destroy it or them or any of them if the inspector or authorised person believes on reasonable grounds that it is necessary to do so for the purpose of controlling pests or unwanted organisms.
 
-(5) Costs and expenses reasonably incurred by an inspector or authorised person in taking any action under subsection [(4)](#DLM316321) may be recovered as a debt due from the person who failed to comply with the direction concerned.
+(5) Costs and expenses reasonably incurred by an inspector or authorised person in taking any action under subsection (4) may be recovered as a debt due from the person who failed to comply with the direction concerned.
 
 1967 No 50 ss 6, 34; 1978 No 15 s 46; 1982 No 42 s 67
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 8 July 2003, by section [19(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (4)(b)(ii) was amended, as from 8 July 2003, by section [19(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or authorised person” after the word “inspector”.
-- Subsection (5) was inserted, as from 8 July 2003, by section [19(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (1) was substituted, as from 8 July 2003, by [section 19(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (4)(b)(ii) was amended, as from 8 July 2003, by [section 19(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or authorised person” after the word “inspector”.
+- Subsection (5) was inserted, as from 8 July 2003, by [section 19(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3952,8 +3808,8 @@ examine, inspect, apply tests to, destroy, sample, autopsy, section, take specim
 
 <details><summary>Amendment history</summary>
 
-- Section 121A was inserted, as from 26 November 1997, by section [81](../1997/89-biosecurity-amendment-act-1997.md#DLM416569) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1) was amended, as from 8 July 2003, by section [20](../2003/38-biosecurity-amendment-act-2003.md#DLM199753) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or of assessing measures taken to manage or eradicate any pest or unwanted organism,” after the words “unwanted organism,”.
+- Section 121A was inserted, as from 26 November 1997, by [section 81](../1997/89-biosecurity-amendment-act-1997.md#DLM416569) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1) was amended, as from 8 July 2003, by [section 20](../2003/38-biosecurity-amendment-act-2003.md#DLM199753) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or of assessing measures taken to manage or eradicate any pest or unwanted organism,” after the words “unwanted organism,”.
 
 </details>
 
@@ -3963,23 +3819,23 @@ examine, inspect, apply tests to, destroy, sample, autopsy, section, take specim
 
 (1) The Governor-General may by Order in Council, prohibit any test, or control the use of any test by making that test subject to conditions imposed by a chief technical officer if the prohibition or control of that test is necessary for—
 
-- (a) The effective management or eradication of any pest or unwanted organism; or
-- (b) The provision of assurances and certificates in relation to exports of organisms and their products.
+- (a) the effective management or eradication of any pest or unwanted organism; or
+- (b) the provision of assurances and certificates in relation to exports of organisms and their products.
 
 (2) No person may—
 
-- (a) Carry out any test prohibited by an Order in Council made under this section:
-- (b) Carry out any test controlled by an Order in Council made under this section other than in accordance with the conditions imposed by a chief technical officer.
+- (a) carry out any test prohibited by an Order in Council made under this section:
+- (b) carry out any test controlled by an Order in Council made under this section other than in accordance with the conditions imposed by a chief technical officer.
 
 (3) No person may act in a manner that the person knows or suspects is likely to alter a response to a controlled test.
 
-(4) For the purposes of this section **a test** means a test carried out for any of the purposes specified in section [121(1)](#DLM316321).
+(4) For the purposes of this section **a test** means a test carried out for any of the purposes specified in [section 121(1)](#DLM316321).
 
 (5) An order made under this section is deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 121B was inserted, as from 26 November 1997, by section [82](../1997/89-biosecurity-amendment-act-1997.md#DLM416571) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 121B was inserted, as from 26 November 1997, by [section 82](../1997/89-biosecurity-amendment-act-1997.md#DLM416571) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3989,15 +3845,15 @@ examine, inspect, apply tests to, destroy, sample, autopsy, section, take specim
 
 (1) An inspector or authorised person may, whenever that inspector or authorised person considers it to be necessary, direct the occupier of any place or the owner or person in charge of any organism or risk goods—
 
-- (a) To treat any goods, water, place, equipment, fitting, or other thing that may be contaminated with pests or unwanted organisms; or
-- (b) To destroy any pest or unwanted organism or any organism or organic material or thing that there are reasonable grounds to believe harbours a pest or unwanted organism; or
-- (c) To take steps to prevent the spread of any pest or unwanted organism.
+- (a) to treat any goods, water, place, equipment, fitting, or other thing that may be contaminated with pests or unwanted organisms; or
+- (b) to destroy any pest or unwanted organism or any organism or organic material or thing that there are reasonable grounds to believe harbours a pest or unwanted organism; or
+- (c) to take steps to prevent the spread of any pest or unwanted organism.
 
 (2) An inspector or authorised person may, by notice in writing, direct any person who has failed to comply with a rule included in a pest management strategy to comply with that rule.
 
 <details><summary>Amendment history</summary>
 
-- Section 122 was substituted, as from 26 November 1997, by section [83](../1997/89-biosecurity-amendment-act-1997.md#DLM416574) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 122 was substituted, as from 26 November 1997, by [section 83](../1997/89-biosecurity-amendment-act-1997.md#DLM416574) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4025,7 +3881,7 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 <details><summary>Amendment history</summary>
 
-- Section 125 was amended, as from 26 November 1997, by section [84](../1997/89-biosecurity-amendment-act-1997.md#DLM416576) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “transitional facility” for the words “quarantine facility”.
+- Section 125 was amended, as from 26 November 1997, by [section 84](../1997/89-biosecurity-amendment-act-1997.md#DLM416576) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “transitional facility” for the words “quarantine facility”.
 
 </details>
 
@@ -4033,32 +3889,32 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 #### 126 Inspection of and intervention in transitional facilities and containment facilities
 
-(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with section [39](#DLM315329) or that the operator is approved as the operator under section [40](#DLM315334) for that facility, and the provisions of section [112](#DLM316304) apply to any such entry.
+(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329) or that the operator is approved as the operator under [section 40](#DLM315334) for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
 
-(2) An inspector may exercise a power described in subsection [(3)](#DLM316337) if (and only if) the inspector has reasonable grounds to suspect that—
+(2) An inspector may exercise a power described in subsection (3) if (and only if) the inspector has reasonable grounds to suspect that—
 
-- (a) A transitional facility or containment facility does not comply with the standards approved for a facility of that type; or
-- (b) The operator of a transitional facility or containment facility is not complying with the standards approved for operating that facility; or
-- (c) The terms (including any controls imposed under section [45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) upon which an organism is confined to the facility are not being complied with.
+- (a) a transitional facility or containment facility does not comply with the standards approved for a facility of that type; or
+- (b) the operator of a transitional facility or containment facility is not complying with the standards approved for operating that facility; or
+- (c) the terms (including any controls imposed under [section 45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996) upon which an organism is confined to the facility are not being complied with.
 
 (3) An inspector may—
 
-- (a) Give a direction in writing to the operator of the transitional facility or containment facility specifying the suspected failure to comply or unsatisfactory circumstances, stating what the operator is required to do to remedy the situation and specifying the time within which the direction must be complied with; or
-- (b) If a chief technical officer considers that emergency or other special circumstances so require, intervene summarily in the management or operation of the transitional facility or containment facility to ensure—
-  - (i) Compliance with the standards for that facility; or
-  - (ii) Compliance with the terms (including any controls imposed under section [45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) upon which the organism is confined to the facility.
+- (a) give a direction in writing to the operator of the transitional facility or containment facility specifying the suspected failure to comply or unsatisfactory circumstances, stating what the operator is required to do to remedy the situation and specifying the time within which the direction must be complied with; or
+- (b) if a chief technical officer considers that emergency or other special circumstances so require, intervene summarily in the management or operation of the transitional facility or containment facility to ensure—
+  - (i) compliance with the standards for that facility; or
+  - (ii) compliance with the terms (including any controls imposed under [section 45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996) upon which the organism is confined to the facility.
 
 (4) A direction given under this section may be cancelled or varied by a subsequent notice in writing.
 
 (5) If a direction given under this section is not complied with within the time specified in the notice, an inspector may take such action as the inspector considers necessary to give effect to the requirements of the notice.
 
-(6) The costs and expenses reasonably incurred by an inspector in intervening summarily under subsection [(3)](#DLM316337) or an inspector taking action under subsection [(5)](#DLM316337) may be recovered from the operator of the transitional facility or containment facility as a debt due to the Crown.
+(6) The costs and expenses reasonably incurred by an inspector in intervening summarily under subsection (3) or an inspector taking action under subsection (5) may be recovered from the operator of the transitional facility or containment facility as a debt due to the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 126 was substituted, as from 26 November 1997, by section [85](../1997/89-biosecurity-amendment-act-1997.md#DLM416577) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2)(c) was amended, as from 8 July 2003, by section [21(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996)” after the word “terms”.
-- Subsection (3)(b)(ii) was amended, as from 8 July 2003, by section [21(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996)” after the word “terms”.
+- Section 126 was substituted, as from 26 November 1997, by [section 85](../1997/89-biosecurity-amendment-act-1997.md#DLM416577) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2)(c) was amended, as from 8 July 2003, by [section 21(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996)” after the word “terms”.
+- Subsection (3)(b)(ii) was amended, as from 8 July 2003, by [section 21(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(including any controls imposed under section 45(2) of the Hazardous Substances and New Organisms Act 1996)” after the word “terms”.
 
 </details>
 
@@ -4068,23 +3924,23 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 (1) A chief technical officer may by notice in writing given to the operator of a transitional facility direct that any imported organism that has been placed in that facility, and any organism or goods at any time associated with that organism, shall be destroyed or treated or subjected to a specified procedure if the chief technical officer believes on reasonable grounds—
 
-- (a) That the imported organism is affected by or harbours a pest or unwanted organism of a kind or to a degree that, even when the organism is in the transitional facility, constitutes an unacceptable risk to the health of organisms in New Zealand; or
-- (b) The organism is, is affected by, or harbours, a pest under active control in New Zealand; or
-- (c) That the health of the organism has not been and cannot be satisfactorily established within a reasonable time.
+- (a) that the imported organism is affected by or harbours a pest or unwanted organism of a kind or to a degree that, even when the organism is in the transitional facility, constitutes an unacceptable risk to the health of organisms in New Zealand; or
+- (b) the organism is, is affected by, or harbours, a pest under active control in New Zealand; or
+- (c) that the health of the organism has not been and cannot be satisfactorily established within a reasonable time.
 
 (2) If the operator of a transitional facility fails to comply with a direction under this section, an inspector may seize and destroy the organism concerned.
 
 (3) *\[Repealed\]*
 
-(4) The costs and expenses of seizure and destruction of an organism under subsection [(2)](#DLM316341) of this section shall be the responsibility of the owner of the organism and may be recovered as a debt due to the Crown.
+(4) The costs and expenses of seizure and destruction of an organism under subsection (2) of this section shall be the responsibility of the owner of the organism and may be recovered as a debt due to the Crown.
 
 1967 No 50 s 13
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended, as from 26 November 1997, by section [86(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416579) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “transitional facility” for the words “quarantine facility”.
-- Subsection (1) was further amended, as from 26 November 1997, by section [86(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416579) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “that facility” for the word “quarantine”.
-- Subsection (3) was repealed, as from 1 October 1998, by section [106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsections (1) and (2) were amended, as from 26 November 1997, by [section 86(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416579) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “transitional facility” for the words “quarantine facility”.
+- Subsection (1) was further amended, as from 26 November 1997, by [section 86(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416579) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “that facility” for the word “quarantine”.
+- Subsection (3) was repealed, as from 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4094,16 +3950,16 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 (1) Where a notice given to a person under this Act lawfully directing or requiring that person to carry out specified works or measures, or take some other specified action, has not been complied with on the expiry of the time allowed by the notice for compliance, or, if no such time was specified in the notice, within a reasonable time, a chief technical officer, a principal officer or a management agency may cause such works or measures to be carried out or action to be taken as is reasonably necessary and appropriate for achieving the purposes of the notice.
 
-(2) Where specified works or measures are to be carried out on Maori land, any notice given to the owners shall be given in accordance with section [181](4-te-ture-whenua-maori-act-1993.md#DLM291805) of [Te Ture Whenua Maori Act 1993](4-te-ture-whenua-maori-act-1993.md#DLM289881).
+(2) Where specified works or measures are to be carried out on Maori land, any notice given to the owners shall be given in accordance with [section 181](4-te-ture-whenua-maori-act-1993.md#DLM291805) of Te Ture Whenua Maori Act 1993.
 
 (3) The chief technical officer, a principal officer or management agency may recover the costs and expenses reasonably incurred under this section as a debt due from the person to whom the notice was given.
 
-1967 No 50 s 8; 1967 No 147 s 104; 1968 No 13 s 9; 1969 No 53 s 45; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 57; 1982 No 42 ss 68, 74
+1967 No 50 s 8; 1967 No 147 s 104; 1968 No 13 s 9; 1969 No 53 s 45; 1970 No 151 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 57; 1982 No 42 ss 68, 74
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [87(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416580) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, a principal officer”.
-- Subsection (3) was amended, as from 26 November 1997, by section [87(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416580) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, principal officer”.
+- Subsection (1) was amended, as from 26 November 1997, by [section 87(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416580) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, a principal officer”.
+- Subsection (3) was amended, as from 26 November 1997, by [section 87(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416580) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, principal officer”.
 
 </details>
 
@@ -4111,14 +3967,14 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 #### 129 Liens
 
-All costs recoverable by a chief technical officer, principal officer, or management agency under section [128](#DLM316345) of this Act shall be a charge (in this section referred to as the recovery charge) against the land concerned; and—
+All costs recoverable by a chief technical officer, principal officer, or management agency under [section 128](#DLM316345) of this Act shall be a charge (in this section referred to as the recovery charge) against the land concerned; and—
 
-- (a) Subject to paragraph [(b)](#DLM316348) of this section, the recovery charge shall have priority over all existing or later mortgages, charges, and incumbrances over the land, however they may have been created (including mortgages, charges, and incumbrances in favour of the Crown):
-- (b) If the land is or becomes subject to some other charge (being a charge created by an enactment other than this section), the charges shall rank equally unless the enactment provides that the other charge is to be deferred to the recovery charge.
+- (a) subject to paragraph (b) of this section, the recovery charge shall have priority over all existing or later mortgages, charges, and incumbrances over the land, however they may have been created (including mortgages, charges, and incumbrances in favour of the Crown):
+- (b) if the land is or becomes subject to some other charge (being a charge created by an enactment other than this section), the charges shall rank equally unless the enactment provides that the other charge is to be deferred to the recovery charge.
 
 <details><summary>Amendment history</summary>
 
-- Section 129 was amended, as from 26 November 1997, by section [88](../1997/89-biosecurity-amendment-act-1997.md#DLM416581) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “chief technical officer, principal officer, or”.
+- Section 129 was amended, as from 26 November 1997, by [section 88](../1997/89-biosecurity-amendment-act-1997.md#DLM416581) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “chief technical officer, principal officer, or”.
 
 </details>
 
@@ -4128,26 +3984,26 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 #### 130 Declaration of restricted place
 
-(1) If an inspector or authorised person believes or suspects on reasonable grounds that a pest or unwanted organism is or has been in a place, the inspector or authorised person may, by notice given in accordance with subsections [(2)](#DLM316351) and [(3)](#DLM316351), declare that place and any other place in the neighbourhood the inspector or authorised person considers necessary to be a restricted place.
+(1) If an inspector or authorised person believes or suspects on reasonable grounds that a pest or unwanted organism is or has been in a place, the inspector or authorised person may, by notice given in accordance with subsections (2) and (3), declare that place and any other place in the neighbourhood the inspector or authorised person considers necessary to be a restricted place.
 
 (2) A notice shall be in a form approved for the purpose by a chief technical officer, a principal officer, or a management agency.
 
 (3) A notice shall be given by serving a copy on the occupier of each place included in the area of the restricted place except that—
 
-- (a) A copy need not be served on the occupier of any part of the place if the inspector or authorised person cannot with reasonable diligence discover an occupier of that place who can be found quickly; and
-- (b) Notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
+- (a) a copy need not be served on the occupier of any part of the place if the inspector or authorised person cannot with reasonable diligence discover an occupier of that place who can be found quickly; and
+- (b) notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
 
-(4) While a notice under subsection [(1)](#DLM316351) of this section is in force, no person shall, without the permission of an inspector or authorised person,—
+(4) While a notice under subsection (1) of this section is in force, no person shall, without the permission of an inspector or authorised person,—
 
-- (a) Remove—
-  - (i) Any organism, organic material, or risk goods; or
-  - (ii) Any other goods that may have been in contact with any organism, organic material, or risk goods,—
+- (a) remove—
+  - (i) any organism, organic material, or risk goods; or
+  - (ii) any other goods that may have been in contact with any organism, organic material, or risk goods,—
 
   from the place to which the notice relates; or
 
-- (b) Introduce any goods of any kind to the place.
+- (b) introduce any goods of any kind to the place.
 
-(4A) Where the agent or employee of an occupier to whom a notice has been given under subsection [(1)](#DLM316351) acts in breach of subsection [(4)](#DLM316351), that action is deemed to be an action of the occupier unless the occupier had given a copy of the notice under subsection [(1)](#DLM316351) to that agent or employee before the agent or employee breached subsection [(4)](#DLM316351).
+(4A) Where the agent or employee of an occupier to whom a notice has been given under subsection (1) acts in breach of subsection (4), that action is deemed to be an action of the occupier unless the occupier had given a copy of the notice under subsection (1) to that agent or employee before the agent or employee breached subsection (4).
 
 (5) An inspector or authorised person may, at any time while the declaration of a restricted place is in force, direct that specified organisms, risk goods, or other goods in the restricted place must be—
 
@@ -4158,10 +4014,10 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 26 November 1997, by section [89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was amended, as from 26 November 1997, by section [89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, a principal officer,”.
-- Subsection (4A) was inserted, as from 26 November 1997, by section [89(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was substituted, as from 8 July 2003, by section [22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (1) was substituted, as from 26 November 1997, by [section 89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2) was amended, as from 26 November 1997, by [section 89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “, a principal officer,”.
+- Subsection (4A) was inserted, as from 26 November 1997, by [section 89(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (5) was substituted, as from 8 July 2003, by [section 22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -4171,27 +4027,27 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (1) The purpose of this section is to enable the institution of movement and other controls in order to—
 
-- (a) Enable the limitation of the spread of any pest or unwanted organism; or
-- (b) Minimise the damage caused by any pest or unwanted organism; or
-- (c) Protect any area from the incursion of pests or unwanted organisms; or
-- (d) Facilitate the access of New Zealand products to overseas markets; or
-- (e) Monitor risks associated with the movement of organisms from parts of New Zealand the pest status of which is unknown.
+- (a) enable the limitation of the spread of any pest or unwanted organism; or
+- (b) minimise the damage caused by any pest or unwanted organism; or
+- (c) protect any area from the incursion of pests or unwanted organisms; or
+- (d) facilitate the access of New Zealand products to overseas markets; or
+- (e) monitor risks associated with the movement of organisms from parts of New Zealand the pest status of which is unknown.
 
 (2) A chief technical officer or a management agency may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, declare any specified area (which may be the whole or any specified part or parts of New Zealand) to be an area that is controlled for the purposes of this section.
 
 (3) At any time while the declaration of a controlled area is in force, the chief technical officer or management agency, as the case may require, may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, give notice of either or both of the following matters:
 
-- (a) The movement into, within, or from the controlled area of such organisms, organic material, risk goods or other goods as are specified in the notice is restricted, regulated, or prohibited in the manner, to the extent and subject to the conditions specified in the notice:
-- (b) The organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
+- (a) the movement into, within, or from the controlled area of such organisms, organic material, risk goods or other goods as are specified in the notice is restricted, regulated, or prohibited in the manner, to the extent and subject to the conditions specified in the notice:
+- (b) the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-(4) A notice given under subsection [(3)](#DLM316356) of this section may be revoked or may from time to time be replaced or amended.
+(4) A notice given under subsection (3) of this section may be revoked or may from time to time be replaced or amended.
 
 1967 No 50 ss 13A, 29; 1969 No 53 ss 13, 16, 30, 31; 1982 No 42 s 79
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 8 July 2003, by section [23](../2003/38-biosecurity-amendment-act-2003.md#DLM199756) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(which may be the whole or any specified part or parts of New Zealand)” after the words “specified area”.
-- Subsection (3)(b) was substituted, as from 26 November 1997, by section [90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2) was amended, as from 8 July 2003, by [section 23](../2003/38-biosecurity-amendment-act-2003.md#DLM199756) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “(which may be the whole or any specified part or parts of New Zealand)” after the words “specified area”.
+- Subsection (3)(b) was substituted, as from 26 November 1997, by [section 90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4203,60 +4059,60 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (2) A District Court Judge may, on the written application (made on oath) of a chief technical officer, issue a warrant authorising the establishment of controls in relation to a place or area, if the District Court Judge is satisfied that—
 
-- (a) Attempts are being made to manage or eradicate a pest or unwanted organism; and
-- (b) There are reasonable grounds to suspect that the pest or unwanted organism is present within the place or area; and
-- (c) The pest or unwanted organism is not known to be present in the places or areas that are adjacent to the place or area; and
-- (d) It is necessary to establish controls in order to—
-  - (i) Prevent or limit the risk of the pest or unwanted organism spreading beyond the place or area if any spread of the organism would significantly affect the likely success of the management or eradication of the pest or unwanted organism; or
-  - (ii) Otherwise avoid significant prejudice to the management or eradication of the pest or unwanted organism.
+- (a) attempts are being made to manage or eradicate a pest or unwanted organism; and
+- (b) there are reasonable grounds to suspect that the pest or unwanted organism is present within the place or area; and
+- (c) the pest or unwanted organism is not known to be present in the places or areas that are adjacent to the place or area; and
+- (d) it is necessary to establish controls in order to—
+  - (i) prevent or limit the risk of the pest or unwanted organism spreading beyond the place or area if any spread of the organism would significantly affect the likely success of the management or eradication of the pest or unwanted organism; or
+  - (ii) otherwise avoid significant prejudice to the management or eradication of the pest or unwanted organism.
 
 (3) The warrant shall be issued for a period of not more than 7 days; but may from time to time be renewed (in the form in which it was issued or in any amended form) for a period not exceeding 7 days.
 
 (4) The warrant may be issued in writing or orally; but—
 
-- (a) If it is issued in writing, it shall specify—
-  - (i) The pest or organism concerned; and
-  - (ii) The approximate location of every cordon whose establishment it authorises; and
-  - (iii) The location (either by way of individual descriptions or by way of descriptions of places of any class or classes) of every other control whose establishment it authorises; and
-  - (iv) The period for which it is granted; and
-  - (v) The grounds on which it was issued; and
-- (b) If it is issued orally, the Judge shall cause to be made and kept a written record of the matters specified in subparagraphs [(i) to (v)](#DLM316359) of paragraph (a) of this subsection.
+- (a) if it is issued in writing, it shall specify—
+  - (i) the pest or organism concerned; and
+  - (ii) the approximate location of every cordon whose establishment it authorises; and
+  - (iii) the location (either by way of individual descriptions or by way of descriptions of places of any class or classes) of every other control whose establishment it authorises; and
+  - (iv) the period for which it is granted; and
+  - (v) the grounds on which it was issued; and
+- (b) if it is issued orally, the Judge shall cause to be made and kept a written record of the matters specified in subparagraphs (i) to (v) of paragraph (a) of this subsection.
 
-(5) Subsection [(4)](#DLM316359) of this section shall, with any necessary modifications, apply to the renewal of a warrant as if it is the issue of a warrant.
+(5) Subsection (4) of this section shall, with any necessary modifications, apply to the renewal of a warrant as if it is the issue of a warrant.
 
 (6) Any member of the Police may establish or operate a control whose establishment is authorised by a warrant under this section.
 
 (7) A member of the Police operating a control whose establishment is authorised by a warrant under this section may—
 
-- (a) Stop any vehicle, conveyance, or craft, that is at or near the control; or
-- (b) Detain any vehicle, conveyance, or craft, that is stopped at or near the control, either at the place where it is stopped or at any other convenient place nearby,—
+- (a) stop any vehicle, conveyance, or craft, that is at or near the control; or
+- (b) detain any vehicle, conveyance, or craft, that is stopped at or near the control, either at the place where it is stopped or at any other convenient place nearby,—
 
-for the purpose of exercising the powers conferred by subsection [(8)](#DLM316359) of this section.
+for the purpose of exercising the powers conferred by subsection (8) of this section.
 
-(8) A member of the Police who has stopped or detained a vehicle, conveyance, or craft under subsection [(7)](#DLM316359) may—
+(8) A member of the Police who has stopped or detained a vehicle, conveyance, or craft under subsection (7) may—
 
-- (a) Enter and search that vehicle, conveyance, or craft; and
-- (b) Open any box or receptacle in that vehicle, conveyance, or craft; and
-- (c) Seize—
-  - (i) Any organism that is the pest or unwanted organism in respect of which the warrant concerned was issued; or
-  - (ii) Any thing that may harbour or contain the pest or unwanted organism in respect of which the warrant concerned was issued; or
-  - (iii) Any thing that, if moved beyond the control, would be moved in breach of section [130(4)](#DLM316351); or
-  - (iv) Any thing that, if moved beyond the control, would be moved in breach of section [134(1)(b)](#DLM316365).
+- (a) enter and search that vehicle, conveyance, or craft; and
+- (b) open any box or receptacle in that vehicle, conveyance, or craft; and
+- (c) seize—
+  - (i) any organism that is the pest or unwanted organism in respect of which the warrant concerned was issued; or
+  - (ii) any thing that may harbour or contain the pest or unwanted organism in respect of which the warrant concerned was issued; or
+  - (iii) any thing that, if moved beyond the control, would be moved in breach of [section 130(4)](#DLM316351); or
+  - (iv) any thing that, if moved beyond the control, would be moved in breach of [section 134(1)(b)](#DLM316365).
 
-(8A) A chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, the treatment of, or any other dealing with, any organism or other thing seized in accordance with subsection [(8)](#DLM316359); and any person may dispose of, treat, or otherwise deal with any such organism or thing accordingly.
+(8A) A chief technical officer may, either generally or in any particular case, give any reasonable directions as to the disposal of, the treatment of, or any other dealing with, any organism or other thing seized in accordance with subsection (8); and any person may dispose of, treat, or otherwise deal with any such organism or thing accordingly.
 
-(8B) In exercising the powers of a chief technical officer in accordance with subsection [(8A)](#DLM316359), a chief technical officer must, so far as is practicable without significantly prejudicing the successful management or eradication of the pest or unwanted organism concerned, act in a manner that is consistent with avoiding or minimising loss to the owner or person in charge of the organism or other thing that was seized.
+(8B) In exercising the powers of a chief technical officer in accordance with subsection (8A), a chief technical officer must, so far as is practicable without significantly prejudicing the successful management or eradication of the pest or unwanted organism concerned, act in a manner that is consistent with avoiding or minimising loss to the owner or person in charge of the organism or other thing that was seized.
 
 (9) No person shall,—
 
-- (a) While in charge of any vehicle or craft, that is at or near a control, without reasonable excuse fail or refuse to stop it when a member of the Police in uniform asks him or her to stop it, or tries to stop it; or
-- (b) While in charge of any vehicle or craft lawfully stopped or detained under this section, without reasonable excuse move it from the place where it is stopped or detained without the permission of a member of the Police.
+- (a) while in charge of any vehicle or craft, that is at or near a control, without reasonable excuse fail or refuse to stop it when a member of the Police in uniform asks him or her to stop it, or tries to stop it; or
+- (b) while in charge of any vehicle or craft lawfully stopped or detained under this section, without reasonable excuse move it from the place where it is stopped or detained without the permission of a member of the Police.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 26 November 1997, by section [91(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (7) was amended, as from 26 November 1997, by section [91(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “powers” for the words “power of inspection”.
-- Subsection (8) was substituted, and subsections (8A) and (8B) were inserted, as from 26 November 1997, by section [91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2) was substituted, as from 26 November 1997, by [section 91(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (7) was amended, as from 26 November 1997, by [section 91(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “powers” for the words “power of inspection”.
+- Subsection (8) was substituted, and subsections (8A) and (8B) were inserted, as from 26 November 1997, by [section 91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4274,23 +4130,23 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 (1) No person shall—
 
-- (a) Resist or obstruct the performance of, or fail to comply with, any direction of a member of the Police who is acting in the performance of duties under section [132](#DLM316359) of this Act; or
-- (b) move, or direct or arrange the movement of, any organism, organic material, risk goods, or other goods in contravention of a notice under section [131(3)](#DLM316356), unless permitted by an inspector or authorised person.
+- (a) resist or obstruct the performance of, or fail to comply with, any direction of a member of the Police who is acting in the performance of duties under [section 132](#DLM316359) of this Act; or
+- (b) move, or direct or arrange the movement of, any organism, organic material, risk goods, or other goods in contravention of a notice under [section 131(3)](#DLM316356), unless permitted by an inspector or authorised person.
 
-(1A) Every owner or person in control of an organism, organic material, risk goods, or other goods in respect of which treatment and procedures are specified by a notice under section [131(3)](#DLM316356) must carry out the treatment and procedures specified in the notice.
+(1A) Every owner or person in control of an organism, organic material, risk goods, or other goods in respect of which treatment and procedures are specified by a notice under [section 131(3)](#DLM316356) must carry out the treatment and procedures specified in the notice.
 
-(2) All organisms, organic material, risk goods, or other goods that are removed or moved in contravention of subsection [(1)](#DLM316365) of this section may be seized by an inspector or authorised person and destroyed, treated, or otherwise dealt with, if it is reasonable in the circumstances to do so.
+(2) All organisms, organic material, risk goods, or other goods that are removed or moved in contravention of subsection (1) of this section may be seized by an inspector or authorised person and destroyed, treated, or otherwise dealt with, if it is reasonable in the circumstances to do so.
 
-(3) A Minister may direct that organisms, organic material, risk goods, or other goods that were removed or moved in contravention of subsection [(1)](#DLM316365) of this section and have been seized shall be forfeited to a management agency and destroyed, sold, or otherwise disposed of as that agency may direct.
+(3) A Minister may direct that organisms, organic material, risk goods, or other goods that were removed or moved in contravention of subsection (1) of this section and have been seized shall be forfeited to a management agency and destroyed, sold, or otherwise disposed of as that agency may direct.
 
 1967 No 50 ss 13A, 29
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, as from 8 July 2003, by section [24](../2003/38-biosecurity-amendment-act-2003.md#DLM199757) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (1A) was inserted, as from 26 November 1997, by section [92(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2) was amended, as from 26 November 1997, by section [92(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “risk goods, or other goods” for the words “and other risk goods”.
-- Subsection (3) was amended, as from 26 November 1997, by section [92(3)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the Minister”. It was further amended by section [92(3)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of that Act by substituting the words “risk goods, or other goods” for the words “or other risk goods”.
+- Subsection (1)(b) was substituted, as from 8 July 2003, by [section 24](../2003/38-biosecurity-amendment-act-2003.md#DLM199757) Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (1A) was inserted, as from 26 November 1997, by [section 92(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2) was amended, as from 26 November 1997, by [section 92(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “risk goods, or other goods” for the words “and other risk goods”.
+- Subsection (3) was amended, as from 26 November 1997, by [section 92(3)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the Minister”. It was further amended by [section 92(3)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of that Act by substituting the words “risk goods, or other goods” for the words “or other risk goods”.
 
 </details>
 
@@ -4300,39 +4156,39 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 #### 135 Options for cost recovery
 
-(1) The Director-General, every other chief executive, and every management agency, (hereafter in this section and in section [136](#DLM316372) of this Act referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management strategy, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
+(1) The Director-General, every other chief executive, and every management agency, (hereafter in this section and in [section 136](#DLM316372) of this Act referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management strategy, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
 
 (2) In determining appropriate mechanisms for the recovery of costs of a particular function or service, a recovering authority shall ensure that there is recovered any amount by which—
 
-- (a) The sum of—
-  - (i) The costs of the function in the current year; and
-  - (ii) Any shortfall in the recovery of the costs in the preceding year; exceeds
-- (b) Any over-recovery of costs in respect of the preceding year.
+- (a) the sum of—
+  - (i) the costs of the function in the current year; and
+  - (ii) any shortfall in the recovery of the costs in the preceding year; exceeds
+- (b) any over-recovery of costs in respect of the preceding year.
 
-(3) A recovering authority may recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any one or more of the following methods:
+(3) A recovering authority may recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any 1 or more of the following methods:
 
-- (a) Fixed charges:
-- (b) Charges fixed on an hourly or other unit basis:
-- (c) Estimated charges paid before the provision of the service or performance of the function followed by reconciliation and an appropriate payment or refund after provision of the service or performance of the function:
-- (d) Actual and reasonable charges:
-- (e) Refundable or non-refundable deposits paid before provision of the service or performance of the function:
-- (f) Charges imposed on users of services or third parties:
-- (g) In the case only of the Director-General or some other chief executive, liens on property in the possession of the Crown.
+- (a) fixed charges:
+- (b) charges fixed on an hourly or other unit basis:
+- (c) estimated charges paid before the provision of the service or performance of the function followed by reconciliation and an appropriate payment or refund after provision of the service or performance of the function:
+- (d) actual and reasonable charges:
+- (e) refundable or non-refundable deposits paid before provision of the service or performance of the function:
+- (f) charges imposed on users of services or third parties:
+- (g) in the case only of the Director-General or some other chief executive, liens on property in the possession of the Crown.
 
 <a id="DLM316372"></a>
 
 #### 136 Failure to pay
 
-(1) Where all or part of a charge made under this Act or the regulations remains unpaid after 20 working days since the charge was demanded in writing, the debt shall be deemed to have been increased by an amount calculated in accordance with subsection [(2)](#DLM316372) of this section.
+(1) Where all or part of a charge made under this Act or the regulations remains unpaid after 20 working days since the charge was demanded in writing, the debt shall be deemed to have been increased by an amount calculated in accordance with subsection (2) of this section.
 
 (2) The amount by which an unpaid charge is deemed to have increased is the sum of—
 
-- (a) Ten percent of the debt, or that part of it that remained unpaid after the expiration of the period of 20 working days referred to in subsection [(1)](#DLM316372) of this section; and
-- (b) For every complete period of 6 months after the expiration of that period during which the debt or any part of it (including any deemed increase under this section) has remained unpaid, 10 percent of that debt or that part.
+- (a) 10 percent of the debt, or that part of it that remained unpaid after the expiration of the period of 20 working days referred to in subsection (1) of this section; and
+- (b) for every complete period of 6 months after the expiration of that period during which the debt or any part of it (including any deemed increase under this section) has remained unpaid, 10 percent of that debt or that part.
 
 (3) If a recovering authority is satisfied that the failure or refusal of any person to pay all or any part of a debt was a result of a genuine dispute between the person and Department as to the person's liability to pay the debt, the amount of the debt, or both, the recovering authority may waive the payment of all or any part by which the debt has increased under this section.
 
-(4) In an action for recovery of the debt, the Court may exercise the power of waiver contained in subsection [(3)](#DLM316372) of this section if the Court is satisfied in the terms set out in that subsection.
+(4) In an action for recovery of the debt, the Court may exercise the power of waiver contained in subsection (3) of this section if the Court is satisfied in the terms set out in that subsection.
 
 <a id="DLM316373"></a>
 
@@ -4346,7 +4202,7 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 8 July 2003, by section [25](../2003/38-biosecurity-amendment-act-2003.md#DLM199758) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the word “responsible” before the word “Minister”.
+- Subsection (1) was amended, as from 8 July 2003, by [section 25](../2003/38-biosecurity-amendment-act-2003.md#DLM199758) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the word “responsible” before the word “Minister”.
 
 </details>
 
@@ -4354,59 +4210,65 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 #### 138 Orders to be confirmed
 
-(1) Where in any year an order under section [137](#DLM316373) of this Act has been made on or after the 1st day of January and before the 1st day of July, and—
+(1) Where in any year an order under [section 137](#DLM316373) of this Act has been made on or after the 1st day of January and before the 1st day of July, and—
 
-- (a) Has not been revoked with effect on or before the 1st day of July in the next year; and
-- (b) Has not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) has not been revoked with effect on or before the 1st day of July in the next year; and
+- (b) has not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 it shall be deemed to have been revoked with the close of the 30th day of June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-(2) Where in any year an order under section [137](#DLM316373) of this Act has been made after the 30th day of June and on or before the 31st day of December, and—
+(2) Where in any year an order under [section 137](#DLM316373) of this Act has been made after the 30th day of June and on or before the 31st day of December, and—
 
-- (a) Has not been revoked with effect on or before the 1st day of January in the year after the next year; and
-- (b) Has not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) has not been revoked with effect on or before the 1st day of January in the year after the next year; and
+- (b) has not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 it shall be deemed to have been revoked with the close of the 31st day of December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
+
+2011-07-01
+
+[Biosecurity (System Entry Level) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md)
+
+Revoked on the close of 30 June 2011 except so far as it is expressly confirmed by Act of Parliament passed on or before that day, pursuant to section 138 of the Biosecurity Act 1993 (1993 No 95).
 
 <a id="DLM316376"></a>
 
 #### 139 Restrictions on levies
 
-The Minister shall not recommend the making of an order under section [137](#DLM316373) of this Act unless the Director-General has satisfied the Minister that—
+The Minister shall not recommend the making of an order under [section 137](#DLM316373) of this Act unless the Director-General has satisfied the Minister that—
 
-- (a) The imposition of a levy recovering the costs of providing or performing a particular service or function is in accordance with the principles of equity and efficiency; and
-- (b) Either—
-  - (i) The persons who will be responsible for paying the levy will benefit from the provision or performance of the particular service or function; or
-  - (ii) The persons who will be responsible for paying the levy create risks that require the provision or performance of the particular service or function; and
-- (c) All other relevant matters known to the Minister have been properly considered.
+- (a) the imposition of a levy recovering the costs of providing or performing a particular service or function is in accordance with the principles of equity and efficiency; and
+- (b) either—
+  - (i) the persons who will be responsible for paying the levy will benefit from the provision or performance of the particular service or function; or
+  - (ii) the persons who will be responsible for paying the levy create risks that require the provision or performance of the particular service or function; and
+- (c) all other relevant matters known to the Minister have been properly considered.
 
 <a id="DLM316377"></a>
 
 #### 140 Contents of levy order
 
-(1) Every order under section [137](#DLM316373) of this Act shall specify—
+(1) Every order under [section 137](#DLM316373) of this Act shall specify—
 
-- (a) The persons primarily responsible for paying the levy; and
-- (b) The basis on which the amount of levy is to be calculated or ascertained; and
-- (c) The persons (if any) to be exempt from paying the levy; and
-- (d) The persons responsible for collecting the levy from those primarily responsible for paying it; and
-- (e) How the levy is to be spent, in consultation with those persons primarily responsible for paying the levy; and
-- (f) When and how the levy is to be paid; and
-- (g) The maximum rate of levy; and
-- (h) How the actual rate of the levy is to be set; and
-- (i) How the rates of the levy and variation of rates are to be notified; and
-- (j) Whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
+- (a) the persons primarily responsible for paying the levy; and
+- (b) the basis on which the amount of levy is to be calculated or ascertained; and
+- (c) the persons (if any) to be exempt from paying the levy; and
+- (d) the persons responsible for collecting the levy from those primarily responsible for paying it; and
+- (e) how the levy is to be spent, in consultation with those persons primarily responsible for paying the levy; and
+- (f) when and how the levy is to be paid; and
+- (g) the maximum rate of levy; and
+- (h) how the actual rate of the levy is to be set; and
+- (i) how the rates of the levy and variation of rates are to be notified; and
+- (j) whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
 
 (2) The order may prescribe any of the following matters:
 
-- (a) The making of returns to the Director-General or some other person or body for the purpose of enabling or assisting the determination of amounts of levy payable:
-- (b) The circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
-- (c) The payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part or not paid at all.
-- (d) The holding of funds from which payments of levy are to be made, on trust in separate accounts.
+- (a) the making of returns to the Director-General or some other person or body for the purpose of enabling or assisting the determination of amounts of levy payable:
+- (b) the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
+- (c) the payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part or not paid at all.
+- (d) the holding of funds from which payments of levy are to be made, on trust in separate accounts.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(d) was inserted, as from 26 November 1997, by section [93](../1997/89-biosecurity-amendment-act-1997.md#DLM416586) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2)(d) was inserted, as from 26 November 1997, by [section 93](../1997/89-biosecurity-amendment-act-1997.md#DLM416586) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4414,39 +4276,39 @@ The Minister shall not recommend the making of an order under section [137](#DLM
 
 #### 140A Trust accounts for levy money payable to Director-General
 
-(1) Where an order under section [137](#DLM316373) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
+(1) Where an order under [section 137](#DLM316373) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
 
-- (a) Ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
-- (b) Take all practicable steps to ensure that—
-  - (i) The account is used only for holding amounts required to be deposited by subsection [(3)](#DLM316379); and
-  - (ii) The balance in the account on any day is not less than the amount outstanding to the Director-General on that day by the person responsible for collecting the levy.
+- (a) ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
+- (b) take all practicable steps to ensure that—
+  - (i) the account is used only for holding amounts required to be deposited by subsection (3); and
+  - (ii) the balance in the account on any day is not less than the amount outstanding to the Director-General on that day by the person responsible for collecting the levy.
 
 (2) For the purpose of this section, the amount outstanding to the Director-General by a person responsible for collecting the levy on any day is the remainder obtained by subtracting—
 
-- (a) The total of all amounts of levy paid by that person to the Director-General before that day calculated on the basis specified in the order under section [137](#DLM316373); from
-- (b) The total of all amounts required by subsection [(3)](#DLM316379) to be deposited in the trust account by the person responsible for collecting the levy not later than a day before that day.
+- (a) the total of all amounts of levy paid by that person to the Director-General before that day calculated on the basis specified in the order under [section 137](#DLM316373); from
+- (b) the total of all amounts required by subsection (3) to be deposited in the trust account by the person responsible for collecting the levy not later than a day before that day.
 
-(3) Where a person is responsible for collecting a levy, that person must deposit an amount equal to the levy calculated on the basis provided for in the order under section [137](#DLM316373) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
+(3) Where a person is responsible for collecting a levy, that person must deposit an amount equal to the levy calculated on the basis provided for in the order under [section 137](#DLM316373) in the trust account on the day or days specified in that order or on a day or days calculated in accordance with that order.
 
 (4) There is deemed to be held on trust for the Director-General as levy money—
 
-- (a) The amount outstanding to the Director-General by the person responsible for collecting the levy held in the trust account specified in the order under section [137](#DLM316373); or
-- (b) Where the amount held in the account is less than the amount outstanding, all the money in the account.
+- (a) the amount outstanding to the Director-General by the person responsible for collecting the levy held in the trust account specified in the order under [section 137](#DLM316373); or
+- (b) where the amount held in the account is less than the amount outstanding, all the money in the account.
 
-(5) Money deemed by subsection [(4)](#DLM316379) to be held on trust—
+(5) Money deemed by subsection (4) to be held on trust—
 
-- (a) Is not available for the payment of; and
-- (b) Is not liable to be attached or taken in execution at the instance of—
+- (a) is not available for the payment of; and
+- (b) is not liable to be attached or taken in execution at the instance of—
 
 any creditor of the person responsible for collecting the levy (other than the Director-General).
 
 (6) A person who ceases to be a person responsible for collecting a levy must continue to maintain the trust account referred to in this section until all the levy money payable to the Director-General in respect of the period during which that person was responsible for collecting the levy has been paid.
 
-(7) Nothing in subsection [(6)](#DLM316379) limits or affects any obligation or liability under this Act of any person who has become responsible for collecting the levy.
+(7) Nothing in subsection (6) limits or affects any obligation or liability under this Act of any person who has become responsible for collecting the levy.
 
 <details><summary>Amendment history</summary>
 
-- Section 140A was inserted, as from 26 November 1997, by section [94](../1997/89-biosecurity-amendment-act-1997.md#DLM416587) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140A was inserted, as from 26 November 1997, by [section 94](../1997/89-biosecurity-amendment-act-1997.md#DLM416587) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4454,23 +4316,23 @@ any creditor of the person responsible for collecting the levy (other than the D
 
 #### 141 Effect of levy order
 
-Where an order is made under section [137](#DLM316373) of this Act, the following provisions apply:
+Where an order is made under [section 137](#DLM316373) of this Act, the following provisions apply:
 
-- (a) Every person responsible for paying the levy to the Director-General shall do so; and
-- (b) The Director-General may recover the levy from any person responsible for paying it as a debt due in a Court of competent jurisdiction.
+- (a) every person responsible for paying the levy to the Director-General shall do so; and
+- (b) the Director-General may recover the levy from any person responsible for paying it as a debt due in a Court of competent jurisdiction.
 
 <a id="DLM316382"></a>
 
 #### 141A Orders to provide for records to be kept for Director-General's levy
 
-For the purpose of ascertaining whether or not an order under section [137](#DLM316373) is being complied with, the order must provide for—
+For the purpose of ascertaining whether or not an order under [section 137](#DLM316373) is being complied with, the order must provide for—
 
-- (a) The keeping of statements, accounts, and records of specified classes or descriptions by the Director-General, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
-- (b) Any such statements, accounts, or records to be retained for a specified period.
+- (a) the keeping of statements, accounts, and records of specified classes or descriptions by the Director-General, persons responsible for collecting the levy, and persons responsible for paying the levy concerned, or any of them; and
+- (b) any such statements, accounts, or records to be retained for a specified period.
 
 <details><summary>Amendment history</summary>
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section [95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 141A to 141D were inserted, as from 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4478,28 +4340,28 @@ For the purpose of ascertaining whether or not an order under section [137](#DLM
 
 #### 141B Compliance audits for Director-General's levy
 
-(1) While an order under section [137](#DLM316373) is in force, the Minister may, at the request of the Director-General, appoint one or more Auditors to conduct an audit of the affairs of all or any of the following:
+(1) While an order under [section 137](#DLM316373) is in force, the Minister may, at the request of the Director-General, appoint 1 or more Auditors to conduct an audit of the affairs of all or any of the following:
 
-- (a) Some or all of the persons responsible for collecting the levy:
-- (b) Some or all of the persons responsible for paying the levy.
+- (a) some or all of the persons responsible for collecting the levy:
+- (b) some or all of the persons responsible for paying the levy.
 
-(2) While an order under section [137](#DLM316373) is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
+(2) While an order under [section 137](#DLM316373) is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of all or any of the persons involved in the dispute.
 
-(3) No person is qualified for appointment as an Auditor unless the person is a chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), by notice published in the *Gazette*.
+(3) No person is qualified for appointment as an Auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), by notice published in the *Gazette*.
 
 (4) No officer or employee of any of the following persons or organisations may be appointed an Auditor:
 
-- (a) The Director-General:
-- (b) Any person responsible for collecting the levy under the order concerned:
-- (c) Any person responsible for paying the levy under the order concerned.
+- (a) the Director-General:
+- (b) any person responsible for collecting the levy under the order concerned:
+- (c) any person responsible for paying the levy under the order concerned.
 
 (5) Every person appointed as an Auditor is entitled to remuneration (paid by the Director-General) as provided in the relevant levy order.
 
-(6) For the purposes of sections [141C](#DLM316387) and [141D](#DLM316389), **Auditor** means a person for the time being appointed under subsection [(1)](#DLM316384) or subsection [(2)](#DLM316384) of this section.
+(6) For the purposes of [sections 141C](#DLM316387) and [141D](#DLM316389), **Auditor** means a person for the time being appointed under subsection (1) or subsection (2) of this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section [95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 141A to 141D were inserted, as from 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4507,20 +4369,20 @@ For the purpose of ascertaining whether or not an order under section [137](#DLM
 
 #### 141C Purpose of compliance audits for Director-General's levy
 
-(1) The purpose of an audit conducted by an Auditor appointed under section [141B(1)](#DLM316384) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the order on, as many of the following matters as are relevant to those affairs:
+(1) The purpose of an audit conducted by an Auditor appointed under [section 141B(1)](#DLM316384) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister responsible for the order on, as many of the following matters as are relevant to those affairs:
 
-- (a) The extent to which persons responsible for paying the levy concerned are doing and have done so:
-- (b) The extent to which appropriate amounts of the levy concerned are being and have been paid:
-- (c) The extent to which appropriate amounts of the levy concerned are being and have been collected:
-- (d) The extent to which appropriate amounts of the levy concerned are being and have been paid over to the Director-General by persons collecting it:
-- (e) The extent to which statements, accounts, and records are being and have been kept:
-- (f) The extent to which statements, accounts, and records that are being and have been kept are being and have been properly kept.
+- (a) the extent to which persons responsible for paying the levy concerned are doing and have done so:
+- (b) the extent to which appropriate amounts of the levy concerned are being and have been paid:
+- (c) the extent to which appropriate amounts of the levy concerned are being and have been collected:
+- (d) the extent to which appropriate amounts of the levy concerned are being and have been paid over to the Director-General by persons collecting it:
+- (e) the extent to which statements, accounts, and records are being and have been kept:
+- (f) the extent to which statements, accounts, and records that are being and have been kept are being and have been properly kept.
 
-(2) The purpose of an audit conducted by an Auditor appointed under section [141B(2)](#DLM316384) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the order, and those parties, on the matters of fact that are in dispute.
+(2) The purpose of an audit conducted by an Auditor appointed under [section 141B(2)](#DLM316384) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the arbitrator concerned, the Minister responsible for the order, and those parties, on the matters of fact that are in dispute.
 
 <details><summary>Amendment history</summary>
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section [95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 141A to 141D were inserted, as from 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4530,19 +4392,19 @@ For the purpose of ascertaining whether or not an order under section [137](#DLM
 
 (1) For the purposes of conducting an audit, any Auditor specifically or generally authorised in writing in that behalf by a Minister may from time to time require any person (being the Director-General, a person responsible for collecting levies, a person responsible for paying levies, or any employee or officer of the Director-General, or any such person) to produce for inspection within a reasonable period specified by the Auditor any statements, accounts, and records in the possession or under the control of that person (being statements, accounts, or records that are required to be kept under this Act or by an order), and may take copies of or extracts from any such document.
 
-(2) Every authorisation under subsection [(1)](#DLM316389) must contain—
+(2) Every authorisation under subsection (1) must contain—
 
-- (a) A reference to this section; and
-- (b) The full name of the Auditor; and
-- (c) A statement of the powers conferred on the Auditor by subsection [(1)](#DLM316389).
+- (a) a reference to this section; and
+- (b) the full name of the Auditor; and
+- (c) a statement of the powers conferred on the Auditor by subsection (1).
 
-(3) Subject to section [141C(2)](#DLM316387), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section may disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
+(3) Subject to [section 141C(2)](#DLM316387), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section may disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
 
-(4) Notwithstanding subsection [(3)](#DLM316389), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in respect of any information held by a Minister that was obtained pursuant to this section.
+(4) Notwithstanding subsection (3), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in respect of any information held by a Minister that was obtained pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 141A to 141D were inserted, as from 26 November 1997, by section [95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 141A to 141D were inserted, as from 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4550,20 +4412,20 @@ For the purpose of ascertaining whether or not an order under section [137](#DLM
 
 #### 142 Resolution of disputes
 
-Every order under section [137](#DLM316373) of this Act shall provide for—
+Every order under [section 137](#DLM316373) of this Act shall provide for—
 
-- (a) The appointment of arbitrators to resolve disputes as to—
-  - (i) Whether or not any person is required to pay the levy concerned:
-  - (ii) The amount of levy any person is required to pay; and
-- (b) The procedures to be followed by arbitrators; and
-- (c) Remuneration of arbitrators; and
-- (d) The payment of arbitration costs; and
-- (e) A right of appeal to a District Court Judge against decisions of arbitrators and the procedures governing the exercise of that right; and
-- (f) Any other matters relating to the resolution of such disputes.
+- (a) the appointment of arbitrators to resolve disputes as to—
+  - (i) whether or not any person is required to pay the levy concerned:
+  - (ii) the amount of levy any person is required to pay; and
+- (b) the procedures to be followed by arbitrators; and
+- (c) remuneration of arbitrators; and
+- (d) the payment of arbitration costs; and
+- (e) a right of appeal to a District Court Judge against decisions of arbitrators and the procedures governing the exercise of that right; and
+- (f) any other matters relating to the resolution of such disputes.
 
 <details><summary>Amendment history</summary>
 
-- Section 142 amended, as from 26 November 1997, by section [96(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416595) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “arbitrators” for the word “mediators”. Paragraph (d) was amended by section [96(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416595) of that Act by substituting the word “arbitration” for the word “mediation”.
+- Section 142 amended, as from 26 November 1997, by [section 96(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416595) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word “arbitrators” for the word “mediators”. Paragraph (d) was amended by [section 96(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416595) of that Act by substituting the word “arbitration” for the word “mediation”.
 
 </details>
 
@@ -4573,7 +4435,7 @@ Every order under section [137](#DLM316373) of this Act shall provide for—
 
 <a id="DLM316394"></a>
 
-#### 143 Purpose Of Part [7](#DLM316393)
+#### 143 Purpose Of Part 7
 
 The purpose of this Part of this Act is to provide for the effective prevention, management, or eradication of unwanted organisms if emergencies or other exigencies occur.
 
@@ -4583,12 +4445,12 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 (1) On the recommendation of a Minister, the Governor-General may, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
 
-- (a) It is likely that—
-  - (i) There has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
-  - (ii) There is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
-  - (iii) An organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
-  - (iv) A pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
-- (b) It is in the public interest that action be taken immediately to manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively managed, or eradicated.
+- (a) it is likely that—
+  - (i) there has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
+  - (ii) there is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
+  - (iii) an organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
+  - (iv) a pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
+- (b) it is in the public interest that action be taken immediately to manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively managed, or eradicated.
 
 (2) The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests involved in the emergency before recommending that the Governor-General declare a biosecurity emergency.
 
@@ -4598,13 +4460,13 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 (5) The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
 
-(6) On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection [(5)](#DLM316395) of this section.
+(6) On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5) of this section.
 
-1967 No 50 s 30; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
+1967 No 50 s 30; 1970 No 151 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [97(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416597) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the Minister”. Subsection (1)(b) was amended by section [97(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416597) of that Act by omitting the word “prevent,” and the word “prevented,”.
+- Subsection (1) was amended, as from 26 November 1997, by [section 97(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416597) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “a Minister” for the words “the Minister”. Subsection (1)(b) was amended by [section 97(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416597) of that Act by omitting the word “prevent,” and the word “prevented,”.
 
 </details>
 
@@ -4614,13 +4476,13 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 (1) The Minister may, in the area or areas in which a declaration of biosecurity emergency is in force, take such measures, and do all such acts and things and give all such directions, and require all such acts to be done or not to be done, as the Minister believes on reasonable grounds to be necessary or desirable for the purpose of managing, or eradicating the organism in respect of which the emergency has been declared.
 
-(2) Without prejudice to the generality of the powers conferred by subsection [(1)](#DLM316397) of this section, the Minister, or any person authorised by the Minister for the purpose, may require the owner of any goods or premises or craft (being a craft registered in New Zealand, or chartered by a company formed and registered under the Companies Act 1955 or under any of the enactments referred to in the definition in section 2(1) of that Act of the term **existing company**) that is anywhere in New Zealand and that the Minister or person authorised by the Minister believes on reasonable grounds to be necessary or would be of assistance in eradicating, or limiting the spread of the organism to transfer the goods to or permit the premises or craft to be used for a specified period by the Minister or any other person.
+(2) Without prejudice to the generality of the powers conferred by subsection (1) of this section, the Minister, or any person authorised by the Minister for the purpose, may require the owner of any goods or premises or craft (being a craft registered in New Zealand, or chartered by a company formed and registered under the Companies Act 1955 or under any of the enactments referred to in the definition in section 2(1) of that Act of the term **existing company**) that is anywhere in New Zealand and that the Minister or person authorised by the Minister believes on reasonable grounds to be necessary or would be of assistance in eradicating, or limiting the spread of the organism to transfer the goods to or permit the premises or craft to be used for a specified period by the Minister or any other person.
 
-1967 No 50 ss 30, 31; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
+1967 No 50 ss 30, 31; 1970 No 151 [s 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 145 was amended, as from 26 November 1997, by section [98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “preventing,”.
+- Section 145 was amended, as from 26 November 1997, by [section 98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “preventing,”.
 
 </details>
 
@@ -4632,7 +4494,7 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 (2) The House of Representatives may from time to time by resolution extend any declaration of biosecurity emergency for such period as the resolution may state.
 
-(3) A resolution under subsection [(2)](#DLM316399) of this section shall be published in the manner provided in section [144(5)](#DLM316395) of this Act.
+(3) A resolution under subsection (2) of this section shall be published in the manner provided in [section 144(5)](#DLM316395) of this Act.
 
 1967 No 50 s 30
 
@@ -4658,7 +4520,7 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 1 October 1998, by section [106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (3) was repealed, as from 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4672,16 +4534,16 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 (2) The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests affected by the proposed regulations before recommending that the Governor-General make regulations under this section; and shall not recommend that the Governor-General make them unless satisfied, on reasonable grounds, that they are necessary or desirable for the management, or eradication of the organism concerned.
 
-(3) Without prejudice to the generality of subsection [(1)](#DLM316704) of this section, biosecurity emergency regulations may do all or any of the following things:
+(3) Without prejudice to the generality of subsection (1) of this section, biosecurity emergency regulations may do all or any of the following things:
 
-- (a) Create offences in respect of the breach of a biosecurity emergency regulation or non-compliance with a direction given or requirement made under the authority of such a regulation:
-- (b) Prescribe as the penalty for an offence created by a biosecurity emergency regulation—
-  - (i) Where the offence is committed by an individual, a fine not exceeding $15,000; and
-  - (ii) Where the offence is committed by a body corporate, a fine not exceeding $75,000:
+- (a) create offences in respect of the breach of a biosecurity emergency regulation or non-compliance with a direction given or requirement made under the authority of such a regulation:
+- (b) prescribe as the penalty for an offence created by a biosecurity emergency regulation—
+  - (i) where the offence is committed by an individual, a fine not exceeding $15,000; and
+  - (ii) where the offence is committed by a body corporate, a fine not exceeding $75,000:
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
-- (f) Prescribe procedures for arbitration or resolution of disputes.
+- (f) prescribe procedures for arbitration or resolution of disputes.
 
 (4) A biosecurity emergency regulation comes into force at the time at which the regulation is made, or the time specified in the regulation, whichever is the later.
 
@@ -4689,8 +4551,8 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 <details><summary>Amendment history</summary>
 
-- Section 150 was amended, as from 26 November 1997, by section [99](../1997/89-biosecurity-amendment-act-1997.md#DLM416599) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “prevention”.
-- Subsection (3)(c) to (e) was repealed, as from 1 October 1998, by section [106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 150 was amended, as from 26 November 1997, by [section 99](../1997/89-biosecurity-amendment-act-1997.md#DLM416599) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “prevention”.
+- Subsection (3)(c) to (e) was repealed, as from 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4698,17 +4560,17 @@ The purpose of this Part of this Act is to provide for the effective prevention,
 
 #### 151 Emergency regulations to be confirmed
 
-(1) Where in any year regulations under section [150](#DLM316704) of this Act have been made on or after the 1st day of January and before the 1st day of July, and—
+(1) Where in any year regulations under [section 150](#DLM316704) of this Act have been made on or after the 1st day of January and before the 1st day of July, and—
 
-- (a) Have not been revoked with effect on or before the 1st day of July in the next year; and
-- (b) Have not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) have not been revoked with effect on or before the 1st day of July in the next year; and
+- (b) have not ceased, and will not cease, to have effect on or before the 1st day of July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 they shall be deemed to have been revoked with the close of the 30th day of June in that next year unless they have been confirmed by an Act of Parliament passed on or before that day.
 
-(2) Where in any year regulations under section [150](#DLM316704) of this Act have been made after the 30th day of June and on or before the 31st day of December, and—
+(2) Where in any year regulations under [section 150](#DLM316704) of this Act have been made after the 30th day of June and on or before the 31st day of December, and—
 
-- (a) Have not been revoked with effect on or before the 1st day of January in the year after the next year; and
-- (b) Have not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (a) have not been revoked with effect on or before the 1st day of January in the year after the next year; and
+- (b) have not ceased, and will not cease, to have effect on or before the 1st day of January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 they shall be deemed to have been revoked with the close of the 31st day of December in the year after the year in which they were made, unless they have been confirmed by an Act of Parliament passed on or before that day.
 
@@ -4718,16 +4580,16 @@ they shall be deemed to have been revoked with the close of the 31st day of Dece
 
 (1) If a Minister suspects on reasonable grounds that a pest or unwanted organism may be present in New Zealand but is unable to confirm the suspicion until further information is available to enable identification of the organism and consideration of the appropriate means of eradicating or managing the organism, and the Minister believes on reasonable grounds that sufficient powers are not otherwise available under this Act to prevent the spread or development of the organism, the Minister may by written notice to a chief technical officer declare a provisional control programme.
 
-(2) A notice given under subsection [(1)](#DLM316708) must—
+(2) A notice given under subsection (1) must—
 
-- (a) Specify the steps that the Minister believes are necessary or desirable to provisionally control the spread or development of the suspected organism; and
-- (b) Authorise the chief technical officer to direct any inspector or authorised person to carry out the steps specified in the notice in such a manner as the chief technical officer thinks fit, and the inspector or authorised person may act accordingly.
+- (a) specify the steps that the Minister believes are necessary or desirable to provisionally control the spread or development of the suspected organism; and
+- (b) authorise the chief technical officer to direct any inspector or authorised person to carry out the steps specified in the notice in such a manner as the chief technical officer thinks fit, and the inspector or authorised person may act accordingly.
 
 (3) A provisional control programme declared in accordance with this section may remain in force for such period not exceeding 60 days as the Minister believes on reasonable grounds to be necessary and the Minister may extend the programme for 1 further period not exceeding 60 days.
 
 <details><summary>Amendment history</summary>
 
-- Section 152 was substituted, as from 26 November 1997, by section [100](../1997/89-biosecurity-amendment-act-1997.md#DLM417000) Biosecurity Amendment Act 1997 (1997 No 89). *See* section [125](../1997/89-biosecurity-amendment-act-1997.md#DLM417040) of that Act as to the transition for provisional controls.
+- Section 152 was substituted, as from 26 November 1997, by [section 100](../1997/89-biosecurity-amendment-act-1997.md#DLM417000) Biosecurity Amendment Act 1997 (1997 No 89). *See* [section 125](../1997/89-biosecurity-amendment-act-1997.md#DLM417040) of that Act as to the transition for provisional controls.
 
 </details>
 
@@ -4739,7 +4601,7 @@ they shall be deemed to have been revoked with the close of the 31st day of Dece
 
 <details><summary>Amendment history</summary>
 
-- Section 153 was repealed, as from 1 October 1998, by section [106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 153 was repealed, as from 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4753,65 +4615,65 @@ they shall be deemed to have been revoked with the close of the 31st day of Dece
 
 Every person commits an offence against this Act who—
 
-- (a) Threatens, assaults, or intentionally obstructs or hinders,—
-  - (i) An inspector, authorised person, or accredited person; or
-  - (ii) An assistant of an inspector, authorised person, or accredited person,—
+- (a) threatens, assaults, or intentionally obstructs or hinders,—
+  - (i) an inspector, authorised person, or accredited person; or
+  - (ii) an assistant of an inspector, authorised person, or accredited person,—
 
-  in the exercise or performance of a function, power or duty under this Act, the regulations, a pest management strategy, or a declaration of emergency under section [144](#DLM316395) of this Act:
+  in the exercise or performance of a function, power or duty under this Act, the regulations, a pest management strategy, or a declaration of emergency under [section 144](#DLM316395) of this Act:
 
-- (b) In connection with the purposes of this Act,—
-  - (i) Makes or gives to an inspector or authorised person, or an assistant of an inspector or authorised person, a statement or information that the person knows to be false or misleading in a material particular; or
-  - (ii) In circumstances where the person is required to provide information, wilfully withholds relevant information from an inspector or authorised person, or an assistant of an inspector or authorised person; or
-  - (iii) In circumstances where the person is required to make a return or declaration or give a certificate, knowingly makes or gives a return, declaration, or certificate that is false or misleading in a material particular:
-- (c) Personates or falsely represents himself or herself to be an inspector, authorised person, accredited person, assistant, or other person authorised to exercise a function, power, or duty conferred or imposed by or under this Act:
-- (d) Without reasonable excuse, fails to comply with a reasonable direction given to that person in accordance with and for the purposes of this Act by an inspector or authorised person, or the assistant of an inspector or authorised person:
-- (e) Without reasonable excuse, fails to comply with a reasonable requirement made of that person in accordance with and for the purposes of this Act by an inspector or authorised person, or the assistant of an inspector or authorised person:
-- (f) Has unauthorised goods in his or her possession or control, knowing that they are unauthorised goods:
-- (g) Buys, sells, exchanges, or otherwise acquires or disposes of, unauthorised goods—
-  - (i) Knowing that they are unauthorised goods; or
-  - (ii) Knowing that they may be unauthorised goods, and reckless as to whether they are or not:
-- (h) Knowing that goods are risk goods that have been seized by, or are otherwise under the control of, an inspector or authorised person,—
-  - (i) Makes an alteration to the condition of the goods; or
-  - (ii) Unpacks or repacks the goods,—
+- (b) in connection with the purposes of this Act,—
+  - (i) makes or gives to an inspector or authorised person, or an assistant of an inspector or authorised person, a statement or information that the person knows to be false or misleading in a material particular; or
+  - (ii) in circumstances where the person is required to provide information, wilfully withholds relevant information from an inspector or authorised person, or an assistant of an inspector or authorised person; or
+  - (iii) in circumstances where the person is required to make a return or declaration or give a certificate, knowingly makes or gives a return, declaration, or certificate that is false or misleading in a material particular:
+- (c) personates or falsely represents himself or herself to be an inspector, authorised person, accredited person, assistant, or other person authorised to exercise a function, power, or duty conferred or imposed by or under this Act:
+- (d) without reasonable excuse, fails to comply with a reasonable direction given to that person in accordance with and for the purposes of this Act by an inspector or authorised person, or the assistant of an inspector or authorised person:
+- (e) without reasonable excuse, fails to comply with a reasonable requirement made of that person in accordance with and for the purposes of this Act by an inspector or authorised person, or the assistant of an inspector or authorised person:
+- (f) has unauthorised goods in his or her possession or control, knowing that they are unauthorised goods:
+- (g) buys, sells, exchanges, or otherwise acquires or disposes of, unauthorised goods—
+  - (i) knowing that they are unauthorised goods; or
+  - (ii) knowing that they may be unauthorised goods, and reckless as to whether they are or not:
+- (h) knowing that goods are risk goods that have been seized by, or are otherwise under the control of, an inspector or authorised person,—
+  - (i) makes an alteration to the condition of the goods; or
+  - (ii) unpacks or repacks the goods,—
 
   otherwise than with and in accordance with the permission of an inspector or authorised person:
 
-- (i) Knowing that goods are risk goods that—
-  - (i) Have been seized by, or are otherwise under the control of, an inspector or authorised person; and
-  - (ii) Are stored in a place where an inspector or authorised person has directed that they should be stored,—
+- (i) knowing that goods are risk goods that—
+  - (i) have been seized by, or are otherwise under the control of, an inspector or authorised person; and
+  - (ii) are stored in a place where an inspector or authorised person has directed that they should be stored,—
 
   removes the goods from the place otherwise than with and in accordance with the permission of an inspector or authorised person:
 
-- (j) Without the permission of an inspector or authorised person, takes or carries away or otherwise converts to his or her own use any goods, knowing that they are risk goods that have been seized under this Act:
-- (k) Without the permission of an inspector or authorised person, exhumes the carcass of any organism or any other risk goods, knowing it or them to have been buried as required by a direction given under this Act:
-- (l) Knowing that a notice under section [130(1)](#DLM316351) of this Act is in force in relation to a place, without the permission of an inspector or authorised person,—
-  - (i) Removes any organism, organic material, or risk goods from the place; or
-  - (ii) Removes from the place any goods that have while in the place been in contact with any organism, organic material, or risk goods; or
-  - (iii) Introduces any goods into the place; or
+- (j) without the permission of an inspector or authorised person, takes or carries away or otherwise converts to his or her own use any goods, knowing that they are risk goods that have been seized under this Act:
+- (k) without the permission of an inspector or authorised person, exhumes the carcass of any organism or any other risk goods, knowing it or them to have been buried as required by a direction given under this Act:
+- (l) knowing that a notice under [section 130(1)](#DLM316351) of this Act is in force in relation to a place, without the permission of an inspector or authorised person,—
+  - (i) removes any organism, organic material, or risk goods from the place; or
+  - (ii) removes from the place any goods that have while in the place been in contact with any organism, organic material, or risk goods; or
+  - (iii) introduces any goods into the place; or
   - (iv) removes, alters, or defaces any identification that an inspector or authorised person has directed be used to identify any organism, risk goods, or other goods in the place:
-- (m) Fails or refuses to comply with any of sections [29](#DLM315301), [46](#DLM315349), [52](#DLM315361), [53](#DLM315364), and [134](#DLM316365) of this Act:
-- (ma) fails to comply with section [44](#DLM315343) (duty to inform Ministry of organism not normally seen or otherwise detected in New Zealand), if the person knows or could reasonably be expected to know that the organism is not normally seen or otherwise detected in New Zealand:
-- (n) Fails or refuses to comply with any of sections [17](#DLM315271), [18](#DLM315274), [25](#DLM315289), [30](#DLM315304), [31](#DLM315308), [41(5)](#DLM315336), [51(1)](#DLM315359), [51(2)](#DLM315359) and [121B(2)](#DLM316328) of this Act:
-- (o) Fails or refuses to comply with any of sections [19](#DLM315275), [34](#DLM315313), [35](#DLM315314), [36](#DLM315315), [37C](#DLM315324), [40(6)](#DLM315334), [43](#DLM315339), [48](#DLM315353), [51(3)](#DLM315359), [121(2)](#DLM316321), [121A(3)](#DLM316325), and [132(9)](#DLM316359):
-- (p) Having (while in a biosecurity control area) been asked by an inspector to answer any question that is necessary for the inspector to ascertain the presence, nature, origin, or itinerary, of any risk goods,—
-  - (i) Fails or refuses to answer it within a reasonable time of its being asked; or
-  - (ii) Fails or refuses to answer it completely within a reasonable time of its being asked; or
-  - (iii) Wilfully gives a false or misleading answer.
-- (q) Without reasonable excuse, fails to comply with a strategy rule included in a national pest management strategy where that rule specifies that a breach of the rule creates an offence under this paragraph:
-- (r) Without reasonable excuse, fails to comply with a strategy rule included in a regional pest management strategy where that rule specifies that a breach of the rule creates an offence under this paragraph:
-- (s) Erroneously declares, in circumstances where that person is required to make a declaration in relation to goods specified in that declaration, that he or she is not in possession of any or all of those goods:
-- (t) Knowingly fails to comply with any provision of this Act relating to the holding of levy money in trust accounts:
-- (u) Fails to keep or properly maintain statements, accounts, or records of any leviable activity carried on by that person sufficient to satisfy the requirements of any order made under section [90](#DLM315795) or section [137](#DLM316373):
-- (v) Refuses or fails, without reasonable excuse, to comply with any requirement made under section [95D(1)](#DLM316021) or section [141D(1)](#DLM316389).
+- (m) fails or refuses to comply with any of [sections 29](#DLM315301), [46](#DLM315349), [52](#DLM315361), [53](#DLM315364), and [134](#DLM316365) of this Act:
+- (ma) fails to comply with [section 44](#DLM315343) (duty to inform Ministry of organism not normally seen or otherwise detected in New Zealand), if the person knows or could reasonably be expected to know that the organism is not normally seen or otherwise detected in New Zealand:
+- (n) fails or refuses to comply with any of [sections 17](#DLM315271), [18](#DLM315274), [25](#DLM315289), [30](#DLM315304), [31](#DLM315308), [41(5)](#DLM315336), [51(1)](#DLM315359), [51(2)](#DLM315359) and [121B(2)](#DLM316328) of this Act:
+- (o) fails or refuses to comply with any of [sections 19](#DLM315275), [34](#DLM315313), [35](#DLM315314), [36](#DLM315315), [37C](#DLM315324), [40(6)](#DLM315334), [43](#DLM315339), [48](#DLM315353), [51(3)](#DLM315359), [121(2)](#DLM316321), [121A(3)](#DLM316325), and [132(9)](#DLM316359):
+- (p) having (while in a biosecurity control area) been asked by an inspector to answer any question that is necessary for the inspector to ascertain the presence, nature, origin, or itinerary, of any risk goods,—
+  - (i) fails or refuses to answer it within a reasonable time of its being asked; or
+  - (ii) fails or refuses to answer it completely within a reasonable time of its being asked; or
+  - (iii) wilfully gives a false or misleading answer.
+- (q) without reasonable excuse, fails to comply with a strategy rule included in a national pest management strategy where that rule specifies that a breach of the rule creates an offence under this paragraph:
+- (r) without reasonable excuse, fails to comply with a strategy rule included in a regional pest management strategy where that rule specifies that a breach of the rule creates an offence under this paragraph:
+- (s) erroneously declares, in circumstances where that person is required to make a declaration in relation to goods specified in that declaration, that he or she is not in possession of any or all of those goods:
+- (t) knowingly fails to comply with any provision of this Act relating to the holding of levy money in trust accounts:
+- (u) fails to keep or properly maintain statements, accounts, or records of any leviable activity carried on by that person sufficient to satisfy the requirements of any order made under [section 90](#DLM315795) or [section 137](#DLM316373):
+- (v) refuses or fails, without reasonable excuse, to comply with any requirement made under [section 95D(1)](#DLM316021) or [section 141D(1)](#DLM316389).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (l)(iii) was amended, as from 8 July 2003, by section [26(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the expression “; or”.
-- Paragraph (l)(iv) was inserted, as from 8 July 2003, by section [26(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38).
-- Paragraph (ma) was inserted, as from 8 July 2003, by section [26(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38).
-- Paragraph (n) was amended, as from 26 November 1997, by section [101(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “51(2) and 121B(2)” for the expression “and 51(2)”.
-- Paragraph (o) was substituted, as from 26 November 1997, by section [101(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89).
-- Paragraphs (q) to (v) were inserted, as from 26 November 1997, by section [101(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89).
+- Paragraph (l)(iii) was amended, as from 8 July 2003, by [section 26(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the expression “; or”.
+- Paragraph (l)(iv) was inserted, as from 8 July 2003, by [section 26(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38).
+- Paragraph (ma) was inserted, as from 8 July 2003, by [section 26(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199759) Biosecurity Amendment Act 2003 (2003 No 38).
+- Paragraph (n) was amended, as from 26 November 1997, by [section 101(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the expression “51(2) and 121B(2)” for the expression “and 51(2)”.
+- Paragraph (o) was substituted, as from 26 November 1997, by [section 101(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89).
+- Paragraphs (q) to (v) were inserted, as from 26 November 1997, by [section 101(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM417003) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -4825,7 +4687,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 <details><summary>Amendment history</summary>
 
-- Section 155 was amended, as from 26 November 1997, by section [102](../1997/89-biosecurity-amendment-act-1997.md#DLM417004) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “authorised person” for the words “authorised officer”.
+- Section 155 was amended, as from 26 November 1997, by [section 102](../1997/89-biosecurity-amendment-act-1997.md#DLM417004) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “authorised person” for the words “authorised officer”.
 
 </details>
 
@@ -4841,43 +4703,44 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 #### 157 Penalties
 
-(1) Every person who commits an offence against any of paragraphs [(f)](#DLM316713), [(g)](#DLM316713), [(h)](#DLM316713), [(i)](#DLM316713), [(j)](#DLM316713), [(k)](#DLM316713), [(l)](#DLM316713), or [(m)](#DLM316713) of section 154 is liable on conviction on indictment,—
+(1) Every person who commits an offence against any of paragraphs (f), (g), (h), (i), (j), (k), (l), or (m) of [section 154](#DLM316713) is liable on conviction on indictment,—
 
-- (a) In the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
-- (b) In the case of a corporation, to a fine not exceeding $200,000.
+- (a) in the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
+- (b) in the case of a corporation, to a fine not exceeding $200,000.
 
-(2) Every person who attempts to commit an offence against section [154(f)](#DLM316713) is liable on conviction,—
+(2) Every person who attempts to commit an offence against [section 154(f)](#DLM316713) is liable on conviction,—
 
-- (a) In the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
-- (b) In the case of a corporation, to a fine not exceeding $200,000.
+- (a) in the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
+- (b) in the case of a corporation, to a fine not exceeding $200,000.
 
-(3) Every person who commits an offence against any of paragraphs [(a)](#DLM316713), [(b)](#DLM316713), [(c)](#DLM316713), [(n)](#DLM316713), or [(t)](#DLM316713) of section 154 is liable on summary conviction,—
+(3) Every person who commits an offence against any of paragraphs (a), (b), (c), (n), or (t) of [section 154](#DLM316713) is liable on summary conviction,—
 
-- (a) In the case of an individual person, to imprisonment for a term not exceeding 12 months, a fine not exceeding $50,000, or both:
-- (b) In the case of a corporation, to a fine not exceeding $100,000.
+- (a) in the case of an individual person, to imprisonment for a term not exceeding 12 months, a fine not exceeding $50,000, or both:
+- (b) in the case of a corporation, to a fine not exceeding $100,000.
 
-(4) Every person who commits an offence against paragraph [(d)](#DLM316713) or paragraph [(e)](#DLM316713) of section 154 is liable on summary conviction,—
+(4) Every person who commits an offence against paragraph (d) or paragraph (e) of [section 154](#DLM316713) is liable on summary conviction,—
 
-- (a) In the case of an individual person, to imprisonment for a term not exceeding 3 months, a fine not exceeding $50,000, or both:
-- (b) In the case of a corporation, to a fine not exceeding $100,000.
+- (a) in the case of an individual person, to imprisonment for a term not exceeding 3 months, a fine not exceeding $50,000, or both:
+- (b) in the case of a corporation, to a fine not exceeding $100,000.
 
-(5) Subject to section [159](#DLM316728), every person who commits an offence against any of paragraphs [ma](#DLM316713), [(o)](#DLM316713), [(p)](#DLM316713), [(q)](#DLM316713), [(r)](#DLM316713), [(u)](#DLM316713), or [(v)](#DLM316713) of section 154 is liable on summary conviction,—
+(5) Subject to [section 159](#DLM316728), every person who commits an offence against any of paragraphs (ma), (o), (p), (q), (r), (u), or (v) of [section 154](#DLM316713) is liable on summary conviction,—
 
-- (a) In the case of an individual person, to a fine not exceeding $5,000:
-- (b) In the case of a corporation, to a fine not exceeding $15,000.
+- (a) in the case of an individual person, to a fine not exceeding $5,000:
+- (b) in the case of a corporation, to a fine not exceeding $15,000.
 
 (6) Every person who commits an offence against any regulations made under this Act is liable on summary conviction,—
 
-- (a) In the case of an individual person, to a fine not exceeding $5,000:
-- (b) In the case of a corporation, to a fine not exceeding $15,000.
+- (a) in the case of an individual person, to a fine not exceeding $5,000:
+- (b) in the case of a corporation, to a fine not exceeding $15,000.
 
-(7) Subject to section [159A](#DLM316729), every person who commits an offence against paragraph [(s)](#DLM316713) of section 154 is liable on summary conviction to a fine not exceeding $400.
+(7) Subject to [section 159A](#DLM316729), every person who commits an offence against paragraph (s) of [section 154](#DLM316713) is liable on summary conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 157 was substituted, as from 26 November 1997, by section [103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (5) was amended, as from 8 July 2003, by section [27](../2003/38-biosecurity-amendment-act-2003.md#DLM199760) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the expression “paragraphs (ma), (o)” for the expression “paragraphs (o)”.
-- Subsection (7) was amended, as from 7 May 1999, by section [3](../1999/29-biosecurity-amendment-act-1999.md#DLM23930) Biosecurity Amendment Act 1999 (1999 No 29) by substituting the expression “159A” for the expression “160A”.
+- Section 157 was substituted, as from 26 November 1997, by [section 103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (5) was amended, as from 8 July 2003, by [section 27](../2003/38-biosecurity-amendment-act-2003.md#DLM199760) Biosecurity Amendment Act 2003 (2003 No 38) by substituting the expression “paragraphs (ma), (o)” for the expression “paragraphs (o)”.
+- Section 157(7): amended, on 22 April 2010, by [section 5](../2009/66-biosecurity-amendment-act-2009.md#DLM2307015) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Subsection (7) was amended, as from 7 May 1999, by [section 3](../1999/29-biosecurity-amendment-act-1999.md#DLM23930) Biosecurity Amendment Act 1999 (1999 No 29) by substituting the expression “159A” for the expression “160A”.
 
 </details>
 
@@ -4885,99 +4748,110 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 #### 158 Fines to be paid to management agency instituting prosecution
 
-(1) Subject to subsection [(2)](#DLM316727) of this section, where a person is convicted of an offence under this Act and the Court imposes a fine, the Court shall, if the information for that offence was laid on behalf of a management agency, order that the fine be paid to the management agency.
+(1) Subject to subsection (2) of this section, where a person is convicted of an offence under this Act and the Court imposes a fine, the Court shall, if the information for that offence was laid on behalf of a management agency, order that the fine be paid to the management agency.
 
-(2) There shall be deducted from every amount payable to a management agency under subsection [(1)](#DLM316727) of this section, a sum equal to 10 percent of it, which shall be credited to the Crown Bank Account.
+(2) There shall be deducted from every amount payable to a management agency under subsection (1) of this section, a sum equal to 10 percent of it, which shall be credited to the Crown Bank Account.
 
-(3) Notwithstanding anything in subsection [(2)](#DLM316727) of this section, where any money awarded by a Court in respect of any loss or damage is recovered as a fine, and that fine is ordered to be paid to a management agency under subsection [(1)](#DLM316727) of this section, no deduction shall be made under subsection [(2)](#DLM316727) of this section in respect of that money.
+(3) Notwithstanding anything in subsection (2) of this section, where any money awarded by a Court in respect of any loss or damage is recovered as a fine, and that fine is ordered to be paid to a management agency under subsection (1) of this section, no deduction shall be made under subsection (2) of this section in respect of that money.
 
-(4) Subject to subsection [(2)](#DLM316727) of this section, an order of the Court made under subsection [(1)](#DLM316727) of this section shall be sufficient authority for the Registrar receiving the fine to pay it to the management agency entitled to it.
+(4) Subject to subsection (2) of this section, an order of the Court made under subsection (1) of this section shall be sufficient authority for the Registrar receiving the fine to pay it to the management agency entitled to it.
 
-[1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [342](../1991/69-resource-management-act-1991.md#DLM239062)
+1991 No 69 [s 342](../1991/69-resource-management-act-1991.md#DLM239062)
 
 <a id="DLM316728"></a>
 
-#### 159 Certain clearance offences may be proceeded with by way of infringement notice
+#### 159 Proceedings for infringement offences
 
-(1) Where an inspector has reason to believe that a person (in this section referred to as the defendant) has committed an offence against section [154(p)](#DLM316713) of this Act,—
+(1) Where an inspector has reason to believe that a person (in this section referred to as the defendant) has committed an infringement offence (other than a border infringement offence),—
 
-- (a) The defendant may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (b) The inspector may issue an infringement notice in respect of the alleged offence.
+- (a) the defendant may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (b) the inspector may issue an infringement notice in respect of the alleged offence.
 
 (2) Any inspector (not necessarily the inspector who issued the notice)—
 
-- (a) May deliver it (or a copy of it) to the defendant personally; or
-- (b) May send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) shall be deemed to have been served on the defendant when it was posted.
+- (a) may deliver it (or a copy of it) to the defendant personally; or
+- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) shall be deemed to have been served on the defendant when it was posted.
 
 (3) Every infringement notice shall be in a form prescribed by regulations made under this Act; and shall specify—
 
-- (a) Sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
-- (b) That the infringement fee is $100; and
-- (c) Where the fee may be paid; and
-- (d) The time within which the fee may be paid; and
-- (e) A summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
-- (f) That the defendant has the right to request a hearing; and
-- (g) A statement of what will happen if the defendant neither pays the fee nor requests a hearing; and
-- (h) Any other matters prescribed in that behalf.
-
-<a id="DLM316729"></a>
-
-#### 159A Certain declaration offences may be proceeded with by way of accelerated infringement notice procedure
-
-(1) If an inspector has reason to believe that a person (in this section referred to as the defendant) has committed an offence against section [154(s)](#DLM316713),—
-
-- (a) The defendant may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (b) The inspector may issue an infringement notice in respect of the alleged offence.
-
-(2) Any employee of the Ministry (not necessarily the inspector who issued the notice)—
-
-- (a) May deliver an infringement notice (or a copy of it) to the defendant personally; or
-- (b) May send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
-
-(3) For the purposes of subsection [(6)](#DLM316729), an infringement notice sent to a person by post is deemed to have been served on the defendant when it was posted.
-
-(4) An infringement notice under this section must be in the prescribed form, and must specify—
-
-- (a) Sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
-- (b) That the infringement fee is $200; and
-- (c) Where the fee may be paid; and
-- (d) The time within which the fee may be paid; and
-- (e) How and where payment may be made under subsection [(5)](#DLM316729); and
-- (f) A summary of how the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) apply to the offence alleged; and
-- (g) That the defendant has a right to request a hearing; and
-- (h) A statement of the consequences if the defendant neither pays the fee nor requests a hearing; and
-- (i) Such other particulars as are prescribed by regulations made under this Act.
-
-(5) If the infringement notice is served by delivering it to a person at a port approved under section [37](#DLM315317) or section [37A](#DLM315320), that person may choose to pay immediately the infringement fee in the manner specified in the notice.
-
-(6) The Ministry may provide particulars of an infringement notice in accordance with section [21(4)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and [(4A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
-
-- (a) the infringement fee for the offence has not by then been paid to the Ministry at the address specified in the notice (or immediately under subsection [(5)](#DLM316729)); and
-- (b) the Ministry has not by then received at that address a notice requesting a hearing in respect of that offence.
-
-(7) If an infringement notice has been issued and served under this section, the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies as if that notice were a reminder notice served under section [21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, and the provisions of that Act apply, with all necessary modifications, to the alleged offence as if—
-
-- (a) the reference in section [21(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection [(6)](#DLM316729) of this section; and
-- (b) subsection [(6)](#DLM316729) of this section were in the place of section [21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346); and
-- (c) the reference in section [21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the particulars of a reminder notice not having been provided under section [21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346) were a reference to the particulars of the infringement notice not having been provided under subsection [(6)](#DLM316729) of this section; and
-- (d) every reference in section [21(4)](../1957/87-summary-proceedings-act-1957.md#DLM311346), [(4A)](../1957/87-summary-proceedings-act-1957.md#DLM311346), and [(4B)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
-- (e) the reference in section [21(4)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to parts of the reminder notice were a reference to parts of the infringement notice; and
-- (f) the reference in section [21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to particulars of an infringement notice; and
-- (g) the reference in section [21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the reminder notice were a reference to the infringement notice; and
-- (h) the reference in section [21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the verification of particulars of a reminder notice provided under section [21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346) were a reference to the verification of particulars of an infringement notice provided under subsection [(6)](#DLM316729) of this section; and
-- (i) the reference in section [21(6)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and in section [21(10)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
-- (j) each reference in section [21A](../1957/87-summary-proceedings-act-1957.md#DLM311371) and section [78B](../1957/87-summary-proceedings-act-1957.md#DLM311858) to a reminder notice were a reference to an infringement notice and each reference in section [21A](../1957/87-summary-proceedings-act-1957.md#DLM311371) and section [78B](../1957/87-summary-proceedings-act-1957.md#DLM311858) to the reminder notice were a reference to the infringement notice; and
-- (k) the references to reminder notices in the definition of **defendant** in section [2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), and in section [212](../1957/87-summary-proceedings-act-1957.md#DLM314098), and in any other relevant provisions of that Act or regulations made under that Act, were references to the infringement notice.
-
-(8) *\[Repealed\]*
-
-(9) Despite section [203(1)](../1957/87-summary-proceedings-act-1957.md#DLM314068) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice under this section may be issued and served on a Sunday.
+- (a) sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
+- (b) the amount of the infringement fee for the offence; and
+- (c) where the fee may be paid; and
+- (d) the time within which the fee may be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) that the defendant has the right to request a hearing; and
+- (g) a statement of what will happen if the defendant neither pays the fee nor requests a hearing; and
+- (h) any other matters prescribed in that behalf.
 
 <details><summary>Amendment history</summary>
 
-- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by section [4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
-- Subsections (6) and (7) were substituted, as from 1 March 2007, by section [31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section [39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (8) was repealed, as from 1 March 2007, by section [31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section [39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
+- Section 159 heading: substituted, on 22 April 2010, by [section 6(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159(1): amended, on 22 April 2010, by [section 6(2)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159(3)(b): substituted, on 22 April 2010, by [section 6(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
+
+</details>
+
+<a id="DLM316729"></a>
+
+#### 159A Accelerated infringement notice procedure for border infringement offences
+
+(1) If an inspector has reason to believe that a person (in this section referred to as the defendant) has committed a border infringement offence,—
+
+- (a) the defendant may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (b) the inspector may issue an infringement notice in respect of the alleged offence.
+
+(2) Any employee of the Ministry (not necessarily the inspector who issued the notice)—
+
+- (a) may deliver an infringement notice (or a copy of it) to the defendant personally; or
+- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
+
+(3) For the purposes of subsection (6), an infringement notice sent to a person by post is deemed to have been served on the defendant when it was posted.
+
+(4) An infringement notice under this section must be in the prescribed form, and must specify—
+
+- (a) sufficient details to inform the defendant fairly of the time, place, and nature of the offence alleged; and
+- (b) the amount of the infringement fee for the offence; and
+- (c) where the fee may be paid; and
+- (d) the time within which the fee may be paid; and
+- (e) how and where payment may be made under subsection (5); and
+- (f) a summary of how the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 apply to the offence alleged; and
+- (g) that the defendant has a right to request a hearing; and
+- (h) a statement of the consequences if the defendant neither pays the fee nor requests a hearing; and
+- (i) such other particulars as are prescribed by regulations made under this Act.
+
+(5) If the infringement notice is served by delivering it to a person at a port approved under [section 37](#DLM315317) or [section 37A](#DLM315320), that person may choose to pay immediately the infringement fee in the manner specified in the notice.
+
+(6) The Ministry may provide particulars of an infringement notice in accordance with [section 21(4) and (4A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
+
+- (a) the infringement fee for the offence has not by then been paid to the Ministry at the address specified in the notice (or immediately under subsection (5)); and
+- (b) the Ministry has not by then received at that address a notice requesting a hearing in respect of that offence.
+
+(7) If an infringement notice has been issued and served under this section, the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies as if that notice were a reminder notice served under [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, and the provisions of that Act apply, with all necessary modifications, to the alleged offence as if—
+
+- (a) the reference in [section 21(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection (6) of this section; and
+- (b) subsection (6) of this section were in the place of [section 21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346); and
+- (c) the reference in [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the particulars of a reminder notice not having been provided under section 21(3) were a reference to the particulars of the infringement notice not having been provided under subsection (6) of this section; and
+- (d) every reference in [section 21(4), (4A), and (4B)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
+- (e) the reference in [section 21(4)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to parts of the reminder notice were a reference to parts of the infringement notice; and
+- (f) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to particulars of an infringement notice; and
+- (g) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the reminder notice were a reference to the infringement notice; and
+- (h) the reference in [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (6) of this section; and
+- (i) the reference in [section 21(6)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and in section 21(10)(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
+- (j) each reference in [section 21A](../1957/87-summary-proceedings-act-1957.md#DLM311371) and [section 78B](../1957/87-summary-proceedings-act-1957.md#DLM311858) to a reminder notice were a reference to an infringement notice and each reference in section 21A and section 78B to the reminder notice were a reference to the infringement notice; and
+- (k) the references to reminder notices in the definition of **defendant** in [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), and in [section 212](../1957/87-summary-proceedings-act-1957.md#DLM314098), and in any other relevant provisions of that Act or regulations made under that Act, were references to the infringement notice.
+
+(8) *\[Repealed\]*
+
+(9) Despite [section 203(1)](../1957/87-summary-proceedings-act-1957.md#DLM314068) of the Summary Proceedings Act 1957, an infringement notice under this section may be issued and served on a Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by [section 4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A heading: substituted, on 22 April 2010, by [section 7(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(1): amended, on 22 April 2010, by [section 7(2)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(4)(b): substituted, on 22 April 2010, by [section 7(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Subsections (6) and (7) were substituted, as from 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
+- Subsection (8) was repealed, as from 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* [section 39](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372704) of that Act for the transitional provision relating to filing of reminder notices.
 
 </details>
 
@@ -4985,11 +4859,11 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 #### 160 Payment of infringement fees
 
-All infringement fees received under section [159](#DLM316728) or section [159A](#DLM316729) must be paid into the Crown Bank Account.
+All infringement fees received under [section 159](#DLM316728) or [section 159A](#DLM316729) must be paid into the Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by section [4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by [section 4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
 
 </details>
 
@@ -4999,8 +4873,8 @@ All infringement fees received under section [159](#DLM316728) or section [159A]
 
 <details><summary>Amendment history</summary>
 
-- Section 160A was inserted, as from 26 November 1997, by section [104](../1997/89-biosecurity-amendment-act-1997.md#DLM417007) Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by section [4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 160A was inserted, as from 26 November 1997, by [section 104](../1997/89-biosecurity-amendment-act-1997.md#DLM417007) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 159A was inserted, section 160 was substituted, and section 160A was repealed, as from 7 May 1999, by [section 4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) Biosecurity Amendment Act 1999 (1999 No 29).
 
 </details>
 
@@ -5010,54 +4884,54 @@ All infringement fees received under section [159](#DLM316728) or section [159A]
 
 #### 161 Evidence in proceedings
 
-(1) In any proceedings for an offence against this Act or against any regulations made under this Act, a certificate that complies with subsection [(4)](#DLM316738) and to which subsection [(2)](#DLM316738) applies—
+(1) In any proceedings for an offence against this Act or against any regulations made under this Act, a certificate that complies with subsection (4) and to which subsection (2) applies—
 
-- (a) Is admissible in evidence; and
-- (b) Is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it.
+- (a) is admissible in evidence; and
+- (b) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it.
 
 (2) This section applies to any certificate of 1 or more of the following kinds:
 
-- (a) A certificate purporting to be signed by the principal officer of a regional council stating that a document attached to the certificate is—
-  - (i) A regional pest management strategy made by the council; or
-  - (ii) An amendment to such a strategy:
-- (b) A certificate purporting to be signed by the Director-General stating that a person specified in the certificate is—
-  - (i) A chief technical officer appointed under section [101(1)](#DLM316050); or
-  - (ii) A deputy chief technical officer appointed under section [102](#DLM316055):
-- (c) A certificate purporting to be signed by the chief executive of a department stating that a person specified in the certificate is—
-  - (i) A chief technical officer appointed under section [101(2)](#DLM316050); or
-  - (ii) A deputy chief technical officer appointed under section [102](#DLM316055):
-- (d) A certificate purporting to be signed by a chief technical officer appointed under section [101(1)](#DLM316050) stating that the person specified in the certificate is—
-  - (i) An inspector or authorised person appointed by that chief technical officer under section [103(1)(a)](#DLM316059); or
-  - (ii) An authorised person appointed by that chief technical officer under section [103(1)(b)](#DLM316059) in relation to the national pest management strategy described in, or attached to, the certificate:
-- (e) A certificate purporting to be signed by a chief technical officer appointed under section [101(2)](#DLM316050) stating that the person specified in the certificate is—
-  - (i) An inspector or authorised person appointed by that chief technical officer under section [103(2)(a)](#DLM316059); or
-  - (ii) An authorised person appointed by that chief technical officer under section [103(2)(b)](#DLM316059) in relation to the national pest management strategy described in, or attached to, the certificate:
-- (f) A certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is an authorised person appointed by that principal officer under section [103(3)](#DLM316059) in relation to a regional pest management strategy or small-scale management programme specified or described in, or attached to, the certificate:
-- (g) A certificate purporting to be signed by any person authorised by this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
-  - (i) The person has delegated the exercise or performance of the power or function under this Act specified in the certificate to the person specified in the certificate; or
-  - (ii) The person has delegated the exercise or performance of the power or function under this Act specified in the certificate to people of a kind or description specified in the certificate, and that a person specified in the certificate is a person of that kind or description:
-- (h) A certificate purporting to be signed by the Director-General stating that a place specified in the certificate is—
-  - (i) A biosecurity control area; or
-  - (ii) A transitional facility approved for use or uses specified in the certificate; or
-  - (iii) A containment facility:
-- (i) A certificate purporting to be signed by a chief technical officer or the chief executive of a management agency stating that—
-  - (i) An area specified in the certificate is an area controlled for the purposes of section [131](#DLM316356); and
-  - (ii) The movement into, within, or from the controlled area of the organisms, organic material, risk goods, or other goods specified in the certificate is restricted, regulated, or prohibited, in the manner, to the extent, and subject to the conditions specified in the certificate; and
-  - (iii) The organisms, organic material, risk goods, or other goods specified in the certificate are subject to the treatment and procedures specified in the certificate.
+- (a) a certificate purporting to be signed by the principal officer of a regional council stating that a document attached to the certificate is—
+  - (i) a regional pest management strategy made by the council; or
+  - (ii) an amendment to such a strategy:
+- (b) a certificate purporting to be signed by the Director-General stating that a person specified in the certificate is—
+  - (i) a chief technical officer appointed under [section 101(1)](#DLM316050); or
+  - (ii) a deputy chief technical officer appointed under [section 102](#DLM316055):
+- (c) a certificate purporting to be signed by the chief executive of a department stating that a person specified in the certificate is—
+  - (i) a chief technical officer appointed under [section 101(2)](#DLM316050); or
+  - (ii) a deputy chief technical officer appointed under [section 102](#DLM316055):
+- (d) a certificate purporting to be signed by a chief technical officer appointed under [section 101(1)](#DLM316050) stating that the person specified in the certificate is—
+  - (i) an inspector or authorised person appointed by that chief technical officer under [section 103(1)(a)](#DLM316059); or
+  - (ii) an authorised person appointed by that chief technical officer under [section 103(1)(b)](#DLM316059) in relation to the national pest management strategy described in, or attached to, the certificate:
+- (e) a certificate purporting to be signed by a chief technical officer appointed under [section 101(2)](#DLM316050) stating that the person specified in the certificate is—
+  - (i) an inspector or authorised person appointed by that chief technical officer under [section 103(2)(a)](#DLM316059); or
+  - (ii) an authorised person appointed by that chief technical officer under [section 103(2)(b)](#DLM316059) in relation to the national pest management strategy described in, or attached to, the certificate:
+- (f) a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is an authorised person appointed by that principal officer under [section 103(3)](#DLM316059) in relation to a regional pest management strategy or small-scale management programme specified or described in, or attached to, the certificate:
+- (g) a certificate purporting to be signed by any person authorised by this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
+  - (i) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to the person specified in the certificate; or
+  - (ii) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to people of a kind or description specified in the certificate, and that a person specified in the certificate is a person of that kind or description:
+- (h) a certificate purporting to be signed by the Director-General stating that a place specified in the certificate is—
+  - (i) a biosecurity control area; or
+  - (ii) a transitional facility approved for use or uses specified in the certificate; or
+  - (iii) a containment facility:
+- (i) a certificate purporting to be signed by a chief technical officer or the chief executive of a management agency stating that—
+  - (i) an area specified in the certificate is an area controlled for the purposes of [section 131](#DLM316356); and
+  - (ii) the movement into, within, or from the controlled area of the organisms, organic material, risk goods, or other goods specified in the certificate is restricted, regulated, or prohibited, in the manner, to the extent, and subject to the conditions specified in the certificate; and
+  - (iii) the organisms, organic material, risk goods, or other goods specified in the certificate are subject to the treatment and procedures specified in the certificate.
 
-(3) The production of a document purporting to be a certificate to which subsection [(2)](#DLM316738) applies is prima facie evidence that it is such a certificate, without proof of the signature of the person purporting to have signed it.
+(3) The production of a document purporting to be a certificate to which subsection (2) applies is prima facie evidence that it is such a certificate, without proof of the signature of the person purporting to have signed it.
 
-(4) A certificate to which subsection [(2)](#DLM316738) applies is not admissible in evidence unless—
+(4) A certificate to which subsection (2) applies is not admissible in evidence unless—
 
-- (a) At least 14 days before the hearing at which the certificate is to be tendered, a copy is served, by or on behalf of the prosecutor, on the defendant or the defendant's agent or counsel, and that person is at the same time informed in writing that the prosecutor does not propose to call the person who signed the certificate as a witness at the hearing; and
-- (b) The Court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the Court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
+- (a) at least 14 days before the hearing at which the certificate is to be tendered, a copy is served, by or on behalf of the prosecutor, on the defendant or the defendant's agent or counsel, and that person is at the same time informed in writing that the prosecutor does not propose to call the person who signed the certificate as a witness at the hearing; and
+- (b) the Court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the Court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
 
-(5) The Court must not make an order under subsection [(4)(b)](#DLM316738) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
+(5) The Court must not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
 
 <details><summary>Amendment history</summary>
 
-- Section 161 was substituted, as from 26 November 1997, by section [105](../1997/89-biosecurity-amendment-act-1997.md#DLM417009) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (2)(g) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “Local Government Act 2002” for the words “Local Govrnment Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- Section 161 was substituted, as from 26 November 1997, by [section 105](../1997/89-biosecurity-amendment-act-1997.md#DLM417009) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (2)(g) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “Local Government Act 2002” for the words “Local Govrnment Act 1974”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
 
 </details>
 
@@ -5065,7 +4939,7 @@ All infringement fees received under section [159](#DLM316728) or section [159A]
 
 #### 162 Time for laying informations
 
-Notwithstanding section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information in respect of an offence against this Act or any regulations made under it may be laid at any time within 2 years of the time when the matter of the information arose.
+Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against this Act or any regulations made under it may be laid at any time within 2 years of the time when the matter of the information arose.
 
 <a id="DLM316742"></a>
 
@@ -5077,10 +4951,10 @@ Notwithstanding section [14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 
 (1) Where—
 
-- (a) Powers under this Act are exercised for the purpose of the management or eradication of any organism; and
-- (b) The exercise of those powers causes verifiable loss as a result of—
-  - (i) The damage to or destruction of a person's property; or
-  - (ii) Restrictions, imposed in accordance with Part [6](#DLM316048) or Part [7](#DLM316393), on the movement or disposal of a person's goods,—
+- (a) powers under this Act are exercised for the purpose of the management or eradication of any organism; and
+- (b) the exercise of those powers causes verifiable loss as a result of—
+  - (i) the damage to or destruction of a person's property; or
+  - (ii) restrictions, imposed in accordance with [Part 6](#DLM316048) or [Part 7](#DLM316393), on the movement or disposal of a person's goods,—
 
 that person is entitled to compensation for that loss.
 
@@ -5090,9 +4964,9 @@ that person is entitled to compensation for that loss.
 
 (4) Compensation must not be paid under this section to any person—
 
-- (a) In respect of a loss in relation to unauthorised goods or uncleared goods; or
-- (b) In respect of a loss suffered before the time when the exercise of the powers commenced; or
-- (c) Who has failed to comply with this Act or regulations made under this Act and whose failure has been serious or significant or has contributed to the presence of the organism or to the spread of the organism being managed or eradicated.
+- (a) in respect of a loss in relation to unauthorised goods or uncleared goods; or
+- (b) in respect of a loss suffered before the time when the exercise of the powers commenced; or
+- (c) who has failed to comply with this Act or regulations made under this Act and whose failure has been serious or significant or has contributed to the presence of the organism or to the spread of the organism being managed or eradicated.
 
 (5) Any dispute concerning the eligibility for, or amount of, compensation must be submitted to arbitration and the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) apply.
 
@@ -5100,7 +4974,7 @@ that person is entitled to compensation for that loss.
 
 <details><summary>Amendment history</summary>
 
-- Section 162A was inserted, as from 1 October 1998, by section [106](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 162A was inserted, as from 1 October 1998, by [section 106](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5110,7 +4984,7 @@ that person is entitled to compensation for that loss.
 
 An inspector, authorised person, accredited person, or other person who does any act or omits to do any act in pursuance of any of the functions, powers, or duties conferred on that person by or under this Act or a pest management strategy shall not be under any civil or criminal liability in respect of that act or omission, unless the person has acted, or omitted to act, in bad faith or without reasonable cause.
 
-1967 No 50 s 10; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) s [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 45; 1982 No 42 s 82
+1967 No 50 s 10; 1970 No 151 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 45; 1982 No 42 s 82
 
 <a id="DLM316746"></a>
 
@@ -5118,8 +4992,8 @@ An inspector, authorised person, accredited person, or other person who does any
 
 The Crown shall not be under any civil liability in respect of any loss or damage to any goods suffered—
 
-- (a) While those goods are in the custody of the Crown by reason of the exercise, in good faith and with reasonable care, of authority under this Act; or
-- (b) As a result of or in the course of any treatment, handling, or quarantine of those goods undertaken or required in good faith and with reasonable care by an inspector or any other person acting in the exercise of authority under this Act.
+- (a) while those goods are in the custody of the Crown by reason of the exercise, in good faith and with reasonable care, of authority under this Act; or
+- (b) as a result of or in the course of any treatment, handling, or quarantine of those goods undertaken or required in good faith and with reasonable care by an inspector or any other person acting in the exercise of authority under this Act.
 
 1967 No 50 s 10
 
@@ -5129,30 +5003,30 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 (1) A direction may be given or a requirement made under this Act by a written notice delivered—
 
-- (a) To a natural person,—
-  - (i) By delivering the notice to the person; or
-  - (ii) By delivering the notice to the person's usual or last known place of residence or business; or
-  - (iii) By sending the notice by pre-paid post to the person at the usual or last known place of residence or business of the person; or
-  - (iv) By sending the notice by facsimile to the person's usual or last known place of residence or business:
-- (b) To a body (whether incorporated or not),—
-  - (i) By delivering the notice to an officer of the body; or
-  - (ii) By delivering the notice to the usual or last known place of residence or business of an officer of the body; or
-  - (iii) By sending the notice by pre-paid post to an officer of the body at the usual or last known place of residence or business of that person; or
-  - (iv) By delivery of the notice to the registered office of the body; or
-  - (v) By sending the notice by pre-paid post addressed to the body at the registered office of the body; or
-  - (vi) By sending the notice by facsimile to the registered office of the body:
-- (c) To a partnership,—
-  - (i) By delivering the notice to any one of the partners; or
-  - (ii) By delivering the notice to the usual or last known place of residence or business of any one of the partners; or
-  - (iii) By sending the notice by pre-paid post to any one of the partners at the usual or last known place of residence or business of that person; or
-  - (iv) By delivery of the notice to the usual or last known place of business of the partnership; or
-  - (v) By sending the notice by pre-paid post addressed to the usual or last known place of business of the partnership; or
-  - (vi) By sending the notice by facsimile to the usual or last known place of business of the partnership:
-- (d) To a Minister of the Crown,—
-  - (i) By personal delivery to the chief executive of the appropriate department; or
-  - (ii) By delivery to the head office of the appropriate department; or
-  - (iii) By sending the notice by pre-paid post addressed to the head office of the appropriate department; or
-  - (iv) By sending the notice by facsimile to the head office of the appropriate department.
+- (a) to a natural person,—
+  - (i) by delivering the notice to the person; or
+  - (ii) by delivering the notice to the person's usual or last known place of residence or business; or
+  - (iii) by sending the notice by pre-paid post to the person at the usual or last known place of residence or business of the person; or
+  - (iv) by sending the notice by facsimile to the person's usual or last known place of residence or business:
+- (b) to a body (whether incorporated or not),—
+  - (i) by delivering the notice to an officer of the body; or
+  - (ii) by delivering the notice to the usual or last known place of residence or business of an officer of the body; or
+  - (iii) by sending the notice by pre-paid post to an officer of the body at the usual or last known place of residence or business of that person; or
+  - (iv) by delivery of the notice to the registered office of the body; or
+  - (v) by sending the notice by pre-paid post addressed to the body at the registered office of the body; or
+  - (vi) by sending the notice by facsimile to the registered office of the body:
+- (c) to a partnership,—
+  - (i) by delivering the notice to any one of the partners; or
+  - (ii) by delivering the notice to the usual or last known place of residence or business of any one of the partners; or
+  - (iii) by sending the notice by pre-paid post to any one of the partners at the usual or last known place of residence or business of that person; or
+  - (iv) by delivery of the notice to the usual or last known place of business of the partnership; or
+  - (v) by sending the notice by pre-paid post addressed to the usual or last known place of business of the partnership; or
+  - (vi) by sending the notice by facsimile to the usual or last known place of business of the partnership:
+- (d) to a Minister of the Crown,—
+  - (i) by personal delivery to the chief executive of the appropriate department; or
+  - (ii) by delivery to the head office of the appropriate department; or
+  - (iii) by sending the notice by pre-paid post addressed to the head office of the appropriate department; or
+  - (iv) by sending the notice by facsimile to the head office of the appropriate department.
 
 (2) Where reasonable attempts have been made to find the occupier of a place and no occupier can be found, a written notice under this section may be delivered to the occupier of that place by affixing the notice in some conspicuous location in or on the place.
 
@@ -5160,23 +5034,23 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A and 164B were inserted, as from 26 November 1997, by section [107](../1997/89-biosecurity-amendment-act-1997.md#DLM417014) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 164A and 164B were inserted, as from 26 November 1997, by [section 107](../1997/89-biosecurity-amendment-act-1997.md#DLM417014) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
 <a id="DLM316749"></a>
 
-#### 164B Application of section [164A](#DLM316747)
+#### 164B Application of section 164A
 
-Section [164A](#DLM316747)—
+[Section 164A](#DLM316747)—
 
-- (a) May, if the provisions of that section are consistent with a procedure specified in this Act for giving a direction or making a requirement, apply in addition to that procedure:
-- (b) May apply where this Act does not specify any procedure for giving any direction or making any requirement:
-- (c) Does not require any direction to be given or requirement to be made in accordance with that section.
+- (a) may, if the provisions of that section are consistent with a procedure specified in this Act for giving a direction or making a requirement, apply in addition to that procedure:
+- (b) may apply where this Act does not specify any procedure for giving any direction or making any requirement:
+- (c) does not require any direction to be given or requirement to be made in accordance with that section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A and 164B were inserted, as from 26 November 1997, by section [107](../1997/89-biosecurity-amendment-act-1997.md#DLM417014) Biosecurity Amendment Act 1997 (1997 No 89).
+- Sections 164A and 164B were inserted, as from 26 November 1997, by [section 107](../1997/89-biosecurity-amendment-act-1997.md#DLM417014) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5186,7 +5060,7 @@ Section [164A](#DLM316747)—
 
 (1) Where a chief technical officer has formed the belief that makes an organism an unwanted organism, that chief technical officer must notify the Director-General that the organism is an unwanted organism.
 
-(2) The Director-General must keep a register of all organisms notified to the Director-General in accordance with subsection [(1)](#DLM316751).
+(2) The Director-General must keep a register of all organisms notified to the Director-General in accordance with subsection (1).
 
 (3) The register must be available for public information and inspection at the office of the Director-General during normal office hours.
 
@@ -5194,7 +5068,7 @@ Section [164A](#DLM316747)—
 
 <details><summary>Amendment history</summary>
 
-- Section 164C was inserted, as from 26 November 1997, by section [108](../1997/89-biosecurity-amendment-act-1997.md#DLM417017) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 164C was inserted, as from 26 November 1997, by [section 108](../1997/89-biosecurity-amendment-act-1997.md#DLM417017) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5204,52 +5078,62 @@ Section [164A](#DLM316747)—
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing the manner and content of applications for permits, registrations, and approvals under this Act:
-- (b) Prescribing procedures for the assessment, consideration, approval, and refusal of applications for permits, registrations, and approvals under this Act, and for the issue of such, permits, registrations, and approvals:
-- (c) Providing for and regulating the transfer, amendment, suspension, revocation, cancellation, or withdrawal of permits, registrations, and approvals issued under this Act:
-- (d) Providing for and prescribing conditions that shall or may be attached to permits, registrations, approvals, and exemptions issued under this Act:
-- (e) Requiring persons to whom or which section [43(2)](#DLM315339) of this Act applies (or any of them) to make returns of information to the Director-General:
-- (f) Prescribing standards for places that are required to be designated, registered, or approved under this Act or the regulations:
-- (g) Providing for the registration of places that are particularly liable to harbour pests or unwanted organisms or are difficult to monitor, or that may serve as an active source of pests or unwanted organisms:
-- (ga) prescribing technical standards for the construction, equipping, maintenance, and operation of places referred to in paragraph [(g)](#DLM316753) whether required to be registered or not:
-- (h) Prescribing standards relating to the operators of any of the places referred to in paragraphs [(f)](#DLM316753) and [(g)](#DLM316753) of this section:
-- (i) Prescribing technical standards to be met by persons involved in the handling of diseased or pestiferous organic material:
-- (j) Prohibiting or controlling the disposal of garbage and other waste organic material, and providing for controls to prevent access to it by animals:
-- (k) Requiring the identification of, and prohibiting, regulating, or controlling the use of organic material including the prohibition or regulation of organic material as food for organisms:
-- (l) Prescribing standards of technical competence, experience, and qualifications relating to the appointment of inspectors and authorised persons:
-- (m) Prescribing procedures and standards, including requirements as to technical competence, experience, and qualifications, relating to the accreditation and appointment of accredited persons:
-- (n) Prescribing procedures to be followed and standards to be met by inspectors, authorised persons, and other persons engaged in the exercise of powers and the performance of duties under this Act:
-- (o) Prescribing procedures to be followed in the preparation and public notification of proposals for pest management strategies and in consultations with interested and other persons concerning those proposals:
-- (p) Prescribing procedures to be followed and standards to be met by management agencies and persons acting on behalf of management agencies in the implementation of pest management strategies:
-- (q) Prescribing methods of implementing and enforcing standards prescribed under this Act:
-- (r) Regulating and controlling the holding, disposal, and treatment of risk goods:
-- (ra) Prescribing articles or substances which may be left on any place for the purpose of ascertaining the presence or absence of any pest or unwanted organism:
-- (s) Prescribing matters in respect of which costs are recoverable under this Act and the regulations and any pest management strategy, the amounts of those costs or the method by which they are to be assessed, the persons liable for payment of the costs, and the circumstances in which the recovery of costs may be remitted or waived (in whole or in part):
-- (t) Requiring the holders of permits, registrations, and approvals under this Act and persons engaged in prescribed activities to keep records and to provide copies of those records and other information (wherever held) to the Director-General or any other chief executive:
+- (a) prescribing the manner and content of applications for permits, registrations, and approvals under this Act:
+- (b) prescribing procedures for the assessment, consideration, approval, and refusal of applications for permits, registrations, and approvals under this Act, and for the issue of such, permits, registrations, and approvals:
+- (c) providing for and regulating the transfer, amendment, suspension, revocation, cancellation, or withdrawal of permits, registrations, and approvals issued under this Act:
+- (d) providing for and prescribing conditions that shall or may be attached to permits, registrations, approvals, and exemptions issued under this Act:
+- (e) requiring persons to whom or which [section 43(2)](#DLM315339) of this Act applies (or any of them) to make returns of information to the Director-General:
+- (f) prescribing standards for places that are required to be designated, registered, or approved under this Act or the regulations:
+- (g) providing for the registration of places that are particularly liable to harbour pests or unwanted organisms or are difficult to monitor, or that may serve as an active source of pests or unwanted organisms:
+- (ga) prescribing technical standards for the construction, equipping, maintenance, and operation of places referred to in paragraph (g) whether required to be registered or not:
+- (h) prescribing standards relating to the operators of any of the places referred to in paragraphs (f) and (g) of this section:
+- (i) prescribing technical standards to be met by persons involved in the handling of diseased or pestiferous organic material:
+- (j) prohibiting or controlling the disposal of garbage and other waste organic material, and providing for controls to prevent access to it by animals:
+- (k) requiring the identification of, and prohibiting, regulating, or controlling the use of organic material including the prohibition or regulation of organic material as food for organisms:
+- (l) prescribing standards of technical competence, experience, and qualifications relating to the appointment of inspectors and authorised persons:
+- (m) prescribing procedures and standards, including requirements as to technical competence, experience, and qualifications, relating to the accreditation and appointment of accredited persons:
+- (n) prescribing procedures to be followed and standards to be met by inspectors, authorised persons, and other persons engaged in the exercise of powers and the performance of duties under this Act:
+- (o) prescribing procedures to be followed in the preparation and public notification of proposals for pest management strategies and in consultations with interested and other persons concerning those proposals:
+- (p) prescribing procedures to be followed and standards to be met by management agencies and persons acting on behalf of management agencies in the implementation of pest management strategies:
+- (q) prescribing methods of implementing and enforcing standards prescribed under this Act:
+- (r) regulating and controlling the holding, disposal, and treatment of risk goods:
+- (ra) prescribing articles or substances which may be left on any place for the purpose of ascertaining the presence or absence of any pest or unwanted organism:
+- (s) prescribing matters in respect of which costs are recoverable under this Act and the regulations and any pest management strategy, the amounts of those costs or the method by which they are to be assessed, the persons liable for payment of the costs, and the circumstances in which the recovery of costs may be remitted or waived (in whole or in part):
+- (t) requiring the holders of permits, registrations, and approvals under this Act and persons engaged in prescribed activities to keep records and to provide copies of those records and other information (wherever held) to the Director-General or any other chief executive:
 - (u) *\[Repealed\]*
-- (v) Prescribing offences in respect of the contravention of any regulation made under this Act or any lawful direction or requirement made under any such regulation:
-- (w) Prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of Part [10](#DLM316770) of this Act; and, without limiting the generality of the preceding power, any such regulations may provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, licences, permits, approvals, authorisations, or consents made or given shall continue to apply during a specified transitional period:
-- (x) Providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its administration.
+- (v) prescribing offences in respect of the contravention of any regulation made under this Act or any lawful direction or requirement made under any such regulation:
+- (va) prescribing any offences against or under this Act as infringement offences:
+- (vb) specifying that an infringement offence is a border infringement offence if it is committed—
+  - (i) in a biosecurity control area at a port approved as a place of first arrival under [section 37](#DLM315317); or
+  - (ii) at a port approved for the arrival of a craft under [section 37A](#DLM315320):
+- (vc) prescribing the infringement fee payable for each infringement offence, which may not exceed $1,000:
+- (vd) prescribing the form of, and any additional particulars required in, an infringement notice for a border infringement offence or an infringement offence:
+- (w) prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of [Part 10](#DLM316770) of this Act; and, without limiting the generality of the preceding power, any such regulations may provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, licences, permits, approvals, authorisations, or consents made or given shall continue to apply during a specified transitional period:
+- (x) providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its administration.
 
-(2) Before making any recommendation for the purposes of subsection [(1)](#DLM316753), the responsible Minister must consult to the extent that is reasonably practicable, having regard to the circumstances of the particular case, such persons as the responsible Minister has reason to believe are representative of interests likely to be substantially affected by the regulations.
+(2) Before making any recommendation for the purposes of subsection (1), the responsible Minister must consult to the extent that is reasonably practicable, having regard to the circumstances of the particular case, such persons as the responsible Minister has reason to believe are representative of interests likely to be substantially affected by the regulations.
 
-1967 No 50 ss 12, 25, 26, 26A, 107; 1969 No 53 s 46; [1970 No 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) ss [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1982 No 42 s 80
+1967 No 50 ss 12, 25, 26, 26A, 107; 1969 No 53 s 46; 1970 No 151 [ss 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1982 No 42 s 80
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 November 1997, by section [109(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “made on the recommendation of the Minister after consulting such persons as the Minister has reason to believe are representative of interests affected by the regulations”.
-- Subsection (1)(b) was amended, as from 26 November 1997, by section [109(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “licences”..
-- Subsection (1)(f) was amended, as from 1 January 2005, by section [4(1)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises”.
-- Subsection (1)(g) was amended, as from 1 January 2005, by section [4(2)(a)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises” where it first occurs.
-- Subsection (1)(g) was amended, as from 1 January 2005, by section [4(2)(b)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by omitting the words “, and prescribing technical standards for the construction, equipping, maintenance, and operation of such premises”.
-- Subsection (1)(ga) was inserted, as from 1 January 2005, by section [4(3)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106).
-- Subsection (1)(h) was amended, as from 1 January 2005, by section [4(4)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises”.
-- Subsection (1)(k) was substituted, as from 26 November 1997, by section [109(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1)(ra) was inserted, as from 26 November 1997, by section [109(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
-- Subsection (1)(s) was amended, as from 26 November 1997, by section [109(5)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and any pest management strategy”.
-- Subsection (1)(t) was amended, as from 1 January 2005, by section [4(5)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by inserting the words “or any other chief executive”.
-- Subsection (1)(u) was repealed, as from 26 November 1997, by section [109(5)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89)
-- Subsection (2) was inserted, as from 26 November 1997, by section [109(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1) was amended, as from 26 November 1997, by [section 109(1)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “made on the recommendation of the Minister after consulting such persons as the Minister has reason to believe are representative of interests affected by the regulations”.
+- Subsection (1)(b) was amended, as from 26 November 1997, by [section 109(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the word “licences”..
+- Subsection (1)(f) was amended, as from 1 January 2005, by [section 4(1)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises”.
+- Subsection (1)(g) was amended, as from 1 January 2005, by [section 4(2)(a)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises” where it first occurs.
+- Subsection (1)(g) was amended, as from 1 January 2005, by [section 4(2)(b)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by omitting the words “, and prescribing technical standards for the construction, equipping, maintenance, and operation of such premises”.
+- Subsection (1)(ga) was inserted, as from 1 January 2005, by [section 4(3)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106).
+- Subsection (1)(h) was amended, as from 1 January 2005, by [section 4(4)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by substituting the word “places” for the word “premises”.
+- Subsection (1)(k) was substituted, as from 26 November 1997, by [section 109(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1)(ra) was inserted, as from 26 November 1997, by [section 109(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1)(s) was amended, as from 26 November 1997, by [section 109(5)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the words “and any pest management strategy”.
+- Subsection (1)(t) was amended, as from 1 January 2005, by [section 4(5)](../2004/106-biosecurity-amendment-act-2004.md#DLM324345) Biosecurity Amendment Act 2004 (2004 No 106) by inserting the words “or any other chief executive”.
+- Subsection (1)(u) was repealed, as from 26 November 1997, by [section 109(5)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89)
+- Section 165(1)(va): inserted, on 22 April 2010, by [section 8](../2009/66-biosecurity-amendment-act-2009.md#DLM2307018) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 165(1)(vb): inserted, on 22 April 2010, by [section 8](../2009/66-biosecurity-amendment-act-2009.md#DLM2307018) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 165(1)(vc): inserted, on 22 April 2010, by [section 8](../2009/66-biosecurity-amendment-act-2009.md#DLM2307018) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 165(1)(vd): inserted, on 22 April 2010, by [section 8](../2009/66-biosecurity-amendment-act-2009.md#DLM2307018) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Subsection (2) was inserted, as from 26 November 1997, by [section 109(4)](../1997/89-biosecurity-amendment-act-1997.md#DLM417019) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5259,25 +5143,25 @@ Section [164A](#DLM316747)—
 
 (1) Any regulation made under this Act may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette* within any specified district or region of any local authority or within any specified part of New Zealand or may apply to any specified category or categories of persons.
 
-(2) All regulations made under section [165(w)](#DLM316753) of this Act that are still in force on the day that is 5 years after the commencement of section [165](#DLM316753) of this Act shall expire at the close of that day.
+(2) All regulations made under [section 165(w)](#DLM316753) of this Act that are still in force on the day that is 5 years after the commencement of section 165 of this Act shall expire at the close of that day.
 
 (3) Any regulations made under this Act may confer power to issue directions, orders, requirements, permits, or notices for the purposes of this Act on all or any of the following:
 
-- (a) All Ministers, Ministers of a specified kind or description, or any specified Minister or Ministers:
-- (b) All chief executives, chief executives of a specified kind or description, or any specified chief executive or chief executives:
-- (c) All principal officers, principal officers of a specified kind or description, or any specified principal officer or principal officers:
-- (d) All chief technical officers, chief technical officers of a specified kind or description, or any specified chief technical officer or chief technical officers:
-- (e) All inspectors, or inspectors of a specified kind or description:
-- (f) All authorised persons, or authorised persons of a specified kind or description.
+- (a) all Ministers, Ministers of a specified kind or description, or any specified Minister or Ministers:
+- (b) all chief executives, chief executives of a specified kind or description, or any specified chief executive or chief executives:
+- (c) all principal officers, principal officers of a specified kind or description, or any specified principal officer or principal officers:
+- (d) all chief technical officers, chief technical officers of a specified kind or description, or any specified chief technical officer or chief technical officers:
+- (e) all inspectors, or inspectors of a specified kind or description:
+- (f) all authorised persons, or authorised persons of a specified kind or description.
 
 (4) Regulations made under this Act may authorise the Director-General to exempt—
 
-- (a) Any conveyance; or
-- (b) Conveyances of any kind or description; or
-- (c) Any other place; or
-- (d) Other places of any kind or description; or
-- (e) Any person; or
-- (f) Persons of any kind or description,—
+- (a) any conveyance; or
+- (b) conveyances of any kind or description; or
+- (c) any other place; or
+- (d) other places of any kind or description; or
+- (e) any person; or
+- (f) persons of any kind or description,—
 
 from any requirement of those regulations, or any other regulations made under this Act, if satisfied that, in the circumstances, the imposition of the requirement on that conveyance, those conveyances, that place, those places, that person, or those persons, is not necessary.
 
@@ -5287,11 +5171,11 @@ from any requirement of those regulations, or any other regulations made under t
 
 #### 167 Repeals and revocations
 
-(1) The enactments specified in Schedule [3](#DLM317125) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 3](#DLM317125) to this Act are hereby repealed.
 
-(2) All Orders in Council and notices made under the Stock Act 1908 not specified in Schedule [7](#DLM317147) to this Act are hereby revoked.
+(2) All Orders in Council and notices made under the Stock Act 1908 not specified in [Schedule 7](#DLM317147) to this Act are hereby revoked.
 
-(3) The Orders in Council specified in Schedule [6](#DLM317145) to this Act are hereby revoked.
+(3) The Orders in Council specified in [Schedule 6](#DLM317145) to this Act are hereby revoked.
 
 (4) The Dog Control and Hydatids Regulations 1985 are hereby revoked, with effect on the 1st day of July 1996.
 
@@ -5299,9 +5183,9 @@ from any requirement of those regulations, or any other regulations made under t
 
 #### 168 Enactments amended
 
-(1) The enactments specified in Schedule [4](#DLM317130) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 4](#DLM317130) to this Act are hereby amended in the manner indicated in that Schedule.
 
-(2) The regulations specified in Schedule [5](#DLM317138) to this Act are hereby amended in the manner indicated in that Schedule.
+(2) The regulations specified in [Schedule 5](#DLM317138) to this Act are hereby amended in the manner indicated in that Schedule.
 
 <a id="DLM316770"></a>
 
@@ -5313,7 +5197,7 @@ from any requirement of those regulations, or any other regulations made under t
 
 <details><summary>Amendment history</summary>
 
-- Section 169 was repealed, as from 29 July 1998, with application to new organisms, by section [133](../1997/89-biosecurity-amendment-act-1997.md#DLM417050) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force. *See* also section [177](#DLM316788) of this Act as to transition of notices under section 13A of the Animals Act 1967.
+- Section 169 was repealed, as from 29 July 1998, with application to new organisms, by [section 133](../1997/89-biosecurity-amendment-act-1997.md#DLM417050) Biosecurity Amendment Act 1997 (1997 No 89). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force. *See* also [section 177](#DLM316788) of this Act as to transition of notices under section 13A of the Animals Act 1967.
 
 </details>
 
@@ -5321,13 +5205,13 @@ from any requirement of those regulations, or any other regulations made under t
 
 <a id="DLM316773"></a>
 
-#### 170 Savings of [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) for limited administrative purposes
+#### 170 Savings of Plants Act 1970 for limited administrative purposes
 
-Notwithstanding section [167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of sections [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
+Notwithstanding [section 167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of  [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
 
 <details><summary>Amendment history</summary>
 
-- Section 170 was amended, as from 29 July 1998, with application to new organisms, by section [134](../1997/89-biosecurity-amendment-act-1997.md#DLM417051) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the expression “5, 7, 10(a),”, and by omitting the words “organisms not established in New Zealand and”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 170 was amended, as from 29 July 1998, with application to new organisms, by [section 134](../1997/89-biosecurity-amendment-act-1997.md#DLM417051) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the expression “5, 7, 10(a),”, and by omitting the words “organisms not established in New Zealand and”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
 
 </details>
 
@@ -5337,8 +5221,8 @@ Notwithstanding section [167(1)](#DLM316768) of this Act, the [Plants Act 1970](
 
 <details><summary>Amendment history</summary>
 
-- Section 171 was amended, as from 26 November 1997, by section [111(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM417022) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the expression “46(a),”.
-- Section 171 was repealed, as from 1 November 1999, by section [60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 171 was amended, as from 26 November 1997, by [section 111(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM417022) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the expression “46(a),”.
+- Section 171 was repealed, as from 1 November 1999, by [section 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
 </details>
 
@@ -5348,15 +5232,15 @@ Notwithstanding section [167(1)](#DLM316768) of this Act, the [Plants Act 1970](
 
 #### 172 Transition of emergency proclamations
 
-(1) If a declaration of an animal disease emergency made by the Governor-General by Proclamation is in force on the commencement of this Act, the Proclamation and sections 30 and 31 of the Animals Act 1967 shall, notwithstanding the repeal of those sections by section [167(1)](#DLM316768) of this Act, continue in effect for so long as the Proclamation remains in force.
+(1) If a declaration of an animal disease emergency made by the Governor-General by Proclamation is in force on the commencement of this Act, the Proclamation and sections 30 and 31 of the Animals Act 1967 shall, notwithstanding the repeal of those sections by [section 167(1)](#DLM316768) of this Act, continue in effect for so long as the Proclamation remains in force.
 
-(2) If a declaration of a plant disease emergency made by the Governor-General by Proclamation is in force on the commencement of this Act, the Proclamation and sections [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall, notwithstanding the repeal of those sections by section [167(1)](#DLM316768) of this Act, continue in effect for so long as the Proclamation remains in force.
+(2) If a declaration of a plant disease emergency made by the Governor-General by Proclamation is in force on the commencement of this Act, the Proclamation and [sections 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of the Plants Act 1970 shall, notwithstanding the repeal of those sections by [section 167(1)](#DLM316768) of this Act, continue in effect for so long as the Proclamation remains in force.
 
 <a id="DLM316779"></a>
 
 #### 173 Transitional continuance of regulations
 
-Every regulation specified in Schedule [7](#DLM317147) to this Act made under an enactment repealed by section [167(1)](#DLM316768) of this Act that is in force at the close of the 30th day of June 1993 shall, so far as it is not inconsistent with this Act, be deemed to have been lawfully made by the Governor-General in Council under this Act and shall continue in force until it is revoked by regulation made under this Act or until the expiry of 2 years after that day whichever is the earlier, and shall then expire.
+Every regulation specified in [Schedule 7](#DLM317147) to this Act made under an enactment repealed by [section 167(1)](#DLM316768) of this Act that is in force at the close of the 30th day of June 1993 shall, so far as it is not inconsistent with this Act, be deemed to have been lawfully made by the Governor-General in Council under this Act and shall continue in force until it is revoked by regulation made under this Act or until the expiry of 2 years after that day whichever is the earlier, and shall then expire.
 
 <a id="DLM316780"></a>
 
@@ -5364,9 +5248,9 @@ Every regulation specified in Schedule [7](#DLM317147) to this Act made under an
 
 (1) Every person duly appointed and holding office as an inspector under the Ministry of Agriculture and Fisheries Act 1953, the Animals Act 1967, the Apiaries Act 1969, the Poultry Act 1968, or the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), at the close of the 30th day of September 1993 shall be deemed to have been appointed an inspector under and for the purposes of this Act.
 
-(2) Every person duly appointed and holding office as a noxious plants officer under the Noxious Plants Act 1978 at the close of the 30th day of September 1993 shall be deemed to have been appointed an authorised person under section [103(3)](#DLM316059) of this Act by the principal officer by whom that inspector was then employed.
+(2) Every person duly appointed and holding office as a noxious plants officer under the Noxious Plants Act 1978 at the close of the 30th day of September 1993 shall be deemed to have been appointed an authorised person under [section 103(3)](#DLM316059) of this Act by the principal officer by whom that inspector was then employed.
 
-(3) Every person duly appointed and holding office as an inspector under the Agricultural Pests Destruction Act 1967 at the close of the 30th day of September 1993 shall be deemed to have been appointed an authorised person under section [103(3)](#DLM316059) of this Act by the principal officer by whom that inspector was then employed.
+(3) Every person duly appointed and holding office as an inspector under the Agricultural Pests Destruction Act 1967 at the close of the 30th day of September 1993 shall be deemed to have been appointed an authorised person under [section 103(3)](#DLM316059) of this Act by the principal officer by whom that inspector was then employed.
 
 <details><summary>Amendment history</summary>
 
@@ -5380,12 +5264,12 @@ Every regulation specified in Schedule [7](#DLM317147) to this Act made under an
 
 #### 175 Transition of quarantine appointments
 
-On the 1st day of July 1993, the following shall be deemed to have been registered as a quarantine facility and to be subject in all respects to the provisions of section [39](#DLM315329) of this Act:
+On the 1st day of July 1993, the following shall be deemed to have been registered as a quarantine facility and to be subject in all respects to the provisions of [section 39](#DLM315329) of this Act:
 
-- (a) Any land set apart and defined as a quarantine ground under section 11 of the Animals Act 1967; and
-- (b) Any land declared to be a special quarantine ground under section 11A of the Animals Act 1967; and
-- (c) Any land defined or approved as a quarantine ground under section 24 of the Apiaries Act 1969; and
-- (d) Any land declared to be a quarantine station under section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md).
+- (a) any land set apart and defined as a quarantine ground under section 11 of the Animals Act 1967; and
+- (b) any land declared to be a special quarantine ground under section 11A of the Animals Act 1967; and
+- (c) any land defined or approved as a quarantine ground under section 24 of the Apiaries Act 1969; and
+- (d) any land declared to be a quarantine station under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of the Plants Act 1970.
 
 <a id="DLM316785"></a>
 
@@ -5394,7 +5278,7 @@ On the 1st day of July 1993, the following shall be deemed to have been register
 <details><summary>Amendment history</summary>
 
 - Section 176 was amended, as from 1 October 1993, by section 3 Biosecurity Amendment Act 1993 (1993 No 129) by substituting the word “September” for the word “June”.
-- Section 176 was repealed, as from 26 November 1997, by section [115(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 176 was repealed, as from 26 November 1997, by [section 115(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417028) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5418,7 +5302,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 (1) Every direction, notice, or requirement given or made by the Director-General under section 53, 53A, 53AA, 53C, 53E, or 53H of the Animals Act 1967 that is in force at the close of the 30th day of June 1993 shall continue in force after the 30th day of June 1993 and shall have effect and may be enforced in all respects as if those sections had not been repealed.
 
-(2) Where the Director-General has directed the slaughter of any animals under section 53AA or 53E of the Animals Act 1967 by a direction that is in force at the close of the 30th day of June 1993, sections 53AB and 53F of the Animals Act 1967 shall, notwithstanding their repeal by section [167(1)](#DLM316768) of this Act, continue in force after the 30th day of June 1993 in relation to every animal which the Director-General has directed should be slaughtered.
+(2) Where the Director-General has directed the slaughter of any animals under section 53AA or 53E of the Animals Act 1967 by a direction that is in force at the close of the 30th day of June 1993, sections 53AB and 53F of the Animals Act 1967 shall, notwithstanding their repeal by [section 167(1)](#DLM316768) of this Act, continue in force after the 30th day of June 1993 in relation to every animal which the Director-General has directed should be slaughtered.
 
 <a id="DLM316791"></a>
 
@@ -5426,7 +5310,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 July 1994, by section [5](../1994/24-biosecurity-amendment-act-1994.md#DLM331028) Biosecurity Amendment Act 1994 (1994 No 24). *See* sections [6](../1994/24-biosecurity-amendment-act-1994.md#DLM331029) and [7](../1994/24-biosecurity-amendment-act-1994.md#DLM331030) of that Act as to the disease control operations of the Animal Health Board until the close of 30 June 1996, and validation provisions relating to the actions of regional councils and pest destruction boards.
+- Subsection (1A) was inserted, as from 1 July 1994, by [section 5](../1994/24-biosecurity-amendment-act-1994.md#DLM331028) Biosecurity Amendment Act 1994 (1994 No 24). *See* [sections 6](../1994/24-biosecurity-amendment-act-1994.md#DLM331029) and [7](../1994/24-biosecurity-amendment-act-1994.md#DLM331030) of that Act as to the disease control operations of the Animal Health Board until the close of 30 June 1996, and validation provisions relating to the actions of regional councils and pest destruction boards.
 - Section 179 expired, as from 30 September 1998, pursuant to regulation 5(1) Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
 
 </details>
@@ -5464,7 +5348,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 <details><summary>Amendment history</summary>
 
 - Section 182 expired, as from 30 September 1998, pursuant to regulation 5(1) Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
-- Section 182 was repealed, as from 1 November 1999, by section [60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 182 was repealed, as from 1 November 1999, by [section 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
 </details>
 
@@ -5487,65 +5371,65 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 #### 184 Designated ports of entry
 
-(1) Subject to subsection [(2)](#DLM317104) of this section, between the commencement of Part [3](#DLM315267) of this Act and the 1st day of July 1995 the Director-General shall under subsection [(1)](#DLM315317) of section 37 of this Act be deemed to have designated as places of first arrival of craft arrived in New Zealand the ports specified in Schedule [8](#DLM317151) to this Act; but the Director-General shall not be required under subsection [(2)](#DLM315317) of that section to publish or make available a notice specifying the matters referred to in paragraph [(a)](#DLM315317) of that subsection.
+(1) Subject to subsection (2) of this section, between the commencement of [Part 3](#DLM315267) of this Act and the 1st day of July 1995 the Director-General shall under subsection (1) of [section 37](#DLM315317) of this Act be deemed to have designated as places of first arrival of craft arrived in New Zealand the ports specified in [Schedule 8](#DLM317151) to this Act; but the Director-General shall not be required under subsection (2) of that section to publish or make available a notice specifying the matters referred to in paragraph (a) of that subsection.
 
-(2) Subject to section [37(7)](#DLM315317) of this Act, the Director-General may at any time suspend or revoke any port's deemed designation under subsection [(1)](#DLM317104) of this section; and it shall then cease to be deemed to have been designated as a place of first arrival of craft arriving in New Zealand.
+(2) Subject to [section 37(7)](#DLM315317) of this Act, the Director-General may at any time suspend or revoke any port's deemed designation under subsection (1) of this section; and it shall then cease to be deemed to have been designated as a place of first arrival of craft arriving in New Zealand.
 
 <a id="DLM317105"></a>
 
 #### 184A Designated as approved, or approved, ports
 
-(1) For the ports specified in Part A of Schedule [9](#DLM317155), the following provisions apply:
+(1) For the ports specified in Part A of [Schedule 9](#DLM317155), the following provisions apply:
 
-- (a) for the period between 1 July 1995 and 25 November 1997, each port is treated as having been designated as approved under section [37](#DLM315317); and
-- (b) for the period between 26 November 1997 and the date after 26 November 1997 on which the Director-General approves the port under section [37](#DLM315317), each port is treated as having been approved under section [37](#DLM315317); and
-- (c) for the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves a port under section [37](#DLM315317), every requirement of section [37](#DLM315317) concerning the port is treated as having been satisfied.
+- (a) for the period between 1 July 1995 and 25 November 1997, each port is treated as having been designated as approved under [section 37](#DLM315317); and
+- (b) for the period between 26 November 1997 and the date after 26 November 1997 on which the Director-General approves the port under [section 37](#DLM315317), each port is treated as having been approved under section 37; and
+- (c) for the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves a port under [section 37](#DLM315317), every requirement of section 37 concerning the port is treated as having been satisfied.
 
-(2) The effect of subsection [(1)](#DLM317105) is that a biosecurity control area existed at each port specified in Part A of Schedule [9](#DLM317155) for the time to which both the following apply:
+(2) The effect of subsection (1) is that a biosecurity control area existed at each port specified in Part A of [Schedule 9](#DLM317155) for the time to which both the following apply:
 
-- (a) the time occurred in the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves the port under section [37](#DLM315317); and
+- (a) the time occurred in the period between 1 July 1995 and the date after 1 July 1995 on which the Director-General approves the port under [section 37](#DLM315317); and
 - (b) throughout the time, the port had a place that—
   - (i) was part of the port; and
   - (ii) was, by written agreement with the port's operator, under the control of the Director-General for the purposes of this Act.
 
-(3) For the ports specified in Part B of Schedule [9](#DLM317155), the following provisions apply for the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves each port under section [37](#DLM315317):
+(3) For the ports specified in Part B of [Schedule 9](#DLM317155), the following provisions apply for the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves each port under [section 37](#DLM315317):
 
-- (a) each port is treated as having been approved under section [37](#DLM315317); and
-- (b) every requirement of section [37](#DLM315317) concerning the port is treated as having been satisfied.
+- (a) each port is treated as having been approved under [section 37](#DLM315317); and
+- (b) every requirement of [section 37](#DLM315317) concerning the port is treated as having been satisfied.
 
-(4) The effect of subsection [(3)](#DLM317105) is that a biosecurity control area existed at each port specified in Part B of Schedule [9](#DLM317155) for the time to which both the following apply:
+(4) The effect of subsection (3) is that a biosecurity control area existed at each port specified in Part B of [Schedule 9](#DLM317155) for the time to which both the following apply:
 
-- (a) the time occurred in the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves the port under section [37](#DLM315317); and
+- (a) the time occurred in the period between 25 May 1998 and the date after 25 May 1998 on which the Director-General approves the port under [section 37](#DLM315317); and
 - (b) throughout the time, the port had a place that—
   - (i) was part of the port; and
   - (ii) was, by written agreement with the port's operator, under the control of the Director-General for the purposes of this Act.
 
-(5) The ports specified in Schedule [9](#DLM317155) are treated as having been designated as approved, or approved, under section [37](#DLM315317)—
+(5) The ports specified in [Schedule 9](#DLM317155) are treated as having been designated as approved, or approved, under [section 37](#DLM315317)—
 
 - (a) for all kinds of aircraft, for each airport; and
 - (b) for all kinds of vessels, for each other port.
 
 (6) The following provisions apply to a designation or an approval to which this section applies:
 
-- (a) after consulting under section [37D](#DLM315326), the Director-General may suspend or revoke the designation or approval under section [37B](#DLM315322); and
+- (a) after consulting under [section 37D](#DLM315326), the Director-General may suspend or revoke the designation or approval under [section 37B](#DLM315322); and
 - (b) the designation or approval ceases to have effect in the manner and at the time stated in the suspension or revocation.
 
-(7) Subsections [(1) to (6)](#DLM317105)—
+(7) Subsections (1) to (6—
 
 - (a) do not apply in civil proceedings commenced before 13 December 2005; and
 - (b) apply in civil proceedings commenced on or after 13 December 2005; and
 - (c) do not apply to conduct that—
   - (i) resulted or could result in the entry of a conviction or the entry of a conviction and the imposition of a sentence; and
-  - (ii) occurred at a port before or in the period described for the port in subsection [(8)](#DLM317105); and
-- (d) apply to conduct that occurs at a port after the period described for the port in subsection [(8)](#DLM317105).
+  - (ii) occurred at a port before or in the period described for the port in subsection (8); and
+- (d) apply to conduct that occurs at a port after the period described for the port in subsection (8).
 
 (8) The periods are,—
 
-- (a) for each port specified in Part A of Schedule [9](#DLM317155), the period that starts on 1 July 1995 and ends on the earlier of the following dates:
-  - (i) the date after 1 July 1995 on which the Director-General approves the port under section [37](#DLM315317); and
+- (a) for each port specified in Part A of [Schedule 9](#DLM317155), the period that starts on 1 July 1995 and ends on the earlier of the following dates:
+  - (i) the date after 1 July 1995 on which the Director-General approves the port under [section 37](#DLM315317); and
   - (ii) the date on which the [Biosecurity (Status of Specified Ports) Amendment Act 2005](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363493) receives the Royal assent; and
-- (b) for each port specified in Part B of Schedule [9](#DLM317155), the period that starts on 25 May 1998 and ends on the earlier of the following dates:
-  - (i) the date after 25 May 1998 on which the Director-General approves the port under section [37](#DLM315317); and
+- (b) for each port specified in Part B of [Schedule 9](#DLM317155), the period that starts on 25 May 1998 and ends on the earlier of the following dates:
+  - (i) the date after 25 May 1998 on which the Director-General approves the port under [section 37](#DLM315317); and
   - (ii) the date on which the [Biosecurity (Status of Specified Ports) Amendment Act 2005](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363493) receives the Royal assent.
 
 <details><summary>Amendment history</summary>
@@ -5556,9 +5440,9 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <a id="DLM317107"></a>
 
-#### 185 Expiration of sections [179 to 183](#DLM316791)
+#### 185 Expiration of sections 179 to 183
 
-Sections [179 to 183](#DLM316791) of this Act shall expire with the close of the 30th day of June 1996.
+[Sections 179 to 183](#DLM316791) of this Act shall expire with the close of the 30th day of June 1996.
 
 <details><summary>Amendment history</summary>
 
@@ -5569,20 +5453,20 @@ Sections [179 to 183](#DLM316791) of this Act shall expire with the close of the
 
 <a id="DLM317110"></a>
 
-#### 185A Organisms illegally present in New Zealand at commencement of [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+#### 185A Organisms illegally present in New Zealand at commencement of Hazardous Substances and New Organisms Act 1996
 
 (1) Where, at the date of commencement of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), any organism is present in New Zealand in contravention of the Animals Act 1967 or the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), that organism is deemed to be uncleared goods for the purposes of this Act.
 
-(2) Where, at the date of commencement of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), a genetically modified organism is present in New Zealand and section [257](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385740) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) does not apply to that organism, that organism is deemed to be uncleared goods for the purposes of this Act.
+(2) Where, at the date of commencement of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), a genetically modified organism is present in New Zealand and [section 257](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385740) of the Hazardous Substances and New Organisms Act 1996 does not apply to that organism, that organism is deemed to be uncleared goods for the purposes of this Act.
 
-(3) Where section [259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385746) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) applies to a culture of micro-organisms and no application has been made in respect of that culture of micro-organisms within 1 year of the date of commencement of that Act, that culture of micro-organisms is, at the expiry of that year, deemed to be uncleared goods for the purposes of this Act.
+(3) Where [section 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385746) of the Hazardous Substances and New Organisms Act 1996 applies to a culture of micro-organisms and no application has been made in respect of that culture of micro-organisms within 1 year of the date of commencement of that Act, that culture of micro-organisms is, at the expiry of that year, deemed to be uncleared goods for the purposes of this Act.
 
 (4) Nothing in this section applies to the organism known as rabbit haemorrhagic disease virus, or rabbit calicivirus.
 
 <details><summary>Amendment history</summary>
 
-- Section 185A was inserted, as from 29 July 1998, with application to new organisms, by section [129](../1997/89-biosecurity-amendment-act-1997.md#DLM417046) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-- Subsection (4) was inserted, as from 29 July 1998, with application to new organisms, by section [4](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424999) Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 185A was inserted, as from 29 July 1998, with application to new organisms, by [section 129](../1997/89-biosecurity-amendment-act-1997.md#DLM417046) Biosecurity Amendment Act 1997 (1997 No 89). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
+- Subsection (4) was inserted, as from 29 July 1998, with application to new organisms, by [section 4](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424999) Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
 
 </details>
 
@@ -5590,11 +5474,11 @@ Sections [179 to 183](#DLM316791) of this Act shall expire with the close of the
 
 ## Schedule 1 Matters for consideration in the preparation of proposals for pest management strategies
 
-Sections [60(2)](#DLM315386) and [76(2)](#DLM315737)
+[ss 60(2)](#DLM315386), [76(2)](#DLM315737)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was repealed, as from 26 November 1997, by section [35(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) Biosecurity Amendment Act 1997 (1997 No 89).
+- Schedule 1 was repealed, as from 26 November 1997, by [section 35(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5602,7 +5486,7 @@ Sections [60(2)](#DLM315386) and [76(2)](#DLM315737)
 
 ## Schedule 2 Board of inquiry procedure
 
-Sections [66](#DLM315701) and [80(1)](#DLM315761)
+[ss 66](#DLM315701), [80(1)](#DLM315761)
 
 <a id="DLM317116"></a>
 
@@ -5610,13 +5494,13 @@ Sections [66](#DLM315701) and [80(1)](#DLM315761)
 
 A board of inquiry shall in respect of a regional pest management strategy by publishing a notice in 1 or more daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas, publicly notify—
 
-- (a) A summary of submissions received by it on a proposed pest management strategy; and
-- (b) Where those submissions can be inspected; and
-- (c) The address for service of the board of inquiry.
+- (a) a summary of submissions received by it on a proposed pest management strategy; and
+- (b) where those submissions can be inspected; and
+- (c) the address for service of the board of inquiry.
 
 <details><summary>Amendment history</summary>
 
-- Clause 1 was amended, as from 26 November 1997, by section [126(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417041) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “in respect of a regional pest management strategy by publishing a notice in 1 or more daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas, publicly notify—” for the words “publicly notify”.
+- Clause 1 was amended, as from 26 November 1997, by [section 126(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417041) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words “in respect of a regional pest management strategy by publishing a notice in 1 or more daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas, publicly notify—” for the words “publicly notify”.
 
 </details>
 
@@ -5626,14 +5510,14 @@ A board of inquiry shall in respect of a regional pest management strategy by pu
 
 A board of inquiry shall—
 
-- (a) Hold a hearing into submissions on a proposed pest management strategy; and
-- (b) Publicly notify the dates, times, and places, where hearings will be held for a regional pest management strategy by publishing a notice in 1 or more of the daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas; and
-- (c) Notify every person who made a submission and who requested to be heard, of the dates, times, and places of the hearings; and
-- (d) Give at least 10 working days' notice of every hearing to every person who made a submission and who requested to be heard.
+- (a) hold a hearing into submissions on a proposed pest management strategy; and
+- (b) publicly notify the dates, times, and places, where hearings will be held for a regional pest management strategy by publishing a notice in 1 or more of the daily newspapers circulating within the council's region, or, in respect of a national pest management strategy, by publishing a notice in 1 or more of the daily newspapers circulating in the main metropolitan areas; and
+- (c) notify every person who made a submission and who requested to be heard, of the dates, times, and places of the hearings; and
+- (d) give at least 10 working days' notice of every hearing to every person who made a submission and who requested to be heard.
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(b) was substituted, as from 26 November 1997, by section [126(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417041) Biosecurity Amendment Act 1997 (1997 No 89).
+- Clause 2(b) was substituted, as from 26 November 1997, by [section 126(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417041) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5641,14 +5525,14 @@ A board of inquiry shall—
 
 #### 3 Public hearings without unnecessary formality
 
-(1) A board of inquiry shall hold the hearing in public unless permitted to do otherwise under clause [6](#DLM317123) of this Schedule (which relates to the protection of sensitive information) and shall establish a procedure that is appropriate and fair in the circumstances.
+(1) A board of inquiry shall hold the hearing in public unless permitted to do otherwise under [clause 6](#DLM317123) of this Schedule (which relates to the protection of sensitive information) and shall establish a procedure that is appropriate and fair in the circumstances.
 
-(2) In determining an appropriate procedure for the purposes of subclause [(1)](#DLM317120) of this clause, the board of inquiry shall—
+(2) In determining an appropriate procedure for the purposes of subclause (1) of this clause, the board of inquiry shall—
 
-- (a) Avoid unnecessary formality; and
-- (b) Recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori; and the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) shall apply accordingly; and
-- (c) Not permit any person other than the chairperson or other member of the board of inquiry to question any person making a submission or a witness; and
-- (d) Not permit cross-examination.
+- (a) avoid unnecessary formality; and
+- (b) recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori; and the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) shall apply accordingly; and
+- (c) not permit any person other than the chairperson or other member of the board of inquiry to question any person making a submission or a witness; and
+- (d) not permit cross-examination.
 
 <a id="DLM317121"></a>
 
@@ -5656,7 +5540,7 @@ A board of inquiry shall—
 
 (1) At any hearing by a board of inquiry, every person who has made a submission and expressed a wish to be heard at the hearing may speak (either personally or through a representative) and call evidence.
 
-(2) Notwithstanding subclause [(1)](#DLM317121) of this clause, a board of inquiry may, if it considers that there is likely to be excessive repetition, limit the circumstances in which persons having the same interest in a proposed strategy may speak or call evidence.
+(2) Notwithstanding subclause (1) of this clause, a board of inquiry may, if it considers that there is likely to be excessive repetition, limit the circumstances in which persons having the same interest in a proposed strategy may speak or call evidence.
 
 <a id="DLM317122"></a>
 
@@ -5664,12 +5548,12 @@ A board of inquiry shall—
 
 (1) The following provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to every hearing conducted by a board of inquiry appointed under this Act:
 
-- (a) Section [4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), which gives power to maintain order:
-- (b) Section [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), which relates to evidence:
-- (c) Section [4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157), which gives power to summon witnesses:
-- (d) Section [5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159), which relates to the service of a summons:
-- (e) Section [6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161), which relates to the protection of witnesses:
-- (f) Section [7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163), which relates to allowances for witnesses.
+- (a) [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), which gives power to maintain order:
+- (b) [section 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), which relates to evidence:
+- (c) [section 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157), which gives power to summon witnesses:
+- (d) [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159), which relates to the service of a summons:
+- (e) [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161), which relates to the protection of witnesses:
+- (f) [section 7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163), which relates to allowances for witnesses.
 
 (2) Every summons to a witness to appear at a hearing shall be in the prescribed form and be signed by the chairperson of the hearing.
 
@@ -5679,22 +5563,22 @@ A board of inquiry shall—
 
 #### 6 Protection of sensitive information
 
-(1) A board of inquiry may, of its own motion or on the application of a person making a submission to a proceeding, make an order described in subclause [(2)](#DLM317123) of this clause where it is satisfied that the order is necessary—
+(1) A board of inquiry may, of its own motion or on the application of a person making a submission to a proceeding, make an order described in subclause (2) of this clause where it is satisfied that the order is necessary—
 
-- (a) To avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu; or
-- (b) To avoid the disclosure of a trade secret or unreasonable prejudice to the commercial position of the person who supplied, or is the subject of, the information,—
+- (a) to avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu; or
+- (b) to avoid the disclosure of a trade secret or unreasonable prejudice to the commercial position of the person who supplied, or is the subject of, the information,—
 
 and, in the circumstances of the particular proceeding, the importance of avoiding such offence, disclosure, or prejudice outweighs the public interest in making that information available.
 
-(2) A board of inquiry may make an order for the purpose of subclause [(1)](#DLM317123) of this clause—
+(2) A board of inquiry may make an order for the purpose of subclause (1) of this clause—
 
-- (a) That the whole or part of any hearing at which the information is likely to be referred to shall be held with the public excluded (which order shall, for the purposes of subsections [(3) to (5)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095) of section 48 of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), be deemed to be a resolution passed under that section):
-- (b) Prohibiting or restricting the publication or communication of any information supplied to it, or obtained by it, in the course of any proceeding, whether or not the information may be material to any inquiry.
+- (a) that the whole or part of any hearing at which the information is likely to be referred to shall be held with the public excluded (which order shall, for the purposes of subsections (3) to (5) of [section 48](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095) of the Local Government Official Information and Meetings Act 1987, be deemed to be a resolution passed under that section):
+- (b) prohibiting or restricting the publication or communication of any information supplied to it, or obtained by it, in the course of any proceeding, whether or not the information may be material to any inquiry.
 
-(3) An order made under subclause [(2)(b)](#DLM317123) of this clause in relation to—
+(3) An order made under subclause (2)(b) of this clause in relation to—
 
-- (a) Any matter described in subclause [(1)(a)](#DLM317123) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates and for an indefinite period or until such date as the board of inquiry considers appropriate in the circumstances:
-- (b) Any matter described in subclause [(1)(b)](#DLM317123) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates but shall cease to have any effect at the conclusion of that proceeding—
+- (a) any matter described in subclause (1)(a) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates and for an indefinite period or until such date as the board of inquiry considers appropriate in the circumstances:
+- (b) any matter described in subclause (1)(b) of this clause may be expressed to have effect from the commencement of any proceeding to which it relates but shall cease to have any effect at the conclusion of that proceeding—
 
 and upon the date that such order ceases to have effect, the provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) shall apply accordingly in respect of any information that was the subject of any such order.
 
@@ -5704,51 +5588,166 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 ## Schedule 3 Enactments repealed
 
-Section [167(1)](#DLM316768)
+[s 167(1)](#DLM316768)
 
-- 1967, No 50—The Animals Act 1967. (RS Vol 21, p 73).
-- 1967, No 147—The Agricultural Pests Destruction Act 1967. (RS Vol 19, p 65).
-- 1968, No 13—The Poultry Act 1968. (RS Vol 18, p 605).
-- 1968, No 65—The Agricultural Pests Destruction Amendment Act 1968. (RS Vol 19, p 148).
-- 1969, No 50—The Animals Amendment Act 1969. (RS Vol 21, p 151).
-- 1969, No 53—The Apiaries Act 1969. (RS Vol 21, p 163): Save for sections 25 to 31, and 33 (as amended by section 11(2) of the Apiaries Amendment Act 1980), and section 46(a), (aa) and (ab).
-- 1970, No 151—The [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md). (RS Vol 21, p 735): Save for sections [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) in so far as each of those sections relates to the export of plant products.
-- 1971, No 74—The Agricultural Pests Destruction Amendment Act 1971. (RS Vol 19, p 149).
-- 1971, No 82—The Apiaries Amendment Act 1971. (RS Vol 21, p 190).
-- 1973, No 49—The Apiaries Amendment Act 1973. (RS Vol 21, p 190).
-- 1974, No 17—The Animals Amendment Act 1974. (RS Vol 21, p 152).
-- 1974, No 62—The Agricultural Pests Destruction Amendment Act 1974. (RS Vol 19, p 150).
-- 1975, No 55—The Poultry Amendment Act 1975. (RS Vol 18, p 619).
-- 1975, No 59—The Agricultural Pests Destruction Amendment Act 1975. (RS Vol 19, p 151).
-- 1976, No 52—The Animals Amendment Act 1976. (RS Vol 21, p 154).
-- 1977, No 111—The [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622): Section [20(2)](../1977/111-wild-animal-control-act-1977.md#DLM17275).
-- 1977, No 142—The Animals Amendment Act 1977. (RS Vol 21, p 155).
-- 1978, No 15—The Noxious Plants Act 1978.
-- 1978, No 87—The Apiaries Amendment Act 1978. (RS Vol 21, p 191).
-- 1979, No 62—The Agricultural Pests Destruction Amendment Act 1979. (RS Vol 19, p 151).
-- 1980, No 61—The Apiaries Amendment Act 1980. (RS Vol 21, p 192).
-- 1980, No 80—The Agricultural Pests Destruction Amendment Act 1980. (RS Vol 19, p 153).
-- 1980, No 98—The Animals Amendment Act 1980. (RS Vol 21, p 156).
-- 1981, No 14—The Animals Amendment Act 1981. (RS Vol 21, p 156).
-- 1981, No 82—The Noxious Plants Amendment Act 1981.
-- 1982, No 42—The Dog Control and Hydatids Act 1982: Parts 2 and 6.
-- 1982, No 88—The Noxious Plants Amendment Act 1982.
-- 1982, No 141—The Agricultural Pests Destruction Amendment Act 1982. (RS Vol 19, p 156).
-- 1982, No 150—The Animals Amendment Act 1982. (RS Vol 21, p 158).
-- 1983, No 34—The Animals Amendment Act 1983. (RS Vol 21, p 160).
-- 1986, No 135—The Agricultural Pests Destruction Amendment Act 1986. (RS Vol 19, p 156).
-- 1988, No 97—The Rating Powers Act 1988: sections 42 to 46.
-- 1988, No 174—The Agricultural Pests Destruction Amendment Act 1988.
-- 1988, No 204—The Noxious Plants Amendment Act 1988.
-- 1990, No 55—The Animals Amendment Act 1990.
-- 1991, No 95—The Animals Amendment Act 1991.
+<a id="DLM2477004"></a>
+
+#### Agricultural Pests Destruction Act 1967 (1967 No 147) (RS Vol 19, p 65)
+
+<a id="DLM2482400"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1968 (1968 No 65) (RS Vol 19, p 148)
+
+<a id="DLM2482401"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1971 (1971 No 74) (RS Vol 19, p 149)
+
+<a id="DLM2482402"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1974 (1974 No 62) (RS Vol 19, p 150)
+
+<a id="DLM2482403"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1975 (1975 No 59) (RS Vol 19, p 151)
+
+<a id="DLM2482404"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1979 (1979 No 62) (RS Vol 19, p 151)
+
+<a id="DLM2482405"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1980 (1980 No 80) (RS Vol 19, p 153)
+
+<a id="DLM2482406"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1982 (1982 No 141) (RS Vol 19, p 156)
+
+<a id="DLM2482407"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1986 (1986 No 135) (RS Vol 19, p 156)
+
+<a id="DLM2482408"></a>
+
+#### Agricultural Pests Destruction Amendment Act 1988 (1988 No 174)
+
+<a id="DLM2482409"></a>
+
+#### Animals Act 1967 (1967 No 50) (RS Vol 21, p 73)
+
+<a id="DLM2482410"></a>
+
+#### Animals Amendment Act 1969 (1969 No 50) (RS Vol 21, p 151)
+
+<a id="DLM2482411"></a>
+
+#### Animals Amendment Act 1974 (1974 No 17) (RS Vol 21, p 152)
+
+<a id="DLM2482412"></a>
+
+#### Animals Amendment Act 1976 (1976 No 52) (RS Vol 21, p 154)
+
+<a id="DLM2482413"></a>
+
+#### Animals Amendment Act 1977 (1977 No 142) (RS Vol 21, p 155)
+
+<a id="DLM2482414"></a>
+
+#### Animals Amendment Act 1980 (1980 No 98) (RS Vol 21, p 156)
+
+<a id="DLM2482415"></a>
+
+#### Animals Amendment Act 1981 (1981 No 14) (RS Vol 21, p 156)
+
+<a id="DLM2482416"></a>
+
+#### Animals Amendment Act 1982 (1982 No 150) (RS Vol 21, p 158)
+
+<a id="DLM2482417"></a>
+
+#### Animals Amendment Act 1983 (1983 No 34) (RS Vol 21, p 160)
+
+<a id="DLM2482418"></a>
+
+#### Animals Amendment Act 1990 (1990 No 55)
+
+<a id="DLM2482419"></a>
+
+#### Animals Amendment Act 1991 (1991 No 95)
+
+<a id="DLM2482420"></a>
+
+#### Apiaries Act 1969 (1969 No 53) (RS Vol 21, p 163)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2482421"></a>
+
+#### Apiaries Amendment Act 1971 (1971 No 82) (RS Vol 21, p 190)
+
+<a id="DLM2482422"></a>
+
+#### Apiaries Amendment Act 1973 (1973 No 49) (RS Vol 21, p 190)
+
+<a id="DLM2482423"></a>
+
+#### Apiaries Amendment Act 1978 (1978 No 87) (RS Vol 21, p 191)
+
+<a id="DLM2482424"></a>
+
+#### Apiaries Amendment Act 1980 (1980 No 61) (RS Vol 21, p 192)
+
+<a id="DLM2482425"></a>
+
+#### Dog Control and Hydatids Act 1982 (1982 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2482426"></a>
+
+#### Noxious Plants Act 1978 (1978 No 15)
+
+<a id="DLM2482427"></a>
+
+#### Noxious Plants Amendment Act 1981 (1981 No 82)
+
+<a id="DLM2482428"></a>
+
+#### Noxious Plants Amendment Act 1982 (1982 No 88)
+
+<a id="DLM2482429"></a>
+
+#### Noxious Plants Amendment Act 1988 (1988 No 204)
+
+<a id="DLM2482430"></a>
+
+#### Plants Act 1970 (1970 No 151) (RS Vol 21, p 735)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md).*
+
+<a id="DLM2482431"></a>
+
+#### Poultry Act 1968 (1968 No 13) (RS Vol 18, p 605)
+
+<a id="DLM2482432"></a>
+
+#### Poultry Amendment Act 1975 (1975 No 55) (RS Vol 18, p 619)
+
+<a id="DLM2482433"></a>
+
+#### Rating Powers Act 1988: sections 42 to 46 (1988 No 97)
+
+<a id="DLM2477008"></a>
+
+#### Wild Animal Control Act 1977 (1977 No 111)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/111-wild-animal-control-act-1977.md#DLM17275).*
 
 <details><summary>Amendment history</summary>
 
-- An item relating to the Ministry of Agriculture and Fisheries Act 1953 was omitted, as from 1 July 1995, by section [4(1)(i)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- The item relating to the Animals Act 1967 was amended, as from 29 July 1998, with application to new organisms, by section [136(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “: Save for sections 13 (as amended by section 2 of the Animals Amendment Act 1990) other than subsection (1B)(a), sections 14 and 15 (as amended by section 2 of the Animals Amendment Act 1990), 16, and 21 in so far as each of those sections relates to organisms not established in New Zealand”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
-- The item relating to the Apiaries Act 1969 was amended, as from 26 November 1997, by section [111(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417022) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the expression “(a),”.
-- The item relating to the Plants Act 1970 was amended, as from 29 July 1998, with application to new organisms, by section [136(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the expression “5, 7, 10(a),” and the words “new organisms or”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- An item relating to the Ministry of Agriculture and Fisheries Act 1953 was omitted, as from 1 July 1995, by [section 4(1)(i)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- The item relating to the Animals Act 1967 was amended, as from 29 July 1998, with application to new organisms, by [section 136(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the words “: Save for sections 13 (as amended by section 2 of the Animals Amendment Act 1990) other than subsection (1B)(a), sections 14 and 15 (as amended by section 2 of the Animals Amendment Act 1990), 16, and 21 in so far as each of those sections relates to organisms not established in New Zealand”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
+- The item relating to the Apiaries Act 1969 was amended, as from 26 November 1997, by [section 111(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417022) Biosecurity Amendment Act 1997 (1997 No 89) by inserting the expression “(a),”.
+- The item relating to the Plants Act 1970 was amended, as from 29 July 1998, with application to new organisms, by [section 136(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89) by omitting the expression “5, 7, 10(a),” and the words “new organisms or”. *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
 
 </details>
 
@@ -5756,30 +5755,70 @@ Section [167(1)](#DLM316768)
 
 ## Schedule 4 Enactments amended
 
-Section [168(1)](#DLM316769)
+[s 168(1)](#DLM316769)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1953, No 31-The [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (RS Vol 7, p 819) | By repealing the definition in section [2](../1953/31-wildlife-act-1953.md#DLM276819) of the term **domestic bird**, and substituting the following definition:<br>**Domestic bird** means any domestic fowl, duck, goose, or turkey, or any pheasant kept, held, raised, or bred on premises for which the predominant purpose is the sale of pheasant meat or live pheasants for human consumption; but does not include any such bird that is living in a wild state, or any other bird not referred to in this definition notwithstanding that it may be living in a domestic state; and for the avoidance of doubt-<br>- (a) Any pheasant that is fed on any land or premises but is not confined within an enclosure shall be deemed to be living in a wild state:<br>- (b) Any pheasant that is held pursuant to a permit under section 23, section 53, or section 56 of this Act for the purposes of liberating at large as game shall be deemed not to be a domestic bird:<br>- (c) Any pheasant which is made available for hunting shall be deemed to be living in a wild state:<br>. |
-|  |  |
-| 1967, No 50-The Animals Act 1967 (RS Vol 21, p 73) | By inserting in section 13(2)(ab)(i) (as inserted by section 2(3) of the Animals Amendment Act 1990), before the words “for a specified period”, the word “indefinitely,”.<br>By inserting in section 14(1), after paragraph (j), the following paragraph:<br>- (ja) Any African or Africanised honey bee (*Apis mellifera scutellata*) or<br>. |
-| 1967, No 51—The Animal Remedies Act 1967 (RS Vol 21, p 11) |  |
-| 1974, No 66-The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (RS Vol 25, p 1) |  |
-| 1975, No 9-The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) | By omitting from Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 the item relating to the National Hydatids Council. |
-| 1977, No 111-The [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) | By omitting from section [12A(7)](../1977/111-wild-animal-control-act-1977.md#DLM17227) (as inserted by section 5 of the Wild Animal Control Amendment Act 1979) the words “Part V of the Animals Act 1967”, and substituting the words “the Animal Identification Act 1993”.<br>By omitting from section [20(1)(c)](../1977/111-wild-animal-control-act-1977.md#DLM17275) the words “Part V of the Animals Act 1967”, and substituting the words “the Animal Identification Act 1993”.<br>By omitting from paragraph [(c)](../1977/111-wild-animal-control-act-1977.md#DLM17275) of section 20(1) the words “has the prescribed brand as provided for under Part V of the Animals Act 1967, and”. |
-|  |  |
-| 1981, No 56-The Meat Act 1981 | By omitting the word “thar”, from paragraph (a) of the definition in section 2(1) of the term **game**.<br>By omitting from paragraph (b) of that definition the words **pig or goat**, and substituting the words “goat, horse, pig, possum, rabbit, or thar”.<br>By omitting from paragraph (a) of the definition in section 2(1) of the term **stock** the words “, sheep, and horses”, and substituting the words “and sheep”.<br>By omitting from paragraph (b) of that definition the words **Pigs and goats**, and substituting the words “Goats, horses, pigs, and thar”.<br>By repealing the definition in section 2(1) of the term **rabbit**. |
-| 1986, No 127-The [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) | By inserting in the Schedule, after the item “The Atomic Energy Act 1945”, the item “The Biosecurity Act 1993” |
-|  |  |
-| 1989, No 18-The [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) | By repealing section [35(1)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146581), and substituting the following subsection:<br>(1) Every inspector appointed under the Ministry of Agriculture and Fisheries Act 1953 or the Biosecurity Act 1993 and every officer of Customs shall be an Endangered Species Officer for the purposes of this Act. |
-| 1989, No 44-The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) | By omitting from Schedule [4](../1989/44-public-finance-act-1989.md#DLM163544) and Schedule [7](../1989/44-public-finance-act-1989.md#DLM163806) (as added by section [41](../1992/142-public-finance-amendment-act-1992.md#DLM289848) of the [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888)) the items “Agricultural Pests Destruction Council” and “Noxious Plants Council”. |
+<a id="DLM2482434"></a>
+
+#### Animals Act 1967 (1967 No 50) (RS Vol 21, p 73)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2482435"></a>
+
+#### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
+
+<a id="DLM2482436"></a>
+
+#### Environment Act 1986 (1986 No 127)
+
+*Amendment(s) incorporated in the[Act(s)](../1986/127-environment-act-1986.md#DLM98974).*
+
+<a id="DLM2482437"></a>
+
+#### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+
+<a id="DLM2482438"></a>
+
+#### Meat Act 1981 (1981 No 56)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2482439"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296).*
+
+<a id="DLM2482440"></a>
+
+#### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808).*
+
+<a id="DLM2482441"></a>
+
+#### Trade in Endangered Species Act 1989 (1989 No 18)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146581).*
+
+<a id="DLM2482442"></a>
+
+#### Wild Animal Control Act 1977 (1977 No 111)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/111-wild-animal-control-act-1977.md#DLM16622).*
+
+<a id="DLM2477010"></a>
+
+#### Wildlife Act 1953 (1953 No 31) (RS Vol 7, p 819)
+
+*Amendment(s) incorporated in the [Act(s)](../1953/31-wildlife-act-1953.md#DLM276819).*
 
 <details><summary>Amendment history</summary>
 
-- The items relating to the Summary Proceedings Act 1957 and the Dog Control and Hydatids Act 1982 were omitted, as from 1 July 1996, by section [80](../1996/13-dog-control-act-1996.md#DLM375485) Dog Control Act 1996 (1996 No 13).
-- The item relating to the Animal Remedies Act 1967 was omitted, as from 2 July 2001, by section [86(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415184) Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87). *See* Part [8](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415185) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27746) [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100).
-- The item relating to the Local Government Act 1974 was omitted, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- The item relating to the Rating Powers Act 1988 was omitted, as from 1 July 1996, by section [3(d)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23). *See* section [6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
+- The items relating to the Summary Proceedings Act 1957 and the Dog Control and Hydatids Act 1982 were omitted, as from 1 July 1996, by [section 80](../1996/13-dog-control-act-1996.md#DLM375485) Dog Control Act 1996 (1996 No 13).
+- The item relating to the Animal Remedies Act 1967 was omitted, as from 2 July 2001, by [section 86(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415184) Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87). *See* [Part 8](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415185) of that Act as to the transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27746) Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
+- The item relating to the Local Government Act 1974 was omitted, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The item relating to the Rating Powers Act 1988 was omitted, as from 1 July 1996, by [section 3(d)](../1996/23-biosecurity-amendment-act-1996.md#DLM376805) Biosecurity Amendment Act 1996 (1996 No 23). *See* [section 6](../1996/23-biosecurity-amendment-act-1996.md#DLM376808) of that Act as to the savings provisions.
 
 </details>
 
@@ -5787,131 +5826,414 @@ Section [168(1)](#DLM316769)
 
 ## Schedule 5 Regulations amended
 
-Section [168(2)](#DLM316769)
+[s 168(2)](#DLM316769)
 
-| Regulations | Amendment |
-| --- | --- |
-| The Meat Regulations 1969 (SR 1969/192) | By inserting in regulation 179, after the definition of the term **approved slaughtering premises**, the following definition:<br>**Exempted flesh**, means any part of any animal or poultry that-<br>- (a) Is in approved slaughtering premises awaiting, undergoing, or after, processing pursuant to and in accordance with an exemption under regulation 179A of these regulations; or<br>- (b) Is in any other place after processing pursuant to and in accordance with an exemption under regulation 179A of these regulations:<br>.<br>By revoking the definition in regulation 179 of the term **prohibited flesh**, and substituting the following definition:<br>**Prohibited flesh**-<br>- (a) Subject to paragraph (b) of this definition, means any part of any animal or poultry that has not been slaughtered in approved slaughtering premises (or, in the case of game, has not been derived from a game packing house licensed under the Meat Act 1981); but<br>- (b) In relation to any approved pet food factory, does not include any exempted flesh:<br>.<br>By inserting, after regulation 179, the following regulation:<br>#### 179A<br>Director-General may exempt certain flesh-<br>(1) If satisfied that-<br>- (a) The health of animals eating the resulting pet food, the health of people handling those animals, and the health of people processing that pet food will not be adversely affected; and<br>- (b) Risks to other product and pet food in the factory will be adequately managed,-<br>the Director-General may approve the processing in any approved pet food factory of parts (or parts of any specified kind or description) of any animal or poultry (or animals or poultry of any specified kind or description) that has not been slaughtered in approved slaughtering premises (or, in the case of game, has not been derived from a game packing house licensed under the Meat Act 1981).<br>(2) An exemption under subclause (1) of this regulation may be given unconditionally, or subject to any conditions the Director-General thinks fit. |
+<a id="DLM2482443"></a>
+
+#### Meat Regulations 1969 (SR 1969/192)
+
+*Amendment(s) incorporated in the regulation(s).*
 
 <a id="DLM317145"></a>
 
 ## Schedule 6 Orders in Council and notices revoked
 
-Section [167(3)](#DLM316768)
+[s 167(3)](#DLM316768)
 
-| Title | Gazette Reference of Statutory Regulations Serial Number |
-| --- | --- |
-| The Pests of Local Importance Order 1968 \_\_\_\_ | 1968, Vol II, p 1120 |
-| The Pest Destruction Board Postal Voting Regulations 1971 \_\_\_\_ | 1971/166 |
-| The Introduction and Quarantine of Plants Regulations 1973 \_\_\_\_ | 1973/109 |
-| The Pests of Local Importance Order 1974 \_\_\_\_ | 1974, Vol III, p 2070 |
-| The Pheasant Farming Regulations 1976 \_\_\_\_ | 1976/148 |
-| The Animals Diseases Order 1976 \_\_\_\_ | 1976/213 |
-| The Pests of Local Importance Order 1976, No 1 \_\_\_\_ | 1976, Vol I, p 288 |
-| The Pests of Local Importance Order 1976, No 2 \_\_\_\_ | 1976, Vol I, p 288 |
-| The Dannevirke Borough Noxious Weeds Bylaw 1976 \_\_\_\_ | 1977, Vol I, p 86 |
-| The Animals Diseases Order 1978 \_\_\_\_ | 1978/168 |
-| Revocation of Deer Farming Regulations \_\_\_\_ | 1979/108 |
-| The Animals (Fish) Diseases Order 1980 \_\_\_\_ | 1980/165 |
-| The Agricultural Pests Destruction Amendment Act Commencement Order 1981 \_\_\_\_ | 1981/73 |
-| The Agricultural Pest Destruction Boards Accounting Regulations 1981 \_\_\_\_ | 1981/74 |
-| The Agricultural Pest Destruction Boards (Chairmen's Allowances) Notice 1981 \_\_\_\_ | 1981/79 |
-| Revocation of the Nursery Registration Regulations \_\_\_\_ | 1981/101 |
-| The Animals Diseases Order 1981 \_\_\_\_ | 1981/256 |
-| Revocation of Sale of Honey (Export Control) Regulations \_\_\_\_ | 1982/131 |
-| The Apiaries Amendment Act Commencement Order 1983 \_\_\_\_ | 1983/63 |
-| The Agricultural Pests (Exemption of Domestic Rabbits) Order 1985 \_\_\_\_ | 1985/97 |
-| Revocation of the Grape Vine Disease Regulations \_\_\_\_ | 1985/169 |
-| Revocation of the Sausage Casing Importation Regulations \_\_\_\_ | 1985/306 |
-| The Pests of Local Importance Order 1986 \_\_\_\_ | 1986, Vol V, p 4843 |
-| The Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 \_\_\_\_ | 1987/349 |
-| Revocation of the Potato Cyst Nematode Regulations \_\_\_\_ | 1989/153 |
-| The Animals (Equine Viral Arteritis) Order 1989 \_\_\_\_ | 1989/240 |
-| The Agricultural Pests (Exemption of Domestic Rabbits) Order 1985, Amendment No 1 \_\_\_\_ | 1991/289 |
-| The Animals Diseases Order 1992 \_\_\_\_ | 1992/246 |
+<a id="DLM2482444"></a>
+
+#### Agricultural Pests Destruction Amendment Act Commencement Order 1981 (SR 1981/73)
+
+<a id="DLM2482445"></a>
+
+#### Agricultural Pest Destruction Boards Accounting Regulations 1981 (SR 1981/74)
+
+<a id="DLM2482446"></a>
+
+#### Agricultural Pest Destruction Boards (Chairmen's Allowances) Notice 1981 (SR 1981/79)
+
+<a id="DLM2482447"></a>
+
+#### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985 (SR 1985/97)
+
+<a id="DLM2482448"></a>
+
+#### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985, Amendment No 1 (SR 1991/289)
+
+<a id="DLM2482449"></a>
+
+#### Animals Diseases Order 1976 (SR 1976/213)
+
+<a id="DLM2482450"></a>
+
+#### Animals Diseases Order 1978 (SR 1978/168)
+
+<a id="DLM2482451"></a>
+
+#### Animals Diseases Order 1981 (SR 1981/256)
+
+<a id="DLM2482452"></a>
+
+#### Animals Diseases Order 1992 (SR 1992/246)
+
+<a id="DLM2482453"></a>
+
+#### Animals (Equine Viral Arteritis) Order 1989 (SR 1989/240)
+
+<a id="DLM2482454"></a>
+
+#### Animals (Fish) Diseases Order 1980 (SR 1980/165)
+
+<a id="DLM2482455"></a>
+
+#### Apiaries Amendment Act Commencement Order 1983 (SR 1983/63)
+
+<a id="DLM2482456"></a>
+
+#### Dannevirke Borough Noxious Weeds Bylaw 1976 (*Gazette* 1977, Vol 1, p 86)
+
+<a id="DLM2482457"></a>
+
+#### Introduction and Quarantine of Plants Regulations 1973 (SR 1973/109)
+
+<a id="DLM2482458"></a>
+
+#### Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 (SR 1987/349)
+
+<a id="DLM2482459"></a>
+
+#### Pest Destruction Board Postal Voting Regulations 1971 (SR 1971/166)
+
+<a id="DLM2482460"></a>
+
+#### Pests of Local Importance Order 1968 (*Gazette* 1968, Vol 2, p 1120)
+
+<a id="DLM2482461"></a>
+
+#### Pests of Local Importance Order 1974 (*Gazette* 1974, Vol 3, p 2070)
+
+<a id="DLM2482462"></a>
+
+#### Pests of Local Importance Order 1976, No 1 (*Gazette* 1976, Vol 1, p 288)
+
+<a id="DLM2482463"></a>
+
+#### Pests of Local Importance Order 1976, No 2 (*Gazette* 1976, Vol 1, p 288)
+
+<a id="DLM2482465"></a>
+
+#### Pests of Local Importance Order 1986 (*Gazette* 1986, Vol 5, p 4843)
+
+<a id="DLM2482464"></a>
+
+#### Pheasant Farming Regulations 1976 (SR 1976/148)
+
+<a id="DLM2482466"></a>
+
+#### Revocation of Deer Farming Regulations (SR 1979/108)
+
+<a id="DLM2482467"></a>
+
+#### Revocation of Sale of Honey (Export Control) Regulations (SR 1982/131)
+
+<a id="DLM2482468"></a>
+
+#### Revocation of the Grape Vine Disease Regulations (SR 1985/169)
+
+<a id="DLM2482469"></a>
+
+#### Revocation of the Nursery Registration Regulations (SR 1981/101)
+
+<a id="DLM2482470"></a>
+
+#### Revocation of the Potato Cyst Nematode Regulations (SR 1989/153)
+
+<a id="DLM2482471"></a>
+
+#### Revocation of the Sausage Casing Importation Regulations (SR 1985/306)
 
 <a id="DLM317147"></a>
 
 ## Schedule 7 Regulations and orders continuing in force
 
-Section [173](#DLM316779)
+[s 173](#DLM316779)
 
-| Title | Gazette Reference of Statutory Regulations Serial Number |
-| --- | --- |
-| The Plant Diseases Regulations 1954 \_\_\_\_ | SR 1954/116 |
-| The Stock Foods and Agricultural Seeds Importation Regulations 1958 \_\_\_\_ | SR 1958/177 |
-| The Foot and Mouth Disease Control Regulations 1966 \_\_\_\_ | SR 1966/133 |
-| The Ships Meat Lockers Regulations 1966 \_\_\_\_ | SR 1966/176 |
-| The Ships Meat Lockers Regulations 1966, Amendment No 1 \_\_\_\_ | SR 1967/206 |
-| The Potato Diseases Regulations 1970 \_\_\_\_ | SR 1970/135 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971 \_\_\_\_ | SR 1971/202 |
-|  |  |
-| The Introduction and Quarantine of Plants Regulations 1973 \_\_\_\_ | SR 1973/109 |
-| The Soil Introduction (Animal Diseases) Regulations 1973 \_\_\_\_ | SR 1973/114 |
-| The Ships Meat Lockers Regulations 1966, Amendment No 2 \_\_\_\_ | SR 1973/196 |
-| The Foot and Mouth Disease Control Regulations 1966, Amendment No 1 \_\_\_\_ | SR 1974/282 |
-| The [New Zealand Grown Fruit and Vegetables Regulations 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) \_\_\_\_ | SR 1975/57 |
-| The Zoological Gardens Regulations 1977 \_\_\_\_ | SR 1977/6 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 4 \_\_\_\_ | SR 1977/58 |
-| The Zoological Gardens Regulations 1977, Amendment No 1 \_\_\_\_ | SR 1977/59 |
-| The Animal Diseases Prevention (Port and Airport Facilities) Regulations 1977 \_\_\_\_ | SR 1977/190 |
-| The New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 3 \_\_\_\_ | SR 1977/209 |
-| The Animals (Cleansing of Conveyances) Regulations 1978 \_\_\_\_ | SR 1978/207 |
-| The New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 4 \_\_\_\_ | SR 1978/261 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 7 \_\_\_\_ | SR 1978/297 |
-| The Noxious Plants (Johnson Grass) Order 1979 \_\_\_\_ | SR 1979/91 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 8 \_\_\_\_ | SR 1979/112 |
-| The Agricultural Pests Destruction Regulations 1979 \_\_\_\_ | SR 1979/148 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 9 \_\_\_\_ | SR 1979/224 |
-| The Garbage (Food for Swine or Poultry) Regulations 1980 \_\_\_\_ | SR 1980/170 |
-| The Honey Export Certification Regulations 1980 \_\_\_\_ | SR 1980/263 |
-| The Noxious Plants (Water Hyacinth and Water Lettuce) Order 1981 \_\_\_\_ | SR 1981/89 |
-| The Noxious Plants (Cape Tulip) Order 1982 \_\_\_\_ | SR 1982/102 |
-| The Noxious Plants (Salvinia) Order 1983 \_\_\_\_ | SR 1983/255 |
-| The Dog Control and Hydatids Regulations 1985 \_\_\_\_ | SR 1985/50 |
-| The New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 5 \_\_\_\_ | SR 1985/266 |
-| The Animals (Quarantine and Import Inspection Fees) Regulations 1987 \_\_\_\_ | SR 1987/325 |
-| The Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 \_\_\_\_ | SR 1987/349 |
-| The Animals (Artificial Insemination of Cattle) Regulations 1987 \_\_\_\_ | SR 1987/362 |
-| The Animals (Import Permit Fees) Regulations 1988 \_\_\_\_ | SR 1988/290 |
-| The Deer Tuberculosis Control Regulations 1989 \_\_\_\_ | SR 1989/380 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 11 \_\_\_\_ | SR 1989/408 |
-| The Agricultural Pests Destruction (Northland Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2222 |
-| The Agricultural Pests Destruction (Auckland Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2222 |
-| The Agricultural Pests Destruction (Waikato Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2222 |
-| The Agricultural Pests Destruction (Bay of Plenty Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2223 |
-| The Agricultural Pests Destruction (Gisborne Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2223 |
-| The Agricultural Pests Destruction (Hawke's Bay Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2223 |
-| The Agricultural Pests Destruction (Taranaki Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2224 |
-| The Agricultural Pests Destruction (Manawatu-Wanganui Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2224 |
-| The Agricultural Pests Destruction (Wellington Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2224 |
-| The Agricultural Pests Destruction (Nelson-Marlborough Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2224 |
-| The Agricultural Pests Destruction (West Coast Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2225 |
-| The Agricultural Pests Destruction (Canterbury Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2225 |
-| The Agricultural Pests Destruction (Otago Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2225 |
-| The Agricultural Pests Destruction (Southland Region) Pest Destruction Order 1990 \_\_\_\_ | 1990, Vol III, p 2225 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Northland) Order 1990 \_\_\_\_ | 1990, Vol III, p 2524 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Auckland) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Waikato) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance-Bay of Plenty) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Gisborne) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Taranaki) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Hawke's Bay) Order 1990 \_\_\_\_ | 1990, Vol III, p 2525 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Manawatu-Wanganui) Order 1990 \_\_\_\_ | 1990, Vol III, p 2526 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Wellington) Order 1990 \_\_\_\_ | 1990, Vol III, p 2526 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Nelson-Marlborough) Order 1990 \_\_\_\_ | 1990, Vol III, p 2526 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- West Coast) Order 1990 \_\_\_\_ | 1990, Vol III, p 2526 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Canterbury) Order 1990 \_\_\_\_ | 1990, Vol III, p 2527 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Otago) Order 1990 \_\_\_\_ | 1990, Vol III, p 2527 |
-| The Agricultural Pests Destruction Regulations (Pests of Local Importance- Southland) Order 1990 \_\_\_\_ | 1990, Vol III, p 2527 |
-| The New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 8 \_\_\_\_ | SR 1991/115 |
-| The New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 9 \_\_\_\_ | SR 1992/218 |
-| The Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 12 \_\_\_\_ | SR 1992/308 |
+<a id="DLM2482472"></a>
+
+#### Agricultural Pests Destruction (Auckland Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2222)
+
+<a id="DLM2482473"></a>
+
+#### Agricultural Pests Destruction (Bay of Plenty Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2223)
+
+<a id="DLM2482474"></a>
+
+#### Agricultural Pests Destruction (Canterbury Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2225)
+
+<a id="DLM2482475"></a>
+
+#### Agricultural Pests Destruction (Gisborne Region) Pest Destruction Order 1990 1990, Vol 3, p 2223)
+
+<a id="DLM2482476"></a>
+
+#### Agricultural Pests Destruction (Hawke's Bay Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2223)
+
+<a id="DLM2482477"></a>
+
+#### Agricultural Pests Destruction (Manawatu-Wanganui Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2224)
+
+<a id="DLM2482478"></a>
+
+#### Agricultural Pests Destruction (Nelson-Marlborough Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2224)
+
+<a id="DLM2482479"></a>
+
+#### Agricultural Pests Destruction (Northland Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2222)
+
+<a id="DLM2482480"></a>
+
+#### Agricultural Pests Destruction (Otago Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2225)
+
+<a id="DLM2482481"></a>
+
+#### Agricultural Pests Destruction (Southland Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2225)
+
+<a id="DLM2482482"></a>
+
+#### Agricultural Pests Destruction (Taranaki Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2224)
+
+<a id="DLM2482483"></a>
+
+#### Agricultural Pests Destruction (Waikato Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2222)
+
+<a id="DLM2482484"></a>
+
+#### Agricultural Pests Destruction (Wellington Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2224)
+
+<a id="DLM2482485"></a>
+
+#### Agricultural Pests Destruction (West Coast Region) Pest Destruction Order 1990 (*Gazette* 1990, Vol 3, p 2225)
+
+<a id="DLM2482486"></a>
+
+#### Agricultural Pests Destruction Regulations 1979 (SR 1979/148)
+
+<a id="DLM2482487"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Auckland) Order 1990 (*Gazette* 1990, Vol 3, p 2525)
+
+<a id="DLM2482488"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Bay of Plenty) Order (*Gazette* 1990 1990, Vol 3, p 2525)
+
+<a id="DLM2482489"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Canterbury) Order 1990 (*Gazette* 1990, Vol 3, p 2527)
+
+<a id="DLM2482490"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Gisborne) Order 1990 (*Gazette* 1990, Vol 3, p 2525)
+
+<a id="DLM2482491"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Hawke's Bay) Order 1990 (*Gazette* 1990, Vol 3, p 2525)
+
+<a id="DLM2482492"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Manawatu–Wanganui) Order 1990 (*Gazette* 1990, Vol 3, p 2526)
+
+<a id="DLM2482493"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Nelson–Marlborough) Order 1990 (*Gazette* 1990, Vol 3, p 2526)
+
+<a id="DLM2482494"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Northland) Order 1990 (*Gazette* 1990, Vol 3, p 2524)
+
+<a id="DLM2482495"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Otago) Order 1990 (*Gazette* 1990, Vol 3, p 2527)
+
+<a id="DLM2482496"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Southland) Order 1990 (*Gazette* 1990, Vol 3, p 2527)
+
+<a id="DLM2482497"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Taranaki) Order 1990 (*Gazette* 1990, Vol 3, p 2525)
+
+<a id="DLM2482498"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Waikato) Order 1990 (*Gazette* 1990, Vol 3, p 2525)
+
+<a id="DLM2482499"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—Wellington) Order 1990 (*Gazette* 1990, Vol 3, p 2526)
+
+<a id="DLM2482500"></a>
+
+#### Agricultural Pests Destruction Regulations (Pests of Local Importance—West Coast) Order 1990 (*Gazette* 1990, Vol 3, p 2526)
+
+<a id="DLM2482501"></a>
+
+#### Animal Diseases Prevention (Port and Airport Facilities) Regulations 1977 (SR 1977/190)
+
+<a id="DLM2482502"></a>
+
+#### Animals (Artificial Insemination of Cattle) Regulations 1987 (SR 1987/362)
+
+<a id="DLM2482503"></a>
+
+#### Animals (Cleansing of Conveyances) Regulations 1978 (SR 1978/207)
+
+<a id="DLM2482504"></a>
+
+#### Animals (Import Permit Fees) Regulations 1988 (SR 1988/290)
+
+<a id="DLM2482505"></a>
+
+#### Animals (Quarantine and Import Inspection Fees) Regulations 1987 (SR 1987/325)
+
+<a id="DLM2482506"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971 (SR 1971/202)
+
+<a id="DLM2482507"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 4 (SR 1977/58)
+
+<a id="DLM2482508"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 7 (SR 1978/297)
+
+<a id="DLM2482509"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 8 (SR 1979/112)
+
+<a id="DLM2482510"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 9 (SR 1979/224)
+
+<a id="DLM2482511"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 11 (SR 1989/408)
+
+<a id="DLM2482512"></a>
+
+#### Cattle Brucellosis and Tuberculosis Control Regulations 1971, Amendment No 12 (SR 1992/308)
+
+<a id="DLM2482513"></a>
+
+#### Deer Tuberculosis Control Regulations 1989 (SR 1989/380)
+
+<a id="DLM2482514"></a>
+
+#### Dog Control and Hydatids Regulations 1985 (SR 1985/50)
+
+<a id="DLM2482515"></a>
+
+#### Foot and Mouth Disease Control Regulations 1966 (SR 1966/133)
+
+<a id="DLM2482516"></a>
+
+#### Foot and Mouth Disease Control Regulations 1966, Amendment No 1 (SR 1974/282)
+
+<a id="DLM2482517"></a>
+
+#### Garbage (Food for Swine or Poultry) Regulations 1980 (SR 1980/170)
+
+<a id="DLM2482518"></a>
+
+#### Honey Export Certification Regulations 1980 (SR 1980/263)
+
+<a id="DLM2482519"></a>
+
+#### Introduction and Quarantine of Plants Regulations 1973 (SR 1973/109)
+
+<a id="DLM2482520"></a>
+
+#### Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 (SR 1987/349)
+
+<a id="DLM2482521"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1975 (SR 1975/57)
+
+<a id="DLM2482522"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 3 (SR 1977/209)
+
+<a id="DLM2482523"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 4 (SR 1978/261)
+
+<a id="DLM2482524"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 5 (SR 1985/266)
+
+<a id="DLM2482525"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 8 (SR 1991/115)
+
+<a id="DLM2482526"></a>
+
+#### New Zealand Grown Fruit and Vegetables Regulations 1971, Amendment No 9 (SR 1992/218)
+
+<a id="DLM2482527"></a>
+
+#### Noxious Plants (Cape Tulip) Order 1982 (SR 1982/102)
+
+<a id="DLM2482528"></a>
+
+#### Noxious Plants (Johnson Grass) Order 1979 (SR 1979/91)
+
+<a id="DLM2482529"></a>
+
+#### Noxious Plants (Salvinia) Order 1983 (SR 1983/255)
+
+<a id="DLM2482530"></a>
+
+#### Noxious Plants (Water Hyacinth and Water Lettuce) Order 1981 (SR 1981/89)
+
+<a id="DLM2482531"></a>
+
+#### Plant Diseases Regulations 1954 (SR 1954/116)
+
+<a id="DLM2482532"></a>
+
+#### Potato Diseases Regulations 1970 (SR 1970/135)
+
+<a id="DLM2482533"></a>
+
+#### Ships Meat Lockers Regulations 1966 (SR 1966/176)
+
+<a id="DLM2482534"></a>
+
+#### Ships Meat Lockers Regulations 1966, Amendment No 1 (SR 1967/206)
+
+<a id="DLM2482535"></a>
+
+#### Ships Meat Lockers Regulations 1966, Amendment No 2 (SR 1973/196)
+
+<a id="DLM2482536"></a>
+
+#### Soil Introduction (Animal Diseases) Regulations 1973 (SR 1973/114)
+
+<a id="DLM2482537"></a>
+
+#### Stock Foods and Agricultural Seeds Importation Regulations 1958 (SR 1958/177)
+
+<a id="DLM2482538"></a>
+
+#### Zoological Gardens Regulations 1977 (SR 1977/6)
+
+<a id="DLM2482539"></a>
+
+#### Zoological Gardens Regulations 1977, Amendment No 1 (SR 1977/59)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2) Biosecurity (Transition) Regulations 1995 (SR 1995/106) states that, as from 6 June 1995, the title of the item Garbage (Food for Swine or Poultry) Regulations 1980 (SR 1980/170) shall be read as if the word “Feed” was substituted for the word “Food”.
-- The item relating to the Hamster Importation and Control Regulations 1972 was repealed, as from 29 July 1998, with application to new organisms, by section [136(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- The item relating to the Hamster Importation and Control Regulations 1972 was repealed, as from 29 July 1998, with application to new organisms, by [section 136(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417053) Biosecurity Amendment Act 1997 (1997 No 89). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of [Schedule 4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the Hazardous Substances and New Organisms Act 1996 into force.
 
 </details>
 
@@ -5919,11 +6241,11 @@ Section [173](#DLM316779)
 
 ## Schedule 8 Approved places of first arrival in New Zealand
 
-Section [184](#DLM317104)
+[s 184](#DLM317104)
 
-<a id="DLM317152"></a>
+<a id="DLM2477011"></a>
 
-###### Airports
+##### *Airports*
 
 Auckland International Airport
 
@@ -5935,9 +6257,9 @@ Wellington International Airport
 
 Christchurch International Airport
 
-<a id="DLM317153"></a>
+<a id="DLM2477012"></a>
 
-###### Other ports
+##### *Other ports*
 
 |  |  |
 | --- | --- |
@@ -5955,21 +6277,21 @@ Christchurch International Airport
 
 ## Schedule 9 Designated as approved, or approved, ports
 
-s [184A](#DLM317105)
+[s 184A](#DLM317105)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 was inserted, as from 13 December 2005, by section [5](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363802) Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Schedule 9 was inserted, as from 13 December 2005, by [section 5](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363802) Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
 
 </details>
 
 <a id="DLM317157"></a>
 
-### A
+### Part A
 
-<a id="DLM317158"></a>
+<a id="DLM2477013"></a>
 
-###### Airports
+##### *Airports*
 
 Auckland International Airport
 
@@ -5981,9 +6303,9 @@ Wellington International Airport
 
 Whenuapai Airport (Royal New Zealand Air Force Base)
 
-<a id="DLM317159"></a>
+<a id="DLM2477014"></a>
 
-###### Other ports
+##### *Other ports*
 
 Auckland
 
@@ -6021,11 +6343,11 @@ Whangarei
 
 <a id="DLM317160"></a>
 
-### B
+### Part B
 
-<a id="DLM317161"></a>
+<a id="DLM2477015"></a>
 
-###### Airports
+##### *Airports*
 
 Dunedin Airport
 
@@ -6037,9 +6359,9 @@ Palmerston North Airport
 
 Queenstown Airport
 
-<a id="DLM317162"></a>
+<a id="DLM2477016"></a>
 
-###### Other ports
+##### *Other ports*
 
 Tauranga
 
@@ -6084,13 +6406,17 @@ Despite [section 8](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147720
 
 ### 1 General
 
-This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Biosecurity Act 1993. The eprint incorporates all the amendments to the Act as at 22 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Biosecurity Amendment Act 2009](../2009/66-biosecurity-amendment-act-2009.md#DLM2307000) (2009 No 66)
 
 [Biosecurity Amendment Act (No 2) 2008](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147700) (2008 No 21)
 
