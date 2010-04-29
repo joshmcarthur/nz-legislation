@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 29 April 2010
 
 **Assent:** 4 June 1996
 
@@ -960,14 +960,14 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 #### 24 Craft to arrive at nominated Customs place only
 
-(1) Subject to [sections 21](#DLM378199) and [25](#DLM378209) of this Act, the person in charge of a craft—
+(1) Subject to [sections 21](#DLM378199) and [25](#DLM378209), the person in charge of a craft—
 
 - (a) that arrives within New Zealand on a journey from a point outside New Zealand; or
 - (b) that is carrying—
   - (i) persons; or
   - (ii) goods subject to the control of the Customs—
 
-  brought in that craft or any other craft from a point outside New Zealand—must ensure that the craft lands, anchors, or otherwise arrives only at a Customs place, which, in the case of a craft to which [section 21](#DLM378199) of this Act applies, shall be the Customs place nominated by that person in accordance with that section.
+brought in that craft or any other craft from a point outside New Zealand—must ensure that the craft lands, anchors, or otherwise arrives only at a Customs place, which, in the case of a craft to which [section 21](#DLM378199) applies, shall be the Customs place nominated by that person in accordance with that section.
 
 (2) On arrival at the nominated Customs place or Customs controlled area within that place, and until an inward report in accordance with [section 26](#DLM378210) of this Act has been made, no person shall leave or board the craft unless authorised to do so by a Customs officer.
 
@@ -3038,7 +3038,7 @@ In this section and in [sections 76B to 76G](#DLM2642628), unless the context ot
 
 - (a) the Excise and Excise-equivalent Duties Table as from time to time amended, modified, or revoked and replaced on or after 1 January 2010; and
 - (b) the 2010 Excise and Excise-equivalent Duties Document; and
-- (c) Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), or [79A](#DLM378643) on or after 1 January 2010.
+- (c) Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643) on or after 1 January 2010.
 
 (3) Every version of the Excise and Excise-equivalent Duties Table referred to in subsection (2)(a) and published or made available under subsection (1) must—
 
@@ -3050,6 +3050,7 @@ In this section and in [sections 76B to 76G](#DLM2642628), unless the context ot
 <details><summary>Amendment history</summary>
 
 - Section 76C: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76C(2)(c): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 
 </details>
 
@@ -3057,7 +3058,7 @@ In this section and in [sections 76B to 76G](#DLM2642628), unless the context ot
 
 #### 76D Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989
 
-Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), or [79A](#DLM378643) on or after 1 January 2010—
+Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643) on or after 1 January 2010—
 
 - (a) are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and must be presented to the House of Representatives not later than 16 sitting days after the day on which they are made; but
 - (b) are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -3065,6 +3066,7 @@ Orders in Council amending or modifying the Excise and Excise-equivalent Duties 
 <details><summary>Amendment history</summary>
 
 - Section 76D: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76D: amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 
 </details>
 
@@ -3105,18 +3107,20 @@ Every copy of the documents referred to in [section 76C(2)](#DLM2676024) purport
 
 (1) The Excise and Excise-equivalent Duties Table may be amended, revoked, or revoked and replaced by an Act of Parliament as if it were an Act of Parliament.
 
-(2) The Excise and Excise-equivalent Duties Table may be altered or amended by an Order in Council made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), or [79A](#DLM378643) as if it were a regulation.
+(2) The Excise and Excise-equivalent Duties Table may be altered or amended by an Order in Council made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643) as if it were a regulation.
 
 (3) The [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) applies to the Excise and Excise-equivalent Duties Table as if it were an enactment.
 
 (4) Nothing in this Act limits or affects the application of—
 
 - (a) the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Act amending, revoking, or revoking and replacing the Excise and Excise-equivalent Duties Table, this Act (either alone or with other enactments), or both; or
-- (b) the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Order in Council made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), or [79A](#DLM378643).
+- (b) the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Order in Council made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643).
 
 <details><summary>Amendment history</summary>
 
 - Section 76G: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76G(2): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 76G(4)(b): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 
 </details>
 
@@ -3228,6 +3232,26 @@ where—
 
 </details>
 
+<a id="DLM2939401"></a>
+
+#### 79AA Increases of 10% on 1 January 2011 and 2012 must be made in or by Excise and Excise-equivalent Duties Table (Tobacco Products Indexation or Other) Amendment Orders 2010 and 2011
+
+(1) An order under [section 79(1)](#DLM378630), and that comes into force on 1 January 2011 or 1 January 2012, must be called an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2010, or 2011 (as the case requires), and must (despite section 79) impose on all tobacco products (as defined in section 79(4)) new rates of duties that not only—
+
+- (a) index existing rates of duties on those products (having regard to movements in the Consumers Price Index All Groups excluding credit services) in accordance with [section 79(2) to (4)](#DLM378630); but also
+- (b) include a separate increase of 10% of those existing rates.
+
+(2) However, if subsection (1) cannot be complied with because no order is or is to be made under [section 79(1)](#DLM378630) so as to come into force on 1 January 2011 or 1 January 2012, the Governor-General must, by an Order in Council made under this subsection, coming into force on that date, and called an Excise and Excise-equivalent Duties Table (Tobacco Products 10% Increase) Amendment Order 2010, or 2011 (as the case requires), amend the Excise and Excise-equivalent Duties Table by—
+
+- (a) omitting all existing rates of duties on all tobacco products (as defined in [section 79(4)](#DLM378630)); and
+- (b) substituting new rates that include an increase of 10% of those existing rates.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AA: inserted, on 29 April 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+
+</details>
+
 <a id="DLM378643"></a>
 
 #### 79A Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council
@@ -3257,6 +3281,7 @@ where—
 
 - (a) an Order in Council made under [section 77(1)](#DLM378628); and
 - (b) an Order in Council made under [section 79(1)](#DLM378630); and
+- (ba) an Order in Council made under [section 79AA(2)](#DLM2939401); and
 - (c) an Order in Council made under [section 79A(1)](#DLM378643) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
 
 (1A) An Order in Council to which this section applies must,—
@@ -3273,6 +3298,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 80(1): substituted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80(1)(ba): inserted, on 29 April 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 - Section 80(1A): inserted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(2): amended, on 1 August 2008, by [section 49(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by [section 49(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -10936,15 +10962,17 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Customs and Excise Act 1996. The eprint incorporates all the amendments to the Act as at 29 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) (2010 No 23)
 
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
