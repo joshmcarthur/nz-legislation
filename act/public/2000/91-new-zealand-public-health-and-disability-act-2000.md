@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2010-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 1 May 2010
 
 **Assent:** 14 December 2000
 
@@ -2345,11 +2345,12 @@ In [section 105](#DLM81635), **final report**, in relation to a dissolved entity
 | West Coast DHB | Buller District, Grey District, Westland District |
 | Canterbury DHB | Kaikoura District, Hurunui District, Waimakariri District, Banks Peninsula District, Selwyn District, Christchurch City, Ashburton District |
 | South Canterbury DHB | Timaru District, Mackenzie District, Waimate District |
-| Otago DHB | Waitaki District, Queenstown-Lakes District (Wanaka Ward only), Central Otago District, Dunedin City, Clutha District |
-| Southland DHB | Southland District, Gore District, Invercargill City, Queenstown-Lakes District (Arrowtown and Queenstown Wakatipu Wards only) |
+| Southern DHB | Waitaki District, Central Otago District, Dunedin City, Clutha District, Southland District, Gore District, Invercargill City, Queenstown-Lakes District |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 May 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
+- Schedule 1: amended, on 1 May 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md) of the Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78).
 - Schedule 1: amended, on 6 August 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/227-health-geographical-areas-of-district-health-boards-order-2004.md) of the Health (Geographical Areas of District Health Boards) Order 2004 (SR 2004/227).
 - Schedule 1: amended, on 27 April 2001, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/77-health-constituencies-of-district-health-boards-order-2001.md) of the Health (Constituencies of District Health Boards) Order 2001 (SR 2001/77).
 
@@ -5297,9 +5298,9 @@ An organisation (other than NZBS) is a public office for the purposes of the [Pu
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 1 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5309,7 +5310,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5337,6 +5338,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
