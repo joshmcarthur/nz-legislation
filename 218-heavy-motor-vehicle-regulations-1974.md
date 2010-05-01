@@ -10,9 +10,9 @@ gazetted: "1974-08-29"
 
 # Heavy Motor Vehicle Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2010-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 May 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -892,8 +892,8 @@ Regs [7(1A)](#DLM44389), [11(16A)](#DLM44715)
 | --- | --- |
 | Application for each single, multiple trip, or linked permit where 3 or more working days available for processing \_\_\_\_ | 18.18 |
 | Application for each single, multiple trip, or linked permit where less than 3 working days available for processing \_\_\_\_ | 27.27 |
-| Application for each continuous permit where 3 or more working days available for processing \_\_\_\_ | 54.55 |
-| Application for each continuous permit where less than 3 working days available for processing \_\_\_\_ | 63.64 |
+| Application for each continuous or high-productivity motor vehicle permit where 3 or more working days available for processing \_\_\_\_ | 54.55 |
+| Application for each continuous or high-productivity motor vehicle permit where less than 3 working days available for processing \_\_\_\_ | 63.64 |
 | Application for renewal of each continuous permit where 3 or more working days available for processing \_\_\_\_ | 9.09 |
 | Application for renewal of each continuous permit where less than 3 working days available for processing \_\_\_\_ | 18.18 |
 
@@ -901,6 +901,13 @@ NOTES:
 
 - (1.) A linked permit is a permit that applies to any vehicle only when used in conjunction with another vehicle for which a permit is also required.
 - (2.) A continuous permit is a permit relating to a vehicle that is used frequently and does not have a divisible load.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: amended, on 1 May 2010, by [regulation 4(a)](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756413) of the Heavy Motor Vehicle Amendment Regulations 2010 (SR 2010/80).
+- Schedule 4A: amended, on 1 May 2010, by [regulation 4(b)](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756413) of the Heavy Motor Vehicle Amendment Regulations 2010 (SR 2010/80).
+
+</details>
 
 <a id="DLM44794"></a>
 
@@ -918,22 +925,6 @@ P G MILLEN,
 
 Clerk of the Executive Council.
 
-<a id="DLM44797"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect*.
-
-These regulations consolidate and amend the Heavy Motor Vehicle Regulations 1969 and their amendments.
-
-The main changes are—
-
-- (a) All Imperial weights and measures are expressed in metric terms:
-- (b) Longitudinal walking beam axles are accepted as a springing device:
-- (c) The Class III classification of roading has been abolished, and provision is made for all Class III roads to be reclassified as Class II:
-- (d) Local authorities may, subject to review by the National Roads Board, prohibit vehicles having more than a specified axle loading from using particular roads for periods of up to 6 months:
-- (e) The system of special weight-limit labels has been abolished and replaced by a system of special weight-limit permits.
-
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 29 August 1974.
@@ -942,12 +933,16 @@ Date of notification in *Gazette*: 29 August 1974.
 
 ### 1 General
 
-This is an eprint of the Heavy Motor Vehicle Regulations 1974. It incorporates all the amendments to the Heavy Motor Vehicle Regulations 1974 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Heavy Motor Vehicle Regulations 1974. The eprint incorporates all the amendments to the regulations as at 1 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Heavy Motor Vehicle Amendment Regulations 2010](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756406) (SR 2010/80)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
