@@ -10,9 +10,9 @@ gazetted: "2009-04-02"
 
 # Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/60/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/60/en/2010-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 May 2010
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009: revoked, on 1 May 2010, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/73-accident-compensation-motor-vehicle-account-levies-regulations-2010.md) of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2010 (SR 2010/73).
+
+</details>
 
 Pursuant to [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -188,13 +194,51 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 2 April 2009.
 
+**Accident Compensation (Motor Vehicle Account Levies) Regulations 2010**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 29th day of March 2010
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM2941205"></a>
+
+#### 1 Title
+
+These regulations are the [Accident Compensation (Motor Vehicle Account Levies) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/73-accident-compensation-motor-vehicle-account-levies-regulations-2010.md).
+
+<a id="DLM2941206"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 May 2010.
+
+<a id="DLM2941208"></a>
+
+#### 8 Revocation and saving
+
+(1) The Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009 (SR 2009/60) are revoked.
+
+(2) Despite subclause (1), the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009 continue to apply to the period starting on 1 July 2009 and ending on 30 June 2010 as if they had not been revoked.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 30 March 2010.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -204,7 +248,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -232,5 +276,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Accident Compensation (Motor Vehicle Account Levies) Regulations 2010 (SR 2010/73): [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/73-accident-compensation-motor-vehicle-account-levies-regulations-2010.md)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
