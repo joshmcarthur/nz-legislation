@@ -2,6 +2,7 @@
 title: "Gas Amendment Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/229"
 number: "SR 2004/229"
+made: "2004-08-02"
 gazetted: "2004-08-05"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-08-05"
 
 # Gas Amendment Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/229/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/229/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 4 May 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Gas Amendment Regulations 2004: revoked, on 4 May 2010, pursuant to [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678) of the Gas (Safety and Measurement) Regulations 2010 (SR 2010/76).
+
+</details>
 
 Pursuant to sections [54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) and [55](../../../act/public/1992/124-gas-act-1992.md#DLM286544) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy after consultation in accordance with section [54(6)](../../../act/public/1992/124-gas-act-1992.md#DLM286529) of that Act, makes the following regulations.
 
@@ -192,23 +205,22 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM275861"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). The regulations come into force on the 28th day after the date of their notification in the *Gazette*.
-
-The main effects of the amendments are to—
-
-- • insert a number of new definitions into the principal regulations that relate to New Zealand Standards; and
-- • update a number of references in the principal regulations to New Zealand Standards; and
-- • replace regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md), which relates to records and location of distribution systems. New regulation 6 provides that an operator is deemed to have complied with that regulation if the operator has complied with Part 3 of NZS 5258 (to the extent that the Part relates to records or plans); and
-- • replace regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md), which relates to the safety of distribution systems. New regulation 7 requires every owner and operator of a distribution system or of a part of a distribution system to take all practicable steps to ensure that the system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply, safety, and satisfactory operation. Compliance with Parts 2 and 3 of NZS 5258 is deemed to be compliance with this obligation; and
-- • replace regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md), which relates to the safety of gas installations. New regulation 12 requires certain gas installations to be installed in accordance with Part 1 of NZS 5261; and
-- • replace regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md), which relates to the marking of gas appliances. New regulation 14 requires gas appliances that are sold or intended for sale to be marked in accordance with section 5 of NZS 5262. A transitional provision has been included to allow gas appliances sold for the first time in New Zealand before 1 August 2005 or offered for sale before that date to comply with the law in force immediately before these regulations come into force.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 5 August 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Gas Amendment Regulations 2004. The eprint incorporates all the amendments to the regulations as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Gas (Safety and Measurement) Regulations 2010 (SR 2010/76): [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678)
