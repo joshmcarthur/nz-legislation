@@ -9,9 +9,15 @@ assent: "2006-12-04"
 
 # Gas Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/71-gas-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/71-gas-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/71-gas-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/71/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/71-gas-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/71-gas-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/71-gas-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/71/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 May 2010
 
 **Assent:** 4 December 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -30,6 +36,12 @@ This Act is the Gas Amendment Act 2006.
 (1) Section [1](#DLM396704), this section, sections [3](#DLM396706), [6(1)](#DLM396710), [8](#DLM396726), [9](#DLM396727), [13](#DLM396735), and [14](#DLM396736) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): the rest of the Act brought into force, on 4 May 2010, by the [Gas Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/75-gas-amendment-act-2006-commencement-order-2010.md#DLM2831200) (SR 2010/75).
+
+</details>
 
 <a id="DLM396706"></a>
 
@@ -415,8 +427,18 @@ OIC SR 2010/75 2010-05-04
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-**Legislative history**
+**Notes**
 
-21 November 2006 Divided from Energy Safety Review Bill (Bill 269-2) as Bill 269-3C
+### 1 General
 
-23 November 2006 Third reading
+This is an eprint of the Gas Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Gas Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/75-gas-amendment-act-2006-commencement-order-2010.md#DLM2831200) (SR 2010/75)
