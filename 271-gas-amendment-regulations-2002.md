@@ -2,6 +2,7 @@
 title: "Gas Amendment Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/271"
 number: "SR 2002/271"
+made: "2002-09-16"
 gazetted: "2002-09-19"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-09-19"
 
 # Gas Amendment Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/271/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/271/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 4 May 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Gas Amendment Regulations 2002: revoked, on 4 May 2010, pursuant to [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678) of the Gas (Safety and Measurement) Regulations 2010 (SR 2010/76).
+
+</details>
 
 Pursuant to sections [54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) and [55](../../../act/public/1992/124-gas-act-1992.md#DLM286544) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy after consultation in accordance with section [54(6)](../../../act/public/1992/124-gas-act-1992.md#DLM286529) of that Act, makes the following regulations.
 
@@ -517,28 +530,22 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM156310"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). The regulations (except regulations [13](#DLM155281) and [24(3)](#DLM156306)) come into force on the 28th day after the date that they are notified in the *Gazette*. Regulations [13](#DLM155281) and [24(3)](#DLM156306) come into force on 18 November 2002.
-
-The amendments—
-
-- • insert a number of definitions into the principal regulations. Some of the definitions (including the definitions of **all practicable steps**, **harm**, **hazard**, and **safe**) are similar to equivalent definitions in the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md). Consequential changes have been made to a number of provisions, including regulations [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to gas pressure), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to the safety of distribution systems), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to the supply of gas to gas installations), and [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to the protection of fittings of a distribution system or a gas measurement system):
-- • amend certain references to New Zealand Standards:
-- • amend regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to requests for tests to be carried out on gas measurement systems) to clarify that the Secretary must conduct, or arrange for, a test as soon as practicable:
-- • substitute a new regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to the safety of gas appliances and fittings). The new regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) requires all practicable steps to be taken to ensure that gas appliances and fittings are safe in all reasonably foreseeable circumstances. Consequential changes have been made to a number of provisions, including regulations [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to repairs, modifications, and adjustments to appliances and fittings) and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to responsibilities for the safe operation and use of gas appliances and fittings):
-- • substitute a new regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to the marking of appliances) to ensure that the regulation is consistent with NZS 5262:
-- • insert new regulations [15 to 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). Regulations [15 to 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) relate to new declaration rules that come into force on 18 November 2002. Regulation [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) imposes a duty on manufacturers or importers to make a supplier declaration relating to a gas appliance or specified fitting before they supply the appliance or fitting in New Zealand. The declarations must either be published on a website or provided to persons to whom the manufacturer or importer supplies the appliance or fitting. Regulation [15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) specifies the contents of declarations. Regulation [15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) concerns the management of the website. Regulation [15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) requires manufacturers and importers to supply to the Secretary documents that demonstrate that they have complied with regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). Regulation [15E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) concerns persons who obtain copies of supplier declarations that are not published on the website. These persons must supply a copy of the declaration to any person to whom they supply the appliances or fittings or to any person who is required to install the appliances or fittings. Regulation [15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) concerns other suppliers and persons that install appliances or fittings and requires those persons to ensure that a declaration has been published or provided:
-- • substitute new regulations [18 to 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which contain particular requirements for CNG stations to ensure that they are safe in all reasonably foreseeable circumstances). A consequential change is made to regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md):
-- • make technical changes to regulations [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) and [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md):
-- • substitute new regulations [24 to 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which concern the certification of gasfittings):
-- • amend regulation [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (which relates to offences and penalties):
-- • amend Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 September 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Gas Amendment Regulations 2002. The eprint incorporates all the amendments to the regulations as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Gas (Safety and Measurement) Regulations 2010 (SR 2010/76): [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678)
