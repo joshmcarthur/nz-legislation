@@ -2,6 +2,7 @@
 title: "Gas Amendment Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/78"
 number: "SR 1998/78"
+made: "1998-04-27"
 gazetted: "1998-04-30"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1998-04-30"
 
 # Gas Amendment Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/78/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/78/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Commerce.
+**Version as at:** 4 May 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered by the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Gas Amendment Regulations 1998: revoked, on 4 May 2010, pursuant to [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678) of the Gas (Safety and Measurement) Regulations 2010 (SR 2010/76).
+
+</details>
 
 PURSUANT to the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -78,23 +91,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM247709"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 June 1998, amend the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md).
-
-*Regulation [2](#DLM247702)* substitutes a new regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) in the principal regulations. The new regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) requires the operator of a distribution system to keep records and plans of the distribution system that comply with either *subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) or subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)*, and that include certain matters which are the same matters as specified in the present regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). *Subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)* specifies the matters in the present regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md). *Subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)* provides for compliance with NZS 5258:1995, Gas Distribution.
-
-*Regulation [3](#DLM247704)* substitutes a new regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) in the principal regulations. The new regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) requires the owner and operator of a distribution system to ensure that the distribution system is designed, constructed, maintained, and operated in such a manner that,—
-
-- (a) As far as practicable, continuity of supply, immunity from danger, and satisfactory operation is achieved; or
-- (b) Complies with NZS 5258:1995, Gas Distribution.
-
-*Regulation [4](#DLM247706)* substitutes a new regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) in the principal regulations which sets out new requirements for the installation of gas installations other than those used in connection with CNG. Gas installations must be installed in accordance with Part 1 of NZS 5261:1996, The Installation of Gas Burning Appliances and Equipment.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 April 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Gas Amendment Regulations 1998. The eprint incorporates all the amendments to the regulations as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Gas (Safety and Measurement) Regulations 2010 (SR 2010/76): [regulation 92](../2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359678)
