@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 4 May 2010
 
 **Assent:** 24 October 1957
 
@@ -150,7 +150,7 @@ Provided that an offence shall not be deemed to be an indictable offence solely 
 - (b) Section [14](../1979/41-litter-act-1979.md#DLM33463) of the [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081); or
 - (ba) section [41B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
 - (c) Section [32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241); or
-- (ca) *\[Not-in-force\]*
+- (ca) [section 57C](../1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992; or
 - (d) Section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
 - (da) [section 129](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397732) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 - (e) Section [159](../1993/95-biosecurity-act-1993.md#DLM316728) or section [159A](../1993/95-biosecurity-act-1993.md#DLM316729) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
@@ -219,12 +219,9 @@ Provided that an offence shall not be deemed to be an indictable offence solely 
 - Section 2(1) **committal for trial**: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) **committal for trial**: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Infringement notice: this definition was inserted, as from 1 November 1987, by section [2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting “or section 32A of the Weights and Measures Act 1987”.
-- Infringement notice: this definition was amended, as from 1 September 1993, by section [2](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302282) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting “or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act”.
-- Infringement notice: this definition was amended, as from 1 October 1993, by section [168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) Biosecurity Act 1993 (1993 No 95) by inserting “or section 159 of the Biosecurity Act 1993”.
 - Infringement notice: this definition was substituted, as from 1 July 1996, by section [79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
 - Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section [22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section [23(3)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) and [(4)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) of that Act regarding the accounting periods to which amendments apply. *See* clause [2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) [Financial Reporting Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435712) (SR 2007/110).
+- Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section [6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) Biosecurity Amendment Act 1999 (1999 No 29).
 - Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -9577,13 +9574,13 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -9624,6 +9621,8 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
+
+Gas Amendment Act 2006 (2006 No 71): [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751)
 
 Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
 
