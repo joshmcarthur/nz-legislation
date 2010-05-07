@@ -10,9 +10,9 @@ gazetted: "2009-07-09"
 
 # Local Government Elected Members (2009/10) (Except Auckland) Determination 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/197/en/2009-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/197-local-government-elected-members-2009-10-except-auckland-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/197/en/2010-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2009
+**Version as at:** 7 May 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -220,6 +220,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | Chair | 122,589 |
 | Deputy Chair | 51,000 |
 | Committee Chair (7) | 51,000 |
+| Subcommittee Half Chair (1) | 48,500 |
 | Councillor | 46,000 |
 
 |  |  |
@@ -430,6 +431,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended (with effect on 1 July 2009), on 7 May 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/107-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010 (SR 2010/107).
 - Schedule 1 **Canterbury Regional Council**: amended (with effect on 24 September 2009), on 23 October 2009, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 - Schedule 1 **Manawatu–Wanganui Regional Council**: substituted (with effect on 1 July 2009), on 23 October 2009, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 
@@ -773,7 +775,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary**<br>**($)** |
-| Mayor | 55,320 |
+| Mayor | 54,963 |
 | Deputy Mayor | 19,398 |
 | Committee Chair (3) | 19,398 |
 | Councillor | 10,698 |
@@ -894,6 +896,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | Mayor | 72,192 |
 | Deputy Mayor | 26,535 |
 | Chair, Hearings Committee | 26,535 |
+| Deputy Chair, Hearings Committee | 22,667 |
 | Councillor | 18,300 |
 
 |  |  |
@@ -1250,7 +1253,8 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | **Office** | **Annual salary**<br>**($)** |
 | Mayor | 91,673 |
 | Deputy Mayor | 42,557 |
-| Portfolio Holder (3) | 37,557 |
+| Portfolio Holder (2) | 37,557 |
+| Joint Community Services Portfolio Holder (2) | 33,807 |
 | Councillor | 30,057 |
 
 |  |
@@ -2409,9 +2413,11 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended (with effect on 3 November 2009), on 7 May 2010, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/107-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010 (SR 2010/107).
+- Schedule 2: amended (with effect on 2 December 2009), on 7 May 2010, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/107-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010 (SR 2010/107).
+- Schedule 2: amended (with effect on 26 November 2009), on 7 May 2010, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/107-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010 (SR 2010/107).
 - Schedule 2 **Gore District Council**: amended (with effect on 1 July 2009), on 23 October 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 - Schedule 2 **Invercargill City Council**: amended (with effect on 31 July 2009), on 23 October 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
-- Schedule 2 **Nelson City Council**: amended (with effect on 20 August 2009), on 23 October 2009, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 - Schedule 2 **South Taranaki District Council**: amended (with effect on 20 July 2009), on 23 October 2009, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 - Schedule 2 **Taupo District Council**: amended (with effect on 1 July 2009), on 23 October 2009, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) of the Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009 (SR 2009/309).
 
@@ -2428,6 +2434,11 @@ M Wintringham,<br>Member.
 <a id="DLM2201861"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010**
+- **Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009.**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2479,6 +2490,11 @@ During the consultation period, the Royal Commission on Auckland Governance issu
 
 The Authority has made no change to the level set for this allowance.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010**
+- **Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009.**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 July 2009.
@@ -2529,9 +2545,9 @@ Date of notification in *Gazette*: 22 October 2009.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2009/10) (Except Auckland) Determination 2009. The reprint incorporates all the amendments to the determination as at 23 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2009/10) (Except Auckland) Determination 2009. The reprint incorporates all the amendments to the determination as at 7 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2541,7 +2557,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2569,5 +2585,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/107-local-government-elected-members-2009-10-except-auckland-amendment.md) (SR 2010/107)
 
 [Local Government Elected Members (2009/10) (Except Auckland) Amendment Determination 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/309-local-government-elected-members-2009-10-except-auckland-amendment.md) (SR 2009/309)
