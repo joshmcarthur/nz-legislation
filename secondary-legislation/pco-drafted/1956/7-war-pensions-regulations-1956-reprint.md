@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2010-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 13 May 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -794,45 +794,129 @@ In the case of a service patient who is certified by a medical practitioner or b
 
 <a id="DLM60474"></a>
 
-#### 43 Total disablement pensioner may obtain free railway pass
+#### 43 Travel concessions
 
-(1) Any person who is in receipt of a permanent pension in respect of his total disablement or who is and has continuously during the 3 years immediately past been in receipt of a temporary pension in respect of his total disablement may, on application to the Secretary, be provided with a free pass to enable him to travel by the New Zealand Railways Corporation rail services first class, and by the New Zealand Railways Corporation road services.
+(1) A person who is eligible for, or is granted, a travel concession under [regulation 43A](#DLM60478) may, in respect of a journey described in [regulation 43B](#DLM60480), claim a refund under [regulation 43C](#DLM2965801) for the amount referred to in [regulation 43D](#DLM2965802).
 
-(2) Where any person to whom subclause [(1)](#DLM60474) of this regulation applies is totally blind or has suffered the loss of both legs above the knee he may, at the discretion of the Secretary, be provided with a specially endorsed pass to enable himself and an escort to travel free of cost by the New Zealand Railways Corporation rail and road services.
-
-(2A) Where any person to whom subclause [(1)](#DLM60474) of this regulation applies receives all or part of his disablement pension in respect of the amputation of all or part of a limb, or is otherwise unfit to travel alone, he may on application, at the discretion of the Secretary, be provided with a specially endorsed pass to enable himself and an escort to travel free of cost by the New Zealand Railways Corporation rail and road services.
-
-(3) A person who, in respect of a disability which impedes locomotion, is in receipt of a permanent pension at a rate exceeding 50 percent of the pension payable for total disablement may, at the discretion of the Secretary, be provided, on application, with a pass to enable him to travel on the New Zealand Railways Corporation rail and road services at such reduced fare as may be agreed upon between the Secretary and the General Manager of Railways.
+(2) The Secretary must pay the refund, except as provided in [regulation 43E](#DLM2965803).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43 was amended, as from 24 August 1961 by regulation 3 War Pensions Regulations 1956, Amendment No 3 (SR 1961/98), by inserting the words “or who is and has continuously during the 3 years immediately past been in receipt of a temporary pension in respect of his total disablement”, and was amended, as from 1 April 1984, by regulation 2(1) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43), by substituting the words “Railways Corporation” for the words “Government Railways”.
-- Regulation 43(2) was substituted and subclause (2A) was inserted, as from 1 April 1984, by regulation 2(2) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43).
-- Regulation 43(3) was substituted, as from 1 July 1973, by regulation 2 War Pensions Regulations 1956, Amendment No 14 (SR 1973/212) and amended, as from 1 April 1984, by regulation 2(3) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43), by substituting the words “Railways Corporation” for the words “Government Railways”.
+- Regulation 43: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
 <a id="DLM60478"></a>
 
-#### 43A Travel on inter-island ferry service
+#### 43A Eligibility for 3 types of travel concession
 
-Any person holding a pass provided under subclause [(1)](#DLM60474) or subclause [(2)](#DLM60474) or subclause [(2A)](#DLM60474) of regulation 43 of these regulations wishing to travel on the New Zealand Railways Corporation inter-island ferry operating between Wellington and Picton, on producing that pass at a Railways Booking Office, may be issued with a free ticket for travel on that ferry.
+(1) A person is eligible for a full travel concession if he or she—
+
+- (a) receives a permanent pension in respect of total disablement; or
+- (b) receives, and has received continuously for the immediate past 3 years, a temporary pension in respect of total disablement.
+
+(2) A person who is eligible for a full travel concession may, in addition, be granted an escorted travel concession in respect of travel by public transport services if the Secretary is satisfied that the person—
+
+- (a) is totally blind; or
+- (b) has suffered the loss of both legs above the knee; or
+- (c) receives all or part of the disablement pension in respect of the amputation of all or part of a limb; or
+- (d) is otherwise unfit to travel alone.
+
+(3) A person may be granted a partial travel concession if the Secretary is satisfied that the person receives, in respect of a disablement that restricts mobility, a permanent pension at a rate exceeding 50% of the pension payable for total disablements.
+
+(4) A person who wishes to apply to the Secretary for an escorted travel concession or a partial travel concession must do so in writing.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A was inserted, as from 22 August 1963, by regulation 2 War Pensions Regulations 1956, Amendment No 6 (SR 1963/153) and substituted, as from 17 March 1983, by regulation 2(1) War Pensions Regulations 1956, Amendment No 22 (SR 1983/26) and amended, as from 1 April 1984, by regulation 3 War Pensions Regulations 1956, Amendment No 25 (SR 1986/43) by inserting the expression “or subclause (2A)”.
+- Regulation 43A: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
 <a id="DLM60480"></a>
 
-#### 43B Permanent travelling concessions
+#### 43B Journeys for which refunds available
 
-Any person holding a pass provided under subclause [(1)](#DLM60474) or subclause [(2)](#DLM60474) or subclause [(2A)](#DLM60474) of regulation 43 hereof wishing to travel by way of a privately-owned transport service on a route where New Zealand Railways Corporation rail or road services have previously been withdrawn may, on application to the Secretary, be provided with a warrant for the fare.
+The journeys for which refunds are available to people entitled to, or granted, a travel concession are journeys within New Zealand that—
+
+- (a) are for personal or private purposes, and not for purposes associated with employment or self-employment; and
+- (b) are one-way trips of 80 km or more, or return trips of 160 km or more; and
+- (c) are taken by—
+  - (i) a public transport service (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008); or
+  - (ii) a scheduled air service; or
+  - (iii) private vehicle (such as a car, motorbike, or van).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43B was inserted, as from 1 December 1976, by regulation 3 War Pensions Regulations 1956, Amendment No 17 (SR 1977/105), and was amended, as from 1 April 1984, by regulation 4(a) and (b) War Pensions Regulations 1956, Amendment No 25 (SR 1986/43) by inserting the expression “or subclause (2A)” and substituting the words “Railways Corporation” for the words “Government Railways” respectively.
+- Regulation 43B: substituted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+
+</details>
+
+<a id="DLM2965801"></a>
+
+#### 43C How to claim refund
+
+(1) Every claim for a refund by a person entitled to, or granted, a travel concession must—
+
+- (a) be made after the journey is completed but before the end of the calendar month following the month in which the journey was completed; and
+- (b) be in writing; and if the Secretary provides a form for the purpose, must be on that form; and
+- (c) include the evidence (if any) that the Secretary requires to prove that the journey was undertaken.
+
+(2) Despite subclause (1)(a), the Secretary may accept a late claim if satisfied that there is good reason for the lateness.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43C: inserted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+
+</details>
+
+<a id="DLM2965802"></a>
+
+#### 43D Amounts payable under travel concessions
+
+(1) The amounts payable to a person entitled to a full travel concession are as follows:
+
+- (a) in respect of travel by a public transport service, a refund of the cost of the ticket:
+- (b) in respect of travel by a scheduled air service, the lesser of—
+  - (i) the cost of the ticket; or
+  - (ii) 22.5 cents per km:
+- (c) in respect of travel by private vehicle, 22.5 cents per km.
+
+(2) A person granted an escorted travel concession is entitled, in respect of a journey by a public transport service, to a refund of the cost of—
+
+- (a) his or her own ticket; and
+- (b) the ticket of the person (if any) who escorted him or her on the journey.
+
+(3) A person granted a partial travel concession is entitled to half the amount that would be available under a full travel concession.
+
+(4) For the purposes of subclause (1)(b)(ii) and (c), distances are as determined by the Secretary on the following basis:
+
+- (a) in the case of travel by a scheduled air service, the distance between the airports concerned:
+- (b) in the case of travel by private vehicle, the shortest road distance between the nearest start and finish localities identified by the Secretary (and not door-to-door).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43D: inserted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+
+</details>
+
+<a id="DLM2965803"></a>
+
+#### 43E When refunds not payable
+
+(1) A person who is entitled to, or granted, a travel concession is not entitled to a refund for a journey if—
+
+- (a) the journey was, or could have been, undertaken at no cost by using a SuperGold card; or
+- (b) the person was or is entitled to be reimbursed for the cost of the journey under any other enactment (including under [regulation 40](#DLM60466), [41](#DLM60471), or [42](#DLM60472)); or
+- (c) the journey was made by private vehicle and another person claims a refund under [regulation 43C](#DLM2965801) in respect of the same journey.
+
+(2) The Secretary may decline to pay a refund for a journey if—
+
+- (a) the Secretary is not satisfied that the claimant undertook the journey to which the claim relates; or
+- (b) the claimant has provided insufficient or inaccurate details about the journey.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43E: inserted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
 
 </details>
 
@@ -1488,15 +1572,17 @@ Date of notification of principal regulations in *Gazette*: 2 February 1956. Dat
 
 ### 1 General
 
-This is an eprint of the War Pensions Regulations 1956. It incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the War Pensions Regulations 1956. The eprint incorporates all the amendments to the regulations as at 13 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[War Pensions Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) (SR 2010/86)
 
 [War Pensions Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) (SR 2010/37)
 
