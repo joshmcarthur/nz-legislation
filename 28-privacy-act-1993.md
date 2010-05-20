@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2010-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 20 May 2010
 
 **Assent:** 17 May 1993
 
@@ -2148,7 +2148,8 @@ In this Part of this Act, unless the context otherwise requires,—
 - (ha) the Registrar of Motor Vehicle Traders:
 - (i) the Regulator, as defined in the Accident Insurance Act 1998:
 - (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-- (k) the Ministry of Education.
+- (k) the Ministry of Education:
+- (l) the New Zealand Teachers Council established under [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 1991 No 126 s 2
 
@@ -2170,6 +2171,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (gd): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (ha): inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 **specified agency** paragraph (k): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 97 **specified agency** paragraph (l): added, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -3139,7 +3141,7 @@ Documents held by local authorities and containing authorities for the carrying 
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) \_\_\_\_ | [Sections 280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) \_\_\_\_ | [Sections 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md),  and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) \_\_\_\_ | Sections [128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md),  and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | [Section 263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
 | [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) \_\_\_\_ | [Sections 141AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [141A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [141AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), and [141AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) |
@@ -3153,46 +3155,41 @@ Documents held by local authorities and containing authorities for the carrying 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Accident Rehabilitation and Compensation Insurance Act 1992: repealed, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Schedule 3 Accident Insurance Act 1998: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Schedule 3 Births and Deaths Registration Act 1951: repealed, on 3 September 1996, by section 8(2) of the Privacy Amendment Act 1996 (1996 No 142).
-- Schedule 3 Births, Deaths, and Marriages Registration Act 1995: repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 1995: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 1995: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 3 Citizenship Act 1977: inserted, on 19 December 2002, by [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) of the Citizenship Amendment Act 2002 (2002 No 62).
-- Schedule 3 Corrections Act 2004: inserted, on 1 June 2005, by[section 205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
-- Schedule 3 Corrections Act 2004: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
-- Schedule 3 Customs Act 1966: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Schedule 3 Customs and Excise Act 1996: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Schedule 3 Customs and Excise Act 1996: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 3 Customs and Excise Act 1996: amended, on 28 March 2007, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3 Customs and Excise Act 1996: amended, on 10 April 2006, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
-- Schedule 3 Customs and Excise Act 1996: amended, on 27 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
-- Schedule 3 Education Act 1989: amended, on 1 April 2007, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3 Education Act 1989: amended, on 17 May 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Schedule 3 Education Act 1989: amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Schedule 3 Education Act 1989: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Schedule 3 Electoral Act 1993: substituted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Schedule 3 Housing Restructuring and Tenancy Matters Act 1992: inserted, on 1 July 2006, by [section 9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Schedule 3 Immigration Act 1987: substituted, on 1 June 2005, by [section 205(2)(b)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
-- Schedule 3 Immigration Act 1987: amended, on 10 April 2006, by [section 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
-- Schedule 3 Inland Revenue Department Act 1974: repealed, on 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164).
-- Schedule 3 Marriage Act 1955: repealed, on 3 September 1996, by section 8(3) of the Privacy Amendment Act 1996 (1996 No 142).
-- Schedule 3 Motor Vehicle Sales Act 2003: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Schedule 3 Penal Institutions Act 1954: repealed, on 1 June 2005, by [section 205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
-- Schedule 3 Social Security Act 1964: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 3 Social Security Act 1964: amended, on 15 November 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
-- Schedule 3 Social Security Act 1964: amended, on 1 April 1997 by section 44 of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 3 Social Security Act 1964: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
-- Schedule 3 Social Welfare (Transitional Provisions) Act 1990: inserted, on 23 November 2000, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Schedule 3 Student Loan Scheme Act 1992: inserted, on 28 March 2007, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3 Tax Administration Act 1994: substituted, on 3 September 1996, by section 8(1) of the Privacy Amendment Act 1996 (1996 No 142).
-- Schedule 3 Tax Administration Act 1994: amended, on 1 April 2007, by [section 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3 Tax Administration Act 1994: amended, on 21 June 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) of the Privacy Amendment Act 2005 (2005 No 80).
-- Schedule 3 Tax Administration Act 1994: amended, on 1 April 2005, by [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Schedule 3 Tax Administration Act 1994: amended, on 15 December 2000, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
-- Schedule 3 Tax Administration Act 1994: amended, on 23 November 2000, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Schedule 3 Tax Administration Act 1994: amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Schedule 3: amended, on 20 May 2010, by [section 78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Schedule 3: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 3: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 3: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Schedule 3: amended, on 28 March 2007, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Schedule 3: amended, on 1 April 2007, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Schedule 3: amended, on 1 April 2007, by [section 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Schedule 3: amended, on 28 March 2007, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Schedule 3: amended, on 1 July 2006, by [section 9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Schedule 3: amended, on 17 May 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Schedule 3: amended, on 10 April 2006, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
+- Schedule 3: amended, on 10 April 2006, by [section 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
+- Schedule 3: amended, on 21 June 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) of the Privacy Amendment Act 2005 (2005 No 80).
+- Schedule 3: amended, on 1 June 2005, by[section 205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
+- Schedule 3: amended, on 1 June 2005, by [section 205(2)(b)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
+- Schedule 3: amended, on 1 April 2005, by [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Schedule 3: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Schedule 3: amended, on 19 December 2002, by [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) of the Citizenship Amendment Act 2002 (2002 No 62).
+- Schedule 3: amended, on 27 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Schedule 3: amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Schedule 3: amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Schedule 3: amended, on 15 December 2000, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
+- Schedule 3: amended, on 23 November 2000, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Schedule 3: amended, on 23 November 2000, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Schedule 3: amended, on 15 November 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
+- Schedule 3: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Schedule 3: amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Schedule 3: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 3: amended, on 1 April 1997 by section 44 of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 3: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
+- Schedule 3: amended, on 3 September 1996, by section 8(1) of the Privacy Amendment Act 1996 (1996 No 142).
+- Schedule 3: amended, on 3 September 1996, by section 8(2) of the Privacy Amendment Act 1996 (1996 No 142).
+- Schedule 3: amended, on 3 September 1996, by section 8(3) of the Privacy Amendment Act 1996 (1996 No 142).
+- Schedule 3: amended, on 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164).
 
 </details>
 
@@ -3744,15 +3741,17 @@ Section 1
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Privacy Act 1993. The eprint incorporates all the amendments to the Act as at 20 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Education Amendment Act 2010 (2010 No 25): [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md)
 
 Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
 
