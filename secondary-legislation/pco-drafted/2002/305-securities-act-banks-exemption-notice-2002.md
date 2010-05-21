@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Securities Act (Banks) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/305/en/2008-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/305-securities-act-banks-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/305/en/2010-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2008
+**Version as at:** 21 May 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -129,7 +129,7 @@ Every bank that, and every other person who, distributes an investment statement
 - (b) executive officers of the bank authorised by the directors of the bank to sign those certificates; or
 - (c) a director and an executive officer of the bank who is authorised by the directors of the bank to sign those certificates.
 
-(2A) Despite subclauses (1) and (2), if the advertisement refers to the Crown guarantee (within the meaning of the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md)) and the certificate that relates to the advertisement complies with the condition in [clause 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of that notice, the certificate does not need to be in the form set out in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations to the extent that the form requires certification that the advertisement does not contain any matter that is inconsistent with the disclosure statement referred to in the advertisement.
+(2A) Despite subclauses (1) and (2), if the advertisement refers to a Crown guarantee, the bank is relying on the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) (the **2008 notice**) or the [Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) (the **2010 notice**), and the certificate that relates to the advertisement complies with the condition in [clause 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md)of the 2008 notice or [clause 7(5) or (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) of the 2010 notice, the certificate does not need to be in the form set out in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations to the extent that the form requires certification that the advertisement does not contain any matter that is inconsistent with the disclosure statement referred to in the advertisement.
 
 (3) The exemption in [clause 9](#DLM161460) is, in the case of a bank, subject to the condition that the bank holds the certificate for at least 12 months from the date of the last distribution of the advertisement to which it relates.
 
@@ -137,7 +137,7 @@ Every bank that, and every other person who, distributes an investment statement
 
 <details><summary>Amendment history</summary>
 
-- Clause 10(2A): inserted, on 20 October 2008, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of the Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008 (SR 2008/388).
+- Clause 10(2A): substituted, on 21 May 2010, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) of the Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010 (SR 2010/120).
 
 </details>
 
@@ -183,9 +183,9 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Banks) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 20 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Banks) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 21 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -195,7 +195,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -224,6 +224,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008 (SR 2008/388): [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md)
+Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010 (SR 2010/120): [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
