@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Securities Act (Audiovisual Advertisements) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/289/en/2008-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/289-securities-act-audiovisual-advertisements-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/289/en/2010-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2008
+**Version as at:** 21 May 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -73,10 +73,11 @@ This notice applies to an advertisement that—
 - (a) is distributed to any person by means of radio, television, or film; and
 - (b) contains or refers to an offer of debt securities to the public for subscription; and
 - (c) specifies an address, telephone number, or website for the purpose of obtaining an investment statement relating to those debt securities; and
-- (d) complies with, or would but for this notice or the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) comply with, all applicable provisions of the Act and the Regulations.
+- (d) complies with, or would but for this notice or the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) or the [Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) comply with, all applicable provisions of the Act and the Regulations.
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(d): amended, on 21 May 2010, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) of the Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010 (SR 2010/120).
 - Clause 5(d): amended, on 20 October 2008, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of the Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008 (SR 2008/388).
 
 </details>
@@ -99,11 +100,14 @@ This notice applies to an advertisement that—
 
 (1) The exemptions in [clause 6](#DLM157590) are subject to the condition that written information contained in an advertisement distributed by film or television must be displayed clearly and prominently, and for a sufficient time for the information to be read.
 
-(2) If the advertisement refers to the Crown guarantee (within the meaning of the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md)), the exemptions in [clause 6](#DLM157590) are also subject to the conditions set out in [clause 6(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of that notice.
+(2) If the advertisement refers to a Crown guarantee—
+
+- (a) within the meaning of the [Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) and the issuer is relying on that notice, the exemptions in clause 6 are also subject to the conditions set out in [clause 6(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of that notice:
+- (b) within the meaning of the [Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) and the issuer is relying on that notice, the exemptions in clause 6 are also subject to the conditions set out in [clause 6(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) of that notice.
 
 <details><summary>Amendment history</summary>
 
-- Clause 7(2): added, on 20 October 2008, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md) of the Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008 (SR 2008/388).
+- Clause 7(2): substituted, on 21 May 2010, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md) of the Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010 (SR 2010/120).
 
 </details>
 
@@ -123,9 +127,9 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Audiovisual Advertisements) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 20 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Audiovisual Advertisements) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 21 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -135,7 +139,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -163,6 +167,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Crown Retail Deposit Guarantee Schemes) Exemption Notice 2010 (SR 2010/120): [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/120-securities-act-crown-retail-deposit-guarantee-schemes-exemption-notice-2010.md)
 
 Securities Act (New Zealand Deposit Guarantee Scheme) Exemption Notice 2008 (SR 2008/388): [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/388-securities-act-new-zealand-deposit-guarantee-scheme-exemption-notice-2008.md)
 
