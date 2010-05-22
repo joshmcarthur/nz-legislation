@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2009-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2009
+**Version as at:** 22 May 2010
 
 **Assent:** 17 August 1993
 
@@ -334,13 +334,186 @@ he or she shall not by reason of that membership be deemed to be a public servan
 
 #### 4A Crown Entities Act 2004 to apply
 
-(1) The Electoral Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(1) The Electoral Commission established by [section 4](#DLM308102) is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Electoral Commission except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4A: amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997501"></a>
+
+#### 4B Electoral Commission
+
+(1) This section establishes the Electoral Commission.
+
+(2) The Electoral Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Electoral Commission except to the extent that this Act expressly provides otherwise.
+
+(4) The Electoral Commission established by subsection (1) is not the same body as the Electoral Commission established by [section 4](#DLM308102).
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997502"></a>
+
+#### 4C Objective
+
+The objective of the Electoral Commission established by [section 4B](#DLM2997501) is to administer the electoral system impartially, efficiently, effectively, and in a way that—
+
+- (a) facilitates participation in parliamentary democracy; and
+- (b) promotes understanding of the electoral system and associated matters; and
+- (c) maintains confidence in the administration of the electoral system.
+
+<details><summary>Amendment history</summary>
+
+- Section 4C: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997503"></a>
+
+#### 4D Membership of Electoral Commission
+
+(1) The Governor-General, on the recommendation of the House of Representatives, must appoint 3 members of the Electoral Commission established by [section 4B](#DLM2997501) as follows:
+
+- (a) 1 member as the Chief Electoral Officer; and
+- (b) 1 member as the chairperson; and
+- (c) 1 member as the deputy chairperson.
+
+(2) The member appointed as the Chief Electoral Officer under subsection (1)(a) is the chief executive of the Electoral Commission.
+
+(3) The members of the Electoral Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(4) Subsection (1) applies despite—
+
+- (a) [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004; and
+- (b) clause 1(2) of [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 4D: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997504"></a>
+
+#### 4E Appointment of Judge as member not to affect tenure, etc
+
+The appointment of a Judge as a member of the board of the Electoral Commission established by [section 4B](#DLM2997501) does not affect the Judge's tenure of his or her judicial office or the Judge's rank, title, status, precedence, salary, annual or other allowances, or other rights or privileges as a Judge (including those in relation to superannuation) and, for all purposes, the Judge's services as a member must be taken to be service as a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 4E: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997505"></a>
+
+#### 4F Resignation of member
+
+(1) A member of the Electoral Commission established by [section 4B](#DLM2997501) may resign from office by written notice to the Governor-General (with a copy to the Electoral Commission) signed by the member.
+
+(2) The resignation is effective when the Governor-General receives the notice or at any later time specified in the notice.
+
+(3) This section applies despite [section 44](../2004/115-crown-entities-act-2004.md#DLM329971) of the Crown Entities Act 2004.
+
+1988 No 2 [s 5C](../1988/2-police-complaints-authority-act-1988.md#DLM1111070)
+
+<details><summary>Amendment history</summary>
+
+- Section 4F: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997506"></a>
+
+#### 4G Power to remove or suspend members
+
+(1) [Section 42](../2004/115-crown-entities-act-2004.md#DLM329969) of the Crown Entities Act 2004 applies to any member of the Electoral Commission established by [section 4B](#DLM2997501) who is a Judge.
+
+(2) [Section 39(1)](../2004/115-crown-entities-act-2004.md#DLM329966) of the Crown Entities Act 2004 does not apply to any member.
+
+(3) Instead, any member who is not a Judge may be removed for just cause by the Governor-General acting upon an address from the House of Representatives.
+
+(4) **Just cause** has the same meaning as in [section 40](../2004/115-crown-entities-act-2004.md#DLM329967) of the Crown Entities Act 2004.
+
+1988 No 2 [s 6](../1988/2-police-complaints-authority-act-1988.md#DLM126246)
+
+<details><summary>Amendment history</summary>
+
+- Section 4G: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997507"></a>
+
+#### 4H Filling of vacancy
+
+(1) If a vacancy occurs in the membership of the Electoral Commission established by [section 4B](#DLM2997501), the Governor-General, on the recommendation of the House of Representatives, may appoint a successor.
+
+(2) Despite subsection (1), if the vacancy exists at the close of a session, or the vacancy occurs while Parliament is not in session, and the House of Representatives has not recommended an appointment to fill the vacancy, the Governor-General in Council may appoint a successor at any time before the commencement of the next session of Parliament.
+
+(3) An appointment made under subsection (2) lapses, and the office again becomes vacant, unless the appointment is confirmed by the House of Representatives before the end of the 24th sitting day following the date of the appointment.
+
+1988 No 2 [s 7](../1988/2-police-complaints-authority-act-1988.md#DLM126250)
+
+<details><summary>Amendment history</summary>
+
+- Section 4H: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997508"></a>
+
+#### 4I Deputy Electoral Commissioners
+
+(1) The Electoral Commission established by [section 4B](#DLM2997501) may, by written notice, appoint an electoral official to be the deputy for an Electoral Commissioner.
+
+(2) The persons described in [section 30(2)](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004 are disqualified from being appointed as Deputy Electoral Commissioners.
+
+(3) The notice of appointment must—
+
+- (a) state the date on which the appointment takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) state the term of the appointment; and
+- (c) be published by the Electoral Commission in the *Gazette* as soon as practicable after the appointment is made.
+
+(4) If an Electoral Commissioner becomes incapable of performing his or her functions or duties or exercising his or her powers by reason of illness, absence, or other sufficient cause, the functions, duties, and powers of that Electoral Commissioner may be performed and exercised by his or her deputy.
+
+(5) Despite subsection (4), a Deputy Electoral Commissioner—
+
+- (a) must not act as chairperson or deputy chairperson of the board of the Electoral Commission; and
+- (b) is not eligible to be appointed by the board of the Electoral Commission as a temporary deputy chairperson under clause 5 of [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925) of the Crown Entities Act 2004.
+
+(6) The Electoral Commission may, at any time, revoke the appointment of any deputy.
+
+(7) A Deputy Electoral Commissioner is a public servant for the purposes of [sections 28(2)(f)](#DLM308185) and [80(3)(a)(i)](#DLM308839).
+
+(8) In subsection (1), **electoral official** means any person that the Electoral Commission established by [section 4B](#DLM2997501) employs or engages for the purpose of assisting with the performance of its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 4I: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM2997510"></a>
+
+#### 4J Proceedings of Electoral Commission
+
+The provisions of [Schedule 1](#DLM310834) apply to the Electoral Commission established by [section 4B](#DLM2997501) and to its proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 4J: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -348,7 +521,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 
 #### 5 Functions
 
-The principal functions of the Electoral Commission shall be—
+The principal functions of the Electoral Commission established by [section 4](#DLM308102) are—
 
 - (a) to carry out such duties in relation to the registration of political parties and political party logos as are prescribed by [Part 4](#DLM308569):
 - (b) to supervise political parties’ compliance with the financial disclosure requirements of this Act:
@@ -361,6 +534,7 @@ The principal functions of the Electoral Commission shall be—
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 6 December 1995, by [section 3](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370810) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 5: amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 5(ba): inserted, on 1 July 1996, by [section 2](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392939) of the Electoral Amendment Act (No 2) 1996 (1996 No 54).
 - Section 5(c): substituted, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 5(ca): inserted, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -373,7 +547,7 @@ The principal functions of the Electoral Commission shall be—
 
 (1) *\[Repealed\]*
 
-(2) The Commission shall have the power—
+(2) The Electoral Commission established by [section 4](#DLM308102) has the power—
 
 - (a) to initiate, sponsor, and carry out such studies and research as the Commission thinks necessary for the proper discharge of its functions:
 - (aa) to make such inquiries as the Commission thinks necessary for the proper discharge of its functions:
@@ -385,6 +559,7 @@ The principal functions of the Electoral Commission shall be—
 <details><summary>Amendment history</summary>
 
 - Section 6(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 6(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(2)(a): substituted, on 6 December 1995, by [section 4](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370811) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 6(2)(aa): inserted, on 6 December 1995, by [section 4](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370811) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
@@ -396,7 +571,7 @@ The principal functions of the Electoral Commission shall be—
 
 #### 7 Independence
 
-The Electoral Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
+The Electoral Commission established by [section 4](#DLM308102) must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 
 - (a) this Act; and
 - (b) any other Act that expressly provides for the functions, duties, or powers of the Electoral Commission (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
@@ -404,6 +579,7 @@ The Electoral Commission must act independently in performing its statutory func
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7: amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -411,7 +587,7 @@ The Electoral Commission must act independently in performing its statutory func
 
 #### 8 Membership
 
-(1) The Electoral Commission shall consist of—
+(1) The Electoral Commission established by [section 4](#DLM308102) consists of—
 
 - (a) the Secretary for Justice:
 - (b) the Chief Judge of the Maori Land Court:
@@ -436,6 +612,7 @@ The Electoral Commission must act independently in performing its statutory func
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 8(1)(d): substituted, on 6 December 1995, by [section 5](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370812) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 8(1)(d)(i): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 8(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -452,7 +629,13 @@ The Electoral Commission must act independently in performing its statutory func
 
 #### 9 Appointment of Judge as member not to affect tenure, etc
 
-The appointment of a Judge as a member of the Electoral Commission, or service by a Judge as a member of the Commission, does not affect the Judge’s tenure of the judicial office or the Judge’s rank, title, status, precedence, salary, annual or other allowances or other rights or privileges as a Judge (including those in relation to superannuation) and, for all purposes, the Judge’s services as a member shall be taken to be service as a Judge.
+The appointment of a Judge as a member of the Electoral Commission established by [section 4](#DLM308102), or service by a Judge as a member of the Commission, does not affect the Judge’s tenure of the judicial office or the Judge’s rank, title, status, precedence, salary, annual or other allowances or other rights or privileges as a Judge (including those in relation to superannuation) and, for all purposes, the Judge’s services as a member shall be taken to be service as a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM308127"></a>
 
@@ -561,7 +744,13 @@ The appointment of a Judge as a member of the Electoral Commission, or service b
 
 #### 14 Proceedings of Electoral Commission
 
-The provisions of [Schedule 1](#DLM310834) shall have effect in relation to the Electoral Commission and its proceedings.
+The provisions of [Schedule 1](#DLM310834) shall have effect in relation to the Electoral Commission established by [section 4](#DLM308102) and its proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 22 May 2010, by [section 27](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469784) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM308152"></a>
 
@@ -10766,7 +10955,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Electoral Amendment Act 2009.
+This Act is the [Electoral Amendment Act 2009](../2009/1-electoral-amendment-act-2009.md#DLM1833600).
 
 <a id="DLM1869907"></a>
 
@@ -10782,82 +10971,82 @@ This Act comes into force on 1 March 2009.
 
 #### 17 Continuation of obligations and rights arising from election expenses in respect of 2008 general election
 
-(1) This section applies where, in respect of the 2008 general election, a person would, but for the repeal of the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) by [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699) of this Act,—
+(1) This section applies where, in respect of the 2008 general election, a person would, but for the repeal of the Electoral Finance Act 2007 by section 15 of this Act,—
 
-- (a) be subject to a duty, liability, or restriction under any of the following provisions of the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md):
-  - (i) [sections 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) and [85 to 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to candidates' election expenses):
-  - (ii) [sections 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) and [105 to 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to parties' election expenses):
-  - (iii) [sections 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) and [126 to 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to third parties' election expenses); or
-- (b) be entitled to seek relief under [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), and [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (which provide for the commencement of proceedings in respect of unpaid election expenses); or
-- (c) be entitled to inspect a copy of a return under [sections 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), and [133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (which provide for the publication and inspection of returns of election expenses filed for candidates, parties, and third parties).
+- (a) be subject to a duty, liability, or restriction under any of the following provisions of the Electoral Finance Act 2007:
+  - (i) sections 82 and 85 to 92 (which relate to candidates' election expenses):
+  - (ii) sections 102 and 105 to 112 (which relate to parties' election expenses):
+  - (iii) sections 123 and 126 to 133 (which relate to third parties' election expenses); or
+- (b) be entitled to seek relief under sections 83, 84, 103, 104, 124, and 125 of the Electoral Finance Act 2007 (which provide for the commencement of proceedings in respect of unpaid election expenses); or
+- (c) be entitled to inspect a copy of a return under sections 92, 112, and 133 of the Electoral Finance Act 2007 (which provide for the publication and inspection of returns of election expenses filed for candidates, parties, and third parties).
 
-(2) The duty, liability, restriction, or entitlement must be complied with or recognised, as the case may be, and for that purpose the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) continues in force as if it had not been repealed.
+(2) The duty, liability, restriction, or entitlement must be complied with or recognised, as the case may be, and for that purpose the Electoral Finance Act 2007 continues in force as if it had not been repealed.
 
-(3) This section has effect despite [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699) of this Act.
+(3) This section has effect despite section 15 of this Act.
 
 <a id="DLM1869909"></a>
 
 #### 18 Continuation of obligations and rights arising under the Electoral Finance Act 2007 in respect of donations
 
-(1) This section applies where, in respect of a candidate donation, party donation, or third party donation made before the commencement of this Act, a person would, but for the repeal of the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) by [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699) of this Act,—
+(1) This section applies where, in respect of a candidate donation, party donation, or third party donation made before the commencement of this Act, a person would, but for the repeal of the Electoral Finance Act 2007 by section 15 of this Act,—
 
-- (a) be subject to a duty or liability under any of the following provisions of the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md):
-  - (i) [sections 23 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which are general provisions relating to donations):
-  - (ii) [sections 38 to 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to donations protected from disclosure):
-  - (iii) [sections 45 to 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to the disclosure of candidate donations):
-  - (iv) [sections 51 to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to the disclosure of party donations):
-  - (v) [sections 58 to 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relate to the disclosure of third party donations); or
-- (b) be entitled to have a donation returned under either of the following provisions of the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md):
-  - (i) [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relates to the return of an overseas donation):
-  - (ii) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) (which relates to the return of a donation protected from disclosure); or
-- (c) be entitled to inspect a copy of a return under [sections 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), and [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (which provide for the publication and inspection of returns of donations filed for candidates, parties, and third parties).
+- (a) be subject to a duty or liability under any of the following provisions of the Electoral Finance Act 2007:
+  - (i) sections 23 to 36 (which are general provisions relating to donations):
+  - (ii) sections 38 to 44 (which relate to donations protected from disclosure):
+  - (iii) sections 45 to 50 (which relate to the disclosure of candidate donations):
+  - (iv) sections 51 to 57 (which relate to the disclosure of party donations):
+  - (v) sections 58 to 62 (which relate to the disclosure of third party donations); or
+- (b) be entitled to have a donation returned under either of the following provisions of the Electoral Finance Act 2007:
+  - (i) section 32 (which relates to the return of an overseas donation):
+  - (ii) section 41 (which relates to the return of a donation protected from disclosure); or
+- (c) be entitled to inspect a copy of a return under sections 50, 57, and 62 of the Electoral Finance Act 2007 (which provide for the publication and inspection of returns of donations filed for candidates, parties, and third parties).
 
-(2) The duty, liability, or entitlement must be complied with or recognised, as the case may be, and for that purpose the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) continues in force as if it had not been repealed.
+(2) The duty, liability, or entitlement must be complied with or recognised, as the case may be, and for that purpose the Electoral Finance Act 2007 continues in force as if it had not been repealed.
 
-(3) This section has effect despite [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699) of this Act.
+(3) This section has effect despite section 15 of this Act.
 
 <a id="DLM1869910"></a>
 
 #### 19 Annual return of party donations for year ending 31 December 2008
 
-(1) A party secretary is not required by [section 210](#DLM310304) of the principal Act to file by 30 April 2009 an annual return of party donations for the year ending 31 December 2008.
+(1) A party secretary is not required by section 210 of the principal Act to file by 30 April 2009 an annual return of party donations for the year ending 31 December 2008.
 
-(2) Subsection (1) does not affect the obligations arising under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 as continued by [section 18](#DLM1869909) of this Act.
+(2) Subsection (1) does not affect the obligations arising under section 51 of the Electoral Finance Act 2007 as continued by section 18 of this Act.
 
 <a id="DLM1869911"></a>
 
 #### 20 Annual return of party donations for year ending 31 December 2009
 
-(1) A return of party donations filed by a party secretary under [section 210](#DLM310304) of the principal Act for the year ending 31 December 2009 must include in the details required by that section any party donation that—
+(1) A return of party donations filed by a party secretary under section 210 of the principal Act for the year ending 31 December 2009 must include in the details required by that section any party donation that—
 
 - (a) was received by the party financial agent during the period beginning on 1 January 2009 and ending on 28 February 2009; and
-- (b) would otherwise have been required to be included in a return under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 as continued by [section 18](#DLM1869909) of this Act.
+- (b) would otherwise have been required to be included in a return under section 51 of the Electoral Finance Act 2007 as continued by section 18 of this Act.
 
-(2) Despite [section 18](#DLM1869909) of this Act, a party financial agent is not required to file by 30 April 2010 an annual return of party donations under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 for the year ending 31 December 2009.
+(2) Despite section 18 of this Act, a party financial agent is not required to file by 30 April 2010 an annual return of party donations under section 51 of the Electoral Finance Act 2007 for the year ending 31 December 2009.
 
-(3) In this section, **party financial agent** means the financial agent of a party appointed under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007.
+(3) In this section, **party financial agent** means the financial agent of a party appointed under section 7 of the Electoral Finance Act 2007.
 
 <a id="DLM1869912"></a>
 
 #### 21 Transitional provision relating to section 210C of principal Act
 
-Until 1 March 2010, [section 210C(3)](#DLM1868348) of the principal Act must be read as if the reference to subsection (2) of that section was a reference to subsection (2) of that section or [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007.
+Until 1 March 2010, section 210C(3) of the principal Act must be read as if the reference to subsection (2) of that section was a reference to subsection (2) of that section or section 54(2) of the Electoral Finance Act 2007.
 
 <a id="DLM1869913"></a>
 
 #### 22 Saving of section 19 of Interpretation Act 1999
 
-[Sections 17](#DLM1869908) and [18](#DLM1869909) of this Act do not limit [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (which enables the investigation and prosecution of offences committed under the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) before it was repealed).
+Sections 17 and 18 of this Act do not limit section 19 of the Interpretation Act 1999 (which enables the investigation and prosecution of offences committed under the Electoral Finance Act 2007 before it was repealed).
 
 <a id="DLM1869914"></a>
 
 #### 23 Transitional regulations
 
-Without limiting the powers conferred by [sections 267](#DLM310486) and [267A](#DLM1869271) of the principal Act, the Governor-General may from time to time, by order in Council, make regulations—
+Without limiting the powers conferred by sections 267 and 267A of the principal Act, the Governor-General may from time to time, by order in Council, make regulations—
 
 - (a) prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this subpart:
 - (b) providing that subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of either the [Electoral Finance Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) or the principal Act (including definitions) do not apply:
+  - (i) specified provisions of either the Electoral Finance Act 2007 or the principal Act (including definitions) do not apply:
   - (ii) specified terms have the meanings given to them by the regulations:
   - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
 
@@ -10865,19 +11054,180 @@ Without limiting the powers conferred by [sections 267](#DLM310486) and [267A](#
 
 #### 24 Expiry of section 23
 
-[Section 23](#DLM1869914) expires on the close of 1 March 2011 and on the close of that date is repealed.
+Section 23 expires on the close of 1 March 2011 and on the close of that date is repealed.
 
 2011-03-02
 
 [Section 23](#DLM1869914)
 
+**Electoral (Administration) Amendment Act 2010**
+
+2010-05-21
+
+see section 2
+
+<a id="DLM2997562"></a>
+
+#### 1 Title
+
+This Act is the [Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700).
+
+<a id="DLM2997563"></a>
+
+#### 2 Commencement
+
+(1) The following provisions come into force on 1 October 2010:
+
+- (a) the provisions in subpart 2 of Part 1:
+- (b) the provisions in subpart 2 of Part 2.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 2 Consequential amendments and transitional provisions
+
+<a id="DLM2997566"></a>
+
+#### 15 Interpretation
+
+In this Part, unless the context requires otherwise,—
+
+**existing Chief Electoral Officer** means the Chief Electoral Officer appointed under section 18 of the principal Act
+
+**existing Electoral Commission** means the Electoral Commission established by section 4 of the principal Act
+
+**new Electoral Commission** means the Electoral Commission established by section 4B of the principal Act as inserted by section 4 of this Act
+
+**previous employer**, in relation to a transferred employee, means the employer of that employee immediately before 1 October 2010
+
+**transferred employee** means a person who,—
+
+- (a) immediately before 1 October 2010, was employed by the Ministry of Justice or the existing Electoral Commission; and
+- (b) is transferred to the new Electoral Commission under section 20 or 23.
+
+<a id="DLM2997582"></a>
+
+### Subpart 1 Provisions coming into force on day after Royal assent
+
+<a id="DLM2997583"></a>
+
+#### 16 New Electoral Commission may perform certain functions before 1 October 2010
+
+Until the close of 30 September 2010, the new Electoral Commission may perform only those functions that are necessary or desirable to bring, or in connection with bringing, the principal Act as amended by this Act into operation.
+
+<a id="DLM2997584"></a>
+
+#### 17 Statement of intent
+
+The existing Electoral Commission is not required to produce a statement of intent for the financial year commencing 1 July 2010.
+
+<a id="DLM2997585"></a>
+
+#### 18 References to Electoral Commission
+
+(1) Until the close of 30 September 2010, any reference to the Electoral Commission—
+
+- (a) in sections 4B to 4J of the principal Act must be read as a reference to the Electoral Commission established by section 4B of the principal Act; and
+- (b) in the following enactments must be read as a reference to both the Electoral Commission established by section 4 of the principal Act and the Electoral Commission established by section 4B of the principal Act:
+  - (i) Schedule 1 of the Crown Entities Act 2004:
+  - (ii) Part 2 of Schedule 1 of the Ombudsmen Act 1975:
+  - (iii) Schedule 4 of the Remuneration Authority Act 1977; and
+- (c) in any other enactment must be read as a reference to the Electoral Commission established by section 4 of the principal Act.
+
+(2) On and from 1 October 2010, any reference to the Electoral Commission in any enactment must be read as a reference to the Electoral Commission established by section 4B of the principal Act.
+
+<a id="DLM2997586"></a>
+
+#### 19 Assets and liabilities of existing Electoral Commission
+
+On 1 October 2010, all assets, records, liabilities, and debts of the existing Electoral Commission vest in the new Electoral Commission.
+
+<a id="DLM2997587"></a>
+
+#### 20 Employees of existing Electoral Commission
+
+(1) On 1 October 2010, all employees of the existing Electoral Commission are transferred to the new Electoral Commission.
+
+(2) Subsection (1) does not apply to any employee who does not consent to being transferred.
+
+<a id="DLM2997588"></a>
+
+#### 21 References to Chief Electoral Officer
+
+(1) Until the close of 30 September 2010, any reference to the Chief Electoral Officer, other than a reference in section 4D of the principal Act, must be read as a reference to the Chief Electoral Officer appointed under section 18 of the principal Act.
+
+(2) On and from 1 October 2010,—
+
+- (a) the references to the Chief Electoral Officer in sections 28(2)(c) and 33(4) of the principal Act must be read as references to the Chief Electoral Officer appointed under section 4D(1)(a) of the principal Act; and
+- (b) any other reference to the Chief Electoral Officer in any enactment must be read as a reference to the Electoral Commission established by section 4B of the principal Act.
+
+<a id="DLM2997589"></a>
+
+#### 22 Assets and liabilities of Chief Electoral Office
+
+(1) The Secretary for Justice must identify all assets, records, liabilities, and debts of the Ministry of Justice that, immediately before 1 October 2010, are assets, records, liabilities, and debts used or incurred by the Chief Electoral Office of the Ministry of Justice.
+
+(2) On 1 October 2010, the assets, records, liabilities, and debts identified by the Secretary for Justice under subsection (1) vest in the new Electoral Commission.
+
+<a id="DLM2997590"></a>
+
+#### 23 Employees of Ministry of Justice
+
+(1) The Secretary for Justice must identify all permanent employees of the Ministry of Justice who, immediately before 1 October 2010, are appointed to positions within the Chief Electoral Office of the Ministry of Justice.
+
+(2) On 1 October 2010, the employees identified by the Secretary for Justice under subsection (1) are transferred to the new Electoral Commission.
+
+(3) Subsection (2) does not apply to—
+
+- (a) the existing Chief Electoral Officer; or
+- (b) any person appointed as Deputy Chief Electoral Officer under section 19 of the principal Act; or
+- (c) any employee who does not consent to being transferred.
+
+<a id="DLM2997591"></a>
+
+#### 24 Terms and conditions of transferred employees
+
+(1) The employment of a transferred employee must be on terms and conditions no less favourable to the transferred employee than those applying to the employee immediately before 1 October 2010.
+
+(2) Subsection (1)—
+
+- (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the new Electoral Commission; but
+- (b) does not apply to a transferred employee who receives any subsequent appointment with the new Electoral Commission.
+
+<a id="DLM2997592"></a>
+
+#### 25 Continuity of employment
+
+(1) Every transferred employee becomes an employee of the new Electoral Commission on 1 October 2010.
+
+(2) However, for the purposes of this Act and every enactment, law, determination, contract, and agreement relating to the employment of the transferred employee,—
+
+- (a) the contract of employment of that employee is deemed to have been unbroken; and
+- (b) that employee's period of service with his or her previous employer, and every other period of service of that employee that is recognised as continuous service by his or her previous employer, is deemed to have been a period of service with the new Electoral Commission.
+
+<a id="DLM2997593"></a>
+
+#### 26 Restriction of compensation for technical redundancy
+
+(1) An employee of the existing Electoral Commission or the Ministry of Justice is not entitled to receive any payment or other benefit from the existing Electoral Commission or the Ministry of Justice on the ground that his or her position with that employer has ceased to exist if—
+
+- (a) the position ceases to exist as a result of amendments made by this Act; and
+- (b) in connection with the transfer of employees under this Act,—
+  - (i) the transfer of the employee would result in substantially equivalent employment in the new Electoral Commission (whether or not the employee consents to the transfer); or
+  - (ii) the employee consents to a transfer that will result in other employment in the new Electoral Commission.
+
+(2) **Substantially equivalent employment** to the employee's employment with his or her previous employer is employment in the new Electoral Commission that is—
+
+- (a) in substantially the same position; and
+- (b) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (c) on terms that treat the period of service with the previous employer (and any other service recognised by the previous employer as continuous service) as if it were continuous service with the new Electoral Commission.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 March 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 22 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -10887,7 +11237,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -10915,6 +11265,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700) (2010 No 26)
 
 [Electoral Amendment Act 2009](../2009/1-electoral-amendment-act-2009.md#DLM1833600) (2009 No 1)
 
