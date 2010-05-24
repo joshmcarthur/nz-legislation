@@ -9,17 +9,17 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2010
+**Version as at:** 24 May 2010
 
 **Assent:** 4 August 1908
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -67,6 +67,8 @@ Part 3—Rules and provisions of law in judicial matters generally. ([Sections 7
 #### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
+
+**Associate Judge** means an Associate Judge of the High Court
 
 **Chief High Court Judge**—
 
@@ -324,7 +326,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <a id="DLM145584"></a>
 
-#### 9 Governor-General may suspend Judge when Parliament not sitting
+#### 9 Governor may suspend Judge when Parliament not sitting
 
 <details><summary>Amendment history</summary>
 
@@ -349,9 +351,9 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 - (a) payable only to a Judge who—
   - (i) is or was not a Judge of the Court of Appeal holding office under [section 57(2)](#DLM146928) (in this subsection called a **permanent Judge**); but
-  - (ii) is or was under [sections 58A to 58C](#DLM146961) or [section 58F](#DLM146980) serving as a member of a criminal or civil division, or as a member of the Full Court, of the Court of Appeal; and
-- (b) payable only in respect of periods of the Judge's service as a member of the division or Full Court; and
-- (c) calculated at a rate expressed per day of service as a member of the division or Full Court in accordance with the following formula:
+  - (ii) is or was under [sections 58A to 58C](#DLM146961) or [section 58F](#DLM146980) serving as a member of a criminal or civil division, or as a member of the full court, of the Court of Appeal; and
+- (b) payable only in respect of periods of the Judge's service as a member of the division or full court; and
+- (c) calculated at a rate expressed per day of service as a member of the division or full court in accordance with the following formula:
 
   (a − b) × c/d
 
@@ -369,9 +371,9 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 (3) Every such determination, and every provision of any such determination, in respect of which no date is specified as aforesaid shall come into force on the date of the making of the determination.
 
-(4) The salary and allowances payable for a period during which a Judge acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances for a full-time equivalent position.
+(4) The salary and allowances payable for a period during which a Judge acts on a part-time basis must be calculated and paid as a pro rata proportion of the salary and allowances for a full-time equivalent position.
 
-(5) For the purpose of [section 24](../1986/114-constitution-act-1986.md#DLM94256) of the Constitution Act 1986, neither the cessation of the payment of a higher duties allowance payable and calculated under subsections (1)(ba) and (1A), nor the payment of salary and allowances on a pro-rata basis under subsection (4), is a reduction of salary.
+(5) For the purpose of [section 24](../1986/114-constitution-act-1986.md#DLM94256) of the Constitution Act 1986, neither the cessation of the payment of a higher duties allowance payable and calculated under subsections (1)(ba) and (1A), nor the payment of salary and allowances on a pro rata basis under subsection (4), is a reduction of salary.
 
 <details><summary>Amendment history</summary>
 
@@ -406,9 +408,9 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 (1) Subject to [section 11B](#DLM145705), at any time during the illness or absence of any Judge, or for any other temporary purpose, the Governor-General may, in the name and on behalf of Her Majesty, appoint any person (including a former Judge) to be a Judge for such term, not exceeding 12 months, as the Governor-General may specify.
 
-(2) Any person appointed a Judge under this section may be re-appointed, but no Judge shall hold office under this section for more than 2 years in the aggregate.
+(2) Any person appointed a Judge under this section may be reappointed, but no Judge shall hold office under this section for more than 2 years in the aggregate.
 
-(3) Every person appointed a Judge under this section shall, during the term of his appointment, be paid the salary and allowances payable by law to a Judge other than the Chief Justice the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, or the Chief High Court Judge.
+(3) Every person appointed a Judge under this section shall, during the term of his appointment, be paid the salary and allowances payable by law to a Judge other than the Chief Justice, the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, or the Chief High Court Judge.
 
 <details><summary>Amendment history</summary>
 
@@ -486,7 +488,6 @@ If the Chief Justice or the President of the Court of Appeal resigns from office
 - Section 14: substituted, on 25 October 1963, by section 3 of the Judicature Amendment Act 1963 (1963 No 133).
 - Section 14: amended, on 6 March 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
 - Section 14: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 14: amended, on 1 January 1981, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) of the Judicature Amendment Act 1980 (1980 No 88).
 - Section 14: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
@@ -517,7 +518,7 @@ The court shall continue to have all the jurisdiction which it had on the coming
 
 #### 16A Power to award damages as well as, or in substitution for, injunction or specific performance
 
-Where the Court has jurisdiction to entertain an application for an injunction or specific performance, it may award damages in addition to, or in substitution for, an injunction or specific performance.
+Where the court has jurisdiction to entertain an application for an injunction or specific performance, it may award damages in addition to, or in substitution for, an injunction or specific performance.
 
 Chancery Amendment Act 1858, 21 and 22 Vict, c 27 (UK); Supreme Court Act 1981 s 50 (UK)
 
@@ -591,7 +592,7 @@ The court shall also have within New Zealand all the jurisdiction and control ov
 
 <a id="DLM145741"></a>
 
-#### 17C Meaning of **inability to pay debts**
+#### 17C Meaning of inability to pay debts
 
 For the purposes of [section 17A](#DLM145736), an association is **unable to pay its debts**—
 
@@ -643,11 +644,11 @@ Where the court appoints a liquidator of an association, no action or proceeding
 
 <a id="DLM145748"></a>
 
-#### 18 No jurisdiction in cases of felonies or misdemeanours committed before 14 January 1840
+#### 18 No jurisdiction in cases of felonies or misdemeanours committed prior to 14 January 1840
 
 The court shall not have jurisdiction to try any felony or misdemeanour committed before 14 January 1840.
 
-Compare: 1882 No 29 s 18
+1882 No 29 s 18
 
 <a id="DLM145749"></a>
 
@@ -656,6 +657,8 @@ Compare: 1882 No 29 s 18
 (1) Each Judge or any 2 or more Judges may in any part of New Zealand exercise all the powers of the court, except such powers as may by any statute be required to be exercised by the full court or by any specified number of Judges.
 
 (2) Subsection (1) shall be read subject to the provisions of any enactment that provides for the appointment of persons other than Judges to sit with the court or as members of the court in respect of any specified proceedings or class of proceedings.
+
+1882 No 29 s 19
 
 <details><summary>Amendment history</summary>
 
@@ -706,7 +709,7 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 <a id="DLM145760"></a>
 
-#### 19B All other civil proceedings to be tried before Judge alone, unless Court otherwise orders
+#### 19B All other civil proceedings to be tried before Judge alone, unless court otherwise orders
 
 (1) Except as provided in [section 19A](#DLM145752) of this Act, civil proceedings shall be tried before a Judge alone.
 
@@ -789,7 +792,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 (2) *\[Repealed\]*
 
-(3) Where any office of the court is abolished, the Minister of the Crown who is responsible for the Ministry of Justice may direct that all documents, books, and records in that office shall be delivered to some other office of the court (in this section referred to as the substituted office). From the time of their delivery to the Registrar of the substituted office, those documents, books, and records shall be deemed to be in the lawful custody of that Registrar.
+(3) Where any office of the court is abolished, the Minister of the Crown who is responsible for the Ministry of Justice may direct that all documents, books, and records in that office shall be delivered to some other office of the court (in this section referred to as the **substituted office**). From the time of their delivery to the Registrar of the substituted office, those documents, books, and records shall be deemed to be in the lawful custody of that Registrar.
 
 (4) Where any office of the court is abolished, the following provisions shall apply:
 
@@ -800,7 +803,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 
   provided that where, because of its distance from the substituted office, the address does not conform to the requirements of the rules, the party shall give a new address for service conforming to those requirements when he first files in the substituted office any document in the proceedings:
 
-- (e) if in respect of any proceedings, or of any transaction, document, record, or other matter, any question arises as to the application of any provision of this section or as to the proper procedure to be followed, the Court or a Judge may determine the question and make such order thereon as the Court or Judge thinks fit.
+- (e) if in respect of any proceedings, or of any transaction, document, record, or other matter, any question arises as to the application of any provision of this section or as to the proper procedure to be followed, the court or a Judge may determine the question and make such order thereon as the court or Judge thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -880,7 +883,7 @@ The Governor-General in Council may from time to time appoint special sittings o
   - (ii) defended applications under section 209ZG of the Companies Act 1955 or [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
   - (iii) disputes relating to takeovers:
   - (iv) disputes between shareholders or classes of shareholders of companies (other than companies registered under Part 8 of the Companies Act 1955 and companies registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and having not more than 25 shareholders):
-- (g) proceedings of a commercial nature required or permitted to be entered on a commercial list by or under any Act or by or under the High Court Rules or any rules made under [section 51C](#DLM146607).
+- (g) proceedings of a commercial nature required or permitted to be entered on a commercial list by or under any Act or by or under the High Court Rules or any rules made under [section 51C](#DLM146607) of this Act.
 
 (2) Where any appeal belonging to the class of appeals described in subsection (1)(c) is entered on a commercial list,—
 
@@ -987,7 +990,7 @@ Notwithstanding anything in [section 19A](#DLM145752), no proceeding entered on 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 31 October 1968, by section 2 of the Judicature Amendment Act 1968 (1968 No 18).
+- Heading: repealed, on 15 August 1991, pursuant to [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -1190,7 +1193,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 (4) No person shall be appointed or reappointed as an Associate Judge under this section who has attained the age of 72 years.
 
-(5) Subject to [section 26F(5)](#DLM146042) of this Act, every person appointed as an Associate Judge under this section shall, during the term of that Associate Judge's appointment, be paid the salary and allowances payable by law to an Associate Judge.
+(5) Subject to [section 26F(5)](#DLM146042), every person appointed as an Associate Judge under this section shall, during the term of that Associate Judge's appointment, be paid the salary and allowances payable by law to an Associate Judge.
 
 (6) No appointment may be made under this section otherwise than on a certificate signed by the Chief Justice to the effect that, in the opinion of the Chief Justice, it is necessary for the due conduct of the business of the court that a temporary Associate Judge be appointed.
 
@@ -1717,6 +1720,12 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 ### Deputy Sheriffs and Acting Sheriffs
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 1973, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+
+</details>
+
 <a id="DLM146477"></a>
 
 #### 43 Where Sheriff not present at sitting of court, duties of Sheriff may be performed by any person appointed by the court or Judge
@@ -1809,7 +1818,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 #### 50 Seal of the court
 
-(1) The Court shall have in the custody of each Registrar a seal of the Court, for the sealing of all writs and other instruments or documents issued by such Registrar and requiring to be sealed.
+(1) The court shall have in the custody of each Registrar a seal of the court, for the sealing of all writs and other instruments or documents issued by such Registrar and requiring to be sealed.
 
 (2) *\[Repealed\]*
 
@@ -2042,7 +2051,7 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 #### 54B Discharge of juror or jury
 
-Nothing in this Act affects the powers of a Court or Judge to discharge a juror or jury for a civil case under [section 22](../1981/23-juries-act-1981.md#DLM44822) of the Juries Act 1981.
+Nothing in this Act affects the powers of a court or Judge to discharge a juror or jury for a civil case under [section 22](../1981/23-juries-act-1981.md#DLM44822) of the Juries Act 1981.
 
 <details><summary>Amendment history</summary>
 
@@ -2314,7 +2323,7 @@ A person who is entitled to practise as a barrister, or solicitor, or both, in t
 
 (1) The High Court may set aside an order of subpoena issued by the High Court requiring the attendance of a person in Australia to testify or to produce documents to the High Court for the purposes of a New Zealand proceeding.
 
-(2) An application under subsection (1) of this section shall be made by the person served with the order of subpoena and may be made *ex parte*.
+(2) An application under subsection (1) shall be made by the person served with the order of subpoena and may be made *ex parte*.
 
 (3) Without limiting the grounds on which the order of subpoena may be set aside, the High Court may set the order aside on any of the following grounds:
 
@@ -2644,7 +2653,6 @@ provided that, with the prior approval of the Governor-General, any Judge of the
 - Section 57 heading: amended, on 1 January 1958, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(2): substituted, on 1 January 2004, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(2)(b): amended, on 23 March 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
-- Section 57(2)(b): amended, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 - Section 57(3): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 57(4): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
@@ -2804,7 +2812,7 @@ for the consideration of a full court of the Court of Appeal, and in that case a
 
 <a id="DLM146975"></a>
 
-#### 58D Court of Appeal to Sit as full court in certain cases
+#### 58D Court of Appeal to sit as full court in certain cases
 
 (1) Subject to subsection (3), a full court consists of 5 Judges.
 
@@ -2954,7 +2962,7 @@ Where, by reason of the absence of all or any 1 or more of the Judges of the Cou
 
 <details><summary>Amendment history</summary>
 
-- Section 61A: inserted, on 31 January 1978, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 61A: inserted, on 7 October 1977 (with effect on 31 January 1978), by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 61A(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 61A(2): amended, on 1 August 1998, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 61A(4): amended, on 1 August 1998, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
@@ -3093,7 +3101,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <a id="DLM147327"></a>
 
-#### 68 Direct appeal from decision of inferior Courts
+#### 68 Direct appeal from decision of inferior courts
 
 <details><summary>Amendment history</summary>
 
@@ -3135,7 +3143,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <a id="DLM147337"></a>
 
-#### 70 Appeal from Judgment of Supreme Court on conviction
+#### 70 Appeal from judgment of Supreme Court on conviction
 
 <details><summary>Amendment history</summary>
 
@@ -3363,16 +3371,16 @@ provided that nothing in this subsection shall—
 - (b) apply in relation to any debt upon which interest is payable as of right, whether by virtue of any agreement, enactment, or rule of law, or otherwise; or
 - (c) affect the damages recoverable for the dishonour of a bill of exchange.
 
-(2) In any proceedings in the High Court, the Court of Appeal, or the Supreme Court for the recovery of any debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law or otherwise, there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as the Court thinks fit for the period between the date as from which the interest became payable and the date of the judgment.
+(2) In any proceedings in the High Court, the Court of Appeal, or the Supreme Court for the recovery of any debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law or otherwise, there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as the court thinks fit for the period between the date as from which the interest became payable and the date of the judgment.
 
 (3) In this section the term **the prescribed rate** means the rate of 7.5% per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
 
-Law Reform (Miscellaneous Provisions) Act 1934 s 3 (UK)
+Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 87: substituted, on 16 October 1952, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
-- Section 87 heading: amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
+- Section 87 heading: amended, on 21 October 1974, by section 7 of the Judicature Amendment Act 1974 (1974 No 57).
 - Section 87(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 87(1): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
 - Section 87(1): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
@@ -3864,7 +3872,7 @@ Sections 4, 41, 45–51, and 81–83.
 
 **Slander of Women Act 1898 (1898 No 16)**
 
-**Statute Law Amendment Act 1906 (1906, No 58)**
+**Statute Law Amendment Act 1906 (1906 No 58)**
 
 Section 11.
 
@@ -3980,7 +3988,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 **hearing in chambers** means a hearing that takes place in circumstances in which the general public is not admitted, except with the leave of the Judge, and includes any conference held under these rules
 
-**interlocutory application** means an application made in accordance with [rule 7.19](#DLM1818877) or 7.41
+**interlocutory application** means an application made in accordance with [rule 7.19](#DLM1818877) or [7.41](#DLM1818901)
 
 **interlocutory order**—
 
@@ -4060,7 +4068,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 (3) These rules are subject to—
 
-- (a) [section 51(2)](#DLM146493) and (3) and to [sections 51A to 56C](#DLM146496) of the Act:
+- (a) [section 51(2) and (3)](#DLM146493) and to [sections 51A to 56C](#DLM146496) of the Act:
 - (b) the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462):
 - (c) any statute prescribing the practice and procedure of the court in a proceeding or an appeal or application for leave to appeal under that statute:
 - (d) rules made under [section 51C](#DLM146607) of the Act prescribing the procedure applicable in respect of any class of civil proceedings.
@@ -7236,7 +7244,7 @@ The certificate given under [rule 6.25](#DLM1818843) must be sealed with the sea
 
 #### 6.27 When allowed without leave
 
-(1) This rule applies to a document that initiates a civil proceeding, or is a notice issued under [subpart 4](#DLM1818612) of Part 4 (Third, fourth and subsequent parties), which under these rules is required to be served but cannot be served in New Zealand under these rules (an **originating document**).
+(1) This rule applies to a document that initiates a civil proceeding, or is a notice issued under [subpart 4](#DLM1818612) of Part 4 (third, fourth and subsequent parties), which under these rules is required to be served but cannot be served in New Zealand under these rules (an **originating document**).
 
 (2) An originating document may be served out of New Zealand without leave in the following cases:
 
@@ -10849,7 +10857,7 @@ At the request of the court, the Solicitor-General must appoint counsel to appea
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 6: inserted, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+- Schedule 2 Part 10 subpart 6: inserted, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
 
@@ -11828,7 +11836,7 @@ Costs may be determined by a Judge or an Associate Judge other than the one who 
 
 - (a) are subject to subclause (1); and
 - (b) do not limit [rule 14.6](#DLM1819232) or [14.7](#DLM1819235); and
-- (c) apply to an offer made under rule 14.10 by a party to a proceeding (**party A**) to another party to it (**party B**).
+- (c) apply to an offer made under [rule 14.10](#DLM1819238) by a party to a proceeding (**party A**) to another party to it (**party B**).
 
 (3) Party A is entitled to costs on the steps taken in the proceeding after the offer is made, if party A—
 
@@ -13148,7 +13156,7 @@ In this subpart, unless the context otherwise requires,—
 **employer**, in relation to a liable party, includes—
 
 - (a) a person by whom a retiring allowance or pension or other payment of a similar nature is payable to the liable party:
-- (b) the Accident Compensation Corporation in respect of weekly compensation payable to the liable party under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+- (b) the Accident Compensation Corporation in respect of weekly compensation payable to the liable party under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (c) the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in respect of a benefit payable to the liable party:
 - (d) a person for whom work is performed under a contract for services
 
@@ -13160,10 +13168,17 @@ In this subpart, unless the context otherwise requires,—
 - (b) a bonus or an incentive payment:
 - (c) a payment of commission:
 - (d) a payment in consideration of work performed under a contract for services:
-- (e) all payments of weekly compensation made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Accident Compensation Corporation:
+- (e) all payments of weekly compensation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Accident Compensation Corporation:
 - (f) a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 1947 No 16 [s 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 17.31 **employer** paragraph (b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 2 rule 17.31 **salary or wages** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM1819392"></a>
 
@@ -14731,8 +14746,6 @@ Despite [rule 20.6(1)(c)](#DLM1819525), the court may dispense with service on a
 - (b) another registry of the court would be more appropriate.
 
 (5) Filing a notice of appeal in the wrong registry of the court does not invalidate an appeal.
-
-1908 No 89 Schedule 2 r 708
 
 <details><summary>Amendment history</summary>
 
@@ -20874,9 +20887,9 @@ And \[*full name, place of residence, occupation*\]
 *To complete this notice—*
 
 - (•) *complete and insert the heading as set out in [form G 1](#DLM1817611):*
-- (•) *complete and attach the memorandum as set out in [form G 3](#DLM1817613):*
+- (•) *complete and attach the memorandum as set out in [form G 3](#DLM1817613)*.
 
-**To** the defendant/defendants\* and any other person directed to be served
+###### **To** the defendant/defendants\* and any other person directed to be served
 
 |  |
 | --- |
@@ -22771,7 +22784,7 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 
 |  |  |  |
 | --- | --- | --- |
-| **Item** | **Particulars** | **Amount ($)** |
+| **Item** | **Particulars** | **Amount**<br>**($)** |
 | (a) | salary, wages, or other personal earnings |  |
 | (b) | gross income from business, shop, farm, or sale of produce\* |  |
 | (c) | amount received from boarders (including children over 16 years of age) |  |
@@ -22791,7 +22804,7 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 
 - (3) The employers and other persons from whom I received the income specified in paragraph 2 (other than that specified under item (b)) are as follows:
 
-| **Item in paragraph 2** | **Name and address** | **Amount ($)** |
+| **Item in paragraph 2** | **Name and address** | **Amount**<br>**($)** |
 | --- | --- | --- |
 | (a) | \[*employers*\] |  |
 | (b) | \[*boarders*\] |  |
@@ -22805,7 +22818,7 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 - (4) My expenses for the 52 weeks were as follows:
 - *Specify expenses for each item in the following table—if no expenses, specify “Nil”.*
 
-| **Item** | **Particulars** | **Amount ($)** |
+| **Item** | **Particulars** | **Amount**<br>**($)** |
 | --- | --- | --- |
 | (a) | income tax |  |
 | (b) | insurance and superannuation |  |
@@ -22832,29 +22845,29 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 
   |  |  |  |  |
   | --- | --- | --- | --- |
-  | **Full name** | **Age** | **Relationship** | **Details of separate income ($)** |
+  | **Full name** | **Age** | **Relationship** | **Details of separate income**<br>**($)** |
 
 - (6) The persons to whom I paid rent (the amount set out in item (d) of paragraph 4) were as follows:
 
   |  |  |  |
   | --- | --- | --- |
-  | **Full name** | **Address** | **Amount ($)** |
+  | **Full name** | **Address** | **Amount**<br>**($)** |
 
 - (7) The persons to whom I paid mortgage payments (the amount set out in item (f) of paragraph 4) were as follows:
 
   |  |  |  |
   | --- | --- | --- |
-  | **Full name** | **Address** | **Amount ($)** |
+  | **Full name** | **Address** | **Amount**<br>**($)** |
 
 - (8) The persons to whom I paid hire purchase instalments (the amount set out in item (r) of paragraph 4) were as follows:
 
   |  |  |  |
   | --- | --- | --- |
-  | **Full name** | **Address** | **Amount ($)** |
+  | **Full name** | **Address** | **Amount**<br>**($)** |
 
 - (9) My assets (both in New Zealand and elsewhere) are as follows:
 
-  | **Item** | **Particulars** | **Amount ($)** |
+  | **Item** | **Particulars** | **Amount**<br>**($)** |
   | --- | --- | --- |
   | (a) | land and buildings: \[*address and capital value*\] |  |
   | (b) | money in bank accounts: \[*specify banks and account numbers*\] |  |
@@ -22873,28 +22886,28 @@ I, \[*full name, place of residence, occupation*\], the liable party, state—
 
   |  |  |  |  |
   | --- | --- | --- | --- |
-  | **Description of asset** | **Names and addresses of persons to whom properties given, sold, or otherwise disposed of** | **Dates of disposal** | **Amounts received ($)** |
+  | **Description of asset** | **Names and addresses of persons to whom properties given, sold, or otherwise disposed of** | **Dates of disposal** | **Amounts received)**<br>**($)** |
 
 - (12) Debts owed by me that are secured by mortgage or charge are as follows: $\[*amount*\].
 - (13) The persons to whom the debts specified in paragraph 12 are owed, and the items specified in paragraph 9 on which the debts are secured, are as follows:
 
   |  |  |  |  |
   | --- | --- | --- | --- |
-  | **Name** | **Address** | **Item** | **Amount ($)** |
+  | **Name** | **Address** | **Item** | **Amount** <br>**($)** |
 
 - (14) My unsecured debts are as follows: $\[*amount*\].
 - (15) The persons to whom the debts specified in paragraph 14 are owed are as follows:
 
   |  |  |  |
   | --- | --- | --- |
-  | **Name** | **Address** | **Amount of debt ($)** |
+  | **Name** | **Address** | **Amount of debt** <br>**($)** |
 
 - (16) The liabilities that I expect I will be obliged to meet within the 6-month period beginning on the date of this statement are as follows: $\[*amount*\].
 - (17) The persons to whom I expect to be obliged to pay money during the 6-month period beginning on the date of this statement in discharge of liabilities specified in paragraph 16 are as follows:
 
   |  |  |  |  |
   | --- | --- | --- | --- |
-  | **Name** | **Address** | **Nature of liability** | **Amount ($)** |
+  | **Name** | **Address** | **Nature of liability** | **Amount**<br>**($)** |
 
 I certify that the particulars given in this statement are correct.
 
@@ -22925,7 +22938,7 @@ Before the Honourable Justice \[*name, date*\]
 - (7) The money deducted is to be paid to \[*name, address*\] by the 20th day of the month after the month in which the deduction was made.
 - (8) You are not required to make deductions for more than the total amount payable shown below—
 
-| **Particulars** | **Amount ($)** |
+| **Particulars** | **Amount**<br>**($)** |
 | --- | --- |
 | Whole/portion\* of judgment debt sought by this order |  |
 | Court fees and solicitor’s costs |  |
@@ -23552,6 +23565,10 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 **Statement B**
 
 - I/We\* attended the other executor’s funeral.
+
+  |  |
+  | --- |
+  | \*Select one. |
 
 **Statement C**
 
@@ -26961,19 +26978,17 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 2: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 2: substituted, on 24 May 2010, by [rule 4](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907107) of the High Court Amendment Rules 2010 (SR 2010/88).
 
 </details>
 
-<a id="DLM1817933"></a>
+**Note**: The following are the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM1819228).
 
-###### \[*Note: The following are the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM1819228).*\]
-
-| **Category of proceedings referred to in rule 14.3** | **Appropriate daily recovery rate ($)** |
+| **Category of proceedings referred to in rule 14.3** | **Appropriate daily recovery rate** |
 | --- | --- |
-| Category 1 proceedings | 1,070 per day |
-| Category 2 proceedings | 1,600 per day |
-| Category 3 proceedings | 2,370 per day |
+| Category 1 proceedings | $1,250 per day |
+| Category 2 proceedings | $1,880 per day |
+| Category 3 proceedings | $2,780 per day |
 
 <a id="DLM1817936"></a>
 
@@ -27099,33 +27114,41 @@ Signature:
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
-| **Duty to the court** |  |  |
-| 1 | An expert witness has an overriding duty to assist the court impartially on relevant matters within the expert’s area of expertise. |  |
-| 2 | An expert witness is not an advocate for the party who engages the witness. |  |
-|  |  |  |
-| **Evidence of expert witness** |  |  |
-| 3 | In any evidence given by an expert witness, the expert witness must— |  |
-|  | (a) | acknowledge that the expert witness has read this code of conduct and agrees to comply with it: |
-|  | (b) | state the expert witness’ qualifications as an expert: |
-|  | (c) | state the issues the evidence of the expert witness addresses and that the evidence is within the expert’s area of expertise: |
-|  | (d) | state the facts and assumptions on which the opinions of the expert witness are based: |
-|  | (e) | state the reasons for the opinions given by the expert witness: |
-|  | (f) | specify any literature or other material used or relied on in support of the opinions expressed by the expert witness: |
-|  | (g) | describe any examinations, tests, or other investigations on which the expert witness has relied and identify, and give details of the qualifications of, any person who carried them out. |
-| 4 | If an expert witness believes that his or her evidence or any part of it may be incomplete or inaccurate without some qualification, that qualification must be stated in his or her evidence. |  |
-| 5 | If an expert witness believes that his or her opinion is not a concluded opinion because of insufficient research or data or for any other reason, this must be stated in his or her evidence. |  |
-| **Duty to confer** |  |  |
-| 6 | An expert witness must comply with any direction of the court to— |  |
-|  | (a) | confer with another expert witness: |
-|  | (b) | try to reach agreement with the other expert witness on matters within the field of expertise of the expert witnesses: |
-|  | (c) | prepare and sign a joint witness statement stating the matters on which the expert witnesses agree and the matters on which they do not agree, including the reasons for their disagreement. |
-| 7 | In conferring with another expert witness, the expert witness must exercise independent and professional judgment, and must not act on the instructions or directions of any person to withhold or avoid agreement. |  |
+<a id="DLM2887802"></a>
+
+###### Duty to the court
+
+- (1) An expert witness has an overriding duty to assist the court impartially on relevant matters within the expert’s area of expertise.
+- (2) An expert witness is not an advocate for the party who engages the witness.
+
+<a id="DLM2887803"></a>
+
+###### Evidence of expert witness
+
+- (3) In any evidence given by an expert witness, the expert witness must—
+  - (a) acknowledge that the expert witness has read this code of conduct and agrees to comply with it:
+  - (b) state the expert witness’ qualifications as an expert:
+  - (c) state the issues the evidence of the expert witness addresses and that the evidence is within the expert’s area of expertise:
+  - (d) state the facts and assumptions on which the opinions of the expert witness are based:
+  - (e) state the reasons for the opinions given by the expert witness:
+  - (f) specify any literature or other material used or relied on in support of the opinions expressed by the expert witness:
+  - (g) describe any examinations, tests, or other investigations on which the expert witness has relied and identify, and give details of the qualifications of, any person who carried them out.
+- (4) If an expert witness believes that his or her evidence or any part of it may be incomplete or inaccurate without some qualification, that qualification must be stated in his or her evidence.
+- (5) If an expert witness believes that his or her opinion is not a concluded opinion because of insufficient research or data or for any other reason, this must be stated in his or her evidence.
+
+<a id="DLM2887804"></a>
+
+###### Duty to confer
+
+- (6) An expert witness must comply with any direction of the court to—
+  - (a) confer with another expert witness:
+  - (b) try to reach agreement with the other expert witness on matters within the field of expertise of the expert witnesses:
+  - (c) prepare and sign a joint witness statement stating the matters on which the expert witnesses agree and the matters on which they do not agree, including the reasons for their disagreement.
+- (7) In conferring with another expert witness, the expert witness must exercise independent and professional judgment, and must not act on the instructions or directions of any person to withhold or avoid agreement.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 schedule 4 clause 7: substituted, on 1 December 2009, by [rule 10](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+- Schedule 2 Schedule 4 clause 7: substituted, on 1 December 2009, by [rule 10](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
 
@@ -27218,7 +27241,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 7: added, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 7: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -27269,7 +27292,7 @@ The agenda for each pre-trial conference must include—
 
 ## Schedule 3 Rules of the Court of Appeal
 
-[s 71](#DLM147340)
+[s 72](#DLM147340)
 
 <details><summary>Amendment history</summary>
 
@@ -27295,12 +27318,12 @@ This Act may be cited as the [Judicature Amendment Act 1910](https://github.com/
 
 <details><summary>Amendment history</summary>
 
-- Section 3 heading: amended, on 1 April 1980, pursuant to section 12 of the  Judicature Amendment Act 1979 (1979 No 124).
-- Section 3(1): amended, on 1 April 1980, pursuant to section 12 of the  Judicature Amendment Act 1979 (1979 No 124).
+- Section 3 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 3(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
-#### 4 Court or Judge to have discretion in certain cases
+#### 4 Court or Judge to have discretion in cases coming within paragraphs (c) and (d) of section 3 of the Imprisonment for Debt Limitation Act 1908
 
 In any case coming within the exceptions specified in paragraphs (c) and (d) of section 3 of the Imprisonment for Debt Limitation Act 1908, or within either of those exceptions, any court or Judge making the order for payment, or having jurisdiction in the action or proceeding in which the order for payment is made, may inquire into the case, and (subject to the provisoes contained in the said section 3) may grant or refuse, either absolutely or upon terms, any application for a writ of attachment, or other process or order of arrest or imprisonment, and any application to stay the operation of any such writ, process, or order, or for discharge from arrest or imprisonment thereunder.
 
@@ -27322,53 +27345,7 @@ This Act may be cited as the [Judicature Amendment Act 1952](https://github.com/
 
 <details><summary>Amendment history</summary>
 
-- Section 2 heading: amended, on 1 April 1980, pursuant to section 12 of the  Judicature Amendment Act 1979 (1979 No 124).
-
-</details>
-
-#### 3 Power of courts to award interest on debts and damages
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Section 87 of the principal Act, as substituted by this section, shall apply to proceedings pending or in progress at the passing of this Act as well as to proceedings commenced after the passing of this Act.
-
-(3) Sections 28 and 29 of the Civil Procedure Act 1833 shall cease to have effect in New Zealand.
-
-**Judicature Amendment Act 1957**
-
-1957-09-26
-
-see section 1(2)
-
-#### 1 Short Title, etc.
-
-(1) This Act may be cited as the [Judicature Amendment Act 1957](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-(2) Except as provided in subsection (2) of section 2 and subsection (3) of section 4, this Act shall come into force on 1 January 1958.
-
-### The Court of Appeal
-
-#### 2 Constitution of the Court of Appeal
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Any appointment of a Judge of the Court of Appeal may be made under section 57 of the principal Act, as amended by subsection (1) of this section, at any time after the date of the passing of this Act as if this section had come into force on that date. Any person so appointed shall come into office as a Judge of the Court of Appeal on the commencement of this Act.
-
-### Miscellaneous provisions
-
-#### 10
-
-(1) The enactments specified in the Schedule are hereby repealed.
-
-(2) Where at the commencement of this Act any appeal or other matter has already been heard or partly heard before the Court of Appeal, that appeal or other matter may be continued and completed before the Court of Appeal as constituted before the commencement of this Act, and the judgment or decision of that court may be given thereon, as if this Act had not been passed.
-
-(3) Except in any case to which subsection (2) applies, all appeals and proceedings brought in the Court of Appeal before the date of the commencement of this Act and pending or in progress at that date may be continued and completed before the Court of Appeal constituted under the principal Act as amended by this Act.
-
-(4) Without limiting the provisions of the Interpretation Act 1999, but subject to the foregoing provisions of this section, it is hereby declared that the repeal of any provision by this Act shall not affect any appointment or document made or deemed to have been made or any thing whatsoever done under the provision so repealed or any corresponding former provision, and every such appointment or document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act, and as if that provision had been in force when the document was made or the thing was done.
-
-<details><summary>Amendment history</summary>
-
-- Section 10(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 2 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -27418,11 +27395,11 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3 **person**: amended, on 1 August 1987, by section 341 of the Labour Relations Act 1987 (1987 No 77).
-- Section 3 **person**: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 3 **statutory power**: amended, on 7 October 1977, by section 10(1) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 3 **statutory power** paragraph (d): amended, on 7 October 1977, by section 10(2) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 3 **statutory power** paragraph (e): added, on 7 October 1977, by section 10(2) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 3 **statutory power of decision**: amended, on 7 October 1977, by section 10(3) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 3 **person**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 3 **statutory power**: amended, on 7 October 1977, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 3 **statutory power** paragraph (d): amended, on 7 October 1977, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 3 **statutory power** paragraph (e): added, on 7 October 1977, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 3 **statutory power of decision**: amended, on 7 October 1977, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -27432,8 +27409,8 @@ This Part is subject to the provisions of the Employment Relations Act 2000 rela
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 3A: amended, on 1 December 2004, by section 72 of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 3A: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 3A: amended, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
 
@@ -27464,13 +27441,13 @@ This Part is subject to the provisions of the Employment Relations Act 2000 rela
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 4(1): amended, on 7 October 1977, by section 13(2)(a) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 4(2A): inserted, on 7 October 1977, by section 11(1) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 4(5): amended, on 7 October 1977, by section 11(2) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 4(5A): inserted, on 7 October 1977, by section 11(3) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 4(5B): inserted, on 7 October 1977, by section 11(3) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 4(5C): inserted, on 7 October 1977, by section 11(3) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 4(1): amended, on 7 October 1977, by [section 13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(2A): inserted, on 7 October 1977, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(5): amended, on 7 October 1977, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(5A): inserted, on 7 October 1977, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(5B): inserted, on 7 October 1977, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 4(5C): inserted, on 7 October 1977, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -27511,7 +27488,7 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 7 October 1977, by section 12 of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 8: substituted, on 7 October 1977, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -27544,8 +27521,8 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 7 October 1977, by section 13(1) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 9(4A): inserted, on 15 August 1991, by section 7 of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 9: substituted, on 7 October 1977, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 9(4A): inserted, on 15 August 1991, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -27574,7 +27551,7 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 7 October 1977, by section 14 of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 10: substituted, on 7 October 1977, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -27616,406 +27593,9 @@ Subject to sections 14 and 15, every reference to any enactment (other than this
 
 <details><summary>Amendment history</summary>
 
-- Section 20: brought into force, on 1 April 1973, by clause 2 of the Judicature Amendment Act Commencement Order 1973 (SR 1973/36).
+- Section 20: brought into force, on 1 April 1973, by the [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
 
 </details>
-
-**Judicature Amendment Act 1979**
-
-1979-12-13
-
-see section 1(2), (3)
-
-<a id="DLM2798307"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Judicature Amendment Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-(2) This section and sections 3 to 5, 7, and 8 shall come into force on the date on which this Act receives the Governor-General's assent.
-
-(3) Except as provided in subsection (2), this Act shall come into force on 1 April 1980.
-
-<a id="DLM2798314"></a>
-
-#### 13 Transitional provisions
-
-(1) Every person who, immediately before the commencement of this Act, was holding office as a permanent Judge of the Supreme Court shall be deemed for all purposes to have been appointed as a Judge of the High Court, and his commission shall be construed accordingly.
-
-(2) Every person who, immediately before the commencement of this Act, was holding office as a temporary Judge of the Supreme Court shall be deemed for all purposes to have been appointed to be a temporary Judge of the High Court, and his commission shall be construed accordingly.
-
-(3) Every person who, immediately before the commencement of this Act, was holding office as a Registrar or Deputy Registrar or an officer of the Supreme Court shall be deemed for all purposes to have been appointed to be a Registrar or Deputy Registrar or an officer of the High Court.
-
-(4) Every office of the Supreme Court existing immediately before the commencement of this Act shall be deemed for all purposes to have been established pursuant to section 23A of the principal Act as an office of the High Court.
-
-**Judicature Amendment Act 1980**
-
-1980-12-24
-
-see section 1(2), (3)
-
-<a id="DLM2798316"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Judicature Amendment Act 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-(2) Sections 2 and 3 shall come into force on 1 January 1981.
-
-(3) Except as provided in subsection (2), this Act shall come into force on 1 May 1981.
-
-<a id="DLM2798322"></a>
-
-#### 2 Age of retirement
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) *Amendment(s) incorporated in the Act(s)*.
-
-(3) Notwithstanding subsection (2), any Judge who is in office at the commencement of this section may, at his option, continue in office until he attains the age of 72.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(3): amended, on 14 October 1981, by section 3(3) of the Judicature Amendment Act 1981 (1981 No 40).
-
-</details>
-
-**Judicature Amendment Act 1981**
-
-1981-10-14
-
-14 October 1981
-
-<a id="DLM2798330"></a>
-
-#### 1 Short Title
-
-This Act may be cited as the [Judicature Amendment Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-<a id="DLM2798333"></a>
-
-#### 3 Age of retirement
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Notwithstanding subsection (1), any Judge who was in office on 1 January 1981 (being the date of the commencement of section 2 of the Judicature Amendment Act 1980) and is still in office at the commencement of this Act may, at his option, continue in office until he attains the age of 72.
-
-(3) *Amendment(s) incorporated in the Act(s)*.
-
-(4) *Amendment(s) incorporated in the Act(s)*.
-
-**Judicature Amendment Act (No 2) 1985**
-
-1985-07-17
-
-see section 1(2)
-
-<a id="DLM2798342"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Judicature Amendment Act (No 2) 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-(2) This Act shall come into force on 1 January 1986.
-
-<a id="DLM2798344"></a>
-
-#### 13 Transitional provisions
-
-(1) Where any civil proceedings commenced before the commencement of this Act, whether by writ or in any other manner prescribed by rules of court repealed or revoked by this Act, are pending or in progress on the commencement of this Act, those civil proceedings may be continued, completed, and enforced under the High Court Rules and the High Court Rules shall, so far as practicable, apply to those civil proceedings. So far as it is not practicable for any provision of the High Court Rules to be applied to any such civil proceedings, the rules repealed or revoked by this Act shall, to such extent as may be necessary, continue to apply to those civil proceedings.
-
-(2) For the avoidance of doubt it is hereby declared that where any civil proceedings are pending or in progress on the commencement of this Act and those civil proceedings were commenced by the issue of a writ of summons that, on the commencement of this Act, has not been served on the defendant, or on any defendant named therein, rules 127 and 128 of the High Court Rules shall apply as if that writ of summons were a statement of claim and notice of proceeding.
-
-(3) If in any civil proceedings to which subsection (1) applies any question arises as to the application of any provision of the High Court Rules or of the rules repealed or revoked by this Act, the court may, either on the application of any party to those proceedings or of its own motion, determine the question and make such order thereon as it thinks fit.
-
-(4) The Interpretation Act 1999 shall apply subject to subsections (1) to (3) and to section 14.
-
-<details><summary>Amendment history</summary>
-
-- Section 13(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
-
-</details>
-
-<a id="DLM2798348"></a>
-
-#### 14 Saving
-
-Subject to section 13, all offices, appointments, records, accounts, books, seals, certificates, summonses, applications, notices, documents, warrants, writs, judgments, orders, decisions, directions, appeals, and generally all acts of authority that originated under any of the provisions of the rules hereby repealed or revoked and are subsisting or in force at the commencement of this Act shall enure for the purposes of the High Court Rules as if they had originated under the corresponding provisions of the High Court Rules, and accordingly shall, where necessary, be deemed to have so originated.
-
-**Judicature Amendment Act (No 3) 1985**
-
-1985-10-29
-
-see section 1(2)
-
-<a id="DLM2798350"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Judicature Amendment Act (No 3) 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
-
-(2) This Act shall be deemed to have come into force on 1 April 1985.
-
-<a id="DLM2798352"></a>
-
-#### 4 Repeals and savings
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Notwithstanding anything in this Act, salaries and allowances in respect of which the Remuneration Authority may make determinations shall, until amended or superseded by determination of the Commission, continue to be payable at the rates applicable at the commencement of this Act.
-
-(3) The repeal effected by subsection (1)(a) shall not affect the amendment made to section 42 of the principal Act by section 4(2) of the Judicature Amendment Act 1978.
-
-<details><summary>Amendment history</summary>
-
-- Section 4(2): amended, on 1 April 2003, pursuant to section 3(3) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-
-</details>
-
-**High Court Amendment Rules 1986**
-
-Paul Reeves, Governor-General.
-
-**Order in Council**
-
-At Wellington this 8th day of September 1986
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908 (as substituted by section 4 of the Judicature Amendment Act (No 2) 1985), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules 1986, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) Except as provided in rule 14(3), these rules shall come into force on 1 January 1987.
-
-#### 14 Application and savings provisions in respect of certain rules
-
-(1) The following rules, namely:
-
-- (a) the Criminal Appeal Rules 1946; and
-- (b) the Court of Appeal Rules 1955; and
-- (c) the Patents Rules 1956; and
-- (d) the Companies (Winding Up) Rules 1956; and
-- (e) the High Court (Companies) Rules 1956; and
-- (f) the Electoral Petition Rules 1957; and
-- (g) the Insolvency Rules 1970; and
-- (h) the Admiralty Rules 1975,—
-
-  shall have effect as if they had been made under section 51C of the Judicature Act 1908 (as substituted by section 4 of the Judicature Amendment Act (No 2) 1985).
-
-(2) The amendments made to the Criminal Appeal Rules 1946, the Companies (Winding Up) Rules 1956, the High Court (Companies) Rules 1956, and the Insolvency Rules 1970 by rule 3(4) of the High Court Amendment Rules 1973 shall have effect as if the High Court Amendment Rules 1973 had not been revoked.
-
-(3) This rule shall come into force on the day after the date of the notification of these rules in the *Gazette*.
-
-C J Hill<br>Acting for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 11 September 1986.
-
-**High Court Amendment Rules (No 2) 1987**
-
-Paul Reeves, Governor-General
-
-**Order in Council**
-
-At Wellington this 22nd day of June 1987
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules (No 2) 1987, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) Except as provided in rules 2(2) and 4(2), these rules shall come into force on 1 August 1987.
-
-#### 20 Revocation and saving
-
-(1) The High Court (Companies) Rules 1956 (SR 1956/216) are hereby revoked.
-
-(2) Where, at the date of the commencement of these rules, proceedings in relation to any application made under the High Court (Companies) Rules 1956 before the commencement of these rules have not been completed, those proceedings may be continued and completed under the High Court (Companies) Rules 1956 as if these rules had not been made.
-
-P G Millen, <br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 25 June 1987.
-
-**High Court Amendment Rules 1988**
-
-Paul Reeves, Governor-General
-
-**Order in Council**
-
-At Wellington this 27th day of June 1988
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908 and section 341 of the Companies Act 1955, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules 1988, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) Except as provided in rule 4(4), these rules shall come into force on 1 August 1988.
-
-#### 10 Saving
-
-Where, at the commencement of 1 August 1988, proceedings in relation to any petition presented under the Companies (Winding Up) Rules 1956 (SR 1956/215) before the commencement of these rules have not been completed, those proceedings may be continued and completed under the Companies (Winding Up) Rules 1956 as if these rules had not been made.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 30 June 1988
-
-**High Court Amendment Rules (No 2) 1990**
-
-Thomas Eichelbaum, Administrator of the Government
-
-**Order in Council**
-
-At Wellington this 6th day of August 1990
-
-Present:<br>The Right Hon G W R Palmer presiding in Council
-
-Pursuant to sections 51C and 51D of the Judicature Act 1908 and section 113 of the Patents Act 1953, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules (No 2) 1990, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) These rules shall come into force on 1 October 1990.
-
-#### 5 Transitional provision
-
-(1) Where, at the commencement of 1 October 1990, proceedings in relation to any application made or proceeding instituted before the commencement of these rules under the Patents Act 1953 have not been completed, those proceedings may be continued and completed under the High Court Rules and the High Court Rules shall, so far as practicable, apply to those proceedings. So far as it is not practicable for any provision of the High Court Rules to be applied to any such proceedings, the rules revoked by these rules shall, to such extent as may be necessary, continue to apply to those proceedings.
-
-(2) If in any proceedings to which subclause (1) applies any question arises as to the application of any provision of the High Court Rules or of the rules revoked by these rules, the court may, either on the application of any party to those proceedings or of its own motion, determine the question and make such order thereon as it thinks fit.
-
-(3) The Interpretation Act 1999 shall apply subject to subclauses (1) and (2) and to rule 6.
-
-<details><summary>Amendment history</summary>
-
-- Rule 5(3): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
-
-</details>
-
-#### 6 Saving
-
-Subject to rule 5, all appointments, records, advertisements, applications, notices, documents, judgments, orders, decisions, directions, appeals, and generally all acts of authority that originated under any of the provisions of the rules revoked by these rules and are subsisting or in force at the commencement of these rules shall enure for the purposes of the High Court Rules as if they had originated under the corresponding provisions of the High Court Rules, and accordingly shall, where necessary, be deemed to have so originated.
-
-Marie Shroff, <br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 9 August 1990.
-
-**High Court Amendment Rules 1991**
-
-Catherine A Tizard, Governor-General
-
-**Order in Council**
-
-At Wellington this 22nd day of July 1991
-
-Present:<br>Her Excellency the Governor-General in Council
-
-Pursunt to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules 1991, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) This rule shall come into force on 15 August 1991.
-
-(3) Except as provided in subclause (2) and in rules 6(2), 16(2), 19(3), 20(2), 25(2), and 26(4), these rules shall come into force on 1 October 1991.
-
-#### 26 Transitional provisions
-
-(1) All proceedings that, immediately before 15 August 1991, are pending or in progress under Part 9 or Part 10 of the High Court Rules in relation to any appeal may, subject to section 8 of the Judicature Amendment Act 1991, be continued, completed, and enforced under Part 10 of the High Court Rules (as substituted by rule 20 of these rules) and that Part shall, so far as practicable, apply to those proceedings. So far as it is not practicable for any provision of Part 10 of the High Court Rules (as substituted by rule 20 of these rules) to be applied to any such proceedings, the rules revoked by these rules shall, to such extent as may be necessary, continue to apply to those proceedings.
-
-(2) If, in any proceedings to which subclause (1) applies, any question arises as to the application of any provision of the High Court Rules or of the rules revoked by these rules, the court may, either on the application of any party to those proceedings or of its own motion, determine the question and make such order thereon as it thinks fit.
-
-(3) The Interpretation Act 1999 shall apply subject to subclauses (1) and (2) of this rule and to section 8 of the Judicature Amendment Act 1991.
-
-(4) This rule shall come into force on 15 August 1991.
-
-<details><summary>Amendment history</summary>
-
-- Section 26(3): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
-
-</details>
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in Gazette: 25 July 1991.
-
-**High Court Amendment Rules 1994**
-
-Thomas Eichelbaum, Administrator of the Government
-
-**Order in Council**
-
-At Wellington this 27th day of June 1994
-
-Present:<br>His Excellency the Administrator of the Government in Council
-
-Pursuant to section 51C of the Judicature Act 1908, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), hereby makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the High Court Amendment Rules 1994, and shall be read together with and deemed part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (hereinafter referred to as “the High Court Rules”).
-
-(2) These rules shall come into force on 1 July 1994.
-
-#### 30 Transitional provisions applying to liquidation of companies
-
-Nothing in these rules applies to or affects—
-
-- (a) any company on which a demand under section 218(a) of the Companies Act 1955 has been served before the commencement of these rules:
-- (b) any application to the court for the winding up of a company made before the commencement of these rules:
-- (c) any resolution of a company to be wound up by the court passed before the commencement of these rules:
-- (d) any resolution of a company for voluntary winding up passed before the commencement of these rules:
-- (e) any order made by the court under Part 6 of the Companies Act 1955 before the commencement of these rules,—
-
-and the provisions of High Court Rules as in force immediately before the commencement of these rules, shall continue to apply in respect of any such demand, application, resolution, order, winding up, dissolution, or other consequence resulting from it as if these rules had not been made.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in Gazette: 30 June 1994
 
 **Judicature Amendment Act 1997**
 
@@ -28025,7 +27605,7 @@ see section 1(2)
 
 #### 1 Short Title
 
-(1) This Act may be cited as the Judicature Amendment Act 1997, and is part of the Judicature Act 1908 (“the principal Act”).
+(1) This Act may be cited as the [Judicature Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md), and is part of the Judicature Act 1908 (“the principal Act”).
 
 (2) This Act comes into force on the date on which it receives the Royal assent.
 
@@ -28036,506 +27616,6 @@ see section 1(2)
 (2) Where any person is deemed, by subsection (1), to have been validly appointed as an officer of the High Court, any action taken by that person, in his or her capacity as an officer of the High Court, in the period beginning on 1 April 1988 and ending with the commencement of this Act, is deemed to be, and to have always been, as valid as it would have been if that person had been validly appointed to the office in accordance with section 27 of the principal Act (in the form in which that section stood at the time of that person's appointment).
 
 (3) Where any person is deemed, by subsection (1), to have been validly appointed as an officer of the Court of Appeal, any action taken by that person in his or her capacity as an officer of the Court of Appeal, in the period beginning on 1 April 1988 and ending with the commencement of this Act, is deemed to be, and to have always been, as valid as it would have been if that person had been validly appointed to the office in accordance with section 72 of the principal Act (in the form in which that section stood at the time of that person's appointment).
-
-#### 5 Saving
-
-Nothing in this Act prevents any appointment made before the commencement of this Act by the Ministry of Justice from being reviewed under the procedure put in place by either Department under section 65 of the State Sector Act 1988.
-
-<details><summary>Amendment history</summary>
-
-- Section 5: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-
-</details>
-
-**High Court Amendment Rules 1999**
-
-Michael Hardie Boys, Governor-General
-
-**Order in Council**
-
-At Wellington this 4th day of October 1999
-
-Present:<br>The Right Hon Wyatt Creech presiding in Council
-
-Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title and commencement
-
-(1) These rules may be cited as the [High Court Amendment Rules 1999](../../../secondary-legislation/pco-drafted/1999/334-high-court-amendment-rules-1999.md#DLM296296), and are part of the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (“the High Court Rules”).
-
-(2) Part 1, the Schedules, and rules 6 to 9 and 12 to 18 come into force on 1 January 2000.
-
-(3) Rules 10 and 11 come into force on 1 December 1999.
-
-## Part 1 New rules relating to costs
-
-#### 5 Transitional provisions relating to application of new costs rules
-
-(1) Costs in proceedings commenced after the coming into force of this Part must be determined in accordance with the High Court Rules as amended by this Part.
-
-(2) Costs in proceedings commenced before the coming into force of this Part must be determined,—
-
-- (a) in the case of a step in the proceedings taken before the coming into force of this Part, in accordance with the High Court Rules as in force immediately before the coming into force of this Part:
-- (c) in the case of a step in the proceedings taken after the coming into force of this Part, in accordance with the High Court Rules as amended by this Part.
-
-(3) For the purposes of subclause (2), a step in a proceeding described in column 1 of Schedule 2 of these rules is taken on the date appearing opposite it in column 2 of that schedule.
-
-(4) If the application of subclause (2) would, in the opinion of the court, lead to an unjust result, the court may,—
-
-- (a) if subclause (2)(a) applies, have regard to what the determination of costs would be in relation to the particular step in accordance with the High Court Rules as amended by this Part; or
-- (b) if subclause (2)(b) applies, have regard to what the determination of costs would be in accordance with the High Court Rules as in force immediately before the coming into force of this Part.
-
-## Part 2 Amendments to other rules
-
-#### 7 Transitional provision relating to reviews of decisions of Masters
-
-Rule 61C, as amended by rule 6, applies to applications made—
-
-- (a) on or after the coming into force of this rule:
-- (b) before the coming into force of this rule if the hearing of the application has not commenced before the coming into force of this rule.
-
-Marie Shroff,<br>Clerk of the Executive Council
-
-Date of notification in Gazette: 7 October 1999.
-
-**High Court Amendment Rules 2000**
-
-Michael Hardie Boys, Governor-General
-
-**Order in Council**
-
-At Wellington this 19th day of June 2000
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title
-
-(1) These rules are the High Court Amendment Rules 2000.
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-#### 2 Commencement
-
-These rules come into force on 1 August 2000.
-
-#### 4 Transitional provision relating to reviews of decisions of Associate Judges
-
-Rule 61C of the High Court Rules, as in force immediately before the coming into force of rule 3 of these rules, continues to apply to every appeal from a decision of a Judge given before the coming into force of rule 3 on an application for review of an order or decision made by an Associate Judge in chambers.
-
-<details><summary>Amendment history</summary>
-
-- Rule 4 heading: amended, on 20 May 2004, pursuant to section 6(3) of the Judicature Amendment Act 2004 (2004 No 45).
-- Rule 4: amended, on 20 May 2004, pursuant to section 6(3) of the Judicature Amendment Act 2004 (2004 No 45).
-
-</details>
-
-#### 6 Transitional provision relating to reviews of orders
-
-Rule 264(2) of the High Court Rules, as in force immediately before the coming into force of rule 5 of these rules, continues to apply to every application made before the coming into force of rule 5 to vary or rescind an order made or decision given on an interlocutory application.
-
-### Transitional provisions relating to voidable transactions
-
-#### 23 Transitional provisions relating to voidable transactions
-
-Rules 7 to 12, 16 to 18, and 22 apply only in relation to notices served under section 268(1) of the Companies Act 1955 or section 294(1) of the Companies Act 1993 (as the case may be) after the commencement of these rules.
-
-### Transitional provisions relating to arbitration applications
-
-#### 24 Transitional provisions relating to arbitration applications
-
-Unless the court directs otherwise in any particular case, rules 9(2) and (3), 19, 20, and 22 do not apply in respect of any application referred to in rule 878 of the High Court Rules that is made to the court before the date on which these rules come into force.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 22 June 2000.
-
-**High Court Amendment Rules (No 2) 2000**
-
-Michael Hardie Boys, Governor-General
-
-**Order in Council**
-
-At Wellington this 27th day of November 2000
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules (No 2) 2000](../../../secondary-legislation/pco-drafted/2000/254-high-court-amendment-rules-no-2-2000.md#DLM15053).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-#### 2 Commencement
-
-These rules come into force on 1 January 2001.
-
-#### 5 Transitional provision relating to application of new Schedule 3
-
-(1) Costs for a step in proceedings taken on or after 1 January 2000 and before the commencement of these rules must be determined in accordance with Schedule 3 of the High Court Rules as in force immediately before the commencement of these rules.
-
-(2) If the application of subclause (1) would, in the opinion of the court, lead to an unjust result, the court may have regard to what the determination of costs would be for the particular step in the proceeding in accordance with Schedule 3 of the High Court Rules as substituted by rule 4 of these rules.
-
-(3) Costs for a step in proceedings taken on or after 1 January 2001 must be determined in accordance with Schedule 3 of the High Court Rules as substituted by rule 4 of these rules.
-
-(4) If the application of subclause (3) would, in the opinion of the court, lead to an unjust result, the court may have regard to what the determination of costs would be for the particular step in the proceeding in accordance with Schedule 3 of the High Court Rules as in force immediately before the commencement of these rules.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 30 November 2000.
-
-**High Court Amendment Rules 2002**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 27th day of May 2002
-
-Present:<br>Her Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-<a id="DLM2815107"></a>
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules 2002](../../../secondary-legislation/pco-drafted/2002/132-high-court-amendment-rules-2002.md#DLM126730).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 (1908 No 89) are called “the High Court Rules”
-
-<a id="DLM2815109"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 July 2002.
-
-<a id="DLM2815114"></a>
-
-#### 8 Transitional provision relating to expert evidence
-
-Nothing in rule 330A of the High Court Rules (as inserted by rule 7 of these rules) applies to an expert witness if, on the commencement of these rules,—
-
-- (a) the hearing of a proceeding has commenced; or
-- (b) the time for serving a written statement of the proposed evidence of the expert witness under rule 441B or rule 441C has expired.
-
-Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 30 May 2002.
-
-**High Court Amendment Rules (No 2) 2002**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 16th day of December 2002
-
-Present:<br>The Right Hon Helen Clark presiding in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/410-high-court-amendment-rules-no-2-2002.md#DLM176381).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-#### 2 Commencement
-
-These rules come into force on 1 February 2003.
-
-#### 7 Transitional provision
-
-(1) Whenever the question arises whether disbursements paid or invoiced before the commencement of these rules are to be included in an award of costs, the question must be determined as if these rules had not been made.
-
-(2) If the application of subclause (1) would, in the opinion of the court, lead to an unjust result, the Ccourt may have regard to rule 48H of the High Court Rules.
-
-#### 12 Application of rules 8 to 11 to existing proceedings
-
-(1) Rules 8 to 11 apply to a proceeding commenced before the coming into force of these rules that has not been set down for hearing.
-
-(2) Rules 8 to 11 do not apply to a proceeding that has, before the coming into force of these rules, been set down for hearing.
-
-(3) The High Court Rules, as in force immediately before the coming into force of these rules, continue to apply to a proceeding that has, before the coming into force of these rules, been set down for hearing.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 18 December 2002.
-
-**High Court Amendment Rules 2003**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 20th day of October 2003
-
-Present:<br>Her Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-<a id="DLM2804004"></a>
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules 2003](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM216867).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-<a id="DLM2804007"></a>
-
-#### 2 Commencement
-
-These rules come into force on 24 November 2003.
-
-<a id="DLM2804008"></a>
-
-#### 19 Transitional provisions
-
-(1) Rules 234 to 269 of the High Court Rules (as in force immediately before the commencement of these rules) continue to apply, so far as they are applicable, to every interlocutory application filed before that commencement.
-
-(2) Subclauses (3) and (4) each applies to a proceeding (the proceeding) in respect of which,—
-
-- (a) before the commencement of these rules, a praecipe has been filed under rule 430 of the High Court Rules (as in force immediately before the commencement of these rules); or
-- (b) the court has ordered, under rule 436 of the High Court Rules (as in force immediately before the commencement of these rules), that the proceeding be tried; or
-- (c) at the commencement of these rules, an application under rule 436 of the High Court Rules (as in force immediately before the commencement of these rules) is pending.
-
-(3) Rules 425 to 438 and rules 441A and 441B of the High Court Rules (as in force immediately before the commencement of these rules) continue to apply, so far as they are applicable, to the proceeding as if these rules had not been made.
-
-(4) Rules 441M to 441Q (as inserted by these rules) do not apply to the proceeding.
-
-(5) Rule 458F (as in force immediately before the commencement of these rules) continues to apply to every application under Part 4A filed before that commencement.
-
-(6) These rules do not affect any order or direction made or given, before the commencement of these rules, under rule 437 or rule 438 of the High Court Rules (as in force before that commencement), and the provisions of the High Court Rules have effect in respect of any such order or direction as if these rules had not been made.
-
-(7) Part 10 of the High Court Rules, as in force immediately before the commencement of these rules, continues to apply to every appeal commenced under that Part before the coming into force of these rules.
-
-Diane Morcom,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 23 October 2003.
-
-**High Court Amendment Rules (No 2) 2003**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 1st day of December 2003
-
-Present:<br> The Right Hon Helen Clark presiding in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-<a id="DLM2804024"></a>
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/342-high-court-amendment-rules-no-2-2003.md#DLM226571).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-<a id="DLM2804025"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 January 2004.
-
-<a id="DLM2804028"></a>
-
-#### 4 Transitional provision relating to application of new Schedule 2 of High Court Rules
-
-(1) Costs in a proceeding commenced after the coming into force of these rules must be determined in accordance with Schedule 2 of the High Court Rules as substituted by rule 3 of these rules.
-
-(2) Costs in a proceeding commenced before the coming into force of these rules must be determined,—
-
-- (a) in the case of a step in the proceeding taken before the coming into force of these rules, in accordance with Schedule 2 of the High Court Rules as in force immediately before the coming into force of these rules; or
-- (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with Schedule 2 of the High Court Rules as substituted by rule 3 of these rules.
-
-(3) For the purposes of subclause (2), a step in a proceeding described in column 1 of Schedule 2 of these rules is taken on the date appearing opposite that step in column 2 of that schedule.
-
-<a id="DLM2804037"></a>
-
-## Schedule 2 Dates on which steps taken for purposes of rule 4(3)
-
-r 4
-
-| **Step in proceeding** |  | **Date on which step taken** |
-| --- | --- | --- |
-| 1 | A step that requires the filing of a document or a number of documents | The date on which the document or the first of the documents is filed |
-| 2 | Appearance in court or in chambers for each day or part of a day | The date of the actual appearance |
-| 3 | Production of documents for inspection | The date on which the list of documents is filed and served |
-| 4 | Inspection of documents | The date on which the list of documents is filed and served |
-| 5 | Preparation for hearing | The first day of the hearing or, if the hearing does not eventuate, the hearing date allocated |
-
-Diane Morcom,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 4 December 2003.
-
-**High Court Amendment Rules 2004**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 20th day of September 2004
-
-Present:<br>Her Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-<a id="DLM2804042"></a>
-
-#### 1 Title
-
-(1) These rules are the [High Court Amendment Rules 2004](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288509).
-
-(2) In these rules, the High Court Rules from time to time set out in Schedule 2 of the Judicature Act 1908 are called “the High Court Rules”.
-
-<a id="DLM2804043"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 November 2004.
-
-<a id="DLM2804046"></a>
-
-#### 8 Transitional provision
-
-Despite rule 7, rule 48G of the High Court Rules (as in force immediately before the commencement of these rules) continues to apply to an offer under that rule made before the commencement of these rules.
-
-<a id="DLM2804049"></a>
-
-#### 14 Transitional provision relating to discovery
-
-(1) Subclause (2) applies to a proceeding in which, before the commencement of these rules,—
-
-- (a) a party has filed and served a notice in form 25 of Schedule 1 of the High Court Rules; or
-- (b) the court has made, or a party has applied for, an order under rule 297(1) of the High Court Rules (as in force immediately before that commencement).
-
-(2) The process of giving discovery must proceed in accordance with the High Court Rules as in force immediately before the commencement of these rules.
-
-<a id="DLM2804053"></a>
-
-#### 16 Transitional provision relating to payment into court
-
-Despite rule 15, rules 347 to 368 of the High Court Rules (as in force immediately before the commencement of these rules) continue to apply to every sum of money paid into court or to any admission of relief under those rules before the commencement of these rules.
-
-Diane Morcom,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 23 September 2004.
-
-**High Court Amendment Rules 2006**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 10th day of April 2006
-
-Present:<br> Her Excellency the Governor-General in Council
-
-Pursuant to section 51C of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and 2 other members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court) makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-**Rules**
-
-<a id="DLM2804056"></a>
-
-#### 1 Title
-
-These rules are the [High Court Amendment Rules 2006](../../../secondary-legislation/pco-drafted/2006/98-high-court-amendment-rules-2006.md#DLM378078).
-
-<a id="DLM2804057"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 June 2006.
-
-<a id="DLM2804059"></a>
-
-#### 24 Transitional provision relating to costs
-
-(1) Costs in a proceeding commenced after the coming into force of these rules must be determined in accordance with the High Court Rules as amended by these rules.
-
-(2) Costs in a proceeding commenced before the coming into force of these rules must be determined,—
-
-- (a) in the case of a step in the proceeding taken before the coming into force of these rules, in accordance with the High Court Rules as in force immediately before the coming into force of these rules:
-- (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with the High Court Rules as amended by these rules.
-
-(3) For the purposes of subclause (2), a step in a proceeding described in column 1 of Schedule 3 of these rules is taken on the date appearing opposite that step in column 2 of that schedule.
-
-<a id="DLM2804065"></a>
-
-## Schedule 3 Dates on which steps taken for purposes of rule [24(3)](../../../secondary-legislation/pco-drafted/2006/98-high-court-amendment-rules-2006.md#DLM378526)
-
-r [24](../../../secondary-legislation/pco-drafted/2006/98-high-court-amendment-rules-2006.md#DLM378526)
-
-| **Step in proceeding** |  | **Date on which step taken** |
-| --- | --- | --- |
-| 1 | A step that requires the filing of a document or a number of documents | The date on which the document or the first of the documents is filed |
-| 2 | Appearance in court or in chambers for each day or part of a day | The date of the actual appearance |
-| 3 | Production of documents for inspection | The date on which the affidavit listing those documents is filed |
-| 4 | Inspection of documents | The date on which the affidavit listing those documents is filed |
-| 5 | Preparation for hearing | The first day of the hearing or, if the hearing does not eventuate, the hearing date allocated |
-
-Diane Morcom,<br>Clerk of the Executive Council
-
-Date of notification in *Gazette*: 13 April 2006.
 
 **High Court Amendment (Wills Act 2007) Rules 2007**
 
@@ -28595,19 +27675,22 @@ This Act is the [Judicature (High Court Rules) Amendment Act 2008](https://githu
 
 (2) Despite subsection (1), subparts 15 and 16 of Part 5 of the High Court Rules (as substituted by section 8) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
-OIC
+<a id="DLM2992502"></a>
 
-[subparts 15 and 16 of Part 5](#DLM147653)
+#### 3 Principal Act amended
 
-## Part 1 Amendments to principal Act
+This Act amends the Judicature Act 1908.
 
-<a id="DLM1822700"></a>
+<a id="DLM2992501"></a>
 
-#### 8 New Schedule 2 substituted
+#### 4 Purpose
 
-(1) Schedule 2 is repealed and the Schedule 2 set out in the Schedule of this Act substituted.
+The purpose of this Act is to—
 
-(2) Despite subsection (1), Part 15 and forms 83 to 88 of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under section 51C.
+- (a) re-enact the High Court Rules in a more accessible form:
+- (b) repeal provisions for district rules:
+- (c) provide for the electronic filing of court documents:
+- (d) enable judgment creditors to attach salaries, wages, and benefits of judgment debtors.
 
 ## Part 2 Transitional provisions and consequential amendments
 
@@ -28639,137 +27722,6 @@ then the period required or permitted for that step is the longer period.
 **judgment** includes a decree or order of the court
 
 **proceeding** means any application to the court, however commenced, for the exercise of the civil jurisdiction of the court.
-
-## Schedule New Schedule 2 substituted
-
-s 8
-
-## Schedule 2 High Court Rules
-
-## Part 5 Commencement of proceedings and filing of documents
-
-### Subpart 15 Registration of users for e-filing purposes
-
-<a id="DLM2804069"></a>
-
-#### 5.74 Interpretation
-
-In this subpart and in subpart 16, unless the context otherwise requires,—
-
-**e-file** means to file a document electronically (as those concepts are defined in rule 1.3)
-
-**formal undertaking** is an undertaking by a party or a party’s solicitor on the record to do or abstain from doing some specified thing
-
-**registered user** means a lawyer or a firm of lawyers registered to e-file documents under these rules
-
-**working hours** means hours, whether on the same day as that on which a document was received in a registry or on that day and the next day during which the registry of the court is open.
-
-<a id="DLM2804078"></a>
-
-#### 5.75 Registration procedure
-
-(1) A lawyer or a firm of lawyers may apply in writing to a Registrar for registration under this subpart.
-
-(2) The Registrar must register the applicant as a registered user if—
-
-- (a) the applicant has, in the Registrar’s opinion, instituted sufficient measures to prevent persons unauthorised by the applicant filing documents in the applicant’s name; and
-- (b) the applicant has nominated an acceptable electronic address for service; and
-- (c) the applicant’s name is sufficiently distinctive to avoid later confusion between the applicant and another firm or lawyer (including that part of a partnership that has an office in a different place).
-
-(3) The Registrar may require an applicant to supply the names of those persons who are, from time to time, authorised to e-file on behalf of the applicant.
-
-(4) No fee is chargeable for registration.
-
-(5) When granting the application the Registrar must—
-
-- (a) assign the registered user an electronic identity for use whenever a document is e-filed; and
-- (b) open an account in the name of the registered user.
-
-(6) The Registrar must keep a register recording the name, electronic address for service, and electronic identity of each registered user and the date of that user’s registration under this subpart.
-
-(7) The register kept under subclause (6) may be searched by or on behalf of a registered user.
-
-<a id="DLM2804079"></a>
-
-#### 5.76 Effect of registration
-
-(1) A registered user may e-file any document that complies with subpart 16.
-
-(2) A registered user may file any document in hard copy by physical lodgment (whether or not that document has already been e-filed).
-
-(3) If there is any difference between the content of an e-filed document and the filed hard-copy version of the same document, the hard-copy version prevails, and the document is treated as filed when it is physically lodged.
-
-<a id="DLM2804080"></a>
-
-#### 5.77 Renewal of registration
-
-Registration lasts 36 months and is then renewable.
-
-### Subpart 16 E-filing documents
-
-<a id="DLM2804081"></a>
-
-#### 5.78 Requirements for e-filing
-
-(1) A document may be e-filed if it complies with this rule.
-
-(2) An electronic communication sent with a document for e-filing must be authenticated by an electronic identity currently assigned by the Registrar.
-
-(3) A document that is e-filed, and any electronic communication by which the document is e-filed, must comply with the requirements set out in a practice note issued by the Chief Judge or by a list Judge for a particular registry of the court with the approval of the Chief Judge.
-
-(4) The practice note may also limit the number of documents that may be filed on a single occasion or in a stated period, and impose other requirements to ensure that electronic filing is convenient to registered users and efficient and reliable and causes no injustice to other parties.
-
-(5) A document that is e-filed other than in imaged form need not comply with the rules as to shape, size, and format in subpart 2 of this Part (formal requirements for documents).
-
-(6) A document that is e-filed in imaged form must comply with subpart 2 of this Part.
-
-(7) An e-filed document must be adequately labelled so that it is obvious what it is, for example, “Interlocutory application without notice for interim injunction”.
-
-(8) If, under these rules, a document can be filed only if it is signed or otherwise authenticated, use of the registered user’s electronic identity to authenticate the electronic communication sent with the document must be treated for all purposes as equivalent to that user’s signature or other authentication of that document.
-
-(9) This rule is subject to rule 5.81.
-
-<a id="DLM2804082"></a>
-
-#### 5.79 Provisional filing
-
-(1) An e-filed document must be treated as provisionally filed at the time it enters the information system designated for this purpose in the applicable practice note issued under rule 5.78(3), and that date and time must be recorded on the court file.
-
-(2) The Registrar or a Deputy Registrar must ensure that every provisionally filed document is checked to ensure it meets the requirements imposed by this subpart and by that practice note.
-
-(3) Checking must—
-
-- (a) be completed within 2 working hours of the provisional filing of an e-filed document; and
-- (b) comply with operational standards not conflicting with this subpart issued by the Ministry of Justice and available on request to registered users and any person considering registration under subpart 15 or the practice note issued under rule 5.78(3).
-
-<a id="DLM2804083"></a>
-
-#### 5.80 Acceptance of provisionally filed documents
-
-(1) Acceptance of a document by the Registrar or a Deputy Registrar must be recorded by dating and timing that acceptance and endorsing the document “Accepted for filing” and verifying that date, time, and endorsement.
-
-(2) The Registrar must immediately notify the registered user if an e-filed document is not accepted.
-
-(3) If an e-filed document is accepted it must be treated for all purposes as having been filed on the date and at the time when it is recorded as having been provisionally filed.
-
-(4) Upon acceptance of an e-filed document the Registrar must direct debit the registered user with the appropriate fee for that document.
-
-<a id="DLM2804084"></a>
-
-#### 5.81 Affidavits and formal undertakings
-
-(1) An affidavit or a formal undertaking may be e-filed if the e-filing complies with this rule.
-
-(2) If an affidavit or a formal undertaking is being e-filed, it must be transmitted to the court in imaged form.
-
-(3) Rule 5.78(2), (3), and (7) applies to the e-filing of an affidavit or a formal undertaking.
-
-(4) The original hard-copy form of the affidavit or formal undertaking, sworn or signed or authenticated as required by these rules, must be retained by the registered user,—
-
-- (a) if the affidavit or formal undertaking is filed in connection with an application under Part 18 or 19, or in a proceeding that does not go to trial, for 12 months from the date of e-filing:
-- (b) if it is filed in connection with a proceeding, and that proceeding goes to trial, until no appeal or further appeal from a judgment given in that proceeding is possible.
-
-(5) If uncertainty as to the content of an affidavit or formal undertaking arises, or a Judge considers that justice requires its production, the Judge, on application or on the Judge’s own initiative, may order that it be filed in court and served on the other party or parties in hard-copy form, and may make such order as to a further hearing as the Judge thinks just.
 
 **High Court Amendment Rules 2009**
 
@@ -28851,68 +27803,148 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 14 May 2009.
 
-**Immigration Act 2009**
+**Judicature (Judicial Matters) Amendment Act 2010**
 
-2009-11-16
+2010-03-22
 
 see section 2
 
-<a id="DLM2804091"></a>
+<a id="DLM2854123"></a>
 
 #### 1 Title
 
-This Act is the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+This Act is the [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md).
 
-<a id="DLM2804092"></a>
+<a id="DLM2854124"></a>
 
 #### 2 Commencement
 
-(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, except as provided in subsections (2) to (4).
+This Act comes into force on the day after the date on which it receives the Royal assent.
 
-(2) Sections 30, 31, 60, 100, 104, 111, 120, 149(1)(e), 278, 283 to 291, 312, and 400(l) come into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the date appointed under subsection (1)); and 1 or more orders may be made appointing different dates for different provisions.
+### Higher duties allowance for High Court Judges serving on Court of Appeal
 
-(3) Section 477 comes into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the second day after the date on which this Act receives the Royal assent).
+<a id="DLM2854127"></a>
 
-(4) Sections 475, 476, and 478 come into force on the day after the date on which this Act receives the Royal assent.
+#### 5 Allowances paid previously
 
-## Part 12 Repeals, transitional provisions, saving provisions, and related matters
+(1) This section applies to higher duties allowances paid out of public money before the commencement of this section to Judges who, for the periods in respect of which the allowances were paid,—
 
-### Subpart 1 Repeals and related matters
+- (a) were not Judges of the Court of Appeal holding office under section 57(2) of the Judicature Act 1908; but
+- (b) were under sections 58A to 58C or section 58F of that Act serving as a member of a criminal or civil division, or as a member of the Full Court, of the Court of Appeal.
 
-#### 406 Consequential amendments and repeals
+(2) Those allowances must be taken to be, and to always have been, as authorised and valid as allowances calculated, appropriated, and paid in accordance with sections 9A, 11, and 11A of the Judicature Act 1908 (as those sections are amended by section 4 of this Act).
 
-(1) The enactments listed in Schedule 3 are amended in the manner indicated in that schedule.
+**High Court Amendment Rules 2010**
 
-(2) The regulations, rules, and orders listed in Schedule 4 are amended in the manner indicated in that schedule.
+Anand Satyanand, Governor-General
 
-(3) The following Acts are repealed:
+**Order in Council**
 
-- (a) Air Facilitation Act 1993 (1993 No 6):
-- (b) Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100).
+At Wellington this 19th day of April 2010
 
-## Schedule 3 Enactments amended
+Present:<br>His Excellency the Governor-General in Council
 
-s 406(1)
+Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
-#### Judicature Act 1908 (1908 No 89)
+|  |
+| --- |
+| \_\_\_\_ |
 
-Section 56CA: repeal.
+**Rules**
+
+<a id="DLM2986706"></a>
+
+#### 1 Title
+
+These rules are the [High Court Amendment Rules 2010](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907100).
+
+<a id="DLM2986707"></a>
+
+#### 2 Commencement
+
+These rules come into force on 24 May 2010.
+
+<a id="DLM2986708"></a>
+
+#### 5 Transitional provision
+
+(1) Costs in a proceeding commenced after the coming into force of these rules must be determined in accordance with the High Court Rules as amended by these rules.
+
+(2) Costs in a proceeding commenced before the coming into force of these rules must be determined,—
+
+- (a) in the case of a step in the proceeding taken before the coming into force of these rules, in accordance with the High Court Rules as in force immediately before the coming into force of these rules:
+- (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with the High Court Rules as amended by these rules.
+
+(3) For the purposes of subclause (2), a step in a proceeding described in the first column of Schedule 2 of these rules is taken on the date appearing opposite that step in the second column of that schedule.
+
+<a id="DLM2986711"></a>
+
+## Schedule 2 Dates on which steps taken for purposes of rule 5(3)
+
+r 5
+
+| **Step in proceeding** |  | **Date on which step taken** |
+| --- | --- | --- |
+| 1 | A step that requires the filing of a document or a number of documents | The date on which the document or the first of the documents is filed |
+| 2 | Appearance in court or in chambers for each day or part of a day | The date of the actual appearance |
+| 3 | Production of documents for inspection | The date on which the affidavit listing those documents is filed |
+| 4 | Inspection of documents | The date on which the affidavit listing those documents is filed |
+| 5 | Preparation for hearing | The first day of the hearing or, if the hearing does not eventuate, the hearing date allocated |
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 22 April 2010.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 23 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 24 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[High Court Amendment Rules 2010](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907100) (SR 2010/88)
 
 [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) (2010 No 7)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 [High Court Amendment Rules (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486529) (SR 2009/334)
 
@@ -28924,19 +27956,9 @@ This eprint has not been officialised. For more information about officialisatio
 
 [Judicature (High Court Rules) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (2008 No 90)
 
-[High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405500) (SR 2008/196)
-
 Juries Amendment Act 2008 (2008 No 40): [sections 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238), [19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
 
-[High Court (Property Law Act 2007) Amendment Rules 2007](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061639) (SR 2007/386)
-
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
-
-[High Court Amendment Rules (No 4) 2007](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974332) (SR 2007/325)
-
-[High Court Amendment Rules (No 3) 2007](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974153) (SR 2007/314)
-
-[High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058) (SR 2007/313)
 
 [Judicature Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) (2007 No 3)
 
@@ -28966,8 +27988,6 @@ Employment Relations Amendment Act (No 2) 2004 (2004 No 86): [section 72](../200
 
 [Judicature Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) (2004 No 45)
 
-[High Court Amendment Rules 2003](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM216867) (SR 2003/280)
-
 Supreme Court Act 2003 (2003 No 53) [sections 43–45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), [48(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
@@ -28976,7 +27996,7 @@ State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/jo
 
 [Judicature Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) (2002 No 68)
 
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [sections 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442), [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
 
 [Judicature Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) (2001 No 83)
 
@@ -28993,8 +28013,6 @@ Acts and Regulations Publication Amendment Act 1999 (1999 No 111): [section 8](h
 Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88): [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md)
 
 [Judicature Amendment Act (No 2) 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/87-judicature-amendment-act-no-2-1999.md) (1999 No 87)
-
-Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 [Judicature Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) (1999 No 36)
 
@@ -29065,8 +28083,6 @@ Mental Health Act 1969 (1969 No 16): section 129(4), (7)
 Guardianship Act 1968 (1968 No 63): sections 35(1), 36(1)
 
 Judicature Amendment Act (No 2) 1968 (1968 No 59)
-
-Judicature Amendment Act 1968 (1968 No 18)
 
 [Judicature Amendment Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/62-judicature-amendment-act-1965.md) (1965 No 62)
 
