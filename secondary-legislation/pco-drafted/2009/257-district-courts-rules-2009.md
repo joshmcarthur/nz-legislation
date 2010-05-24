@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2010-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 24 May 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These Rules are administered by the Ministry of Justice.
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the Arbitration Act 1996, [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002, and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)) with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -17542,13 +17542,19 @@ Signature:
 
 [r 4.4](#DLM2300471)
 
-**Note:** The following are the appropriate daily recovery rates for the categories of proceedings referred to in rule 4.3.
+<details><summary>Amendment history</summary>
 
-| **Category of proceedings referred to in rule 4.3** | **Appropriate daily recovery rate ($)** |
+- Schedule 2: substituted, on 24 May 2010, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) of the District Courts Amendment Rules 2010 (SR 2010/89).
+
+</details>
+
+**Note**: The following are the appropriate daily recovery rates for the categories of proceedings referred to in [rule 4.3](#DLM2300469).
+
+| **Category of proceedings referred to in rule 4.3** | **Appropriate daily recovery rate** |
 | --- | --- |
-| Category 1 proceedings | $860 per day |
-| Category 2 proceedings | $1,280 per day |
-| Category 3 proceedings | $1,900 per day |
+| Category 1 proceedings | $1,000 per day |
+| Category 2 proceedings | $1,500 per day |
+| Category 3 proceedings | $2,220 per day |
 
 <a id="DLM2301015"></a>
 
@@ -17652,15 +17658,76 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 3 September 2009.
 
-These rules are administered by the Ministry of Justice.
+**District Courts Amendment Rules 2010**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 19th day of April 2010
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 122 of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
+
+**Rules**
+
+<a id="DLM2997206"></a>
+
+#### 1 Title
+
+These rules are the [District Courts Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md).
+
+<a id="DLM2997207"></a>
+
+#### 2 Commencement
+
+These rules come into force on 24 May 2010.
+
+<a id="DLM2997209"></a>
+
+#### 5 Transitional provision
+
+(1) Costs in a proceeding commenced after the coming into force of these rules must be determined in accordance with the principal rules as amended by these rules.
+
+(2) Costs in a proceeding commenced before the coming into force of these rules must be determined,—
+
+- (a) in the case of a step in the proceeding taken before the coming into force of these rules, in accordance with the principal rules as in force immediately before the coming into force of these rules:
+- (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with the principal rules as amended by these rules.
+
+(3) For the purposes of subclause (2), a step in a proceeding described in the first column of Schedule 2 of these rules is taken on the date appearing opposite that step in the second column of that schedule.
+
+(4) For the purposes of rule 17.2.2 of the principal rules, these rules apply to proceedings commenced before the commencement of the principal rules and pending or in progress on the commencement of these rules as if—
+
+- (a) the references to Schedule 2 in rule 4 and in Schedule 1 of these rules referred to Schedule 2 of the District Courts Rules 1992 (as in force immediately before their revocation); and
+- (b) the references in subclause (2) of this rule to the principal rules referred to the District Courts Rules 1992; and
+- (c) the references in Schedule 1 of these rules to rule 4.3 referred to rule 47 of the District Courts Rules 1992.
+
+<a id="DLM2997219"></a>
+
+## Schedule 2 Dates on which steps taken for purposes of rule 5(3)
+
+r 5
+
+| **Step in proceeding** |  | **Date on which step taken** |
+| --- | --- | --- |
+| 1 | A step that requires the filing of a document or a number of documents | The date on which the document or the first of the documents is filed |
+| 2 | Appearance in court or in chambers for each day or part of a day | The date of the actual appearance |
+| 3 | Production of documents for inspection | The date on which the list of those documents is filed |
+| 4 | Inspection of documents | The date on which the list of those documents is filed |
+| 5 | Preparation for hearing | The first day of the hearing or, if the hearing does not eventuate, the date set down for hearing |
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 22 April 2010.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 24 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -17670,7 +17737,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -17698,6 +17765,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) (SR 2010/89)
 
 [District Courts Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) (SR 2009/359)
 
