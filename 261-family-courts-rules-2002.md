@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 27 May 2010
 
 Silvia Cartwright, Governor-General
 
@@ -110,6 +110,18 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989.
 
 SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<a id="DLM3004201"></a>
+
+#### 5A Limited application of District Courts Rules 2009
+
+A rule in the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) does not apply to proceedings in a Family Court unless that rule is specifically applied by these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A: inserted, on 27 May 2010, by [rule 4](../2010/97-family-courts-amendment-rules-2010.md#DLM2912045) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM144109"></a>
 
@@ -780,13 +792,14 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 
 If an application is made under one of the following family law Acts, [rule 36](#DLM144700) is subject to provisions in that Act that affect who must be served with the application:
 
-- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, [sections 15A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, [sections 15A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
 - (ab) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384) (*see*, for example, [section 20(2)](../../../act/public/2004/102-civil-union-act-2004.md#DLM323432) of that Act):
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467) (*see*, for example, [section 10(1)](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM435301) of that Act):
 - (c) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027) (*see*, for example, [section 19(2)](../../../act/public/1955/92-marriage-act-1955.md#DLM292302) of that Act).
 
 <details><summary>Amendment history</summary>
 
+- Rule 38(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 38(ab): inserted, on 26 April 2005, by [section 46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
@@ -1057,6 +1070,103 @@ The following rules apply in respect of affidavits:
 
 - Rule 52(2): substituted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+
+</details>
+
+### Fixing date and time for hearing of application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
+<a id="DLM3004205"></a>
+
+#### 52A Judge may require Registrar to fix date and time for hearing of application
+
+(1) A Judge may, at any time on his or her own initiative, direct the Registrar to fix a date and time for the hearing of an application.
+
+(2) After a Judge gives a direction under subclause (1), the Registrar must—
+
+- (a) make inquiries with the parties to obtain an estimate of the duration of the hearing of the application, if an estimate is required; and
+- (b) fix a date and time for the hearing of the application; and
+- (c) give notice of the date and time of the hearing of the application to—
+  - (i) the parties; and
+  - (ii) any person (not being a party) who has filed a notice of intention to appear.
+
+<details><summary>Amendment history</summary>
+
+- Rule 52A: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
+<a id="DLM3004206"></a>
+
+#### 52B Parties may require Registrar to fix date and time for hearing of application
+
+(1) This rule applies if—
+
+- (a) the time has expired for the filing of—
+  - (i) a notice of defence; or
+  - (ii) a notice of intention to appear; and
+- (b) a request for the convening of any of the following conferences has been disposed of:
+  - (i) a mediation conference:
+  - (ii) a settlement conference:
+  - (iii) a judicial conference.
+
+(2) The Registrar must fix a date and time for the hearing of an application if there is filed an application for fixture in [form G 17](#DLM2512095) that is signed by, or on behalf of, all parties.
+
+(3) The Registrar may fix a date and time for the hearing of an application even though the application for fixture is not signed by all of the parties if the Registrar is satisfied that the parties who have not signed the application—
+
+- (a) have refused to do so; and
+- (b) have no reasonable reason for that refusal.
+
+(4) A Registrar who fixes a date and time under subclause (2) or (3) must note on the application for fixture that he or she has done so.
+
+(5) The Registrar must give notice of the date and time of the hearing of the application to—
+
+- (a) the parties; and
+- (b) any person (not being a party) who has filed a notice of intention to appear.
+
+<details><summary>Amendment history</summary>
+
+- Rule 52B: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
+<a id="DLM3004207"></a>
+
+#### 52C Parties to give Registrar information affecting duration of hearing
+
+After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#DLM3004206), the parties must, without delay, give the Registrar all available information affecting the earlier estimate of the duration of the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 52C: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
+<a id="DLM3004208"></a>
+
+#### 52D Only certain steps may be taken after notice of hearing date given
+
+(1) After the Registrar has given notice of the date and time fixed for the hearing of an application, a party may only do the following:
+
+- (a) file—
+  - (i) an application for leave under subclause (2):
+  - (ii) an application under [rule 14](#DLM144164) for directions:
+  - (iii) an application under [rule 78](#DLM144769) to amend a document:
+- (b) file and serve—
+  - (i) a notice under [rule 169](#DLM146702) requiring a deponent to attend the hearing for cross-examination:
+  - (ii) further particulars in compliance with a notice issued under [rule 139](#DLM145670):
+- (c) comply with any direction or order of the court.
+
+(2) No other step in the proceeding may be taken by a party except with the leave of a Judge granted on the application of that party.
+
+<details><summary>Amendment history</summary>
+
+- Rule 52D: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
 
@@ -2675,10 +2785,16 @@ SR 1992/109 [r 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) If the respondent in the proceedings fails to comply with a notice given under subclause (1) or an order made under subclause (3), the court may order—
 
-- (a) that the respondent be deemed to have admitted the particulars in the application or notice of defence to which the order for further particular applies; or
+- (a) that the respondent be deemed to have admitted the particulars in the application or notice of defence to which the order for further particulars applies; or
 - (b) that the respondent is allowed to defend the proceedings only on any terms the court thinks fit.
 
 SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
+
+<details><summary>Amendment history</summary>
+
+- Rule 139(5)(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 ### Discovery and inspection of documents
 
@@ -2718,12 +2834,17 @@ SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
 - (a) the extent of the discovery required; and
 - (b) the reasons for the discovery.
 
+(2A) On receipt of an application made in accordance with subclauses (1) and (2), the court may order the party referred to in subclause (1)(a) to file an affidavit stating—
+
+- (a) whether certain documents or classes of documents are or have been in that party's possession, custody, or power; and
+- (b) if the party had the documents or classes of documents but has now parted with the documents or classes of documents, when the party did so and what became of the documents or classes of documents.
+
 (3) An order for discovery—
 
 - (a) must be in [form G 15](#DLM150160) (order for discovery of documents); and
-- (b) must be served by the applicant on the party to whom it is issued.
+- (b) must be served by the applicant on the party against whom the order is made.
 
-(4) A party against whom an order for discovery has been issued must, within 10 working days after the service of the order or any further time the court may allow on an interlocutory application for the purpose,—
+(4) A party against whom an order for discovery is made must, within 10 working days after the service of the order or any further time the court may allow on an interlocutory application for the purpose,—
 
 - (a) file an affidavit of documents in [form G 16](#DLM150160) (affidavit of documents); and
 - (b) serve a copy of the affidavit of documents on every other party to the proceeding who has filed an address for service.
@@ -2731,6 +2852,14 @@ SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
 (5) If the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), nothing in this rule limits the application of the secrecy provisions of that Act or the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342).
 
 SR 1992/58 [r 39](../1992/58-child-support-rules-1992.md#DLM153267)
+
+<details><summary>Amendment history</summary>
+
+- Rule 141(2A): inserted, on 27 May 2010, by [rule 6(1)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 141(3)(b): substituted, on 27 May 2010, by [rule 6(2)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 141(4): amended, on 27 May 2010, by [rule 6(3)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM145674"></a>
 
@@ -3148,7 +3277,7 @@ SR 1992/109 [r 518](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The written notice may be by way of a letter to the opposite party's lawyer.
 
-(3) The party giving the written notice must, no later than the fourth working day before the hearing,—
+(3) The party giving the written notice must, no later than 5 working days after receiving notice of the date and time fixed for the hearing of the application,—
 
 - (a) serve it on the opposite party:
 - (b) serve a copy of it on any other party to the proceedings:
@@ -3159,6 +3288,12 @@ SR 1992/109 [r 518](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (5) The party served with the notice may compel the deponent's attendance for cross-examination by a witness summons under [rule 50](#DLM144727).
 
 SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 169(3): amended, on 27 May 2010, by [rule 7](../2010/97-family-courts-amendment-rules-2010.md#DLM2912054) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 ### Other evidentiary matters
 
@@ -3189,7 +3324,7 @@ SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (f) [3.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—failure to appear:
 - (g) [3.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—deposition as evidence.
 
-(2) In applying [DCRs 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) in accordance with subclause (1), the reference in [DCR 3.24.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) to a witness summons under [DCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) must be read as a reference to a witness summons under DCR 50.
+(2) In applying [DCRs 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) in accordance with subclause (1), the reference in [DCR 3.24.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) to a witness summons under [DCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) must be read as a reference to a witness summons under [rule 50](#DLM144727).
 
 (3) The fact that an examination is pending under [DCRs 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), as applied to proceedings in a court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
 
@@ -3200,6 +3335,7 @@ SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Rule 171 heading: amended, on 1 November 2009, by [rule 14(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 171(1): substituted, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 171(2): substituted, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 171(2): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 171(3): amended, on 1 November 2009, by [rule 14(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
@@ -3212,7 +3348,7 @@ SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) [3.70.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—authority to take affidavits in places outside New Zealand:
 - (b) [3.70.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—meaning of authenticated deposition:
-- (c) [3.70.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—admissibility of authenticated desposition.
+- (c) [3.70.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—admissibility of authenticated deposition.
 
 (2) However, in proceedings under [section 145](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459) of the Family Proceedings Act 1980 (which relates to applications for maintenance by applicants residing in Convention countries), subclause (1) is subject to [section 150](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41814) of that Act.
 
@@ -3222,6 +3358,7 @@ SR 1996/148 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Rule 172 heading: amended, on 1 November 2009, by [rule 15(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 172(1): substituted, on 1 November 2009, by [rule 15(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 172(1)(c): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
 
@@ -3409,7 +3546,7 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 - (i) permit a party to administer interrogatories:
 - (j) with the consent of the parties, make an order for settlement relating to the application that has the same effect as if it were an order made under [rule 179](#DLM146714):
 - (k) issue any warrant or summons:
-- (l) fix a time and place for the hearing of the proceedings:
+- (l) direct the Registrar to fix a date, time, and place for the hearing of the proceedings:
 - (m) determine which witnesses may give oral evidence in support:
 - (n) if the proceedings relate to or include an application under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944),—
   - (i) appoint a person under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of that Act to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court; or
@@ -3419,6 +3556,7 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 <details><summary>Amendment history</summary>
 
 - Rule 175D: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175D(2)(l): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
 
@@ -3510,6 +3648,20 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (b) is the only matter arising out of a settlement conference that is admissible as evidence in a court or before a person acting judicially.
 
 SR 1992/109 [r 438(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<a id="DLM3004225"></a>
+
+#### 179A Settlement conference becomes judicial conference if issues in dispute cannot be settled
+
+(1) If the Judge presiding over a settlement conference is satisfied that the issues in dispute between the parties or intended parties cannot be settled, the Judge must, as soon as practicable, indicate to the persons attending the conference that he or she has formed that view.
+
+(2) When an indication has been given under subclause (1), the settlement conference becomes a judicial conference and the Judge may make any orders and directions that a Judge may make under [rule 175D](#DLM2524740).
+
+<details><summary>Amendment history</summary>
+
+- Rule 179A: inserted, on 27 May 2010, by [rule 8](../2010/97-family-courts-amendment-rules-2010.md#DLM2912055) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM146715"></a>
 
@@ -5244,6 +5396,25 @@ SR 1989/295 [r 20(1)](../1989/295-children-young-persons-and-their-families-rule
 
 SR 1989/295 [r 23](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132424)
 
+<a id="DLM3004228"></a>
+
+#### 292A Mediation conference becomes judicial conference if agreement cannot be reached
+
+(1) If the Judge presiding over a mediation conference is satisfied that no agreement can be reached on a solution for the problem in respect of which the exercise of the court's jurisdiction is sought, the Judge must, as soon as practicable, indicate to the persons attending the conference that he or she has formed that view.
+
+(2) When an indication has been given under subclause (1), the mediation conference becomes a judicial conference and the Judge may make any orders and directions that a Judge may make under [rule 295A](#DLM2524778).
+
+(3) When a mediation conference becomes a judicial conference, any of the following persons present must leave the conference room if requested to do so by the Judge:
+
+- (a) the child or young person who is the subject of the proceedings in respect of which the mediation conference was held:
+- (b) any other person who is not referred to in [rule 294(3)](#DLM147599).
+
+<details><summary>Amendment history</summary>
+
+- Rule 292A: inserted, on 27 May 2010, by [rule 9](../2010/97-family-courts-amendment-rules-2010.md#DLM2912057) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
 <a id="DLM147598"></a>
 
 #### 293 Change of Judge after mediation conference
@@ -6381,6 +6552,20 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 SR 1981/261 [r 29](../1981/261-family-proceedings-rules-1981.md#DLM76316)
 
+<a id="DLM3004232"></a>
+
+#### 349A Mediation conference becomes judicial conference if agreement cannot be reached
+
+(1) If the Judge presiding over a mediation conference is satisfied that no agreement between the parties can be reached on any of the matters in issue, the Judge must, as soon as practicable, indicate to the persons attending the conference that he or she has formed that view.
+
+(2) When an indication has been given under subclause (1), the mediation conference becomes a judicial conference and the Judge may make any orders and directions that the Judge may make under [rule 175D](#DLM2524740).
+
+<details><summary>Amendment history</summary>
+
+- Rule 349A: inserted, on 27 May 2010, by [rule 10](../2010/97-family-courts-amendment-rules-2010.md#DLM2912059) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
+
 <a id="DLM148299"></a>
 
 #### 350 Change of Judge after mediation conference
@@ -6426,7 +6611,9 @@ SR 1981/261 [r 32](../1981/261-family-proceedings-rules-1981.md#DLM76321)
 
 #### 352 Fixing date and time for hearing: notice of defence filed
 
-(1) If a respondent has filed a notice of defence to an application (other than one under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act) under either of the Acts, no date and time may be fixed for the hearing of the application except on the filing in the court of an application for a fixture in [form G 17](#DLM150160).
+(1) This rule applies where a respondent has filed a notice of defence to an application under either of the Acts (except an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980).
+
+(1A) Unless a Judge in a particular case orders otherwise, the Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
 
 (2) However, the Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
 
@@ -6445,6 +6632,8 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 <details><summary>Amendment history</summary>
 
+- Rule 352(1): substituted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(5): added, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 352(6): added, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -8067,7 +8256,7 @@ I, \[*full name of applicant*\], apply for \[*state precisely the nature of the 
 
 This application is made without notice because \[*state reason(s) why the application is made without notice*\].
 
-This application is made on the grounds that \[*specify the grounds on which the application is made, following the wording of the Act as closely as maybe, and referring to any authority relied on.*\]
+This application is made on the grounds that \[*specify the grounds on which the application is made, following the wording of the Act as closely as may be, and referring to any authority relied on.*\]
 
 \_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
@@ -8084,6 +8273,12 @@ This application is filed by \[*full name*\], whose address for service is \[*ad
 I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 6: amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM2512085"></a>
 
@@ -8438,23 +8633,30 @@ This notice requires you, within 7 working days after the date on which this not
 
 ###### (General heading—Form G 2)
 
-**To** the applicant (*or* respondent)
+**To** \[*name of applicant or respondent*\]
 
-You are ordered to file an affidavit stating whether certain documents are in your possession or power, or whether they have been in your possession or power.
+- (1) You are ordered to file an affidavit stating—
+  - (a) whether certain documents or certain classes of documents are or have been in your possession, custody, or power; and
+  - (b) if you had the documents or classes of documents but have now parted with the documents or classes of documents, when you did so and what became of the documents or classes of documents.
+- (2) The documents or classes of documents in relation to which discovery is required are as follows: \[*specify*\].
+- (3) You must file the affidavit within 10 days of being served with this order.
+- (4) You must serve a copy of the affidavit on \[*full name and address for service of all other parties who have filed an address for service*\].
 
-The specific matters in relation to which discovery of documents is required are as follows:
+Date:
 
-\[*specify*
+Signature:
 
-- 1 \_\_\_\_
-- 2 \_\_\_\_
-- 3 \_\_\_\_ *etc*\].
+(Registrar/Deputy Registrar\*)
 
-The affidavit must be filed within 10 working days of service of this order on you.
+|  |
+| --- |
+| \*Select one |
 
-You must serve a copy of the affidavit on \[*full name*\], the party who applied for this order.
+<details><summary>Amendment history</summary>
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+- Schedule 1 form G 15: substituted, on 27 May 2010, by [rule 13](../2010/97-family-courts-amendment-rules-2010.md#DLM2912063) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM2512094"></a>
 
@@ -10027,7 +10229,7 @@ The order(s) made is (*or* are) as follows:
 
 \*The child support ordered to be paid under this order must be credited against the respondent's (*or* applicant's) liability to pay child support under the formula assessment for any period for which this order relates, and, for that purpose,—
 
-- (\*(a) the child support ordered to be paid under this order has a annual value of $\[*specify*\], and the annual rate of child support payable under any relevant formula assessment must be reduced by that amount (but not in a child support year below the minimum annual rate for that year under [section 72(1)(a)](../../../act/public/1991/142-child-support-act-1991.md#DLM254334) of the Act).
+- (\*(a) the child support ordered to be paid under this order has an annual value of $\[*specify*\], and the annual rate of child support payable under any relevant formula assessment must be reduced by that amount (but not in a child support year below the minimum annual rate for that year under [section 72(1)(a)](../../../act/public/1991/142-child-support-act-1991.md#DLM254334) of the Act).
 - (\*(b) the child support ordered to be paid under this order must count for \[*specify*\]% of the annual rate of child support payable under any relevant formula assessment.
 
 **or**
@@ -10041,6 +10243,12 @@ The order(s) made is (*or* are) as follows:
 The period to which this order relates begins on \[*date*\] and ends with \[*date*\].
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 16 paragraph (a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM2512532"></a>
 
@@ -13924,7 +14132,7 @@ The applicant has made an application to the court, and this order has been made
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
+\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the court as soon as possible.
 
 \*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
 
@@ -14033,6 +14241,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 ###### Office hours
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 22: amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+
+</details>
 
 <a id="DLM2512594"></a>
 
@@ -19928,9 +20142,9 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 27 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -19940,7 +20154,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -19968,6 +20182,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Amendment Rules 2010](../2010/97-family-courts-amendment-rules-2010.md#DLM2912038) (SR 2010/97)
 
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
