@@ -10,9 +10,9 @@ gazetted: "2006-12-14"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2009-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2010-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2009
+**Version as at:** 27 May 2010
 
 Anand Satyanand, Governor-General
 
@@ -352,14 +352,14 @@ SR 2005/339 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Advice, assistance, services, or technical training are of the specified kind for the purposes of subclauses (1) to (3) if they are related to the provision, manufacture, maintenance, or use of specified goods that are—
 
-- (a) arms; and
+- (a) arms; or
 - (b) WMD and ballistic missile-related goods.
 
 SR 2005/339 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(4)(a): substituted, on 10 September 2009, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 14(4)(a): substituted, on 27 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/95-united-nations-sanctions-democratic-peoples-republic-of-north-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of North Korea) Amendment Regulations 2010 (SR 2010/95).
 
 </details>
 
@@ -610,9 +610,9 @@ Date of notification in *Gazette*: 14 December 2006.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 10 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 27 May 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -622,7 +622,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -650,6 +650,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[United Nations Sanctions (Democratic People's Republic of North Korea) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/95-united-nations-sanctions-democratic-peoples-republic-of-north-korea-amendment.md) (SR 2010/95)
 
 [United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) (SR 2009/216)
 
