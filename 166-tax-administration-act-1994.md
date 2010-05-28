@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 28 May 2010
 
 **Assent:** 20 December 1994
 
@@ -4806,13 +4806,14 @@ A natural person who derives income in an income year for providing personal ser
 
 - (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
 - (b) the taxable income of the person does not exceed $14,000 for the tax year; and
-- (c) tax is withheld at the rate of 12.5% from the personal service rehabilitation payment; and
+- (c) tax is withheld at the rate of 10.5% or 12.5% from the personal service rehabilitation payment; and
 - (d) the person is not required to furnish a return of income under [section 33A(1)](#DLM351039) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
 
 <details><summary>Amendment history</summary>
 
 - Section 33C: inserted, on 1 July 2008, by [section 198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33C(b): amended, on 1 July 2008, by [section 11(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33C(c): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 73(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 33C(c): amended, on 1 April 2009, by [section 11(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33C(c): amended, on 1 July 2008, by [section 11(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -8544,6 +8545,9 @@ tax credit + ( (final instalment - parental tax credit) × 13/14).
   - (i) is satisfied that such information is readily available in the Department; and
   - (ii) considers it reasonable and practicable to give that information.
 - (lb) communicating, to a person who is named under [section RP 18](../2007/97-income-tax-act-2007.md#DLM1520539) of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
+- (lc) communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
+  - (i) whether the person is listed as a tax agent:
+  - (ii) any decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
 - (m) publishing a product ruling issued under [Part 5A](#DLM353678).
 - (mb) publishing a list of organisations that are approved organisations:
 - (mc) publishing the name of a company that has given the Commissioner a notice under section [EX 33B(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or (2)(b) of the Income Tax Act 2004:
@@ -8603,6 +8607,7 @@ tax credit + ( (final instalment - parental tax credit) × 13/14).
 - Section 81(4)(lb): inserted, on 26 March 2003, by [section 106](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186724) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)(lb): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 81(4)(lb): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 81(4)(lc): inserted, on 19 December 2007, by [section 220(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(mb): inserted, on 1 October 2006, by [section 230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(mc): inserted, on 1 April 2007, by [section 189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -19382,6 +19387,11 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) is outstanding from the 2008–09 tax year; and
 - (b) is tax payable under [section MF 5(2)](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
 
+(1D) The Commissioner must write off an amount, not exceeding $30, of outstanding tax to the extent to which the amount––
+
+- (a) is outstanding from the 2010–11 tax year; and
+- (b) is tax payable under [section MF 5(2)](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
+
 (2) The Commissioner must write off outstanding tax that cannot be recovered in the following situations:
 
 - (a) bankruptcy:
@@ -19415,6 +19425,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C: inserted, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
 - Section 177C(1B): inserted (with effect from 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect from 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C(1D): inserted (with effect on 1 April 2010), on 28 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 177C(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5B): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -22662,7 +22673,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -22671,6 +22682,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Budget Measures) Act 2010 (2010 No 27): [73(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135), [100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206)
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): [sections 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md)
 
