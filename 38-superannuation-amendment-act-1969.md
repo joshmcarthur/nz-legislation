@@ -9,9 +9,9 @@ assent: "1969-09-18"
 
 # Government Superannuation Fund Amendment Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 28 May 2010
 
 **Assent:** 18 September 1969
 
@@ -115,6 +115,24 @@ Every retiring allowance, annual allowance, and annuity payable under the princi
 <details><summary>Amendment history</summary>
 
 - Section 3 was substituted, as from 25 December 1986, by section [34](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100537) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+
+</details>
+
+<a id="DLM3013001"></a>
+
+#### 3A Additional payments for period 1 October 2010 to 27 April 2011
+
+(1) Every person entitled to receive any retiring allowance, annual allowance, or annuity described in [section 3](#DLM392082) is entitled to be paid by the Government Superannuation Fund Authority, from any money paid to the Authority by the Crown for the purpose, an additional amount equal to 2.02% of any amount of the allowance or annuity payable to him or her under the principal Act in respect of the period commencing on 1 October 2010 and ending on the close of 27 April 2011.
+
+(2) An additional amount payable to a person under subsection (1)—
+
+- (a) must be paid by the Authority on the date or dates the Authority in its discretion decides; and
+- (b) must be disregarded for the purpose of calculating an annual adjustment under this Act; but
+- (c) must for all other purposes be treated as a payment of the person's retiring allowance, annual allowance, or annuity.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3](../2010/28-government-superannuation-fund-amendment-act-1969-amendment-act-2010.md#DLM2988106) of the Government Superannuation Fund Amendment Act 1969 Amendment Act 2010 (2010 No 28).
 
 </details>
 
@@ -392,12 +410,16 @@ Section [7](#DLM392096)
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Amendment Act 1969. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Government Superannuation Fund Amendment Act 1969. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Government Superannuation Fund Amendment Act 1969 Amendment Act 2010](../2010/28-government-superannuation-fund-amendment-act-1969-amendment-act-2010.md#DLM2988100) (2010 No 28)
 
 Government Superannuation Fund Amendment Act 2009 (2009 No 2): [section 3](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407)
