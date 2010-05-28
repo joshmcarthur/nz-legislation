@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 28 May 2010
 
 **Assent:** 1 November 2007
 
@@ -4482,6 +4482,39 @@ amount , business , deduction , depreciation loss , income , income year , tradi
 amount , deduction , dispose , income , income year , motor vehicle , pay , temporary building
 
 2004 No 35 s [FC 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM3019315"></a>
+
+#### CG 8 Capital contributions
+
+**When this section applies**
+
+(1) This section applies for the income year (the **first year**) in which a person derives a capital contribution and for the 9 income years after that first year.
+
+**Income**
+
+(2) For an income year, the amount given by the following formula is income of the person derived in that income year:
+
+|  |
+| --- |
+| capital contribution |
+| 10. |
+
+**Definition of item in formula**
+
+(3) In the formula, **capital contribution** is the capital contribution that the person derives in the first year.
+
+**Exception**
+
+(4) This section does not apply for the capital contribution if the person has chosen, in accordance with [section DB 64(1)(c)](#DLM3019326) (Capital contributions), to apply section DB 64 instead.
+
+amount , capital contribution , income , income year , return of income
+
+<details><summary>Amendment history</summary>
+
+- Section CG 8: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 75(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1512844"></a>
 
@@ -13242,6 +13275,42 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 </details>
 
+### Capital contributions
+
+<details><summary>Amendment history</summary>
+
+- Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 76(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
+<a id="DLM3019326"></a>
+
+#### DB 64 Capital contributions
+
+**When this section applies**
+
+(1) This section applies if,––
+
+- (a) a person has derived a capital contribution after 20 May 2010; and
+- (b) in the absence of this section, the person would be allowed a deduction for an amount of depreciation loss for an item of depreciable property for which the capital contribution is a contribution (*see*: definition of **capital contribution**); and
+- (c) the person has chosen to apply this section in a return of income for the income year in which the capital contribution is derived.
+
+**Deduction**
+
+(2) For the purposes of quantifying the amount of depreciation loss for the income year under [subpart EE](#DLM1514489) (Depreciation), the item's adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of the capital contribution.
+
+**Links with subpart DA**
+
+(3) This section overrides the general permission.
+
+adjusted tax value , amount , capital contribution , deduction , general permission , income , income year , return of income
+
+<details><summary>Amendment history</summary>
+
+- Section DB 64: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 76(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
 <a id="DLM1513757"></a>
 
 ### Subpart DC Employee or contractor expenditure
@@ -21199,9 +21268,15 @@ The following property is not **depreciable property**:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
 
-deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
+building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
 
 2004 No 35 s [EE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 7 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514515"></a>
 
@@ -21346,9 +21421,15 @@ depreciable property
 
 (6) A person has the amount of depreciation loss calculated under [section EE 50(9)](#DLM1514670) for a disposal or event to which the subsection applies.
 
-adjusted tax value , amount , business , depreciable property , depreciation loss , dispose , income year , petroleum-related depreciable property
+building , adjusted tax value , amount , business , depreciable property , depreciation loss , dispose , income year , petroleum-related depreciable property
 
 2004 No 35 s [EE 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 11 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 ### Methods
 
@@ -21786,9 +21867,15 @@ amount , deduction , depreciation , income year , plant variety rights
 
 (3) Subsection (1)(a), (c), and (d) are overridden by [section EE 32](#DLM1514609).
 
-depreciable property , economic rate , estimated residual market value , excluded depreciable property , fixed life intangible property
+building , depreciable property , economic rate , estimated residual market value , excluded depreciable property , fixed life intangible property
 
 2004 No 35 s [EE 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 26 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514588"></a>
 
@@ -21829,9 +21916,15 @@ depreciable property , economic rate , estimated residual market value , exclude
 
 (6) In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
+building , Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
 
 2004 No 35 s [EE 25B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 27 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514593"></a>
 
@@ -21872,9 +21965,15 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 
 (6) Despite subsection (1), a person who before 19 May 2005 enters into a binding contract for the purchase or construction of a building must apply to the building the economic rate for the kind of the building determined under [EZ 23](#DLM1516061).
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
+building , Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
 
 2004 No 35 s [EE 25C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 28 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514598"></a>
 
@@ -21954,13 +22053,14 @@ diminishing value rate , economic rate , international aircraft , minibus , stra
 - (b) **cost** is the cost of items of the kind to which the formula is applied:
 - (c) **estimated useful life** is defined in [section EE 63](#DLM1514727).
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated residual market value , estimated useful life , excluded depreciable property , fixed life intangible property
+building , Commissioner , depreciable property , diminishing value rate , economic rate , estimated residual market value , estimated useful life , excluded depreciable property , fixed life intangible property
 
 2004 No 35 s [EE 25E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EE 30(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 118](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400289) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 30 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -21970,11 +22070,11 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 
 **What this section is about**
 
-(1) This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under [section FL 2(2)](#DLM1516621) (Treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections [EE 33](#DLM1514611) and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)).
+(1) This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under [section FL 2(2)](#DLM1516621) (Treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections [EE 33](#DLM1514611) and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)). Subsection (2) specifies the annual rate for the item if the person acquires it, or enters into a binding contract for the purchase or construction of it, on or before 20 May 2010, and subsection (3) specifies the annual rate for the item if subsection (2) does not apply and the person acquires it, or enters into a binding contract for the purchase or construction of it, after 20 May 2010.
 
-**Rate**
+**Rate for item acquired on or before 20 May 2010**
 
-(2) The rate is 1 of the following:
+(2) The rate, if the person acquires the item, or enters into a binding contract for the purchase or construction of the item, on or before 20 May 2010, is 1 of the following:
 
 - (a) the item's economic rate, special rate, or provisional rate, for an item not described in either paragraph (b) or (c):
 - (b) the item's economic rate, special rate, or provisional rate, multiplied by 1.2, for an item that—
@@ -21984,14 +22084,27 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
   - (iv) is not an international aircraft:
 - (c) a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft.
 
-acquire , annual rate , depreciable property , diminishing value rate , economic rate , excluded depreciable property , fixed life intangible property , income year , international aircraft , New Zealand , straight-line rate
+**Rate for item acquired after 20 May 2010**
+
+(3) The rate, if subsection (2) does not apply and the person acquires the item, or enters into a binding contract for the purchase or construction of the item, after 20 May 2010, is 1 of the following:
+
+- (a) the item's economic rate, special rate, or provisional rate, for an item not described in paragraph (b):
+- (b) a diminishing value rate of 15% or a straight-line rate of 10% for an international aircraft.
+
+acquire , annual rate , building , depreciable property , diminishing value rate , economic rate , excluded depreciable property , fixed life intangible property , income year , international aircraft , New Zealand , straight-line rate
 
 2004 No 35 s [EE 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EE 31(1): amended (with effect on 20 May 2010), on 28 May 2010, by [section 77(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 31(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 77(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 31(2): amended (with effect on 20 May 2010), on 28 May 2010, by [section 77(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 119(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400290) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EE 31(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 119(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400290) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 31(3) heading: added (with effect on 20 May 2010), on 28 May 2010, by [section 77(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 31(3): added (with effect on 20 May 2010), on 28 May 2010, by [section 77(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 31 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -22014,9 +22127,15 @@ acquire , annual rate , depreciable property , diminishing value rate , economic
 
 (3) The person must make an election under subsection (2) in the person’s return of income for the 2005–06 tax year.
 
-depreciable property , depreciation loss , economic depreciation rate , income year , return of income , tax year
+building , depreciable property , depreciation loss , economic depreciation rate , income year , return of income , tax year
 
 2004 No 35 s [EE 26B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 32 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514611"></a>
 
@@ -22100,9 +22219,9 @@ acquire , amount , deduction , depreciation loss , income year , legal life
 
 (1) A special rate or a provisional rate is set for an item of depreciable property under sections 91AAG to 91AAJ of the Tax Administration Act 1994.
 
-**No special rate for excluded depreciable property**
+**No special rate for excluded depreciable property, special excluded depreciable property, or building**
 
-(2) A special rate may not be set for an item of excluded depreciable property.
+(2) A special rate may not be set for an item of excluded depreciable property, an item of special excluded depreciable property, or a building.
 
 **No provisional rate for fixed life intangible property or excluded depreciable property**
 
@@ -22110,18 +22229,20 @@ acquire , amount , deduction , depreciation loss , income year , legal life
 
 **Exception**
 
-(4) Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
+(4) [Section FA 11B(7)](#DLM1695906) (Adjustments for certain operating leases) overrides this section.
 
-Dear QA-er — can you please link section FA 11B for me when you get to it? Ta. (CB)
-
-depreciable property , excluded depreciable property , fixed life intangible property , provisional rate , special rate
+building , depreciable property , excluded depreciable property , fixed life intangible property , provisional rate special excluded depreciable property special rate
 
 2004 No 35 s [EE 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EE 35(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 78(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 35(2): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 78(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 35(4) heading: inserted, on 1 April 2008, by [section 356](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172448) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 35(4): inserted, on 1 April 2008, by [section 356](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172448) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 35 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 35 list of defined terms **special excluded depreciable property**: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 78(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -22168,8 +22289,15 @@ amount , deduction , depreciation loss , economic rate , income year , provision
 
 (3) For income years following the income year in which the person makes the improvement,—
 
-- (a) a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5):
+- (a) a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5), if paragraph (ab) does not apply:
+- (ab) a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if––
+  - (i) the person makes the improvement, or enters into a binding contract for the purchase or construction of the improvement, after 20 May 2010; and
+  - (ii) the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
 - (b) a person who uses the pool method for the item that was improved must apply subsections (6) and (7).
+
+**Improvement compulsorily treated as separate item**
+
+(3B) For the purposes of subsection (3)(ab), a person must treat the improvement as a separate item of depreciable property.
 
 **Improvement treated as separate item**
 
@@ -22195,9 +22323,24 @@ amount , deduction , depreciation loss , economic rate , income year , provision
 - (a) the pool’s adjusted tax value is increased by the improvement’s adjusted tax value on the date it is included in the pool; and
 - (b) the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in [section EE 21(5)](#DLM1514561).
 
-adjusted tax value , depreciable property , diminishing value method , improvement , income year , maximum pooling value , pool , pool method , straight-line method
+adjusted tax value , building , depreciable property , diminishing value method , grandparented structure , improvement , income year , international aircraft  , maximum pooling value , New Zealand , pool , pool method , straight-line method
 
 2004 No 35 s [EE 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 37(3)(a): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 79(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(a): substituted (with effect on 30 July 2009), on 28 May 2010, by [section 79(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 79(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(ab): inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms **international aircraft**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms **New Zealand**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 79(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514633"></a>
 
@@ -22298,9 +22441,15 @@ acquire , amount , assessable income , business , deduction , depreciable proper
 
 (6) The item’s adjusted tax value at the end of the income year is zero.
 
-adjusted tax value , amount , assessable income , associated person , business , depreciable property , depreciation loss , dispose , geothermal energy proving period , income year , pool method
+adjusted tax value , amount , assessable income , associated person , building , business , depreciable property , depreciation loss , dispose , geothermal energy proving period , income year , pool method
 
 2004 No 35 s [EE 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 39 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 ### Transfers of depreciable property: associated persons and certain amalgamations
 
@@ -22647,7 +22796,24 @@ amount , assessable income , business , deduction , depreciation loss , geotherm
 (1) For the purposes of [section EE 44](#DLM1514649), if the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs, the lesser of the following amounts is the amount of depreciation recovery income derived by the person for the income year in which the disposal or the event occurs:
 
 - (a) the amount by which the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs; and
-- (b) the total of the amounts of depreciation loss for which the person has been allowed deductions for the item including, for an item to which [section CZ 11](#DLM1513526) (Recovery of deductions for software acquired before 1 April 1993) applies, any deduction allowed for its acquisition.
+- (b) the amount given by subsections (1B) and (1C).
+
+**Amount for subsection (1)(b)**
+
+(1B) The amount for the purposes of subsection (1)(b) is given by the following formula:
+
+|  |
+| --- |
+| item depreciation loss + CZ 11 item amount + DB 64 item amount. |
+|  |
+
+**Definition of items in formula**
+
+(1C) In the formula in subsection (1B),—
+
+- (a) **item depreciation loss** is the total of the amounts of depreciation loss for which the person has been allowed deductions for the item:
+- (b) **CZ 11 item amount** is the amount of any deduction allowed for the acquisition of the item, for the person, if the item is one to which [section CZ 11](#DLM1513526) (Recovery of deductions for software acquired before 1 April 1993) applies:
+- (c) **DB 64 item amount** is the amount of the capital contribution for the item, for the person, if the item is one to which [section DB 64](#DLM3019326) (Capital contributions) applies.
 
 **Amount of depreciation loss**
 
@@ -22664,9 +22830,21 @@ amount , assessable income , business , deduction , depreciation loss , geotherm
   - (iii) as a result of the storm event that occurred during the month of July 2004 in the Bay of Plenty area; and
 - (c) the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
-acquire , adjusted tax value , amount , consideration , deduction , depreciation loss , depreciation recovery income , dispose , income , income year
+acquire , adjusted tax value , amount , building , capital contribution , consideration , deduction , depreciation loss , depreciation recovery income , dispose , income , income year
 
 2004 No 35 s [EE 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 48(1)(b): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 80(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms **capital contribution**: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514662"></a>
 
@@ -22997,9 +23175,15 @@ amount , deduction , depreciation loss
 
 (2) **Base value** is the item’s market value when the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
-acquire , amount , assessable income , business , deduction , depreciation loss , income year , petroleum-related depreciable property
+acquire , amount , assessable income , building , business , deduction , depreciation loss , income year , petroleum-related depreciable property
 
 2004 No 35 s [EE 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 58 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514713"></a>
 
@@ -23110,14 +23294,14 @@ acquire , adjusted tax value , amount , assessable income , associated person , 
 
 **1995–96 income year or later**
 
-(2) The rate is the rate set by [section EE 31(2)(a) or (b)](#DLM1514607) if both the following apply to the item:
+(2) The rate is the rate set by [section EE 31(2)(a)](#DLM1514607) or (b), or by section EE 31(3)(a), as applicable, if both the following apply to the item:
 
 - (a) the person acquires it in their 1995–96 income year or a later income year; and
 - (b) the item is not dealt with in any of subsections (3) to (5).
 
 **1995–96 income year or later: international aircraft**
 
-(3) The rate is the rate set by [section EE 31(2)(c)](#DLM1514607) if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
+(3) The rate is the rate set by [section EE 31(2)(c)](#DLM1514607), or by section EE 31(3)(b), as applicable, if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
 
 **Fixed life intangible property**
 
@@ -23144,18 +23328,19 @@ acquire , adjusted tax value , amount , assessable income , associated person , 
 
 **Exception**
 
-(8) Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
+(8) [Section FA 11B(7)](#DLM1695906) (Adjustments for certain operating leases) overrides this section.
 
-QA-er: can you link Section FA 11B for me? Thanks (CB)
-
-acquire , annual rate , depreciable property , excluded depreciable property , fixed life intangible property , income year , international aircraft , own
+acquire , annual rate , building , depreciable property , excluded depreciable property , fixed life intangible property , income year , international aircraft , own
 
 2004 No 35 s [EE 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by [section 81(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by [section 81(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(8) heading: inserted, on 1 April 2008, by [section 358](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172450) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 61(8): inserted, on 1 April 2008, by [section 358](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172450) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -23272,9 +23457,15 @@ depreciable property , maximum pooling value
 - (a) is wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income; or
 - (b) to the extent to which it is not wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income, is used in a way that is subject to fringe benefit tax.
 
-acquire , adjusted tax value , assessable income , business , Commissioner , depreciable property , fringe benefit tax , income year , maximum pooling value , own , poolable property
+acquire , adjusted tax value , assessable income , building , business , Commissioner , depreciable property , fringe benefit tax , income year , maximum pooling value , own , poolable property
 
 2004 No 35 s [EE 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 66 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514741"></a>
 
@@ -23327,9 +23518,15 @@ In this Act,—
 
 **straight-line rate** means the rate that a person using the straight-line method applies to an item of depreciable property.
 
-acquire , adjusted tax value , amount , depreciable intangible property , depreciable property , depreciation loss , depreciation method , diminishing value method , diminishing value rate , economic rate , estimated residual market value , estimated useful life , fixed life intangible property , improvement , income year , international aircraft , legal life , New Zealand , own , pay , petroleum , petroleum-related depreciable property , plant variety rights , pool , pool method , property , provisional rate , special rate , straight-line method , straight-line rate
+acquire , adjusted tax value , amount , building , depreciable intangible property , depreciable property , depreciation loss , depreciation method , diminishing value method , diminishing value rate , economic rate , estimated residual market value , estimated useful life , fixed life intangible property , improvement , income year , international aircraft , legal life , New Zealand , own , pay , petroleum , petroleum-related depreciable property , plant variety rights , pool , pool method , property , provisional rate , special rate , straight-line method , straight-line rate
 
 2004 No 35 s [EE 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 67 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1514775"></a>
 
@@ -36391,9 +36588,15 @@ amount , associated person , Commissioner , depreciation loss , pay , relationsh
 - (a) the item’s economic rate; or
 - (b) the pre-1993 depreciation rate described in [section EZ 14](#DLM1516029), if the person chooses it under that section.
 
-annual rate , depreciable property , economic rate , excluded depreciable property , fixed life intangible property , income year
+annual rate , building , depreciable property , economic rate , excluded depreciable property , fixed life intangible property , income year
 
 2004 No 35 s [EZ 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 13 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1516029"></a>
 
@@ -36444,9 +36647,15 @@ section 108 rate + section 108A rate + section 113A rate.
 
 (9) **Section 113A rate** is the rate of supplementary deduction under section 113A of the Income Tax Act 1976 for which the item was eligible for the 1992–93 tax year.
 
-Commissioner , diminishing value rate , income year , return of income , standard balance date , straight-line rate , tax year
+building , Commissioner , diminishing value rate , income year , return of income , standard balance date , straight-line rate , tax year
 
 2004 No 35 s [EZ 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 14 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1516035"></a>
 
@@ -55942,7 +56151,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 (3) The person has a tax credit equal to an amount that is the lesser of—
 
-- (a) $292.50; and
+- (a) $269.10; and
 - (b) an amount calculated using the formula in subsection (4).
 
 **Formula**
@@ -55951,7 +56160,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 |  |  |
 | --- | --- |
-| (net income resident passive − income) × | 12.5 |
+| (net income resident passive − income) × | 11.5 |
 | 100. |  |
 
 **Definition of items in formula**
@@ -55967,8 +56176,10 @@ amount , income , net income , resident passive income , tax credit , tax year
 
 <details><summary>Amendment history</summary>
 
+- Section LC 3(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 3(3)(a): amended, on 1 April 2009, by [section 26(2)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 3(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 3(4) formula: amended, on 1 April 2009, by [section 26(2)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(4) formula: amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -56000,7 +56211,7 @@ amount , income , net income , resident passive income , tax credit , tax year
 (3) In the formula in subsection (2),—
 
 - (a) **person’s net income** is—
-  - (i) $728, if the net income of the person for the tax year is less than $6,241; or
+  - (i) $669.76, if the net income of the person for the tax year is less than $6,241; or
   - (ii) an amount calculated using the formula in subsection (4), if the net income of the person for the tax year is $6,241 or more:
 - (b) **weekly periods** is the number of periods of 1 week for which the person is engaged in full-time work.
 
@@ -56008,7 +56219,7 @@ amount , income , net income , resident passive income , tax credit , tax year
 
 (4) The formula referred to in subsection (3)(a)(ii) is—
 
-$728 − ((person’s net income − $6,240) × 0.20).
+$669.76 − ((person’s net income − $6,240) × 0.184).
 
 **Definition of item in formula**
 
@@ -56020,6 +56231,9 @@ amount , civil union partner , de facto partner , engaged in fulltime work , net
 
 <details><summary>Amendment history</summary>
 
+- Section LC 4(3)(a)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(b)(i)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section LC 4(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 60(1)(b)(ii)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 4(4) formula: amended (with effect on 1 April 2008), on 6 October 2009, by [section 317(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -59794,30 +60008,29 @@ amount , family scheme income , income , year
 
 **When this section applies**
 
-(1) This section applies for the purposes of determining the amount that represents the family scheme income of a person for an income year if—
+(1) This section applies when a person carries on 1 or more businesses in the income year (each separate business, a single **family scheme activity**).
 
-- (a) the person carries on 1 or more businesses in the income year; and
-- (b) the person derives an amount of income that would be their net income or net loss for the income year if the carrying on of the business or businesses were their only source of assessable income.
+**Ignore income and deductions for net loss activity**
 
-**Calculation for each business**
+(2) The income and deductions for a person's family scheme activity for an income year are ignored when calculating the person's family scheme income for the year if, treating the person as having only the income and deductions of that activity, the person would have a net loss for that year.
 
-(2) The amount that would be the net income or the net loss of the person for the income year must be calculated for each business.
+**Modification of what counts as 1 family scheme activity**
 
-**Net loss**
+(3) For the purposes of applying subsection (2), and despite subsection (1), 2 or more family scheme activities may be treated as a single business activity, if the Commissioner considers that the 2 or more activities are of the kind that are normally carried on in association with each other.
 
-(3) If a calculation referred to in subsection (2) is a net loss, the amount is treated as zero.
+**Apportionment of deductions between family scheme activities**
 
-**Depreciation of asset used in more than 1 business**
+(4) For the purposes of applying subsection (2) as modified by subsection (3), deductions that relate to an asset used in carrying on 2 or more family scheme activities must be appropriately apportioned between the activities on the basis of the use of that asset in those 2 or more activities.
 
-(4) If, in the income year, an asset of the person is used in more than 1 business carried on by the person, the person must allocate expenditure or amounts of depreciation loss appropriately in relation to the use of the asset.
-
-**Businesses may be treated as single business**
-
-(5) The Commissioner may treat 2 or more businesses carried on by the person in the income year as a single business if the Commissioner considers that the businesses are of the kind that are normally carried on in association with each other.
-
-amount , assessable income , business , Commissioner , depreciation loss , family scheme income , income , income year , net income , net loss
+business , deduction , family scheme income , income , income year , net loss
 
 2004 No 35 s [KD 1(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section MB 3: substituted (with effect on 1 April 2008), on 28 May 2010 (applying for the 2008–09 and later income years), by [section 92(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981173) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
 
 <a id="DLM1518465"></a>
 
@@ -60380,13 +60593,13 @@ amount , child tax credit , Commissioner , family credit abatement , family tax 
 (4) **Prescribed amount** is the sum of the following amounts:
 
 - (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
-  - (i) $4,487, if the child is younger than 16:
-  - (ii) $5,198, if the child is 16 or older:
+  - (i) $4,532, if the child is younger than 16:
+  - (ii) $5,251, if the child is 16 or older:
   - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
 - (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
-  - (i) $3,119, if the child is younger than 13:
-  - (ii) $3,557, if the child is 13, 14, or 15:
-  - (iii) $4,651, if the child is 16 or older:
+  - (i) $3,151, if the child is younger than 13:
+  - (ii) $3,593, if the child is 13, 14, or 15:
+  - (iii) $4,698, if the child is 16 or older:
   - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
   - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
 
@@ -60410,14 +60623,19 @@ amount , child , dependent child , entitlement period , family tax credit , prin
 
 - Section MD 3 heading: amended, on 1 April 2008, by [section 468(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by [section 468(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 3(4)(a)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MD 3(4)(a)(i): amended, on 1 April 2009, by [section 5(2)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(a)(ii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MD 3(4)(a)(ii): amended, on 1 April 2009, by [section 5(2)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MD 3(4)(b)(i): amended, on 1 April 2009, by [section 5(2)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(ii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MD 3(4)(b)(ii): amended, on 1 April 2009, by [section 5(2)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(iii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(e)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MD 3(4)(b)(iii): amended, on 1 April 2009, by [section 5(2)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(iii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(7): amended, on 1 April 2008, by [section 468(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -60919,7 +61137,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $20,800:
+- (a) **prescribed amount** is $21,008:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -60942,6 +61160,7 @@ amount , civil union partner , de facto partner , entitlement period , full-time
 
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 1(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 62(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section ME 1(3)(a): amended, on 1 April 2010 (applying in respect of the 2010–11 tax year and later), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md) of the Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367).
 - Section ME 1(3)(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) of the Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -61345,6 +61564,216 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 </details>
 
+<a id="DLM3018812"></a>
+
+#### MF 4D Calculation of instalments: 1 April 2010 to 30 September 2010
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit), or as applicable, sections MD 1 and [ME 1](#DLM1518564) (Minimum family tax credit) for the period starting on 1 April 2010 and finishing on 30 September 2010.
+
+**Family tax credit formula: section MD 3**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the **family tax credit**, the following formula:
+
+|  |  |
+| --- | --- |
+| prescribed amount × | days |
+| 365. |  |
+
+**Definition of items in formula in subsection (2)**
+
+(3) The items in the formula are defined in subsections (4) and (5).
+
+**Prescribed amount**
+
+(4) **Prescribed amount** is the sum of the following amounts:
+
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
+  - (i) $4,487, if the child is younger than 16:
+  - (ii) $5,198, if the child is 16 or older:
+  - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
+  - (i) $3,119, if the child is younger than 13:
+  - (ii) $3,557, if the child is 13, 14, or 15:
+  - (iii) $4,651, if the child is 16 or older:
+  - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
+  - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
+
+**Days**
+
+(5) **Days** is the number of days in the entitlement period.
+
+**When another person cares for dependent child**
+
+(6) A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?).
+
+**Family credit abatement formula: section MD 13**
+
+(7) The instalments for the relevant tax credit are calculated using, for the calculation of the **family credit abatement**, the following formula:
+
+|  |  |
+| --- | --- |
+| full-year abatement × | days |
+| 365. |  |
+
+**Definition of items in formula in subsection (7)**
+
+(8) In the formula,—
+
+- (a) **full-year abatement** is,—
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess:
+- (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559) (Person receiving protected family tax credit).
+
+**When 56-day period includes 31 March**
+
+(9) If a person who qualifies under [section MC 2](#DLM1518477) receives instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
+
+- (a) instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
+- (b) instalments of the parental tax credit received in the second tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year.
+
+**Relationship with subject matter**
+
+(10) [Sections MD 14 to MD 16](#DLM1518559) (which relate to family credit abatement), with necessary modifications, apply to the calculation of the **family credit abatement** in subsection (7).
+
+**Minimum family tax credit formula: section ME 1**
+
+(11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
+
+|  |  |
+| --- | --- |
+| prescribed amount – net family scheme income × | weekly periods |
+| 52. |  |
+
+**Definition of items in formula in subsection (11)**
+
+(12) In the formula,—
+
+- (a) **prescribed amount** is $20,800:
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+  - (i) the person; or
+  - (ii) their spouse, civil union, or de facto partner; or
+  - (iii) the person and their spouse, civil union, or de facto partner:
+- (c) **weekly periods** is the number of periods of 1 week in the entitlement period for which the person is a full-time earner.
+
+**Relationship with subject matter**
+
+(13) [Sections ME 2](#DLM1518572) (Meaning of employment for this subpart) and [ME 3](#DLM1686886), with necessary modifications, apply to the calculation of the **minimum family tax credit** in subsection (11).
+
+amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner ,  minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4D: inserted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 63(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
+<a id="DLM3018817"></a>
+
+#### MF 4E Calculation of instalments: 1 October 2010 to 31 March 2011
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit), or as applicable, sections MD 1 and [ME 1](#DLM1518564) (Minimum family tax credit) for the period starting on 1 October 2010 and finishing on 31 March 2011.
+
+**Family tax credit formula: section MD 3**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the **family tax credit**, the following formula:
+
+|  |  |
+| --- | --- |
+| prescribed amount × | days |
+| 365. |  |
+
+**Definition of items in formula in subsection (2)**
+
+(3) The items in the formula are defined in subsections (4) and (5).
+
+**Prescribed amount**
+
+(4) **Prescribed amount** is the sum of the following amounts:
+
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
+  - (i) $4,578, if the child is younger than 16:
+  - (ii) $5,303, if the child is 16 or older:
+  - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
+  - (i) $3,182, if the child is younger than 13:
+  - (ii) $3,629, if the child is 13, 14, or 15:
+  - (iii) $4,745, if the child is 16 or older:
+  - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
+  - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
+
+**Days**
+
+(5) **Days** is the number of days in the entitlement period.
+
+**When another person cares for dependent child**
+
+(6) A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?).
+
+**Family credit abatement formula: section MD 13**
+
+(7) The instalments for the relevant tax credit are calculated using, for the calculation of the **family credit abatement**, the following formula:
+
+|  |  |
+| --- | --- |
+| full-year abatement × | days |
+| 365. |  |
+
+**Definition of items in formula in subsection (7)**
+
+(8) In the formula,—
+
+- (a) **full-year abatement** is,—
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess:
+- (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559) (Person receiving protected family tax credit).
+
+**When 56-day period includes 31 March**
+
+(9) If a person who qualifies under [section MC 2](#DLM1518477)receives instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
+
+- (a) instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
+- (b) instalments of the parental tax credit received in the second tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year.
+
+**Relationship with subject matter**
+
+(10) [Sections MD 14 to MD 16](#DLM1518559) (which relate to family credit abatement), with necessary modifications, apply to the calculation of the **family credit abatement** in subsection (7).
+
+**Minimum family tax credit formula: section ME 1**
+
+(11) The instalments for the relevant tax credit are calculated using, for the calculation of the **minimum family tax credit**, the following formula:
+
+|  |  |
+| --- | --- |
+| prescribed amount – net family scheme income × | weekly periods |
+| 52. |  |
+
+**Definition of items in formula in subsection (11)**
+
+(12) In the formula,—
+
+- (a) **prescribed amount** is $21,216:
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+  - (i) the person; or
+  - (ii) their spouse, civil union, or de facto partner; or
+  - (iii) the person and their spouse, civil union, or de facto partner:
+- (c) **weekly periods** is the number of periods of 1 week in the entitlement period for which the person is a full-time earner.
+
+**Relationship with subject matter**
+
+(13) [Sections ME 2](#DLM1518572) (Meaning of employment for this subpart) and [ME 3](#DLM1686886), with necessary modifications, apply to the calculation of the **minimum family tax credit** in subsection (11).
+
+amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner ,  minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4E: inserted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 63(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
 <a id="DLM1518593"></a>
 
 #### MF 5 Recovery of overpaid tax credit
@@ -61419,11 +61848,12 @@ amount , Commissioner , family scheme , income tax liability , notice of entitle
 
 (1) The Governor-General may, by Order in Council,—
 
-- (a) increase the amounts appearing as items in the formulas for family tax credit listed in [section MD 3(3)](#DLM1518515) (Calculation of family tax credit) and the amount of the threshold set out in [MD 13(3)](#DLM1518553) (Calculation of family credit abatement) by amounts that—
-  - (i) correspond to the movement in the quarterly all groups index number of the New Zealand Consumers Price Index:
+- (a) increase the amounts appearing as items in the formulas for family tax credit listed in [section MD 3(3)](#DLM1518515) (Calculation of family tax credit) by amounts that—
+  - (i) correspond to the movement in the New Zealand Consumers Price Index:
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (b) increase the amounts appearing as items in the formula for the in-work tax credit set out in [section MD 10(3)](#DLM1518534) (Calculation of in-work tax credit):
 - (c) increase the amount appearing as an item in the formula for the parental tax credit set out in [section MD 12(3)](#DLM1518546) (Calculation of parental tax credit):
+- (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
 - (d) increase the amount appearing as an item in the formula for the minimum family tax credit in [section ME 1(3)](#DLM1518564) (minimum family tax credit):
 - (e) replace [schedule 31](#DLM1523391) (Annualised equivalent amount for [Part M](#DLM1518405)).
 
@@ -61431,8 +61861,19 @@ amount , Commissioner , family scheme , income tax liability , notice of entitle
 
 (2) An Order in Council under subsection (1)(a),—
 
-- (a) in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
-- (b) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+- (a) in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
+- (b) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+
+**How movement in CPI determined**
+
+(2B) For the purposes of subsections (1)(a)(i) and (2)(a) and (b), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+
+- (a) the number that, when the period started, was the most recent quarterly index number of—
+  - (i) the New Zealand Consumers Price Index all groups, if the period starts before 29 April 2010; and
+  - (ii) the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period starts after 28 April 2010:
+- (b) the number that, when the period ended, was the most recent quarterly index number of—
+  - (i) the New Zealand Consumers Price Index all groups, if the period ends before 29 April 2010; and
+  - (ii) the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
 
 **Timing of Order in Council**
 
@@ -61455,10 +61896,17 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 
 <details><summary>Amendment history</summary>
 
+- Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(2)(a): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 35](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328076) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MF 7(2)(b): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by [section 489(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **family support**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -77341,11 +77789,11 @@ tax on all-inclusive pay – tax on cash pay.
 
 **Exception for shareholder-employees and persons with attributed income**
 
-(4) If the employer has an exception for an employee under [section RD 52](#DLM1520105) in a tax year, and the employer pays FBT at the rate of 49% of the taxable value of the attributed fringe benefits under [RD 52(3)(a)](#DLM1520105), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
+(4) If the employer has an exception for an employee under [section RD 52](#DLM1520105) in a tax year, and the employer pays FBT at the rate of 45.99% of the taxable value of the attributed fringe benefits under [RD 52(3)(a)](#DLM1520105), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
 
 **Further option**
 
-(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 61.29% on the taxable value of the attributed fringe benefits.
+(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 55.04% on the taxable value of the attributed fringe benefits.
 
 amount , employee , employer , FBT , fringe benefit , pay , tax year
 
@@ -77354,6 +77802,8 @@ amount , employee , employer , FBT , fringe benefit , pay , tax year
 <details><summary>Amendment history</summary>
 
 - Section RD 50(3)(a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 50(4): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 64(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 50(5): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 64(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 50(5): amended, on 1 April 2009, by [section 29(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
@@ -77446,8 +77896,8 @@ amount , associated person , dividend , employee , employer , extra pay , FBT , 
 
 (3) The employer must either—
 
-- (a) pay FBT at the rate of 49% of the taxable value of the fringe benefits attributed for the tax year, and apply sections [RD 50](#DLM1520086) and RD 51 to the benefits in the next tax year; or
-- (b) pay FBT at the rate of 61.29% of the taxable value of the fringe benefits attributed for the tax year.
+- (a) pay FBT at the rate of 45.99% of the taxable value of the fringe benefits attributed for the tax year, and apply sections [RD 50](#DLM1520086) and RD 51 to the benefits in the next tax year; or
+- (b) pay FBT at the rate of 55.04% of the taxable value of the fringe benefits attributed for the tax year.
 
 company , employee , employer , FBT , fringe benefit , income , income year , pay , salary or wages , shareholder-employee , tax year
 
@@ -77455,6 +77905,8 @@ company , employee , employer , FBT , fringe benefit , income , income year , pa
 
 <details><summary>Amendment history</summary>
 
+- Section RD 52(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 65(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 52(3)(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 65(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 52(3)(b): amended, on 1 April 2009, by [section 30(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
@@ -77488,8 +77940,8 @@ company , employee , employer , FBT , fringe benefit , income , income year , pa
 
 (4) The employer must calculate FBT for the final quarter of the tax year on the annual taxable value of the pooled fringe benefits—
 
-- (a) at the rate of 61% for the first pool; and
-- (b) at the rate of 49% for the second pool.
+- (a) at the rate of 55.04% for the first pool; and
+- (b) at the rate of 45.99% for the second pool.
 
 associated person , employee , employer , employment-related loan , FBT , fringe benefit , group of persons , life insurer , major shareholder , quarter , subsidised transport , tax year
 
@@ -77497,7 +77949,9 @@ associated person , employee , employer , employment-related loan , FBT , fringe
 
 <details><summary>Amendment history</summary>
 
+- Section RD 53(4)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 66(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 53(4)(a): amended, on 1 April 2009, by [section 31(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 53(4)(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 66(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -77637,7 +78091,10 @@ amount , associated person , employee , employer , FBT , fringe benefit , GST , 
 
 **Rate for all quarters**
 
-(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of 61% of the taxable value of a fringe benefit for each of the 4 quarters of a tax year.
+(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of––
+
+- (a) 61% of the taxable value of a fringe benefit for each of the first 2 quarters of a tax year:
+- (b) 49.25% of the taxable value of a fringe benefit for each of the last 2 quarters of a tax year.
 
 **Replacing final quarter calculation**
 
@@ -77649,6 +78106,7 @@ amount , Commissioner , employer , FBT , fringe benefit , pay , quarter , tax ye
 
 <details><summary>Amendment history</summary>
 
+- Section RD 58(1): substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 67(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 58(1): amended, on 1 April 2009, by [section 6(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764924) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
@@ -77663,11 +78121,14 @@ amount , Commissioner , employer , FBT , fringe benefit , pay , quarter , tax ye
 
 **First three quarters**
 
-(2) The employer may pay FBT for any or all of the first 3 quarters of a tax year at 49% of the taxable value of a fringe benefit.
+(2) The employer may pay FBT for any or all of the first 2 quarters of a tax year at 49% of, and, for the 3rd quarter, at 43% of, the taxable value of a fringe benefit.
 
 **Alternate rate**
 
-(3) The employer must pay FBT at the rate of 61% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 49% under subsection (2).
+(3) The employer must pay FBT at the rate of––
+
+- (a) 61% of the taxable value of a fringe benefit for any of the first 2 quarters of a tax year for which they do not pay at the rate of 49% under subsection (2):
+- (b) 49% of the taxable value of a fringe benefit for the 3rd quarter of a tax year for which they do not pay at the rate of 43% under subsection (2).
 
 **Final quarter**
 
@@ -77683,6 +78144,8 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 
 <details><summary>Amendment history</summary>
 
+- Section RD 59(2): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 68(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 59(3): substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 68(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(3): amended, on 1 April 2009, by [section 7(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764925) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
@@ -77712,7 +78175,7 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
 
-- (a) at the rate of 61% of the taxable value of a fringe benefit; or
+- (a) at the rate of 55.04% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant income year the total pay of each employee under sections [RD 50](#DLM1520086) and RD 53.
 
 **Replacing rate with calculated liability**
@@ -77737,6 +78200,7 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 - Section RD 60(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 517(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 517(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(2)(b): amended, on 1 April 2009, by [section 18(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 69(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 60(3)(a): amended, on 1 April 2009, by [section 8(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764926) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 517(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 517(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -77766,7 +78230,7 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the tax year in which they make their election and in later tax years either—
 
-- (a) at the rate of 61% of the taxable value of a fringe benefit; or
+- (a) at the rate of 55.04% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant tax year the total pay of each employee under sections [RD 50](#DLM1520086) and RD 53.
 
 **Replacing rate with calculated amount**
@@ -77790,6 +78254,7 @@ amount of tax , business , Commissioner , employee , employer , employer's super
 - Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 518(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 518(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended, on 1 April 2009, by [section 19](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825919) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended, on 1 April 2009, by [section 9(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764927) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 518(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 518(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -82324,6 +82789,8 @@ In this Act, unless the context requires otherwise,—
 
 **broodmare** means a broodmare that is bloodstock
 
+**building**, in [subparts EE](#DLM1514489) and [EZ](#DLM1515972), does not include a grandparented structure
+
 **building society** is defined in [section 2](../1965/22-building-societies-act-1965.md#DLM367774) of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767)
 
 **business**—
@@ -82353,7 +82820,14 @@ In this Act, unless the context requires otherwise,—
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of a company, and when a stapled debt security ceases to be a share
 
-**capital contribution** is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+**capital contribution** —
+
+- (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that––
+  - (i) is paid by a person (the **payer**) to a person (the **recipient**) under an agreement between them that is not a contract of insurance; and
+  - (ii) is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
+  - (iii) is not income of the recipient, ignoring [section CG 8](#DLM3019315); and
+  - (iv) is paid, under the express terms and conditions of the agreement, as a contribution for depreciable property owned or to be acquired by the recipient:
+- (b) is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
 **capital limitation** is defined in [section DA 2(1)](#DLM1513558) (General limitations)
 
@@ -83673,6 +84147,15 @@ In this Act, unless the context requires otherwise,—
 - (b) the company carries on a business, and the total amount of the company’s finance-related deductions allocated to the income year before the current income year (the **previous income year**) is—
   - (i) zero, because no deductions are allocated to the previous income year; or
   - (ii) less than 50% of the company’s total deductions allocated to the previous income year, calculated as if the company were not part of the group and determined under [section FM 3](#DLM1516630) (Liability of consolidated groups and group companies)
+
+**grandparented structure** means, for a person, any item on the following list, if the person acquired the item, or entered into a binding contract for the purchase or construction of the item, on or before 30 July 2009:
+
+- (a) barns, including barns (drying):
+- (b) carparks (buildings):
+- (c) chemical works:
+- (d) fertiliser works:
+- (e) powder drying buildings:
+- (f) site huts
 
 **grant-related suspensory loan** means a loan—
 
@@ -86467,8 +86950,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent income**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(22)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **capital contribution**: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 96(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **capital contribution**: inserted, on 1 April 2008, by [section 23(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -86573,6 +87058,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **government screen production payment**: inserted, on 6 October 2009, by [section 557(86)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **grey list company**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(88)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grey list dividend**: repealed (with effect on 30 June 2008), on 6 October 2009, by [section 557(89)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -89098,14 +89584,15 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 | Row | Range of dollar in taxable income | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $14,000 | 0.125 |
-| 2 | $14,001 – $48,000 | 0.210 |
-| 3 | $48,001 – $70,000 | 0.330 |
-| 4 | $70,001 upwards | 0.380 |
+| 1 | $0 – $14,000 | 0.1150 |
+| 2 | $14,001 – $48,000 | 0.1925 |
+| 3 | $48,001 – $70,000 | 0.3150 |
+| 4 | $70,001 upwards | 0.3550 |
 | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part A table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 71(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981128) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 1 Part A table 1: substituted, on 1 April 2009, by [section 10(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764928) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 1 Part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by [section 7(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328020) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -89181,14 +89668,15 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $12,250 | 0.1429 |
-| 2 | $12,251 – $39,110 | 0.2658 |
-| 3 | $39,111 – $53,850 | 0.4925 |
-| 4 | $53,851 upwards | 0.6129 |
-| How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+| 1 | $0 – $12,390 | 0.1299 |
+| 2 | $12,391 – $39,845 | 0.2384 |
+| 3 | $39,846 – $54,915 | 0.4599 |
+| 4 | $54,916 upwards | 0.5504 |
+| How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under [section RD 51](#DLM1520091), and apply the relevant rate for the dollar in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part C table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 72(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981131) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 1 Part C table 1: substituted, on 1 April 2009, by [section 11(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764932) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 1 Part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by [section 8(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328025) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -108918,7 +109406,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -108927,6 +109415,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Budget Measures) Act 2010 (2010 No 27): [59(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [60(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107), [61(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108), [62(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109), [63(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [64(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121), [65(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122), [66(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123), [67(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124), [68(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125), [69(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126), [70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127), [71(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981128), [72(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981131), [75](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [76](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144), [77(1)-(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149), [78](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150), [79](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151), [80](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152), [81(1), (2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157), [84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164), [92](../2010/27-taxation-budget-measures-act-2010.md#DLM2981173), [94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180), [96(2)-(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
