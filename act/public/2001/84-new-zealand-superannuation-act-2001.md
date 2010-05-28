@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 28 May 2010
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -339,11 +339,16 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (1) In this section,—
 
-**CPI** means the consumers price index-all groups published by the Department of Statistics
+**CPI** means the consumers price index-all groups published by Statistics New Zealand
 
 **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
 
 (2) Subject to subsection (3), the rates of New Zealand superannuation stated in paragraphs (a), (b), and (c) of clause 1 and paragraph (b) of clause 2 of [Schedule 1](#DLM115004) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+
+(2A) The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (1) and (2), be calculated,—
+
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
 
 (3) Every Order in Council made under subsection (2) must adjust the rates of New Zealand superannuation, subject to subsection (4),—
 
@@ -366,8 +371,10 @@ Order deemed expired on close of 22 February 2011 unless confirmed prior to that
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1) **CPI**: amended (with effect on 20 May 2010), on 28 May 2010, by [section 3(1)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(1) **earner premium**: repealed, on 11 May 2005, by [section 63(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 15(1) **standard tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 
 </details>
 
@@ -2821,7 +2828,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 28 May 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2861,6 +2868,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Superannuation and Retirement Income Amendment Act 2010](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988600) (2010 No 32)
 
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
 
