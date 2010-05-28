@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 28 May 2010
 
 **Assent:** 4 December 1964
 
@@ -12761,7 +12761,7 @@ For the purposes of this Schedule—
 
 </details>
 
-**Base rate** means—
+**base rate** means, subject to [clause 4A](#DLM3013503),—
 
 - (a) In relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
 - (b) In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subparts MA to MF and MZ of the Income Tax Act 2007:
@@ -12787,6 +12787,7 @@ For the purposes of this Schedule—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 18 Part 1 clause 1 **base rate**: amended (with effect on 20 May 2010), on 28 May 2010, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
 - base rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “subpart KD of the Income Tax Act 2004” for “Part KD of the Income Tax Act 1994” in both places they appear.
 - Schedule 18 part 1 clause 1 **base rate** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 18 part 1 clause 1 **base rate** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -12854,9 +12855,21 @@ In assessing the income of a person in receipt of a widow's benefit or a domesti
 
 Every accommodation supplement assessed under this Schedule shall be rounded up to the complete dollar.
 
+<a id="DLM3013503"></a>
+
+#### 4A
+
+In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in [clause 1](#DLM366927), use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if [sections 61 to 63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 Part 1 clause 4A: added (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
+
+</details>
+
 <a id="DLM366981"></a>
 
-### 2 Rates of accommodation supplement
+### Part 2 Rates of accommodation supplement
 
 |  |  |  |
 | --- | --- | --- |
@@ -12916,7 +12929,7 @@ Every accommodation supplement assessed under this Schedule shall be rounded up 
 
 <a id="DLM367125"></a>
 
-### 3 Average regional rental
+### Part 3 Average regional rental
 
 <details><summary>Amendment history</summary>
 
@@ -12935,7 +12948,7 @@ Every accommodation supplement assessed under this Schedule shall be rounded up 
 
 <a id="DLM367134"></a>
 
-### 4 Maximum additional amount payable to a beneficiary resident in an institution or home
+### Part4 Maximum additional amount payable to a beneficiary resident in an institution or home
 
 <details><summary>Amendment history</summary>
 
@@ -13683,15 +13696,17 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) (2010 No 30)
 
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
 
