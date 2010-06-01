@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 June 2010
 
 **Assent:** 5 May 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Justice and the Department of Corrections.
+This Act is administered by the Ministry of Justice and Department of Corrections.
 
 <a id="DLM135345"></a>
 
@@ -127,7 +127,7 @@ The purposes of this Act are—
 - (a) means property used (wholly or in part) to commit, or to facilitate the commission of, a qualifying instrument forfeiture offence; and
 - (b) includes, in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1) or (2A)](34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, funds (as defined in [section 4(1)](34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purpose of committing that offence
 
-**minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450) or [section 89](#DLM136461) or [section 103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
+**minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86D(4)](#DLM3023017), [86E(4)(a)](#DLM3023018), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
 **non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
 
@@ -208,6 +208,7 @@ The purposes of this Act are—
 - Section 4(1) **incapable** paragraph (b): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(1) **instrument forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **minimum period of imprisonment**: amended, on 1 June 2010, by [section 5](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836303) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -3629,6 +3630,308 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 </details>
 
+### Additional consequences for repeated serious violent offending
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023002"></a>
+
+#### 86A Interpretation
+
+In this section and in [sections 86B to 86I](#DLM3023015), unless the context otherwise requires,—
+
+**record of final warning**, in relation to an offender, means a record of a warning that the offender has under [section 86C(3)](#DLM3023016) or [86E(8)](#DLM3023018)
+
+**record of first warning**, in relation to an offender, means a record of a warning that the offender has under [section 86B(3)](#DLM3023015)
+
+**serious violent offence** means an offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+
+- (1) [section 128B](../1961/43-crimes-act-1961.md#DLM327381) (sexual violation):
+- (2) [section 129](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation and assault with intent to commit sexual violation):
+- (3) [section 129A(1)](../1961/43-crimes-act-1961.md#DLM329075) (sexual connection with consent induced by threat):
+- (4) [section 131(1)](../1961/43-crimes-act-1961.md#DLM329085) (sexual connection with dependent family member under 18 years):
+- (5) [section 131(2)](../1961/43-crimes-act-1961.md#DLM329085) (attempted sexual connection with dependent family member under 18 years):
+- (6) [section 132(1)](../1961/43-crimes-act-1961.md#DLM329203) (sexual connection with child):
+- (7) [section 132(2)](../1961/43-crimes-act-1961.md#DLM329203) (attempted sexual connection with child):
+- (8) [section 132(3)](../1961/43-crimes-act-1961.md#DLM329203) (indecent act on child):
+- (9) [section 134(1)](../1961/43-crimes-act-1961.md#DLM329212) (sexual connection with young person):
+- (10) [section 134(2)](../1961/43-crimes-act-1961.md#DLM329212) (attempted sexual connection with young person):
+- (11) [section 134(3)](../1961/43-crimes-act-1961.md#DLM329212) (indecent act on young person):
+- (12) [section 135](../1961/43-crimes-act-1961.md#DLM329219) (indecent assault):
+- (13) [section 138(1)](../1961/43-crimes-act-1961.md#DLM329227) (exploitative sexual connection with person with significant impairment):
+- (14) [section 138(2)](../1961/43-crimes-act-1961.md#DLM329227) (attempted exploitative sexual connection with person with significant impairment):
+- (15) [section 142A](../1961/43-crimes-act-1961.md#DLM329256) (compelling indecent act with animal):
+- (16) [section 144A](../1961/43-crimes-act-1961.md#DLM329264) (sexual conduct with children and young people outside New Zealand):
+- (17) [section 172](../1961/43-crimes-act-1961.md#DLM329320) (murder):
+- (18) [section 173](../1961/43-crimes-act-1961.md#DLM329322) (attempted murder):
+- (19) [section 174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
+- (20) [section 175](../1961/43-crimes-act-1961.md#DLM329326) (conspiracy to murder):
+- (21) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (manslaughter):
+- (22) [section 188(1)](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to cause grievous bodily harm):
+- (23) [section 188(2)](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to injure):
+- (24) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
+- (25) [section 191(1)](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding):
+- (26) [section 191(2)](../1961/43-crimes-act-1961.md#DLM329378) (aggravated injury):
+- (27) [section 198(1)](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent to do grievous bodily harm):
+- (28) [section 198(2)](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent to injure):
+- (29) [section 198A(1)](../1961/43-crimes-act-1961.md#DLM329392) (using firearm against law enforcement officer, etc):
+- (30) [section 198A(2)](../1961/43-crimes-act-1961.md#DLM329392) (using firearm with intent to resist arrest or detention):
+- (31) [section 198B](../1961/43-crimes-act-1961.md#DLM329394) (commission of crime with firearm):
+- (32) [section 200(1)](../1961/43-crimes-act-1961.md#DLM329701) (poisoning with intent to cause grievous bodily harm):
+- (33) [section 201](../1961/43-crimes-act-1961.md#DLM329704) (infecting with disease):
+- (34) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection):
+- (35) [section 209](../1961/43-crimes-act-1961.md#DLM329775) (kidnapping):
+- (36) [section 232(1)](../1961/43-crimes-act-1961.md#DLM330245) (aggravated burglary):
+- (37) [section 234](../1961/43-crimes-act-1961.md#DLM330250) (robbery):
+- (38) [section 235](../1961/43-crimes-act-1961.md#DLM330254) (aggravated robbery):
+- (39) [section 236(1)](../1961/43-crimes-act-1961.md#DLM330259) (causing grievous bodily harm with intent to rob or assault with intent to rob in specified circumstances):
+- (40) [section 236(2)](../1961/43-crimes-act-1961.md#DLM330259) (assault with intent to rob)
+
+**stage-1 offence** means an offence that—
+
+- (a) is a serious violent offence; and
+- (b) was committed by an offender at a time when the offender—
+  - (i) did not have a record of first warning given under [section 86B](#DLM3023015); and
+  - (ii) was 18 years of age or over
+
+**stage-2 offence** means an offence that—
+
+- (a) is a serious violent offence; and
+- (b) was committed by an offender at a time when the offender had a record of first warning (in relation to 1 or more offences) but did not have a record of final warning
+
+**stage-3 offence** means an offence that—
+
+- (a) is a serious violent offence; and
+- (b) was committed by an offender at a time when the offender had a record of final warning (in relation to 1 or more offences).
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023015"></a>
+
+#### 86B Stage-1 offence: offender given first warning
+
+(1) When a court, on any occasion, convicts an offender of 1 or more stage-1 offences, the court must at the same time—
+
+- (a) warn the offender of the consequences if the offender is convicted of any serious violent offence committed after that warning (whether or not that further serious violent offence is different in kind from any stage-1 offence for which the offender is being convicted); and
+- (b) record, in relation to each stage-1 offence, that the offender has been warned in accordance with paragraph (a).
+
+(2) It is not necessary for a Judge to use a particular form of words in giving the warning.
+
+(3) On the entry of a record under subsection (1)(b), the offender has, in relation to each stage-1 offence (for which a record is entered), a record of first warning.
+
+(4) The court must give the offender a written notice that sets out the consequences if the offender is convicted of any serious violent offence committed after the warning given under subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023016"></a>
+
+#### 86C Stage-2 offence other than murder: offender given final warning and must serve full term of imprisonment
+
+(1) When, on any occasion, a court convicts an offender of 1 or more stage-2 offences other than murder, the court must at the same time—
+
+- (a) warn the offender of the consequences if the offender is convicted of any serious violent offence committed after that warning (whether or not that further serious violent offence is different in kind from any stage-2 offence for which the offender is being convicted); and
+- (b) record, in relation to each stage-2 offence, that the offender has been warned in accordance with paragraph (a).
+
+(2) It is not necessary for a Judge to use a particular form of words in giving the warning.
+
+(3) On the entry of a record under subsection (1)(b), the offender has, in relation to each stage-2 offence for which a record is entered, a record of a final warning.
+
+(4) If the sentence imposed on the offender for any stage-2 offences is a determinate sentence of imprisonment, the court must order that the offender serve the full term of the sentence and, accordingly, that the offender,—
+
+- (a) in the case of a long-term sentence (within the meaning of the [Parole Act 2002](10-parole-act-2002.md#DLM137631)), serve the sentence without parole; and
+- (b) in the case of a short-term sentence (within the meaning of the [Parole Act 2002](10-parole-act-2002.md#DLM137631)), not be released before the expiry of the sentence.
+
+(5) If the sentence imposed on the offender for 1 or more stage-2 offences is a short-term sentence (within the meaning of the [Parole Act 2002](10-parole-act-2002.md#DLM137631)) and any conditions are imposed on the offender under [section 93](#DLM136469), then, despite anything in that section, those conditions take effect on the sentence expiry date (within the meaning of the Parole Act 2002).
+
+(6) If, but for the application of this section, the court would have ordered, under [section 86](#DLM136450), that the offender serve a minimum period of imprisonment, the court must state, with reasons, the period that it would have imposed.
+
+(7) The court must give the offender a written notice that sets out the consequences if the offender is convicted of any serious violent offence committed after the warning given under subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 86C: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023017"></a>
+
+#### 86D Stage-3 offences other than murder: offender sentenced to maximum term of imprisonment
+
+(1) Despite any other enactment,—
+
+- (a) a defendant who is committed for trial for a stage-3 offence must be committed to the High Court for that trial; and
+- (b) no court other than the High Court, or the Court of Appeal or the Supreme Court on an appeal, may sentence an offender for a stage-3 offence.
+
+(2) Despite any other enactment, if, on any occasion, an offender is convicted of 1 or more stage-3 offences other than murder, the High Court must sentence the offender to the maximum term of imprisonment prescribed for each offence.
+
+(3) When the court sentences the offender under subsection (2), the court must order that the offender serve the sentence without parole unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to make the order.
+
+(4) Despite subsection (3), if the court sentences the offender for manslaughter, the court must order that the offender serve a minimum period of imprisonment of not less than 20 years unless the court considers that, given the circumstances of the offence and the offender, a minimum period of that duration would be manifestly unjust, in which case the court must order that the offender serve a minimum period of imprisonment of not less than 10 years.
+
+(5) If the court does not make an order under subsection (3) or, where subsection (4) applies, does not order a minimum period of not less than 20 years under subsection (4), the court must give written reasons for not doing so.
+
+(6) If the court imposes a sentence under subsection (2), any other sentence of imprisonment imposed on the same occasion (whether for a stage-3 offence or for any other kind of offence) must be imposed concurrently.
+
+(7) Despite subsection (2), this section does not preclude the court from imposing, under [section 87](#DLM136454), a sentence of preventive detention on the offender, and if the court imposes such a sentence on the offender,—
+
+- (a) subsections (2) to (5) do not apply; and
+- (b) the minimum period of imprisonment that the court imposes on the offender under [section 89(1)](#DLM136461) must not be less than the term of imprisonment that the court would have imposed under subsection (2), unless the court is satisfied that, given the circumstances of the offence and the offender, the imposition of that minimum period would be manifestly unjust.
+
+(8) If, in reliance on subsection (7)(b), the court imposes a minimum period of imprisonment that is less than the term of imprisonment that the court would have imposed under subsection (2), the court must give written reasons for doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 86D: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023018"></a>
+
+#### 86E When murder is a stage-2 or stage-3 offence
+
+(1) This section applies if—
+
+- (a) an offender is convicted of murder; and
+- (b) that murder is a stage-2 offence or a stage-3 offence.
+
+(2) If this section applies, the court must—
+
+- (a) sentence the offender to imprisonment for life for that murder; and
+- (b) order that the offender serve that sentence of imprisonment for life without parole unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to do so.
+
+(3) If the court does not make an order under subsection (2)(b), the court must give written reasons for not doing so.
+
+(4) If the court does not make an order under subsection (2)(b), the court must,—
+
+- (a) if that murder is a stage-3 offence, impose a minimum period of imprisonment of not less than 20 years unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to do so; and
+- (b) if that murder is a stage-2 offence, or if the court is satisfied that a minimum period of imprisonment of not less than 20 years under paragraph (a) would be manifestly unjust, order that the offender serve a minimum period of imprisonment in accordance with [section 103](#DLM136499).
+
+(5) If, in the case of a stage-3 offence, the court imposes under subsection (4)(a) a minimum period of imprisonment of less than 20 years, the court must give written reasons for doing so.
+
+(6) If, in the case of a stage-2 offence, the court makes an order under subsection (4)(b) and the offender does not, at the time of sentencing, have a record of final warning, the court must—
+
+- (a) warn the offender of the consequences if the offender is convicted of any serious violent offence committed after that warning; and
+- (b) record that the offender has been warned in accordance with paragraph (a).
+
+(7) It is not necessary for a Judge to use a particular form of words in giving the warning.
+
+(8) On the entry of a record under subsection (6)(b), the offender has a record of final warning.
+
+(9) The court must give the offender a written notice that sets out the consequences if the offender is convicted of any serious violent offence committed after the warning given under subsection (6)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 86E: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023019"></a>
+
+#### 86F Continuing effect of warnings
+
+(1) An offender continues to have a record of first warning or a record of final warning regardless of whether the offender has served or otherwise completed the sentence imposed on the offender for the offence (including, without limitation, any sentence imposed under [section 86D](#DLM3023017) or [86E](#DLM3023018)) to which the record relates.
+
+(2) However, an offender ceases to have a record of first warning or a record of final warning if, on an appeal, an appellate court—
+
+- (a) quashes all the convictions to which the relevant record relates; and
+- (b) does not replace 1 or more of those quashed convictions with a conviction for another serious violent offence.
+
+(3) If the appellate court quashes a conviction to which a record of first warning or a record of final warning relates, the appellate court must order that the record of the warning be cancelled in respect of that conviction.
+
+(4) If the appellate court replaces a conviction (the **quashed conviction**) to which a record of first warning or a record of final warning relates with a conviction for another serious violent offence (the **substituted conviction**), then any record of first warning or final warning that previously related to the quashed conviction is deemed—
+
+- (a) to relate to the substituted conviction; and
+- (b) to have taken effect on the date on which the record that related to the quashed conviction took effect.
+
+(5) If, in accordance with subsection (2), an offender has ceased to have a record of first warning but continues to have a record of final warning, then—
+
+- (a) the appellate court must order that a record of first warning replace that record of final warning; and
+- (b) that replacement record of first warning is deemed to have taken effect on the date on which the record of final warning took effect.
+
+(6) Subsection (3) is subject to subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 86F: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023020"></a>
+
+#### 86G Consequences of cancellation of record on later sentences
+
+(1) This section applies where,—
+
+- (a) in accordance with [section 86F(2)](#DLM3023019), an offender ceases to have a record of first warning or a record of final warning or both (the **previous record**); and
+- (b) the offender continues to be subject to a sentence (a **later sentence**) that was imposed on the offender under any of [sections 86C](#DLM3023016), [86D](#DLM3023017), or [86E](#DLM3023018) for serious violent offences committed when the offender had the previous record.
+
+(2) The appellate court must take the actions described in this section that are applicable to the case or remit the matter to the court that sentenced the offender with a direction to take those actions.
+
+(3) The appropriate court must take the following actions:
+
+- (a) if the later sentence would not have been imposed but for the previous record, the court must set aside the later sentence and replace it with a sentence that the court would have imposed had the offender not been subject to the previous record:
+- (b) if any order relating to the later sentence would not have been made but for the previous record, the court must cancel the order and, where appropriate, replace it with an order that the court would have made had the offender not been subject to the previous record:
+- (c) if the court considers it just to make any consequential orders, the court must make those orders.
+
+(4) Without limiting the generality of subsection (3), if an offender who continues to be subject to a later sentence for 1 or more stage-2 offences ceases, in accordance with [section 86F(2)](#DLM3023019), to have a record of first warning, the appropriate court must—
+
+- (a) cancel any order imposed on the offender in respect of those stage-2 offences under [section 86C(4)](#DLM3023016); and
+- (b) if the court considers it appropriate to do so, impose a minimum period of imprisonment under [section 86](#DLM136450) in respect of those stage-2 offences, taking into account any indication given by the sentencing court under [section 86C(6)](#DLM3023016); and
+- (c) in the case of a stage-2 offence that is murder, cancel any sentence or order imposed on the offender under [section 86E(2)](#DLM3023018) and re-sentence the offender under [subpart 4](#DLM136495) of this Part.
+
+(5) Without limiting the generality of subsection (3), if an offender who continues to be subject to a later sentence for stage-3 offences ceases, in accordance with [section 86F(2)](#DLM3023019), to have either a record of first warning or a record of final warning, the appropriate court must,—
+
+- (a) if the offender has been sentenced under [section 86D](#DLM3023017), re-sentence the offender for the offence concerned by applying [section 86C](#DLM3023016); and
+- (b) in the case of a stage-3 offence that is murder, cancel any order made under [section 86E(4)(a)](#DLM3023018) and replace it with an order under section 86E(4)(b).
+
+(6) Without limiting the generality of subsection (3), if an offender who continues to be subject to a later sentence for stage-3 convictions ceases, in accordance with [section 86F(2)](#DLM3023019), to have both a record of first warning and a record of final warning, the court must,—
+
+- (a) if the offender has been sentenced under [section 86D](#DLM3023017), re-sentence the offender for the offence concerned:
+- (b) in the case of a stage-3 offence that is murder, cancel any sentence or order imposed on the offender under [section 86E(2)](#DLM3023018) and any order under section 86E(4) and re-sentence the offender under [subpart 4](#DLM136495) of this Part:
+- (c) administer a first warning to the offender by taking the action described in  [section 86B(1)](#DLM3023015).
+
+<details><summary>Amendment history</summary>
+
+- Section 86G: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023022"></a>
+
+#### 86H Appeal against orders relating to imprisonment
+
+For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under [section 86D(3) or (4)](#DLM3023017), or [86E(2)(b) or (4)(a)](#DLM3023018), is a sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 86H: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+<a id="DLM3023023"></a>
+
+#### 86I Sections 86B to 86E prevail over inconsistent provisions
+
+A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent with another provision of this Act or the [Parole Act 2002](10-parole-act-2002.md#DLM137631) prevails over the other provision, to the extent of the inconsistency.
+
+<details><summary>Amendment history</summary>
+
+- Section 86I: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
 ### Preventive detention
 
 <a id="DLM136454"></a>
@@ -3700,7 +4003,15 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 - (a) the minimum period of imprisonment required to reflect the gravity of the offence; or
 - (b) the minimum period of imprisonment required for the purposes of the safety of the community in the light of the offender's age and the risk posed by the offender to that safety at the time of sentencing.
 
+(2A) In any case where a sentence of preventive detention is imposed for a stage-3 offence (within the meaning of [section 86A](#DLM3023002)), subsections (1) and (2) are subject to [section 86D(7)](#DLM3023017).
+
 (3) For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under subsection (1) is a sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(2A): inserted, on 1 June 2010, by [section 7](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836312) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
 
 <a id="DLM136462"></a>
 
@@ -3971,13 +4282,32 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 (2) If a court does not impose a sentence of imprisonment for life on an offender convicted of murder, it must give written reasons for not doing so.
 
-### Imposition of minimum period of imprisonment
+(3) This section is subject to [section 86E(2)](#DLM3023018).
+
+<details><summary>Amendment history</summary>
+
+- Section 102(3): added, on 1 June 2010, by [section 8](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836313) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
+
+### Imposition of minimum period of imprisonment or imprisonment without parole
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 June 2010, by [section 9](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845340) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
 
 <a id="DLM136499"></a>
 
-#### 103 Imposition of minimum period of imprisonment if life imprisonment imposed for murder
+#### 103 Imposition of minimum period of imprisonment or imprisonment without parole if life imprisonment imposed for murder
 
-(1) If a court sentences an offender convicted of murder to imprisonment for life it must order that the offender serve a minimum period of imprisonment under that sentence.
+(1) If a court sentences an offender convicted of murder to imprisonment for life it must,—
+
+- (a) if [section 86E(1)](#DLM3023018) does not apply to the conviction,—
+  - (i) order that the offender serve a minimum period of imprisonment under that sentence; or
+  - (ii) if subsection (2A) applies, make an order under that subsection; or
+- (b) in any case where [section 86E(1)](#DLM3023018) applies to the conviction, take the action prescribed by that section.
 
 (2) The minimum term of imprisonment ordered may not be less than 10 years, and must be the minimum term of imprisonment that the court considers necessary to satisfy all or any of the following purposes:
 
@@ -3985,6 +4315,10 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 - (b) denouncing the conduct in which the offender was involved:
 - (c) deterring the offender or other persons from committing the same or a similar offence:
 - (d) protecting the community from the offender.
+
+(2A) If the court that sentences an offender convicted of murder to imprisonment for life is satisfied that no minimum term of imprisonment would be sufficient to satisfy 1 or more of the purposes stated in subsection (2), the court may order that the offender serve the sentence without parole.
+
+(2B) The court may not make an order under subsection (2A) unless the offender was 18 years of age or over at the time that the offender committed the murder.
 
 (3) *\[Repealed\]*
 
@@ -3994,16 +4328,20 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 (6) *\[Repealed\]*
 
-(7) This section is subject to [section 104](#DLM136802).
+(7) Subsection (2) is subject to [section 104](#DLM136802).
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1): substituted, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 103 heading: amended, on 1 June 2010, by [section 10(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 103(1): substituted, on 1 June 2010, by [section 10(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 103(2): substituted, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 103(2A): inserted, on 1 June 2010, by [section 10(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 103(2B): inserted, on 1 June 2010, by [section 10(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 103(3): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(4): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(5): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(6): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 103(7): amended, on 1 June 2010, by [section 10(4)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -4011,7 +4349,7 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 #### 104 Imposition of minimum period of imprisonment of 17 years or more
 
-The court must make an order under [section 103](#DLM136499) imposing a minimum period of imprisonment of at least 17 years in the following circumstances, unless it is satisfied that it would be manifestly unjust to do so:
+(1) The court must make an order under [section 103](#DLM136499) imposing a minimum period of imprisonment of at least 17 years in the following circumstances, unless it is satisfied that it would be manifestly unjust to do so:
 
 - (a) if the murder was committed in an attempt to avoid the detection, prosecution, or conviction of any person for any offence or in any other way to attempt to subvert the course of justice; or
 - (b) if the murder involved calculated or lengthy planning, including making an arrangement under which money or anything of value passes (or is intended to pass) from one person to another; or
@@ -4024,10 +4362,13 @@ The court must make an order under [section 103](#DLM136499) imposing a minimum 
 - (h) if the offender has been convicted of 2 or more counts of murder, whether or not arising from the same circumstances; or
 - (i) in any other exceptional circumstances.
 
+(2) This section does not apply to an offender in respect of whom an order under [section 86E(2)(b) or (4)(a)](#DLM3023018) or [103(2A)](#DLM136499)  is made.
+
 <details><summary>Amendment history</summary>
 
-- Section 104(ea): inserted, on 31 October 2003, by [section 4](../2003/109-sentencing-amendment-act-2003.md#DLM220310) of the Sentencing Amendment Act 2003 (2003 No 109).
-- Section 104(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 104(1)(ea): inserted, on 31 October 2003, by [section 4](../2003/109-sentencing-amendment-act-2003.md#DLM220310) of the Sentencing Amendment Act 2003 (2003 No 109).
+- Section 104(1)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 104(2): added, on 1 June 2010, by [section 11](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845342) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -6446,13 +6787,41 @@ This Act comes into force on 1 December 2009.
 - (a) any reference to a person who is registered in respect of a motor vehicle in sections 129B and 136A of the principal Act (as inserted by this Act) must (despite the definition of that term in section 127(1) of the principal Act) be read as a reference to a registered owner within the meaning of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
 - (b) the reference in section 136A of the principal Act (as inserted by this Act) to the Land Transport Act 1998 is taken to be a reference to the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 
+**Sentencing and Parole Reform Act 2010**
+
+2010-05-31
+
+see section 2
+
+<a id="DLM3024300"></a>
+
+#### 1 Title
+
+This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845300).
+
+<a id="DLM3024301"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the date on which it receives the Royal assent.
+
+(2) Despite subsection (1), section 17(2) comes into force on the commencement of section 49 of the Parole Amendment Act 2007.
+
+<a id="DLM3024305"></a>
+
+#### 12 Transitional provision
+
+(1) Sections 86A to 86I of the principal Act (as inserted by section 6) do not apply to any offence committed, whether in whole or in part, before the commencement of this Act.
+
+(2) Section 103(2A) of the principal Act (as inserted by section 10) does not apply to any murder committed, whether in whole or in part, before the commencement of this Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -6462,7 +6831,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6490,6 +6859,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing and Parole Reform Act 2010](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845300) (2010 No 33)
 
 [Sentencing Amendment Act (No 3) 2009](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491600) (2009 No 49)
 
