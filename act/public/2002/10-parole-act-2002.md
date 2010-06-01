@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2009-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2009
+**Version as at:** 1 June 2010
 
 **Assent:** 5 May 2002
 
@@ -713,7 +713,27 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (4) Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
 
+(5) If an offender is required, by an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002, to serve a sentence without parole, the offender—
+
+- (a) does not have a parole eligibility date in respect of the sentence; and
+- (b) may not be released on parole in respect of that sentence.
+
+(6) If an offender is required, by an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, to serve a sentence of imprisonment for life without parole, the offender may not be released on parole.
+
+(7) This subsection applies to an offender who is subject to a sentence (**sentence A**) in respect of which an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 has been made and who is also subject to 1 or more other sentences (**sentence B**) in respect of which no such order has been made.
+
+(8) For the purpose of determining the parole eligibility date (if any) of sentence B of an offender to whom subsection (7) applies, the full term of sentence A must be treated as the non-parole period of sentence A.
+
 1985 No 120 [s 92(7), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(5): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(6): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(7): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(8): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
 
 <a id="DLM138485"></a>
 
@@ -2331,17 +2351,32 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 
 (1) The non-parole period of a long-term determinate sentence is one-third of the length of the sentence, unless the sentence is one to which subsection (2) or subsection (4) applies.
 
-(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [section 89](9-sentencing-act-2002.md#DLM136461), or [section 103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
+(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [section 86D(4)](9-sentencing-act-2002.md#DLM3023017), [section 86E(4)](9-sentencing-act-2002.md#DLM3023018), [section 89](9-sentencing-act-2002.md#DLM136461), or [section 103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
 
-(3) The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
+(3) The non-parole period of a sentence of imprisonment for life is 10 years, unless the court—
+
+- (a) has imposed a minimum term of imprisonment in respect of that sentence; or
+- (b) has made an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 in respect of that sentence.
+
+(3A) An offender who is subject to an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 is not eligible for parole in respect of the sentence to which the order relates, nor in respect of any other sentence to which he or she is subject when the order is imposed, nor in respect of any sentence subsequently imposed.
 
 (4) The non-parole period of a long-term notional single sentence is the total obtained by adding together all the non-parole periods of every sentence that makes up the notional single sentence.
 
 (5) For the purpose only of calculating the non-parole period of a long-term notional single sentence,—
 
 - (a) every short-term sentence (being a sentence imposed after the commencement date) within the notional single sentence must be treated as if it had a non-parole period of one-third of its length; and
+- (ab) every sentence in respect of which an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 has been made must be treated as if the full term of the sentence were the non-parole period of the sentence; and
 - (b) every long-term pre-cd sentence under which the offender is eligible for parole must be treated as if it had a non-parole period of the period represented by the time between the commencement of the sentence and the close of the date on which the offender is eligible to be released on parole from that sentence under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
 - (c) every pre-cd sentence under which the offender is not eligible for parole (including every short-term pre-cd sentence) must be treated as if it had a non-parole period of the period represented by the time between the commencement date of the sentence and the close of the date on which the offender must be released from that sentence (the sentence's final release date) under [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2): amended, on 1 June 2010, by [section 16(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(3): substituted, on 1 June 2010, by [section 16(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(3A): inserted, on 1 June 2010, by [section 16(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(5)(ab): inserted, on 1 June 2010, by [section 16(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
 
 <a id="DLM139337"></a>
 
@@ -2357,9 +2392,17 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (1) The release date of a short-term sentence (including a short-term notional single sentence) is the date on which the offender who is subject to the sentence has served half of it.
 
+(1A) Subsection (1) does not apply to a short-term sentence in respect of which an order has been made under [section 86C(4)(b)](9-sentencing-act-2002.md#DLM3023016) of the Sentencing Act 2002, and the release date of such a sentence is its sentence expiry date.
+
 (2) The release date of a long-term determinate sentence (including a long-term notional single sentence) is its sentence expiry date.
 
 (3) An indeterminate sentence has no release date.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1A): inserted, on 1 June 2010, by [section 17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836315) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+
+</details>
 
 <a id="DLM139340"></a>
 
@@ -3041,7 +3084,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 (1) In this section, **hearing** means any hearing before a sentencing court or the Court of Appeal that relates to any of the following:
 
 - (a) an application for an extended supervision order:
-- (b) an application for cancellation of an extended super-vision order:
+- (b) an application for cancellation of an extended supervision order:
 - (c) an application for extension of an extended supervision order:
 - (d) an appeal under [section 107R](#DLM139657).
 
@@ -4075,9 +4118,9 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 4 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4087,7 +4130,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4115,6 +4158,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Sentencing and Parole Reform Act 2010 (2010 No 33) [sections 15–17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346)
 
 [Parole (Extended Supervision Orders) Amendment Act 2009](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942800) (2009 No 6)
 
