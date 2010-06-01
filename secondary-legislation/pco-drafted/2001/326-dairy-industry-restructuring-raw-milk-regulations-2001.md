@@ -10,9 +10,9 @@ gazetted: "2001-11-01"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 June 2010
 
 Silvia Cartwright, Governor-General
 
@@ -52,23 +52,17 @@ These regulations come into force on the day after the date on which they are no
 
 **Act** means the [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750)
 
-**additional cost of winter milk**, in relation to an Island, means the cost to new co-op of winter milk supplied to new co-op in a season in that Island per kilogram of milksolids minus the total payout per kilogram of milksolids in that season
+**additional cost of organic milk** means the cost to new co-op of organic milk supplied to new co-op in a season per kilogram of milksolids minus the farm gate milk price in that season
 
-**annualised share value**, in relation to a season, is the amount of a perpetual annuity that has a net present value equal to the sum of—
-
-- (a) the price of a co-operative share as at 1 June in the season multiplied by the total number of co-operative shares as at that date; and
-- (b) the peak note price multiplied by the total number of peak notes as at 1 June in the season
+**additional cost of winter milk**, in relation to an Island, means the cost to new co-op of winter milk supplied to new co-op in a season in that Island per kilogram of milksolids minus the farm gate milk price in that season
 
 **balance of the season**, in relation to a season, means the months of November, December, January, February, March, April, and May
 
+**farm gate milk price** means the total cost of milk divided by kilograms of milksolids
+
 **Island** means the North Island or South Island of New Zealand
 
-**kilograms of milksolids** is the number of kilograms of milksolids supplied to new co-op in a season by shareholding farmers in that capacity
-
-**new co-op retention**—
-
-- (a) means the after-tax profit of new co-op for a season that is retained by new co-op and not paid to shareholding farmers; but
-- (b) does not include retentions for abnormal or extraordinary asset revaluations or write-offs
+**kilograms of milksolids** is the number of kilograms of milksolids supplied to new co-op in a season by shareholding farmers
 
 **organic milk** means raw milk certified as organic milk by—
 
@@ -85,7 +79,20 @@ These regulations come into force on the day after the date on which they are no
   - (iv) new technology; and
 - (b) colostrum
 
-**total payout** means the total payment made by new co-op and interconnected bodies corporate of new co-op to shareholding farmers for raw milk supplied by them in that capacity in a season, minus the total winter milk premium for that season
+**total cost of milk** means the total calculated by—
+
+- (a) getting a sum by adding together all payments to which all the following apply:
+  - (i) the payment is made by new co-op and interconnected bodies corporate of new co-op; and
+  - (ii) the payment is made to a shareholding farmer; and
+  - (iii) *\[Revoked\]*
+  - (iv) the payment is for the raw milk that the farmer supplies to new co-op in a season; and
+- (b) deducting from the sum—
+  - (i) *\[Revoked\]*
+  - (ii) *\[Revoked\]*
+  - (iii) the total organic milk premium for the season; and
+  - (iv) the total winter milk premium for the season
+
+**total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and interconnected bodies corporate of new co-op in a season
 
 **total winter milk premium** means the total premium paid to shareholding farmers for the supply of winter milk to new co-op and interconnected bodies corporate of new co-op in a season
 
@@ -97,21 +104,39 @@ These regulations come into force on the day after the date on which they are no
 
 - (aa) chief executive:
 - (a) Commission:
-- (b) co-operative share:
+- (b) *\[Revoked\]*
 - (c) independent processor:
 - (d) interconnected body corporate:
-- (e) peak notes:
+- (e) milksolids:
+- (ea) new co-op:
 - (f) season:
 - (g) shareholding farmer.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **additional cost of organic milk**: inserted, on 1 June 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(1) **additional cost of winter milk**: amended, on 1 June 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(1) **annualised share value**: revoked, on 1 June 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
 - Regulation 3(1) **balance of the season**: inserted, on 1 June 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 3(1) **balance of the season**: amended, on 1 June 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009 (SR 2009/148).
+- Regulation 3(1) **distribution**: revoked (without coming into force), on 1 June 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **farm gate milk price**: inserted, on 1 June 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(1) **kilograms of milksolids**: amended, on 1 June 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **new co-op retention**: revoked, on 1 June 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
 - Regulation 3(1) **organic milk** paragraph (c): substituted, on 29 November 2007, by [clause 4](../2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
+- Regulation 3(1) **total cost of milk**: inserted, on 1 June 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(1) **total cost of milk** paragraph (a)(iii): revoked (without coming into force), on 1 June 2010, by [regulation 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **total cost of milk** paragraph (a)(iv): amended, on 1 June 2010, by [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **total cost of milk** paragraph (b)(i): revoked (without coming into force), on 1 June 2010, by [regulation 4(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **total cost of milk** paragraph (b)(ii): revoked (without coming into force), on 1 June 2010, by [regulation 4(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 3(1) **total organic milk premium**: inserted, on 1 June 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(1) **total payout**: revoked, on 1 June 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
 - Regulation 3(1) **transitional period**: revoked, on 1 June 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 3(1) **winter milk**: amended, on 1 June 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 3(2)(aa): inserted, on 1 June 2009, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
+- Regulation 3(2)(b): revoked, on 1 June 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(2)(e): substituted, on 1 June 2010, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 3(2)(ea): inserted, on 1 June 2010, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
 
 </details>
 
@@ -293,16 +318,14 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 (6) The wholesale milk price for a season is the price per kilogram of milksolids calculated using the following formula:
 
-|  |
-| --- |
-| (total payout + new co-op retention − annualised share value) |
-| kilograms of milksolids |
+farm gate milk price + $0.10 per kilogram of milksolids
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): substituted, on 30 November 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/353-dairy-industry-restructuring-raw-milk-amendment-regulations-2001.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2001 (2001/353).
+- Regulation 8(2): substituted, on 30 November 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/353-dairy-industry-restructuring-raw-milk-amendment-regulations-2001.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2001 (SR 2001/353).
 - Regulation 8(3)(b): amended, on 1 June 2009, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 8(4): revoked, on 1 June 2009, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
+- Regulation 8(6) formula: substituted, on 1 June 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
 
 </details>
 
@@ -310,28 +333,34 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 #### 9 Calculation of annualised share value
 
-(1) The discount rate used by new co-op in calculating annualised share values must be the same as the cost of capital rate used by new co-op in calculating the price of a co-operative share as at 1 June in the relevant season.
+<details><summary>Amendment history</summary>
 
-(2) If new co-op does not use a cost of capital rate in calculating the price of a co-operative share, the Commission must set a discount rate for calculating annualised share value and new co-op must use that rate.
+- Regulation 9: revoked, on 1 June 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
 
-(3) In setting a discount rate under subclause (2), the Commission must have regard to whatever relevant information is—
+</details>
 
-- (a) used by new co-op in calculating the price of a co-operative share; and
-- (b) made available to the Commission.
+*\[Revoked\]*
 
 <a id="DLM90556"></a>
 
 #### 10 Other terms of supply
 
-(1) New co-op may require an independent processor to contract to buy a quantity of raw milk not exceeding 80% of the quantity of raw milk estimated by the independent processor under [regulation 6(2)(b)](#DLM90550) or [regulation 7(2)(a)(ii) or (b)(ii)](#DLM90551).
+(1) New co-op may require an independent processor to contract to buy a quantity of raw milk not exceeding 80% of the quantity of raw milk estimated by the independent processor under [regulation 6(2)(b)](#DLM90550) or [7(2)(b)](#DLM90551).
 
-(2) An independent processor may require new co-op to contract to sell a quantity of raw milk not exceeding 120% of the quantity of raw milk estimated by the independent processor under [regulation 6(2)(b)](#DLM90550) or [regulation 7(2)(a)(ii) or (b)(ii)](#DLM90551).
+(2) An independent processor may require new co-op to contract to sell a quantity of raw milk not exceeding 120% of the quantity of raw milk estimated by the independent processor under [regulation 6(2)(b)](#DLM90550) or [7(2)(b)](#DLM90551).
 
 (3) New co-op or an independent processor may require that a contract for new co-op to supply raw milk to an independent processor includes terms that are reasonable having regard to industry practice before the commencement of these regulations.
 
 (4) New co-op may require an independent processor to contract to notify new co-op of its actual requirement for raw milk by noon on the day before the raw milk is to be supplied.
 
 (5) This regulation does not allow new co-op to require that a contract to supply raw milk to an independent processor includes a take or pay requirement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 1 June 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 10(2): amended, on 1 June 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+
+</details>
 
 <a id="DLM90557"></a>
 
@@ -416,10 +445,12 @@ New co-op is authorised to perform its obligations under this Part through an as
 
 (1) New co-op must publish forecasts, in each season, of—
 
-- (a) the total payout for the season; and
-- (b) new co-op retention for the season; and
+- (a) the total cost of milk for the season; and
+- (aa) the farm gate milk price for the season; and
+- (b) *\[Revoked\]*
 - (c) kilograms of milksolids supplied in the season; and
-- (d) the additional cost of winter milk for each Island for the season.
+- (d) the additional cost of winter milk for each Island for the season; and
+- (e) the additional cost of organic milk for the season.
 
 (2) New co-op must publish the total volume of raw milk that new co-op has contracted to supply to independent processors under [Part 1](#DLM90547) for the season in which the information is published, and for the following 5 seasons.
 
@@ -432,20 +463,42 @@ New co-op is authorised to perform its obligations under this Part through an as
 
 (4) New co-op must publish, for each season,—
 
-- (a) the price of a co-operative share as at 1 June in the season multiplied by the total number of co-operative shares as at that date; and
-- (b) the peak note price multiplied by the total number of peak notes as at 1 June in the season; and
-- (c) the total payout for the season; and
-- (d) new co-op retention for the season; and
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+- (c) the total cost of milk for the season; and
+- (ca) the farm gate milk price for the season; and
+- (d) *\[Revoked\]*
 - (e) kilograms of milksolids supplied in the season; and
 - (f) the additional cost of winter milk for each Island for the season; and
-- (g) the total winter milk premium for the season; and
-- (h) the cost of capital rate used by new co-op in calculating the price of a co-operative share for that season (if any).
+- (fa) the additional cost of organic milk for the season; and
+- (g) the total winter milk premium for the season.
+- (h) *\[Revoked\]*
 
-(5) New co-op must publish the information specified in subclause (4)(a) and (b) as soon as practicable after 1 June in the season to which the information relates.
+(5) *\[Revoked\]*
 
-(6) New co-op must publish the information specified in subclause (4)(c) to (h) as soon as practicable after the end of the season to which the information relates.
+(6) New co-op must publish the information specified in subclause (4) as soon as practicable after the end of the season to which the information relates.
 
 (7) New co-op must continuously publish the forecasts specified in subclause (1) and the information specified in subclauses (2) and (4) on new co-op's website in an electronic form that is publicly accessible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1)(a): amended, on 1 June 2010, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(1)(aa): inserted, on 1 June 2010, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(1)(b): revoked, on 1 June 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 16(1)(d): amended, on 1 June 2010, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(1)(e): added, on 1 June 2010, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(a): revoked, on 1 June 2010, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(b): revoked, on 1 June 2010, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(c): amended, on 1 June 2010, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(ca): inserted, on 1 June 2010, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(d): revoked, on 1 June 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 16(4)(fa): inserted, on 1 June 2010, by [regulation 8(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(4)(g): amended, on 1 June 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 16(4)(h): revoked, on 1 June 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+- Regulation 16(5): revoked, on 1 June 2010, by [regulation 8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010 (SR 2010/94).
+- Regulation 16(6): amended, on 1 June 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010 (SR 2010/114).
+
+</details>
 
 <a id="DLM90564"></a>
 
@@ -486,9 +539,9 @@ Date of notification in *Gazette*: 1 November 2001.
 
 ### 1 General
 
-This is a reprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -498,7 +551,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -526,6 +579,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) (SR 2010/114)
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) (SR 2010/94)
 
 [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) (SR 2009/148)
 
