@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 June 2010
 
 **Assent:** 6 April 2001
 
@@ -920,8 +920,6 @@ Building Practitioners Board
 
 Canterbury Museum Trust Board
 
-Carter Observatory
-
 Chartered Professional Engineers Council
 
 Costley Training Institution
@@ -1014,6 +1012,7 @@ Winston Churchill Memorial Trust
 
 - Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by [section 85(c)](../2005/38-registered-architects-act-2005.md#DLM344301) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Schedule 2 Carter Observatory: repealed, on 1 June 2010, by [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429) of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 - Schedule 2 Chartered Professional Engineers Council: inserted, on 1 July 2002, by [section 69(2)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by [section 22(2)(a)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by [section 75(4)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
@@ -1796,9 +1795,9 @@ The Auditor-General must not do any of the following without the written approva
 
 ### 1 General
 
-This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1808,7 +1807,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1836,6 +1835,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Carter Observatory Act Repeal Act 2010 (2010 No 34): [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
