@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2010
+**Version as at:** 1 June 2010
 
 **Assent:** 24 October 1947
 
@@ -1028,6 +1028,8 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 (2) Notwithstanding anything in any of paragraphs (c) to (f) of subsection (1), a court shall not have jurisdiction under this Part to try a person charged with an offence against any of [sections 109](../1961/43-crimes-act-1961.md#DLM328796), [113](../1961/43-crimes-act-1961.md#DLM329001), [115](../1961/43-crimes-act-1961.md#DLM329003), [116](../1961/43-crimes-act-1961.md#DLM329005), and [117](../1961/43-crimes-act-1961.md#DLM329007) of the Crimes Act 1961 if the charge relates to proceedings that were held in the High Court.
 
+(3) Despite subsection (1), a court does not have jurisdiction to try a person charged with a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
+
 <details><summary>Amendment history</summary>
 
 - Section 28A: substituted, on 1 October 1991, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
@@ -1036,6 +1038,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 - Section 28A(1)(c)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 28A(2): amended, on 26 June 2008, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Section 28A(2): amended, on 1 March 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/65-district-courts-amendment-act-1995.md) of the District Courts Amendment Act 1995 (1995 No 65).
+- Section 28A(3): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -1117,7 +1120,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 (1) This subsection applies to any case where—
 
 - (a) a person is found guilty on indictment in a District Court; or
-- (b) a person who has been committed to a District Court for trial, or whose trial has been transferred to a District Court by order made under section 184Q of the Summary Proceedings Act 1957, pleads guilty—
+- (b) a person who has been committed to a District Court for trial, or whose trial has been transferred to a District Court by order made under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, pleads guilty—
   - (i) under [section 321](../1961/43-crimes-act-1961.md#DLM331286) of the Crimes Act 1961, at any time before the commencement of the trial; or
   - (ii) under [section 356](../1961/43-crimes-act-1961.md#DLM331705) of that Act, either when called upon to plead or subsequently during the trial.
 
@@ -1128,7 +1131,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 (3) This subsection applies to any case where—
 
-- (a) a person pleads guilty under [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or 184J of the Summary Proceedings Act 1957, to—
+- (a) a person pleads guilty under [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or [184J](../1957/87-summary-proceedings-act-1957.md#DLM2185863) of the Summary Proceedings Act 1957, to—
   - (i) any offence for which the accused elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957; or
   - (ii) any indictable offence under any enactment (other than the offences referred to in [Part 2](#DLM244490) of Schedule 1A); or
   - (iii) any offence to which [section 28A(1)(d), (e), or (f)](#DLM243274) applies; and
@@ -1141,6 +1144,8 @@ provided that the days appointed for regular sittings shall be subject to the ap
   - (ii) in the case of a fine, the maximum amount prescribed by law or, if no maximum amount is so prescribed, $10,000:
 - (b) any Judge who is not a trial Judge may sentence the person to imprisonment or a fine or both, not exceeding the maximum term or amount prescribed by [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957.
 
+(5) Despite subsections (1) to (4), a court does not have jurisdiction to impose a sentence in respect of a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
+
 <details><summary>Amendment history</summary>
 
 - Section 28F: substituted, on 1 October 1991, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
@@ -1149,6 +1154,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 - Section 28F(3)(a): substituted, on 26 June 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Section 28F(3)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 28F(4): substituted, on 2 September 1996, by section 5 of the District Courts Amendment Act 1996 (1996 No 119).
+- Section 28F(5): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -1156,7 +1162,7 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 #### 28G Judge may decline to sentence
 
-Notwithstanding [section 28F](#DLM243295), in any case to which that section would otherwise apply, the Judge may decline to sentence the offender under that section and instead commit him to the High Court for sentence; and sections 184K, 184L, and 184T of the Summary Proceedings Act 1957, with any necessary modifications, shall apply.
+Notwithstanding [section 28F](#DLM243295), in any case to which that section would otherwise apply, the Judge may decline to sentence the offender under that section and instead commit him to the High Court for sentence; and [sections 184K](../1957/87-summary-proceedings-act-1957.md#DLM2185864), [184L](../1957/87-summary-proceedings-act-1957.md#DLM2185865), and [184T](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957, with any necessary modifications, shall apply.
 
 <details><summary>Amendment history</summary>
 
@@ -1206,7 +1212,7 @@ Where a court exercising jurisdiction under this Part adjudges or orders any sum
 
 #### 28J Transfer of proceedings
 
-(1) Where any person is committed under section 184N of the Summary Proceedings Act 1957 to a District Court for trial, or where proceedings have been transferred to a District Court for trial by order made under section 184Q of that Act, the accused person or the prosecutor may, either before or after an indictment is presented, apply to a Judge of the High Court for an order directing that the person be tried in the High Court.
+(1) Where any person is committed under section 184N of the Summary Proceedings Act 1957 to a District Court for trial, or where proceedings have been transferred to a District Court for trial by order made under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of that Act, the accused person or the prosecutor may, either before or after an indictment is presented, apply to a Judge of the High Court for an order directing that the person be tried in the High Court.
 
 (2) If it appears to the Judge, after giving the accused person and the prosecutor reasonable opportunity to be heard on the matter, that the accused person should be tried in the High Court, he may order that the proceedings be transferred to the High Court for the trial of the accused person at the place specified in the order.
 
@@ -4357,7 +4363,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the District Courts Amendment Act (No 2) 2008.
+This Act is the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md).
 
 <a id="DLM1404568"></a>
 
@@ -4365,22 +4371,18 @@ This Act is the District Courts Amendment Act (No 2) 2008.
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
-#### 3 Principal Act amended
-
-This Act amends the [District Courts Act 1947](#DLM242780).
-
 <a id="DLM1404569"></a>
 
 #### 9 Transitional provision
 
 (1) Subsection (2) applies to any offence that—
 
-- (a) before the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), could be tried by a court presided over by a trial Judge; but
-- (b) after the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), cannot be tried by a court presided over by a trial Judge or can only be so tried after transfer to the court by the High Court under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+- (a) before the commencement of the District Courts Amendment Act (No 2) 2008, could be tried by a court presided over by a trial Judge; but
+- (b) after the commencement of the District Courts Amendment Act (No 2) 2008, cannot be tried by a court presided over by a trial Judge or can only be so tried after transfer to the court by the High Court under the Summary Proceedings Act 1957.
 
-(2) If a defendant is committed for trial before the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) in respect of an offence to which this subsection applies, and the committal was to the District Court, that court may try the offence, despite that Act.
+(2) If a defendant is committed for trial before the commencement of the District Courts Amendment Act (No 2) 2008 in respect of an offence to which this subsection applies, and the committal was to the District Court, that court may try the offence, despite that Act.
 
-(3) This section does not affect the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in respect of any transitional matter related to the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) not provided for in this section.
+(3) This section does not affect the application of the Interpretation Act 1999 in respect of any transitional matter related to the District Courts Amendment Act (No 2) 2008 not provided for in this section.
 
 **District Courts (Categorisation of Offences) Regulations 2008**
 
@@ -4392,7 +4394,7 @@ At Wellington this 14th day of July 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 123](#DLM244478) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to section 123 of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 |  |
 | --- |
@@ -4416,15 +4418,11 @@ These regulations come into force on 18 July 2008.
 
 #### 4 Transitional provision
 
-(1) This regulation applies if a person charged with an offence under [section 6(2)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), 6(2A)(a), [10(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436266), or [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436276) of the Misuse of Drugs Act 1975 was, before the commencement of these regulations, committed to the High Court for trial and is awaiting the commencement of that trial.
+(1) This regulation applies if a person charged with an offence under section 6(2)(a), 6(2A)(a), 10(1), or 12C(1)(a) of the Misuse of Drugs Act 1975 was, before the commencement of these regulations, committed to the High Court for trial and is awaiting the commencement of that trial.
 
-(2) [Section 168AA(2)](../1957/87-summary-proceedings-act-1957.md#DLM313513) (or, when it is in force, [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM313725)) of the Summary Proceedings Act 1957 applies in respect of a defendant in the circumstances referred to in subclause (1) as if at all material times the offence for which the defendant was committed for trial was an offence to which that section applied.
+(2) Section 168AA(2) (or, when it is in force, section 184Q) of the Summary Proceedings Act 1957 applies in respect of a defendant in the circumstances referred to in subclause (1) as if at all material times the offence for which the defendant was committed for trial was an offence to which that section applied.
 
 Martin Bell,<br>for Clerk of the Executive Council.
-
-|  |
-| --- |
-| \_\_\_\_ |
 
 Date of notification in *Gazette*: 17 July 2008.
 
@@ -4432,9 +4430,9 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 23 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4444,7 +4442,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4472,6 +4470,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
 [District Courts (District Court Judges) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/6-district-courts-district-court-judges-amendment-act-2010.md) (2010 No 6)
 
