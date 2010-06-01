@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2010
+**Version as at:** 1 June 2010
 
 **Assent:** 24 October 1957
 
@@ -332,12 +332,15 @@ The summary criminal jurisdiction of a District Court must be exercised in accor
 - (bb) Attempting to commit any summary offence, or inciting, counselling, or attempting to procure the commission of a summary offence which is not committed (being any case to which section [311](../1961/43-crimes-act-1961.md#DLM330795) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies):
 - (c) Being accessory after the fact to any indictable offence to which subsection [(1)](#DLM311147) of this section applies (being any case to which section [312](../1961/43-crimes-act-1961.md#DLM330796) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies).
 
+(3) Despite this section, a Court does not have summary jurisdiction in respect of a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
+
 1952 No 41 s 2
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted by section 3(1) Summary Proceedings Amendment Act 1961 (1961 No 44).
 - Subsection (2)(aa) and (bb) were inserted respectively by section 4(1) and (2) Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(3): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -7102,11 +7105,14 @@ No objection on any ground whatever may be taken to any information to which the
 
 (6) Nothing in this section applies to a proceeding involving a witness who is the subject of an anonymity order made under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
 
+(7) Nothing in this section applies to a proceeding where the defendant is charged with a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
+
 1957 No 87 s 168AA
 
 <details><summary>Amendment history</summary>
 
 - Section 184Q: inserted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184Q(7): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -9574,7 +9580,7 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 4 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 June 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9583,6 +9589,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
