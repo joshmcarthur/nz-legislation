@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 1 June 2010
 
 **Assent:** 1 November 1961
 
@@ -65,7 +65,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 [Part 11](#DLM330784)—Threatening, conspiring, and attempting to commit offences ([sections 306 to 312](#DLM330785))
 
-[Part 11A](#DLM330797)—Obtaining evidence by listening devices ([sections 312A to 312Q](#DLM330902))
+[Part 11A](#DLM330797)—Obtaining evidence by interception devices ([sections 312A to 312Q](#DLM330902))
 
 [Part 12](#DLM331214)—Procedure ([sections 313 to 378F](#DLM331215))
 
@@ -173,10 +173,10 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **to injure** means to cause actual bodily harm
 
-**Trial Judge** means,—
+**trial Judge** means,—
 
-- (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial under section 184Q of the Summary Proceedings Act 1957, a High Court Judge:
-- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under section 184Q of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge.
+- (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, a High Court Judge:
+- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge.
 
 (1A) For the purposes of paragraph (a) of the definition in subsection (1) of sexual connection, introduction to the slightest degree is enough to effect a connection.
 
@@ -217,10 +217,10 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **Superintendent**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **Supreme Court**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 2(1) **territorial waters**: amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
-- Section 2(1) **Trial Judge**: inserted, on 1 March 1996, by [section 2(3)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 2(1) **Trial Judge** paragraph (a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 2(1) **Trial Judge** paragraph (b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 2(1) **Trial Judge** paragraph (b): amended, on 22 November 1997, by [section 3](../1997/88-crimes-amendment-act-1997.md#DLM415482) of the Crimes Amendment Act 1997 (1997 No 88).
+- Section 2(1) **trial Judge**: inserted, on 1 March 1996, by [section 2(3)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 2(1) **trial Judge** paragraph (a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 2(1) **trial Judge** paragraph (b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 2(1) **trial Judge** paragraph (b): amended, on 22 November 1997, by [section 3](../1997/88-crimes-amendment-act-1997.md#DLM415482) of the Crimes Amendment Act 1997 (1997 No 88).
 - Section 2(1) **valuable security**: repealed, on 1 October 2003, by [section 4(4)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1A): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1B): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -235,7 +235,7 @@ For the purposes of this Act, a person shall be deemed to be **convicted on indi
 
 - (a) he pleads guilty on indictment; or
 - (b) he is found guilty on indictment; or
-- (c) he is committed to the High Court for sentence under [section 44](../1957/87-summary-proceedings-act-1957.md#DLM311650) or [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or 184J of the Summary Proceedings Act 1957; or
+- (c) he is committed to the High Court for sentence under [section 44](../1957/87-summary-proceedings-act-1957.md#DLM311650) or [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or [184J](../1957/87-summary-proceedings-act-1957.md#DLM2185863) of the Summary Proceedings Act 1957; or
 - (d) after having been committed for trial, he pleads guilty under [section 321](#DLM331286).
 
 1945 No 23 s 2(2)
@@ -2867,7 +2867,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 
 - (a) having been convicted of an offence, escapes from any lawful custody in which he may be under the conviction; or
 - (b) whether convicted or not, escapes from any prison in which he is lawfully detained; or
-- (ba) being subject to an order or direction made under any of [sections 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [42](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224519), and [44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or section 184T(3) of the Summary Proceedings Act 1957, escapes from the place in which he or she is required to stay under the order; or
+- (ba) being subject to an order or direction made under any of [sections 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [42](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224519), and [44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957, escapes from the place in which he or she is required to stay under the order; or
 - (c) being in lawful custody otherwise than aforesaid, escapes from such custody.
 
 (2) For the purposes of this section, custody under an illegal warrant or other irregular process shall be deemed to be lawful.
@@ -4205,8 +4205,8 @@ The provisions of [section 183 to 186](#DLM329356) shall apply whether or not th
 - Section 187A: inserted, on 16 December 1977, by section 6 of the Crimes Amendment Act 1977 (1977 No 113).
 - Section 187A(1)(a): amended, on 10 July 1978, by section 2(1) of the Crimes Amendment Act 1978 (1978 No 6).
 - Section 187A(1)(aa): inserted, on 10 July 1978, by section 2(2) of the Crimes Amendment Act 1978 (1978 No 6).
-- Section 178A(2)(b): amended, on 1 February 1986, by [section 7(2)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
-- Section 178A(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 187A(2)(b): amended, on 1 February 1986, by [section 7(2)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
+- Section 187A(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -7919,8 +7919,8 @@ such evidence shall remain privileged and shall not be given in any court, excep
 <details><summary>Amendment history</summary>
 
 - Section 312P: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 319P(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 319P(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312P(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312P(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312P(3)(a): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312P(3)(b): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312P(3)(c): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -8522,7 +8522,7 @@ Police and Criminal Evidence Act 1984 s 4 (UK)
 
 the Judge, either of his own motion, or on application made by or on behalf of the prosecutor or the person charged, may by order, either before or after an indictment is filed, direct that the person shall be tried at such place and sitting of the court, or (as the case may require) by such court and at such sitting of that court (hereinafter referred to as the **substituted court**), as he thinks fit.
 
-(2) Any application for an order as aforesaid may be made to a Judge when sitting in court or in Chambers; and it shall not be necessary for the person charged to be brought or appear in person before the Judge, either upon the making or the determination of the application, or to plead to any such indictment in the court of committal.
+(2) Any application for an order as aforesaid may be made to a Judge when sitting in court or in chambers; and it shall not be necessary for the person charged to be brought or appear in person before the Judge, either upon the making or the determination of the application, or to plead to any such indictment in the court of committal.
 
 (3) The Judge may make any such order subject to such conditions concerning bail and the payment of the costs of the prosecutor and witnesses, and of the removal of the indictment, and of the removal of the person charged, and concerning the publication of any report or account of the proceedings in connection with the making of the order, and concerning any other matter or thing whatsoever, as the Judge in his discretion thinks fit.
 
@@ -8567,7 +8567,7 @@ the Judge, either of his own motion, or on application made by or on behalf of t
 
 #### 324 Attendance of witnesses at substituted court
 
-Where any witness has been summoned to give evidence at the trial, or has been served with a notice to attend under section 184V of the Summary Proceedings Act 1957, the Registrar of the court of committal may give notice in writing to that witness of the change in the place of trial; and service of that notice on the witness shall have the same effect as if it were a summons to give evidence at the substituted court.
+Where any witness has been summoned to give evidence at the trial, or has been served with a notice to attend under [section 184V](../1957/87-summary-proceedings-act-1957.md#DLM2185877) of the Summary Proceedings Act 1957, the Registrar of the court of committal may give notice in writing to that witness of the change in the place of trial; and service of that notice on the witness shall have the same effect as if it were a summons to give evidence at the substituted court.
 
 1908 No 32 s 372
 
@@ -8936,7 +8936,7 @@ he may at any time before the trial apply to a Judge of the court by or before w
 
 (3) The Judge may make an order under this section on such terms and subject to such conditions as he thinks fit.
 
-(4) Nothing in this section nor in any order made under this section shall affect the right of the prosecutor or the accused to seek to adduce evidence that he claims is admissible during the trial, nor the discretion of the Trial Judge to allow or exclude any evidence in accordance with any rule of law.
+(4) Nothing in this section nor in any order made under this section shall affect the right of the prosecutor or the accused to seek to adduce evidence that he claims is admissible during the trial, nor the discretion of the trial Judge to allow or exclude any evidence in accordance with any rule of law.
 
 <details><summary>Amendment history</summary>
 
@@ -9069,9 +9069,9 @@ he may at any time before the trial apply to a Judge of the court by or before w
 
 #### 345B Extension of time for filing indictment
 
-(1) If, upon application, it appears to a Trial Judge that it is in the interests of justice to extend the 42-day period referred to in [section 345A](#DLM331467) for filing an indictment, he or she may order that the time be extended for such further period or periods as he or she thinks fit.
+(1) If, upon application, it appears to a trial Judge that it is in the interests of justice to extend the 42-day period referred to in [section 345A](#DLM331467) for filing an indictment, he or she may order that the time be extended for such further period or periods as he or she thinks fit.
 
-(2) Without limiting the generality of subsection (1), in considering an application under this section, the Trial Judge may have regard to the following matters:
+(2) Without limiting the generality of subsection (1), in considering an application under this section, the trial Judge may have regard to the following matters:
 
 - (a) the number of offences which will or may be counts in the indictment:
 - (b) the nature of the offence or offences which will or may be counts in the indictment:
@@ -9081,19 +9081,19 @@ he may at any time before the trial apply to a Judge of the court by or before w
 
 (3) An application under this section may be made before or on or after the expiration of the period allowed for filing the indictment, and any period extended under this section may, in like manner, be further extended.
 
-(4) An application under this section shall, unless a Trial Judge otherwise directs,—
+(4) An application under this section shall, unless a trial Judge otherwise directs,—
 
 - (a) be in writing; and
 - (b) include a statement of the reasons for seeking an extension; and
 - (c) specify the period for which the extension is sought; and
 - (d) give notice of intention (if any) to apply for an order under [section 345C(1)](#DLM331471).
 
-(5) An application under this section shall, unless a Trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
+(5) An application under this section shall, unless a trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
 
 - (a) if the accused was represented by counsel at the committal proceedings for of the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
-- (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a Trial Judge may direct.
+- (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a trial Judge may direct.
 
-(6) Any application under this section may be made to a Trial Judge when sitting in court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
+(6) Any application under this section may be made to a trial Judge when sitting in court or in chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the trial Judge on the hearing of the application.
 
 (7) A Registrar may exercise the power conferred by subsection (1) if—
 
@@ -9111,7 +9111,7 @@ he may at any time before the trial apply to a Judge of the court by or before w
 
 #### 345C Trial Judge may excuse disclosure of information relating to Police investigations
 
-(1) A Trial Judge may, upon application, order that the prosecution be excused from disclosing to the accused any details relating to the nature or the purpose of investigations referred to in the application.
+(1) A trial Judge may, upon application, order that the prosecution be excused from disclosing to the accused any details relating to the nature or the purpose of investigations referred to in the application.
 
 (2) An order shall not be made under this section in any case unless—
 
@@ -9120,11 +9120,11 @@ he may at any time before the trial apply to a Judge of the court by or before w
 - (c) the disclosure of the information will or may prejudice the investigations referred to in the application under this section; and
 - (d) it is not contrary to the interests of justice to withhold the information.
 
-(3) At the hearing of an application under this section, any evidence to be adduced by the prosecutor shall be tendered to the Trial Judge in affidavit form and shall not be disclosed to the accused or to his or her counsel or solicitor unless the Trial Judge otherwise directs after considering the evidence and hearing from the prosecutor.
+(3) At the hearing of an application under this section, any evidence to be adduced by the prosecutor shall be tendered to the trial Judge in affidavit form and shall not be disclosed to the accused or to his or her counsel or solicitor unless the trial Judge otherwise directs after considering the evidence and hearing from the prosecutor.
 
 (4) If an order is made under subsection (1), the Registrar shall, at the conclusion of the hearing, hold all evidence adduced by the prosecutor secure against search until the order is discharged by the court.
 
-(5) A Trial Judge may, at any time after an order under subsection (1) has been made, either of his or her own motion or upon application by the accused or the prosecutor, discharge the order if the Trial Judge is satisfied, after hearing from the prosecutor, that—
+(5) A trial Judge may, at any time after an order under subsection (1) has been made, either of his or her own motion or upon application by the accused or the prosecutor, discharge the order if the trial Judge is satisfied, after hearing from the prosecutor, that—
 
 - (a) the investigations which were the subject of the order have been completed; or
 - (b) disclosure of the information referred to in the order is necessary in the interests of justice.
@@ -9139,7 +9139,7 @@ he may at any time before the trial apply to a Judge of the court by or before w
 
 #### 345D Leave to file amended indictments
 
-(1) A Trial Judge may, at any time before the commencement of the trial, upon application by the prosecutor, grant leave to allow the prosecutor to file an amended indictment if it appears to the Trial Judge that the filing of an amended indictment would be conducive to the ends of justice.
+(1) A trial Judge may, at any time before the commencement of the trial, upon application by the prosecutor, grant leave to allow the prosecutor to file an amended indictment if it appears to the trial Judge that the filing of an amended indictment would be conducive to the ends of justice.
 
 (2) Without limiting the generality of subsection (1), leave may be granted under that subsection to allow the filed indictment to be amended by—
 
@@ -9147,17 +9147,17 @@ he may at any time before the trial apply to a Judge of the court by or before w
 - (b) removing or adding or substituting charges; or
 - (c) adding or removing the name of any accused.
 
-(3) An application under this section shall, unless a Trial Judge otherwise directs,—
+(3) An application under this section shall, unless a trial Judge otherwise directs,—
 
 - (a) be in writing; and
 - (b) include a statement of the reasons why an amendment to the filed indictment is necessary or be accompanied by a copy of the amended indictment in respect of which leave is sought.
 
-(4) An application under this section shall, unless a Trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
+(4) An application under this section shall, unless a trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
 
 - (a) if the accused was represented by counsel at the committal proceedings for the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
-- (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a Trial Judge may direct.
+- (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a trial Judge may direct.
 
-(5) Any application under this section may be made to a Trial Judge when sitting in court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
+(5) Any application under this section may be made to a trial Judge when sitting in court or in chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the trial Judge on the hearing of the application.
 
 (6) A Registrar may exercise the power conferred by subsection (1) if the accused has consented to the filing of an amended indictment, whether personally or by his or her counsel or solicitor.
 
@@ -9264,7 +9264,7 @@ After the indictment is filed, every one charged therein shall be entitled to ha
 
 #### 351 Failure of witness to attend
 
-(1) If any witness who has been summoned to give evidence at any trial, or who has been served with a notice to attend under section 184V of the Summary Proceedings Act 1957, fails to attend at the time and place appointed, the court may issue a warrant to arrest him and bring him before the court, and may adjourn the trial.
+(1) If any witness who has been summoned to give evidence at any trial, or who has been served with a notice to attend under [section 184V](../1957/87-summary-proceedings-act-1957.md#DLM2185877) of the Summary Proceedings Act 1957, fails to attend at the time and place appointed, the court may issue a warrant to arrest him and bring him before the court, and may adjourn the trial.
 
 (2) The court may impose on any such witness who fails to attend as aforesaid a fine not exceeding $500.
 
@@ -9501,7 +9501,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (2) The Judge shall not grant leave under subsection (1) unless he is satisfied—
 
-- (a) that the accused was not given notice, in accordance with section 184S of the Summary Proceedings Act 1957, of his right to apply under [section 361B](#DLM331722) of this Act to be tried before a Judge without a jury; or
+- (a) that the accused was not given notice, in accordance with [section 184S](../1957/87-summary-proceedings-act-1957.md#DLM2185873) of the Summary Proceedings Act 1957, of his right to apply under [section 361B](#DLM331722) of this Act to be tried before a Judge without a jury; or
 - (b) that there were good and sufficient reasons why the accused did not exercise that right in accordance with the said [section 361B](#DLM331722); or
 - (c) that it is in the interests of justice that leave be granted.
 
@@ -9807,13 +9807,17 @@ Criminal Justice Act 1967 s 11 (UK)
 
 (5) If the Judge to whom an application is made under this section passes a new sentence, the time for appeal against conviction or sentence or both shall run from the date of the new sentence.
 
-(6) In this section, the term **sentence** includes an order, and references to the **passing of a sentence** include references to the making of an order.
+(6) In this section, **sentence** includes—
+
+- (a) an order, and references to the passing of a sentence include references to the making of an order:
+- (b) a record of first warning (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002) and a record of final warning (within the meaning of that section), and references to the passing of a sentence include references to the giving and recording of a warning of either kind.
 
 1908 No 32 s 443(6); 1920 No 15 s 3
 
 <details><summary>Amendment history</summary>
 
 - Section 372(4): amended, on 1 May 1981, by section 12 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 372(6): substituted, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -10751,7 +10755,7 @@ provided that in no case shall any sentence be increased by reason of or in cons
 (1A) For every appeal against conviction or sentence, the Registrar must prepare a preliminary case on appeal comprising—
 
 - (a) the trial transcript; and
-- (b) the Trial Judge's summing up to the jury, if the Registrar considers it relevant to the grounds of appeal; and
+- (b) the trial Judge's summing up to the jury, if the Registrar considers it relevant to the grounds of appeal; and
 - (c) any other documents, exhibits, or other things connected with the proceedings that the Registrar considers are relevant to the grounds of appeal and appropriate for inclusion in the preliminary case on appeal.
 
 (1B) A preliminary case on appeal prepared under subsection (1A) must be given to—
@@ -10826,7 +10830,7 @@ provided that in no case shall any sentence be increased by reason of or in cons
 <details><summary>Amendment history</summary>
 
 - Section 392A: inserted, on 10 December 2001, by [section 8](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119960) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 392(7): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 392A(7): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -11391,19 +11395,17 @@ Schedule 1 cl 5
 
 [s 321](#DLM331286)
 
-I, AB, having been committed to the High Court \[*or* to a District Court at  \_\_\_\_ \] for trial on a charge of  \_\_\_\_ , now desire, of my own free will, to plead guilty to that charge, and hereby request that I be brought before that court as soon as practicable in order that I may plead guilty to that charge and be sentenced accordingly.
+I, AB, having been committed to the High Court (*or* to a District Court at \[*place*\]) for trial on a charge of \[*specify*\], now desire, of my own free will, to plead guilty to that charge, and hereby request that I be brought before that court as soon as practicable in order that I may plead guilty to that charge and be sentenced accordingly.
 
-My full address \[*if not in custody*\] is  \_\_\_\_
+My full address (if not in custody) is \[*full address*\].
 
 |  |
 | --- |
 | AB |
 
-The above written request was signed before me, after having been read over by me to the accused person this  \_\_\_\_  day of  \_\_\_\_ , 19 \_\_\_\_  at  \_\_\_\_
+The above written request was signed before me, after having been read over by me to the accused person on \[*date*\] at \[*place*\].
 
-|  |
-| --- |
-| JS, Justice of the Peace, Community<br>Magistrate, \[*or* Registrar of District<br>Court (not being a constable)\]. |
+JS, Justice of the Peace, Community Magistrate, (*or* Registrar of District Court (not being a constable)).
 
 <details><summary>Amendment history</summary>
 
@@ -11431,22 +11433,24 @@ The Attorney-General \[*or* The Solicitor-General *or* The Crown Solicitor at  \
 
 The said  \_\_\_\_  further charges that  \_\_\_\_ \]
 
-###### *Charge*
+###### Charge
 
-###### *Examples of the manner of stating offences*
+###### Examples of the manner of stating offences
 
-- (a) A murdered B at  \_\_\_\_ , on  \_\_\_\_
-- (b) A stole a sack of flour from a ship called the “ \_\_\_\_ ”, at  \_\_\_\_  on  \_\_\_\_
-- (c) A obtained by false pretences from B a motorcar, at  \_\_\_\_ , on  \_\_\_\_
-- (d) A committed perjury with intent to procure the conviction of B for an offence punishable with imprisonment for 3 years or upwards, namely, robbery, by swearing on the trial of B for the robbery of C at the sittings of the  \_\_\_\_  Court held at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ :
+- (a) A murdered B at \[*place*\], on \[*date*\].
+- (b) A stole a sack of flour from a ship called the “ \_\_\_\_ ”, at \[*place*\] on \[*date*\].
+- (c) A obtained by false pretences from B a motorcar, at \[*place*\], on \[*date*\].
+- (d) A committed perjury with intent to procure the conviction of B for an offence punishable with imprisonment for 3 years or upwards, namely, robbery, by swearing on the trial of B for the robbery of C at the sittings of the \[*name of court*\] Court held at \[*place*\] on \[*date*\]:
 
-  First, that he, A, saw B at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_ ; secondly, that B asked A to lend B money on a watch belonging to C; thirdly, etc.
+  First, that he, A, saw B at \[*place*\] on \[*date*\]; secondly, that B asked A to lend B money on a watch belonging to C; thirdly, etc.
 
-###### *Or*,
+|  |
+| --- |
+| ***or*** |
 
-- (e) A committed perjury on the trial of B at a sitting of the  \_\_\_\_  Court held at  \_\_\_\_  on  \_\_\_\_ , for an assault alleged to have been committed by B on C at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  by swearing to the effect that B could not have been at  \_\_\_\_  at the time of the alleged assault, inasmuch as A, had seen him at that time in  \_\_\_\_
+- (e) A committed perjury on the trial of B at a sitting of the \[*name of court*\] Court held at \[*place*\] on \[*date*\], for an assault alleged to have been committed by B on C at \[*place*\] on \[*date*\] by swearing to the effect that B could not have been at \[*place*\] at the time of the alleged assault, inasmuch as A, had seen him at that time in \[*place*\].
 - (f) A, with intent to cause grievous bodily harm to B, \[*or* with intent to avoid the arrest of A, *or* C\], injured \[*or* caused grievous bodily harm to\] B \[*or* D\].
-- (g) A, with intent to injure or endanger the safety of persons on a railway, did an unlawful act in respect of an engine, a tender, and certain carriages on the railway at  \_\_\_\_ , on  \_\_\_\_ , by \[*describe with so much detail as is sufficient to give the accused reasonable information as to the acts or omissions relied on against him, and to identify the transaction*\].
+- (g) A, with intent to injure or endanger the safety of persons on a railway, did an unlawful act in respect of an engine, a tender, and certain carriages on the railway at \[*place*\], on \[*date*\], by \[*describe with so much detail as is sufficient to give the accused reasonable information as to the acts or omissions relied on against him, and to identify the transaction*\].
 
 <details><summary>Amendment history</summary>
 
@@ -12156,13 +12160,13 @@ Sections 1 and 3.
 
 #### 1 Short Title
 
-This Act may be cited as the Crimes Amendment Act (No 2) 1979, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Crimes Amendment Act (No 2) 1979](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35088), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 <a id="DLM2046015"></a>
 
 #### 2 New sections inserted
 
-(1) *Amendment(s) incorporated in the [Act(s)](#DLM331720).*
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Sections 361B and 361C of the principal Act (as inserted by subsection (1)) shall not apply in respect of any accused person who has been committed for trial before the commencement of this Act if the trial of the accused has commenced before the commencement of this Act; but, in respect of any accused person who has been committed for trial, and whose trial has not commenced before the commencement of this Act, the said provisions shall apply as if for the words “in which he is so committed” in subsection (1) of the said section 361B there were substituted the words “of the commencement of the Crimes Amendment Act (No 2) 1979”.
 
@@ -12176,7 +12180,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes Amendment Act (No 3) 1985, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Crimes Amendment Act (No 3) 1985](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87383), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 February 1986.
 
@@ -12189,14 +12193,14 @@ see section 1(2)
 - (a) sexual violation; or
 - (b) attempted sexual violation; or
 - (c) assault with intent to commit sexual violation; or
-- (d) an offence against [section 129A](#DLM329075) of the principal Act (inducing sexual connection by coercion); or
-- (e) an offence against [section 142A](#DLM329256) of that Act (compelling indecent act with animal); or
+- (d) an offence against section 129A of the principal Act (inducing sexual connection by coercion); or
+- (e) an offence against section 142A of that Act (compelling indecent act with animal); or
 - (f) being a party to the commission of any offence referred to in paragraphs (a) to (e); or
 - (g) conspiring with any person to commit any such offence,—
 
 in respect of any act done before 1 February 1986.
 
-(2) Every person who, but for the passing of this Act, could have been charged with any offence specified in subsection (3) in respect of any act done before 1 February 1986 may be charged with and convicted of such offence, and the relevant provisions of the principal Act shall continue to apply, as if [sections 2](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87389) and [4](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87392) had not been passed.
+(2) Every person who, but for the passing of this Act, could have been charged with any offence specified in subsection (3) in respect of any act done before 1 February 1986 may be charged with and convicted of such offence, and the relevant provisions of the principal Act shall continue to apply, as if sections 2 and 4 had not been passed.
 
 (3) Subsection (2) applies to the following offences:
 
@@ -12206,7 +12210,7 @@ in respect of any act done before 1 February 1986.
 - (d) being a party to the commission of any offence referred to in paragraphs (a) to (c):
 - (e) conspiring with any person to commit any such offence.
 
-(4) Notwithstanding anything in [section 1(2)](#DLM2046021) or in subsection (2), where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of [section 375A](#DLM331778) of the principal Act (as inserted by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393)) shall apply with all necessary modifications.
+(4) Notwithstanding anything in section 1(2) or in subsection (2), where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of section 375A of the principal Act (as inserted by section 5) shall apply with all necessary modifications.
 
 **Homosexual Law Reform Act 1986**
 
@@ -12218,7 +12222,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Homosexual Law Reform Act 1986.
+(1) This Act may be cited as the [Homosexual Law Reform Act 1986](../1986/33-homosexual-law-reform-act-1986.md#DLM93150).
 
 (2) This Act shall come into force on the 28th day after the date on which it receives the Governor-General's assent.
 
@@ -12251,7 +12255,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes Amendment Act (No 2) 1989, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Crimes Amendment Act (No 2) 1989](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192397), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 January 1990.
 
@@ -12259,7 +12263,7 @@ see section 1(2)
 
 #### 3 Transitional provision
 
-[Section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, [section 375A](#DLM331778) of the principal Act (as originally enacted) shall continue to apply as if section 2 had not been enacted.
+Section 2 shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, section 375Aof the principal Act (as originally enacted) shall continue to apply as if section 2 had not been enacted.
 
 **Crimes Amendment Act (No 2) 1995**
 
@@ -12271,7 +12275,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes Amendment Act (No 2) 1995, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Crimes Amendment Act (No 2) 1995](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371226), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
@@ -12285,15 +12289,15 @@ see section 1(2)
 
 #### 5 Savings provision relating to indictments
 
-Nothing in [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) applies to any indictment in respect of an accused committed for trial before the commencement of that section.
+Nothing in section 3 applies to any indictment in respect of an accused committed for trial before the commencement of that section.
 
 <a id="DLM2046064"></a>
 
-#### 6 Transitional and savings provisions relating to power of District Court to order trial by Trial Judge alone
+#### 6 Transitional and savings provisions relating to power of District Court to order trial by trial Judge alone
 
-(1) Nothing effected by [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act in relation to [section 28D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 168C](../1957/87-summary-proceedings-act-1957.md#DLM313546) of the Summary Proceedings Act 1957 or [section 361B(1)](#DLM331722) or [section 361C(2)(a)](#DLM331729) of the Crimes Act 1961 applies in relation to any accused committed for trial before the date of commencement of that section if the trial of the accused has commenced before that date.
+(1) Nothing effected by section 4 of this Act in relation to section 28D(1) of the District Courts Act 1947 or section 168C of the Summary Proceedings Act 1957 or section 361B(1) or section 361C(2)(a) of the Crimes Act 1961 applies in relation to any accused committed for trial before the date of commencement of that section if the trial of the accused has commenced before that date.
 
-(2) Where the accused has been committed for trial before the date of commencement of [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act, but the trial of the accused has not commenced before that date, [section 361B(1)](#DLM331722) of the Crimes Act 1961 (as amended by section 4) shall, so far as it is applicable, apply as if for the words “date on which he is so committed” there were substituted the words “commencement of section 4 of the Crimes Amendment Act (No 2) 1995”.
+(2) Where the accused has been committed for trial before the date of commencement of section 4 of this Act, but the trial of the accused has not commenced before that date, section 361B(1) of the Crimes Act 1961 (as amended by section 4) shall, so far as it is applicable, apply as if for the words “date on which he is so committed” there were substituted the words “commencement of section 4 of the Crimes Amendment Act (No 2) 1995”.
 
 **Crimes (Bribery of Foreign Public Officials) Amendment Act 2001**
 
@@ -12305,7 +12309,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act may be cited as the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001.
+(1) This Act may be cited as the [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91241).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
 
@@ -12315,15 +12319,21 @@ see section 2
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="DLM3461800"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to implement the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions.
+
 ### Extradition of offenders
 
 <a id="DLM2046082"></a>
 
 #### 10 Crimes against sections 105C and 105D deemed to be included in extradition treaties
 
-(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, the crimes described in [sections 105C](#DLM328761) and [105D](#DLM328779) are deemed to be offences described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country that is a party to the Bribery Convention.
+(1) For the purposes of the Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, the crimes described in sections 105C and 105D are deemed to be offences described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country that is a party to the Bribery Convention.
 
-(2) If subsection (1) deems a crime to be an offence described in an extradition treaty, a person whose surrender is sought under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) in respect of an act that amounts to that crime is liable to be surrendered in accordance with the provisions of that Act, whether the act occurred before or after the date on which the crime was deemed to be an offence described in the extradition treaty.
+(2) If subsection (1) deems a crime to be an offence described in an extradition treaty, a person whose surrender is sought under the Extradition Act 1999 in respect of an act that amounts to that crime is liable to be surrendered in accordance with the provisions of that Act, whether the act occurred before or after the date on which the crime was deemed to be an offence described in the extradition treaty.
 
 (3) This section does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not at that time have constituted an offence under New Zealand law.
 
@@ -12345,7 +12355,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Crimes (Criminal Appeals) Amendment Act 2001.
+(1) This Act is the [Crimes (Criminal Appeals) Amendment Act 2001](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119947).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
 
@@ -12381,9 +12391,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 13 Validation of determinations made before Act commences
 
-(1) No determination of an appeal or application for leave to appeal that was made under [Part 13](#DLM331790) of the principal Act before the date on which this Act commences is invalid by reason only of any 1 or more of the following:
+(1) No determination of an appeal or application for leave to appeal that was made under Part 13 of the principal Act before the date on which this Act commences is invalid by reason only of any 1 or more of the following:
 
-- (a) a failure to comply with [Part 13](#DLM331790) of the principal Act or the Court of Appeal (Criminal) Rules 1997 (as the Act and Rules were at any time before the commencement of this Act):
+- (a) a failure to comply with Part 13 of the principal Act or the Court of Appeal (Criminal) Rules 1997 (as the Act and Rules were at any time before the commencement of this Act):
 - (b) a failure to comply with the Criminal Appeal Rules 1946:
 - (c) a failure to give reasons for the determination or judgment.
 
@@ -12400,16 +12410,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (1) This section applies to any person—
 
-- (a) who appealed, or applied for leave to appeal, under [Part 13](#DLM331790) of the principal Act before the date of commencement of this section; and
+- (a) who appealed, or applied for leave to appeal, under Part 13 of the principal Act before the date of commencement of this section; and
 - (b) who applied for legal aid in respect of the appeal or application, but was not granted legal aid in respect of it; and
 - (c) whose appeal or application was determined without oral submissions being heard; and
 - (d) whose appeal or application was dismissed.
 
-(2) An applicant to whom this section applies may, at any time before the closing date set by Order in Council made under subsection (4), apply to the Court of Appeal for leave to have his or her original appeal or application reheard under [section 16](#DLM2047206).
+(2) An applicant to whom this section applies may, at any time before the closing date set by Order in Council made under subsection (4), apply to the Court of Appeal for leave to have his or her original appeal or application reheard under section 16.
 
 (3) An application for a rehearing must—
 
-- (a) identify a failure of the sort described in any of paragraphs (a), (b), or (c) of [section 13(1)](#DLM2047203) that occurred in relation to the original appeal or application; and
+- (a) identify a failure of the sort described in any of paragraphs (a), (b), or (c) of section 13(1) that occurred in relation to the original appeal or application; and
 - (b) set out the grounds on which the applicant claims that a miscarriage of justice has occurred.
 
 (4) The Governor-General may, by Order in Council, set the closing date by which applications for leave for a rehearing must be received by the Court of Appeal. The Order in Council may not be made until at least 1 year after the date on which the following cases before the Judicial Committee of the Privy Council are finally determined:
@@ -12434,16 +12444,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (4) The Judge must grant leave for a rehearing if he or she is satisfied that—
 
-- (a) a failure of the sort described in any of paragraphs (a), (b), or (c) of [section 13(1)](#DLM2047203) occurred in relation to the original appeal or application; and
+- (a) a failure of the sort described in any of paragraphs (a), (b), or (c) of section 13(1) occurred in relation to the original appeal or application; and
 - (b) there is an arguable case that a miscarriage of justice has occurred.
 
 <a id="DLM2047206"></a>
 
 #### 16 Rehearing of appeals and applications
 
-(1) The Court of Appeal may rehear any appeal, or application for leave to appeal, for which leave has been granted under [section 15](#DLM2047205).
+(1) The Court of Appeal may rehear any appeal, or application for leave to appeal, for which leave has been granted under section 15.
 
-(2) The rehearing of an appeal or application for leave to appeal must be conducted as if it were an original appeal or application, and [Part 13](#DLM331790) of the principal Act and the rules of court apply accordingly.
+(2) The rehearing of an appeal or application for leave to appeal must be conducted as if it were an original appeal or application, and Part 13 of the principal Act and the rules of court apply accordingly.
 
 **Prostitution Reform Act 2003**
 
@@ -12455,7 +12465,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Prostitution Reform Act 2003.
+This Act is the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814).
 
 <a id="DLM2047224"></a>
 
@@ -12467,7 +12477,19 @@ This Act is the Prostitution Reform Act 2003.
 
 (1) This Act (other than the provisions referred to in subsection (2)) comes into force on the day after the date on which it receives the Royal assent.
 
-(2) [Part 3](../2003/28-prostitution-reform-act-2003.md#DLM197889) and [sections 49](../2003/28-prostitution-reform-act-2003.md#DLM198310) and [50(2)](../2003/28-prostitution-reform-act-2003.md#DLM198311) come into force 6 months after the date on which this Act receives the Royal assent.
+(2) Part 3 and sections 49 and 50(2) come into force 6 months after the date on which this Act receives the Royal assent.
+
+<a id="DLM3461801"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to decriminalise prostitution (while not endorsing or morally sanctioning prostitution or its use) and to create a framework that—
+
+- (a) safeguards the human rights of sex workers and protects them from exploitation:
+- (b) promotes the welfare and occupational health and safety of sex workers:
+- (c) is conducive to public health:
+- (d) prohibits the use in prostitution of persons under 18 years of age:
+- (e) implements certain other related reforms.
 
 <a id="DLM2047260"></a>
 
@@ -12479,9 +12501,9 @@ This Act is the Prostitution Reform Act 2003.
 
 #### 51 Transitional provisions for past offences
 
-(1) No person may be convicted of an offence against any of the enactments repealed by section 48 (other than an offence against [section 149A](#DLM329284) of the Crimes Act 1961) on or after the commencement of this Act if the offence was committed before the commencement of this Act.
+(1) No person may be convicted of an offence against any of the enactments repealed by section 48 (other than an offence against section 149A of the Crimes Act 1961) on or after the commencement of this Act if the offence was committed before the commencement of this Act.
 
-(2) The repeal of [section 149A](#DLM329284) of the Crimes Act 1961 does not affect a liability to conviction or to a penalty for an offence committed against that section before the commencement of this Act, and that section continues to have effect as if it had not been repealed for the purposes of—
+(2) The repeal of section 149A of the Crimes Act 1961 does not affect a liability to conviction or to a penalty for an offence committed against that section before the commencement of this Act, and that section continues to have effect as if it had not been repealed for the purposes of—
 
 - (a) investigating the offence:
 - (b) commencing or completing proceedings for the offence:
@@ -12497,7 +12519,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Crimes Amendment Act 2005.
+(1) This Act is the [Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
 
@@ -12505,9 +12527,9 @@ see section 2
 
 #### 2 Commencement
 
-(1) [Sections 6](../2005/41-crimes-amendment-act-2005.md#DLM346172) and [8](../2005/41-crimes-amendment-act-2005.md#DLM346408) come into force on a date appointed by the Governor-General by Order in Council.
+(1) Sections 6 and 8 come into force on a date appointed by the Governor-General by Order in Council.
 
-(2) So much of [Schedule 1](../2005/41-crimes-amendment-act-2005.md#DLM346423) as relates to the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) or the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) comes into force on a date appointed by the Governor-General by Order in Council.
+(2) So much of Schedule 1 as relates to the Extradition Act 1999 or the Mutual Assistance in Criminal Matters Act 1992 comes into force on a date appointed by the Governor-General by Order in Council.
 
 (3) The rest of this Act comes into force on the 30th day after the date on which it receives the Royal assent.
 
@@ -12556,19 +12578,31 @@ see section 2
 
 #### 1 Title
 
-This Act is the Crimes (Substituted Section 59) Amendment Act 2007.
+This Act is the [Crimes (Substituted Section 59) Amendment Act 2007](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407663).
 
 <a id="DLM2089421"></a>
 
 #### 2 Commencement
 
-This Act comes into force one month after the date on which it receives the Royal assent.
+This Act comes into force 1 month after the date on which it receives the Royal assent.
+
+<a id="DLM3461802"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
+
+<a id="DLM3461803"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is to amend the principal Act to make better provision for children to live in a safe and secure environment free from violence by abolishing the use of parental force for the purpose of correction.
 
 <a id="DLM2089422"></a>
 
 #### 7 Chief executive to monitor effects of this Act
 
-(1) The chief executive must, in accordance with this section, monitor, and advise the Minister on, the effects of this Act, including the extent to which this Act is achieving its purpose as set out in [section 4](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407670), and of any additional impacts.
+(1) The chief executive must, in accordance with this section, monitor, and advise the Minister on, the effects of this Act, including the extent to which this Act is achieving its purpose as set out in section 4, and of any additional impacts.
 
 (2) As soon as practicable after the expiry of the period of 2 years after the date of the commencement of this Act, the chief executive must—
 
@@ -12577,7 +12611,7 @@ This Act comes into force one month after the date on which it receives the Roya
 
 (3) As soon as practicable after receiving the report under subsection (2), the Minister must present a copy of that report to the House of Representatives.
 
-(4) In this section, **chief executive** and **Minister** have the same meanings as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+(4) In this section, **chief executive** and **Minister** have the same meanings as in section 2(1) of the Children, Young Persons, and Their Families Act 1989.
 
 **Crimes Amendment Act (No 2) 2008**
 
@@ -12589,21 +12623,27 @@ see section 2
 
 #### 1 Title
 
-This Act is the Crimes Amendment Act (No 2) 2008.
+This Act is the [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000).
 
 <a id="DLM2106101"></a>
 
 #### 2 Commencement
 
-(1) [Section 4](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
+(1) Section 4 comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="DLM3461805"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Crimes Act 1961.
 
 <a id="DLM2176100"></a>
 
 #### 4 New sections 361D and 361E inserted
 
-(1)–(5) *Amendment(s) incorporated in the [Act(s)](#DLM331729).*
+(1)–(5) *Amendment(s) incorporated in the Act(s).*
 
 (6) This section applies in respect of an accused person only if—
 
@@ -12614,7 +12654,7 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 #### 5 Evidence and addresses
 
-(1), (2) *Amendment(s) incorporated in the [Act(s)](#DLM331744).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) This section applies in respect of an accused person only if—
 
@@ -12627,15 +12667,15 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 #### 19 Transitional provision
 
-Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
+Despite section 384A of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -12645,7 +12685,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -12674,13 +12714,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
+
 [Crimes (Provocation Repeal) Amendment Act 2009](../2009/64-crimes-provocation-repeal-amendment-act-2009.md#DLM2258100) (2009 No 64)
 
 [Crimes Amendment Act 2009](../2009/47-crimes-amendment-act-2009.md#DLM1815400) (2009 No 47)
 
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 176–178](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451409)
-
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 176–178](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451409)
 
 Corrections Amendment Act 2009 (2009 No 3): [section 35](../2009/3-corrections-amendment-act-2009.md#DLM1098397)
 
