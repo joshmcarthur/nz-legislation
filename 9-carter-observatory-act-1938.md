@@ -9,9 +9,9 @@ assent: "1938-09-14"
 
 # Carter Observatory Act 1938
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/9-carter-observatory-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/9-carter-observatory-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/9/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/9-carter-observatory-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/9-carter-observatory-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/9/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 June 2010
 
 **Assent:** 14 September 1938
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Scientific and Industrial Research
+
+<details><summary>Amendment history</summary>
+
+- Carter Observatory Act 1938: repealed, on 1 June 2010, by [section 6](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272420) of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
+
+</details>
 
 An Act to provide for the establishment in the City of Wellington of an astronomical observatory, and for the application of certain money bequeathed for that purpose by the late Charles Rooking Carter, and for matters incidental thereto
 
@@ -456,12 +462,16 @@ The Board may in each financial year, out of money not appropriated or held in t
 
 ### 1 General
 
-This is an eprint of the Carter Observatory Act 1938. It incorporates all the amendments to the Carter Observatory Act 1938 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Carter Observatory Act 1938. The eprint incorporates all the amendments to the Act as at 1 June 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Carter Observatory Act Repeal Act 2010 (2010 No 34): [section 6](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272420)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
