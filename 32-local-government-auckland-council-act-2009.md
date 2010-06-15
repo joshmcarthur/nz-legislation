@@ -9,13 +9,19 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2009-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2010-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2010
 
 **Assent:** 22 September 2009
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
 
 <a id="DLM2044912"></a>
 
@@ -27,9 +33,15 @@ This Act is the Local Government (Auckland Council) Act 2009.
 
 #### 2 Commencement
 
-(1) [Part 2](#DLM2044933) comes into force on the close of 1 November 2010.
+(1) [Part 2](#DLM2044933) comes into force on 1 November 2010.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): amended, on 15 June 2010, by [section 5](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016022) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
 
 <a id="DLM2044914"></a>
 
@@ -37,13 +49,23 @@ This Act is the Local Government (Auckland Council) Act 2009.
 
 <a id="DLM2044915"></a>
 
-#### 3 Purpose of Act
+#### 3 Purpose
 
 The purpose of this Act is—
 
-- (a) to make further provision for the Auckland Council established under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009, including setting out the matters in relation to its structure and functions, duties, and powers that differ from the general provisions applying to local authorities under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
-- (b) to provide the Local Government Commission with the necessary functions and powers to determine certain matters in relation to the Council; and
-- (c) to amend certain enactments.
+- (a) to establish the Auckland Council as a unitary authority for Auckland; and
+- (b) to set out the matters in relation to the Council's structure and functions, duties, and powers that differ from the general provisions applying to local authorities under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and certain other enactments; and
+- (c) to provide the Local Government Commission with the necessary functions and powers to determine certain matters in relation to the Council; and
+- (d) to establish arrangements for the management of transport and water supply and wastewater services for Auckland; and
+- (e) to require the Auckland Council to adopt a spatial plan for Auckland; and
+- (f) to establish arrangements to promote issues of significance for mana whenua groups and mataawaka for Tamaki Makaurau; and
+- (g) to set out requirements relating to substantive council-controlled organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: substituted, on 15 June 2010, by [section 6](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016023) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
 
 <a id="DLM2044916"></a>
 
@@ -54,6 +76,15 @@ The purpose of this Act is—
 **Auckland** means the area within the boundaries determined by the Local Government Commission under [section 33(1)](#DLM2044948) (as that determination is given effect to by Order in Council under [section 35(1)](#DLM2044956))
 
 **Auckland Council** or **Council** means the unitary authority established under [section 6](#DLM2044934)
+
+**Auckland Transport** means the entity established by [section 38](#DLM2044961)
+
+**Auckland water organisation**,—
+
+- (a) until 1 July 2015, means Watercare Services Limited; and
+- (b) on and after 1 July 2015, means—
+  - (i) the Auckland Council (except in section 61); and
+  - (ii) a council-controlled organisation of the Auckland Council that provides water supply or wastewater services, or both, in Auckland
 
 **governing body** means the entity comprising the members of the Auckland Council (being the persons referred to in [section 8(1)](#DLM2044936))
 
@@ -69,19 +100,73 @@ The purpose of this Act is—
 
 **local board area** means an area specified by Order in Council under [section 35](#DLM2044956) as a local board area
 
+**local board plan** means the plan referred to in [section 20](#DLM2322328) that each local board is required to adopt
+
 **Local Government Commission** means the Local Government Commission continued under [section 28](../2002/84-local-government-act-2002.md#DLM171839) of the Local Government Act 2002
 
 **LTCCP** means the Auckland Council long-term council community plan
 
-**mayor** means the mayor of Auckland.
+**mana whenua group** means an iwi or hapu that—
+
+- (a) exercises historical and continuing mana whenua in an area wholly or partly located in Auckland; and
+- (b) is 1 or more of the following in Auckland:
+  - (i) a mandated iwi organisation under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
+  - (ii) a body that has been the subject of a settlement of Treaty of Waitangi claims:
+  - (iii) a body that has been confirmed by the Crown as holding a mandate for the purposes of negotiating Treaty of Waitangi claims and that is currently negotiating with the Crown over the claims
+
+**mataawaka** means Māori who—
+
+- (a) live in Auckland; and
+- (b) are not in a mana whenua group
+
+**mayor** means the mayor of Auckland
+
+**selection body** means the body established by clause 2 of Schedule 2
+
+**substantive council-controlled organisation**—
+
+- (a) means a council-controlled organisation that is either wholly owned or wholly controlled by the Council and either—
+  - (i) is responsible for the delivery of a significant service or activity on behalf of the Council; or
+  - (ii) owns or manages assets with a value of more than $10 million; and
+- (b) includes Auckland Transport
+
+**water supply and wastewater services**—
+
+- (a) includes both bulk and retail supply and services; but
+- (b) does not include—
+  - (i) water supply or wastewater schemes that are independent of a water supply network or waste-water network, as the case may be, within Auckland; or
+  - (ii) privately owned water supply or wastewater schemes; or
+  - (iii) stormwater drainage services, except to the extent that any stormwater drainage infrastructure is also used for wastewater services under normal dry weather flow conditions—
+
+and **water supply or wastewater services**, **water supply services**, and **wastewater services** have corresponding meanings.
 
 (2) Unless the context requires another meaning, terms and expressions used and not defined in this Act, but defined in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), have the same meaning as in that Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **Auckland Transport**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **Auckland water organisation**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **local board plan**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **mana whenua group**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **mataawaka**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **selection body**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **substantive council-controlled organisation**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **water supply and wastewater services**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
+
 <a id="DLM2044932"></a>
 
-#### 5 Relationship between this Act and Local Government Act 2002 and Local Electoral Act 2001
+#### 5 Relationship between this Act and Local Government Act 2002, Local Government Act 1974, Local Electoral Act 2001, and Land Transport Management Act 2003
 
-If there is any inconsistency between this Act and the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), or any regulations made under those Acts, this Act prevails.
+If there is any inconsistency between this Act and the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations made under those Acts, this Act prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 heading: amended, on 15 June 2010, by [section 8(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016042) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 5: amended, on 15 June 2010, by [section 8(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016042) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
 
 <a id="DLM2044933"></a>
 
@@ -105,7 +190,7 @@ If there is any inconsistency between this Act and the [Local Government Act 200
 > | --- | --- |
 > | Auckland Council | section 6 of the Local Government (Auckland Council) Act 2009 |
 
-2010-11-02
+2010-11-01
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -564,7 +649,7 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
   - (i) the Mangatawhiri River and Mangatangi Stream catchments must, as far as practicable, be excluded (and consequently included in Waikato district and Waikato region); and
   - (ii) that part of Franklin district situated between the Mangatangi Stream catchment and the Firth of Thames must, as far as practicable, be excluded (and consequently included in Waikato region and either Hauraki district or Waikato district); and
 - (b) determine all matters arising from the boundary adjustment it is required to make under paragraph (a) (for example, the transfer of responsibilities and assets); and
-- (c) without limiting paragraphs (a) and (b), act in accordance with the [Schedule](#DLM2286710).
+- (c) without limiting paragraphs (a) and (b), act in accordance with [Schedule 1](#DLM2286710).
 
 (3) In making a determination in relation to the remaining boundaries of Auckland, the Local Government Commission must ensure that, so far as is practicable and consistent with the boundary determined under subsection (2), the boundaries follow the boundaries of the Auckland region.
 
@@ -580,7 +665,7 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 (6) If the amendment relates to a map or plan, the Commission may amend the map or plan, without further authority than this subsection, but must give notice of the amendment in the *Gazette*.
 
-(7) In this section, [section 19](#DLM2322326), and the [Schedule](#DLM2286710),—
+(7) In this section and [Schedule 1](#DLM2286710),—
 
 **Auckland region** means the area described as the Auckland region in the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2247)
 
@@ -591,6 +676,13 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 **Waikato district** means the area described as the Waikato district in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2469)
 
 **Waikato region** means the area described as the Waikato region in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2463).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2)(c): amended, on 15 June 2010, by [section 29(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016072) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 33(7): amended, on 15 June 2010, by [section 29(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016072) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
 
 <a id="DLM2044955"></a>
 
@@ -674,6 +766,28 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 - (a) must be made before 10 April 2010; and
 - (b) is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) or the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<a id="DLM3045241"></a>
+
+#### 35A Local Government (Auckland Wards and Local Boards) Determination 2010 amended
+
+(1) In this section,—
+
+**determination** means the determination made by the Local Government Commission under [section 34](#DLM2044955)
+
+**order** means the Order in Council that made the Local Government (Auckland Wards and Local Boards) Determination 2010 (*Gazette*, 2010 p 856) and that gives effect to the determination.
+
+(2) Clauses 4(k), 5(k), 6(r), and 7(18) of the order are amended by omitting “Te Irirangi” and substituting in each case “Howick”.
+
+(3) The amendments made to the order by subsection (2) have effect as if they had been included in the determination.
+
+(4) To avoid doubt, this section applies subject to sections 13A and 103(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: added, on 15 June 2010, by [section 30](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016010) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
 
 <a id="DLM2044957"></a>
 
@@ -893,16 +1007,49 @@ Unless [clause 5](#DLM2286719) applies, if provision is made in the determinatio
 
 (4) In making a determination under this clause, the Commission may attach the conditions that it considers desirable.
 
-**Legislative history**
+**Notes**
 
-2009-05-13 Introduction (Bill 36–1)
+### 1 General
 
-2009-05-13 First reading and referral to Auckland Governance Legislation Committee
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 15 June 2010, as specified in the list of amendments at the end of these notes.
 
-2009-09-04 Reported from Auckland Governance Legislation Committee (Bill 36–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2009-09-15 Second reading, committee of the whole House, third reading
+### 2 Status of reprints
 
-2009-09-22 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This Act is administered by the Department of Internal Affairs.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Auckland Council) Amendment Act 2010](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016016) (2010 No 36)
