@@ -10,9 +10,9 @@ gazetted: "2007-05-24"
 
 # Local Government (Watercare Services Limited) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/120/en/2008-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/120/en/2010-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2008
+**Version as at:** 15 June 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Local Government (Watercare Services Limited) Order 2007 is administered by the Department of Internal Affairs.
+This order is administered by the Department of Internal Affairs.
 
 Pursuant to [section 707ZZZS(1)(f)](../../../act/public/1974/66-local-government-act-1974.md#DLM425024) of the Local Government Act 1974, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -48,10 +48,16 @@ This order comes into force on 1 July 2007.
 
 #### 3 Water services
 
-The close of 30 June 2010 is specified as the date until which Watercare Services Limited is entitled, under [section 707ZZZS(1)(f)](../../../act/public/1974/66-local-government-act-1974.md#DLM425024) of the Local Government Act 1974, to—
+The close of 31 October 2010 is specified as the date until which Watercare Services Limited is entitled, under [section 707ZZZS(1)(f)](../../../act/public/1974/66-local-government-act-1974.md#DLM425024) of the Local Government Act 1974, to—
 
 - (a) apply the provisions of the Auckland Regional Council Trade Waste Bylaw 1991; and
 - (b) exercise the powers under the [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) that relate directly to the water services assets as if it were and always had been the Auckland Regional Council.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 15 June 2010, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
+
+</details>
 
 <a id="DLM436386"></a>
 
@@ -61,14 +67,6 @@ The [Local Government (Watercare Services Limited) Order 2004](https://github.co
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1347800"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on 1 July 2007. It entitles Watercare Services Limited, until 30 June 2010, to apply the provisions of the Auckland Regional Council Trade Waste Bylaw 1991, and to exercise the powers under the [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) that relate directly to the water services assets as if it were and always had been the Auckland Regional Council. The entitlement of Watercare Services Limited to apply those provisions and exercise those powers would, but for this order, expire on 30 June 2007.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 May 2007.
@@ -77,9 +75,9 @@ Date of notification in *Gazette*: 24 May 2007.
 
 ### 1 General
 
-This is a reprint of the Local Government (Watercare Services Limited) Order 2007. The reprint incorporates all the amendments to the Local Government (Watercare Services Limited) Order 2007 as at 15 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Watercare Services Limited) Order 2007. The reprint incorporates all the amendments to the order as at 15 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -89,7 +87,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -117,3 +115,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
