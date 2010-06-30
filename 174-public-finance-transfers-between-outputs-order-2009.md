@@ -10,9 +10,9 @@ gazetted: "2009-06-25"
 
 # Public Finance (Transfers Between Outputs) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/174/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/174/en/2010-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2010
+**Version as at:** 30 June 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Public Finance (Transfers Between Outputs) Order 2009: revoked, on 30 June 2010, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) of the Public Finance (Transfers Between Outputs) Order 2010 (SR 2010/169).
+
+</details>
 
 Pursuant to [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -185,11 +191,11 @@ This order comes into force on 30 June 2009.
 
 #### 9 Revocation
 
-The Public Finance (Transfers Between Outputs) Order 2008 (SR 2008/168) is revoked.
+The [Public Finance (Transfers Between Outputs) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/168-public-finance-transfers-between-outputs-order-2008.md) (SR 2008/168) is revoked.
 
 2009-06-30
 
-Public Finance (Transfers Between Outputs) Order 2008
+[Public Finance (Transfers Between Outputs) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/168-public-finance-transfers-between-outputs-order-2008.md)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -201,9 +207,9 @@ Date of notification in *Gazette*: 25 June 2009.
 
 ### 1 General
 
-This is a reprint of the Public Finance (Transfers Between Outputs) Order 2009. The reprint incorporates all the amendments to the order as at 23 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance (Transfers Between Outputs) Order 2009. The reprint incorporates all the amendments to the order as at 30 June 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -213,7 +219,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -241,5 +247,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Transfers Between Outputs) Order 2010 (SR 2010/169): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md)
 
 Appropriation (2008/09 Financial Review) Act 2010 (2010 No 4): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/4-appropriation-2008-09-financial-review-act-2010.md)
