@@ -10,9 +10,9 @@ gazetted: "2002-07-25"
 
 # Land Transfer Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -4001,61 +4001,59 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: substituted, on 1 September 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) of the Land Transfer Amendment Regulations 2007 (SR 2007/216).
+- Schedule 5: substituted, on 1 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/111-land-transfer-amendment-regulations-2010.md) of the Land Transfer Amendment Regulations 2010 (SR 2010/111).
 
 </details>
 
-|  |
-| --- |
-| **Key to table** |
-| In the table below, **n/a** means that the manual or electronic process (as the case may be) is not applicable to the relevant item. |
+In the tables below, **n/a** means that the electronic or manual process (as the case may be) is not applicable to the relevant item.
 
-<a id="DLM2545009"></a>
+<a id="DLM3079002"></a>
 
 ### Part 1 Search fees
 
-| **Description of item** |  | **Manual**<br>**($)** | **Auto lodgement image**<br>**($)** | **Auto lodgement template**<br>**($)** | **Auto registration**<br>**($)** |
-| --- | --- | --- | --- | --- | --- |
-| - (1) For inspecting in a land registry office— |  |  |  |  |  |
-|  | - (a) a grant or certificate of title (CT), or a lease or licence in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | 7 | n/a | n/a | n/a |
-|  | - (b) a document not specified in paragraph (a) | 7 | n/a | n/a | n/a |
-| - (2) For providing, under [section 33(3) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act,— |  |  |  |  |  |
-|  | - (a) a search copy of any grant or certificate of title or computer register, or a search copy of any lease or licence registered or entered in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | 8 | n/a | n/a | 3 |
-|  | - (b) a search copy showing only current information (other than the relevant plan or diagram) | 8 | n/a | n/a | 3 |
-|  | - (c) a search copy showing current and historical information (other than the relevant plan or diagram) | 8 | n/a | n/a | 3 |
-|  | - (d) a search copy under, and for the purposes of, [section 172A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 8 | n/a | n/a | 3 |
-|  | - (e) a copy of a document not specified in paragraphs (a) to (d) | 8 | n/a | n/a | 3 |
-|  | - (f) an instrument structured text view (other than a detailed structured text view) | 8 | n/a | n/a | No fee |
-| - (3) For certification as a true copy |  | 3 | n/a | n/a | n/a |
-| - (4) On presentation of an electronic instrument from an electronic workspace facility, and for the automatic registration of that electronic instrument |  | n/a | n/a | n/a | 37 |
-| - (5) On presentation of an electronic instrument from an electronic workspace facility that is not capable of automatic registration |  | n/a | 37 | 37 | n/a |
-| - (6) On the deposit of a paper instrument in a secure facility under [section 47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, or the presentation of a paper instrument by post under section 47(1)(c) of the Act, including (without limitation) the presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under [section 43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |  | 37 | n/a | n/a | n/a |
-| - (7) On the presentation of a paper instrument by hand at a public counter under [section 47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, including (without limitation) the presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under [section 43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |  | 57 | n/a | n/a | n/a |
-| - (8) For registration, deposit, or filing of any instrument, dealing, or document, unless otherwise specifically exempted or provided for |  | 23 | 23 | No fee | n/a |
-| - (9) If any instrument or other matter purports to deal with or affect land included in more than 1 computer register, for each computer register other than the first |  | No fee | No fee | No fee | n/a |
-| - (10) For the creation of a computer register under [sections 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) (in relation to an interest referred to in subsection (1)(a)), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act |  | 65 | 65 | n/a | n/a |
-| - (11) For depositing a plan |  | 40 | 40 | n/a | n/a |
-| - (12) For approving a form |  | 52 | 52 | n/a | n/a |
-| - (13) For advertising an application or notice required to be advertised |  | 414 | 414 | n/a | n/a |
-| - (14) For sending a notice on the application or request of any person, whether required by the Act or otherwise, including the preparing and sending notice of the lodging of a caveat under the Act, or of a notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 |  | 3 | 3 | n/a | n/a |
-| - (15) On the resubmission of an instrument in compliance with a requisition under [section 43(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, including (without limitation) where the instrument is resubmitted in place of an instrument that was found not to be in order for registration, and retained, under that provision |  | 31 | 31 | 13 | n/a |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 Part 1 item 2(f): amended, on 31 March 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
-
-</details>
-
-<a id="DLM2545010"></a>
-
-### Part 2 Registrar's fees
-
-| **Description of item** | **Manual** <br>**($)** | **Auto lodgement image**<br>**($)** | **Auto lodgement template**<br>**($)** |
+| **Service** |  | **Fee if done via approved electronic workspace facility**<br>**($)** | **Fee if done manually**<br>**($)** |
 | --- | --- | --- | --- |
-| - (1) Examining evidence produced to the Registrar under [section 164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that meets any requirements under section 164C(1) or (2) of the Act, where no action is taken under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or 164C(3)(b) of the Act | n/a | n/a | n/a |
-| - (2) Examining evidence produced to the Registrar under [section 164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that does not meet the requirements under section 164C(1) or (2) of the Act, where no action is taken under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or 164C(3)(b) of the Act | 130 per person per hour plus reasonable disbursements | n/a | n/a |
-| - (3) Requiring a statement under [section 164C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per person per hour | n/a | n/a |
-| - (4) Any other action relating to the audit of a certification for the purpose of exercising (or deciding whether to exercise) the powers under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per person per hour plus reasonable disbursements | n/a | n/a |
+| - (1) For inspecting in a land registry office— |  |  |  |
+|  | - (a) a grant or certificate of title, or a lease or licence granted under the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | n/a | 9 |
+|  | - (b) any other document | n/a | 9 |
+| - (2) For providing, under [section 33(3) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act,— |  |  |  |
+|  | - (a) a search copy of—<br>- (i) a grant, certificate of title, or computer register; or<br>- (ii) a lease or licence registered or entered in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | 4 | 9 |
+|  | - (b) a search copy showing only current information (other than the relevant plan or diagram) | 4 | 9 |
+|  | - (c) a search copy showing current and historical information (other than the relevant plan or diagram) | 4 | 9 |
+|  | - (d) a search copy under, and for the purposes of, [section 172A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 4 | 9 |
+|  | - (e) a structured text view of an instrument (other than a detailed structured text view) | No fee | 9 |
+|  | - (f) a copy of any other document | 4 | 9 |
+| - (3) For certification as a true copy |  | n/a | 11 |
+
+<a id="DLM3079004"></a>
+
+### Part 2 Registration and other fees
+
+| **Service** |  | **Fee if done via approved electronic workspace facility**<br>**($)** | **Fee if done manually**<br>**($)** |
+| --- | --- | --- | --- |
+| - (1) For presentation and deposit of an instrument— |  |  |  |
+|  | - (a) on presentation of an electronic instrument from an approved electronic workspace facility | 46 | n/a |
+|  | - (b) on presentation of a paper instrument by either of the following means (including presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under [section 43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act):<br>- (i) by deposit in a secure facility under [section 47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act; or<br>- (ii) by post under [section 47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | n/a | 46 |
+|  | - (c) on presentation of a paper instrument by hand at a public counter under [section 47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act (including presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under [section 43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act) | n/a | 66 |
+| - (2) For registration (including automatic registration), deposit, or filing of any instrument, dealing, or document, unless specifically exempted or provided for elsewhere |  | 5 | 59 |
+| - (3) If any instrument or other matter purports to deal with or affect land included in more than 1 computer register, for each computer register other than the first |  | No fee | No fee |
+| - (4) For the creation of a computer register under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) (in relation to an interest referred to in subsection (1)(a)), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), or [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act |  | 80 | 80 |
+| - (5) For depositing a plan |  | 63 | 63 |
+| - (6) For approving a form |  | 46 | 46 |
+| - (7) For advertising an application or notice required to be advertised |  | 231 | 231 |
+| - (8) For sending a notice on the application or request of any person, whether required by the Act or another enactment (including for preparing and sending notice of the lodging of a caveat under the Act or notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976) |  | 4 | 4 |
+| - (9) On resubmission of an instrument in place of an instrument that was found not to be in order for registration, and returned or retained, under [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |  | 6 | 40 |
+
+<a id="DLM3079006"></a>
+
+### Part 3 Audit fees
+
+| **Service** | **Fee**<br>**($)** |
+| --- | --- |
+| - (1) Examining evidence produced to the Registrar under [section 164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that meets any requirements under section 164C(1) or (2) of the Act, where no action is taken under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or 164C(3)(b) of the Act | No fee |
+| - (2) Examining evidence produced to the Registrar under [section 164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that does not meet the requirements under section 164C(1) or (2) of the Act, where no action is taken under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or 164C(3)(b) of the Act | 130 per hour plus reasonable disbursements |
+| - (3) Requiring a statement under [section 164C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per hour |
+| - (4) Any other action relating to the audit of a certification for the purpose of exercising (or deciding whether to exercise) the powers under [section 164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per hour plus reasonable disbursements |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -4067,9 +4065,9 @@ Date of notification in *Gazette*: 25 July 2002.
 
 ### 1 General
 
-This is a reprint of the Land Transfer Regulations 2002. The reprint incorporates all the amendments to the regulations as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transfer Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4079,7 +4077,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4107,6 +4105,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transfer Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/111-land-transfer-amendment-regulations-2010.md) (SR 2010/111)
 
 [Land Transfer Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) (SR 2008/283)
 
