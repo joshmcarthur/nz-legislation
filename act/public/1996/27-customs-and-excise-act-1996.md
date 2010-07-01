@@ -9,17 +9,19 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 4 June 1996
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the New Zealand Customs Service
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the New Zealand Customs Service.
 
 An Act to—
 
@@ -28,17 +30,21 @@ An Act to—
 - (c) repeal the Customs Act 1966; and
 - (d) provide for related matters
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
-
 <a id="DLM377341"></a>
 
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Customs and Excise Act 1996.
 
-(2) Except as provided in subsection (3) of this section, this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(2) Except as provided in subsection (3), this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
-(3) [Sections 81](#DLM378653) and [306](#DLM380206) of this Act shall come into force on the date on which this Act receives the Royal assent.
+(3) [Sections 81](#DLM378653) and [306](#DLM380206) shall come into force on the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Customs and Excise Act 1996 brought into force, on 1 October 1996, by the [Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220011) (SR 1996/229).
+
+</details>
 
 <a id="DLM377342"></a>
 
@@ -55,9 +61,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 **arrival**,—
 
 - (a) in relation to a craft, includes the arrival of the craft, whether lawfully or unlawfully, in New Zealand from a point outside New Zealand whether or not the craft lands at, hovers above, berths, moors, anchors, or stops at, or otherwise arrives at any place within New Zealand; and
-- (b) in relation to a person, means the entry of the person by any means, whether lawfully or unlawfully, into New Zealand from a point outside New Zealand; and **arriving** and **arrived** have corresponding meanings
+- (b) in relation to a person, means the entry of the person by any means, whether lawfully or unlawfully, into New Zealand from a point outside New Zealand;
 
-**arrival hall** means a place licensed under [section 12](#DLM378164) of this Act for the processing of persons arriving in New Zealand
+and **arriving** and **arrived** have corresponding meanings
+
+**arrival hall** means a place licensed under [section 12](#DLM378164) for the processing of persons arriving in New Zealand
 
 **authorised person** means a person authorised under [section 6](#DLM378151)
 
@@ -65,7 +73,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **boat** means a vessel other than a ship
 
-**Chief Executive** means the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service
+**chief executive** means the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the chief executive of the New Zealand Customs Service
 
 **coastal cargo**, in relation to any ship, means goods loaded on the ship at any port in New Zealand for carriage to and unloading at any other port in New Zealand
 
@@ -77,16 +85,16 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **the Customs** means the New Zealand Customs Service
 
-**Customs airport** means an aerodrome designated as a Customs airport under [section 9](#DLM378158) of this Act
+**Customs airport** means an aerodrome designated as a Customs airport under [section 9](#DLM378158)
 
-**Customs Appeal Authority** or **Authority** means an Authority established under [section 244](#DLM379947) of this Act
+**Customs Appeal Authority** or **Authority** means an Authority established under [section 244](#DLM379947)
 
 **Customs-approved area for storing exports** or **CASE** means an area—
 
 - (a) that is used for the purpose in [section 19B](#DLM378177) (whether or not it is used for any other purpose); and
 - (b) that is not required to be, but that is, licensed as a Customs-approved area for storing exports (or CASE) under [section 12(1)](#DLM378164) (as applied by [section 19C(2)](#DLM378179))
 
-**Customs-approved secure exports scheme** means, in relation to goods that are to be exported (whether under drawback or not), a scheme, approved by the Chief Executive under [section 53C](#DLM378442),—
+**Customs-approved secure exports scheme** means, in relation to goods that are to be exported (whether under drawback or not), a scheme, approved by the chief executive under [section 53C](#DLM378442),—
 
 - (a) for the packing of the goods, in a Customs-approved secure package, by approved persons, in approved conditions, and subject to approved requirements (including, without limitation, a requirement that a seal, marking, substance, or device in an approved form be applied to the package, as soon as it is secured,—
   - (i) to show that, when it was secured, the package contained only the goods, and was secured in an approved way; and
@@ -104,9 +112,9 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (i) subject to the control of the Customs; and
   - (ii) in a Customs-approved secure package
 
-**Customs-approved secure package** means a package of a kind that is approved by the Chief Executive under [section 53C](#DLM378442) for the purposes of a Customs-approved secure exports scheme
+**Customs-approved secure package** means a package of a kind that is approved by the chief executive under [section 53C](#DLM378442) for the purposes of a Customs-approved secure exports scheme
 
-**Customs controlled area** means an area that is required, for one or more of the purposes described in [section 10](#DLM378162) of this Act, to be licensed and that is so licensed
+**Customs controlled area** means an area that is required, for 1 or more of the purposes described in [section 10](#DLM378162), to be licensed and that is so licensed
 
 **Customs direction** means a lawful request, order, command, or instruction given by a Customs officer to any person to do or to refrain from doing an act or to submit to a procedure for the purposes of this Act; and includes any notice, poster, or sign publicly displayed in a Customs place or Customs controlled area; and includes a direction contained in a form prescribed under this Act
 
@@ -119,18 +127,18 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (i) is performing or exercising a function or power in accordance with that person's authorisation; and
   - (ii) is therefore required by [section 6(4)](#DLM378151) to be treated for the purposes of that provision as a Customs officer
 
-**Customs place** means a Customs port or Customs airport designated under [section 9](#DLM378158) of this Act
+**Customs place** means a Customs port or Customs airport designated under [section 9](#DLM378158)
 
-**Customs port** means a port of entry designated as a Customs port under [section 9](#DLM378158) of this Act
+**Customs port** means a port of entry designated as a Customs port under [section 9](#DLM378158)
 
 **Customs revenue** or **revenue of the Customs** means revenue managed by the Customs on behalf of the Crown
 
-**Customs seal**, in relation to a package of goods to be exported, means a seal, marking, substance, or device approved by the Chief Executive for use in relation to the package, as soon as it is secured (and in accordance with a notice under [section 53A](#DLM378436)), to fulfil either or both of the following purposes:
+**Customs seal**, in relation to a package of goods to be exported, means a seal, marking, substance, or device approved by the chief executive for use in relation to the package, as soon as it is secured (and in accordance with a notice under [section 53A](#DLM378436)), to fulfil either or both of the following purposes:
 
 - (a) to show that, when it was secured, the package contained only the goods, and was secured in an approved way:
 - (b) to help to identify interference or tampering with the package after it is secured
 
-**Customs value** or **value**, in relation to goods, means the Customs value of those goods determined in accordance with [Schedule 2](#DLM380217) to this Act
+**Customs value** or **value**, in relation to goods, means the Customs value of those goods determined in accordance with [Schedule 2](#DLM380217)
 
 **dangerous item** means—
 
@@ -139,11 +147,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (c) any ammunition; or
 - (d) any explosive substance or device, or any other injurious substance or device of any kind whatsoever that could be used to endanger a person's safety
 
-**Defence area** has the meaning given to that term by section 2 of the Defence Act 1990
+**defence area** has the meaning given to that term by section 2 of the Defence Act 1990
 
 **Defence Force** has the meaning given to that term by section 2 of the Defence Act 1990
 
-**departure hall** means a place licensed under [section 12](#DLM378164) of this Act for the processing of persons departing from New Zealand
+**departure hall** means a place licensed under [section 12](#DLM378164) for the processing of persons departing from New Zealand
 
 **document**—
 
@@ -153,18 +161,18 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (ii) information recorded, transmitted, or stored by means of a tape recorder, computer, or other device, and material subsequently derived from information so recorded, transmitted, or stored:
   - (iii) a label, marking, or other form of writing that identifies any thing of which it forms part or to which it is attached by any means:
   - (iv) a book, map, plan, graph, or drawing:
-  - (v) a photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+  - (v) a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
 **domestic cargo** means goods that, having been brought within a Customs controlled area at one Customs place for carriage by air or sea to any other Customs place in New Zealand on either—
 
 - (a) a craft that—
   - (i) begins its journey outside New Zealand; and
-  - (ii) in the course of that journey, enters New Zealand and travels between at least two Customs places in New Zealand; or
+  - (ii) in the course of that journey, enters New Zealand and travels between at least 2 Customs places in New Zealand; or
 - (b) a craft that—
   - (i) begins its journey at a Customs place in New Zealand; and
-  - (ii) in the course of that journey, travels to at least one other Customs place in New Zealand before leaving New Zealand,—
+  - (ii) in the course of that journey, travels to at least 1 other Customs place in New Zealand before leaving New Zealand,—
 
-  are within that Customs controlled area or are being carried on such a craft from one Customs place to another Customs place or, having been so carried on such a craft, are awaiting removal from a Customs controlled area at a Customs place
+are within that Customs controlled area or are being carried on such a craft from one Customs place to another Customs place or, having been so carried on such a craft, are awaiting removal from a Customs controlled area at a Customs place
 
 **domestic passenger** means a passenger, not being an internationally ticketed passenger, who has an entitlement to air or sea travel for a domestic sector on either—
 
@@ -173,7 +181,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (ii) in the course of that journey, enters New Zealand and travels between at least 2 Customs places in New Zealand; or
 - (b) a craft that—
   - (i) begins its journey at a Customs place in New Zealand; and
-  - (ii) in the course of that journey, travels to at least one other Customs place in New Zealand before leaving New Zealand
+  - (ii) in the course of that journey, travels to at least 1 other Customs place in New Zealand before leaving New Zealand
 
 **domestic sector** means a journey from one Customs place to another within New Zealand
 
@@ -181,11 +189,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **duty** means a duty, additional duty, tax, fee, charge, or levy imposed on goods by any of the provisions of this Act, and includes—
 
-- (a) excise duty and excise-equivalent duty imposed under [Part 7](#DLM378607) of this Act:
+- (a) excise duty and excise-equivalent duty imposed under [Part 7](#DLM378607):
 - (b) a duty imposed under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
 - (c) a duty imposed pursuant to [sections 14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of [section 18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or [section 19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act; and
 - (d) a duty or tax imposed by [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985:
-- (e) levies imposed by [section 213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- (e) levies imposed by [section 213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Accident Compensation Act 2001:
 - (f) levies imposed by the [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)
 
 **electronic publication** means a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
@@ -199,6 +207,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) means excise items that appear in the Excise and Excise-equivalent Duties Table and are identified by 6 digits and 1 alphabetical check letter; and
 - (b) includes the heading to those excise items that appear in that Table and are identified in that way
 
+**export warehouse** means a place licensed under [section 12](#DLM378164) for the purpose described in [section 10(b)](#DLM378162)
+
 **exportation**,—
 
 - (a) except where otherwise expressly provided, means any shipment in any craft for transportation to a point outside New Zealand; and
@@ -206,13 +216,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **exporter** means a person by or for whom goods are exported; and includes a person who is or becomes the owner of or entitled to the possession of or is beneficially interested in goods on or at any time after entry for export and before they are exported
 
-**export warehouse** means a place licensed under [section 12](#DLM378164) of this Act for the purpose described in [section 10(b)](#DLM378162) of this Act
-
-**forfeited goods** means goods that are forfeited to the Crown under [section 225](#DLM379912) of this Act
+**forfeited goods** means goods that are forfeited to the Crown under [section 225](#DLM379912)
 
 **goods** means all kinds of movable personal property, including animals
 
-**goods subject to the control of the Customs** has the meaning given to that term by [section 20](#DLM378192) of this Act
+**goods subject to the control of the Customs** has the meaning given to that term by [section 20](#DLM378192)
 
 **importation**,—
 
@@ -228,12 +236,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) began outside New Zealand; or
 - (b) began in New Zealand and is to continue outside New Zealand
 
-**internationally ticketed passenger** means a person who has an entitlement to air or sea travel for a domestic sector, being a sector included in tickets for an international journey that—
+**international passenger** means a person who has an entitlement to travel on a craft within New Zealand where that travel is part of an international journey that—
 
 - (a) began outside New Zealand; or
 - (b) began in New Zealand and is to continue outside New Zealand
 
-**international passenger** means a person who has an entitlement to travel on a craft within New Zealand where that travel is part of an international journey that—
+**internationally ticketed passenger** means a person who has an entitlement to air or sea travel for a domestic sector, being a sector included in tickets for an international journey that—
 
 - (a) began outside New Zealand; or
 - (b) began in New Zealand and is to continue outside New Zealand
@@ -250,7 +258,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **manufactured tobacco** means tobacco that has been manufactured or prepared for smoking or any other purpose
 
-**manufacturing area** means a place licensed under [section 12](#DLM378164) of this Act for the purpose described in [section 10(a)](#DLM378162) of this Act
+**manufacturing area** means a place licensed under [section 12](#DLM378164) for the purpose described in [section 10(a)](#DLM378162)
 
 **Minister** means the Minister of Customs
 
@@ -259,11 +267,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) means the land and the waters enclosed by the outer limits of the territorial sea of New Zealand (as described in [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
 - (b) includes the contiguous zone of New Zealand (as described in [section 8A](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442678) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) in—
   - (i) [sections 23(1) and (4)](#DLM378207) and [142](#DLM378952); and
-  - (ii) [sections 22(1)(c) and (d)](#DLM378201), [28(1)](#DLM378214), [139(1) and (2)](#DLM378948), [140(1)](#DLM378949), [143(1AA)](#DLM378953), [143(1)](#DLM378953), and [149(a) and (b)](#DLM378996) in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
+  - (ii) [sections 22(1)(c) and (d)](#DLM378201), [28(1)](#DLM378214), [139(1) and (2)](#DLM378948), [140(1)](#DLM378949), [143(1AA)](#DLM378953), [143(1)](#DLM378953), and [149(a) and (b)](#DLM378996), in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
   - (iii) [section 149(a) and (b)](#DLM378996) and [149B(2)](#DLM379205), in relation to a person who has entered into or has arrived in or is about to depart from New Zealand in a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
   - (iv) [sections 166A](#DLM379246) and [226(2)](#DLM379920), in relation to goods found on a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water
 
-**New Zealand Customs Service** means the department of State referred to in [section 5](#DLM378150) of this Act
+**New Zealand Customs Service** means the department of State referred to in [section 5](#DLM378150)
 
 **occupier**, in relation to land, means the owner; and includes a lessee or tenant, a licensee, or a person who has the right to occupy land under other authority
 
@@ -283,7 +291,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **prescribed** means,—
 
-- (a) in respect of the matters described in [section 288](#DLM380176) of this Act, prescribed by the Chief Executive; and
+- (a) in respect of the matters described in [section 288](#DLM380176), prescribed by the chief executive; and
 - (b) in respect of all other matters, prescribed by regulations made under this Act
 
 **prohibited exports** means goods or electronic publications the exportation of which is prohibited, whether conditionally or unconditionally, by or under [section 56](#DLM378465)
@@ -298,7 +306,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Research Octane Number (RON)** means the octane rating as measured by the standard method of test for knock characteristics of motor fuels below 100 octane rating by the research method currently designated ASTM D2699:79 as set out in the American Standards for Testing Material
 
-**Responsible Minister of the Crown** means the Minister of the Crown who, under the authority of any enactment or a warrant signed by the Prime Minister, is responsible for a function or matter to which a provision in this Act refers
+**responsible Minister of the Crown** means the Minister of the Crown who, under the authority of any enactment or a warrant signed by the Prime Minister, is responsible for a function or matter to which a provision in this Act refers
 
 **ship** means a vessel used in navigation, not being a vessel propelled only by oars; and includes a hovercraft or submarine
 
@@ -316,7 +324,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water
 
-**working day** means a day of the week other than Saturday, Sunday, Good Friday, Easter Monday, Christmas Day, Boxing Day, New Year's Day, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day
+**working day** means a day of the week other than Saturday, Sunday, Good Friday, Easter Monday, Christmas Day, Boxing Day, New Year's Day, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day.
 
 (2) For the purposes of this Act,—
 
@@ -336,44 +344,43 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 - Section 2(1) **2010 Excise and Excise-equivalent Document**: inserted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **authorised person**: amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs-approved area for storing exports or CASE: this definition: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Customs-approved secure exports scheme: this definition: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **Customs-approved area for storing exports** or **CASE**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **Customs-approved secure exports scheme**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs-approved secure exports scheme** paragraph (a): amended, on 8 December 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs-approved secure package: this definition: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **Customs-approved secure package**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs officer** or **officer**: substituted, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Customs seal: this definition: inserted, on 2 July 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **Customs seal**: inserted, on 2 July 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **Customs seal**: amended, on 8 December 2009, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs seal**: amended, on 8 December 2009, by [section 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs seal**: amended, on 8 December 2009, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Customs seal** paragraph (a): amended, on 8 December 2009, by [section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- dangerous item: this definition: inserted, on 6 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- duty: paragraph (c)of this definition: amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
-- duty: paragraph (e) of this definition: inserted, on 1 July 2003, by [section 13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 2(1) **dangerous item**: inserted, on 6 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) **duty** paragraph (c): amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 2(1) **duty** paragraph (e): added, on 1 July 2003, by [section 13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 2(1) **duty** paragraph (e): amended, on 1 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 2(1) **duty** paragraph (f): added, on 1 October 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
-- electronic publication: this definition: inserted, on 9 October 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- electronic publication: this definition: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) **electronic publication**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) **excisable goods**: substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **Excise and Excise-equivalent Duties Table**: inserted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **excise item number**: inserted, on 1 January 2010, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- exportation: this definition: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- exportation: paragraph (b) of this definition: amended, on 6 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- importation: this definition: substituted, on 9 October 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- manufacture: this definition: substituted, on 9 October 2002, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) **exportation**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) **exportation** paragraph (b): amended, on 6 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) **importation**: substituted, on 9 October 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) **manufacture**: substituted, on 9 October 2002, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) **manufacture**: amended, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Minister: this definition: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
-- New Zealand: this definition: substituted, on 1 October 1996, by section 2(2) of the Customs and Excise Amendment Act 1996 (1996 No 80).
-- New Zealand: this definition: substituted, on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- New Zealand: paragraph (b)(ii) of this definition: amended, on 9 October 2002, by [section 47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- New Zealand: paragraph (b)(ii) of this definition: amended, on 6 March 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- New Zealand: paragraph (b)(iii) of this definition: amended, on 9 October 2002, by [section 47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- New Zealand: paragraph (b)(iv) of this definition: amended, on 2 July 2004, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- prohibited exports: this definition: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- prohibited exports: this definition: amended, on 6 March 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- prohibited imports: this definition: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Secretary of Commerce: this definition: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **Minister**: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
+- Section 2(1) **New Zealand**: substituted (with effect on 1 October 1996), on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 2(1) **New Zealand** paragraph (b)(ii): amended, on 6 March 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) **New Zealand** paragraph (b)(ii): amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **New Zealand** paragraph (b)(iii): amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **New Zealand** paragraph (b)(iv): amended, on 2 July 2004, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **prohibited exports**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) **prohibited exports**: amended, on 6 March 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) **prohibited imports**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2(1) **Secretary of Commerce**: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(2)(d): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(2)(e): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(3): inserted, on 9 October 2002, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(3): added, on 9 October 2002, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(3): amended, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -382,50 +389,50 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 3 Act to bind the Crown
 
-Except as provided in [section 4](#DLM378146) of this Act, this Act binds the Crown.
+Except as provided in [section 4](#DLM378146), this Act binds the Crown.
 
 <a id="DLM378146"></a>
 
 #### 4 Application of Act in certain cases
 
-(1) The circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945) of this Act may be exercised in relation to—
+(1) The circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945)  may be exercised in relation to—
 
 - (a) a member of the Armed Forces; or
-- (b) access to a Defence area; or
+- (b) access to a defence area; or
 - (c) a craft under the control of the Defence Force—
 
 shall be prescribed by regulations, and those powers may only be exercised in the circumstances and on the conditions so prescribed.
 
-(2) For the purposes of subsection (1) of this section, the Governor-General shall, by Order in Council, make regulations prescribing the circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945) of this Act may be exercised in relation to—
+(2) For the purposes of subsection (1), the Governor-General shall, by Order in Council, make regulations prescribing the circumstances in which and the conditions on which the powers conferred by [Part 12](#DLM378945) may be exercised in relation to—
 
 - (a) a member of the Armed Forces; or
-- (b) access to a Defence area; or
+- (b) access to a defence area; or
 - (c) a craft under the control of the Defence Force.
 
-(3) Subject to subsection (6) of this section,  [sections 30 to 37](#DLM378217) of this Act shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is required to respond to an emergency.
+(3) Subject to subsection (6),  [sections 30 to 37](#DLM378217) shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is required to respond to an emergency.
 
 (4) For the purposes of this section, **emergency** means—
 
 - (a) an emergency due to an actual or imminent attack on New Zealand by an enemy, or to any actual or imminent warlike act whether directed against New Zealand or not, if loss of life or injury or distress to persons or danger to the safety of the public is caused or threatened to be caused in New Zealand or in any part of New Zealand; or
 - (b) a search and rescue event at any point outside New Zealand involving a serious and imminent threat to the safety of persons or craft; or
 - (c) a state of war or other like emergency in any place outside New Zealand; or
-- (d) such other circumstances as are agreed between the Chief Executive and the Chief of the Defence Force.
+- (d) such other circumstances as are agreed between the chief executive and the Chief of the Defence Force.
 
-(5) Subject to subsection (6) of this section, [sections 21 to 29](#DLM378199) of this Act shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is involved in an emergency described in paragraph (a) or (d) of subsection (4) of this section.
+(5) Subject to subsection (6), [sections 21 to 29](#DLM378199) shall not apply to any member of the Armed Forces or any craft under the control of the Defence Force during such time as that person or craft is involved in an emergency described in paragraph (a) or (d) of subsection (4).
 
-(6) Where a craft under the control of the Defence Force that is involved in, or is required to respond to, an emergency departs from or returns to New Zealand, the Defence Force shall, within a period of 48 hours or such longer period as the Chief Executive may reasonably determine, notify the Customs that the craft has departed from or arrived in New Zealand, as the case may be, and provide to the Customs such details relating to goods and persons on the craft as the Chief Executive specifies.
+(6) Where a craft under the control of the Defence Force that is involved in, or is required to respond to, an emergency departs from or returns to New Zealand, the Defence Force shall, within a period of 48 hours or such longer period as the chief executive may reasonably determine, notify the Customs that the craft has departed from or arrived in New Zealand, as the case may be, and provide to the Customs such details relating to goods and persons on the craft as the chief executive specifies.
 
-(7) The power of the Chief Executive under subsection (6) of this section to determine a time or specify details required may be exercised generally or in respect of any particular case.
+(7) The power of the chief executive under subsection (6) to determine a time or specify details required may be exercised generally or in respect of any particular case.
 
 (8) Nothing in this Act or in any regulations made under this Act shall be interpreted as limiting the immunities of—
 
 - (a) any foreign warship or other foreign governmental ship operated for non-commercial purposes; or
 - (b) any foreign military aircraft; or
-- (c) members of the crew of any ship or aircraft to which paragraph (a) or paragraph (b) of this subsection applies.
+- (c) members of the crew of any ship or aircraft to which paragraph (a) or paragraph (b) applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(4)(a): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 4(4)(a): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 </details>
 
@@ -439,26 +446,26 @@ shall be prescribed by regulations, and those powers may only be exercised in th
 
 (1) There shall be a department of State called the New Zealand Customs Service which shall be the same entity known, before the commencement of this Act, as the Customs Department.
 
-(2) The Chief Executive of the New Zealand Customs Service shall be known as the Comptroller of Customs.
+(2) The chief executive of the New Zealand Customs Service shall be known as the Comptroller of Customs.
 
 <a id="DLM378151"></a>
 
 #### 6 Authorised persons
 
-(1) The Chief Executive may authorise a suitably qualified and trained person who is not a Customs officer to perform or exercise any function or power that may be performed or exercised by a Customs officer under this Act.
+(1) The chief executive may authorise a suitably qualified and trained person who is not a Customs officer to perform or exercise any function or power that may be performed or exercised by a Customs officer under this Act.
 
-(2) The authorisation under subsection (1) of this section shall be in writing (including any writing in electronic form) and shall specify—
+(2) The authorisation under subsection (1) shall be in writing (including any writing in electronic form) and shall specify—
 
 - (a) the function or power that may be performed or exercised by the authorised person; and
-- (b) the term of the authorisation, which shall be such period, not exceeding 3 years, as the Chief Executive thinks fit.
+- (b) the term of the authorisation, which shall be such period, not exceeding 3 years, as the chief executive thinks fit.
 
-(3) The Chief Executive may from time to time renew any authorisation given under this section for such further period, not exceeding 3 years, as the Chief Executive thinks fit.
+(3) The chief executive may from time to time renew any authorisation given under this section for such further period, not exceeding 3 years, as the chief executive thinks fit.
 
 (4) A person who is authorised under this section must for the purposes of the provisions of this Act (other than [section 2](#DLM377342), this subsection, and [sections 7](#DLM378152), [38P](#DLM378402), and [175](#DLM379282)) be treated as a Customs officer when performing or exercising a function or power in accordance with that person's authorisation.
 
-(5) The Chief Executive may revoke an authorisation given under this section for incapacity, neglect of duty, or misconduct, or where the authorised person gives written notice to the Chief Executive that he or she wishes the authorisation to be revoked, or in any other circumstance where, in the opinion of the Chief Executive, the authorisation is no longer necessary.
+(5) The chief executive may revoke an authorisation given under this section for incapacity, neglect of duty, or misconduct, or where the authorised person gives written notice to the chief executive that he or she wishes the authorisation to be revoked, or in any other circumstance where, in the opinion of the chief executive, the authorisation is no longer necessary.
 
-(6) Where a person ceases to be an authorised person under this section, that person shall surrender to the Chief Executive all articles and documents received by him or her in relation to the authorisation.
+(6) Where a person ceases to be an authorised person under this section, that person shall surrender to the chief executive all articles and documents received by him or her in relation to the authorisation.
 
 1966 No 19 s 8A; 1980 No 33 s 3
 
@@ -472,11 +479,11 @@ shall be prescribed by regulations, and those powers may only be exercised in th
 
 #### 7 Identity cards
 
-(1) The Chief Executive shall give an identity card or other means of identification to each Customs officer and any authorised person other than a constable or the Armed Forces.
+(1) The chief executive shall give an identity card or other means of identification to each Customs officer and any authorised person other than a constable or the Armed Forces.
 
 (2) Whenever a Customs officer or authorised person exercises any power under this Act he or she shall, on request, produce the identity card or other means of identification for inspection.
 
-(3) A person who ceases to be a Customs officer or authorised person shall, as soon as possible, return the identity card or other means of identification to the Chief Executive.
+(3) A person who ceases to be a Customs officer or authorised person shall, as soon as possible, return the identity card or other means of identification to the chief executive.
 
 <details><summary>Amendment history</summary>
 
@@ -494,11 +501,11 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <a id="DLM378154"></a>
 
-## Part 2 Customs places, Customs controlled areas, and Customs-approved areas for storing exports
+## Part 2 Customs places Customs controlled areas, and Customs-approved areas for storing exports
 
 <details><summary>Amendment history</summary>
 
-- Part 2 heading: amended, on 2 July 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 2 heading: amended, on 2 July 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -506,7 +513,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 July 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -514,9 +521,9 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 #### 9 Customs places
 
-(1) For the purposes of this Act, the Chief Executive may from time to time, by notice in the *Gazette* and subject to such conditions or restrictions as the Chief Executive may determine, designate as a Customs port or as a Customs airport any port or airport specified in the notice, and such Customs ports and Customs airports shall be known collectively as **Customs places**.
+(1) For the purposes of this Act, the chief executive may from time to time, by notice in the *Gazette* and subject to such conditions or restrictions as the chief executive may determine, designate as a Customs port or as a Customs airport any port or airport specified in the notice, and such Customs ports and Customs airports shall be known collectively as **Customs places**.
 
-(2) The Chief Executive may in like manner vary or revoke a designation under this section or vary or revoke the conditions or restrictions to which it was subject or revoke those conditions or restrictions and impose new conditions or restrictions.
+(2) The chief executive may in like manner vary or revoke a designation under this section or vary or revoke the conditions or restrictions to which it was subject or revoke those conditions or restrictions and impose new conditions or restrictions.
 
 1966 No 19 ss 26, 30
 
@@ -524,7 +531,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 July 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -532,11 +539,11 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 #### 10 Customs controlled areas
 
-Subject to such exemptions as may be prescribed and to [sections 12(4)](#DLM378164), [68A](#DLM1658263), and [68B](#DLM2642605) of this Act, no area shall be used for—
+Subject to such exemptions as may be prescribed and to [sections 12(4)](#DLM378164), [68A](#DLM1658263), and [68B](#DLM2642605), no area shall be used for—
 
 - (a) the manufacture of goods specified in Part A of the Excise and Excise-equivalent Duties Table; or
 - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods; or
-- (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) of this Act (including the holding of the goods while they are awaiting examination); or
+- (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) (including the holding of the goods while they are awaiting examination); or
 - (d) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
 - (e) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft; or
 - (f) any other prescribed purpose,—
@@ -546,7 +553,6 @@ unless that area is licensed as a Customs controlled area.
 <details><summary>Amendment history</summary>
 
 - Section 10: amended, on 8 December 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 10: amended, on 1 October 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 10(a): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -557,9 +563,9 @@ unless that area is licensed as a Customs controlled area.
 
 (1) An application for an area to be licensed as a Customs controlled area may be made by the owner or occupier of, or person operating in, the area and shall be made in such form and shall contain such particulars as may be prescribed.
 
-(2) The Chief Executive may, at any time, request further information from an applicant if the Chief Executive considers that the information is relevant to the application.
+(2) The chief executive may, at any time, request further information from an applicant if the chief executive considers that the information is relevant to the application.
 
-(3) An applicant may, at any time before the Chief Executive makes a decision on the application, advise the Chief Executive of any variations that the applicant wishes to make to the application.
+(3) An applicant may, at any time before the chief executive makes a decision on the application, advise the chief executive of any variations that the applicant wishes to make to the application.
 
 <a id="DLM378164"></a>
 
@@ -568,34 +574,34 @@ unless that area is licensed as a Customs controlled area.
 (1) On receipt of—
 
 - (a) an application for a licence; and
-- (b) any information requested by the Chief Executive under [section 11(2)](#DLM378163) of this Act; and
-- (c) any variations to the application made under section 11(3) of this Act,—
+- (b) any information requested by the chief executive under [section 11(2)](#DLM378163); and
+- (c) any variations to the application made under section 11(3),—
 
-the Chief Executive may grant a licence for the area, or may refuse the application.
+the chief executive may grant a licence for the area, or may refuse the application.
 
-(2) A licence granted under subsection (1) of this section may be granted subject to—
+(2) A licence granted under subsection (1) may be granted subject to—
 
-- (a) such terms, conditions, or restrictions as the Chief Executive thinks fit; and
+- (a) such terms, conditions, or restrictions as the chief executive thinks fit; and
 - (b) the payment by the licensee of the prescribed annual licence fee (if any).
 
 (3) The licence shall—
 
 - (a) specify the area in respect of which it is granted; and
 - (b) specify the applicant as the licensee; and
-- (c) specify the purpose or purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) of this Act for which the area is licensed.
+- (c) specify the purpose or purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) for which the area is licensed.
 
-(4) Where, on an application for an area to be licensed as a Customs controlled area, the Chief Executive is of the opinion that—
+(4) Where, on an application for an area to be licensed as a Customs controlled area, the chief executive is of the opinion that—
 
 - (a) it is not in the public interest; or
 - (b) it is impracticable or unnecessary—
 
-that the area should be licensed as a Customs controlled area, the Chief Executive may, in his or her discretion, and under such conditions as the Chief Executive thinks fit, direct that the area need not be licensed as a Customs controlled area.
+that the area should be licensed as a Customs controlled area, the chief executive may, in his or her discretion, and under such conditions as the chief executive thinks fit, direct that the area need not be licensed as a Customs controlled area.
 
-(5) A direction given under subsection (4) of this section may be given in respect of the whole or any specified part of the business carried on in the area, and shall exempt the area from such provisions of this Act as may be specified in the direction.
+(5) A direction given under subsection (4) may be given in respect of the whole or any specified part of the business carried on in the area, and shall exempt the area from such provisions of this Act as may be specified in the direction.
 
-(6) The applicant shall be advised by notice in writing of any decision of the Chief Executive under this section.
+(6) The applicant shall be advised by notice in writing of any decision of the chief executive under this section.
 
-(7) An applicant who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(7) An applicant who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 ss 84, 110; 1986 No 44 s 11
 
@@ -603,33 +609,33 @@ that the area should be licensed as a Customs controlled area, the Chief Executi
 
 #### 13 Variation or revocation of conditions
 
-(1) The Chief Executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which the licence is subject or revoke those terms, conditions, or restrictions and impose new terms, conditions, or restrictions.
+(1) The chief executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which the licence is subject or revoke those terms, conditions, or restrictions and impose new terms, conditions, or restrictions.
 
-(2) A licensee who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(2) A licensee who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <a id="DLM378166"></a>
 
 #### 14 Revocation or suspension of licence
 
-(1) A licence issued under [section 12](#DLM378164) of this Act may, at any time, be revoked or suspended by the Chief Executive where—
+(1) A licence issued under [section 12](#DLM378164) may, at any time, be revoked or suspended by the chief executive where—
 
 - (a) a term, condition, or restriction specified in the licence has been contravened; or
-- (b) the area in respect of which the licence was granted ceases to be used for any of the purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) of this Act for which the area is licensed; or
+- (b) the area in respect of which the licence was granted ceases to be used for any of the purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) for which the area is licensed; or
 - (c) the licensee ceases to be the owner or occupier of, or operator in, the area in respect of which the licence was granted; or
-- (d) the Chief Executive considers that the licensee is no longer a fit and proper person to hold a licence; or
+- (d) the chief executive considers that the licensee is no longer a fit and proper person to hold a licence; or
 - (e) the prescribed annual licence fee (if any) is due and has not been paid.
 
-(2) Notice in writing of the Chief Executive's intention to revoke or suspend a licence shall be given to the licensee unless the Chief Executive considers that there is good reason not to give such a notice.
+(2) Notice in writing of the chief executive's intention to revoke or suspend a licence shall be given to the licensee unless the chief executive considers that there is good reason not to give such a notice.
 
-(3) Where the Chief Executive revokes or suspends a licence under subsection (1) of this section, the Chief Executive shall notify the licensee in writing of the revocation or suspension.
+(3) Where the chief executive revokes or suspends a licence under subsection (1), the chief executive shall notify the licensee in writing of the revocation or suspension.
 
-(4) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <a id="DLM378167"></a>
 
 #### 15 Surrender of licence
 
-A licence for a Customs controlled area may be surrendered at any time by the licensee by the giving of one month's notice in writing to the Chief Executive.
+A licence for a Customs controlled area may be surrendered at any time by the licensee by the giving of 1 month's notice in writing to the chief executive.
 
 1966 No 19 s 88; 1986 No 44 s 11
 
@@ -637,7 +643,7 @@ A licence for a Customs controlled area may be surrendered at any time by the li
 
 #### 16 Closing of Customs controlled area
 
-Where any licence issued under [section 12](#DLM378164) of this Act is suspended, revoked, or surrendered, duty shall thereupon become due and payable on all goods within that area that are or were subject to the control of the Customs immediately prior to the suspension, revocation, or surrender, unless the Chief Executive permits the goods to be removed to another Customs controlled area or to be exported.
+Where any licence issued under [section 12](#DLM378164) is suspended, revoked, or surrendered, duty shall thereupon become due and payable on all goods within that area that are or were subject to the control of the Customs immediately prior to the suspension, revocation, or surrender, unless the chief executive permits the goods to be removed to another Customs controlled area or to be exported.
 
 <a id="DLM378169"></a>
 
@@ -651,9 +657,9 @@ The obligations and liabilities under this Act of a licensee in respect of anyth
 
 #### 18 Customs facilities in Customs controlled areas
 
-(1) The licensee of any Customs controlled area licensed under this Act shall provide and maintain such operating areas, accommodation, facilities, buildings, equipment, and storage as the Chief Executive shall determine are reasonably necessary and suitable for the carrying out of the functions and responsibilities of the Customs.
+(1) The licensee of any Customs controlled area licensed under this Act shall provide and maintain such operating areas, accommodation, facilities, buildings, equipment, and storage as the chief executive shall determine are reasonably necessary and suitable for the carrying out of the functions and responsibilities of the Customs.
 
-(2) Subject to subsection (3) of this section, the licensee may levy the Customs such charge or charges as are reasonable for any operating areas, accommodation, facilities, buildings, equipment, and storage provided in accordance with subsection (1) of this section.
+(2) Subject to subsection (3), the licensee may levy the Customs such charge or charges as are reasonable for any operating areas, accommodation, facilities, buildings, equipment, and storage provided in accordance with subsection (1).
 
 (3) Notwithstanding anything in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823), no charge shall be levied on the Customs in respect of any operating area in a Customs controlled area where that operating area is used for—
 
@@ -661,11 +667,11 @@ The obligations and liabilities under this Act of a licensee in respect of anyth
 - (b) the processing of craft arriving in or departing from New Zealand; or
 - (c) the processing of postal articles arriving in or departing from New Zealand.
 
-(4) The licensee of every Customs controlled area shall store goods subject to the control of the Customs in such manner and in such location as the Chief Executive may direct.
+(4) The licensee of every Customs controlled area shall store goods subject to the control of the Customs in such manner and in such location as the chief executive may direct.
 
-(5) The licensee shall be advised by notice in writing of any determination of the Chief Executive under subsection (1) of this section or any direction of the Chief Executive under subsection (4) of this section.
+(5) The licensee shall be advised by notice in writing of any determination of the chief executive under subsection (1) or any direction of the chief executive under subsection (4).
 
-(6) A licensee who is dissatisfied with a determination by the Chief Executive under subsection (1) of this section or a direction by the Chief Executive under subsection (4) of this section may, within 20 working days after the date on which notice of the determination or direction is given, appeal to a Customs Appeal Authority against that determination or direction.
+(6) A licensee who is dissatisfied with a determination by the chief executive under subsection (1) or a direction by the chief executive under subsection (4) may, within 20 working days after the date on which notice of the determination or direction is given, appeal to a Customs Appeal Authority against that determination or direction.
 
 1966 No 19 s 33; 1992 No 30 s 3(1)
 
@@ -709,7 +715,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19A : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19A: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -723,7 +729,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19B : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19B: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -743,7 +749,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19C : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19C: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -755,11 +761,11 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 (2) [Section 14](#DLM378166) (revocation or suspension of licence) applies to a licence for a CASE that is granted under [section 12(1)](#DLM378164) (as applied by [section 19C(2)](#DLM378179)) as if it were a licence for a Customs controlled area.
 
-(3) However, for the purposes of subsection (2), section [14(1)(b)](#DLM378166) must be read as if for the words “any of the purposes described in paragraphs (a) to (f) of section 10 of this Act for which the area is licensed” there were substituted the words “the purpose in section 19B (whether or not it is used for any other purpose).”
+(3) However, for the purposes of subsection (2), [section 14(1)(b)](#DLM378166) must be read as if for the words “any of the purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) for which the area is licensed” there were substituted the words “the purpose in [section 19B](#DLM378172) (whether or not it is used for any other purpose)”.
 
 <details><summary>Amendment history</summary>
 
-- Section 19D : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19D: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -771,7 +777,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19AE: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19E: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -788,7 +794,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19F : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19F: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -805,7 +811,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 19G : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19G: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -813,19 +819,19 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 #### 19H Customs facilities in CASEs
 
-(1) The licensee of any CASE licensed under this Act must provide and maintain any operating areas, accommodation, facilities, buildings, equipment, and storage that the Chief Executive determines are reasonably necessary and suitable for the carrying out of the functions and responsibilities of the Customs.
+(1) The licensee of any CASE licensed under this Act must provide and maintain any operating areas, accommodation, facilities, buildings, equipment, and storage that the chief executive determines are reasonably necessary and suitable for the carrying out of the functions and responsibilities of the Customs.
 
 (2) The licensee may levy the Customs such charge or charges as are reasonable for any operating areas, accommodation, facilities, buildings, equipment, and storage provided in accordance with subsection (1).
 
-(3) The licensee of every CASE must store goods subject to the control of the Customs in such manner and in such location as the Chief Executive may direct.
+(3) The licensee of every CASE must store goods subject to the control of the Customs in such manner and in such location as the chief executive may direct.
 
-(4) The licensee must be advised by notice in writing of a determination by the Chief Executive under subsection (1) or a direction by the Chief Executive under subsection (3).
+(4) The licensee must be advised by notice in writing of a determination by the chief executive under subsection (1) or a direction by the chief executive under subsection (3).
 
-(5) A licensee who is dissatisfied with a determination by the Chief Executive under subsection (1) or a direction by the Chief Executive under subsection (3) may, within 20 working days after the date on which notice of the determination or direction is given, appeal to a Customs Appeal Authority against that determination or direction.
+(5) A licensee who is dissatisfied with a determination by the chief executive under subsection (1) or a direction by the chief executive under subsection (3) may, within 20 working days after the date on which notice of the determination or direction is given, appeal to a Customs Appeal Authority against that determination or direction.
 
 <details><summary>Amendment history</summary>
 
-- Section 19H : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -840,14 +846,14 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 (1) Goods are subject to the control of the Customs,—
 
 - (a) where the goods have been imported, from the time of importation until the time the goods are lawfully removed for home consumption or exportation from a Customs controlled area; or
-- (aa) where the goods are lawfully removed from a Customs controlled area under a conditional permit granted pursuant to [section 47(1)(c)](#DLM378422), until such time as the Chief Executive is satisfied that the conditions of the permit have been met; or.
+- (aa) where the goods are lawfully removed from a Customs controlled area under a conditional permit granted pursuant to [section 47(1)(c)](#DLM378422), until such time as the chief executive is satisfied that the conditions of the permit have been met; or
 - (ab) where the goods are to be exported (whether under drawback or not) and are in a package in relation to which a Customs seal has been used (whether or not any other paragraph of this subsection applies to the goods), from the time when a Customs seal is first used until the exportation of the goods to a point outside New Zealand; or
 - (ac) where the goods are to be exported (whether under drawback or not) under a Customs-approved secure exports scheme (whether or not any other paragraph of this subsection applies to the goods), from the time when the goods are first secured in a Customs-approved secure package until the exportation of the goods to a point outside New Zealand; or
-- (b) where the goods are to be exported under drawback, from whichever is the earlier of the following times until the exportation of the goods to a point outside New Zealand:—
+- (b) where the goods are to be exported under drawback, from whichever is the earlier of the following times until the exportation of the goods to a point outside New Zealand:
   - (i) the time of the claim for drawback; or
   - (ii) the time when the goods are brought to a Customs controlled area or to a CASE (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation); or
 - (c) where the goods are to be exported otherwise than under drawback, from the time when the goods are brought to a Customs controlled area or to a CASE (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation), until their exportation to a point outside New Zealand; or
-- (d) where the goods are on board any craft described in [section 139(1)](#DLM378948) of this Act, at all times that the craft is within New Zealand; or
+- (d) where the goods are on board any craft described in [section 139(1)](#DLM378948), at all times that the craft is within New Zealand; or
 - (e) where the goods are manufactured in a Customs controlled area, from the time of manufacture until the goods are lawfully removed for home consumption from a Customs controlled area, or the goods are exported to a point outside New Zealand, whichever happens first; or
 - (f) where the goods are owned by or in the possession of an internationally ticketed passenger who is using air or sea travel for a domestic sector or a domestic passenger who is using air or sea travel for a domestic sector, from the time when, at the commencement of the domestic sector, the goods are—
   - (i) brought into a Customs controlled area licensed for the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
@@ -855,7 +861,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
   until the time when, at the end of the domestic sector, the goods are lawfully removed from a Customs controlled area licensed for the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
 
-- (g) in the case of domestic cargo (not being goods to which paragraph (f) of this section applies), from the time when the goods are brought within a Customs controlled area that is in a Customs place until the time when the goods are lawfully removed from that or any other Customs controlled area.
+- (g) in the case of domestic cargo (not being goods to which paragraph (f) applies), from the time when the goods are brought within a Customs controlled area that is in a Customs place until the time when the goods are lawfully removed from that or any other Customs controlled area.
 
 (2) For the purposes of subsection (1), goods that are removed from a Customs controlled area to another Customs controlled area are not removed for home consumption.
 
@@ -863,13 +869,14 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Section 20(1)(a): substituted, on 3 June 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 20(1)(aa): inserted, on 3 June 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 20(1)(a): substituted, on 3 June 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 20(1)(aa): inserted, on 3 June 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 20(1)(ab): inserted, on 2 July 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 20(1)(ab): amended, on 8 December 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 20(1)(ac): inserted, on 2 July 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 20(1)(b) and (c): substituted, on 2 July 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 20(2): inserted, on 3 June 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 20(1)(b): substituted, on 2 July 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 20(1)(c): substituted, on 2 July 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 20(2): added, on 3 June 1998, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 
 </details>
 
@@ -879,9 +886,9 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 #### 21 Advice of arrival, etc
 
-(1) The person in charge of a craft that is en route to New Zealand from a point outside New Zealand must, unless otherwise approved by the Chief Executive,—
+(1) The person in charge of a craft that is en route to New Zealand from a point outside New Zealand must, unless otherwise approved by the chief executive,—
 
-- (a) give to the Customs, in such form and manner (for example, in an electronic form and manner) as may be approved in writing by the Chief Executive (either generally or for a particular case or class of case), such advance notice as may be prescribed of any or all of the following matters:—
+- (a) give to the Customs, in such form and manner (for example, in an electronic form and manner) as may be approved in writing by the chief executive (either generally or for a particular case or class of case), such advance notice as may be prescribed of any or all of the following matters:
   - (i) the impending arrival of the craft:
   - (ii) its voyage:
   - (iii) its crew:
@@ -889,9 +896,9 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
   - (v) its cargo for discharge within New Zealand (whether commercial or non-commercial):
   - (vi) its commercial cargo not intended for discharge within New Zealand (if any):
   - (vii) the Customs place at which the craft will arrive; and
-- (b) On arriving within New Zealand, proceed directly to that Customs place, unless directed elsewhere by a Customs officer.
+- (b) on arriving within New Zealand, proceed directly to that Customs place, unless directed elsewhere by a Customs officer.
 
-(2) The owner or operator of the craft referred to in subsection (1) of this section, or an agent of the owner or operator, may provide the information referred to in paragraph (a) of that subsection to the Customs on behalf of the person in charge of the craft.
+(2) The owner or operator of the craft referred to in subsection (1), or an agent of the owner or operator, may provide the information referred to in paragraph (a) of that subsection to the Customs on behalf of the person in charge of the craft.
 
 <details><summary>Amendment history</summary>
 
@@ -915,7 +922,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 - (a) answer any question asked by a Customs officer under this Act relating to the craft and its voyage and any persons or goods that are or have been carried by the craft; and
 - (b) forthwith at the request of any Customs officer produce any documents within that person's possession or control relating to any of those matters.
 
-(3) A person referred to in [section 145A(l)](#DLM378963) must—
+(3) A person referred to in [section 145A(1)](#DLM378963) must—
 
 - (a) answer any questions asked by a Customs officer under section 145A; and
 - (b) produce any documents within his or her possession or control that a Customs officer demands under [section 147A](#DLM378969).
@@ -926,7 +933,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 - Section 22(1)(c): amended, on 1 October 1996, by section 3(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - Section 22(1)(d): amended, on 1 October 1996, by section 3(2) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - Section 22(2): amended, on 2 July 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 22(3): inserted, on 2 July 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 22(3): added, on 2 July 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -945,7 +952,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 (4) The master of a ship within New Zealand must, if so directed by any Customs officer, cause that ship to leave New Zealand forthwith.
 
-(5) A Customs officer who proposes to give a direction under subsection (4) of this section shall consult with the Chief Executive or a person authorised by the Chief Executive.
+(5) A Customs officer who proposes to give a direction under subsection (4) shall consult with the chief executive or a person authorised by the chief executive.
 
 1966 No 19 s 41
 
@@ -967,9 +974,11 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
   - (i) persons; or
   - (ii) goods subject to the control of the Customs—
 
-brought in that craft or any other craft from a point outside New Zealand—must ensure that the craft lands, anchors, or otherwise arrives only at a Customs place, which, in the case of a craft to which [section 21](#DLM378199) applies, shall be the Customs place nominated by that person in accordance with that section.
+  brought in that craft or any other craft from a point outside New Zealand—
 
-(2) On arrival at the nominated Customs place or Customs controlled area within that place, and until an inward report in accordance with [section 26](#DLM378210) of this Act has been made, no person shall leave or board the craft unless authorised to do so by a Customs officer.
+must ensure that the craft lands, anchors, or otherwise arrives only at a Customs place, which, in the case of a craft to which [section 21](#DLM378199) applies, shall be the Customs place nominated by that person in accordance with that section.
+
+(2) On arrival at the nominated Customs place or Customs controlled area within that place, and until an inward report in accordance with [section 26](#DLM378210) has been made, no person shall leave or board the craft unless authorised to do so by a Customs officer.
 
 1966 No 19 ss 36, 37
 
@@ -982,18 +991,18 @@ brought in that craft or any other craft from a point outside New Zealand—must
 - (a) that is required or compelled to berth, land, anchor, or otherwise arrive at a place other than a Customs place, nominated in accordance with [section 21(1)(a)](#DLM378199), if this arrival—
   - (i) is required by any statutory or other requirement relating to navigation; or
   - (ii) is compelled by accident, stress of weather, or other necessity; or
-- (b) that is authorised to berth, land, anchor, or otherwise arrive at a place other than a Customs place by the Chief Executive.
+- (b) that is authorised to berth, land, anchor, or otherwise arrive at a place other than a Customs place by the chief executive.
 
-(1A) An authorisation given under subsection (1)(b) may be granted subject to any conditions the Chief Executive considers appropriate (for example, conditions about the passengers and goods that may be carried on the craft).
+(1A) An authorisation given under subsection (1)(b) may be granted subject to any conditions the chief executive considers appropriate (for example, conditions about the passengers and goods that may be carried on the craft).
 
-(1B) The Chief Executive may not grant any authorisation under subsection (1)(b) without consulting the chief executive of—
+(1B) The chief executive may not grant any authorisation under subsection (1)(b) without consulting the chief executive of—
 
 - (a) the Ministry of Agriculture and Forestry; and
 - (b) the Ministry of Health; and
 - (c) the New Zealand Police; and
 - (d) if the proposed authorisation relates to an aircraft, the Civil Aviation Authority; and
 - (e) if the proposed authorisation relates to a ship, the authority known as Maritime New Zealand; and
-- (f) every other department of State whose operations may, in the Chief Executive’s opinion, be affected by the granting of an authorisation under subsection (1)(b).
+- (f) every other department of State whose operations may, in the chief executive’s opinion, be affected by the granting of an authorisation under subsection (1)(b).
 
 (1C) If any craft berths, lands, anchors, or otherwise arrives at a place other than a Customs place by reason of an authorisation under subsection (1)(b),—
 
@@ -1006,14 +1015,14 @@ brought in that craft or any other craft from a point outside New Zealand—must
 - (b) must not, without the consent of a Customs officer, permit any goods carried in the craft to be unloaded from it or any of the crew or passengers to depart from its vicinity; and
 - (c) must comply with any directions given by a Customs officer in respect of any goods, crew, or passengers carried in the craft.
 
-(3) Subject to [section 43(a)](#DLM378416) of this Act, no member of the crew and no passenger on the craft shall without the consent of a Customs officer—
+(3) Subject to [section 43(a)](#DLM378416), no member of the crew and no passenger on the craft shall without the consent of a Customs officer—
 
 - (a) unload goods from the craft; or
 - (b) depart from the vicinity of the craft,—
 
 and all such persons must comply with any directions given by a Customs officer.
 
-(4) Where a craft is directed by a Customs officer pursuant to [section 21(1)(b)](#DLM378199) of this Act to arrive at a place other than the Customs place nominated in accordance with section 21(1)(a) of this Act, no person shall depart from or board the craft unless authorised to do so by a Customs officer.
+(4) Where a craft is directed by a Customs officer pursuant to [section 21(1)(b)](#DLM378199) to arrive at a place other than the Customs place nominated in accordance with section 21(1)(a), no person shall depart from or board the craft unless authorised to do so by a Customs officer.
 
 1966 No 19 ss 35A, 38
 
@@ -1031,7 +1040,7 @@ and all such persons must comply with any directions given by a Customs officer.
 
 #### 26 Inward report
 
-(1) Unless otherwise approved by the Chief Executive, this section applies to a craft—
+(1) Unless otherwise approved by the chief executive, this section applies to a craft—
 
 - (a) that arrives within New Zealand on a journey from a point outside New Zealand; or
 - (b) that is carrying—
@@ -1042,16 +1051,16 @@ and all such persons must comply with any directions given by a Customs officer.
 
 (2) On the arrival at a Customs place of craft to which this section applies, the person in charge or the owner of the craft, as the case may be, must—
 
-- (a) deliver to the Customs within such time or times as may be prescribed an inward report in such form and manner and containing such particulars verified by declaration as may be prescribed and accompanied by such supporting documents as the Chief Executive may require; and
+- (a) deliver to the Customs within such time or times as may be prescribed an inward report in such form and manner and containing such particulars verified by declaration as may be prescribed and accompanied by such supporting documents as the chief executive may require; and
 - (b) comply with any Customs direction as to the movement of the craft within the Customs place, and as to the unloading of goods or the disembarkation of crew or passengers from the craft.
 
-(3) The particulars and supporting documents referred to in subsection (2)(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the Chief Executive under [section 21(1)(a)](#DLM378199) or otherwise.
+(3) The particulars and supporting documents referred to in subsection (2)(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the chief executive under [section 21(1)(a)](#DLM378199) or otherwise.
 
 1966 No 19 ss 44, 45
 
 <details><summary>Amendment history</summary>
 
-- Section 26(3): inserted, on 6 March 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 26(3): added, on 6 March 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1063,7 +1072,7 @@ and all such persons must comply with any directions given by a Customs officer.
 
 (1) Unless otherwise required under any provision of this Act, every person arriving in New Zealand must, on his or her arrival, report to a Customs officer or to a Police station forthwith.
 
-(2) A person who reports to a Customs officer or to a Police station in accordance with subsection (1) of this section shall remain at the place where the person reported for such reasonable time as the Customs may require for the purposes of enabling any Customs officer to exercise in relation to that person any power under this Act.
+(2) A person who reports to a Customs officer or to a Police station in accordance with subsection (1) shall remain at the place where the person reported for such reasonable time as the Customs may require for the purposes of enabling any Customs officer to exercise in relation to that person any power under this Act.
 
 <a id="DLM378214"></a>
 
@@ -1071,7 +1080,7 @@ and all such persons must comply with any directions given by a Customs officer.
 
 (1) Subject to such exemptions as may be prescribed, a person who is on board a craft that has arrived in New Zealand from a point outside New Zealand must comply with any Customs direction concerning disembarkation.
 
-(2) For the purposes of this section, a Customs direction includes a direction given by the person in charge of the craft or by a crew member at the direction of a Customs officer.
+(2) For the purposes of this section, a **Customs direction** includes a direction given by the person in charge of the craft or by a crew member at the direction of a Customs officer.
 
 (3) Subject to such exemptions as may be prescribed, every person who has disembarked from a craft to which this section applies must, unless otherwise directed by the Customs,—
 
@@ -1087,7 +1096,7 @@ and all such persons must comply with any directions given by a Customs officer.
 - (a) make his or her accompanying baggage available for examination by a Customs officer; and
 - (b) comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.
 
-(2) Any person who is moving or handling the baggage referred to in subsection (1) of this section shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.
+(2) Any person who is moving or handling the baggage referred to in subsection (1) shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from any craft to a Customs controlled area.
 
 ### Departure of persons
 
@@ -1118,13 +1127,13 @@ A person preparing to board a craft for departure from New Zealand must comply w
 - (a) make his or her accompanying baggage available for examination by a Customs officer; and
 - (b) comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from a Customs controlled area to any craft.
 
-(2) Any person who is moving or handling the baggage referred to in subsection (1) of this section shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from a Customs controlled area to any craft.
+(2) Any person who is moving or handling the baggage referred to in subsection (1) shall comply with any Customs direction relating to the movement of the baggage within the Customs place or Customs controlled area or from a Customs controlled area to any craft.
 
 ### Further requirements relating to persons arriving in or departing from New Zealand
 
 <details><summary>Amendment history</summary>
 
-- Headinginserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Heading: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1172,14 +1181,14 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 **authorised officer** means an officer authorised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
-**designated place means**—
+**designated place** means—
 
 - (a) a Customs controlled area; or
 - (b) a Customs place; or
-- (c) a place approved by the Chief Executive for the purposes of—
+- (c) a place approved by the chief executive for the purposes of—
   - (i) the arrival of a craft in New Zealand; or
   - (ii) the departure of a craft from New Zealand; or
-- (d) a police station to which a person reports under [section 27(1)](#DLM378213)
+- (d) a Police station to which a person reports under [section 27(1)](#DLM378213)
 
 **processing** includes—
 
@@ -1188,7 +1197,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 - (c) any reasonable time following a request by a Customs officer that an authorised officer who is not present at the designated place consider, exercise, or perform a particular power or duty under the Immigration Act 1987 or the Biosecurity Act 1993 that—
   - (i) may, in the opinion of the Customs officer, be applicable to the person; and
   - (ii) may not be exercised or performed by any authorised officer present at the designated place at the time of the request; but
-  - (iii) may be exercised or performed by the authorised officer to whom that request is made
+  - (iii) may be exercised or performed by the authorised officer to whom that request is made.
 
 <details><summary>Amendment history</summary>
 
@@ -1232,7 +1241,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 **another officer** means—
 
-- (a) constable; or
+- (a) a constable; or
 - (b) a bailiff; or
 - (c) an employee or agent of a department of State
 
@@ -1240,7 +1249,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 - (a) a Customs controlled area; or
 - (b) a Customs place; or
-- (c) a place approved by the Chief Executive for the purposes of—
+- (c) a place approved by the chief executive for the purposes of—
   - (i) the arrival of a craft in New Zealand; or
   - (ii) the departure of a craft from New Zealand.
 
@@ -1257,9 +1266,9 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 #### 33 Clearance of craft
 
-(1) Unless otherwise approved by the Chief Executive, no person in charge of a craft that has, as its destination, a point outside New Zealand shall cause that craft to depart from any Customs place unless that person has received a certificate of clearance in the prescribed form.
+(1) Unless otherwise approved by the chief executive, no person in charge of a craft that has, as its destination, a point outside New Zealand shall cause that craft to depart from any Customs place unless that person has received a certificate of clearance in the prescribed form.
 
-(2) Subject to such exemptions as may be prescribed, no person in charge of a craft that has arrived in New Zealand from a point outside New Zealand shall cause that craft to depart from the place in New Zealand that it first arrived at, or from any subsequent place of call within New Zealand, without the permission of the Customs and subject to the production to the Customs of any documents that the Chief Executive may require and to any conditions imposed by the Chief Executive.
+(2) Subject to such exemptions as may be prescribed, no person in charge of a craft that has arrived in New Zealand from a point outside New Zealand shall cause that craft to depart from the place in New Zealand that it first arrived at, or from any subsequent place of call within New Zealand, without the permission of the Customs and subject to the production to the Customs of any documents that the chief executive may require and to any conditions imposed by the chief executive.
 
 1966 No 19 s 72
 
@@ -1267,16 +1276,15 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 #### 34 Certificate of clearance
 
-Unless otherwise approved by the Chief Executive, before any certificate of clearance is granted to the person in charge of any craft to which [section 33](#DLM378240) applies, that person must—
+Unless otherwise approved by the chief executive, before any certificate of clearance is granted to the person in charge of any craft to which [section 33](#DLM378240) applies, that person must—
 
-- (a) deliver to the Customs, within any time or times prescribed, an outward report in the prescribed form and manner that contains the prescribed particulars verified by declaration, and which is accompanied by any supporting documents the Chief Executive may require (the outward report and any supporting documents may be delivered to the Customs within any time or times after departure that is or are prescribed either generally or for a particular case or class of case); and
+- (a) deliver to the Customs, within any time or times prescribed, an outward report in the prescribed form and manner that contains the prescribed particulars verified by declaration, and which is accompanied by any supporting documents the chief executive may require (the outward report and any supporting documents may be delivered to the Customs within any time or times after departure that is or are prescribed either generally or for a particular case or class of case); and
 - (b) answer any question asked by a Customs officer relating to the craft and its passengers, crew, cargo, stores, and intended voyage or journey; and
 - (c) produce any other documents required by a Customs officer relating to the craft and its passengers, crew, cargo, stores, and intended voyage or journey; and
 - (d) comply with all requirements in this or any other Act concerning the craft and its passengers, crew, cargo, stores, and intended voyage or journey.
 
 <details><summary>Amendment history</summary>
 
-- Section 34(a): amended, on 2 July 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 34: substituted, on 6 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
@@ -1298,7 +1306,7 @@ Unless otherwise approved by the Chief Executive, before any certificate of clea
 
 (5) For the purposes of subsection (4), the Minister may take into account any relevant consultation undertaken by or on behalf of the Minister before this section comes into force.
 
-(6) A failure to comply with subsection (4) does not affect the validity of any regulations of the kind described in subsection (1)
+(6) A failure to comply with subsection (4) does not affect the validity of any regulations of the kind described in subsection (1).
 
 (7) Subsection (1) does not limit [section 287](#DLM380175).
 
@@ -1328,7 +1336,7 @@ The person in charge of a craft to whom a certificate of clearance has been gran
 
 #### 37 Departure to be from Customs place only
 
-(1) Subject to such exemptions as may be prescribed and subject to subsection (2) of this section, except with the prior permission of the Chief Executive, no person in charge of any craft shall—
+(1) Subject to such exemptions as may be prescribed and subject to subsection (2), except with the prior permission of the chief executive, no person in charge of any craft shall—
 
 - (a) cause that craft to depart for a point outside New Zealand from a place in New Zealand other than a Customs place; or
 - (b) having obtained a certificate of clearance from a Customs place in New Zealand to depart for any point outside New Zealand, cause that craft—
@@ -1340,11 +1348,11 @@ The person in charge of a craft to whom a certificate of clearance has been gran
 - (a) that is required to berth, land, anchor, or otherwise return to a place in New Zealand that is not a Customs place, if this return—
   - (i) is required by any statutory or other requirement relating to navigation; or
   - (ii) is compelled by accident, stress of weather, or other necessity; or
-- (b) that is authorised to depart for a point outside New Zealand from a place in New Zealand other than a Customs place, by the Chief Executive.
+- (b) that is authorised to depart for a point outside New Zealand from a place in New Zealand other than a Customs place, by the chief executive.
 
 (3) The provisions of [section 25(1A) to (1C)](#DLM378209) apply with any necessary modifications in respect of—
 
-- (a) any authorisation given by the Chief Executive under subsection (2)(b); and
+- (a) any authorisation given by the chief executive under subsection (2)(b); and
 - (b) any departure from a place in New Zealand (other than a Customs place) in reliance on such an authorisation.
 
 <details><summary>Amendment history</summary>
@@ -1359,7 +1367,7 @@ The person in charge of a craft to whom a certificate of clearance has been gran
 
 #### 38 Regulations relating to stores for craft
 
-Without limiting the power to make regulations conferred by [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations prescribing—
+Without limiting the power to make regulations conferred by [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations prescribing—
 
 - (a) the classes of goods that are, or are not, deemed to be stores for the use of passengers and crew or the service of craft about to depart from any Customs place; and
 - (b) the conditions under which any such stores may be shipped free of duty or under drawback of duty; and
@@ -1379,6 +1387,12 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 ### Preliminary provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
+
 <a id="DLM378254"></a>
 
 #### 38A Interpretation
@@ -1397,7 +1411,7 @@ In this Part, unless the context otherwise requires,—
 - (b) as arriving in, or departing from, New Zealand; or
 - (c) as intending to arrive in, or depart from, New Zealand
 
-**person concerned in the movement of goods, persons, or craft** means any of the following:—
+**person concerned in the movement of goods, persons, or craft** means any of the following:
 
 - (a) an owner or an operator of a craft that carries or transports goods or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, or the agent of an owner or an operator of that kind:
 - (b) a travel operator (being a person who organises the carriage, handling, or transportation of goods or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes) or the agent of a travel operator:
@@ -1407,7 +1421,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1423,7 +1437,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) other offences punishable by imprisonment:
 - (c) the processing of international passengers at the border by public authorities:
 - (d) the protection of border security:
-- (e) the protection of the health and safety of members of the public
+- (e) the protection of the health and safety of members of the public.
 
 (2) To that end, this Part—
 
@@ -1432,11 +1446,17 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38B: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
 ### Who must give Customs access to information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
 
 <a id="DLM378265"></a>
 
@@ -1445,15 +1465,21 @@ In this Part, unless the context otherwise requires,—
 [Section 38D](#DLM378268) or [section 38E](#DLM378270) applies to a person only if the person—
 
 - (a) is a person concerned in the movement of goods, persons, or craft; and
-- (b) has been required by the Chief Executive by notice in writing to comply with that section on and after a date specified in the notice in writing.
+- (b) has been required by the chief executive by notice in writing to comply with that section on and after a date specified in the notice in writing.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38C: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
 ### Information to which access must be given
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
 
 <a id="DLM378268"></a>
 
@@ -1480,7 +1506,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38D: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1495,7 +1521,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) The information referred to in subsection (1)(a) is information held by the person, or to which the person has access, for the purpose of facilitating the border-crossing person's travel to, or departure from, New Zealand, whether that travel or departure has occurred, is occurring, or will occur.
 
-(3) That information may include, but is not limited to, the following information about the border-crossing person:—
+(3) That information may include, but is not limited to, the following information about the border-crossing person:
 
 - (a) the person's name, date of birth, place of birth, nationality, sex, and passport details:
 - (b) the person's contact details (including telephone number, address, and email address):
@@ -1507,7 +1533,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38E: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1517,20 +1543,26 @@ In this Part, unless the context otherwise requires,—
 
 (1) A person to whom [section 38D](#DLM378268) or [section 38E](#DLM378270) applies must give the Customs access to the information referred to in the section in the form and manner prescribed (for example, in an electronic form and manner).
 
-(2) The Chief Executive may, by notice in writing, in all or any specified circumstances, exempt a person to whom [section 38D](#DLM378268) or [section 38E](#DLM378270) applies—
+(2) The chief executive may, by notice in writing, in all or any specified circumstances, exempt a person to whom [section 38D](#DLM378268) or [section 38E](#DLM378270) applies—
 
 - (a) from complying with some or all of the person's obligations under that section; and
-- (b) from complying with some or all of the person's obligations under subsection (1) of this section.
+- (b) from complying with some or all of the person's obligations under subsection (1).
 
 (3) Nothing in [section 38D](#DLM378268) or [section 38E](#DLM378270) requires a person to whom the section applies to give the Customs access to information the person holds or has access to about an employee (for example, about a member of the crew of a craft), unless the information is information of a kind also generally held by the person, or to which the person generally has access, in relation to passengers.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38F: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
 ### Use of information to which access must be given
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
 
 <a id="DLM378275"></a>
 
@@ -1544,11 +1576,17 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38G: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
 ### Searching and viewing by Customs of information about border-crossing persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
 
 <a id="DLM378278"></a>
 
@@ -1570,11 +1608,11 @@ In this Part, unless the context otherwise requires,—
   - (iii) will occur within 14 days after that time; or
 - (b) to travel that, according to the information, occurred, is occurring, or will occur, in connection with an arrival or departure referred to in paragraph (a),—
   - (i) whether that travel is travel within New Zealand or overseas; and
-  - (ii) whether that travel is travel that occurred, is occurring, or will occur, before or after the arrival or departure of that kind
+  - (ii) whether that travel is travel that occurred, is occurring, or will occur, before or after the arrival or departure of that kind.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38H: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1585,9 +1623,9 @@ In this Part, unless the context otherwise requires,—
 (1) In this section, **information about other travel** means information—
 
 - (a) to which access is given under [section 38E](#DLM378270); and
-- (b) that is not information about travel within the 28-day period
+- (b) that is not information about travel within the 28-day period.
 
-(2) This section applies to the following situation:—
+(2) This section applies to the following situation:
 
 - (a) the Customs, in considering information viewed under [section 38H](#DLM378278), finds information about travel within the 28-day period that relates to an arrival or departure, and to travel, by a person:
 - (b) the Customs wishes—
@@ -1599,7 +1637,7 @@ In this Part, unless the context otherwise requires,—
 - (a) search information about other travel to determine whether it includes information that relates to the person; and
 - (b) view information in accordance with subsection (5).
 
-(4) However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (see [section 38H(5)(a)](#DLM378278)).
+(4) However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (*see* [section 38H(5)(a)](#DLM378278)).
 
 (5) The Customs must not view information about other travel unless that information relates to the person and is found as a result of the search.
 
@@ -1607,7 +1645,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38I: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1615,9 +1653,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 38J Search and viewing warrants
 
-(1) This section applies to the following situation:—
+(1) This section applies to the following situation:
 
-- (a) the Chief Executive considers, in the light of information of any kind that is available to the Customs, that there are reasonable grounds to suspect that—
+- (a) the chief executive considers, in the light of information of any kind that is available to the Customs, that there are reasonable grounds to suspect that—
   - (i) there exists a risk or threat relevant to the purpose stated in [section 38B(1)](#DLM378262); or
   - (ii) a relevant offence (as defined in subsection (6)) has been, is being, or will be committed:
 - (b) the Customs wishes—
@@ -1625,7 +1663,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) to view any information that is relevant to the search criteria specified by the Customs and is found as a result of the search:
 - (c) the search cannot be conducted and the viewing done under [section 38H](#DLM378278) or [section 38I](#DLM378281), or the Customs considers it would be inexpedient for those things to be done under section 38H or section 38I.
 
-(2) In that situation, the Chief Executive may, by application in writing made on oath, apply to a District Court Judge for a search and viewing warrant authorising—
+(2) In that situation, the chief executive may, by application in writing made on oath, apply to a District Court Judge for a search and viewing warrant authorising—
 
 - (a) the carrying out of the search within 14 days after the day on which the warrant is granted (or within any extension of that period granted by a District Court Judge on an application in writing for the purpose made within that period); and
 - (b) the viewing by the Customs of any information that is relevant to the search criteria specified by the Customs and that is included in information to which access is given under [section 38E](#DLM378270), but of no other information.
@@ -1643,7 +1681,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38J: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1651,21 +1689,21 @@ In this Part, unless the context otherwise requires,—
 
 #### 38K Search and viewing without warrant in emergencies
 
-(1) This section applies to the following situation:—
+(1) This section applies to the following situation:
 
 - (a) the situation specified in [section 38J(1)](#DLM378284) applies:
-- (b) the Chief Executive considers that, if he or she were to apply to a District Court Judge for a search and viewing warrant under [section 38J](#DLM378284), the District Court Judge would grant the warrant:
-- (c) the Chief Executive also considers that delaying a search and any resulting viewing until a search and viewing warrant can be obtained under section 38J would create a real risk that—
+- (b) the chief executive considers that, if he or she were to apply to a District Court Judge for a search and viewing warrant under [section 38J](#DLM378284), the District Court Judge would grant the warrant:
+- (c) the chief executive also considers that delaying a search and any resulting viewing until a search and viewing warrant can be obtained under section 38J would create a real risk that—
   - (i) the countering of the risk or threat referred to in section 38J(1)(a)(i) would be frustrated; or (as the case requires)
   - (ii) the prevention, detection, investigation, prosecution, or punishment of the relevant offence would be frustrated.
 
-(2) In that situation, the Chief Executive may, with no further authority than this section, have the things specified in [section 38J(2)(a) and (b)](#DLM378284) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
+(2) In that situation, the chief executive may, with no further authority than this section, have the things specified in [section 38J(2)(a) and (b)](#DLM378284) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
 
-(3) However, if the Chief Executive acts under subsection (2), he or she must within 72 hours apply under [section 38J(2)](#DLM378284) for a search and viewing warrant in relation to the matter.
+(3) However, if the chief executive acts under subsection (2), he or she must within 72 hours apply under [section 38J(2)](#DLM378284) for a search and viewing warrant in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38K: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1675,19 +1713,19 @@ In this Part, unless the context otherwise requires,—
 
 (1) This subsection applies to both of the following situations:
 
-- (a) the 72-hour period referred to in [section 38K(3)](#DLM378287) expires and the Chief Executive has not made the application required by that subsection:
-- (b) the application required by section 38K(3) is made but, in response to it, either no warrant is granted under [section 38J(4)](#DLM378284), or a warrant is granted under section 38J(4) authorising the doing of some only of the things done in reliance on section 38K(2).
+- (a) the 72-hour period referred to in [section 38K(3)](#DLM378287) expires and the chief executive has not made the application required by that subsection:
+- (b) the application required by [section 38K(3)](#DLM378287) is made but, in response to it, either no warrant is granted under [section 38J(4)](#DLM378284), or a warrant is granted under section 38J(4) authorising the doing of some only of the things done in reliance on section 38K(2).
 
 (2) In a situation to which subsection (1) applies, things done in reliance on [section 38K(2)](#DLM378287) must, to the extent that the doing of those things is not authorised by a warrant granted under [section 38J(4)](#DLM378284), be treated for the purposes only of the countering of the risk or threat referred to in section 38J(1)(a)(i) or (as the case requires) of the prevention, detection, investigation, prosecution, or punishment of the relevant offence, as if they were done without the authority of section 38K or of a warrant granted under section 38J(4).
 
 (3) In a situation to which subsection (1) applies,—
 
 - (a) the Customs must destroy immediately information viewed by it in reliance on [section 38K(2)](#DLM378287) and that is collected by it for a purpose specified in [section 282A](#DLM380156) if the viewing of that information is not authorised by a warrant granted under [section 38J(4)](#DLM378284); and
-- (b) other persons or bodies must destroy immediately information viewed by the Customs in reliance on section 38K(2) and disclosed by it to the other persons or bodies for a purpose specified in section 282A(2) and collected by the other persons or bodies if the viewing of that information is not authorised by a warrant granted under section 38J(4).
+- (b) other persons or bodies must destroy immediately information viewed by the Customs in reliance on [section 38K(2)](#DLM378287) and disclosed by it to the other persons or bodies for a purpose specified in [section 282A(2)](#DLM380156) and collected by the other persons or bodies if the viewing of that information is not authorised by a warrant granted under [section 38J(4)](#DLM378284).
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38L: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1697,20 +1735,20 @@ In this Part, unless the context otherwise requires,—
 
 (1) As soon as an application under [section 38J(2)](#DLM378284) has been determined by the Judge, the Registrar must place all documents relating to the application (except the warrant itself) in a packet, seal the packet, and thereafter keep it in safe custody, except as provided in this section.
 
-(2) Despite any enactment or rule of law or rules of Court entitling a party to proceedings to demand the production of documents, no party of that kind is entitled to demand the production of documents held in safe custody under subsection (1), except in accordance with this section.
+(2) Despite any enactment or rule of law or rules of court entitling a party to proceedings to demand the production of documents, no party of that kind is entitled to demand the production of documents held in safe custody under subsection (1), except in accordance with this section.
 
-(3) Every party of that kind who requires the production of a document held in safe custody under subsection (1) must, except in a case to which subsection (9) or subsection (10) applies, apply in writing to the Registrar, who must promptly notify the Chief Executive.
+(3) Every party of that kind who requires the production of a document held in safe custody under subsection (1) must, except in a case to which subsection (9) or subsection (10) applies, apply in writing to the Registrar, who must promptly notify the chief executive.
 
-(4) If, within 3 days after notice is given to the Chief Executive under subsection (3), the Chief Executive gives written notice to the Registrar that he or she intends to oppose the production of the documents, the Registrar must refer the matter to a District Court Judge.
+(4) If, within 3 days after notice is given to the chief executive under subsection (3), the chief executive gives written notice to the Registrar that he or she intends to oppose the production of the documents, the Registrar must refer the matter to a District Court Judge.
 
-(5) If the Chief Executive does not give the written notice referred to in subsection (4), the Registrar must produce the documents to the party applying for production.
+(5) If the chief executive does not give the written notice referred to in subsection (4), the Registrar must produce the documents to the party applying for production.
 
-(6) If a matter is referred to a Judge under subsection (4), both the person requesting production of the documents and the Chief Executive opposing production must be given an opportunity to be heard.
+(6) If a matter is referred to a Judge under subsection (4), both the person requesting production of the documents and the chief executive opposing production must be given an opportunity to be heard.
 
 (7) The Judge may order that all or a specified part of a document the production of which is in dispute not be produced if he or she is satisfied that—
 
 - (a) the document or part contains information of a kind referred to in [section 38N(1)](#DLM378293); and
-- (b) production of that information would involve disclosure of a kind referred to in section 38N(2).
+- (b) production of that information would involve disclosure of a kind referred to in [section 38N(2)](#DLM378293).
 
 (8) Subject to subsection (7), the Judge must order the production of the documents to the party requesting it.
 
@@ -1724,7 +1762,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38M: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1753,11 +1791,17 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38N: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
 ### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+
+</details>
 
 <a id="DLM378400"></a>
 
@@ -1774,7 +1818,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38O: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1782,11 +1826,11 @@ In this Part, unless the context otherwise requires,—
 
 #### 38P Protection of persons acting under authority of Part
 
-Neither the Crown nor the Chief Executive or a Customs officer or an authorised person is liable for anything done or omitted to be done or purporting to have been done by a person in the exercise of a power conferred by this Part unless the person has not acted in good faith or has acted without reasonable care.
+Neither the Crown nor the chief executive or a Customs officer or an authorised person is liable for anything done or omitted to be done or purporting to have been done by a person in the exercise of a power conferred by this Part unless the person has not acted in good faith or has acted without reasonable care.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38P: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1804,7 +1848,7 @@ Nothing in this Part—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38Q: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1818,10 +1862,10 @@ Nothing in this Part—
 
 #### 39 Entry of imported goods
 
-(1) Subject to any regulations made under [section 40](#DLM378410) of this Act, goods that are imported or that are to be imported must be entered by the importer—
+(1) Subject to any regulations made under [section 40](#DLM378410), goods that are imported or that are to be imported must be entered by the importer—
 
 - (a) in such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
-- (b) within such time as may be prescribed or such further time as the Chief Executive may allow.
+- (b) within such time as may be prescribed or such further time as the chief executive may allow.
 
 (2) Where any entry required by this section relates to goods that are dutiable in accordance with the volume of alcohol present in the goods, the person making the entry shall specify the volume of alcohol in the prescribed manner.
 
@@ -1840,7 +1884,7 @@ Nothing in this Part—
 - (a) default is made in the entry of goods pursuant to this section; or
 - (b) the goods are not claimed within such period as may be prescribed,—
 
-duty becomes due and payable on the goods, and the goods may be sold or otherwise disposed of by the Chief Executive.
+duty becomes due and payable on the goods, and the goods may be sold or otherwise disposed of by the chief executive.
 
 1966 No 19 ss 19, 55
 
@@ -1854,12 +1898,12 @@ duty becomes due and payable on the goods, and the goods may be sold or otherwis
 
 #### 40 Regulations relating to entry of imported goods
 
-Without limiting the power to make regulations under [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations—
+Without limiting the power to make regulations under [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) prescribing when an entry is deemed to have been made for the purposes of this Act; and
 - (b) prescribing the conditions under which an entry is deemed to have been passed for the purposes of this Act; and
-- (c) exempting specified goods or goods of a specified class from the requirements of [section 39(1)](#DLM378408) of this Act, subject to such conditions as may be prescribed; and
-- (d) prescribing goods or classes of goods that shall be deemed to have been entered under section 39(1) of this Act and the circumstances in which and the conditions subject to which those goods shall be so deemed.
+- (c) exempting specified goods or goods of a specified class from the requirements of [section 39(1)](#DLM378408), subject to such conditions as may be prescribed; and
+- (d) prescribing goods or classes of goods that shall be deemed to have been entered under [section 39(1)](#DLM378408) and the circumstances in which and the conditions subject to which those goods shall be so deemed.
 
 1966 No 19 s 22; 1990 No 89 s 5
 
@@ -1909,7 +1953,7 @@ Goods in respect of which entry has been made and passed must forthwith be dealt
 
 No person shall unload goods that are subject to the control of the Customs from a craft except—
 
-- (a) pursuant to a permit or other authorisation granted by the Chief Executive, which permit or other authorisation shall be subject to such conditions as the Chief Executive may determine; or
+- (a) pursuant to a permit or other authorisation granted by the chief executive, which permit or other authorisation shall be subject to such conditions as the chief executive may determine; or
 - (b) where the safety of the craft, or the goods or persons in the craft, is threatened by collision, fire, the stress of weather, or similar circumstances, or such other circumstances as may be prescribed.
 
 1966 No 19 s 50(1)
@@ -1918,7 +1962,7 @@ No person shall unload goods that are subject to the control of the Customs from
 
 #### 44 Craft imported otherwise than as cargo
 
-(1) Notwithstanding anything in this Act, such entries shall be made in respect of a craft imported into New Zealand otherwise than as cargo as the Chief Executive may from time to time determine in relation to any craft or class of craft by notice in the *Gazette*.
+(1) Notwithstanding anything in this Act, such entries shall be made in respect of a craft imported into New Zealand otherwise than as cargo as the chief executive may from time to time determine in relation to any craft or class of craft by notice in the *Gazette*.
 
 (2) For the purpose of making entries in respect of a craft imported into New Zealand otherwise than as cargo, the craft shall be deemed to have been imported as cargo and unloaded as such on its arrival.
 
@@ -1936,7 +1980,7 @@ No person shall unload goods that are subject to the control of the Customs from
 
 <details><summary>Amendment history</summary>
 
-- Section 45(2): inserted, on 27 September 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 45(2): added, on 27 September 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 
 </details>
 
@@ -1946,7 +1990,7 @@ No person shall unload goods that are subject to the control of the Customs from
 
 #### 46 Transportation of imported goods
 
-Except as otherwise permitted by the Chief Executive, no goods subject to the control of the Customs shall be placed in a craft, vehicle, or other conveyance for transportation within New Zealand until entry has been made in accordance with [section 39(1)](#DLM378408) of this Act.
+Except as otherwise permitted by the chief executive, no goods subject to the control of the Customs shall be placed in a craft, vehicle, or other conveyance for transportation within New Zealand until entry has been made in accordance with [section 39(1)](#DLM378408).
 
 1966 No 19 s 62(1)
 
@@ -1957,23 +2001,23 @@ Except as otherwise permitted by the Chief Executive, no goods subject to the co
 (1) Goods that are subject to the control of the Customs must not be delivered or removed from a Customs controlled area except—
 
 - (a) as provided by this Act; or
-- (b) subject to subsection (3) of this section, with the permission of a Customs officer after entry has been made and passed in the prescribed form and manner; or
-- (c) pursuant to a permit or other authorisation granted by the Chief Executive in respect of those goods, subject to such conditions as the Chief Executive may determine; or
+- (b) subject to subsection (3), with the permission of a Customs officer after entry has been made and passed in the prescribed form and manner; or
+- (c) pursuant to a permit or other authorisation granted by the chief executive in respect of those goods, subject to such conditions as the chief executive may determine; or
 - (d) by a Customs officer in the performance of his or her duties under this Act.
 
-(2) The Chief Executive may, by notice in writing, vary or revoke any conditions to which a permit granted by the Chief Executive under subsection (1)(c) of this section is subject, or may revoke those conditions and impose new conditions or may revoke the permit completely.
+(2) The chief executive may, by notice in writing, vary or revoke any conditions to which a permit granted by the chief executive under subsection (1)(c) is subject, or may revoke those conditions and impose new conditions or may revoke the permit completely.
 
-(3) Notwithstanding subsection (1)(b) of this section, while goods remain subject to the control of the Customs, the Chief Executive may revoke any notice of delivery given in respect of those goods.
+(3) Notwithstanding subsection (1)(b), while goods remain subject to the control of the Customs, the chief executive may revoke any notice of delivery given in respect of those goods.
 
-(4) A person who is dissatisfied with a decision of the Chief Executive under subsection (1)(c) or subsection (2) of this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person who is dissatisfied with a decision of the chief executive under subsection (1)(c) or subsection (2) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-1966 No 19 ss 52A(1) and 99(1)
+1966 No 19 ss 52A(1), 99(1)
 
 <a id="DLM378423"></a>
 
 #### 48 Temporary removal of goods from Customs controlled area
 
-(1) Subject to [section 156](#DLM379229) of this Act and to any other provisions of this Act, the Chief Executive may permit goods to be temporarily removed from a Customs controlled area without payment of duty for such time and in such quantities as he or she may approve.
+(1) Subject to [section 156](#DLM379229) and to any other provisions of this Act, the chief executive may permit goods to be temporarily removed from a Customs controlled area without payment of duty for such time and in such quantities as he or she may approve.
 
 (2) Goods so removed remain subject to the control of the Customs and are deemed to be within the Customs controlled area from which they were so removed, and the provisions of this Act continue to apply to them accordingly.
 
@@ -1985,7 +2029,7 @@ Except as otherwise permitted by the Chief Executive, no goods subject to the co
 
 #### 49 Entry of goods for export
 
-(1) Subject to any regulations made under [section 50](#DLM378427) of this Act, goods that are exported or that are to be exported must be entered by the exporter—
+(1) Subject to any regulations made under [section 50](#DLM378427), goods that are exported or that are to be exported must be entered by the exporter—
 
 - (a) in such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
 - (b) before the prescribed deadline (if any) or any later deadline the chief executive may allow.
@@ -1997,9 +2041,9 @@ Except as otherwise permitted by the Chief Executive, no goods subject to the co
 
 (3) In the case of goods to be exported under drawback, the making of any such entry is deemed to be the making of a claim for drawback.
 
-(4) Unless the Chief Executive in any particular case otherwise determines, no right to drawback exists in the case of goods placed on a craft before entry has been made and passed.
+(4) Unless the chief executive in any particular case otherwise determines, no right to drawback exists in the case of goods placed on a craft before entry has been made and passed.
 
-(5) Except as otherwise permitted by the Chief Executive, goods must not be loaded for export until entry has been made and passed in the prescribed form and manner.
+(5) Except as otherwise permitted by the chief executive, goods must not be loaded for export until entry has been made and passed in the prescribed form and manner.
 
 (6) Despite an entry being passed in accordance with subsection (5), the chief executive may revoke the goods' permission to export if the chief executive has reasonable cause to suspect the goods endanger, or threaten to endanger,—
 
@@ -2022,11 +2066,11 @@ Except as otherwise permitted by the Chief Executive, no goods subject to the co
 
 #### 50 Regulations relating to entry of goods for export
 
-Without limiting the power to make regulations under [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations—
+Without limiting the power to make regulations under [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (aa) prescribing the conditions under which an entry is deemed to have been passed for the purposes of this Act; and
-- (a) exempting specified goods or goods of a specified class from the requirements of [section 49(1)](#DLM378425) of this Act, subject to such conditions as may be prescribed; and
-- (b) prescribing goods or classes of goods that shall be deemed to have been entered under section 49(1) of this Act and the circumstances in which and the conditions subject to which those goods shall be so deemed.
+- (a) exempting specified goods or goods of a specified class from the requirements of [section 49(1)](#DLM378425), subject to such conditions as may be prescribed; and
+- (b) prescribing goods or classes of goods that shall be deemed to have been entered under section 49(1) and the circumstances in which and the conditions subject to which those goods shall be so deemed.
 
 <details><summary>Amendment history</summary>
 
@@ -2062,12 +2106,12 @@ Without limiting the power to make regulations under [section 286](#DLM380168) o
 
 (1) In the case of goods that have been entered for export, the person making the entry, or the owner of the goods, as the case may be, must forthwith export the goods to a point outside New Zealand in accordance with the entry and with the provisions of this Act relating to the exportation of goods.
 
-(2) If goods entered for export are not exported according to the entry, the person making the entry must immediately give notice to the Customs of the failure to export and the reasons for it and, in any such case, the Chief Executive—
+(2) If goods entered for export are not exported according to the entry, the person making the entry must immediately give notice to the Customs of the failure to export and the reasons for it and, in any such case, the chief executive—
 
 - (a) shall cancel or amend the entry; and
 - (b) may, where applicable, allow the goods to be released from the control of the Customs.
 
-(3) Notwithstanding subsection (1) of this section, where the licence conditions of a Customs controlled area allow, an export entry may be made in the case of goods removed from that area for sales made for delivery to persons on their arrival in New Zealand from a point outside New Zealand.
+(3) Notwithstanding subsection (1), where the licence conditions of a Customs controlled area allow, an export entry may be made in the case of goods removed from that area for sales made for delivery to persons on their arrival in New Zealand from a point outside New Zealand.
 
 1966 No 19 ss 25, 66(1)
 
@@ -2099,7 +2143,7 @@ For the purposes of this Act, the time of exportation is the time when the expor
 
 #### 53A Customs seal may be used in relation to goods for export
 
-(1) The Chief Executive may, by notice in writing specifying the date on and after which the appointment takes effect, appoint a Customs officer or other person to use (including to reuse) Customs seals in relation to packages of goods to be exported.
+(1) The chief executive may, by notice in writing specifying the date on and after which the appointment takes effect, appoint a Customs officer or other person to use (including to reuse) Customs seals in relation to packages of goods to be exported.
 
 (2) The notice must specify the circumstances in which the officer or other person may use a Customs seal in relation to a package of goods, and must prohibit him or her from using a Customs seal in all other circumstances.
 
@@ -2110,7 +2154,7 @@ For the purposes of this Act, the time of exportation is the time when the expor
 
 (4) The notice must also specify the circumstances in which the officer or other person may alter, remove, damage, dispose of, or otherwise interfere with a Customs seal used in relation to a package of goods, and must prohibit him or her from interfering in any way with a Customs seal of that kind in all other circumstances.
 
-(5) A notice of appointment under this section may be amended or revoked by the Chief Executive by a further notice in writing given to the officer or other person concerned and specifying the date on or after which the amendment or revocation takes effect.
+(5) A notice of appointment under this section may be amended or revoked by the chief executive by a further notice in writing given to the officer or other person concerned and specifying the date on or after which the amendment or revocation takes effect.
 
 <details><summary>Amendment history</summary>
 
@@ -2127,7 +2171,7 @@ For the purposes of this Act, the time of exportation is the time when the expor
 
 #### 53B Warning notices for packages in relation to which seal used
 
-A notice of appointment under [section 53A](#DLM378436) must also require the officer or other person concerned, on using a Customs seal in relation to a package of goods that are not goods to be exported under a Customs-approved secure exports scheme, to ensure that there is attached to the package a warning notice that explains in terms approved by the Chief Executive—
+A notice of appointment under [section 53A](#DLM378436) must also require the officer or other person concerned, on using a Customs seal in relation to a package of goods that are not goods to be exported under a Customs-approved secure exports scheme, to ensure that there is attached to the package a warning notice that explains in terms approved by the chief executive—
 
 - (a) that the goods in the package are, from the time when a Customs seal is first used in relation to the package until the exportation of the goods to a point outside New Zealand, goods subject to the control of the Customs:
 - (b) that the powers of detention and search in [section 144(4)](#DLM378956) are available in respect of a vehicle in New Zealand if there are suspected to be in or on the vehicle goods that are, or are suspected to be,—
@@ -2164,21 +2208,21 @@ A notice of appointment under [section 53A](#DLM378436) must also require the of
 
 <a id="DLM378442"></a>
 
-#### 53C Chief Executive may approve secure exports scheme
+#### 53C Chief executive may approve secure exports scheme
 
-(1) On an application for the purpose in writing by a person involved in the carriage, handling, transportation, or exportation of goods for export (in this section and [sections 53F](#DLM378449) and [53I](#DLM378455) called an **exporter**), the Chief Executive may approve a secure exports scheme, and so make it a Customs-approved secure exports scheme.
+(1) On an application for the purpose in writing by a person involved in the carriage, handling, transportation, or exportation of goods for export (in this section and [sections 53F](#DLM378449) and [53I](#DLM378455) called an **exporter**), the chief executive may approve a secure exports scheme, and so make it a Customs-approved secure exports scheme.
 
-(2) The Chief Executive must ensure that the exporter concerned is notified promptly and in writing of any decision to give or to decline an approval under this section.
+(2) The chief executive must ensure that the exporter concerned is notified promptly and in writing of any decision to give or to decline an approval under this section.
 
-(3) An approval under this section must be in writing, may be given subject to any conditions the Chief Executive specifies in the approval, and takes effect either on the day after the date on which it is given or on any later date specified in the approval.
+(3) An approval under this section must be in writing, may be given subject to any conditions the chief executive specifies in the approval, and takes effect either on the day after the date on which it is given or on any later date specified in the approval.
 
-(4) An approval under this section may be revoked by the Chief Executive by notice in writing given to the exporter concerned and specifying both any conditions to which the revocation is subject and the date on or after which the revocation takes effect.
+(4) An approval under this section may be revoked by the chief executive by notice in writing given to the exporter concerned and specifying both any conditions to which the revocation is subject and the date on or after which the revocation takes effect.
 
 (5) Subsections (1) to (4) apply (with all necessary modifications) to any amendment to a secure exports scheme.
 
-(6) On an application for the purpose by the exporter concerned, the Chief Executive must revoke an approval under this section of all of a secure exports scheme. However, the revocation must be subject to the condition that goods remain subject to the scheme until exported if, at the time the revocation takes effect, the goods have been secured in a Customs-approved secure package under the scheme but not yet exported.
+(6) On an application for the purpose by the exporter concerned, the chief executive must revoke an approval under this section of all of a secure exports scheme. However, the revocation must be subject to the condition that goods remain subject to the scheme until exported if, at the time the revocation takes effect, the goods have been secured in a Customs-approved secure package under the scheme but not yet exported.
 
-(7) An applicant who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(7) An applicant who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <details><summary>Amendment history</summary>
 
@@ -2212,13 +2256,13 @@ The purpose of a secure exports scheme is to help to ensure that goods to be exp
   - (i) to show that, when it was secured, the package contained only the goods, and was secured in an approved way; and
   - (ii) to help to identify tampering or interference with the package after it is secured.
 
-(2) A secure exports scheme must also specify any conditions required by the Chief Executive as to—
+(2) A secure exports scheme must also specify any conditions required by the chief executive as to—
 
 - (a) the persons who are to pack the goods, and the security checks to be applied to those persons:
 - (b) the conditions in which packing is to occur (for example, the area or areas in which packing is to occur, and the controls on the entry and exit of persons and goods to that area or those areas):
 - (c) any other requirements relating to how the goods are to be packed.
 
-(3) A secure exports scheme must also specify how, on the completion of the packing of the goods, the goods are to be conveyed to the place of shipment and shipped, including any conditions required by the Chief Executive as to—
+(3) A secure exports scheme must also specify how, on the completion of the packing of the goods, the goods are to be conveyed to the place of shipment and shipped, including any conditions required by the chief executive as to—
 
 - (a) the persons who are to convey the goods, and the security checks to be applied to those persons:
 - (b) the manner in which the goods are to be conveyed:
@@ -2241,7 +2285,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 - (b) that the powers of detention and search in [section 144(4)](#DLM378956) are available in respect of a vehicle in New Zealand if there are suspected to be in or on the vehicle goods that are, or are suspected to be,—
   - (i) subject to the control of the Customs; and
   - (ii) in a Customs-approved secure package:
-- (c) that a Customs officer may, under [section 146(2)](#DLM378965), question any or all of the following persons about any cargo destined to be exported from New Zealand:—
+- (c) that a Customs officer may, under [section 146(2)](#DLM378965), question any or all of the following persons about any cargo destined to be exported from New Zealand:
   - (i) a person who is the owner or operator of a vehicle that a Customs officer has reasonable cause to suspect has in or on it, or has within the previous 72 hours had in or on it, goods subject to the control of the Customs and in a Customs-approved secure package:
   - (ii) a person who is the owner or occupier of premises that a Customs officer has reasonable cause to suspect have in or on them, or have within the previous 72 hours had in or on them, goods subject to the control of the Customs and in a Customs-approved secure package:
   - (iii) a person employed by a person described in subparagraph (i) or (ii):
@@ -2304,7 +2348,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 #### 53J Review of Customs-approved secure exports scheme
 
-The Chief Executive may, at any time, review the operation of any Customs-approved secure exports scheme.
+The chief executive may, at any time, review the operation of any Customs-approved secure exports scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -2322,9 +2366,9 @@ The Chief Executive may, at any time, review the operation of any Customs-approv
 
 (1) It is unlawful to import into New Zealand—
 
-- (a) any of the goods specified in [Schedule 1](#DLM380213) to this Act; or
+- (a) any of the goods specified in [Schedule 1](#DLM380213); or
 - (aa) all publications as defined in [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and all other indecent or obscene articles; or
-- (b) goods the importation of which is prohibited by an Order in Council made under subsection (2) of this section.
+- (b) goods the importation of which is prohibited by an Order in Council made under subsection (2).
 
 (1A) Electronic publications the importation of which is prohibited by subsection (1)(aa) must be treated as if they were goods for the purposes of this Act (except for [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985 which is deemed by [section 1(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM81039) of that Act to be part of this Act).
 
@@ -2343,25 +2387,30 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (4) A conditional prohibition may allow the importation of goods—
 
-- (a) under the authority of a licence or a permit (whether granted before or after the importation of the goods), or a consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+- (a) under the authority of a licence or a permit (whether granted before or after the importation of the goods), or a consent, to be granted by the chief executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the chief executive or other person granting the licence, permit, or consent; or
 - (b) on or subject to any other prescribed conditions.
 
-(5) An Order in Council made under subsection (2) of this section shall,—
+(5) An Order in Council made under subsection (2) shall,—
 
-- (a) if made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-(6) The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+(6) The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
 
 (7) No goods otherwise dutiable are exempt from duty because their importation is unlawful.
 
-(8) All Orders in Council made under the Customs Act 1966 in force at the commencement of this Act prohibiting the importation of goods into New Zealand are deemed to have been made and confirmed under this section and shall continue in force in accordance with the provisions of [section 55](#DLM378464) of this Act.
+(8) All Orders in Council made under the Customs Act 1966 in force at the commencement of this Act prohibiting the importation of goods into New Zealand are deemed to have been made and confirmed under this section and shall continue in force in accordance with the provisions of [section 55](#DLM378464).
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
 
+2012-01-01
+
+[Customs Import Prohibition (Trout) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md)
+
+This Order deemed expired on close of 31 December 2011 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
-- Section 54(1)(aa): inserted, on 9 October 2002, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 54(1A): inserted, on 9 October 2002, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
@@ -2371,13 +2420,13 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 #### 55 Duration of Orders in Council prohibiting imports
 
-(1) Subject to subsection (2) of this section, an Order in Council made under [section 54](#DLM378460) of this Act shall expire 3 years after the date on which it comes into force.
+(1) Subject to subsection (2), an Order in Council made under [section 54](#DLM378460) shall expire 3 years after the date on which it comes into force.
 
-(2) subsection (1) of this section shall not apply where it is expressly provided in the Order in Council that it will expire after a period of less than 3 years, or if the Order in Council is sooner revoked.
+(2) Subsection (1) shall not apply where it is expressly provided in the Order in Council that it will expire after a period of less than 3 years, or if the Order in Council is sooner revoked.
 
-(3) Where an Order in Council made under [section 54](#DLM378460) of this Act would otherwise expire under subsection (1) of this section, the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
+(3) Where an Order in Council made under [section 54](#DLM378460) would otherwise expire under subsection (1), the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
 
-(4) For the purposes of subsections (1) to (3) of this section, but not for any other purposes, the Orders in Council referred to in [section 54(8)](#DLM378460) of this Act shall be deemed to have been made on the date that this Act comes into force.
+(4) For the purposes of subsections (1) to (3), but not for any other purposes, the Orders in Council referred to in [section 54(8)](#DLM378460) shall be deemed to have been made on the date that this Act comes into force.
 
 <a id="DLM378465"></a>
 
@@ -2406,16 +2455,16 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (2A) For the purposes of this section,—
 
-**military** includes any armed force, paramilitary force, police force, or militia
+**military** includes any armed force, paramilitary force, Police force, or militia
 
 **Secretary** means the Secretary of Foreign Affairs and Trade
 
 **software** is, depending on its form, either goods or an electronic publication
 
-**strategic use**, in relation to goods or an electronic publication, means use of the goods or electronic publication for any or all of the following
+**strategic use**, in relation to goods or an electronic publication, means use of the goods or electronic publication for any or all of the following:
 
 - (a) the development, production, or deployment of nuclear explosive devices (as defined in [section 2](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115121) of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
-- (b) the development, production, or deployment of biological weapons (as defined in section 2 of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
+- (b) the development, production, or deployment of biological weapons (as defined in [section 2](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115121) of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
 - (c) the development, production, or deployment of chemical weapons (as defined in the [Schedule](37-chemical-weapons-prohibition-act-1996.md#DLM388317) of the Chemical Weapons (Prohibition) Act 1996) and their means of delivery:
 - (d) military use or applications; or the development, production, or deployment of military goods or other goods that have a civilian use but that are intended for military use or that may have military applications.
 
@@ -2426,7 +2475,7 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (2C) The Secretary may determine that any goods or electronic publications are goods or electronic publications described by an order under subsection (2)(c).
 
-(2D) As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the Chief Executive and to each relevant exporter.
+(2D) As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the chief executive and to each relevant exporter.
 
 (2E) The relevant exporter is deemed to have received the Secretary's notice under subsection (2D) in accordance with [section 285](#DLM380164).
 
@@ -2436,7 +2485,7 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (2H) The Secretary must make the list maintained under subsection (2G) available by—
 
-- (a) notifying the Chief Executive of it; and
+- (a) notifying the chief executive of it; and
 - (b) publishing it on the Internet (at all reasonable times) on a website maintained by, or on behalf of, the Secretary.
 
 (2I) Any failure to publish a list under subsection (2H) does not invalidate the prohibition of goods or electronic publications mentioned in the list.
@@ -2449,15 +2498,15 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (4) A conditional prohibition may allow the exportation of goods or electronic publications—
 
-- (a) under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+- (a) under the authority of a licence, permit, or consent, to be granted by the chief executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the chief executive or other person granting the licence, permit, or consent; or
 - (b) on or subject to any other prescribed conditions.
 
-(5) An Order in Council made under subsection (2) of this section shall,—
+(5) An Order in Council made under subsection (2) shall,—
 
-- (a) if made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-(6) The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+(6) The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
 
 (7) No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
 
@@ -2469,11 +2518,19 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 - Section 56(1): substituted, on 22 February 2005, by [section 41](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333750) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 56(1)(b): substituted, on 6 March 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(1)(c): inserted, on 6 March 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(1)(c): added, on 6 March 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(1A): inserted, on 22 February 2005, by [section 41](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333750) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 56(1A): amended, on 6 March 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2): substituted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 56(2A) to (2I): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2A): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2B): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2C): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2D): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2E): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2F): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2G): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2H): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2I): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(3)(b): amended, on 6 March 2007, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(4): amended, on 6 March 2007, by [section 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
@@ -2483,17 +2540,17 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 #### 57 Duration of Orders in Council prohibiting exports
 
-(1) Subject to subsection (2) of this section, an Order in Council made under [section 56](#DLM378465) of this Act shall expire 3 years after the date on which it comes into force.
+(1) Subject to subsection (2), an Order in Council made under [section 56](#DLM378465) shall expire 3 years after the date on which it comes into force.
 
-(2) Subsection (1) of this section shall not apply where it is expressly provided in the Order in Council that it will expire after a period of less than 3 years, or if the Order in Council is sooner revoked.
+(2) Subsection (1) shall not apply where it is expressly provided in the Order in Council that it will expire after a period of less than 3 years, or if the Order in Council is sooner revoked.
 
-(3) Where an Order in Council made under [section 56](#DLM378465) of this Act would otherwise expire under subsection (1) of this section, the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
+(3) Where an Order in Council made under [section 56](#DLM378465) would otherwise expire under subsection (1), the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
 
 <a id="DLM378484"></a>
 
 #### 58 Production of licence or permit for goods
 
-Where, under this Act or any other Act or under any regulations or order made under this Act or any other Act, the importation or exportation of goods, or of goods of any class or kind, is prohibited except under the authority of a licence or permit, the Chief Executive may, if he or she thinks fit, refuse to pass an entry for those goods, or for goods of that class or kind until he or she is satisfied that a licence or permit has been issued.
+Where, under this Act or any other Act or under any regulations or order made under this Act or any other Act, the importation or exportation of goods, or of goods of any class or kind, is prohibited except under the authority of a licence or permit, the chief executive may, if he or she thinks fit, refuse to pass an entry for those goods, or for goods of that class or kind until he or she is satisfied that a licence or permit has been issued.
 
 1966 No 19 s 57
 
@@ -2513,44 +2570,44 @@ For the purposes of this Act, unless the context otherwise requires, the terms *
 
 #### 60 Importer to specify Customs value on entry
 
-(1) Every person who makes entry of goods imported or to be imported must, on making entry, specify the Customs value of the goods, determined in accordance with [Schedule 2](#DLM380217) to this Act.
+(1) Every person who makes entry of goods imported or to be imported must, on making entry, specify the Customs value of the goods, determined in accordance with [Schedule 2](#DLM380217).
 
-(2) Every importer or agent of an importer who makes an assessment pursuant to subsection (1) of this section must—
+(2) Every importer or agent of an importer who makes an assessment pursuant to subsection (1) must—
 
-- (a) keep the documents, records, and information in respect of that entry in such manner and for such period as is required by [section 95](#DLM378675) of this Act and any regulations made for the purposes of that section; and
+- (a) keep the documents, records, and information in respect of that entry in such manner and for such period as is required by [section 95](#DLM378675) and any regulations made for the purposes of that section; and
 - (b) when required by the Customs, produce those documents, records, and information for the purpose of establishing the accuracy of the assessment.
 
-1966 No 19 section 140; 1981 No 20 s 10
+1966 No 19 s 140; 1981 No 20 s 10
 
 <a id="DLM378496"></a>
 
 #### 61 Amendment of valuation assessment
 
-(1) If the Chief Executive is satisfied, whether as the result of an investigation carried out pursuant to [section 155](#DLM379226) of this Act, or as the result of an audit or examination carried out pursuant to [section 159](#DLM379233) of this Act, or for any other reason, that an assessment made under [section 60(1)](#DLM378495) of this Act in respect of goods is—
+(1) If the chief executive is satisfied, whether as the result of an investigation carried out pursuant to [section 155](#DLM379226), or as the result of an audit or examination carried out pursuant to [section 159](#DLM379233), or for any other reason, that an assessment made under [section 60(1)](#DLM378495) in respect of goods is—
 
-- (a) inconsistent with [Schedule 2](#DLM380217) to this Act; or
+- (a) inconsistent with [Schedule 2](#DLM380217); or
 - (b) for any other reason, incorrect,—
 
-the Chief Executive may amend that assessment, and that amended assessment shall be the Customs value for the purposes of this Act.
+the chief executive may amend that assessment, and that amended assessment shall be the Customs value for the purposes of this Act.
 
 (2) Notice in writing must be given to the importer of—
 
-- (a) an amended assessment made pursuant to subsection (1) of this section; and
-- (b) the basis for the amended assessment, and where applicable, the provisions of [Schedule 2](#DLM380217) to this Act that are relevant to the amended assessment.
+- (a) an amended assessment made pursuant to subsection (1); and
+- (b) the basis for the amended assessment, and where applicable, the provisions of [Schedule 2](#DLM380217) that are relevant to the amended assessment.
 
-(3) Subsection (1) of this section applies whether or not the goods have been released from the control of the Customs or whether or not any duty assessed has been paid.
+(3) Subsection (1) applies whether or not the goods have been released from the control of the Customs or whether or not any duty assessed has been paid.
 
-(4) An importer who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) An importer who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-1966 No 19 s 140, 152B; 1981 No 20 s 7
+1966 No 19 ss 140, 152B; 1981 No 20 s 7
 
 <a id="DLM378497"></a>
 
 #### 62 Foreign currency
 
-(1) Where an amount that is required under a provision of this Act to be taken into account for the purpose of assessing duty or for any other purpose is not an amount in New Zealand currency, the amount to be so taken into account shall be the equivalent amount in New Zealand currency in accordance with a fair rate of exchange determined by the Chief Executive and notified by such method as may be prescribed.
+(1) Where an amount that is required under a provision of this Act to be taken into account for the purpose of assessing duty or for any other purpose is not an amount in New Zealand currency, the amount to be so taken into account shall be the equivalent amount in New Zealand currency in accordance with a fair rate of exchange determined by the chief executive and notified by such method as may be prescribed.
 
-(2) Where an amount is required to be converted into New Zealand currency pursuant to subsection (1) of this section, the amount shall be converted,—
+(2) Where an amount is required to be converted into New Zealand currency pursuant to subsection (1), the amount shall be converted,—
 
 - (a) in the case of goods in respect of which an entry has been made, at the rate applying as at the date of the making of the first entry (not being an entry for removal) for those goods:
 - (b) in the case of other goods, at the rate applying as at the date of the first assessment of Customs duty on those goods.
@@ -2561,30 +2618,30 @@ the Chief Executive may amend that assessment, and that amended assessment shall
 
 #### 63 Crown's right of compulsory acquisition
 
-(1) For the protection of the revenue against the undervaluation of goods subject to ad valorem duty, goods in respect of which entry is made may, at any time while they remain subject to the control of the Customs, be acquired by the Crown.
+(1) For the protection of the revenue against the undervaluation of goods subject to *ad valorem* duty, goods in respect of which entry is made may, at any time while they remain subject to the control of the Customs, be acquired by the Crown.
 
-(2) The right of taking goods under subsection (1) of this section may be exercised by the Chief Executive, and the acquisition of the goods is effected as soon as a warrant in the prescribed form for their acquisition is signed by the Chief Executive.
+(2) The right of taking goods under subsection (1) may be exercised by the chief executive, and the acquisition of the goods is effected as soon as a warrant in the prescribed form for their acquisition is signed by the chief executive.
 
 (3) Goods become the property of the Crown under this section on the signing of the warrant.
 
-(4) Notice in writing that the Chief Executive has signed a warrant under this section shall be given to the importer immediately after the signing of the warrant.
+(4) Notice in writing that the chief executive has signed a warrant under this section shall be given to the importer immediately after the signing of the warrant.
 
-(5) Goods acquired by the Crown under this section must, where no appeal is made under subsection (8) of this section, be sold by the Chief Executive or by his or her agent and the proceeds of sale must be accounted for as Customs revenue.
+(5) Goods acquired by the Crown under this section must, where no appeal is made under subsection (8), be sold by the chief executive or by his or her agent and the proceeds of sale must be accounted for as Customs revenue.
 
 (6) The price payable by the Crown for the goods acquired under this section shall be—
 
 - (a) equal to their declared Customs value with the addition of—
-  - (i) such charges for freight, insurance, and other matters incidental to their importation as the Chief Executive thinks reasonable; and
+  - (i) such charges for freight, insurance, and other matters incidental to their importation as the chief executive thinks reasonable; and
   - (ii) any duties already paid on the goods; and
 - (b) paid to the importer without further appropriation than this section within 10 working days of the acquisition of the goods.
 
 (7) Nothing in this section limits or affects any other powers of the Customs in respect of the goods or any liability of the importer or any other person in respect of an offence committed in respect of the goods.
 
-(8) An importer who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(8) An importer who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 147; 1981 No 20 s 11
 
-### Origin and Preferential Tariff provisions
+### Origin and preferential Tariff provisions
 
 <a id="DLM378600"></a>
 
@@ -2592,16 +2649,16 @@ the Chief Executive may amend that assessment, and that amended assessment shall
 
 (1) In the case of fish or other produce of the sea, or goods produced or manufactured wholly or partly therefrom at sea, anything done by or on board a ship belonging to a country (other than New Zealand) is deemed, for the purposes of this Act and the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), to have been done in that country, and any such produce of the sea or goods so produced or manufactured at sea, if brought direct to New Zealand, are deemed to be imported into New Zealand from that country.
 
-(2) If any question arises as to the country to which any ship belongs for the purposes of subsection (1) of this section, the question shall be determined by the Chief Executive.
+(2) If any question arises as to the country to which any ship belongs for the purposes of subsection (1), the question shall be determined by the chief executive.
 
-(3) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to the Customs Appeal Authority against that decision.
+(3) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to the Customs Appeal Authority against that decision.
 
 1966 No 19 s 148(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 64(2): amended, on 27 September 2001, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
-- Section 64(3): inserted, on 27 September 2001, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 64(3): added, on 27 September 2001, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 
 </details>
 
@@ -2696,9 +2753,9 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
   - (i) for the purposes of this Act; or
   - (ii) for the purposes of the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), on the recommendation of the Minister after consultation with the Minister of Commerce; and
 - (b) prescribing the conditions to be fulfilled before goods are deemed to be the produce or manufacture of any country; and
-- (c) authorising the Chief Executive to determine (in relation to specific goods)—
+- (c) authorising the chief executive to determine (in relation to specific goods)—
   - (i) that the percentage of the goods' factory or works costs is to be increased or decreased:
-  - (ii) the valuation or method of valuation (including a reduced or zero valuation) if any material, labour, or overhead used in the goods production has been supplied free of charge or at a reduced cost:
+  - (ii) the valuation or method of valuation (including a reduced or zero valuation) if any material, labour, or overhead used in the goods' production has been supplied free of charge or at a reduced cost:
   - (iii) the required percentage of qualifying area content in case of unforeseen circumstances that are unlikely to continue:
   - (iv) variations or conditions relating to the goods entering the commerce of another country.
 
@@ -2712,9 +2769,9 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 66 Conditions precedent to entry of goods at preferential rates of duty
 
-(1) Where it is claimed in respect of any goods that they are entitled under this Act or any other Act or authority to be entered free of duty or at any rate of duty lower than that set forth in the Normal Tariff in respect of such goods, the Chief Executive may require the claim to be verified at the time of entry or at any subsequent time (including any time after the goods have ceased to be subject to the control of the Customs).
+(1) Where it is claimed in respect of any goods that they are entitled under this Act or any other Act or authority to be entered free of duty or at any rate of duty lower than that set forth in the Normal Tariff in respect of such goods, the chief executive may require the claim to be verified at the time of entry or at any subsequent time (including any time after the goods have ceased to be subject to the control of the Customs).
 
-(2) Where the Chief Executive requires such a claim to be verified at the time of entry of the goods and the claim is not verified to the satisfaction of the Chief Executive at that time, the goods in respect of which the claim has been made shall not be so entered.
+(2) Where the chief executive requires such a claim to be verified at the time of entry of the goods and the claim is not verified to the satisfaction of the chief executive at that time, the goods in respect of which the claim has been made shall not be so entered.
 
 1966 No 19 s 150; 1981 No 20 s 12; 1988 No 155 [s 18](../1988/155-tariff-act-1988.md#DLM137536); 1991 No 84 s 4(1)
 
@@ -2722,11 +2779,11 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 67 Unsubstantiated preference claims
 
-(1) If the Chief Executive is satisfied, whether as the result of an investigation carried out pursuant to [section 155](#DLM379226) of this Act, or as the result of an audit or examination carried out pursuant to [section 159](#DLM379233) of this Act, or for any other reason, that the country of which goods are the produce or manufacture cannot be ascertained because no evidence can be found, or the available evidence is inconclusive as to that country, the goods are deemed, for the purposes of this Act or any other Act or authority to be the produce or manufacture of a country subject to the rates of duty set out in the Normal Tariff.
+(1) If the chief executive is satisfied, whether as the result of an investigation carried out pursuant to [section 155](#DLM379226), or as the result of an audit or examination carried out pursuant to [section 159](#DLM379233), or for any other reason, that the country of which goods are the produce or manufacture cannot be ascertained because no evidence can be found, or the available evidence is inconclusive as to that country, the goods are deemed, for the purposes of this Act or any other Act or authority to be the produce or manufacture of a country subject to the rates of duty set out in the Normal Tariff.
 
-(2) An importer shall be advised by notice in writing of a decision of the Chief Executive under this section.
+(2) An importer shall be advised by notice in writing of a decision of the chief executive under this section.
 
-(3) An importer who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(3) An importer who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 (4) This section applies whether or not the goods have been released from the control of the Customs.
 
@@ -2819,8 +2876,7 @@ For the purposes of this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 70(1): amended, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 70(1): amended, on 3 June 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 70(1A): inserted, on 3 June 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 70(1A): inserted, on 3 June 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 70(1A)(b): amended, on 8 January 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
@@ -2829,16 +2885,16 @@ For the purposes of this Act,—
 
 #### 71 Regulations relating to entry of excisable goods
 
-Without limiting the power to make regulations under [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations—
+Without limiting the power to make regulations under [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) prescribing when entries of excisable goods are deemed to have been made for the purposes of this Act; and
 - (aa) prescribing the circumstances in which an entry of excisable goods must be made by the owner of the goods rather than by the licensee of the Customs controlled area from which the goods are removed; and
 - (b) prescribing the conditions under which entries of excisable goods are deemed to have been passed for the purposes of this Act; and
-- (c) exempting specified goods or goods of a specified class from the requirements of [section 70](#DLM378610) of this Act, subject to such conditions as may be prescribed.
+- (c) exempting specified goods or goods of a specified class from the requirements of [section 70](#DLM378610), subject to such conditions as may be prescribed.
 
 <details><summary>Amendment history</summary>
 
-- Section 71(aa): inserted, on 3 June 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 71(aa): inserted, on 3 June 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 71(aa): amended, on 8 January 2003, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
@@ -2847,10 +2903,10 @@ Without limiting the power to make regulations under [section 286](#DLM380168) o
 
 #### 72 Removal for home consumption
 
-For the purposes of this Part of this Act, goods are deemed to be removed for home consumption when the goods are physically removed from a Customs controlled area otherwise than when they are—
+For the purposes of this Part, goods are deemed to be removed for home consumption when the goods are physically removed from a Customs controlled area otherwise than when they are—
 
-- (a) moved to another Customs controlled area pursuant to an approval given by the Chief Executive and for such purposes as may be approved by the Chief Executive; or
-- (b) temporarily removed pursuant to an approval given by the Chief Executive and for such purposes as may be approved by the Chief Executive; or
+- (a) moved to another Customs controlled area pursuant to an approval given by the chief executive and for such purposes as may be approved by the chief executive; or
+- (b) temporarily removed pursuant to an approval given by the chief executive and for such purposes as may be approved by the chief executive; or
 - (c) removed for export or to an export warehouse.
 
 1966 No 19 s 17A; 1986 No 44 s 5
@@ -2861,7 +2917,7 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 
 (1) In respect of all goods that are manufactured in a manufacturing area and that are specified in Part A of the Excise and Excise-equivalent Duties Table there must be levied, collected, and paid excise duties, if any, at the appropriate rates set out in Part A of the Excise and Excise-equivalent Duties Table.
 
-(2) Subsection (1) of this section does not apply to beer manufactured in quantities of not more than 100 litres per month by an individual other than the licensee where—
+(2) Subsection (1) does not apply to beer manufactured in quantities of not more than 100 litres per month by an individual other than the licensee where—
 
 - (a) the beer is exclusively for that individual's personal use and not for sale to any other person; and
 - (b) the licensee of the premises does not engage in any aspect or part of the brewing or bottling operation and provides no equipment, ingredients, or service other than—
@@ -2879,12 +2935,12 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
   - (iii) the ingredients for making wine, in an unmixed and unfermented state:
   - (iv) the written or oral instructions for making the wine.
 
-(3) If the excise duty applicable to any goods pursuant to subsection (1) of this section is an ad valorem excise duty, the value of the goods for the purposes of such excise duty shall be determined in accordance with [Schedule 4](#DLM380297) to this Act.
+(3) If the excise duty applicable to any goods pursuant to subsection (1) is an *ad valorem* excise duty, the value of the goods for the purposes of such excise duty shall be determined in accordance with [Schedule 4](#DLM380297).
 
-(4) Notwithstanding anything in this Part of this Act, if the excise duty is a combination of a specific rate and an ad valorem rate, the excise duty payable shall be determined as the aggregate of—
+(4) Notwithstanding anything in this Part, if the excise duty is a combination of a specific rate and an *ad valorem* rate, the excise duty payable shall be determined as the aggregate of—
 
 - (a) the amount of excise duty calculated by applying the specific rate; and
-- (b) the amount of excise duty calculated by applying the ad valorem rate to the value for duty.
+- (b) the amount of excise duty calculated by applying the *ad valorem* rate to the value for duty.
 
 (5) For the purposes of this section, **wine** means the goods referred to in any of excise item numbers 99.20.20L, 99.25.20B, 99.30.21D, 99.30.26E, 99.30.32K, and 99.30.47H of Part A of the Excise and Excise-equivalent Duties Table.
 
@@ -2904,10 +2960,10 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 
 (1) Subject to subsection (2), where goods specified in Part A of the Excise and Excise-equivalent Duties Table are manufactured in an area that is not licensed pursuant to [section 12](#DLM378164), the provisions of this Part and [Part 8](#DLM378663) apply as if the area were licensed as a manufacturing area under this Act.
 
-(2) Subsection (1) of this section does not apply in respect of goods—
+(2) Subsection (1) does not apply in respect of goods—
 
-- (a) that are manufactured in an area that pursuant to a direction of the Chief Executive under [section 12(4)](#DLM378164) of this Act is not required to be licensed; or
-- (b) that are covered by an exemption prescribed under [section 10](#DLM378162) of this Act; or
+- (a) that are manufactured in an area that pursuant to a direction of the chief executive under [section 12(4)](#DLM378164) is not required to be licensed; or
+- (b) that are covered by an exemption prescribed under [section 10](#DLM378162); or
 - (c) that are manufactured in accordance with the conditions specified by [section 68A](#DLM1658263) or [68B](#DLM2642605).
 
 <details><summary>Amendment history</summary>
@@ -2933,7 +2989,7 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 - (a) when entry for home consumption is passed; or
 - (b) if, before entry for home consumption, the goods are dealt with in breach of a provision of this Act.
 
-(4) If the excise-equivalent duty applicable to such goods is an ad valorem duty, the value of the goods for the purposes of that excise-equivalent duty shall be determined in accordance with [Schedule 2](#DLM380217) to this Act.
+(4) If the excise-equivalent duty applicable to such goods is an *ad valorem* duty, the value of the goods for the purposes of that excise-equivalent duty shall be determined in accordance with [Schedule 2](#DLM380217).
 
 <details><summary>Amendment history</summary>
 
@@ -2970,8 +3026,6 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 (3) The liability of the persons referred to in subsection (2) is joint and several.
 
 (4) For the purposes of this section, excise duty owed under subsection (1) must be paid to the Customs within the time required by or prescribed under this Act.
-
-1966 No 19 s 118F; 1986 No 44 s 12
 
 <details><summary>Amendment history</summary>
 
@@ -3128,7 +3182,7 @@ Every copy of the documents referred to in [section 76C(2)](#DLM2676024) purport
 
 #### 76H References to Schedule 3
 
-Every reference in the following to [Schedule 3](#DLM380251) of this Act must be read as if it were a reference to the Excise and Excise-equivalent Duties Table (as defined by [section 76A](#DLM2642621) of this Act):
+Every reference in the following to [Schedule 3](#DLM380251) must be read as if it were a reference to the Excise and Excise-equivalent Duties Table (as defined by [section 76A](#DLM2642621)):
 
 - (a) an enactment not added, amended, inserted, or substituted by the [Customs and Excise Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) and in force at the commencement of this section:
 - (b) a document in operation at that commencement.
@@ -3189,13 +3243,13 @@ Every reference in the following to [Schedule 3](#DLM380251) of this Act must be
 
 (1A) Subsection (1) is subject to subsections (2) to (4).
 
-(2) Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection (1) of this section,—
+(2) Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection (1),—
 
 - (a) shall be limited in accordance with this section having regard to movements in the Consumers Price Index All Groups excluding credit services; and
-- (b) in the case of a change in the rates of excise duty and excise-equivalent duty for alcoholic beverages, may come into force only on the 1st day of July in any calendar year; and
-- (c) in the case of a change in the rates of excise duty and excise-equivalent duty for tobacco products, may come into force only on the 1st day of January in any calendar year.
+- (b) in the case of a change in the rates of excise duty and excise-equivalent duty for alcoholic beverages, may come into force only on 1 July in any calendar year; and
+- (c) in the case of a change in the rates of excise duty and excise-equivalent duty for tobacco products, may come into force only on 1 January in any calendar year.
 
-(3) No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection (1) of this section shall exceed a rate calculated in accordance with the following formula:
+(3) No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection (1) shall exceed a rate calculated in accordance with the following formula:
 
 |  |  |
 | --- | --- |
@@ -3204,11 +3258,11 @@ Every reference in the following to [Schedule 3](#DLM380251) of this Act must be
 
 where—
 
-- (a) is the Index number of the Consumers Price Index All Groups excluding credit services issued by the Government Statistician for—
-  - (i) the quarter ending on the 31st day of March in the calendar year in which the order is to come into force, in the case of an order relating to alcoholic beverages; or
-  - (ii) the quarter ending on the 30th day of September immediately before the calendar year in which the order is to come into force, in the case of an order relating to tobacco products; and
-- (b) is the Index number of the quarterly Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula; and
-- (c) is the existing rate of duty in respect of the goods to which the order relates.
+*a* is the Index number of the Consumers Price Index All Groups excluding credit services issued by the Government Statistician for—<br>- (i) the quarter ending on 31 March in the calendar year in which the order is to come into force, in the case of an order relating to alcoholic beverages; or<br>- (ii) the quarter ending on 30 September immediately before the calendar year in which the order is to come into force, in the case of an order relating to tobacco products; and
+
+*b* is the Index number of the quarterly Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula; and
+
+*c* is the existing rate of duty in respect of the goods to which the order relates.
 
 (4) In this section,—
 
@@ -3289,7 +3343,7 @@ where—
 - (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 - (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1A) of this section, any duty collected under that Order in Council or provision shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
+(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1A), any duty collected under that Order in Council or provision shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
 
 (3) If the House of Representatives resolves that any Order in Council to which this section applies should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
 
@@ -3302,7 +3356,6 @@ where—
 - Section 80(1A): inserted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(2): amended, on 1 August 2008, by [section 49(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by [section 49(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(1) and (3): amended, on 1 January 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) of the Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1).
 - Section 80(4): substituted, on 8 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -3316,7 +3369,7 @@ where—
 - (a) supplied solely for the use of such organisations, expeditions, or other bodies as may be approved by the Minister and as may, from time to time, be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of any other country or with the United Nations; or
 - (b) supplied solely for the use of persons temporarily resident in New Zealand for the purpose of serving as a member of any such approved organisation, expedition, or other body.
 
-(2) The Chief Executive may at any time impose such conditions as he or she thinks fit in respect of goods or a class of goods to which an Order in Council made for the purposes of this section relates.
+(2) The chief executive may at any time impose such conditions as he or she thinks fit in respect of goods or a class of goods to which an Order in Council made for the purposes of this section relates.
 
 1966 No 19 s 167
 
@@ -3328,9 +3381,9 @@ where—
 
 (1) Duty is payable on goods consumed before removal from a manufacturing area in the same manner as if the goods had been removed on the date they had been consumed and the provisions of this Act apply, with all necessary modifications, accordingly.
 
-(2) Notwithstanding subsection (1) of this section, no liability for duty arises where excisable products manufactured within a manufacturing area are used in the manufacturing process carried on in that manufacturing area.
+(2) Notwithstanding subsection (1), no liability for duty arises where excisable products manufactured within a manufacturing area are used in the manufacturing process carried on in that manufacturing area.
 
-(3) If, after making an allowance of not more than 2 percent on the quantity of spirits delivered to be rectified or compounded, it is found that the volume of alcohol rectified or compounded is less than the volume delivered, the full excise duty on the deficiency so found must immediately be paid by the rectifier or compounder to the Chief Executive.
+(3) If, after making an allowance of not more than 2% on the quantity of spirits delivered to be rectified or compounded, it is found that the volume of alcohol rectified or compounded is less than the volume delivered, the full excise duty on the deficiency so found must immediately be paid by the rectifier or compounder to the chief executive.
 
 1966 No 19 ss 98, 118D(4); 1986 No 44 ss 11, 12
 
@@ -3338,7 +3391,7 @@ where—
 
 #### 83 Excise duty and excise-equivalent duty on spirits and other alcoholic beverages if approval not complied with
 
-(1) The Chief Executive may make an assessment of duty if the Chief Executive has reasonable cause to suspect that a person granted an approval to which this subsection applies has not complied with the conditions of the approval.
+(1) The chief executive may make an assessment of duty if the chief executive has reasonable cause to suspect that a person granted an approval to which this subsection applies has not complied with the conditions of the approval.
 
 (2) Subsection (1) applies to an approval granted under any of the following:
 
@@ -3350,11 +3403,11 @@ where—
 
 (4) The duty assessed in accordance with this section must be paid in accordance with subsection (5) by the person to whom the approval was granted.
 
-(5) The due date for the payment of any duty assessed in accordance with this section is the date that is 20 working days after the date on which written notice of the assessment is given by the Chief Executive.
+(5) The due date for the payment of any duty assessed in accordance with this section is the date that is 20 working days after the date on which written notice of the assessment is given by the chief executive.
 
-(6) The Chief Executive must, if satisfied that the non-compliance with the conditions was neither intentional nor negligent, remit or refund the duty on the goods.
+(6) The chief executive must, if satisfied that the non-compliance with the conditions was neither intentional nor negligent, remit or refund the duty on the goods.
 
-(7) A person liable for the payment of the excise duty who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(7) A person liable for the payment of the excise duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <details><summary>Amendment history</summary>
 
@@ -3365,22 +3418,24 @@ where—
 
 <a id="DLM378659"></a>
 
-#### 84 Assessment of excise duty on beer otherwise exempt
+#### 84 Assessment of excise duty on beer or wine otherwise exempt
 
-(1) If the Chief Executive has reasonable cause to suspect that any quantity of beer or wine that has been entered as exempt from excise duty under [section 73(2) or (2A)](#DLM378618), as the case may be, has later been dealt with in any manner otherwise than in accordance with the provisions of section 73(2)(a) or (2A)(a), as the case may require, the Chief Executive may make an assessment of excise duty.
+(1) If the chief executive has reasonable cause to suspect that any quantity of beer or wine that has been entered as exempt from excise duty under [section 73(2) or (2A)](#DLM378618), as the case may be, has later been dealt with in any manner otherwise than in accordance with the provisions of section 73(2)(a) or (2A)(a), as the case may require, the chief executive may make an assessment of excise duty.
 
 (2) The duty assessed in accordance with this section is owed by—
 
 - (a) the licensee of the manufacturing area in which the beer or the wine was manufactured; and
 - (b) the individual who manufactured the beer or the wine.
 
-(3) The liability of the persons referred to in subsection (2) of this section is joint and several.
+(3) The liability of the persons referred to in subsection (2) is joint and several.
 
-(4) The due date for the payment of any duty assessed in accordance with this section is the date that is 20 working days after the date on which written notice of the assessment is given by the Chief Executive.
+(4) The due date for the payment of any duty assessed in accordance with this section is the date that is 20 working days after the date on which written notice of the assessment is given by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Section 84(1) and (2): substituted, on 15 November 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 84 heading: substituted, on 15 November 2000, pursuant to [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 84(1): substituted, on 15 November 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
+- Section 84(2): substituted, on 15 November 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) of the Customs and Excise Amendment Act (No 2) 2000 (2000 No 58).
 
 </details>
 
@@ -3388,24 +3443,28 @@ where—
 
 #### 85 Duty credits
 
-(1) Where the licensee of a manufacturing area purchases materials or goods for use in manufacture, the licensee may, at the time of making an entry for home consumption as required by [section 70](#DLM378610) of this Act, claim, as a credit, excise duty or excise-equivalent duty paid in respect of those materials or goods.
+(1) Where the licensee of a manufacturing area purchases materials or goods for use in manufacture, the licensee may, at the time of making an entry for home consumption as required by [section 70](#DLM378610), claim, as a credit, excise duty or excise-equivalent duty paid in respect of those materials or goods.
 
-(2) Where the licensee of a manufacturing area repurchases goods manufactured by the licensee at the same price at which the goods were sold, the licensee may, in such circumstances as may be prescribed, claim, as a credit in the home consumption entry required by [section 70](#DLM378610) of this Act, excise duty or excise-equivalent duty paid in respect of the goods.
+(2) Where the licensee of a manufacturing area repurchases goods manufactured by the licensee at the same price at which the goods were sold, the licensee may, in such circumstances as may be prescribed, claim, as a credit in the home consumption entry required by [section 70](#DLM378610), excise duty or excise-equivalent duty paid in respect of the goods.
 
 (3) The amount of the excise duty or excise-equivalent duty that may be claimed by the licensee of a manufacturing area as a credit relating to materials—
 
-- (a) to which subsection (1) of this section applies, is the amount of excise duty or excise-equivalent duty originally paid by the licensee of a Customs controlled area, importer, or owner in respect of the materials; or
-- (b) to which subsection (2) of this section applies, is the amount of excise duty or excise-equivalent duty paid by the licensee—
+- (a) to which subsection (1) applies, is the amount of excise duty or excise-equivalent duty originally paid by the licensee of a Customs controlled area, importer, or owner in respect of the materials; or
+- (b) to which subsection (2) applies, is the amount of excise duty or excise-equivalent duty paid by the licensee—
 
-but, in either case, does not include any additional excise duty paid pursuant to [section 87](#DLM378665) of this Act.
+but, in either case, does not include any additional excise duty or excise-equivalent duty paid pursuant to [section 87](#DLM378665).
 
-(4) Where the amount of the credit exceeds the amount of excise duty payable by the licensee in the home consumption entry in which the credit is claimed, the amount of the excess may, at the discretion of the Chief Executive, be applied towards any other excise duty that is payable by the licensee or may be refunded to the licensee.
+(4) Where the amount of the credit exceeds the amount of excise duty payable by the licensee in the home consumption entry in which the credit is claimed, the amount of the excess may, at the discretion of the chief executive, be applied towards any other excise duty that is payable by the licensee or may be refunded to the licensee.
 
 1966 No 19 s 116(4); 1986 No 44 s 11
 
 <details><summary>Amendment history</summary>
 
-- Section 85(1), (2), and (3): amended, on 1 December 2001, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(1): amended, on 1 December 2001, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(2): amended, on 1 December 2001, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(3): amended, on 1 December 2001, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(3)(a): amended, on 1 December 2001, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(3)(b): amended, on 1 December 2001, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 
 </details>
 
@@ -3419,16 +3478,16 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 (1) The duty on all goods imported constitutes, immediately on importation of the goods, a debt due to the Crown.
 
-(2) Such duty is owed by the importer of the goods, and, if more than one (whether at or at any time after the time of importation) then jointly and severally by all of them.
+(2) Such duty is owed by the importer of the goods, and, if more than 1 (whether at or at any time after the time of importation) then jointly and severally by all of them.
 
 (3) Subject to this Act, such debt becomes due and payable when—
 
-- (a) goods have been entered in accordance with [section 39](#DLM378408) of this Act and the entry has been passed for home consumption; or
-- (b) goods have been entered in accordance with section 39 of this Act for removal to a manufacturing area; or
-- (c) goods have been wrongfully landed or otherwise wrongfully dealt with without having been entered pursuant to section 39 of this Act; or
+- (a) goods have been entered in accordance with [section 39](#DLM378408) and the entry has been passed for home consumption; or
+- (b) goods have been entered in accordance with [section 39](#DLM378408) for removal to a manufacturing area; or
+- (c) goods have been wrongfully landed or otherwise wrongfully dealt with without having been entered pursuant to [section 39](#DLM378408); or
 - (d) an offence has been committed against this Act in respect of the goods.
 
-(4) Such debt is recoverable by action at the suit of the Chief Executive on behalf of the Crown.
+(4) Such debt is recoverable by action at the suit of the chief executive on behalf of the Crown.
 
 (5) The right to recover duty as a debt due to the Crown is not affected by the fact that—
 
@@ -3436,13 +3495,13 @@ but, in either case, does not include any additional excise duty paid pursuant t
 - (b) a bond or other security has been given for the payment of duty; or
 - (c) no proper assessment of duty has been made under this Act or that a deficient assessment of duty has been made.
 
-(6) The Chief Executive may, subject to such terms and conditions as he or she may impose, approve any person or class of persons as persons who may defer the payment of duty due under this section and, for that purpose, may determine a duty accounting period; and may suspend or withdraw that approval or vary any term or condition under which the approval is given or vary the duty accounting period.
+(6) The chief executive may, subject to such terms and conditions as he or she may impose, approve any person or class of persons as persons who may defer the payment of duty due under this section and, for that purpose, may determine a duty accounting period; and may suspend or withdraw that approval or vary any term or condition under which the approval is given or vary the duty accounting period.
 
-(7) Where the Chief Executive makes any decision under subsection (6) of this section, the persons or class of persons affected shall be advised of the decision by notice in writing.
+(7) Where the chief executive makes any decision under subsection (6), the persons or class of persons affected shall be advised of the decision by notice in writing.
 
 (8) All goods specified in the inward report of any craft shall be presumed to have been actually imported unless the contrary is proved.
 
-(9) A person who is dissatisfied with a decision of the Chief Executive under subsection (6) of this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(9) A person who is dissatisfied with a decision of the chief executive under subsection (6) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 ss 152, 152A; 1986 No 44 s 14
 
@@ -3450,17 +3509,17 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 #### 87 Additional duty imposed
 
-(1) Where any duty the payment of which has been deferred in accordance with [section 86(6)](#DLM378664) of this Act, or which is due in accordance with [section 76(4)](#DLM378627) of this Act remains unpaid by the due date for payment, there shall be imposed—
+(1) Where any duty the payment of which has been deferred in accordance with [section 86(6)](#DLM378664), or which is due in accordance with [section 76(4)](#DLM378627) remains unpaid by the due date for payment, there shall be imposed—
 
-- (a) additional duty of 5 percent of the amount of duty unpaid by the due date; and
-- (b) additional duty of 2 percent of the amount of duty, including additional duty, unpaid at the end of the period of one month after the due date; and
-- (c) additional duty of 2 percent of the amount of duty, including additional duty, unpaid at the end of each succeeding period of one month.
+- (a) additional duty of 5% of the amount of duty unpaid by the due date; and
+- (b) additional duty of 2% of the amount of duty, including additional duty, unpaid at the end of the period of 1 month after the due date; and
+- (c) additional duty of 2% of the amount of duty, including additional duty, unpaid at the end of each succeeding period of 1 month.
 
-(2) Notwithstanding subsection (1) of this section, the Chief Executive may, in his or her discretion, remit or refund the whole or any part of any additional duty imposed by that subsection.
+(2) Notwithstanding subsection (1), the chief executive may, in his or her discretion, remit or refund the whole or any part of any additional duty imposed by that subsection.
 
-(3) Where, for any reason the amount of duty in respect of which additional duty has been imposed under subsection (1) of this section is amended, the additional duty shall, where necessary, be adjusted accordingly.
+(3) Where, for any reason the amount of duty in respect of which additional duty has been imposed under subsection (1) is amended, the additional duty shall, where necessary, be adjusted accordingly.
 
-(4) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under subsection (2) of this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under subsection (2) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 118G; 1986 No 44 s 12
 
@@ -3470,21 +3529,21 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 (1) An entry for goods made under this Act is deemed to be an assessment by the importer or licensee, as the case may be, as to the duty payable in respect of those goods.
 
-(2) If the Chief Executive has reasonable cause to suspect that duty is payable on goods by a person who has not made an entry in respect of the goods, the Chief Executive may assess the duty at such amount as the Chief Executive thinks proper.
+(2) If the chief executive has reasonable cause to suspect that duty is payable on goods by a person who has not made an entry in respect of the goods, the chief executive may assess the duty at such amount as the chief executive thinks proper.
 
 (3) The person liable for the payment of the duty shall be advised of the assessment by notice in writing.
 
-(4) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under subsection (2) of this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under subsection (2) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <a id="DLM378667"></a>
 
 #### 89 Amendment of assessment
 
-(1) Subject to [section 94](#DLM378674) of this Act, the Chief Executive may from time to time make such amendments to an assessment of duty as he or she thinks necessary in order to ensure the correctness of the assessment even though the goods to which the duty relates are no longer subject to the control of the Customs or that the duty originally assessed has been paid.
+(1) Subject to [section 94](#DLM378674), the chief executive may from time to time make such amendments to an assessment of duty as he or she thinks necessary in order to ensure the correctness of the assessment even though the goods to which the duty relates are no longer subject to the control of the Customs or that the duty originally assessed has been paid.
 
-(2) If the amendment has the effect of imposing a fresh liability or altering an existing liability, notice in writing shall be given by the Chief Executive to the person liable for the duty.
+(2) If the amendment has the effect of imposing a fresh liability or altering an existing liability, notice in writing shall be given by the chief executive to the person liable for the duty.
 
-(3) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(3) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 152B; 1987 No 128 s 8
 
@@ -3492,7 +3551,7 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 #### 90 Due date for payment of duty
 
-(1) Unless otherwise specified in this Act, the due date for the payment of duty assessed under [section 88(2)](#DLM378666) of this Act or reassessed under [section 89](#DLM378667) of this Act or demanded under [section 103](#DLM378689) or [section 104](#DLM378690) of this Act is the date that is 20 working days after the date on which written notice of the assessment or amended assessment or demand, as the case may be, is given by the Chief Executive.
+(1) Unless otherwise specified in this Act, the due date for the payment of duty assessed under [section 88(2)](#DLM378666) or reassessed under [section 89](#DLM378667) or demanded under [section 103](#DLM378689) or [section 104](#DLM378690) is the date that is 20 working days after the date on which written notice of the assessment or amended assessment or demand, as the case may be, is given by the chief executive.
 
 (1A) However, if the chief executive has reasonable cause to believe that a person will be unable to pay the duty by the due date required by subsection (1), the chief executive may, by notice in writing, require that person to pay the duty by an earlier date.
 
@@ -3500,7 +3559,7 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 (1C) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under subsection (1A) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-(2) Where all or part of any duty remains unpaid by the due date, the amount outstanding is deemed to have been increased by an amount calculated in accordance with [section 87(1)](#DLM378665) of this Act.
+(2) Where all or part of any duty remains unpaid by the due date, the amount outstanding is deemed to have been increased by an amount calculated in accordance with [section 87(1)](#DLM378665).
 
 <details><summary>Amendment history</summary>
 
@@ -3514,9 +3573,9 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 #### 91 Assessment presumed to be correct
 
-(1) Every assessment made by the Chief Executive under this Act, including an assessment made by way of amendment, shall be taken to be correct and duty shall be payable accordingly unless on an appeal a different amount is determined to be the duty payable on the goods or it is determined that no duty is payable.
+(1) Every assessment made by the chief executive under this Act, including an assessment made by way of amendment, shall be taken to be correct and duty shall be payable accordingly unless on an appeal a different amount is determined to be the duty payable on the goods or it is determined that no duty is payable.
 
-(2) Notwithstanding anything in this Act, where an appeal has been lodged under [Part 6](#DLM378485), [7](#DLM378607), [8](#DLM378663) or [10](#DLM378922) of this Act, the Chief Executive may, subject to receiving such security as he or she thinks sufficient to cover the full amount of duty, release the goods from the control of the Customs.
+(2) Notwithstanding anything in this Act, where an appeal has been lodged under [Part 6](#DLM378485), [7](#DLM378607), [8](#DLM378663) or [10](#DLM378922), the chief executive may, subject to receiving such security as he or she thinks sufficient to cover the full amount of duty, release the goods from the control of the Customs.
 
 1966 No 19 s 118E; 1986 No 44 s 12
 
@@ -3524,53 +3583,48 @@ but, in either case, does not include any additional excise duty paid pursuant t
 
 #### 92 Obligation to pay duty not suspended by appeal
 
-(1) Subject to subsection (3) of this section, the obligation to pay and the right to receive and recover duty under this Act are not suspended by any appeal or legal proceedings.
+(1) Subject to subsection (3), the obligation to pay and the right to receive and recover duty under this Act are not suspended by any appeal or legal proceedings.
 
-(2) Subject to subsection (3) of this section, if the appellant is successful in the appeal or the proceedings, the amount (if any) of the duty or any security received by the Chief Executive in excess of the amount that, in accordance with the decision on the appeal or the proceedings, was properly payable shall forthwith be refunded to the appellant by the Chief Executive, or as the case may be, the appellant shall be released from the conditions of the security imposed under [section 156](#DLM379229) of this Act.
+(2) Subject to subsection (3), if the appellant is successful in the appeal or the proceedings, the amount (if any) of the duty or any security received by the chief executive in excess of the amount that, in accordance with the decision on the appeal or the proceedings, was properly payable shall forthwith be refunded to the appellant by the chief executive, or as the case may be, the appellant shall be released from the conditions of the security imposed under [section 156](#DLM379229).
 
-(3) Any obligation on the Chief Executive under subsection (2) of this section shall be suspended pending the outcome of any appeal filed by the Chief Executive under this Act or any other Act against the decision requiring the duty to be refunded.
+(3) Any obligation on the chief executive under subsection (2) shall be suspended pending the outcome of any appeal filed by the chief executive under this Act or any other Act against the decision requiring the duty to be refunded.
 
 1966 No 19 s 118H(5); 1986 No 44 s 12
 
 <a id="DLM378671"></a>
 
-#### 93 Chief Executive to pay interest on duty refunded on appeal
+#### 93 Chief executive to pay interest on duty refunded on appeal
 
-(1) Subject to subsection (5) of this section, where duty is required to be refunded in accordance with [section 92(2)](#DLM378670) of this Act, there shall be paid by the Chief Executive interest calculated in accordance with subsection (2) of this section.
+(1) Subject to subsection (5) of this section, where duty is required to be refunded in accordance with [section 92(2)](#DLM378670), there shall be paid by the chief executive interest calculated in accordance with subsection (2) of this section.
 
-(2) Interest payable in accordance with this section shall be calculated by reference to qualifying periods consisting of 12 consecutive months from the 1st day of April in any year until the 31st day of March in the following year, and shall be the sum of the amounts of interest payable in respect of each applicable qualifying period, the amount of interest in respect of an applicable qualifying period being determined in accordance with the following formula:
+(2) Interest payable in accordance with this section shall be calculated by reference to qualifying periods consisting of 12 consecutive months from 1 April in any year until 31 March in the following year, and shall be the sum of the amounts of interest payable in respect of each applicable qualifying period, the amount of interest in respect of an applicable qualifying period being determined in accordance with the following formula:
 
 |  |  |
 | --- | --- |
-| X × Y | × Z |
+| x × y | × z |
 | 365 |  |
 
 where—
 
-- (X) is the number of days in the period that commences on the later of—
-  - (a) the day on which the relevant duty is lodged to the credit of the Chief Executive; or
-  - (b) the first day of the qualifying period of 12 consecutive months;—
+*x* is the number of days in the period that commences on the later of—<br>- (a) the day on which the relevant duty is lodged to the credit of the chief executive; or<br>- (b) the first day of the qualifying period of 12 consecutive months;—<br>and ends on the earlier of—<br>- (c) the day on which the relevant duty is refunded by the chief executive in accordance with this section; or<br>- (d) the last day of the qualifying period of 12 consecutive months; and
 
-  and ends on the earlier of—
+*y* is the amount of any duty being the relevant duty, which, having been paid in accordance with [section 91(1)](#DLM378669), is caused to be refunded in accordance with the outcome of a successful appeal; and
 
-  - (c) the day on which the relevant duty is refunded by the Chief Executive in accordance with this section; or
-  - (d) the last day of the qualifying period of 12 consecutive months; and
-- (Y) is the amount of any duty being the relevant duty, which, having been paid in accordance with [section 91(1)](#DLM378669) of this Act, is caused to be refunded in accordance with the outcome of a successful appeal; and
-- (Z) is the specified rate of interest as determined in accordance with subsection (3) of this section.
+*z* is the specified rate of interest as determined in accordance with subsection (3).
 
 (3) The specified rate of interest per annum that is to apply for the purposes of this section shall be the rate determined by the Secretary to the Treasury pursuant to [section 120(5)](../1994/166-tax-administration-act-1994.md#DLM354987) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of section 120 of that Act.
 
-(4) Where the Chief Executive is satisfied that the amount of any interest paid to an appellant in accordance with subsection (2) of this section is in excess of the proper amount, the Chief Executive may recover the amount of the excess in accordance with the provisions of [section 115](#DLM378906) of this Act as if that amount were money refunded by the Customs in error.
+(4) Where the chief executive is satisfied that the amount of any interest paid to an appellant in accordance with subsection (2) is in excess of the proper amount, the chief executive may recover the amount of the excess in accordance with the provisions of [section 115](#DLM378906) as if that amount were money refunded by the Customs in error.
 
-(5) Any obligation on the Chief Executive under this section shall be suspended pending any appeal by the Chief Executive under this Act or any other Act against the decision requiring duty to be refunded.
+(5) Any obligation on the chief executive under this section shall be suspended pending any appeal by the chief executive under this Act or any other Act against the decision requiring duty to be refunded.
 
 <a id="DLM378674"></a>
 
 #### 94 Limitation of time for amendment of assessments
 
-(1) Where an assessment of duty has been made under this Act, the Chief Executive is not entitled to alter that assessment so as to increase the amount of the assessment after the expiration of 4 years from the date on which the original assessment was made.
+(1) Where an assessment of duty has been made under this Act, the chief executive is not entitled to alter that assessment so as to increase the amount of the assessment after the expiration of 4 years from the date on which the original assessment was made.
 
-(2) Notwithstanding subsection (1) of this section, in any case where, in the opinion of the Chief Executive, the entry or any declaration made in relation to the goods was fraudulent or wilfully misleading, the Chief Executive may amend the assessment at any time so as to increase the amount of the assessment.
+(2) Notwithstanding subsection (1), in any case where, in the opinion of the chief executive, the entry or any declaration made in relation to the goods was fraudulent or wilfully misleading, the chief executive may amend the assessment at any time so as to increase the amount of the assessment.
 
 1976 No 75 s 25; 1992 No 1 s 7
 
@@ -3586,7 +3640,7 @@ where—
 - (b) provide copies of the records as required; and
 - (c) answer any questions relevant to matters arising under this Act asked by any officer in respect of them.
 
-(3) Where, for the purposes of complying with subsection (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or agent thereof, shall, at the request of a Customs officer, operate the device, or cause it to be operated, to make the information available to the Customs officer.
+(3) Where, for the purposes of complying with subsection (2), information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or agent thereof, shall, at the request of a Customs officer, operate the device, or cause it to be operated, to make the information available to the Customs officer.
 
 1966 No 19 ss 25A, 96; 1990 No 89 s 6(1)
 
@@ -3603,16 +3657,16 @@ where—
 (1) This section applies to a person only if the person—
 
 - (a) is a person to whom [section 95(1)](#DLM378675) applies or a person otherwise involved in the carriage, handling, or transportation of goods that are being imported to, or exported from, New Zealand (for example, a person involved in the transportation of goods to a Customs place from which goods for export will proceed to a point outside New Zealand); and
-- (b) has been required by the Chief Executive by notice in writing to comply with this section on and after a date specified in the notice in writing.
+- (b) has been required by the chief executive by notice in writing to comply with this section on and after a date specified in the notice in writing.
 
 (2) On and after the date specified in the notice in writing a person to whom this section applies must,—
 
 - (a) if the person is a person to whom [section 95(1)](#DLM378675) applies, give the Customs access to the records the person is required to keep under section 95; and
-- (b) if the person is a person otherwise involved in the carriage, handling, or transportation of goods that are being imported to, or exported from, New Zealand, give the Customs access to any records the person may currently keep of the kind required to be kept under section 95.
+- (b) if the person is a person otherwise involved in the carriage, handling, or transportation of goods that are being imported to, or exported from, New Zealand, give the Customs access to any records the person may currently keep of the kind required to be kept under [section 95](#DLM378675).
 
 (3) A person to whom this section applies must give the Customs that access in the form and manner prescribed (for example, in an electronic form and manner), and must ensure that the Customs has that access at all reasonable times.
 
-(4) The Chief Executive may, by notice in writing, exempt a person to whom this section applies from complying with some or all of the person's obligations under this section in all or any specified circumstances.
+(4) The chief executive may, by notice in writing, exempt a person to whom this section applies from complying with some or all of the person's obligations under this section in all or any specified circumstances.
 
 (5) To avoid doubt, nothing in this section affects any obligation under [section 95](#DLM378675) to keep or cause to be kept, make available, provide copies of, or answer questions in respect of, records.
 
@@ -3624,9 +3678,9 @@ where—
 
 <a id="DLM378678"></a>
 
-#### 96 Meaning of **related**
+#### 96 Meaning of related
 
-For the purposes of [section 97](#DLM378681) of this Act, one person is related to another person,—
+For the purposes of [section 97](#DLM378681), one person is **related** to another person,—
 
 - (a) where the person is connected to the other person by blood relationship, marriage, civil union, de facto relationship, or adoption, or where the person is a trustee for the other person; and for the purposes of this paragraph—
   - (i) persons are connected by blood relationship if within the fourth degree of relationship traced through a common ancestor:
@@ -3634,12 +3688,12 @@ For the purposes of [section 97](#DLM378681) of this Act, one person is related 
     - (A) is married to, or in a civil union or a de facto relationship with, the other; or
     - (B) is married to, or in a civil union or a de facto relationship with, a person who is connected by blood relationship to the other:
   - (iii) persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the third degree of relationship to the other:
-- (b) if the other person is a company, where the person is a director or officer of the other person, or is related (within the meaning of paragraph (a) of this subsection) to a director or officer of the other person, or is directly or indirectly able to exercise control over the affairs of the other person:
-- (c) if the person is a company, where the other person is a director or officer of the person, or is related (within the meaning of paragraph (a) of this subsection) to a director or officer of the person, or is directly or indirectly able to exercise control over the affairs of the person:
+- (b) if the other person is a company, where the person is a director or officer of the other person, or is related (within the meaning of paragraph (a)) to a director or officer of the other person, or is directly or indirectly able to exercise control over the affairs of the other person:
+- (c) if the person is a company, where the other person is a director or officer of the person, or is related (within the meaning of paragraph (a)) to a director or officer of the person, or is directly or indirectly able to exercise control over the affairs of the person:
 - (d) if the person and the other person are companies,—
   - (i) where the person is a holding company or a subsidiary of the other person within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, as the case may be; or
-  - (ii) where the person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of the other person or the other person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of the person; or
-  - (iii) where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or section 5 of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of each of them.
+  - (ii) where the person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the other person or the other person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the person; or
+  - (iii) where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
 <details><summary>Amendment history</summary>
 
@@ -3652,37 +3706,37 @@ For the purposes of [section 97](#DLM378681) of this Act, one person is related 
 
 #### 97 Duty a charge on goods
 
-(1) Subject to subsection (3) of this section, the duty on any goods shall constitute a charge on those goods until fully paid.
+(1) Subject to subsection (3), the duty on any goods shall constitute a charge on those goods until fully paid.
 
-(2) Subject to the provisions of this section, if any duty charged on any goods under this section is due and unpaid, the Chief Executive may, whether or not the property in the goods has passed to a third party, take possession of the goods, and sell them or any part of them in satisfaction or part satisfaction of the charge.
+(2) Subject to the provisions of this section, if any duty charged on any goods under this section is due and unpaid, the chief executive may, whether or not the property in the goods has passed to a third party, take possession of the goods, and sell them or any part of them in satisfaction or part satisfaction of the charge.
 
-(3) Subsection (1) of this section shall not apply as against a purchaser of the goods for valuable consideration and without knowledge that the duty was owing but had not been paid.
+(3) Subsection (1) shall not apply as against a purchaser of the goods for valuable consideration and without knowledge that the duty was owing but had not been paid.
 
 (4) For the purposes of this section, **purchaser** means—
 
 - (a) a person (other than a person liable to pay the duty) who acquired the goods from a person liable to pay the duty; or
 - (b) a subsequent purchaser of the goods.
 
-(5) In any case where a person claims, at or before the taking of possession of the goods by the Chief Executive, that he or she is a purchaser to whom subsection (3) of this section applies, and there is a dispute as to whether that subsection applies, the Chief Executive may,—
+(5) In any case where a person claims, at or before the taking of possession of the goods by the chief executive, that he or she is a purchaser to whom subsection (3) applies, and there is a dispute as to whether that subsection applies, the chief executive may,—
 
-- (a) where the goods are in the possession or control of the importer, take possession of the goods and, subject to subsection (7) of this section, retain possession of them:
-- (b) where the goods are in the possession or control of the purchaser, by notice in writing, direct the purchaser, subject to subsection (7) of this section, to retain the possession or control of the goods,—
+- (a) where the goods are in the possession or control of the importer, take possession of the goods and, subject to subsection (7), retain possession of them:
+- (b) where the goods are in the possession or control of the purchaser, by notice in writing, direct the purchaser, subject to subsection (7), to retain the possession or control of the goods,—
 
-pending the resolution of the dispute, and subsections (7) to (9) of this section shall apply.
+pending the resolution of the dispute, and subsections (7) to (9) shall apply.
 
 (6) In any case where—
 
-- (a) possession of the goods has been taken by the Chief Executive but the goods have not been sold; and
-- (b) a person notifies the Chief Executive that he or she claims that he or she is a purchaser to whom subsection (3) of this section applies; and
+- (a) possession of the goods has been taken by the chief executive but the goods have not been sold; and
+- (b) a person notifies the chief executive that he or she claims that he or she is a purchaser to whom subsection (3) applies; and
 - (c) there is a dispute as to whether that subsection applies,—
 
-the Chief Executive shall, subject to subsection (7) of this section, retain possession of the goods pending the resolution of the dispute, and subsections (7) to (9) of this section shall apply.
+the chief executive shall, subject to subsection (7), retain possession of the goods pending the resolution of the dispute, and subsections (7) to (9) shall apply.
 
-(7) Where any goods that the Chief Executive has taken possession of or has directed a purchaser to retain under this section consist wholly or partly of any living creature or any thing which, in the opinion of the Chief Executive, is of a perishable nature or which may otherwise lose its value if not sold as soon as possible, the Chief Executive may, or the purchaser in possession or control of the goods may with the prior consent of the Chief Executive, sell the goods, and the net proceeds of such sale shall be deemed to be substituted for the thing so sold.
+(7) Where any goods that the chief executive has taken possession of or has directed a purchaser to retain under this section consist wholly or partly of any living creature or any thing which, in the opinion of the chief executive, is of a perishable nature or which may otherwise lose its value if not sold as soon as possible, the chief executive may, or the purchaser in possession or control of the goods may with the prior consent of the chief executive, sell the goods, and the net proceeds of such sale shall be deemed to be substituted for the thing so sold.
 
-(8) The Chief Executive or the purchaser of the goods may apply to the court for a declaration as to whether the goods were acquired by the purchaser for valuable consideration and without knowledge that the duty was owing and unpaid.
+(8) The chief executive or the purchaser of the goods may apply to the court for a declaration as to whether the goods were acquired by the purchaser for valuable consideration and without knowledge that the duty was owing and unpaid.
 
-(9) In any proceeding under subsection (8) of this section, where the purchaser and a person liable to pay the duty are related, the onus of proving that the goods were acquired by the purchaser for valuable consideration and without knowledge that the duty was owing but unpaid shall be on the purchaser.
+(9) In any proceeding under subsection (8), where the purchaser and a person liable to pay the duty are related, the onus of proving that the goods were acquired by the purchaser for valuable consideration and without knowledge that the duty was owing but unpaid shall be on the purchaser.
 
 1966 No 19 s 154; 1995 No 7 s 2
 
@@ -3690,7 +3744,7 @@ the Chief Executive shall, subject to subsection (7) of this section, retain pos
 
 #### 98 Application of section 99
 
-(1) [Section 99](#DLM378684) of this Act applies to the recovery of unpaid duty that is due in relation to goods by—
+(1) [Section 99](#DLM378684) applies to the recovery of unpaid duty that is due in relation to goods by—
 
 - (a) an individual who is bankrupt; or
 - (b) a company that is in liquidation; or
@@ -3700,7 +3754,7 @@ the Chief Executive shall, subject to subsection (7) of this section, retain pos
 
 where the unpaid duty is a charge on the goods.
 
-(2) In any case to which [section 99](#DLM378684) of this Act applies, the provisions of section 279 of the Companies Act 1955, [section 305](../1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993, and [sections 243](../2006/55-insolvency-act-2006.md#DLM387226), [244](../2006/55-insolvency-act-2006.md#DLM387230), and [246 to 250](../2006/55-insolvency-act-2006.md#DLM387232) of the Insolvency Act 2006 shall not apply.
+(2) In any case to which [section 99](#DLM378684) applies, the provisions of section 279 of the Companies Act 1955, [section 305](../1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993, and [sections 243](../2006/55-insolvency-act-2006.md#DLM387226), [244](../2006/55-insolvency-act-2006.md#DLM387230), and [246 to 250](../2006/55-insolvency-act-2006.md#DLM387232) of the Insolvency Act 2006 shall not apply.
 
 <details><summary>Amendment history</summary>
 
@@ -3710,64 +3764,64 @@ where the unpaid duty is a charge on the goods.
 
 <a id="DLM378684"></a>
 
-#### 99 Rights and duties of Chief Executive in recovery of duty
+#### 99 Rights and duties of chief executive in recovery of duty
 
-(1) In any case to which this section applies, the Chief Executive shall notify the Official Assignee or the liquidator or the receiver, as the case may be, that the unpaid duty constitutes a charge on the goods in accordance with [section 97](#DLM378681) of this Act.
+(1) In any case to which this section applies, the chief executive shall notify the Official Assignee or the liquidator or the receiver, as the case may be, that the unpaid duty constitutes a charge on the goods in accordance with [section 97](#DLM378681).
 
-(2) Every notice under subsection (1) of this section shall be given within 60 days after,—
+(2) Every notice under subsection (1) shall be given within 60 days after,—
 
 - (a) in the case of an individual, the date of the notice in the *Gazette* that the individual has been adjudicated bankrupt; or
 - (b) in the case of a company, the date of the notice in the *Gazette* of the commencement of the liquidation, or of the appointment of a receiver, as the case may be; or
-- (c) in the case of an unincorporated body of persons described in subsection (1)(d) of section 98 of this Act, the date of the notice in the *Gazette* of the commencement of the liquidation; or
-- (d) in the case of an unincorporated body of persons described in subsection (1)(e) of section 98 of this Act, the date of the notice in the *Gazette* of the appointment of a receiver—
+- (c) in the case of an unincorporated body of persons described in subsection (1)(d) of [section 98](#DLM378683), the date of the notice in the *Gazette* of the commencement of the liquidation; or
+- (d) in the case of an unincorporated body of persons described in subsection (1)(e) of [section 98](#DLM378683), the date of the notice in the *Gazette* of the appointment of a receiver—
 
-or, if there is a dispute as to whether [section 97(3)](#DLM378681) of this Act applies, within 30 days after the dispute is resolved or determined.
+or, if there is a dispute as to whether [section 97(3)](#DLM378681) applies, within 30 days after the dispute is resolved or determined.
 
-(3) If any duty to which this section applies is due and unpaid, the Chief Executive may—
+(3) If any duty to which this section applies is due and unpaid, the chief executive may—
 
 - (a) realise the property subject to the charge; or
-- (b) value the property subject to the charge and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687) of this Act, for the balance of the unpaid duty (if any); or
-- (c) realise the property subject to the charge and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of section 101 of this Act, for any balance of the unpaid duty after deducting the amount realised; or
-- (d) surrender the charge to the Official Assignee or the liquidator or the receiver, as the case may be, for the general benefit of creditors and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of section 101 of this Act, for the whole debt.
+- (b) value the property subject to the charge and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687), for the balance of the unpaid duty (if any); or
+- (c) realise the property subject to the charge and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687), for any balance of the unpaid duty after deducting the amount realised; or
+- (d) surrender the charge to the Official Assignee or the liquidator or the receiver, as the case may be, for the general benefit of creditors and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687), for the whole debt.
 
-(4) If the Chief Executive values the property subject to the charge and claims for the balance of unpaid duty (if any) in accordance with subsection (3)(b) of this section, the valuation and claim must—
+(4) If the chief executive values the property subject to the charge and claims for the balance of unpaid duty (if any) in accordance with subsection (3)(b), the valuation and claim must—
 
 - (a) contain full particulars of the valuation and claim; and
 - (b) contain full particulars of the charge; and
 - (c) identify any documents that substantiate the claim and the charge.
 
-(5) The Official Assignee or the liquidator or the receiver, as the case may be, may require production of any document referred to in subsection (4) of this section.
+(5) The Official Assignee or the liquidator or the receiver, as the case may be, may require production of any document referred to in subsection (4).
 
-(6) Where the Chief Executive realises the property subject to the charge, the provisions of any regulations made under [section 286(dd)](#DLM380168) of this Act shall apply.
+(6) Where the chief executive realises the property subject to the charge, the provisions of any regulations made under [section 286(dd)](#DLM380168) shall apply.
 
-(7) Where a claim is made by the Chief Executive under subsection (4) of this section, the Official Assignee, liquidator, or receiver, as the case may be, must—
+(7) Where a claim is made by the chief executive under subsection (4), the Official Assignee, liquidator, or receiver, as the case may be, must—
 
 - (a) accept the valuation and claim; or
 - (b) reject the valuation and claim in whole or in part, but,—
-  - (i) where a valuation and claim is rejected in whole or in part, the Chief Executive may make a revised valuation and claim within 20 days of receiving notice of the rejection; and
+  - (i) where a valuation and claim is rejected in whole or in part, the chief executive may make a revised valuation and claim within 20 days of receiving notice of the rejection; and
   - (ii) the Official Assignee, liquidator, or receiver, as the case may be, may, if he or she subsequently considers that a valuation and claim was wrongly rejected in whole or in part, revoke or amend that decision.
 
 (8) Where the Official Assignee, liquidator, or receiver, as the case may be,—
 
-- (a) accepts a valuation and claim under subsection (7)(a) of this section; or
-- (b) accepts a revised valuation and claim under subsection (7)(b)(i) of this section; or
-- (c) accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (7)(b)(ii) of this section,—
+- (a) accepts a valuation and claim under subsection (7)(a); or
+- (b) accepts a revised valuation and claim under subsection (7)(b)(i); or
+- (c) accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (7)(b)(ii),—
 
-the Official Assignee, liquidator, or receiver, as the case may be, may, unless the Chief Executive has realised the property, at any time, redeem the charge on payment of the assessed value.
+the Official Assignee, liquidator, or receiver, as the case may be, may, unless the chief executive has realised the property, at any time, redeem the charge on payment of the assessed value.
 
-(9) The Official Assignee, the liquidator, or the receiver, as the case may be, may at any time, by notice in writing, require the Chief Executive, within 30 days after receipt of the notice, to—
+(9) The Official Assignee, the liquidator, or the receiver, as the case may be, may at any time, by notice in writing, require the chief executive, within 30 days after receipt of the notice, to—
 
-- (a) elect which of the rights referred to in subsection (3) of this section the Chief Executive wishes to exercise; and
-- (b) if the Chief Executive elects to exercise the right referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (3) of this section, exercise the right within that period.
+- (a) elect which of the rights referred to in subsection (3) the chief executive wishes to exercise; and
+- (b) if the chief executive elects to exercise the right referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (3), exercise the right within that period.
 
 (10) If—
 
-- (a) the Chief Executive fails to give notice to the Official Assignee or the liquidator or the receiver, as the case may be, in accordance with subsection (1) of this section within the time specified in subsection (2) of this section; or
-- (b) having been required to make an election in accordance with subsection (9) of this section, the Chief Executive fails to do so within the time specified in that subsection,—
+- (a) the chief executive fails to give notice to the Official Assignee or the liquidator or the receiver, as the case may be, in accordance with subsection (1) within the time specified in subsection (2); or
+- (b) having been required to make an election in accordance with subsection (9), the chief executive fails to do so within the time specified in that subsection,—
 
-the Chief Executive shall be taken to have surrendered the charge to the Official Assignee, or liquidator, or receiver, as the case may be, under subsection (3)(d) of this section for the general benefit of creditors and the Chief Executive may claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687) of this Act.
+the chief executive shall be taken to have surrendered the charge to the Official Assignee, or liquidator, or receiver, as the case may be, under subsection (3)(d) for the general benefit of creditors and the chief executive may claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of [section 101](#DLM378687).
 
-(11) Where the Chief Executive has surrendered a charge under subsection (3)(d) of this section or is taken as having surrendered a charge under subsection (10) of this section, the Chief Executive may, with the leave of the Court or the Official Assignee or the liquidator or the receiver, as the case may be, and subject to such terms and conditions as the Court or the Official Assignee or the liquidator or the receiver, as the case may be, thinks fit, at any time before the Official Assignee, liquidator, or receiver, as the case may be, has realised the property charged,—
+(11) Where the chief executive has surrendered a charge under subsection (3)(d) or is taken as having surrendered a charge under subsection (10), the chief executive may, with the leave of the court or the Official Assignee or the liquidator or the receiver, as the case may be, and subject to such terms and conditions as the court or the Official Assignee or the liquidator or the receiver, as the case may be, thinks fit, at any time before the Official Assignee, liquidator, or receiver, as the case may be, has realised the property charged,—
 
 - (a) withdraw the surrender and rely on the charge; or
 - (b) submit a new claim under this section.
@@ -3784,7 +3838,7 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 #### 100 Application of section 101
 
-[Section 101](#DLM378687) of this Act applies to the recovery of unpaid duty—
+[Section 101](#DLM378687) applies to the recovery of unpaid duty—
 
 - (a) that is owing by—
   - (i) an individual who is bankrupt; or
@@ -3795,7 +3849,7 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
   that does not constitute a charge on goods; or
 
-- (b) that the Chief Executive is entitled to claim under this section pursuant to [section 99](#DLM378684) of this Act.
+- (b) that the chief executive is entitled to claim under this section pursuant to [section 99](#DLM378684).
 
 <a id="DLM378687"></a>
 
@@ -3805,17 +3859,17 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 (2) In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 274(5)](../2006/55-insolvency-act-2006.md#DLM387286) of the Insolvency Act 2006.
 
-(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C to, the Companies Act 1955, or [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) to the Companies Act 1993, as the case may be.
+(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C of, the Companies Act 1955, or [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of, the Companies Act 1993, as the case may be.
 
 (4) In the case of a company in respect of the property of which a receiver is appointed in circumstances to which [section 30](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993 applies, the amount of duty to which this section applies shall be paid in accordance with the requirements of section 30(2) of the Receiverships Act 1993.
 
 (5) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation, the amount of any duty to which this section applies shall be paid in accordance with [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
-(6) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) in respect of the property of which a receiver is appointed by the High Court, the amount of duty to which this section applies shall be paid in accordance with the directions of the Court.
+(6) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) in respect of the property of which a receiver is appointed by the High Court, the amount of duty to which this section applies shall be paid in accordance with the directions of the court.
 
 (7) This section applies notwithstanding anything in any other Act.
 
-(8) Nothing in this section or in [section 97](#DLM378681) or [section 99](#DLM378684) of this Act derogates from [section 102](#DLM378688) of this Act.
+(8) Nothing in this section or in [section 97](#DLM378681) or [section 99](#DLM378684) derogates from [section 102](#DLM378688).
 
 1966 No 19 s 154B; 1995 No 7 s 2
 
@@ -3829,13 +3883,13 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 #### 102 Release of goods subject to duty
 
-(1) Except as otherwise provided in this Act, or in such cases as may be approved by the Chief Executive, and subject to such securities as the Chief Executive may require, no person is entitled to obtain release of goods from the control of the Customs until the sum payable by way of duty on the goods is paid in full.
+(1) Except as otherwise provided in this Act, or in such cases as may be approved by the chief executive, and subject to such securities as the chief executive may require, no person is entitled to obtain release of goods from the control of the Customs until the sum payable by way of duty on the goods is paid in full.
 
-(2) No action or other proceeding shall be instituted against the Crown or the Chief Executive or any Customs officer in respect of the detention of any such goods during any period before the payment of the full sum so payable.
+(2) No action or other proceeding shall be instituted against the Crown or the chief executive or any Customs officer in respect of the detention of any such goods during any period before the payment of the full sum so payable.
 
-(3) In any case where the Chief Executive considers that undue hardship would result from the payment of duty as required by this section, the Chief Executive may, subject to such conditions as he or she may think fit to impose, direct the release of the goods from the control of the Customs and accept payment of duty by instalment over a specified period.
+(3) In any case where the chief executive considers that undue hardship would result from the payment of duty as required by this section, the chief executive may, subject to such conditions as he or she may think fit to impose, direct the release of the goods from the control of the Customs and accept payment of duty by instalment over a specified period.
 
-(4) Subsection (3) of this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+(4) Subsection (3) does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
 
 1966 No 19 s 155
 
@@ -3843,7 +3897,7 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 #### 103 Liability for duty on goods wrongfully removed or missing
 
-(1) The licensee of a Customs controlled area is liable for duty payable on goods that the Chief Executive is satisfied have been wrongfully removed from or are missing from that Customs controlled area as if the goods had been imported or manufactured by the licensee and entered pursuant to [section 39](#DLM378408) or [section 70](#DLM378610) of this Act, as the case may be.
+(1) The licensee of a Customs controlled area is liable for duty payable on goods that the chief executive is satisfied have been wrongfully removed from or are missing from that Customs controlled area as if the goods had been imported or manufactured by the licensee and entered pursuant to [section 39](#DLM378408) or [section 70](#DLM378610), as the case may be.
 
 (2) The licensee shall not be released from liability under this section by virtue of any other provision of this Act or any other Act.
 
@@ -3854,25 +3908,25 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 duty becomes due and payable as if the goods were removed for home consumption, or entry has been made and passed for home consumption.
 
-(4) The Chief Executive may, by notice in writing, demand from the owner or importer of the goods or the licensee of a Customs controlled area payment of any sum that the Chief Executive has reasonable cause to suspect is owing under this section.
+(4) The chief executive may, by notice in writing, demand from the owner or importer of the goods or the licensee of a Customs controlled area payment of any sum that the chief executive has reasonable cause to suspect is owing under this section.
 
 (5) Duty payable under this section constitutes a debt due to the Crown by the licensee and the importer of the goods and the owner of the goods, whose liability is joint and several.
 
-(6) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(6) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-1966 No 19 s 35(2), s 102
+1966 No 19 ss 35(2), 102
 
 <a id="DLM378690"></a>
 
 #### 104 Liability of owners of craft for duty on goods unlawfully landed
 
-(1) If cargo or stores or other goods are unlawfully landed in New Zealand in or from a craft that is within New Zealand, the owner and the person in charge of the craft (without prejudice to the liability of any other person) are jointly and severally liable for the payment of the duty on that cargo, stores, or other goods, as if that cargo or those stores or other goods had been imported by them and entry had been made and passed for home consumption pursuant to [section 39](#DLM378408) of this Act.
+(1) If cargo or stores or other goods are unlawfully landed in New Zealand in or from a craft that is within New Zealand, the owner and the person in charge of the craft (without prejudice to the liability of any other person) are jointly and severally liable for the payment of the duty on that cargo, stores, or other goods, as if that cargo or those stores or other goods had been imported by them and entry had been made and passed for home consumption pursuant to [section 39](#DLM378408).
 
-(2) The Chief Executive may, by notice in writing, demand from the owner or the person in charge of any craft payment of any sum that the Chief Executive has reasonable cause to suspect is owing under this section.
+(2) The chief executive may, by notice in writing, demand from the owner or the person in charge of any craft payment of any sum that the chief executive has reasonable cause to suspect is owing under this section.
 
-(3) In any proceedings for the recovery of duty under this section, or for a refund of duty paid under this section, the sum so demanded by the Chief Executive shall be presumed to be due and payable unless the contrary is proved.
+(3) In any proceedings for the recovery of duty under this section, or for a refund of duty paid under this section, the sum so demanded by the chief executive shall be presumed to be due and payable unless the contrary is proved.
 
-(4) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 170(1), (2), (4)
 
@@ -3905,8 +3959,8 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 (2) For the purposes of assessing duty on alcoholic beverages where the duty is to be calculated relative to the alcohol content of the beverage,—
 
-- (a) the means of ascertaining the volume of alcohol present in an alcoholic beverage is to be as determined from time to time by the Chief Executive; and
-- (b) if, on entry pursuant to [sections 39](#DLM378408) or [70](#DLM378610) of this Act, it is ascertained that the volume of alcohol has increased or diminished by natural process of change while subject to the control of the Customs, duty is payable in accordance with the volume of alcohol as so increased or diminished.
+- (a) the means of ascertaining the volume of alcohol present in an alcoholic beverage is to be as determined from time to time by the chief executive; and
+- (b) if, on entry pursuant to [sections 39](#DLM378408) or [70](#DLM378610), it is ascertained that the volume of alcohol has increased or diminished by natural process of change while subject to the control of the Customs, duty is payable in accordance with the volume of alcohol as so increased or diminished.
 
 1966 No 19 s 160; 1981 No 2 s 5
 
@@ -3930,7 +3984,7 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 #### 109 Reimportation of goods exported
 
-(1) Subject to subsection (2) of this section, goods exported from New Zealand may, in such cases and under such conditions as may from time to time be approved by the Chief Executive, be admitted free of duty, or at such rate of duty as may be determined by the Chief Executive, not exceeding the duty that would be payable on the goods if imported for the first time.
+(1) Subject to subsection (2), goods exported from New Zealand may, in such cases and under such conditions as may from time to time be approved by the chief executive, be admitted free of duty, or at such rate of duty as may be determined by the chief executive, not exceeding the duty that would be payable on the goods if imported for the first time.
 
 (2) This section applies to goods which, when reimported, are in substantially the same condition as when exported.
 
@@ -3940,11 +3994,11 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 #### 110 Importer, etc, leaving New Zealand
 
-(1) If the Chief Executive has reasonable cause to believe that an importer, exporter, or licensee is about to leave New Zealand before duty owing by the importer, exporter, or licensee, as the case may be, becomes payable under this Act, the Chief Executive may, by notice in writing, require the importer, exporter, or licensee to pay the duty on such date that is earlier than the date on which the duty becomes payable as the Chief Executive fixes and notifies to the importer, exporter, or licensee.
+(1) If the chief executive has reasonable cause to believe that an importer, exporter, or licensee is about to leave New Zealand before duty owing by the importer, exporter, or licensee, as the case may be, becomes payable under this Act, the chief executive may, by notice in writing, require the importer, exporter, or licensee to pay the duty on such date that is earlier than the date on which the duty becomes payable as the chief executive fixes and notifies to the importer, exporter, or licensee.
 
-(2) A notice issued under subsection (1) of this section constitutes a demand for payment and the duty becomes due and payable on the date fixed by the Chief Executive.
+(2) A notice issued under subsection (1) constitutes a demand for payment and the duty becomes due and payable on the date fixed by the chief executive.
 
-(3) A person liable for the payment of the duty who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(3) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 (4) [Section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, as the case may be, extends and applies in relation to a notice under this section as if it were a proceeding for the recovery of duty made in the ordinary course.
 
@@ -3954,18 +4008,18 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 <a id="DLM378699"></a>
 
-#### 111 Chief Executive may refund duty paid in error
+#### 111 Chief executive may refund duty paid in error
 
-(1) If the Chief Executive is satisfied that duty has been paid in error, either of law or of fact, the Chief Executive shall, unless there is good reason not to, refund the duty—
+(1) If the chief executive is satisfied that duty has been paid in error, either of law or of fact, the chief executive shall, unless there is good reason not to, refund the duty—
 
 - (a) at any time within 4 years after it has been paid; or
 - (b) at any later time, on an application made within 4 years after it has been paid.
 
 (2) This section extends and applies to duties paid in error before the commencement of this Act.
 
-(3) Where a calculation or a re-calculation of duty that apparently gives rise to an entitlement to a refund in accordance with subsection (1) of this section is based on a manifest error in the legal instrument which establishes the duty that is payable, that shall be good reason under that subsection for the Chief Executive not to refund the duty.
+(3) Where a calculation or a re-calculation of duty that apparently gives rise to an entitlement to a refund in accordance with subsection (1) is based on a manifest error in the legal instrument which establishes the duty that is payable, that shall be good reason under that subsection for the chief executive not to refund the duty.
 
-(4) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 172(1), (3); 1986 No 44 s 10
 
@@ -3973,9 +4027,9 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 #### 112 Refunds of duty on goods under Part 2 of Tariff
 
-(1) Where duty has been paid on imported goods and the Minister of Commerce subsequently approves, pursuant to [section 8](../1988/155-tariff-act-1988.md#DLM137086) of the Tariff Act 1988, a lower rate of duty or exempts the goods from duty, the Chief Executive shall refund in whole or in part the duty paid so that the total duty paid on the goods is in accordance with the terms (including the effective date) of the approval.
+(1) Where duty has been paid on imported goods and the Minister of Commerce subsequently approves, pursuant to [section 8](../1988/155-tariff-act-1988.md#DLM137086) of the Tariff Act 1988, a lower rate of duty or exempts the goods from duty, the chief executive shall refund in whole or in part the duty paid so that the total duty paid on the goods is in accordance with the terms (including the effective date) of the approval.
 
-(2) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(2) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 172B(1); 1988 No 182 s 2
 
@@ -3983,7 +4037,7 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 #### 113 Other refunds and remissions of duty
 
-(1) Subject to any prescribed exceptions, restrictions, or conditions, the Chief Executive may refund or remit any duty where the Chief Executive is satisfied that imported goods, or goods manufactured in New Zealand, as the case may be,—
+(1) Subject to any prescribed exceptions, restrictions, or conditions, the chief executive may refund or remit any duty where the chief executive is satisfied that imported goods, or goods manufactured in New Zealand, as the case may be,—
 
 - (a) have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
 - (b) are of faulty manufacture; or
@@ -3991,21 +4045,20 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 (2) Sample goods of such nature or value as may be prescribed and samples of the bulk of goods subject to the control of the Customs may, subject to such conditions as may be prescribed, be delivered free of duty.
 
-(3) The Chief Executive may refund or remit any excise-equivalent duty imposed under [section 75](#DLM378623)—
+(3) The chief executive may refund or remit any excise-equivalent duty imposed under [section 75](#DLM378623)—
 
 - (a) on goods of a class or kind that have been exempted from duty by the Minister of Commerce under [section 8](../1988/155-tariff-act-1988.md#DLM137086) of the Tariff Act 1988; or
-- (b) on alcoholic beverages (except ethyl alcohol of Tariff items 2207.10.19, 2207.10.29, 2207.20.01, or 2207.20.39) for use by the persons, in the places, and in the quantities that the Chief Executive may approve, and subject to any conditions that the Chief Executive thinks fit in the manufacture of any products approved in writing by the Chief Executive.
+- (b) on alcoholic beverages (except ethyl alcohol of Tariff items 2207.10.19, 2207.10.29, 2207.20.01, or 2207.20.39) for use by the persons, in the places, and in the quantities that the chief executive may approve, and subject to any conditions that the chief executive thinks fit in the manufacture of any products approved in writing by the chief executive.
 
-(4) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 (5) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
 
-1966 No 19 ss 168 and 173; 1977 No 85 s 31; 1986 No 182 s 2
+1966 No 19 ss 168, 173; 1977 No 85 s 31; 1986 No 182 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 113(3): amended, on 3 June 1998, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 113(3): substituted, on 27 September 2001, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61)
+- Section 113(3): substituted, on 27 September 2001, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 113(5): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -4014,13 +4067,13 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 #### 114 Power to apply refunds towards payment of other duties
 
-Where under any provision of this Act duty is or becomes refundable to any person, the Chief Executive may, in his or her discretion, apply the whole or any part of the sum so refundable towards the payment of any other duty that is payable by that person, or may refund the whole sum to that person.
+Where under any provision of this Act duty is or becomes refundable to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum so refundable towards the payment of any other duty that is payable by that person, or may refund the whole sum to that person.
 
 <a id="DLM378906"></a>
 
 #### 115 Recovery of duty refunded in error
 
-Money refunded by the Customs in error of fact or law is recoverable by action at the suit of the Chief Executive on behalf of the Crown at any time within 4 years after the date of its payment, or at any time if the refund has been obtained by fraud.
+Money refunded by the Customs in error of fact or law is recoverable by action at the suit of the chief executive on behalf of the Crown at any time within 4 years after the date of its payment, or at any time if the refund has been obtained by fraud.
 
 1966 No 19 s 182
 
@@ -4028,26 +4081,26 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 
 #### 116 Goods temporarily imported
 
-(1) Subject to this section, where the Chief Executive is satisfied that goods have been temporarily imported, a sum equal to the amount of the duty payable on the goods may be secured, pursuant to [section 156](#DLM379229) of this Act, in such cases as may be approved by the Chief Executive, and on receipt of such security the Chief Executive may release the goods from the control of the Customs without payment of duty.
+(1) Subject to this section, where the chief executive is satisfied that goods have been temporarily imported, a sum equal to the amount of the duty payable on the goods may be secured, pursuant to [section 156](#DLM379229), in such cases as may be approved by the chief executive, and on receipt of such security the chief executive may release the goods from the control of the Customs without payment of duty.
 
-(2) Subject to such conditions (if any) as may be prescribed, the person giving the security must be released from the conditions of the security or, as the case may be, subject to subsection (4) of this section, a deposit of money made must be returned to the person by whom it was made if, within 12 months from the date of their importation or within such longer period as the Chief Executive may determine in any particular case, the Chief Executive is satisfied that the goods have been—
+(2) Subject to such conditions (if any) as may be prescribed, the person giving the security must be released from the conditions of the security or, as the case may be, subject to subsection (4), a deposit of money made must be returned to the person by whom it was made if, within 12 months from the date of their importation or within such longer period as the chief executive may determine in any particular case, the chief executive is satisfied that the goods have been—
 
 - (a) exported; or
 - (b) shipped for export; or
-- (c) packed for export into a bulk cargo container in a Customs controlled area and the container secured to the satisfaction of the Chief Executive; or
+- (c) packed for export into a bulk cargo container in a Customs controlled area and the container secured to the satisfaction of the chief executive; or
 - (d) destroyed; or
-- (e) dealt with in such manner as the Chief Executive may allow.
+- (e) dealt with in such manner as the chief executive may allow.
 
-(3) Where in any case goods temporarily imported are used for industrial or commercial purposes or such other purposes as the Chief Executive may consider applicable, duty shall be payable in respect of the goods on the amount by which their value for duty, as determined by the Chief Executive at the time that he or she is satisfied pursuant to subsection (2) of this section that the goods have been dealt with under any of paragraphs (a) to (e) of that subsection, is less than their value for duty, as ascertained in accordance with this Act, at the time of their importation.
+(3) Where in any case goods temporarily imported are used for industrial or commercial purposes or such other purposes as the chief executive may consider applicable, duty shall be payable in respect of the goods on the amount by which their value for duty, as determined by the chief executive at the time that he or she is satisfied pursuant to subsection (2) that the goods have been dealt with under any of paragraphs (a) to (e) of that subsection, is less than their value for duty, as ascertained in accordance with this Act, at the time of their importation.
 
-(4) Where an amount of duty is payable in accordance with subsection (3) of this section, that duty may be deducted from any deposit of money given as security under subsection (1) of this section.
+(4) Where an amount of duty is payable in accordance with subsection (3), that duty may be deducted from any deposit of money given as security under subsection (1).
 
-(5) Notwithstanding subsection (3) of this section, but subject to such conditions as the Chief Executive may impose, duty is not payable on goods temporarily imported in accordance with any treaty, agreement, or arrangement concluded by the Government of New Zealand.
+(5) Notwithstanding subsection (3), but subject to such conditions as the chief executive may impose, duty is not payable on goods temporarily imported in accordance with any treaty, agreement, or arrangement concluded by the Government of New Zealand.
 
-(6) If, at the expiry of the period prescribed by subsection (2) of this section, the goods have not been dealt with in accordance with that subsection,—
+(6) If, at the expiry of the period prescribed by subsection (2), the goods have not been dealt with in accordance with that subsection,—
 
 - (a) any sum secured by way of deposit of money must be retained by the Crown; or
-- (b) any sum otherwise so secured must be paid to the Crown by the importer within 10 working days after the expiry of that period or such longer period as the Chief Executive may allow, and on such payment the security shall be released.
+- (b) any sum otherwise so secured must be paid to the Crown by the importer within 10 working days after the expiry of that period or such longer period as the chief executive may allow, and on such payment the security shall be released.
 
 (7) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
 
@@ -4074,21 +4127,21 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 
 (2) Where—
 
-- (a) the Chief Executive is satisfied that goods have been shipped for export; or
-- (b) goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the Chief Executive; or
-- (c) goods have been entered into an export warehouse and the Chief Executive is satisfied that they will be exported,—
+- (a) the chief executive is satisfied that goods have been shipped for export; or
+- (b) goods have been packed for export into a bulk cargo container in a Customs place or Customs controlled area and the container has been secured to the satisfaction of the chief executive; or
+- (c) goods have been entered into an export warehouse and the chief executive is satisfied that they will be exported,—
 
-the Chief Executive may, for the purposes of this section, if he or she thinks fit, treat the goods as having been exported.
+the chief executive may, for the purposes of this section, if he or she thinks fit, treat the goods as having been exported.
 
-(3) Where drawback has been allowed on any goods so treated as exported or on goods consumed in the manufacture of those goods, the goods must not, without the permission of the Chief Executive, be unshipped or relanded or unpacked before export.
+(3) Where drawback has been allowed on any goods so treated as exported or on goods consumed in the manufacture of those goods, the goods must not, without the permission of the chief executive, be unshipped or relanded or unpacked before export.
 
 (4) Where drawback has been allowed on goods so treated as exported or on goods consumed in the manufacture of those goods and drawback has been paid in respect of any goods that are unshipped or relanded or unpacked before export, the amount of drawback allowed in respect of those goods or on goods consumed in the manufacture of those goods shall, immediately on their unshipment or relanding or unpacking, constitute a debt due to the Crown; and such debt shall immediately be payable by the owner of the goods at the time of their unshipment or relanding or unpacking.
 
-(5) Such debt is recoverable by action at the suit of the Chief Executive on behalf of the Crown.
+(5) Such debt is recoverable by action at the suit of the chief executive on behalf of the Crown.
 
 (6) The right to recover drawback as a debt due to the Crown under this section is not affected by the fact that a bond or other security has been given in respect of the unshipment or relanding or unpacking of the goods before export.
 
-(7) Where under this section drawback is allowed to any person, the Chief Executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
+(7) Where under this section drawback is allowed to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
 
 (8) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
 
@@ -4106,7 +4159,7 @@ the Chief Executive may, for the purposes of this section, if he or she thinks f
 
 #### 118 Regulations may prescribe minimum duty collectable or refundable and minimum drawback allowable
 
-Without limiting the power to make regulations conferred by [section 286](#DLM380168) of this Act, regulations made under that section may prescribe—
+Without limiting the power to make regulations conferred by [section 286](#DLM380168), regulations made under that section may prescribe—
 
 - (a) an amount of duty below which that duty need not be collected, and the circumstances in which that duty need not be collected; and
 - (b) the minimum amount of duty refundable on goods, and the circumstances in which duty below the prescribed amount shall not be refunded; and
@@ -4122,35 +4175,35 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 119 Application for Customs ruling
 
-(1) A person may make an application, in respect of particular goods specified in the application, to the Chief Executive for a Customs ruling in respect of any one or more of the following matters:
+(1) A person may make an application, in respect of particular goods specified in the application, to the chief executive for a Customs ruling in respect of any 1 or more of the following matters:
 
 - (a) the Tariff classification of those goods under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff:
 - (b) the excise classification of those goods under the Excise and Excise-equivalent Duties Table:
 - (c) whether or not those goods are, for the purposes of the Tariff and in accordance with any applicable regulations made under this Act, the produce or manufacture of a particular country or group of countries, referred to in the application:
 - (d) whether or not those goods are subject to a specified duty concession under [Part 2](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff referred to in the application.
 
-(2) An application under subsection (1) of this section may be made—
+(2) An application under subsection (1) may be made—
 
 - (a) in respect of imported goods—
   - (i) at any time before the date of importation into New Zealand of the goods that are the subject of the application; or
-  - (ii) at any later time, if the Chief Executive in his or her discretion permits; or
+  - (ii) at any later time, if the chief executive in his or her discretion permits; or
 - (b) in respect of goods manufactured in a manufacturing area—
   - (i) at any time before the date of manufacture of the goods; or
-  - (ii) at any later time, if the Chief Executive in his or her discretion permits.
+  - (ii) at any later time, if the chief executive in his or her discretion permits.
 
-(3) A person may make an application in relation to a particular matter specified in the application, to the Chief Executive for a Customs ruling as to the correct application of any provision contained in regulations made under [section 65](#DLM378603) of this Act.
+(3) A person may make an application in relation to a particular matter specified in the application, to the chief executive for a Customs ruling as to the correct application of any provision contained in regulations made under [section 65](#DLM378603).
 
-(4) Every application under subsection (1) or subsection (3) of this section must be in the prescribed form, and must—
+(4) Every application under subsection (1) or subsection (3) must be in the prescribed form, and must—
 
 - (a) state the name and address of the applicant; and
-- (b) in the case of an application under subsection (1) of this section,—
+- (b) in the case of an application under subsection (1),—
   - (i) specify the particular goods that are the subject of the application; and
-  - (ii) specify, in respect of those goods, the matter or matters listed under subsection (1) of this section on which the applicant requests a Customs ruling and the applicant's opinion as to what the Customs ruling should be; and
-  - (iii) unless the Chief Executive agrees otherwise, be accompanied by the goods or a sample of the goods; and
+  - (ii) specify, in respect of those goods, the matter or matters listed under subsection (1) on which the applicant requests a Customs ruling and the applicant's opinion as to what the Customs ruling should be; and
+  - (iii) unless the chief executive agrees otherwise, be accompanied by the goods or a sample of the goods; and
 - (c) contain, or have attached, all information that is relevant to a proper consideration of the application; and
 - (d) be accompanied by the prescribed fee.
 
-(5) The Chief Executive may, at any time, request further information from an applicant if the Chief Executive considers that the information is relevant to the application.
+(5) The chief executive may, at any time, request further information from an applicant if the chief executive considers that the information is relevant to the application.
 
 1966 No 19 s 151B; 1994 No 129 s 7
 
@@ -4166,23 +4219,23 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 120 Making of Customs ruling
 
-(1) Subject to subsection (4) of this section, the Chief Executive shall—
+(1) Subject to subsection (4), the chief executive shall—
 
-- (a) in the case of an application made under [section 119(1)](#DLM378913) of this Act, make a Customs ruling in respect of any particular goods specified in the application and in respect of the matter or matters on which the ruling is sought; or
-- (b) in the case of an application made under section 119(3) of this Act, make a Customs ruling in respect of the particular matter specified in the application.
+- (a) in the case of an application made under [section 119(1)](#DLM378913), make a Customs ruling in respect of any particular goods specified in the application and in respect of the matter or matters on which the ruling is sought; or
+- (b) in the case of an application made under [section 119(3)](#DLM378913), make a Customs ruling in respect of the particular matter specified in the application.
 
-(2) The Chief Executive must make a Customs ruling under subsection (1) of this section within such time or times as may be prescribed after receipt of,—
+(2) The chief executive must make a Customs ruling under subsection (1) within such time or times as may be prescribed after receipt of,—
 
-- (a) in the case of an application under [section 119(1)](#DLM378913) of this Act,—
+- (a) in the case of an application under [section 119(1)](#DLM378913),—
   - (i) a properly completed application in respect of particular goods; and
-  - (ii) the goods or a sample of the goods, unless the Chief Executive has agreed not to require receipt of the goods; and
-- (b) all information that the Chief Executive considers relevant to a proper consideration of the application; and
-- (c) all information that the Chief Executive requests under section 119(5) of this Act; and
+  - (ii) the goods or a sample of the goods, unless the chief executive has agreed not to require receipt of the goods; and
+- (b) all information that the chief executive considers relevant to a proper consideration of the application; and
+- (c) all information that the chief executive requests under [section 119(5)](#DLM378913); and
 - (d) payment of the prescribed fee.
 
-(3) A Customs ruling may be made subject to such conditions as the Chief Executive thinks fit.
+(3) A Customs ruling may be made subject to such conditions as the chief executive thinks fit.
 
-(4) The Chief Executive may decline to make a Customs ruling if, in the Chief Executive's opinion, he or she has insufficient information to do so.
+(4) The chief executive may decline to make a Customs ruling if, in the chief executive's opinion, he or she has insufficient information to do so.
 
 1966 No 19 s 151C; 1994 No 129 s 7
 
@@ -4190,7 +4243,7 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 121 Notice of Customs ruling
 
-The Chief Executive shall promptly give notice in writing to the applicant of—
+The chief executive shall promptly give notice in writing to the applicant of—
 
 - (a) a Customs ruling, together with the reasons for the ruling, and the conditions (if any) to which it is subject; or
 - (b) a decision to decline to make a Customs ruling, together with the reasons for that decision.
@@ -4201,14 +4254,14 @@ The Chief Executive shall promptly give notice in writing to the applicant of—
 
 #### 122 Effect of Customs ruling
 
-(1) Subject to [section 125](#DLM378919) of this Act, a Customs ruling in respect of particular goods is conclusive evidence for the purposes of this Act and, where applicable, the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), that the goods—
+(1) Subject to [section 125](#DLM378919), a Customs ruling in respect of particular goods is conclusive evidence for the purposes of this Act and, where applicable, the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), that the goods—
 
 - (a) have a particular Tariff classification under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff; or
 - (b) have a particular excise classification under the Excise and Excise-equivalent Duties Table; or
 - (c) are or are not, as the case may be in accordance with applicable regulations made under this Act, the produce or manufacture of a particular country, or group of countries, for the purposes of the Tariff Act 1988; or
 - (d) are or are not, as the case may be, subject to a specified duty concession under [Part 2](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff.
 
-(2) Subject to [section 125](#DLM378919) of this Act, a Customs ruling in respect of a particular matter in respect of which a ruling has been given under [section 120(1)(b)](#DLM378914) of this Act is conclusive evidence for the purposes of this Act and, where applicable, the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), of the application of the regulation or regulations on which the ruling was made in relation to that matter.
+(2) Subject to [section 125](#DLM378919), a Customs ruling in respect of a particular matter in respect of which a ruling has been given under [section 120(1)(b)](#DLM378914) is conclusive evidence for the purposes of this Act and, where applicable, the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), of the application of the regulation or regulations on which the ruling was made in relation to that matter.
 
 1966 No 19 s 151E(1); 1994 No 129 s 7
 
@@ -4224,7 +4277,7 @@ The Chief Executive shall promptly give notice in writing to the applicant of—
 
 #### 123 Confirmation of basis of Customs ruling
 
-At any time after a Customs ruling is made, the Chief Executive may, by notice in writing, require the applicant to satisfy the Chief Executive in such manner and within 20 working days or such longer period as the Chief Executive considers appropriate,—
+At any time after a Customs ruling is made, the chief executive may, by notice in writing, require the applicant to satisfy the chief executive in such manner and within 20 working days or such longer period as the chief executive considers appropriate,—
 
 - (a) that the facts or information on which the Customs ruling was made remain correct; and
 - (b) that any conditions on which the Customs ruling was made have been complied with.
@@ -4235,11 +4288,11 @@ At any time after a Customs ruling is made, the Chief Executive may, by notice i
 
 #### 124 Amendment of Customs ruling
 
-(1) The Chief Executive may from time to time amend a Customs ruling to correct any error contained in that ruling.
+(1) The chief executive may from time to time amend a Customs ruling to correct any error contained in that ruling.
 
-(2) The Chief Executive shall, promptly after making the amendment, give notice in writing to the applicant of the amended Customs ruling and, subject to subsection (3) of this section, the ruling as amended shall be applied to the applicant as from the date on which notice of the amendment was given to the applicant.
+(2) The chief executive shall, promptly after making the amendment, give notice in writing to the applicant of the amended Customs ruling and, subject to subsection (3), the ruling as amended shall be applied to the applicant as from the date on which notice of the amendment was given to the applicant.
 
-(3) Notwithstanding subsection (2) of this section, if the amendment to the ruling has the effect of increasing any duty liability in respect of any goods,—
+(3) Notwithstanding subsection (2), if the amendment to the ruling has the effect of increasing any duty liability in respect of any goods,—
 
 - (a) where the goods are imported within 3 months of the date notice of the amendment is given, pursuant to a binding contract entered into before that date; or
 - (b) where the goods have left the place of manufacture or warehouse in the country from which they are being exported for direct shipment to New Zealand at the date notice of the amendment of the ruling is given; or
@@ -4247,7 +4300,7 @@ At any time after a Customs ruling is made, the Chief Executive may, by notice i
 
 then the ruling as given prior to amendment under this section shall be applied to those goods.
 
-(4) Notwithstanding subsection (2) of this section, if the amendment to the ruling has the effect of decreasing any duty liability in respect of any goods, then the provisions of [section 111](#DLM378699) of this Act shall apply as if the higher duty had been paid in error.
+(4) Notwithstanding subsection (2), if the amendment to the ruling has the effect of decreasing any duty liability in respect of any goods, then the provisions of [section 111](#DLM378699) shall apply as if the higher duty had been paid in error.
 
 1966 No 19 s 151G; 1994 No 129 s 7
 
@@ -4261,8 +4314,8 @@ then the ruling as given prior to amendment under this section shall be applied 
 - (b) the date of a material change in any of the information or facts on which the Customs ruling was made; or
 - (c) the date of a material change to the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), or to the Excise and Excise-equivalent Duties Table, or to any applicable regulations made under this Act or the Tariff Act 1988, if that date occurs prior to importation or manufacture of the relevant goods, as the case may be; or
 - (d) the date on which any of the conditions to which the Customs ruling was made subject cease to be met or complied with; or
-- (e) the date of a failure to satisfy the requirements of the Chief Executive under [section 123](#DLM378917) of this Act; or
-- (f) the date of expiry of 3 years from the date that notice of the Customs ruling, or any amendment to that Customs ruling under [section 124](#DLM378918) of this Act, is given to the applicant.
+- (e) the date of a failure to satisfy the requirements of the chief executive under [section 123](#DLM378917); or
+- (f) the date of expiry of 3 years from the date that notice of the Customs ruling, or any amendment to that Customs ruling under [section 124](#DLM378918), is given to the applicant.
 
 (2) A Customs ruling shall not come into effect if—
 
@@ -4273,15 +4326,15 @@ then the ruling as given prior to amendment under this section shall be applied 
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1)(c): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 125(1)(c): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
 
 <a id="DLM378920"></a>
 
-#### 126 Appeal from decisions of Chief Executive
+#### 126 Appeal from decisions of chief executive
 
-An applicant who is dissatisfied with a Customs ruling, or a decision to decline to make a Customs ruling, or a decision to amend a Customs ruling, under this Part of this Act may, within 20 working days after the date on which notice of the ruling or decision is given, appeal to a Customs Appeal Authority against that ruling or decision.
+An applicant who is dissatisfied with a Customs ruling, or a decision to decline to make a Customs ruling, or a decision to amend a Customs ruling, under this Part may, within 20 working days after the date on which notice of the ruling or decision is given, appeal to a Customs Appeal Authority against that ruling or decision.
 
 1966 No 19 s 151I; 1994 No 129 s 7
 
@@ -4292,12 +4345,12 @@ An applicant who is dissatisfied with a Customs ruling, or a decision to decline
 (1) Where an applicant has relied on a Customs ruling in relation to specific goods or a specific matter, and, as a result,—
 
 - (a) the applicant has not paid the amount of duty that, but for this section, is payable on the goods; or
-- (b) the applicant would, but for this section, be liable to the imposition of a penalty under [section 128](#DLM378923) of this Act; or
+- (b) the applicant would, but for this section, be liable to the imposition of a penalty under [section 128](#DLM378923); or
 - (c) goods, but for this section, would be liable to seizure under this Act,—
 
-the amount of the duty otherwise payable is not recoverable as a debt due to the Crown and no penalty shall be imposed under section 128 of this Act and the goods shall not be liable to seizure under this Act, as the case may be.
+the amount of the duty otherwise payable is not recoverable as a debt due to the Crown and no penalty shall be imposed under [section 128](#DLM378923) and the goods shall not be liable to seizure under this Act, as the case may be.
 
-(2) Subsection (1) of this section applies only in relation to a matter on which the Customs ruling was given and where the Customs ruling has not ceased under [section 125](#DLM378919) of this Act, and in accordance with any amendment to a Customs ruling that the applicant has received notice of under [section 124](#DLM378918) of this Act.
+(2) Subsection (1) applies only in relation to a matter on which the Customs ruling was given and where the Customs ruling has not ceased under [section 125](#DLM378919), and in accordance with any amendment to a Customs ruling that the applicant has received notice of under [section 124](#DLM378918).
 
 <a id="DLM378922"></a>
 
@@ -4314,30 +4367,30 @@ the amount of the duty otherwise payable is not recoverable as a debt due to the
 - (c) in relation to any goods or class of goods deemed by regulations made under [section 40(d)](#DLM378410) to have been entered under [section 39(1)](#DLM378408), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered; and
 - (d) in relation to any goods or class of goods deemed by regulations made under [section 50(b)](#DLM378427) to have been entered under [section 49(1)](#DLM378425), a document that, under those regulations, the chief executive requires to be lodged with the Customs before the goods or class of goods will be deemed to be entered.
 
-(1) Subject to [section 130](#DLM378932) of this Act, where the Chief Executive is satisfied that an entry of goods contains an error or omission and that as a result—
+(1) Subject to [section 130](#DLM378932), where the chief executive is satisfied that an entry of goods contains an error or omission and that as a result—
 
 - (a) an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
 - (b) the entry is otherwise materially incorrect,—
 
-the Chief Executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the Chief Executive that the person is entitled to be exempted from the imposition of a penalty under section 130 of this Act, the Chief Executive will issue a penalty notice under subsection (2) of this section.
+the chief executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the chief executive that the person is entitled to be exempted from the imposition of a penalty under [section 130](#DLM378932), the chief executive will issue a penalty notice under subsection (2).
 
-(2) Where a person to whom a notice is given under subsection (1) of this section does not, within the period referred to in that subsection, satisfy the Chief Executive that the person is entitled to be exempted under [section 130](#DLM378932) of this Act from the imposition of a penalty under this section, the Chief Executive shall issue a notice to that person requiring that person to pay to the Chief Executive by way of penalty and in addition to the duty, if any, payable under this Act,—
+(2) Where a person to whom a notice is given under subsection (1) does not, within the period referred to in that subsection, satisfy the chief executive that the person is entitled to be exempted under [section 130](#DLM378932) from the imposition of a penalty under this section, the chief executive shall issue a notice to that person requiring that person to pay to the chief executive by way of penalty and in addition to the duty, if any, payable under this Act,—
 
 - (a) in any case where, as a result of the error or omission, an amount of duty payable under this Act (not consisting solely of goods and services tax) has not been paid or declared for payment,—
   - (i) $50; or
-  - (ii) an amount equal to 20 percent of the duty unpaid or not declared, up to a maximum amount of $10,000,—
+  - (ii) an amount equal to 20% of the duty unpaid or not declared, up to a maximum amount of $10,000,—
 
   whichever is the greater:
 
-- (b) in any case (to which paragraph (a) of this subsection does not apply) where the error or omission has resulted in the entry being materially incorrect or, as a result of the error or omission, an amount of goods and services tax was not paid or declared for payment, as the case may be, $50 in respect of each such entry.
+- (b) in any case (to which paragraph (a) does not apply) where the error or omission has resulted in the entry being materially incorrect or, as a result of the error or omission, an amount of goods and services tax was not paid or declared for payment, as the case may be, $50 in respect of each such entry.
 
-(3) The due date for the payment of any penalty imposed under this section is the date that is 20 working days after the date on which notice of the penalty is given by the Chief Executive.
+(3) The due date for the payment of any penalty imposed under this section is the date that is 20 working days after the date on which notice of the penalty is given by the chief executive.
 
-(4) The amount of the penalty constitutes a debt due to the Crown and is recoverable by action at the suit of the Chief Executive.
+(4) The amount of the penalty constitutes a debt due to the Crown and is recoverable by action at the suit of the chief executive.
 
 (5) No person by or on whose behalf the amount of the penalty is paid is liable to prosecution for an offence in relation to the error or omission and the goods in relation to which the error or omission occurred are not liable to seizure under this Act.
 
-(6) Nothing in subsection (5) of this section applies to a prosecution or seizure in relation to goods that have been forfeited to the Crown by reason of the importation or exportation of the goods being prohibited or unlawful.
+(6) Nothing in subsection (5) applies to a prosecution or seizure in relation to goods that have been forfeited to the Crown by reason of the importation or exportation of the goods being prohibited or unlawful.
 
 (7) For the purposes of this section, **materially incorrect**, in relation to an entry pursuant to [section 39](#DLM378408), means that the entry contains an error or omission in relation to any of the following matters:
 
@@ -4362,15 +4415,15 @@ the Chief Executive may give notice in writing to the person who made the entry 
 
 (8) Where any penalty imposed under this section remains unpaid by the due date for payment, there shall be imposed—
 
-- (a) an additional penalty of 5 percent of the amount of the penalty unpaid by the due date; and
-- (b) an additional penalty of 2 percent of the amount of the penalty, including any additional penalty, unpaid at the end of the period of one month after the due date; and
-- (c) an additional penalty of 2 percent of the amount of the penalty, including additional penalty, unpaid at the end of each succeeding period of one month.
+- (a) an additional penalty of 5% of the amount of the penalty unpaid by the due date; and
+- (b) an additional penalty of 2% of the amount of the penalty, including any additional penalty, unpaid at the end of the period of 1 month after the due date; and
+- (c) an additional penalty of 2% of the amount of the penalty, including additional penalty, unpaid at the end of each succeeding period of 1 month.
 
-(9) Notwithstanding subsection (8) of this section, the Chief Executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
+(9) Notwithstanding subsection (8), the chief executive may, in his or her discretion, remit or refund the whole or any part of any additional penalty imposed by that subsection.
 
-(10) Where the goods referred to in subsection (1) and entered pursuant to [section 39](#DLM378408) become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of [the Tariff](../1988/155-tariff-act-1988.md#DLM137538) after the entry is made, then the penalty must be calculated according to subsection (2)(a) as if the duty liability had not so changed.
+(10) Where the goods referred to in subsection (1) and entered pursuant to [section 39](#DLM378408) become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, then the penalty must be calculated according to subsection (2)(a) as if the duty liability had not so changed.
 
-(11) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(11) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <details><summary>Amendment history</summary>
 
@@ -4378,10 +4431,10 @@ the Chief Executive may give notice in writing to the person who made the entry 
 - Section 128(1): amended, on 8 December 2009, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 128(6): amended, on 8 December 2009, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 128(7): amended, on 8 December 2009, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 128(7)(f): amended, on 3 June 1998, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 128(7)(j): substituted, on 3 June 1998, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 128(7)(o): substituted, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 128(7)(p): inserted, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 128(7)(f): amended, on 3 June 1998, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 128(7)(j): substituted, on 3 June 1998, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 128(7)(o): substituted, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 128(7)(p): added, on 3 June 1998, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 128(7A): inserted, on 8 December 2009, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 128(10): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 
@@ -4391,28 +4444,28 @@ the Chief Executive may give notice in writing to the person who made the entry 
 
 #### 129 Obligation to pay penalty not suspended by appeal
 
-(1) The obligation to pay and the right to receive and recover any penalty imposed under [section 128](#DLM378923) of this Act are not suspended by any appeal or legal proceedings.
+(1) The obligation to pay and the right to receive and recover any penalty imposed under [section 128](#DLM378923) are not suspended by any appeal or legal proceedings.
 
-(2) Subject to the provisions of subsection (3) of this section, if the appellant is successful in the appeal, the amount of the penalty imposed under this section shall forthwith be refunded to the appellant by the Chief Executive.
+(2) Subject to the provisions of subsection (3), if the appellant is successful in the appeal, the amount of the penalty imposed under this section shall forthwith be refunded to the appellant by the chief executive.
 
-(3) The provisions of [section 92(3)](#DLM378670) and [section 93](#DLM378671) of this Act shall, with all necessary modifications, apply to an administrative penalty required to be refunded under this section as if such penalty were duty.
+(3) The provisions of [section 92(3)](#DLM378670) and [section 93](#DLM378671) shall, with all necessary modifications, apply to an administrative penalty required to be refunded under this section as if such penalty were duty.
 
 <a id="DLM378932"></a>
 
 #### 130 No penalty in certain cases
 
-A person is not liable to the imposition of a penalty under [section 128](#DLM378923) of this Act, if—
+A person is not liable to the imposition of a penalty under [section 128](#DLM378923), if—
 
 - (a) that person has voluntarily disclosed the error or omission to the Customs before the Customs has notified the person that—
   - (i) the goods to which the entry relates have been selected for examination by the Customs:
   - (ii) documentation is required to be presented to the Customs in relation to that entry:
   - (iii) the Customs intends to conduct an audit or investigation in relation to a selection of entries that includes that entry, or in relation to entries made over a period of time that includes the time the entry was made; or
-- (b) that person satisfies the Chief Executive that the person formed a view as to the relevant facts pertaining to the entry which, while incorrect, was reasonable having regard to the information available to that person when the entry was prepared; or
-- (c) that person satisfies the Chief Executive that he or she acted in good faith on information provided by the importer, exporter, or supplier of the goods to which the entry relates, and reliance on the accuracy or completeness of the information so provided was reasonable in the circumstances; or
+- (b) that person satisfies the chief executive that the person formed a view as to the relevant facts pertaining to the entry which, while incorrect, was reasonable having regard to the information available to that person when the entry was prepared; or
+- (c) that person satisfies the chief executive that he or she acted in good faith on information provided by the importer, exporter, or supplier of the goods to which the entry relates, and reliance on the accuracy or completeness of the information so provided was reasonable in the circumstances; or
 - (d) the total correct value for duty of the goods to which the error on the entry relates is less than $1,000; or
 - (e) an information for an offence against this Act has been laid in relation to the error or omission; or
 - (f) the period between the date of lodgement of the entry of the goods and the date on which the error or omission was first identified exceeds 4 years; or
-- (g) the provisions of [section 127](#DLM378921) of this Act apply.
+- (g) the provisions of [section 127](#DLM378921) apply.
 
 <details><summary>Amendment history</summary>
 
@@ -4428,31 +4481,31 @@ A person is not liable to the imposition of a penalty under [section 128](#DLM37
 
 #### 131 Access to Customs computerised entry processing systems
 
-No person shall transmit to, or receive information from, a Customs computerised entry processing system unless that person is an individual who is registered by the Chief Executive as a user of that Customs computerised entry processing system.
+No person shall transmit to, or receive information from, a Customs computerised entry processing system unless that person is an individual who is registered by the chief executive as a user of that Customs computerised entry processing system.
 
 <a id="DLM378935"></a>
 
 #### 132 Application to be registered user
 
-(1) An individual who wishes to be registered as a user of a Customs computerised entry processing system may apply in writing to the Chief Executive in the prescribed form and shall provide such information in relation to the application as is prescribed.
+(1) An individual who wishes to be registered as a user of a Customs computerised entry processing system may apply in writing to the chief executive in the prescribed form and shall provide such information in relation to the application as is prescribed.
 
-(2) The Chief Executive may require an applicant for registration to provide either or both of the following:—
+(2) The chief executive may require an applicant for registration to provide either or both of the following:
 
-- (a) any additional information the Chief Executive considers necessary for the purposes of the application:
-- (b) evidence of his or her competence in any area the Chief Executive considers relevant to the application (for example, tariff classification).
+- (a) any additional information the chief executive considers necessary for the purposes of the application:
+- (b) evidence of his or her competence in any area the chief executive considers relevant to the application (for example, tariff classification).
 
-(3) The Chief Executive may—
+(3) The chief executive may—
 
-- (a) grant the application subject to such conditions as the Chief Executive thinks fit; or
+- (a) grant the application subject to such conditions as the chief executive thinks fit; or
 - (b) refuse the application.
 
-(4) The Chief Executive shall give notice in writing to the applicant of his or her decision.
+(4) The chief executive shall give notice in writing to the applicant of his or her decision.
 
-(5) An applicant who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(5) An applicant who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <details><summary>Amendment history</summary>
 
-- Section 132 heading: substituted, on 2 July 2004, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
+- Section 132 heading: substituted, on 2 July 2004, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 132(2): substituted, on 2 July 2004, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
@@ -4461,25 +4514,25 @@ No person shall transmit to, or receive information from, a Customs computerised
 
 #### 133 Registered users to be allocated unique user identifier
 
-(1) An individual who is registered as a user of a Customs computerised entry processing system shall be allocated a unique user identifier for use in relation to that Customs computerised entry processing system by the Chief Executive in such form or of such a nature as the Chief Executive may determine.
+(1) An individual who is registered as a user of a Customs computerised entry processing system shall be allocated a unique user identifier for use in relation to that Customs computerised entry processing system by the chief executive in such form or of such a nature as the chief executive may determine.
 
-(2) The unique user identifier allocated pursuant to subsection (1) of this section shall be used by the registered user for the purpose of transmitting information to or receiving information from that Customs computerised entry processing system.
+(2) The unique user identifier allocated pursuant to subsection (1) shall be used by the registered user for the purpose of transmitting information to or receiving information from that Customs computerised entry processing system.
 
-(3) The Chief Executive may, by notice in writing, impose conditions on a particular registered user, or on registered users generally, relating to the use and security of unique user identifiers.
+(3) The chief executive may, by notice in writing, impose conditions on a particular registered user, or on registered users generally, relating to the use and security of unique user identifiers.
 
 <a id="DLM378939"></a>
 
 #### 134 Use of unique user identifier
 
-(1) Where information is transmitted to a Customs computerised entry processing system using a unique user identifier issued to a registered user by the Chief Executive for that purpose, the transmission of that information shall, in the absence of proof to the contrary, be sufficient evidence that the registered user to whom the unique user identifier has been issued has transmitted that information.
+(1) Where information is transmitted to a Customs computerised entry processing system using a unique user identifier issued to a registered user by the chief executive for that purpose, the transmission of that information shall, in the absence of proof to the contrary, be sufficient evidence that the registered user to whom the unique user identifier has been issued has transmitted that information.
 
-(2) Where a unique user identifier is used by an individual who is not entitled to use it, subsection (1) of this section does not apply if the registered user to whom the unique user identifier was issued has, prior to the unauthorised use of that unique user identifier, notified the Customs that the unique user identifier is no longer secure.
+(2) Where a unique user identifier is used by an individual who is not entitled to use it, subsection (1) does not apply if the registered user to whom the unique user identifier was issued has, prior to the unauthorised use of that unique user identifier, notified the Customs that the unique user identifier is no longer secure.
 
 <a id="DLM378940"></a>
 
 #### 134A Conditions may be imposed on registered users
 
-(1) The Chief Executive may impose a condition on the registration of either or both of the following:—
+(1) The chief executive may impose a condition on the registration of either or both of the following:
 
 - (a) a specified registered user or class of registered users:
 - (b) all registered users.
@@ -4487,7 +4540,7 @@ No person shall transmit to, or receive information from, a Customs computerised
 (2) A condition imposed under subsection (1) must be notified in writing to the 1 or more registered users concerned and must, unless the 1 or more registered users concerned appeals under subsection (3), be complied with on or before—
 
 - (a) the 20th working day after the date of notification of the imposition of the condition on the registered user's registration; or
-- (b) a later date specified by the Chief Executive.
+- (b) a later date specified by the chief executive.
 
 (3) A registered user who is dissatisfied with the imposition of a condition on his or her user registration under subsection (1) may appeal in writing to the Customs Appeal Authority within 20 working days after the date of notification of the imposition of the condition on the registered user's registration.
 
@@ -4506,10 +4559,10 @@ No person shall transmit to, or receive information from, a Customs computerised
 
 #### 135 Suspension or cancellation of registration of registered user
 
-(1) The Chief Executive may by written notice to a registered user (which must state grounds for the cancellation) cancel that user's registration if satisfied that the user—
+(1) The chief executive may by written notice to a registered user (which must state grounds for the cancellation) cancel that user's registration if satisfied that the user—
 
-- (a) has failed to comply with a condition imposed by the Chief Executive under [section 132(3)](#DLM378935) or [section 133(3)](#DLM378938); or
-- (b) has failed to comply with a condition imposed by the Chief Executive under [section 134A(1)](#DLM378940) within the time frame specified in that section; or
+- (a) has failed to comply with a condition imposed by the chief executive under [section 132(3)](#DLM378935) or [section 133(3)](#DLM378938); or
+- (b) has failed to comply with a condition imposed by the chief executive under [section 134A(1)](#DLM378940) within the time frame specified in that section; or
 - (c) has been convicted of—
   - (i) an offence against this Act or the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
   - (ii) a crime involving dishonesty (as defined in [section 2](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961); or
@@ -4520,9 +4573,9 @@ No person shall transmit to, or receive information from, a Customs computerised
 - (a) has failed to comply with a condition imposed by the chief executive under [section 132(3)](#DLM378935) or [133(3)](#DLM378938); or
 - (b) has failed to comply with a condition imposed by the chief executive under [section 134A(1)](#DLM378940) within the time frame specified in that section.
 
-(1B) The date or event specified in the notice under subsection (1A) may, but need not, be the user's compliance with a condition imposed by the chief executive under [section 132(3)](#DLM378935), [133(3)](#DLM378938), or [134A(1)](#DLM378940)
+(1B) The date or event specified in the notice under subsection (1A) may, but need not, be the user's compliance with a condition imposed by the chief executive under [section 132(3)](#DLM378935), [133(3)](#DLM378938), or [134A(1)](#DLM378940).
 
-(2) If the person whose registration is suspended or cancelled is dissatisfied with the decision of the Chief Executive under this section, that person may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(2) If the person whose registration is suspended or cancelled is dissatisfied with the decision of the chief executive under this section, that person may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 <details><summary>Amendment history</summary>
 
@@ -4540,7 +4593,7 @@ No person shall transmit to, or receive information from, a Customs computerised
 
 (1) The Customs must keep a record of every transmission sent to or received from a registered user using a Customs computerised entry processing system.
 
-(2) The record described in subsection (1) of this section must be kept for a period of 7 years from the date of the sending of or the receipt of the transmission, or for such other period as may be prescribed.
+(2) The record described in subsection (1) must be kept for a period of 7 years from the date of the sending of or the receipt of the transmission, or for such other period as may be prescribed.
 
 <a id="DLM378945"></a>
 
@@ -4581,14 +4634,14 @@ A Customs officer or other person in charge of any craft employed in the service
 
 - (a) the craft has arrived in New Zealand from a point outside New Zealand; or
 - (b) the craft is departing from New Zealand to a point outside New Zealand, including while the craft is travelling within New Zealand en route to a point outside New Zealand; or
-- (c) the craft (not being a craft to which paragraph (a) or paragraph (b) of this subsection applies) is carrying any domestic cargo or international cargo while the craft remains within New Zealand; or
-- (d) the Customs officer has reasonable cause to suspect that the craft (not being a craft to which paragraph (a) or paragraph (b) or paragraph (c) of this subsection applies)—
+- (c) the craft (not being a craft to which paragraph (a) or paragraph (b) applies) is carrying any domestic cargo or international cargo while the craft remains within New Zealand; or
+- (d) the Customs officer has reasonable cause to suspect that the craft (not being a craft to which paragraph (a) or paragraph (b) or paragraph (c) applies)—
   - (i) is carrying any dutiable, uncustomed, prohibited, or forfeited goods; or
   - (ii) has been, is being, or is about to be, involved in the commission of an offence against this Act.
 
-(2) The Chief Executive may station Customs officers on board any craft that has arrived in New Zealand from a point outside New Zealand for the purposes of performing any function or exercising any power that the officers may be required, authorised, or empowered to perform or exercise under this Act.
+(2) The chief executive may station Customs officers on board any craft that has arrived in New Zealand from a point outside New Zealand for the purposes of performing any function or exercising any power that the officers may be required, authorised, or empowered to perform or exercise under this Act.
 
-(3) Where a Customs officer is stationed on board a craft pursuant to subsection (2) of this section, the person in charge of the craft must ensure that the officer is provided with—
+(3) Where a Customs officer is stationed on board a craft pursuant to subsection (2), the person in charge of the craft must ensure that the officer is provided with—
 
 - (a) suitable accommodation and board in accordance with the reasonable requirements of that officer; and
 - (b) safe access to any part of the craft; and
@@ -4612,14 +4665,14 @@ A Customs officer or other person in charge of any craft employed in the service
 
 - (a) a craft that has arrived in New Zealand from a point outside New Zealand; or
 - (b) a craft that is departing from New Zealand to a point outside New Zealand and at all times while the craft is travelling within New Zealand en route to a point outside New Zealand; or
-- (c) a craft (not being a craft to which paragraph (a) or paragraph (b) of this subsection applies) that is carrying any domestic cargo or international cargo while the craft remains within New Zealand; or
-- (d) a craft (not being a craft to which paragraph (a) or paragraph (b) or paragraph (c) of this subsection applies) that is within New Zealand and that a Customs officer has reasonable cause to suspect—
+- (c) a craft (not being a craft to which paragraph (a) or paragraph (b) applies) that is carrying any domestic cargo or international cargo while the craft remains within New Zealand; or
+- (d) a craft (not being a craft to which paragraph (a) or paragraph (b) or paragraph (c) applies) that is within New Zealand and that a Customs officer has reasonable cause to suspect—
   - (i) is carrying any dutiable, uncustomed, prohibited, or forfeited goods; or
   - (ii) has been, is being, or is about to be, involved in the commission of an offence against this Act—
 
 for the purpose of performing any function or exercising any power that the officer may be required, authorised, or empowered to perform or exercise under this Act.
 
-(2) In the exercise of the power conferred by subsection (1) of this section, any Customs officer may, using such force as in the circumstances is reasonable, enter every part of the craft and open any package, locker, or other place, and may examine all goods found on the craft.
+(2) In the exercise of the power conferred by subsection (1), any Customs officer may, using such force as in the circumstances is reasonable, enter every part of the craft and open any package, locker, or other place, and may examine all goods found on the craft.
 
 1966 No 19 s 206; 1983 No 41 s 13
 
@@ -4635,7 +4688,7 @@ for the purpose of performing any function or exercising any power that the offi
 
 #### 141 Securing goods on craft
 
-For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under [section 139](#DLM378948) or [section 140](#DLM378949) of this Act,—
+For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under [section 139](#DLM378948) or [section 140](#DLM378949),—
 
 - (a) secure, by appropriate means, goods on board that craft; or
 - (b) remove goods on board that craft to a secure place.
@@ -4652,7 +4705,7 @@ For the purpose of performing any function or exercising any power that the Cust
 
 #### 142 Firing on ship
 
-The officer commanding or in charge of any craft in Her Majesty's service having hoisted and carrying or displaying the proper ensign or the Customs flag shall, at the request of the Chief Executive, within New Zealand, chase any ship where—
+The officer commanding or in charge of any craft in Her Majesty's service having hoisted and carrying or displaying the proper ensign or the Customs flag shall, at the request of the chief executive, within New Zealand, chase any ship where—
 
 - (a) the ship does not immediately bring-to when signalled or required to do so; or
 - (b) the master refuses to permit the ship to be boarded,—
@@ -4665,7 +4718,7 @@ and may, as a last resort after having fired a warning, fire at or onto the ship
 
 #### 143 Detention of craft
 
-(1AA) Subsection (1) applies to a customs officer and a craft—
+(1AA) Subsection (1) applies to a Customs officer and a craft—
 
 - (a) if the officer has reasonable cause to believe that an offence against this Act has been, is being, or is about to be committed on or in respect of the craft while it was or is within New Zealand; or
 - (b) if the craft is within New Zealand, and the officer has reasonable cause to believe that—
@@ -4679,14 +4732,14 @@ and may, as a last resort after having fired a warning, fire at or onto the ship
   - (ii) direct that the craft remain where it is; and
 - (b) in either case, may detain the craft for any time and for any purposes reasonably necessary to carry out an investigation into the commission of the offence concerned.
 
-(2) If the person in charge of a craft attempts or threatens to cause the craft to depart from a place to which the craft has been directed to proceed or in which the craft has been directed to remain pursuant to subsection (1) of this section without a certificate of clearance, a Customs officer may (in addition to any power of seizure under [Part 14](#DLM379910) of this Act for any offence so committed) seize and detain the craft until a certificate of clearance has been obtained, and, in any such case, [section 215](#DLM379595) of this Act applies in the same manner as if the craft had been seized under Part 14 of this Act.
+(2) If the person in charge of a craft attempts or threatens to cause the craft to depart from a place to which the craft has been directed to proceed or in which the craft has been directed to remain pursuant to subsection (1) without a certificate of clearance, a Customs officer may (in addition to any power of seizure under [Part 14](#DLM379910) for any offence so committed) seize and detain the craft until a certificate of clearance has been obtained, and, in any such case, [section 215](#DLM379595) applies in the same manner as if the craft had been seized under Part 14.
 
 1966 No 19 ss 72(3), 289
 
 <details><summary>Amendment history</summary>
 
-- Section 143(1AA): inserted, on 18 June 2002, by [section 8(1)](../2002/20-crimes-amendment-act-2002.md#DLM145458) of the Crimes Amendment Act 2002 (2002 No 20)
-- Section 143(1): substituted, on 18 June 2002, by [section 8(1)](../2002/20-crimes-amendment-act-2002.md#DLM145458) of the Crimes Amendment Act 2002 (2002 No 20)
+- Section 143(1AA): inserted, on 18 June 2002, by [section 8(1)](../2002/20-crimes-amendment-act-2002.md#DLM145458) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 143(1): substituted, on 18 June 2002, by [section 8(1)](../2002/20-crimes-amendment-act-2002.md#DLM145458) of the Crimes Amendment Act 2002 (2002 No 20).
 
 </details>
 
@@ -4704,7 +4757,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 (2) A Customs officer or constable who has reasonable grounds to believe that—
 
-- (a) there are in, or on, any vehicle (not being a vehicle to which subsection (1) of this section applies) any goods that have been unlawfully imported or are in the process of being unlawfully exported; or
+- (a) there are in, or on, any vehicle (not being a vehicle to which subsection (1) applies) any goods that have been unlawfully imported or are in the process of being unlawfully exported; or
 - (b) there is evidence relating to the unlawful importation of any goods or an attempt to unlawfully export any goods,—
 
 may stop the vehicle and search it and may detain the vehicle for such period as may be reasonably necessary for that purpose.
@@ -4728,7 +4781,8 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 - Section 144(1)(a): amended, on 2 July 2004, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(2): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 144(2)(a): amended, on 2 July 2004, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Sections 144(3) and (4): inserted, on 2 July 2004, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(3): added, on 2 July 2004, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(4): added, on 2 July 2004, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(4): amended, on 8 December 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 144(5): added, on 8 December 2009, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
@@ -4743,11 +4797,11 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 - (a) any person who—
   - (i) has within the preceding 72 hours arrived in New Zealand; or
   - (ii) is departing from New Zealand; or
-- (b) any person, not being a person to whom paragraph (a) of this subsection applies, who is within a Customs controlled area licensed for—
-  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) of this Act (including the holding of the goods while they are awaiting examination); or
+- (b) any person, not being a person to whom paragraph (a) applies, who is within a Customs controlled area licensed for—
+  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) (including the holding of the goods while they are awaiting examination); or
   - (ii) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
   - (iii) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft; or
-- (c) any person, not being a person to whom paragraph (a) of this subsection applies, who is on board or is in the process of embarking onto or disembarking from a craft that has arrived from, or is departing to, a point outside New Zealand, while the craft is within New Zealand.
+- (c) any person, not being a person to whom paragraph (a) applies, who is on board or is in the process of embarking onto or disembarking from a craft that has arrived from, or is departing to, a point outside New Zealand, while the craft is within New Zealand.
 
 (2) A Customs officer may question a person to whom this section applies as to any 1 or more of the following matters:
 
@@ -4769,11 +4823,11 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 #### 145A Questioning persons about identity, address, travel movements and entitlement, and other matters
 
-(1) This section and [sections 147A](#DLM378969) and [148A](#DLM378977) apply to the following persons:—
+(1) This section and [sections 147A](#DLM378969) and [148A](#DLM378977) apply to the following persons:
 
 - (a) a person who—
   - (i) has, or is suspected of having, disembarked from a craft that has arrived in New Zealand; and
-  - (ii) has not, or is suspected of having not, reported to a Customs officer or a police station on his or her arrival, contrary to [section 27](#DLM378213):
+  - (ii) has not, or is suspected of having not, reported to a Customs officer or a Police station on his or her arrival, contrary to [section 27](#DLM378213):
 - (b) a person who is, or is suspected of, attempting to depart from New Zealand from a place other than from a Customs place, contrary to [section 30](#DLM378217).
 
 (2) This section and [sections 147A](#DLM378969) and [148A](#DLM378977) do not apply,—
@@ -4781,7 +4835,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 - (a) in the case of a person referred to in subsection (1)(a), to a person whose actions are authorised by another section of this Act; and
 - (b) in the case of a person referred to in subsection (1)(b), to a person who is complying with an exemption prescribed by regulations made under this Act or whose actions are authorised by the Customs.
 
-(3) A Customs officer may question a person to whom this section applies as to any 1 or more of the following matters:—
+(3) A Customs officer may question a person to whom this section applies as to any 1 or more of the following matters:
 
 - (a) the person's identity:
 - (b) the person's residential address:
@@ -4792,8 +4846,8 @@ may stop the vehicle and search it and may detain the vehicle for such period as
   - (i) from which the person disembarked or is suspected of disembarking; or
   - (ii) on which the person attempted to depart, or is suspected of attempting to depart, from New Zealand:
 - (g) any other person who is, or was, involved in the person's arrival, suspected arrival, departure, attempted departure, or suspected departure, whether or not the other person was on the craft—
-- (i) from which the person disembarked or is suspected of disembarking; or
-- (ii) on which the person attempted to depart, or is suspected of attempting to depart, from New Zealand.
+  - (i) from which the person disembarked or is suspected of disembarking; or
+  - (ii) on which the person attempted to depart, or is suspected of attempting to depart, from New Zealand.
 
 (4) A question under subsection (3)(f) may, but need not, relate to the craft's voyage and any persons or goods carried by the craft.
 
@@ -4809,21 +4863,21 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 #### 146 Questioning employees of airlines, shipping companies, owners or operators of certain vehicles, etc
 
-(1) A Customs officer may question any or all of the following about any international cargo or domestic cargo:—
+(1) A Customs officer may question any or all of the following about any international cargo or domestic cargo:
 
 - (a) a person who, as an employee of an airline or shipping company, manages or carries out the receipt, handling, custody, or dispatch of international cargo or domestic cargo by that airline or shipping company:
 - (b) a person employed by the licensee of a Customs controlled area licensed for—
-  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) of this Act (including the holding of the goods while they are awaiting examination); or
+  - (i) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) (including the holding of the goods while they are awaiting examination); or
   - (ii) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft:
 - (c) a person (not being a person described in paragraph (a) or (b)) who is in a Customs controlled area licensed for a purpose described in paragraph (b)(i) or (ii).
 
-(2) A Customs officer may question any or all of the following about any cargo destined to be exported from New Zealand:—
+(2) A Customs officer may question any or all of the following about any cargo destined to be exported from New Zealand:
 
 - (a) a person who is the owner or operator of a vehicle that a Customs officer has reasonable cause to suspect has in or on it, or has within the previous 72 hours had in or on it, goods subject to the control of the Customs and in a Customs-approved secure package or in a package in relation to which a Customs seal has been used:
 - (b) a person who is the owner or occupier of premises that a Customs officer has reasonable cause to suspect have in or on them, or have within the previous 72 hours had in or on them, goods subject to the control of the Customs and in a Customs-approved secure package or in a package in relation to which a Customs seal has been used:
 - (c) a person employed by a person described in paragraph (a) or paragraph (b).
 
-(3) A question under subsection (2) about cargo destined to be exported from New Zealand may relate to any or all of the following:—
+(3) A question under subsection (2) about cargo destined to be exported from New Zealand may relate to any or all of the following:
 
 - (a) whether, and if so how, goods that are or were some or all of the cargo are or were packed in a package in relation to which a Customs seal was used or in a Customs-approved secure package in relation to which a seal, marking, substance, or device of the kind referred to in [section 53E(1)(b)](#DLM378447) was used:
 - (b) the transportation or storage of packages of the kind referred to in paragraph (a) at any time before they are or were exported:
@@ -4861,20 +4915,20 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 - (b) if required, produce for inspection such prescribed document as the officer may specify; or
 - (c) if the person is unable to produce the prescribed document specified, complete a declaration in the prescribed form.
 
-(3) A demand under paragraph (b) or (c) of subsection (2) of this section may be made of a person only for the purpose of enabling the Customs officer to establish that person's identity or that person's travel movements or that person's entitlement to air or sea travel for a domestic sector, or all of those.
+(3) A demand under paragraph (b) or (c) of subsection (2) may be made of a person only for the purpose of enabling the Customs officer to establish that person's identity or that person's travel movements or that person's entitlement to air or sea travel for a domestic sector, or all of those.
 
-(4) A document produced by a person to a Customs officer under subsection (2)(b) of this section shall be either—
+(4) A document produced by a person to a Customs officer under subsection (2)(b) shall be either—
 
 - (a) inspected immediately and returned to the person as soon as the inspection has concluded; or
-- (b) retained by the Customs officer for as long as is necessary to ascertain whether or not the Chief Executive wishes to exercise his or her power under [section 164](#DLM379242) of this Act to retain the document.
+- (b) retained by the Customs officer for as long as is necessary to ascertain whether or not the chief executive wishes to exercise his or her power under [section 164](#DLM379242) to retain the document.
 
 (5) This section is subject to [section 175B](#DLM379292).
 
-1966 No 19 s 218B, 1994 No 100 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md)
+1966 No 19 s 218B; 1994 No 100 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 147(5): inserted, on 6 March 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 147(5): added, on 6 March 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -4885,13 +4939,13 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 (1) A person to whom this section applies in accordance with [section 145A](#DLM378963) must, on demand by a Customs officer, produce documents that—
 
 - (a) are in the person's possession or control; and
-- (b) relate to the matters the person has been questioned about under section 145A.
+- (b) relate to the matters the person has been questioned about under [section 145A](#DLM378963).
 
 (2) When a person produces a document in response to a demand under subsection (1), a Customs officer may do any of the following things:
 
 - (a) inspect the document immediately and return it to the person when the officer has finished inspecting it:
 - (b) inspect the document and retain it for the length of the person's detention under [section 148A](#DLM378977):
-- (c) inspect the document and retain it for as long as necessary to ascertain whether or not the Chief Executive wishes to exercise his or her power under [section 164](#DLM379242) to retain the document:
+- (c) inspect the document and retain it for as long as necessary to ascertain whether or not the chief executive wishes to exercise his or her power under [section 164](#DLM379242) to retain the document:
 - (d) inspect the document and remove it for the purpose of making a copy under [section 165](#DLM379243):
 - (e) inspect the document and retain it under [section 166](#DLM379244).
 
@@ -4900,7 +4954,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 <details><summary>Amendment history</summary>
 
 - Section 147A: inserted, on 2 July 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 147A(3): inserted, on 6 March 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 147A(3): added, on 6 March 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -4910,7 +4964,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 (1) Where a Customs officer—
 
-- (a) is not satisfied that the answer to a question put to the person under [section 145](#DLM378960) of this Act is correct; or
+- (a) is not satisfied that the answer to a question put to the person under [section 145](#DLM378960) is correct; or
 - (b) has not been given an answer to a question put to the person under that section; or
 - (c) is not satisfied as to a reason or explanation given by the person in respect of goods that are or have been, or that the officer suspects are or have been, in that person's possession or under that person's control,—
 
@@ -4926,8 +4980,6 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 <details><summary>Amendment history</summary>
 
 - Section 148 heading: amended, on 2 July 2004, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 148(2): substituted, on 3 July 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/83-customs-and-excise-amendment-act-no-3-1998.md) of the Customs and Excise Amendment Act (No 3) 1998 (1998 No 83).
-- Section 148(2)(b)(v): inserted, on 22 November 2004, by [section 85](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319826) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
 - Section 148(2): substituted, on 6 March 2007, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
@@ -4936,11 +4988,11 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 148A Detention of person questioned under section 145A
 
-(1) A Customs officer may detain a person to whom this section applies in accordance with [section 145A](#DLM378963) for 1 or more of the following purposes:—
+(1) A Customs officer may detain a person to whom this section applies in accordance with [section 145A](#DLM378963) for 1 or more of the following purposes:
 
-- (a) to question him or her under section 145A:
-- (b) to enable the officer to make the inquiries that are necessary to establish whether an answer to a question asked under section 145A is correct:
-- (c) to obtain the attendance of, or make inquiries of, another Customs officer or an officer entitled to exercise a power to question, detain, or arrest a person under this Act or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) following the questioning of a person under section 145A.
+- (a) to question him or her under [section 145A](#DLM378963):
+- (b) to enable the officer to make the inquiries that are necessary to establish whether an answer to a question asked under [section 145A](#DLM378963) is correct:
+- (c) to obtain the attendance of, or make inquiries of, another Customs officer or an officer entitled to exercise a power to question, detain, or arrest a person under this Act or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) following the questioning of a person under [section 145A](#DLM378963).
 
 (2) A Customs officer may detain a person under subsection (1) for up to 12 hours.
 
@@ -4955,8 +5007,8 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 (5) A Customs officer may continue to detain a person under subsection (1) after the person is questioned under [section 145A](#DLM378963) if the Customs officer—
 
-- (a) is not satisfied that the person has correctly answered a question asked under section 145A; or
-- (b) is not satisfied that the person has given an answer to a question asked under section 145A; or
+- (a) is not satisfied that the person has correctly answered a question asked under [section 145A](#DLM378963); or
+- (b) is not satisfied that the person has given an answer to a question asked under [section 145A](#DLM378963); or
 - (c) has reasonable cause to suspect that the person questioned under that section has—
   - (i) committed an offence under [section 180(1)](#DLM379512) by not complying with [section 27](#DLM378213) or [section 30](#DLM378217); or
   - (ii) committed an offence under [section 98C(1)](../1961/43-crimes-act-1961.md#DLM328720) of the Crimes Act 1961.
@@ -4967,7 +5019,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 (8) In this section, unless the context otherwise requires,—
 
-**detain**, in relation to a person, includes to move the person to a Customs place or police station where the person may be, or may continue to be, questioned
+**detain**, in relation to a person, includes to move the person to a Customs place or Police station where the person may be, or may continue to be, questioned
 
 **further reasonable period** means a period no longer than is necessary in the circumstances for a Customs officer to do what is specified in subsection (1).
 
@@ -4984,10 +5036,10 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 (1) A Customs officer and, in the case of paragraph (b), a constable may detain a person who, the Customs officer or, if applicable, the constable believes on reasonable grounds is committing, or is about to commit, an offence under [section 180](#DLM379512) or [191(1)(e)](#DLM379534) by,—
 
 - (a) if a craft has arrived at a nominated Customs place or a Customs controlled area within that place under [section 24](#DLM378208), leaving or boarding the craft without the authority of a Customs officer before an inward report is made under [section 26](#DLM378210) (in contravention of section 24(2)); or
-- (b) if the person has arrived in New Zealand, not reporting forthwith to a Customs officer or a police station (in contravention of [section 27(1)](#DLM378213)); or
-- (c) if the person has arrived in New Zealand and reported to a Customs officer or a police station under section 27(1), leaving the Customs officer or police station to which he or she reported, despite a Customs officer or, if applicable, a constable requiring the person to remain for a reasonable time in order that the Customs officer or, if applicable, the member of police might exercise a power under this Act in relation to that person (in contravention of section 27(2)); or
+- (b) if the person has arrived in New Zealand, not reporting forthwith to a Customs officer or a Police station (in contravention of [section 27(1)](#DLM378213)); or
+- (c) if the person has arrived in New Zealand and reported to a Customs officer or a Police station under [section 27(1)](#DLM378213), leaving the Customs officer or Police station to which he or she reported, despite a Customs officer or, if applicable, a constable requiring the person to remain for a reasonable time in order that the Customs officer or, if applicable, the constable might exercise a power under this Act in relation to that person (in contravention of section 27(2)); or
 - (d) if the person is on board a craft that has arrived in New Zealand, not complying with any Customs direction concerning disembarkation (in contravention of [section 28(1)](#DLM378214)); or
-- (e) having disembarked from a craft that has arrived in New Zealand, leaving a Customs controlled area when the Customs requires the person to remain there for such reasonable time as is required to enable a Customs officer to exercise a power under this Act in relation to that person (in contravention of section 28(3)); or
+- (e) having disembarked from a craft that has arrived in New Zealand, leaving a Customs controlled area when the Customs requires the person to remain there for such reasonable time as is required to enable a Customs officer to exercise a power under this Act in relation to that person (in contravention of [section 28(3)](#DLM378214)); or
 - (f) if the person is required to comply with a direction given under [section 32B(3)](#DLM378225), failing to comply with that direction.
 
 (2) A Customs officer or, if applicable, a constable may only detain a person under subsection (1) for the purpose of ensuring the person's compliance with 1 or more of the provisions referred to in subsection (1).
@@ -5005,7 +5057,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - (a) being detained or further detained under another provision of this Act or under any other enactment if there are lawful grounds for that detention; or
 - (b) being arrested under [section 174](#DLM379279).
 
-(8) In this section, unless the context otherwise requires, **detention** includes the delivery of a person to a police station or the custody of a constable.
+(8) In this section, unless the context otherwise requires, **detention** includes the delivery of a person to a Police station or the custody of a constable.
 
 <details><summary>Amendment history</summary>
 
@@ -5013,8 +5065,9 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - Section 148B(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 148B(1): amended, on 17 September 2008, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 148B(1)(c): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148B(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 148B(1)(e): amended, on 6 March 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 148B(1)(f): inserted, on 6 March 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(1)(f): added, on 6 March 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 148B(2): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 148B(3): repealed, on 6 March 2007, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 148B(4): substituted, on 6 March 2007, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -5062,13 +5115,13 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - (b) a bailiff; or
 - (c) an employee or agent of a department of State
 
-**detention** includes the delivery of a person to a police station or into the custody of a constable.
+**detention** includes the delivery of a person to a Police station or into the custody of a constable.
 
 <details><summary>Amendment history</summary>
 
 - Section 148C: inserted, on 6 March 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 148C **another officer** paragraph (a): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 148C **detention**: amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148C(7) **another officer** paragraph (a): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148C(7) **detention**: amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
 
@@ -5084,9 +5137,8 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Section 149(6) to (8): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76),.
 - Section 149: substituted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- The heading to section 149: amended, on 2 July 2004, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149 heading: amended, on 2 July 2004, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149: amended, on 2 July 2004, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
@@ -5164,28 +5216,29 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 (1) A Customs officer or constable may immediately detain and search a person to whom this section applies if, and only if, the Customs officer or constable has reasonable grounds to believe that—
 
 - (a) the person has a dangerous item hidden or in clear view on or about his or her person; and
-- (b) the item poses a threat to the safety of the officer or member, or any other person; and
+- (b) the item poses a threat to the safety of the officer or constable, or any other person; and
 - (c) there is a need to act immediately in order to address that threat; and
 - (d) a search under [section 149A](#DLM379201) or [section 149B(1)](#DLM379205) would expose the Customs officer or constable, or any other person, to greater risk from the threat.
 
 (2) *\[Repealed\]*
 
-(3) If necessary, reasonable force may be used for either or both of the following purposes:—
+(3) If necessary, reasonable force may be used for either or both of the following purposes:
 
 - (a) to detain the person:
 - (b) to search the person.
 
 (4) To avoid doubt, a search may be conducted under this section whether or not the person has earlier been the subject of a search under [section 149A](#DLM379201) or [section 149B(1)](#DLM379205).
 
-(5) A customs officer or constable who undertakes a search under this section must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1) to,—
+(5) A Customs officer or constable who undertakes a search under this section must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1) to,—
 
-- (a) in the case of a customs officer, the Chief Executive; and
+- (a) in the case of a Customs officer, the chief executive; and
 - (b) in the case of a constable, the Commissioner of Police.
 
 <details><summary>Amendment history</summary>
 
 - Section 149BA: inserted, on 2 July 2004, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149BA(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149BA(1)(b): amended, on 8 December 2009, pursuant to [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149BA(1)(d): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149BA(2): repealed, on 6 March 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 149BA(5): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -5200,13 +5253,13 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 (1) A Customs officer or constable may seize any thing found on or about a person when carrying out a search under [section 149B(1), (2), or (3)](#DLM379205) that the Customs officer or constable has reasonable cause to suspect is—
 
-- (a) a thing described in section 149B(l)(a), (b), or (c); or
+- (a) a thing described in [section 149B(1)(a), (b), or (c)](#DLM379205); or
 - (b) a dangerous item.
 
 (1A) A Customs officer or constable may seize any thing found on or about a person when carrying out a search under [section 149BA](#DLM379207) that the Customs officer or constable has reasonable cause to suspect is—
 
 - (a) a dangerous item; or
-- (b) a thing described in [section 149B(l)(a), (b), or (c)](#DLM379205).
+- (b) a thing described in [section 149B(1)(a), (b), or (c)](#DLM379205).
 
 (2) Reasonable force may be used if it is necessary to seize the thing.
 
@@ -5224,18 +5277,18 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 149D Rights of persons detained under section 149B
 
-(1) A person detained under [section 149B(1), (2), or (3)](#DLM379205) must be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate (a “reviewer”).
+(1) A person detained under [section 149B(1), (2), or (3)](#DLM379205) must be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the chief executive, or before a Justice of the Peace or Community Magistrate (a **reviewer**).
 
-(2) If a person detained under section 149B(1), (2), or (3) asks to be taken before a reviewer, in accordance with subsection (1), the Customs officer, or constable, as the case may be, must immediately take the person before the reviewer.
+(2) If a person detained under [section 149B(1), (2), or (3)](#DLM379205) asks to be taken before a reviewer, in accordance with subsection (1), the Customs officer, or constable, as the case may be, must immediately take the person before the reviewer.
 
 (3) The reviewer before whom the person is taken may,—
 
 - (a) in the case of a person detained under [section 149B(1)](#DLM379205),—
-  - (i) if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be searched; or
-  - (ii) if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be released; or
-- (b) in the case of a person detained under section 149B(2) or (3),—
-  - (i) if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be searched; or
-  - (ii) if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(l)(a), (b), or (c), direct that the person be released.
+  - (i) if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be searched; or
+  - (ii) if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be released; or
+- (b) in the case of a person detained under [section 149B(2) or (3)](#DLM379205),—
+  - (i) if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be searched; or
+  - (ii) if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be released.
 
 <details><summary>Amendment history</summary>
 
@@ -5248,7 +5301,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 150 Access of Customs officers to Customs controlled area
 
-Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time of the day or night, enter any part of a Customs controlled area and examine goods in that area, and may, for that purpose, enter any other area that it is necessary to pass through.
+Subject to [section 173](#DLM379278), the Customs may, at any time of the day or night, enter any part of a Customs controlled area and examine goods in that area, and may, for that purpose, enter any other area that it is necessary to pass through.
 
 1966 No 19 s 94; 1986 No 44 s 11
 
@@ -5258,9 +5311,9 @@ Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time o
 
 (1) A Customs officer may examine, weigh, analyse, or test, or cause to be examined, weighed, analysed, or tested goods subject to the control of the Customs or goods that the officer has reasonable cause to suspect are subject to the control of the Customs, and may, for that purpose, open or cause to be opened any packages in which the goods are contained or suspected to be contained.
 
-(2) All reasonable expenses incurred by the Customs under subsection (1) of this section, are a debt due to the Crown by the importer or exporter or the owner of the goods, as the case may be, and are recoverable in the same manner as duty under this Act.
+(2) All reasonable expenses incurred by the Customs under subsection (1), are a debt due to the Crown by the importer or exporter or the owner of the goods, as the case may be, and are recoverable in the same manner as duty under this Act.
 
-(3) The powers conferred by subsection (1) of this section extend to the examination, weighing, analysing, or testing of a suitcase, pallet, bulk cargo container, or other package.
+(3) The powers conferred by subsection (1) extend to the examination, weighing, analysing, or testing of a suitcase, pallet, bulk cargo container, or other package.
 
 (4) The examination—
 
@@ -5283,9 +5336,10 @@ Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time o
 <details><summary>Amendment history</summary>
 
 - Section 151(4): substituted, on 2 July 2004, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 151(6): inserted, on 27 September 2001, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
-- Section 151(7) and (8): inserted, on 2 July 2004, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 151(6): added, on 27 September 2001, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 151(7): added, on 2 July 2004, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 151(7)(b): amended, on 8 December 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 151(8): added, on 2 July 2004, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5293,12 +5347,12 @@ Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time o
 
 #### 152 Examination of goods no longer subject to control of Customs
 
-(1) This section applies to goods that have ceased to be subject to the control of the Customs but that the Chief Executive has reasonable grounds to suspect are—
+(1) This section applies to goods that have ceased to be subject to the control of the Customs but that the chief executive has reasonable grounds to suspect are—
 
 - (a) goods in respect of which an offence against this Act has been committed; or
 - (b) goods that are forfeited to the Crown under [section 225](#DLM379912).
 
-(2) The Chief Executive may require a person who has, or who the Chief Executive believes has, possession or control of the goods to produce them for inspection by a Customs officer.
+(2) The chief executive may require a person who has, or who the chief executive believes has, possession or control of the goods to produce them for inspection by a Customs officer.
 
 (3) A Customs officer may exercise in respect of the goods all the powers given by [section 151](#DLM379218).
 
@@ -5306,6 +5360,8 @@ Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time o
 
 - (a) are goods in respect of which an offence against this Act has been committed; or
 - (b) are goods that are forfeited to the Crown under [section 225](#DLM379912).
+
+1966 No 19 s 204(1), (2)
 
 <details><summary>Amendment history</summary>
 
@@ -5317,9 +5373,9 @@ Subject to [section 173](#DLM379278) of this Act, the Customs may, at any time o
 
 #### 153 Accounting for goods
 
-The Chief Executive may, from time to time by notice in writing, require the licensee of a Customs controlled area to—
+The chief executive may, from time to time by notice in writing, require the licensee of a Customs controlled area to—
 
-- (a) account forthwith for goods that the Chief Executive believes have been entered into that Customs controlled area; and
+- (a) account forthwith for goods that the chief executive believes have been entered into that Customs controlled area; and
 - (b) produce any documents relating to the movement of goods into or out of that Customs controlled area.
 
 <a id="DLM379225"></a>
@@ -5332,11 +5388,11 @@ A Customs officer may require the licensee of a Customs controlled area to produ
 
 #### 155 Verification of entries
 
-(1) The Chief Executive may require from a person making entry of goods proof by declaration or the production of documents (in addition to any declaration or documents otherwise required by this Act or by regulations made under this Act) of the correctness of the entry, and may refuse to deliver the goods or to pass the entry before such proof is provided.
+(1) The chief executive may require from a person making entry of goods proof by declaration or the production of documents (in addition to any declaration or documents otherwise required by this Act or by regulations made under this Act) of the correctness of the entry, and may refuse to deliver the goods or to pass the entry before such proof is provided.
 
-(2) This section extends and applies to entries made pursuant to [section 70](#DLM378610) of this Act.
+(2) This section extends and applies to entries made pursuant to [section 70](#DLM378610).
 
-(3) Where the Chief Executive is not satisfied with the correctness of any entry in relation to any goods, or with any other aspect of the importation or exportation of those goods, as the case may be, he or she may detain the goods for a period that is reasonably necessary to enable the goods to be examined and, if necessary, to cause an investigation to be made, whether in New Zealand or elsewhere, into the importation or exportation, as the case may be, of those goods.
+(3) Where the chief executive is not satisfied with the correctness of any entry in relation to any goods, or with any other aspect of the importation or exportation of those goods, as the case may be, he or she may detain the goods for a period that is reasonably necessary to enable the goods to be examined and, if necessary, to cause an investigation to be made, whether in New Zealand or elsewhere, into the importation or exportation, as the case may be, of those goods.
 
 1966 No 19 s 20(1), (2); 1985 No 145 s 4
 
@@ -5344,13 +5400,13 @@ A Customs officer may require the licensee of a Customs controlled area to produ
 
 #### 155A Cancellation and amendment of entries
 
-(1) The Chief Executive may cancel or amend any entry required under this Act for the purpose of preventing duplication of entries or for the purpose of correcting any entry or any part of an entry.
+(1) The chief executive may cancel or amend any entry required under this Act for the purpose of preventing duplication of entries or for the purpose of correcting any entry or any part of an entry.
 
-(2) No cancellation or amendment of an entry by the Chief Executive in accordance with subsection (1) affects any penalty, liability to seizure, or criminal liability already accrued or incurred in respect of that entry by the person making it.
+(2) No cancellation or amendment of an entry by the chief executive in accordance with subsection (1) affects any penalty, liability to seizure, or criminal liability already accrued or incurred in respect of that entry by the person making it.
 
-(3) The Chief Executive may make a refund of duty in accordance with any cancellation or amendment of an entry.
+(3) The chief executive may make a refund of duty in accordance with any cancellation or amendment of an entry.
 
-(4) A person who is dissatisfied with a decision of the Chief Executive under subsection (3) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(4) A person who is dissatisfied with a decision of the chief executive under subsection (3) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 (5) Subsection (3) is subject to [section 111](#DLM378699).
 
@@ -5364,25 +5420,26 @@ A Customs officer may require the licensee of a Customs controlled area to produ
 
 #### 156 Securities for payment of duty
 
-(1) The Chief Executive may require and take securities of such kinds as may be prescribed for payment of duty.
+(1) The chief executive may require and take securities of such kinds as may be prescribed for payment of duty.
 
-(2) The Chief Executive may, pending the giving of the required security, refuse to pass an entry or to do any other act in relation to any matter in respect of which the security is required.
+(2) The chief executive may, pending the giving of the required security, refuse to pass an entry or to do any other act in relation to any matter in respect of which the security is required.
 
-(3) A security may be required in relation to a particular transaction, or in relation to transactions generally or to a class of transactions, and for such period and amount, and on such conditions as to penalty or otherwise, as the Chief Executive may direct.
+(3) A security may be required in relation to a particular transaction, or in relation to transactions generally or to a class of transactions, and for such period and amount, and on such conditions as to penalty or otherwise, as the chief executive may direct.
 
-(4) The security shall be in such form as the Chief Executive approves.
+(4) The security shall be in such form as the chief executive approves.
 
-(4A) If the Chief Executive is satisfied that the obligations for which any security given in accordance with this section have been fulfilled, the person who gave the security must be released from the conditions of the security as soon as possible.
+(4A) If the chief executive is satisfied that the obligations for which any security given in accordance with this section have been fulfilled, the person who gave the security must be released from the conditions of the security as soon as possible.
 
 (4B) Subsection (4A) is subject to [section 92](#DLM378670) and [section 116](#DLM378907).
 
-(5) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(5) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 229(1)–(3), (5); 1986 No 44 s 23
 
 <details><summary>Amendment history</summary>
 
-- Section 156(4A) and (4B): inserted, on 27 September 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 156(4A): inserted, on 27 September 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 156(4B): inserted, on 27 September 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 
 </details>
 
@@ -5390,11 +5447,11 @@ A Customs officer may require the licensee of a Customs controlled area to produ
 
 #### 157 New securities may be required
 
-(1) If at any time the Chief Executive is dissatisfied with the sufficiency of any security, he or she may require a new security in place of or in addition to the existing security.
+(1) If at any time the chief executive is dissatisfied with the sufficiency of any security, he or she may require a new security in place of or in addition to the existing security.
 
-(2) If the new security is not given, the Chief Executive may refuse to pass an entry or to do any other act in relation to any matter in respect of which the new security is required.
+(2) If the new security is not given, the chief executive may refuse to pass an entry or to do any other act in relation to any matter in respect of which the new security is required.
 
-(3) A person who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+(3) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
 1966 No 19 s 230; 1986 No 44 s 24
 
@@ -5410,16 +5467,16 @@ A Customs officer may require a person acting or holding himself or herself out 
 
 #### 159 Audit or examination of records
 
-(1) A Customs officer may at all reasonable times enter any premises or place where records are kept pursuant to [section 95](#DLM378675) of this Act and audit or examine those records either in relation to specific transactions or to the adequacy and integrity of the manual or electronic system or systems by which such records are created and stored.
+(1) A Customs officer may at all reasonable times enter any premises or place where records are kept pursuant to [section 95](#DLM378675) and audit or examine those records either in relation to specific transactions or to the adequacy and integrity of the manual or electronic system or systems by which such records are created and stored.
 
-(2) For the purposes of subsection (1) of this section, a Customs officer shall, subject to [section 173](#DLM379278) of this Act, have full and free access to all lands, buildings, and places and to all books, records, and documents, whether in the custody or under the control of the licensee, importer, or exporter, or any other person, for the purpose of inspecting any books, records, and documents and any property, process, or matter that the officer considers—
+(2) For the purposes of subsection (1), a Customs officer shall, subject to [section 173](#DLM379278), have full and free access to all lands, buildings, and places and to all books, records, and documents, whether in the custody or under the control of the licensee, importer, or exporter, or any other person, for the purpose of inspecting any books, records, and documents and any property, process, or matter that the officer considers—
 
 - (a) necessary or relevant for the purpose of collecting any duty under this Act or for the purpose of carrying out any other function lawfully conferred on the officer; or
 - (b) likely to provide any information otherwise required for the purposes of this Act or any of those functions.
 
 (3) The Customs officer may, without fee or reward, make extracts from or copies of any such books or documents.
 
-(4) Notwithstanding subsection (2) and subsection (3) of this section, a Customs officer shall not enter any private dwelling except with the consent of an occupier or owner thereof or pursuant to a warrant issued under this Act.
+(4) Notwithstanding subsection (2) and subsection (3), a Customs officer shall not enter any private dwelling except with the consent of an occupier or owner thereof or pursuant to a warrant issued under this Act.
 
 1966 No 19 s 215B; 1990 No 89 s 8
 
@@ -5432,9 +5489,9 @@ A Customs officer may require a person acting or holding himself or herself out 
 - (a) a Customs officer has reasonable cause to suspect that goods have been unlawfully imported, exported, manufactured, undervalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person intends to so import, export, manufacture, undervalue, enter, remove, or otherwise deal with any goods; or
 - (b) goods have been seized under this Act,—
 
-the Chief Executive may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
+the chief executive may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
 
-(2) In addition to the requirements of subsection (1) of this section, the Chief Executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
+(2) In addition to the requirements of subsection (1), the chief executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
 
 - (a) produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in that subsection; and
 - (b) answer any question concerning those documents, books, or records.
@@ -5445,9 +5502,9 @@ the Chief Executive may, by notice in writing, require that person or any person
 
 #### 161 Further powers in relation to documents
 
-(1) The Chief Executive may, by notice in writing, require a person, as and when specified in the notice,—
+(1) The chief executive may, by notice in writing, require a person, as and when specified in the notice,—
 
-- (a) to produce for inspection by a specified Customs officer documents or records that the Chief Executive considers necessary or relevant to—
+- (a) to produce for inspection by a specified Customs officer documents or records that the chief executive considers necessary or relevant to—
   - (i) an investigation under this Act; or
   - (ii) an audit under this Act; or
   - (iii) the recovery of a debt due and payable to the Crown under this Act:
@@ -5457,6 +5514,8 @@ the Chief Executive may, by notice in writing, require that person or any person
   - (ii) documents or records of the kind referred to in paragraph (a).
 
 (2) In this section, **person** includes an officer employed in, or in connection with, a government department, corporation, or local authority or, despite [section 75](../2006/69-evidence-act-2006.md#DLM393901) of the Evidence Act 2006, an officer employed in, or in connection with, a bank.
+
+1966 No 19 s 218(2)
 
 <details><summary>Amendment history</summary>
 
@@ -5469,7 +5528,7 @@ the Chief Executive may, by notice in writing, require that person or any person
 
 #### 162 Privilege in respect of confidential communications between legal practitioners and between legal practitioners and their clients
 
-(1) Subject to subsection (2) of this section, any information or document is, for the purposes of [sections 160](#DLM379234) and [161](#DLM379235) of this Act, privileged from disclosure if—
+(1) Subject to subsection (2), any information or document is, for the purposes of [sections 160](#DLM379234) and [161](#DLM379235), privileged from disclosure if—
 
 - (a) it is a confidential communication, whether oral or written, passing between—
   - (i) a legal practitioner in his or her professional capacity and another legal practitioner in that capacity; or
@@ -5482,7 +5541,7 @@ the Chief Executive may, by notice in writing, require that person or any person
 
 (2) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
-(3) Except as provided in subsection (1) of this section, no information or document shall, for the purposes of [sections 160](#DLM379234) and [161](#DLM379235) of this Act, be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and his or her client.
+(3) Except as provided in subsection (1), no information or document shall, for the purposes of [sections 160](#DLM379234) and [161](#DLM379235), be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and his or her client.
 
 (4) Where a person refuses to disclose any information or document on the ground that it is privileged under this section, a Customs officer or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may request the information or document to be produced to him or her.
 
@@ -5507,13 +5566,13 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 <a id="DLM379242"></a>
 
-#### 164 Chief Executive may take possession of and retain documents and records
+#### 164 Chief executive may take possession of and retain documents and records
 
-(1) The Chief Executive may take possession of and retain any document or record presented in connection with any entry or required to be produced under this Act.
+(1) The chief executive may take possession of and retain any document or record presented in connection with any entry or required to be produced under this Act.
 
-(2) Where the Chief Executive takes possession of a document or record under subsection (1) of this section, the Chief Executive shall, at the request of the person otherwise entitled to the document or record, provide that person with a copy of the document certified by or on behalf of the Chief Executive under the seal of the Customs as a true copy.
+(2) Where the chief executive takes possession of a document or record under subsection (1), the chief executive shall, at the request of the person otherwise entitled to the document or record, provide that person with a copy of the document certified by or on behalf of the chief executive under the seal of the Customs as a true copy.
 
-(3) Every copy so certified is admissible as evidence in all Courts as if it were the original.
+(3) Every copy so certified is admissible as evidence in all courts as if it were the original.
 
 1966 No 19 s 220(1)
 
@@ -5523,9 +5582,9 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 (1) Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that documents coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, he or she may remove the documents for the purpose of making copies.
 
-(2) Subject to [section 166](#DLM379244) of this Act, the documents must, as soon as practicable after copies of the documents have been taken, be returned to the person otherwise entitled to them.
+(2) Subject to [section 166](#DLM379244), the documents must, as soon as practicable after copies of the documents have been taken, be returned to the person otherwise entitled to them.
 
-(3) A copy of any such document certified by or on behalf of the Chief Executive under the seal of the Customs is admissible in evidence in all Courts as if it were the original.
+(3) A copy of any such document certified by or on behalf of the chief executive under the seal of the Customs is admissible in evidence in all courts as if it were the original.
 
 1966 No 19 s 220(2); 1983 No 41 s 17
 
@@ -5539,17 +5598,17 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 #### 166 Retention of documents and goods obtained during search
 
-(1) Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4) of this section, take possession of and retain the documents or goods.
+(1) Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4), take possession of and retain the documents or goods.
 
-(2) Where a Customs officer takes possession of a document under subsection (1) of this section, he or she shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Chief Executive under the seal of the Customs as a true copy.
+(2) Where a Customs officer takes possession of a document under subsection (1), he or she shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the chief executive under the seal of the Customs as a true copy.
 
-(3) Every copy so certified is admissible in evidence in all Courts as if it were the original.
+(3) Every copy so certified is admissible in evidence in all courts as if it were the original.
 
 (4) Where a Customs officer takes possession of and retains documents or goods under this section, the following provisions shall apply:
 
-- (a) in any proceedings for an offence relating to the documents or goods, the Court may order, either at the hearing or on a subsequent application, that the documents or goods be delivered to the person appearing to the Court to be entitled to them, or that they be otherwise disposed of in such manner and under such conditions as the Court thinks fit:
-- (b) a Customs officer may at any time, unless an order has been made under paragraph (a) of this subsection, return the documents or goods to the person from whom they were taken or apply to a District Court Judge for an order as to their disposal; and on any such application the District Court Judge may make any order that a Court may make under paragraph (a) of this subsection:
-- (c) if proceedings for an offence relating to the goods or documents are not brought within a period of 3 months after the date on which possession of the document or goods was taken, any person claiming to be entitled to the goods or documents may, after the expiration of that period, apply to a District Court Judge for an order that they be delivered to that person; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a Court may make under paragraph (a) of this subsection.
+- (a) in any proceedings for an offence relating to the documents or goods, the court may order, either at the hearing or on a subsequent application, that the documents or goods be delivered to the person appearing to the court to be entitled to them, or that they be otherwise disposed of in such manner and under such conditions as the court thinks fit:
+- (b) a Customs officer may at any time, unless an order has been made under paragraph (a), return the documents or goods to the person from whom they were taken or apply to a District Court Judge for an order as to their disposal; and on any such application the District Court Judge may make any order that a court may make under paragraph (a):
+- (c) if proceedings for an offence relating to the goods or documents are not brought within a period of 3 months after the date on which possession of the document or goods was taken, any person claiming to be entitled to the goods or documents may, after the expiration of that period, apply to a District Court Judge for an order that they be delivered to that person; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a court may make under paragraph (a).
 
 (5) Where a person is convicted in proceedings for an offence relating to documents or goods to which this section applies, and an order is made under this section, the operation of the order shall be suspended,—
 
@@ -5557,9 +5616,9 @@ Where a document in a foreign language is presented to a Customs officer in rela
 - (b) where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
 
-(6) Where the operation of any such order is suspended until the determination of the appeal, the Court determining the appeal may by order annul or vary the order made under this section; and that order, if annulled shall not take effect, and, if varied, shall take effect as so varied.
+(6) Where the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may by order annul or vary the order made under this section; and that order, if annulled shall not take effect, and, if varied, shall take effect as so varied.
 
-(7) In this section the term **Court** includes the High Court, and any reference to a District Court Judge includes a reference to a High Court Judge.
+(7) In this section the term **court** includes the High Court, and any reference to a District Court Judge includes a reference to a High Court Judge.
 
 1966 No 19 s 220; 1983 No 41 s 17
 
@@ -5619,7 +5678,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 166C Further provisions about detention under section 166A
 
-(1) Reasonable force may be used if it is necessary for any of the following purposes:—
+(1) Reasonable force may be used if it is necessary for any of the following purposes:
 
 - (a) to seize goods under [section 166A](#DLM379246):
 - (b) to detain goods under [section 166A](#DLM379246).
@@ -5628,7 +5687,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (3) Goods detained under [section 166A](#DLM379246) must be taken to such place of security as a Customs officer directs, and there detained, unless [section 166F](#DLM379257) applies.
 
-(4) Nothing in [section 166A](#DLM379246) limits or affects powers under the following enactments:—
+(4) Nothing in [section 166A](#DLM379246) limits or affects powers under the following enactments:
 
 - (a) the rest of this Act (for example, [Part 14](#DLM379910)):
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
@@ -5642,7 +5701,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 - Section 166C: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166C(3): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166C(4)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 166C(4)(d): amended, on 1 December 2009, by [section 181](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451416) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166C(4)(d): substituted, on 1 December 2009, by [section 181](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451416) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -5655,7 +5714,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 - (a) means the period of 7 days after the date on which the goods were seized and detained; and
 - (b) includes any extension of that period granted by the High Court under [section 166E](#DLM379255).
 
-(2) Goods seized and detained under [section 166A](#DLM379246) must be returned to the person from whom they were seized as soon as practicable after whichever of the following occurs first:—
+(2) Goods seized and detained under [section 166A](#DLM379246) must be returned to the person from whom they were seized as soon as practicable after whichever of the following occurs first:
 
 - (a) the completion of all relevant investigations, if they show that the goods are not tainted property:
 - (b) the expiry of the investigation period.
@@ -5679,12 +5738,12 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 166E Extension of 7-day period in section 166D(1)(a)
 
-(1) The 7-day period in [section 166D(1)(a)](#DLM379252) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
+(1) The 7-day period in [section 166D(1)(a)](#DLM379252) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
 - (a) that the good cause to suspect required by [section 166A(c)](#DLM379246) exists; and
 - (b) that the extension to be granted is necessary to enable investigations in or outside New Zealand in relation to the goods to be completed.
 
-(2) The application must be made in writing and served on the person from whom the goods were seized (if that person can be identified and located), and must include the following particulars:—
+(2) The application must be made in writing and served on the person from whom the goods were seized (if that person can be identified and located), and must include the following particulars:
 
 - (a) a description of the goods detained:
 - (b) the date on which the detention commenced:
@@ -5749,7 +5808,6 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 <details><summary>Amendment history</summary>
 
-- Section 167(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 167(1): substituted, on 8 January 2003, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
@@ -5760,13 +5818,13 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (1) Every search warrant shall authorise the Customs officer executing the warrant—
 
-- (a) to enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under [section 167(4)](#DLM379259) of this Act; and
+- (a) to enter and search the place or thing on 1 occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under [section 167(4)](#DLM379259); and
 - (b) to use such assistance as is reasonable in the circumstances; and
 - (c) to use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
 
 (2) Every search warrant authorises the officer executing the warrant to search for and seize any thing referred to in [section 167(1)](#DLM379259) and, while on the premises in accordance with the warrant, to seize either or both of the following:
 
-- (a) any other thing that the officer finds and has reasonable cause to suspect may be evidence of the commission of an offence in respect of which that officer could have obtained a warrant under section 167(1); or
+- (a) any other thing that the officer finds and has reasonable cause to suspect may be evidence of the commission of an offence in respect of which that officer could have obtained a warrant under [section 167(1)](#DLM379259); or
 - (b) any dangerous item in the circumstances described in [section 168A(2)](#DLM379268).
 
 (3) Every search warrant authorises the officer executing it—
@@ -5790,9 +5848,9 @@ A Customs officer may, without warrant, seize and detain goods if—
 - (a) to detain a person under subsection (3)(a):
 - (b) to search a person under subsection (3)(b).
 
-(5) A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate.
+(5) A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the chief executive, or before a Justice of the Peace or Community Magistrate.
 
-(6) Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5) of this section, the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
+(6) Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5), the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
 
 (7) The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
 
@@ -5803,7 +5861,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (9) A Customs officer or constable may seize any thing found in carrying out the search of the person that the Customs officer or constable has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
 
-(10) Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2) of this section.
+(10) Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2).
 
 1966 No 19 s 217; 1983 No 41 s 16
 
@@ -5811,11 +5869,17 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 - Section 168(2): substituted, on 6 March 2007, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 168(3): substituted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3A): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3B): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 168(3C): substituted, on 8 December 2009, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 1683A to 3D: inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(3D): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 168(4): substituted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 168(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 168(6): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 168(5) to (7): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(6): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 168(7)(b): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 168(9): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -5840,7 +5904,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (4) To avoid doubt, a search may be conducted under this section whether or not the person has earlier been the subject of a search under [section 168](#DLM379262).
 
-(5) A Customs officer who undertakes a search under this section must, within 3 working days of the search, give the Chief Executive a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2).
+(5) A Customs officer who undertakes a search under this section must, within 3 working days of the search, give the chief executive a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2).
 
 <details><summary>Amendment history</summary>
 
@@ -5856,10 +5920,10 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (2) If a Customs officer detains goods under subsection (1), he or she must—
 
-- (a) as soon as practicable, deliver those goods into the custody of the police; or
+- (a) as soon as practicable, deliver those goods into the custody of the Police; or
 - (b) comply with [section 170](#DLM379273) and retain those goods if the goods may be required for a proceeding under this Act.
 
-(3) Once goods have been delivered under subsection (2), responsibility for them passes from the Customs to the police.
+(3) Once goods have been delivered under subsection (2), responsibility for them passes from the Customs to the Police.
 
 (4) [Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies with any necessary modifications to goods detained under subsection (1).
 
@@ -5875,17 +5939,17 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (1) Every Customs officer executing a search warrant must produce it for inspection upon initial entry and in response to any reasonable request thereafter and, when requested by or on behalf of the owner or occupier, must provide a copy of the warrant no later than 7 days after the making of the request.
 
-(2) Subject to subsection (3) of this section, if the owner or occupier of the place being searched or the owner of the thing being searched, as the case may be, is not present at the time of the search, the Customs officer executing the warrant must leave in a prominent position at the place being searched or attached to the thing searched, as the case may be, a written notice stating the date and time of the execution of the warrant and the name of the officer in charge of the search.
+(2) Subject to subsection (3), if the owner or occupier of the place being searched or the owner of the thing being searched, as the case may be, is not present at the time of the search, the Customs officer executing the warrant must leave in a prominent position at the place being searched or attached to the thing searched, as the case may be, a written notice stating the date and time of the execution of the warrant and the name of the officer in charge of the search.
 
-(3) Where the officer executing the warrant believes that a notice under subsection (2) of this section would unduly prejudice subsequent investigations, that officer may refrain from leaving such notice and, in that event, must, within 7 days, apply to a Judge for confirmation of his or her decision.
+(3) Where the officer executing the warrant believes that a notice under subsection (2) would unduly prejudice subsequent investigations, that officer may refrain from leaving such notice and, in that event, must, within 7 days, apply to a Judge for confirmation of his or her decision.
 
-(4) If the Judge refuses to confirm the decision, the officer who executed the warrant must forthwith notify, or cause to be notified, the owner or occupier of the place searched or the owner of the thing searched, as the case may be, of the particulars referred to in subsection (2) of this section.
+(4) If the Judge refuses to confirm the decision, the officer who executed the warrant must forthwith notify, or cause to be notified, the owner or occupier of the place searched or the owner of the thing searched, as the case may be, of the particulars referred to in subsection (2).
 
 <a id="DLM379273"></a>
 
 #### 170 Duty to inform owner where thing seized
 
-(1) Except in any case to which [section 169(3)](#DLM379272) of this Act applies and continues to apply following a ruling under section 169(3) of this Act or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
+(1) Except in any case to which [section 169(3)](#DLM379272) applies and continues to apply following a ruling under section 169(3) or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
 
 (2) The person executing the warrant must inform the owner or occupier by—
 
@@ -5900,17 +5964,17 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 171 Emergency warrants
 
-(1) In any case where a District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) is satisfied, on an application made by a Customs officer, that circumstances exist that would justify the grant of a search warrant under [section 167](#DLM379259) of this Act, but the urgency of the situation requires that the search should begin before a warrant under that section could with all practicable diligence be obtained, the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) may, orally or in writing, grant an emergency warrant to the Customs officer making the application to search for and seize the thing that is believed to be in or on a particular place, premises, or thing.
+(1) In any case where a District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) is satisfied, on an application made by a Customs officer, that circumstances exist that would justify the grant of a search warrant under [section 167](#DLM379259), but the urgency of the situation requires that the search should begin before a warrant under that section could with all practicable diligence be obtained, the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) may, orally or in writing, grant an emergency warrant to the Customs officer making the application to search for and seize the thing that is believed to be in or on a particular place, premises, or thing.
 
-(2) Any application for an emergency warrant may be made orally, but otherwise every such application shall comply with the requirements of [section 167](#DLM379259) of this Act.
+(2) Any application for an emergency warrant may be made orally, but otherwise every such application shall comply with the requirements of [section 167](#DLM379259).
 
 (3) The Customs officer making the application shall, at the time of making the application, make a note in writing of the particulars of the application.
 
-(4) Where the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) grants the application for an emergency warrant, he or she shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the District Court Registry nearest to where the application is made, and shall, for the purposes of [section 167(1)](#DLM379259) of this Act, be deemed to be an application under that section. The District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) shall also make a note of the terms under which the emergency warrant is issued.
+(4) Where the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) grants the application for an emergency warrant, he or she shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the District Court Registry nearest to where the application is made, and shall, for the purposes of [section 167(1)](#DLM379259), be deemed to be an application under that section. The District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) shall also make a note of the terms under which the emergency warrant is issued.
 
-(5) Every Customs officer executing an emergency warrant must produce the note made in accordance with subsection (3) of this section for inspection upon initial entry and in response to any reasonable request thereafter and, when requested, must provide a copy of the note no later than 7 days after the making of the request.
+(5) Every Customs officer executing an emergency warrant must produce the note made in accordance with subsection (3) for inspection upon initial entry and in response to any reasonable request thereafter and, when requested, must provide a copy of the note no later than 7 days after the making of the request.
 
-(6) The provisions of [sections 168](#DLM379262), [169(2) to (4)](#DLM379272) and [170](#DLM379273) of this Act, so far as they are applicable and with the necessary modifications, shall apply to emergency warrants in the same manner as they apply to search warrants.
+(6) The provisions of [sections 168](#DLM379262), [169(2) to (4)](#DLM379272) and [170](#DLM379273), so far as they are applicable and with the necessary modifications, shall apply to emergency warrants in the same manner as they apply to search warrants.
 
 (7) Every emergency warrant shall remain valid for 6 hours from the time when the authorisation is given, and shall then expire.
 
@@ -5918,7 +5982,9 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 <details><summary>Amendment history</summary>
 
-- Sections 171(1), (4), and (8): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 171(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 171(4): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 171(8): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
 
@@ -5928,7 +5994,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (1) In exercising any power of boarding, entry, or search conferred by this Act, a Customs officer or any constable may have with him or her, and use for the purposes of searching, a dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
 
-(2) Nothing in this section applies to a search carried out on residential premises except pursuant to a warrant issued under [section 167](#DLM379259) or [171](#DLM379274) of this Act.
+(2) Nothing in this section applies to a search carried out on residential premises except pursuant to a warrant issued under [section 167](#DLM379259) or [171](#DLM379274).
 
 1966 No 19 s 217A; 1974 No 142 s 4
 
@@ -6015,7 +6081,6 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
 
 <details><summary>Amendment history</summary>
 
-- Section 175A: inserted, on 9 October 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 175A: substituted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
@@ -6026,17 +6091,17 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
 
 (1) In this section—
 
-**false,** in relation to a travel document, means that the travel document contains information purporting to relate to the person to whom it was issued (being information supplied by or on behalf of the person as part of or in connection with the person's application for the document) that—
+**false**, in relation to a travel document, means that the travel document contains information purporting to relate to the person to whom it was issued (being information supplied by or on behalf of the person as part of or in connection with the person's application for the document) that—
 
 - (a) is false; or
 - (b) relates in fact to some other person
 
-**forged,** in relation to a travel document, means that the travel document—
+**forged**, in relation to a travel document, means that the travel document—
 
 - (a) has not been issued by the government by which it purports to have been issued; or
 - (b) has been altered without authority
 
-**misused,** in relation to a travel document, means that the travel document has been, is being, or is intended to be used for the purposes of identification by a person who is not the person in respect of whom the document was issued
+**misused**, in relation to a travel document, means that the travel document has been, is being, or is intended to be used for the purposes of identification by a person who is not the person in respect of whom the document was issued
 
 **travel document** means any document that is or purports to be—
 
@@ -6222,7 +6287,7 @@ any Customs officer in the execution of his or her duties or a person acting in 
 
 (1) Every person commits an offence who, without the permission of a Customs officer, enters into, or remains in when directed by a Customs officer to leave, a Customs controlled area licensed for—
 
-- (a) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) of this Act (including the holding of the goods while they are awaiting examination); or
+- (a) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](#DLM379218) (including the holding of the goods while they are awaiting examination); or
 - (b) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand; or
 - (c) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft,—
 
@@ -6255,7 +6320,7 @@ when that area is being, or is about to be, used for any of the purposes for whi
 
 - (a) by any means knowingly falsifies any record or information stored in any Customs computerised entry processing system; or
 - (b) knowingly damages or impairs any Customs computerised entry processing system; or
-- (c) knowingly damages or impairs any duplicate tape or disc or other medium on which any information obtained from a Customs computerised entry processing system is held or stored otherwise than with the permission of the Chief Executive.
+- (c) knowingly damages or impairs any duplicate tape or disc or other medium on which any information obtained from a Customs computerised entry processing system is held or stored otherwise than with the permission of the chief executive.
 
 (2) Every person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $25,000.
 
@@ -6263,7 +6328,7 @@ when that area is being, or is about to be, used for any of the purposes for whi
 
 #### 184 Offences in relation to security of, or unauthorised use of, unique user identifiers
 
-(1) A registered user of a Customs computerised entry processing system who fails to comply with or acts in contravention of any condition imposed by the Chief Executive relating to the security of that registered user's unique user identifier commits an offence.
+(1) A registered user of a Customs computerised entry processing system who fails to comply with or acts in contravention of any condition imposed by the chief executive relating to the security of that registered user's unique user identifier commits an offence.
 
 (2) A person who,—
 
@@ -6287,7 +6352,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 (2) It is a defence to a prosecution for an offence against this section if the person proves that he or she did not, when required to answer the question, have the information required to answer the question in his or her knowledge, possession, or control, or honestly and reasonably believed that the answer he or she gave was, in all the circumstances, correct at that time.
 
-(3) It is not a reasonable excuse for the purposes of subsection (1)(a) of this section if a person fails or refuses to answer a question on the ground that to answer the question would or might incriminate or tend to incriminate that person.
+(3) It is not a reasonable excuse for the purposes of subsection (1)(a) if a person fails or refuses to answer a question on the ground that to answer the question would or might incriminate or tend to incriminate that person.
 
 (4) Every person who commits an offence against this section is liable on conviction,—
 
@@ -6319,7 +6384,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 (1) Every person commits an offence who fails or refuses to produce or account for any goods when required to do so under section [152(2)](#DLM379222) or [section 153](#DLM379224) or [section 154](#DLM379225).
 
-(2) It is a defence to a prosecution for an offence against this section if the person proves that he or she did not have possession or control of the goods or was otherwise unable, for good reason, to comply with the Chief Executive's requirements.
+(2) It is a defence to a prosecution for an offence against this section if the person proves that he or she did not have possession or control of the goods or was otherwise unable, for good reason, to comply with the chief executive's requirements.
 
 (3) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
@@ -6336,7 +6401,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 #### 188 Failure to comply with requisition
 
-(1) Every person commits an offence who fails or refuses to comply with a requirement of the Chief Executive under [section 160](#DLM379234) or [section 161](#DLM379235) of this Act.
+(1) Every person commits an offence who fails or refuses to comply with a requirement of the chief executive under [section 160](#DLM379234) or [section 161](#DLM379235).
 
 (2) It is a defence to a prosecution for an offence against this section if the defendant proves that he or she did not have possession or control of the documents or information or did not have knowledge of the relevant documents, books, or records.
 
@@ -6354,9 +6419,11 @@ to authenticate a transmission of information to the Customs computerised entry 
 (1) A person commits an offence who—
 
 - (a) fails or refuses to remain at the place that is being searched under [section 168(1)(a)](#DLM379262) until the earlier of the events specified in section 168(3A)(a) and (b); or
-- (b) fails or refuses to remain at the place where that person is being searched under section 168(3)(b) until that search is completed.
+- (b) fails or refuses to remain at the place where that person is being searched under [section 168(3)(b)](#DLM379262) until that search is completed.
 
 (2) Every person who commits an offence against this section is liable on conviction to a term of imprisonment not exceeding 3 months, or to a fine not exceeding $1,000, or both.
+
+1998 No 110 s 59(1)(a)
 
 <details><summary>Amendment history</summary>
 
@@ -6370,7 +6437,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 #### 189 Use of area without licence
 
-(1) Every person who contravenes [section 10](#DLM378162) of this Act commits an offence.
+(1) Every person who contravenes [section 10](#DLM378162) commits an offence.
 
 (2) Every person who commits an offence against this section is liable on conviction,—
 
@@ -6381,7 +6448,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 #### 190 Failure to comply with conditions of licence
 
-(1) Every person commits an offence who fails to comply with, or acts in contravention of, any term, condition, or restriction subject to which a licence has been granted under [section 12](#DLM378164) of this Act.
+(1) Every person commits an offence who fails to comply with, or acts in contravention of, any term, condition, or restriction subject to which a licence has been granted under [section 12](#DLM378164).
 
 (2) Every person who commits an offence against this section is liable on conviction,—
 
@@ -6404,33 +6471,33 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 - (a) being the person in charge of any craft, fails to comply with any of the following requirements in [section 21(1)](#DLM378199) (which relates to advice of arrival):
   - (i) to give advance notice of any or all of the matters prescribed; or
-  - (ii) to give advance notice in the form and manner approved in writing by the Chief Executive; or
+  - (ii) to give advance notice in the form and manner approved in writing by the chief executive; or
   - (iii) to give advance notice within the time prescribed; or
   - (iv) to proceed to a Customs place; or
   - (v) to proceed as directed by a Customs officer:
 - (b) being the person in charge of, or the owner of, or a member of the crew of, or a passenger on, any craft,—
-  - (i) refuses to answer any question put to that person by a Customs officer under subsection (2)(a) of section 22 of this Act (which relates to a requirement to answer questions) or knowingly gives a false answer to the question; or
+  - (i) refuses to answer any question put to that person by a Customs officer under subsection (2)(a) of [section 22](#DLM378201) (which relates to a requirement to answer questions) or knowingly gives a false answer to the question; or
   - (ii) fails to comply with any request made under subsection (2)(b) of that section:
-- (c) being the master of a ship, fails to comply with any direction of a Customs officer under subsection (1) or subsection (4) of section 23 of this Act (which relates to the bringing to of a ship), or fails to comply with subsection (3) of that section:
-- (d) being the person in charge of any craft, fails to comply with [section 24(1)](#DLM378208) of this Act (which relates to the arrival of craft at a nominated Customs place only):
-- (e) being a member of the crew of, or a passenger on, any craft, or being any other person (other than a Customs officer), acts in contravention of [section 24(2)](#DLM378208) of this Act:
-- (f) being a person in charge of any craft, fails to comply with, or acts in contravention of, [section 25(2)](#DLM378209) of this Act (which relates to craft arriving at a place other than a nominated Customs place):
-- (g) being a member of the crew of, or a passenger on, any craft, acts in contravention of [section 24(3) or (4)](#DLM378208) of this Act:
+- (c) being the master of a ship, fails to comply with any direction of a Customs officer under subsection (1) or subsection (4) of [section 23](#DLM378207) (which relates to the bringing to of a ship), or fails to comply with subsection (3) of that section:
+- (d) being the person in charge of any craft, fails to comply with [section 24(1)](#DLM378208) (which relates to the arrival of craft at a nominated Customs place only):
+- (e) being a member of the crew of, or a passenger on, any craft, or being any other person (other than a Customs officer), acts in contravention of [section 24(2)](#DLM378208):
+- (f) being a person in charge of any craft, fails to comply with, or acts in contravention of, [section 25(2)](#DLM378209) (which relates to craft arriving at a place other than a nominated Customs place):
+- (g) being a member of the crew of, or a passenger on, any craft, acts in contravention of [section 25(3) or (4)](#DLM378209):
 - (h) being the person in charge of or the owner of any craft,—
-  - (i) fails to comply with subsection (2)(a) of [section 26](#DLM378210) of this Act (which relates to inward reports); or
+  - (i) fails to comply with subsection (2)(a) of [section 26](#DLM378210) (which relates to inward reports); or
   - (ii) fails to obey a Customs direction given under subsection (2)(b) of that section.
 
-(2) Every person who commits an offence against paragraph (a), (c), or (d) of subsection (1) of this section is liable on conviction,—
+(2) Every person who commits an offence against paragraph (a), (c), or (d) of subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
 - (b) in the case of a body corporate, to a fine not exceeding $75,000.
 
-(3) Every person who commits an offence against subsection (1)(b) of this section is liable on conviction,—
+(3) Every person who commits an offence against subsection (1)(b) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
-(4) Every person who commits an offence against paragraph (e), (f), (g), or (h) of subsection (1) of this section is liable on conviction to a fine not exceeding $5,000.
+(4) Every person who commits an offence against paragraph (e), (f), (g), or (h) of subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
@@ -6446,7 +6513,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 (1) If—
 
-- (a) an inward report delivered pursuant to [section 26](#DLM378210) of this Act is erroneous, misleading, or defective in any material particular; or
+- (a) an inward report delivered pursuant to [section 26](#DLM378210) is erroneous, misleading, or defective in any material particular; or
 - (b) a document delivered in support of the report is not genuine or is erroneous or misleading,—
 
 the person in charge of the craft and the owner of the craft each commits an offence.
@@ -6464,18 +6531,18 @@ the person in charge of the craft and the owner of the craft each commits an off
 
 (1) Every person commits an offence who,—
 
-- (a) being the person in charge of any craft, contravenes [section 33](#DLM378240) of this Act (which relates to clearance of craft):
+- (a) being the person in charge of any craft, contravenes [section 33](#DLM378240) (which relates to clearance of craft):
 - (b) being the person in charge of any craft,—
   - (i) fails to comply with [section 34(a)](#DLM378241) (which relates to outward reports); or
-  - (ii) refuses to answer any question put to that person by a Customs officer under section 34(b) or knowingly gives a false answer to the question; or
-  - (iii) fails to produce any documents required by a Customs officer under section 34(c):
-- (c) being a person in charge of or a member of the crew, of any craft, fails to comply with [section 35](#DLM378246) of this Act (which relates to boarding of outward craft):
-- (d) being a person in charge of any craft, fails to comply with a demand made by a Customs officer under [section 36](#DLM378247) of this Act (which relates to the production of a certificate of clearance), or refuses to answer any question put to that person under that section or knowingly gives a false answer to the question:
+  - (ii) refuses to answer any question put to that person by a Customs officer under [section 34(b)](#DLM378241) or knowingly gives a false answer to the question; or
+  - (iii) fails to produce any documents required by a Customs officer under [section 34(c)](#DLM378241):
+- (c) being a person in charge of or a member of the crew, of any craft, fails to comply with [section 35](#DLM378246) (which relates to boarding of outward craft):
+- (d) being a person in charge of any craft, fails to comply with a demand made by a Customs officer under [section 36](#DLM378247) (which relates to the production of a certificate of clearance), or refuses to answer any question put to that person under that section or knowingly gives a false answer to the question:
 - (e) being a person in charge of any craft, acts in contravention of [section 37](#DLM378248) (which relates to the departure of craft only from a Customs place).
 
-(2) Every person who commits an offence against paragraph (a), (c), or (e) of subsection (1) of this section is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000.
+(2) Every person who commits an offence against paragraph (a), (c), or (e) of subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000.
 
-(3) Every person who commits an offence against paragraphs (b) or (d) of subsection (1) of this section is liable on conviction to a fine not exceeding $5,000.
+(3) Every person who commits an offence against paragraphs (b) or (d) of subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
@@ -6489,7 +6556,7 @@ the person in charge of the craft and the owner of the craft each commits an off
 
 (1) If—
 
-- (a) an outward report delivered pursuant to [section 34](#DLM378241) of this Act is erroneous, misleading, or defective in any material particular; or
+- (a) an outward report delivered pursuant to [section 34](#DLM378241) is erroneous, misleading, or defective in any material particular; or
 - (b) any document delivered in support of the report is not genuine or is erroneous or misleading,—
 
 the person in charge of the craft and the owner of the craft each commits an offence.
@@ -6568,7 +6635,7 @@ the person in charge and the owner of the craft each commits an offence.
 
 #### 198 Interference with cargo
 
-(1) If at any time after any craft carrying goods from a point outside New Zealand arrives within New Zealand, and before a report is made in accordance with [section 26](#DLM378210) of this Act,—
+(1) If at any time after any craft carrying goods from a point outside New Zealand arrives within New Zealand, and before a report is made in accordance with [section 26](#DLM378210),—
 
 - (a) any cargo is interfered with; or
 - (b) any alteration is made in the storage of goods carried, so as to facilitate the unloading of any of the goods before the report has been made; or
@@ -6576,9 +6643,9 @@ the person in charge and the owner of the craft each commits an offence.
 
 the person so acting and the person in charge of the craft each commits an offence.
 
-(2) Subsection (1) of this section does not apply if the act—
+(2) Subsection (1) does not apply if the act—
 
-- (a) was authorised by the Chief Executive or a Customs officer; or
+- (a) was authorised by the chief executive or a Customs officer; or
 - (b) was required by any statutory or other requirement relating to navigation; or
 - (c) was compelled by accident, stress of weather, or other necessity.
 
@@ -6590,7 +6657,7 @@ the person so acting and the person in charge of the craft each commits an offen
 
 #### 199 Unloading goods without authorisation
 
-(1) Every person who acts in contravention of [section 43](#DLM378416) of this Act commits an offence.
+(1) Every person who acts in contravention of [section 43](#DLM378416) commits an offence.
 
 (2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
@@ -6604,12 +6671,12 @@ the person so acting and the person in charge of the craft each commits an offen
 
 - (a) fails to comply with subsection (1) or subsection (4) of [section 18](#DLM378170) (which relates to Customs facilities in Customs controlled areas):
 - (ab) fails to comply with subsection (1) or subsection (3) of [section 19H](#DLM378172) (which relates to Customs facilities in CASEs):
-- (b) acts in contravention of [section 46](#DLM378421) of this Act (which relates to transportation of imported goods):
-- (c) acts in contravention of [section 47](#DLM378422) of this Act (which relates to the removal of goods from a Customs controlled area):
-- (d) takes goods out of a Customs controlled area or does any act in relation to goods taken out of a Customs controlled area that constitutes a contravention of the permission granted by the Chief Executive under [section 48](#DLM378423) of this Act (which relates to the temporary removal of goods from a Customs controlled area):
-- (e) manufactures any excisable goods in contravention of [section 68](#DLM378608) of this Act (which relates to manufacture of excisable goods).
+- (b) acts in contravention of [section 46](#DLM378421) (which relates to transportation of imported goods):
+- (c) acts in contravention of [section 47](#DLM378422) (which relates to the removal of goods from a Customs controlled area):
+- (d) takes goods out of a Customs controlled area or does any act in relation to goods taken out of a Customs controlled area that constitutes a contravention of the permission granted by the chief executive under [section 48](#DLM378423) (which relates to the temporary removal of goods from a Customs controlled area):
+- (e) manufactures any excisable goods in contravention of [section 68](#DLM378608) (which relates to manufacture of excisable goods).
 
-(2) Every person who commits an offence against paragraphs (a) to (d) of subsection (1) of this section (other than an offence under paragraphs (b) to (d) involving goods that are tobacco) is liable on conviction,—
+(2) Every person who commits an offence against paragraphs (a) to (d) of subsection (1) (other than an offence under paragraphs (b) to (d) involving goods that are tobacco) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
@@ -6619,7 +6686,7 @@ the person so acting and the person in charge of the craft each commits an offen
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $20,000, or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(3) Every person who commits an offence against paragraph (e) of subsection (1) of this section (other than an offence relating to goods that are tobacco) is liable on conviction,—
+(3) Every person who commits an offence against paragraph (e) of subsection (1) (other than an offence relating to goods that are tobacco) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000; or
@@ -6664,14 +6731,14 @@ the person so acting and the person in charge of the craft each commits an offen
 
 <a id="DLM379554"></a>
 
-#### 202 Contravention of direction of Chief Executive under section 97
+#### 202 Contravention of direction of chief executive under section 97
 
-(1) Any purchaser who, except with the consent of the Chief Executive, takes any action in contravention of a direction given by the Chief Executive under [section 97(5)](#DLM378681) of this Act, commits an offence and is liable on conviction,—
+(1) Any purchaser who, except with the consent of the chief executive, takes any action in contravention of a direction given by the chief executive under [section 97(5)](#DLM378681), commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
-(2) Any purchaser who, knowingly and without the consent of the Chief Executive, takes any action in contravention of a direction given by the Chief Executive under [section 97(5)](#DLM378681) of this Act, commits an offence and is liable on conviction,—
+(2) Any purchaser who, knowingly and without the consent of the chief executive, takes any action in contravention of a direction given by the chief executive under [section 97(5)](#DLM378681), commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $15,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
@@ -6686,19 +6753,19 @@ the person so acting and the person in charge of the craft each commits an offen
 - (a) fails to make an entry required under this Act:
 - (b) makes an entry required under this Act that is erroneous or defective in a material particular.
 
-(2) It is a defence to a prosecution for an offence against subsection (1) of this section if the person proves—
+(2) It is a defence to a prosecution for an offence against subsection (1) if the person proves—
 
-- (a) that, in the case of a prosecution for an offence against subsection (1)(a) of this section, the person took all reasonable steps to ensure that an entry was made; or
-- (b) that, in the case of a prosecution for an offence against subsection (1)(b) of this section, the person took all reasonable steps to ensure that the entry was not erroneous or defective.
+- (a) that, in the case of a prosecution for an offence against subsection (1)(a), the person took all reasonable steps to ensure that an entry was made; or
+- (b) that, in the case of a prosecution for an offence against subsection (1)(b), the person took all reasonable steps to ensure that the entry was not erroneous or defective.
 
-(3) Every person who commits an offence against subsection (1) of this section is liable on conviction,—
+(3) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $1,000:
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
 
 (4) Every person commits an offence who is concerned in the making of an entry that the person knows is erroneous or defective in a material particular.
 
-(5) Every person who commits an offence against subsection (4) of this section is liable on conviction,—
+(5) Every person who commits an offence against subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
@@ -6716,12 +6783,12 @@ the person so acting and the person in charge of the craft each commits an offen
 - (b) produces or delivers to a Customs officer any document that is not genuine:
 - (c) produces or delivers to a Customs officer any document that is erroneous in any material particular.
 
-(2) It is a defence to a prosecution for an offence against subsection (1) of this section if the person proves that the person took all reasonable steps to ensure—
+(2) It is a defence to a prosecution for an offence against subsection (1) if the person proves that the person took all reasonable steps to ensure—
 
 - (a) that the declaration, statement, or document, as the case may be, was not erroneous; or
-- (b) in the case of a prosecution for an offence against subsection (1)(b) of this section, that the document was genuine.
+- (b) in the case of a prosecution for an offence against subsection (1)(b), that the document was genuine.
 
-(3) Every person who commits an offence against subsection (1) of this section is liable on conviction,—
+(3) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $1,000:
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
@@ -6732,7 +6799,7 @@ the person so acting and the person in charge of the craft each commits an offen
 - (b) produces or delivers to a Customs officer any document that is not genuine, knowing that it is not genuine:
 - (c) produces or delivers to a Customs officer any document that is erroneous in any material particular, knowing that it is erroneous.
 
-(5) Every person who commits an offence against subsection (4) of this section is liable on conviction,—
+(5) Every person who commits an offence against subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
@@ -6742,9 +6809,9 @@ the person so acting and the person in charge of the craft each commits an offen
 
 #### 205 Offences in relation to records
 
-(1) Every person commits an offence who fails to keep records that are required to be kept by [section 95](#DLM378675) of this Act.
+(1) Every person commits an offence who fails to keep records that are required to be kept by [section 95](#DLM378675).
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of the first conviction of that person, to a fine not exceeding $2,000:
 - (b) in the case of the second conviction, to a fine not exceeding $4,000:
@@ -6752,10 +6819,10 @@ the person so acting and the person in charge of the craft each commits an offen
 
 (3) Every person commits an offence who—
 
-- (a) fails without reasonable excuse to make available to the Customs, on the request of a Customs officer, the records that are required to be kept by [section 95](#DLM378675) of this Act:
+- (a) fails without reasonable excuse to make available to the Customs, on the request of a Customs officer, the records that are required to be kept by [section 95](#DLM378675):
 - (b) fails, when requested by a Customs officer, to operate any mechanical, or electronic device on which any records are, or information is, stored for the purpose of enabling the Customs officer to obtain those records or that information.
 
-(4) Every person who commits an offence against subsection (3) of this section is liable on conviction,—
+(4) Every person who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in the case of the first conviction of that person, to a fine not exceeding $2,000:
 - (b) in the case of the second conviction of that person, to a fine not exceeding $4,000:
@@ -6763,9 +6830,9 @@ the person so acting and the person in charge of the craft each commits an offen
 
 (5) Every person commits an offence who, with intent to defeat the purposes of this Act, destroys, alters, or conceals any book, document, or record required to be kept under this Act, or sends or attempts to send out of New Zealand any such book, document, or record.
 
-(6) Every person who commits an offence under subsection (5) of this section is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
+(6) Every person who commits an offence under subsection (5) is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
 
-(7) If, in any prosecution for an offence alleged to have been committed against subsection (5) of this section, it is proved that the person charged with the offence has destroyed, altered, or concealed any book, document, or record, or has sent, or attempted to send, out of New Zealand, any such book, document, or record, it shall be presumed in the absence of evidence to the contrary that in so doing that person intended to defeat the purposes of this Act.
+(7) If, in any prosecution for an offence alleged to have been committed against subsection (5), it is proved that the person charged with the offence has destroyed, altered, or concealed any book, document, or record, or has sent, or attempted to send, out of New Zealand, any such book, document, or record, it shall be presumed in the absence of evidence to the contrary that in so doing that person intended to defeat the purposes of this Act.
 
 <a id="DLM379558"></a>
 
@@ -6797,7 +6864,7 @@ the person so acting and the person in charge of the craft each commits an offen
 
 (1) This section applies to a person if the person is a person concerned in the movement of goods, persons, or craft (as defined in [section 38A](#DLM378254)).
 
-(2) The person must not disclose to another person who is not the Chief Executive, a Customs Officer, or an agent or employee of the person—
+(2) The person must not disclose to another person who is not the chief executive, a Customs officer, or an agent or employee of the person—
 
 - (a) whether the person is a person to whom [section 38D](#DLM378268) or [section 38E](#DLM378270) applies; or
 - (b) whether the person has been exempted from complying with obligations under that section.
@@ -6864,12 +6931,12 @@ For the purposes of this Act,—
 
 - (a) imports into New Zealand or unships or lands in New Zealand goods the importation of which is prohibited by or under [section 54](#DLM378460); or
 - (b) exports, or transports with intent to export, goods from New Zealand the exportation of which is prohibited by or under [section 56](#DLM378465); or
-- (c) is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) of this subsection applies; or
-- (ca) fails, in breach of section 56(2F), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)(c); or
-- (d) without lawful justification or excuse, removes from a Customs controlled area imported goods the importation of which is prohibited by or under section 54; or
-- (e) is knowingly concerned or conspires, in the removal from a Customs controlled area of goods (other than objectionable publications) the importation of which is prohibited by or under section 54; or
-- (f) commits a breach of, or fails to comply with, a term or condition on or subject to which a licence, permit, or consent has been granted, under an Order in Council made under section 54(2) or section 56(2) of this Act; or
-- (g) is knowingly concerned in a breach or failure to comply to which paragraph (f) of this subsection applies.
+- (c) is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
+- (ca) fails, in breach of [section 56(2F)](#DLM378465), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)(c); or
+- (d) without lawful justification or excuse, removes from a Customs controlled area imported goods the importation of which is prohibited by or under [section 54](#DLM378460); or
+- (e) is knowingly concerned or conspires, in the removal from a Customs controlled area of goods (other than objectionable publications) the importation of which is prohibited by or under [section 54](#DLM378460); or
+- (f) commits a breach of, or fails to comply with, a term or condition on or subject to which a licence, permit, or consent has been granted, under an Order in Council made under [section 54(2)](#DLM378460) or [section 56(2)](#DLM378465); or
+- (g) is knowingly concerned in a breach or failure to comply to which paragraph (f) applies.
 
 (1A) Every person commits an offence who—
 
@@ -6881,18 +6948,18 @@ For the purposes of this Act,—
 - (a) the importation of which is prohibited by or under [section 54](#DLM378460); or
 - (b) the exportation of which is prohibited by or under [section 56](#DLM378465).
 
-(2) Every person who commits an offence against any of paragraphs (c), (e), or (g) of subsection (1) of this section is liable on conviction,—
+(2) Every person who commits an offence against any of paragraphs (c), (e), or (g) of subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
 - (c) in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
 
-(3) Every person who commits an offence against paragraph (a), (b), (ca), (d), or (f) of subsection (1) of this section is liable on conviction,—
+(3) Every person who commits an offence against paragraph (a), (b), (ca), (d), or (f) of subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate to a fine not exceeding $10,000.
 
-(4) It is not a defence in a prosecution for an offence referred to in subsection (3) of this section that the defendant had no knowledge or no reasonable cause to believe that the goods in respect of which the offence was committed were prohibited imports or prohibited exports, as the case may be.
+(4) It is not a defence in a prosecution for an offence referred to in subsection (3) that the defendant had no knowledge or no reasonable cause to believe that the goods in respect of which the offence was committed were prohibited imports or prohibited exports, as the case may be.
 
 (4A) However, it is a defence in a prosecution for an offence relating to an export of goods prohibited by or under [section 56(1)(c)](#DLM378465) if the defendant proves that, through no fault of the relevant exporter, the relevant exporter did not actually receive the Secretary's notice of the prohibition sent under section 56(2D).
 
@@ -6901,7 +6968,7 @@ For the purposes of this Act,—
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(6) [Section 132A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of the Films, Videos, and Publications Classification Act 1993 (which specifies an aggravating factor to be taken into account in sentencing, etc, for certain publications offences) applies to an offence against subsection (1A) of this section, and an offence of that kind is also a relevant offence as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act (which relates to extraterritorial jurisdiction).
+(6) [Section 132A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of the Films, Videos, and Publications Classification Act 1993 (which specifies an aggravating factor to be taken into account in sentencing, etc, for certain publications offences) applies to an offence against subsection (1A) of this section, and an offence of that kind is also a **relevant offence** as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act (which relates to extraterritorial jurisdiction).
 
 1966 No 19 ss 48(7), (8), 70(6)
 
@@ -6911,13 +6978,15 @@ For the purposes of this Act,—
 - Section 209(1)(b): amended, on 22 February 2005, by [section 42(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(c): amended, on 22 February 2005, by [section 42(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(ca): inserted, on 6 March 2007, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 209(1)(d) and (e): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)(d): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)(e): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(e): amended, on 22 February 2005, by [section 42(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1A): substituted, on 17 September 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 209(1A) and (1B): inserted, on 22 February 2005, by [section 42(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1B): inserted, on 22 February 2005, by [section 42(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(3): amended, on 6 March 2007, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 209(5) and (6): inserted, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(5): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(6): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
 </details>
 
@@ -6932,7 +7001,7 @@ For the purposes of this Act,—
 
 (2) In this section,—
 
-**New Zealand official** means a person referred to in any of paragraphs (a) to (l) of [section 131(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163)of the Films, Videos, and Publications Classification Act 1993
+**New Zealand official** means a person referred to in any of paragraphs (a) to (l) of [section 131(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163) of the Films, Videos, and Publications Classification Act 1993
 
 **overseas official** means a person in a country other than New Zealand who holds an office in that country that corresponds to an office referred to in [section 131(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163) of the Films, Videos, and Publications Classification Act 1993, and who is exercising or performing the duties, functions, or powers of that office
 
@@ -6952,15 +7021,15 @@ For the purposes of this Act,—
 
 (1) Every person commits an offence who—
 
-- (a) acts in contravention of subsection (1), (5), or (6) of [section 49](#DLM378425) of this Act (which relates to entries required):
-- (b) fails to comply with a request made under [section 49(2)(b)](#DLM378425) of this Act:
-- (c) fails, or is knowingly concerned in any failure, to comply with [section 51](#DLM378431) of this Act (which requires goods for export to be dealt with according to entry):
-- (d) acts in contravention of [section 52](#DLM378432) of this Act (which relates to the requirement for goods for export not to be landed):
-- (e) is knowingly concerned in a contravention of [section 117(3)](#DLM378909) of this Act (which relates to drawbacks of duty on certain goods).
+- (a) acts in contravention of subsection (1), (5), or (6) of [section 49](#DLM378425) (which relates to entries required):
+- (b) fails to comply with a request made under [section 49(2)(b)](#DLM378425):
+- (c) fails, or is knowingly concerned in any failure, to comply with [section 51](#DLM378431) (which requires goods for export to be dealt with according to entry):
+- (d) acts in contravention of [section 52](#DLM378432) (which relates to the requirement for goods for export not to be landed):
+- (e) is knowingly concerned in a contravention of [section 117(3)](#DLM378909) (which relates to drawbacks of duty on certain goods).
 
-(2) Every person who commits an offence against paragraph (a), (b), (c), or (d) of subsection (1) of this section is liable on conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against paragraph (a), (b), (c), or (d) of subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
-(3) Every person who commits an offence against paragraph (e) of subsection (1) of this section is liable on conviction,—
+(3) Every person who commits an offence against paragraph (e) of subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
@@ -7107,15 +7176,15 @@ For the purposes of this Act,—
 
 #### 215 Offences in relation to seized goods
 
-(1) Every person commits an offence who, having custody of goods pursuant to [section 226](#DLM379920) of this Act, acts in breach of any requirement of or imposed pursuant to subsection (8) of that section.
+(1) Every person commits an offence who, having custody of goods pursuant to [section 226](#DLM379920), acts in breach of any requirement of or imposed pursuant to subsection (8) of that section.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
-(3) Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods, including any vehicle or craft, that have been seized as forfeited.
+(3) Every person commits an offence who, without the permission of the chief executive, takes or carries away or otherwise converts to his or her own use goods, including any vehicle or craft, that have been seized as forfeited.
 
-(4) Every person who commits an offence against subsection (3) of this section is liable on conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
+(4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
 
-1966 No 19 s 277, s 292
+1966 No 19 ss 277, 292
 
 <a id="DLM379596"></a>
 
@@ -7125,7 +7194,7 @@ For the purposes of this Act,—
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
-(3) Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods to which [section 166F(2) and (3)](#DLM379257) applies.
+(3) Every person commits an offence who, without the permission of the chief executive, takes or carries away or otherwise converts to his or her own use goods to which [section 166F(2) and (3)](#DLM379257) applies.
 
 (4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
 
@@ -7141,7 +7210,7 @@ For the purposes of this Act,—
 
 (1) Every person commits an offence who, with intent to deceive, makes any false or misleading statement or any material omission in any information given to a Customs Appeal Authority for the purposes of this Act.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $15,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -7152,15 +7221,15 @@ For the purposes of this Act,—
 - (b) refuses to be sworn or to give evidence, or having been sworn refuses to answer any question that the person is lawfully required by the Authority to answer concerning the subject of the proceedings; or
 - (c) fails to produce any paper, document, record, or thing.
 
-(4) No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) of this section unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under [section 265(2)](#DLM379970) of this Act.
+(4) No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) of this section unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under [section 265(2)](#DLM379970).
 
 (5) Every person commits an offence who—
 
-- (a) wilfully obstructs or hinders an Authority or any person authorised by an Authority in any inspection or examination of papers, documents, records, or things pursuant to [section 261(1)(a)](#DLM379966) of this Act; or
-- (b) without sufficient cause, fails to comply with any requirement of an Authority or any person authorised by an Authority made under section 261(1)(b) of this Act; or
-- (c) without sufficient cause, acts in contravention of or fails to comply with any order made by an Authority under section 261(3) of this Act or any term or condition of the order.
+- (a) wilfully obstructs or hinders an Authority or any person authorised by an Authority in any inspection or examination of papers, documents, records, or things pursuant to [section 261(1)(a)](#DLM379966); or
+- (b) without sufficient cause, fails to comply with any requirement of an Authority or any person authorised by an Authority made under [section 261(1)(b)](#DLM379966); or
+- (c) without sufficient cause, acts in contravention of or fails to comply with any order made by an Authority under [section 261(3)](#DLM379966) or any term or condition of the order.
 
-(6) Every person who commits an offence against subsection (3) or subsection (5) of this section is liable on conviction to a fine not exceeding $1,000.
+(6) Every person who commits an offence against subsection (3) or subsection (5) is liable on conviction to a fine not exceeding $1,000.
 
 ### Miscellaneous provisions relating to offences
 
@@ -7172,7 +7241,7 @@ For the purposes of this Act,—
 
 (2) If a corporation commits an offence against any provision of this Act, every director, manager, secretary, officer, or agent of the corporation and every person purporting to act in any such capacity, who participated in, directed, authorised, acquiesced in, or assented to the act or omission constituting the offence also commits an offence against that provision.
 
-(3) Every individual who commits an offence under this Act as provided by subsection (2) of this section is liable on conviction to the penalty prescribed by the section creating the offence in respect of any individual who is convicted of the offence or, if no penalty is prescribed in respect of an individual, to the penalty prescribed for the offence.
+(3) Every individual who commits an offence under this Act as provided by subsection (2) is liable on conviction to the penalty prescribed by the section creating the offence in respect of any individual who is convicted of the offence or, if no penalty is prescribed in respect of an individual, to the penalty prescribed for the offence.
 
 (4) A person may be convicted of the offence, even though the corporation has not itself been charged with, or convicted of, the offence.
 
@@ -7242,7 +7311,7 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 
 #### 222 Court may order payment of money in respect of duty
 
-(1) Where any person is convicted of an offence against [section 176](#DLM379508), [177](#DLM379509), [187](#DLM379523), or [188](#DLM379526) of this Act and the Court is of the opinion that the offence has been committed for the purpose of enabling the destruction or concealment of any evidence that would support a claim for duty under this Act, the Court may, in addition to any other penalty, order the defendant to pay to the Crown such further sum in respect of that claim as it thinks fit.
+(1) Where any person is convicted of an offence against [section 176](#DLM379508), [177](#DLM379509), [187](#DLM379523), or [188](#DLM379526) and the court is of the opinion that the offence has been committed for the purpose of enabling the destruction or concealment of any evidence that would support a claim for duty under this Act, the court may, in addition to any other penalty, order the defendant to pay to the Crown such further sum in respect of that claim as it thinks fit.
 
 (2) Any order for payment under this section may be enforced in the same manner as a fine.
 
@@ -7252,7 +7321,7 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 
 <a id="DLM379907"></a>
 
-#### 223 Power of Chief Executive to deal with petty offences
+#### 223 Power of chief executive to deal with petty offences
 
 (1) Subsection (2) applies to the following offences:
 
@@ -7262,11 +7331,13 @@ Except where this Act otherwise provides, every offence against this Act, or aga
   - (iii) on which the duty evaded or attempted to be evaded does not exceed $1,000:
 - (b) an offence against any of [sections 180](#DLM379512), [181](#DLM379514), [186](#DLM379520), and [194A](#DLM379541).
 
-(2) If a person admits in writing that he or she has committed an offence to which this subsection applies and requests that the offence be dealt with summarily by the Chief Executive, the Chief Executive may, at any time before an information has been laid in respect of the offence, accept from that person payment of any sum, not exceeding $500, that the Chief Executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
+(2) If a person admits in writing that he or she has committed an offence to which this subsection applies and requests that the offence be dealt with summarily by the chief executive, the chief executive may, at any time before an information has been laid in respect of the offence, accept from that person payment of any sum, not exceeding $500, that the chief executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
 
-(3) If the Chief Executive accepts any sum under subsection (2), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
+(3) If the chief executive accepts any sum under subsection (2), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
 
-(4) If the Chief Executive declines to exercise his or her power under subsection (2), the admission in writing made by the offender is not admissible as evidence in any prosecution for that offence.
+(4) If the chief executive declines to exercise his or her power under subsection (2), the admission in writing made by the offender is not admissible as evidence in any prosecution for that offence.
+
+1966 No 19 s 266
 
 <details><summary>Amendment history</summary>
 
@@ -7283,7 +7354,7 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 
 #### 224 Application of this Part
 
-This Part of this Act shall apply to all forfeitures that arise under this Act.
+This Part shall apply to all forfeitures that arise under this Act.
 
 1966 No 19 s 269
 
@@ -7294,20 +7365,20 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 (1) The following goods shall be forfeited to the Crown:
 
 - (a) goods in respect of which an offence has been committed under—
-  - (i) [section 179](#DLM379511) of this Act (which relates to counterfeit seals or marks):
-  - (ii) [section 203](#DLM379555) of this Act (which relates to offences in relation to entries):
-  - (iii) [section 204](#DLM379556) of this Act (which relates to offences in relation to declarations and documents):
-  - (iv) [section 206](#DLM379562) of this Act (which relates to possession of incomplete documents):
-  - (v) [section 209](#DLM379566) of this Act (which relates to offences in relation to importation or exportation of prohibited goods):
-  - (vi) [section 210](#DLM379588) of this Act (which relates to offences in relation to exportation of goods):
-  - (vii) [section 211](#DLM379591) of this Act (which relates to defrauding the revenue of Customs):
-  - (viii) [section 212](#DLM379592) of this Act (which relates to possession or custody of uncustomed goods or prohibited imports):
-  - (ix) [section 213](#DLM379593) of this Act (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
-  - (x) [section 214](#DLM379594) of this Act (which relates to possession or control of concealed goods):
-- (b) goods dealt with in contravention of [section 41](#DLM378413), [43](#DLM378416), [46](#DLM378421), or [47](#DLM378422) of this Act:
-- (c) dutiable or prohibited goods found in the possession of any person who, when questioned under [section 145](#DLM378960) or [section 146](#DLM378965) of this Act, denied or failed to disclose the possession of those goods:
-- (d) dutiable or prohibited goods found in the course of a search under [section 144](#DLM378956) or seized under [section 149C(l)](#DLM379211) or section 149C(1A)(b):
-- (da) dangerous items seized under section 149C(1A)(a) or section 149C(1)(b):
+  - (i) [section 179](#DLM379511) (which relates to counterfeit seals or marks):
+  - (ii) [section 203](#DLM379555) (which relates to offences in relation to entries):
+  - (iii) [section 204](#DLM379556) (which relates to offences in relation to declarations and documents):
+  - (iv) [section 206](#DLM379562) (which relates to possession of incomplete documents):
+  - (v) [section 209](#DLM379566) (which relates to offences in relation to importation or exportation of prohibited goods):
+  - (vi) [section 210](#DLM379588) (which relates to offences in relation to exportation of goods):
+  - (vii) [section 211](#DLM379591) (which relates to defrauding the revenue of Customs):
+  - (viii) [section 212](#DLM379592) (which relates to possession or custody of uncustomed goods or prohibited imports):
+  - (ix) [section 213](#DLM379593) (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
+  - (x) [section 214](#DLM379594) (which relates to possession or control of concealed goods):
+- (b) goods dealt with in contravention of [section 41](#DLM378413), [43](#DLM378416), [46](#DLM378421), or [47](#DLM378422):
+- (c) dutiable or prohibited goods found in the possession of any person who, when questioned under [section 145](#DLM378960) or [section 146](#DLM378965), denied or failed to disclose the possession of those goods:
+- (d) dutiable or prohibited goods found in the course of a search under [section 144](#DLM378956) or seized under [section 149C(1)](#DLM379211) or section 149C(1A)(b):
+- (da) dangerous items seized under [section 149C(1A)(a)](#DLM379211) or [section 149C(1)(b)](#DLM379211):
 - (e) goods in respect of which an erroneous statement, declaration, certificate, or claim as to the country of which the goods are the produce or manufacture has been made or produced to any Customs officer:
 - (f) dutiable or prohibited goods found on or in any craft, bulk cargo container, or pallet or a similar device that is unlawfully in any place:
 - (g) dutiable or prohibited goods found on or in any craft, bulk cargo container, or pallet or a similar device after arrival in any Customs place from a point outside New Zealand, not being goods specified or referred to in the inward report or baggage belonging to the crew or passengers, and not being accounted for to the satisfaction of a Customs officer:
@@ -7316,18 +7387,18 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 - (j) dutiable or prohibited goods found so packed as to be likely to deceive the Customs officers:
 - (k) uncustomed goods that are found in any place:
 - (l) goods imported into New Zealand that have been acquired in a country outside New Zealand, whether by the importer or some other person, by an act which, if done in New Zealand would have amounted to a crime involving dishonesty within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961:
-- (la) goods exported, or in respect of which an attempt to export has been made, that have been acquired in New Zealand, whether by the exporter or some other person, by an act that amounts to a crime involving dishonesty within the meaning of section 2(1) of the Crimes Act 1961:
+- (la) goods exported, or in respect of which an attempt to export has been made, that have been acquired in New Zealand, whether by the exporter or some other person, by an act that amounts to a crime involving dishonesty within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961:
 - (m) all goods unlawfully exported or in respect of which an attempt to so export has been made:
 - (n) all goods that have been unlawfully imported into New Zealand:
-- (o) any goods, equipment, or apparatus used or intended for use in contravention of [section 68](#DLM378608) of this Act and any goods manufactured wholly or partly using such goods, equipment, or apparatus.
+- (o) any goods, equipment, or apparatus used or intended for use in contravention of [section 68](#DLM378608) and any goods manufactured wholly or partly using such goods, equipment, or apparatus.
 
-(2) Notwithstanding [section 53](#DLM378433) of this Act, for the purposes of subsection (1)(m) of this section, goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
+(2) Notwithstanding [section 53](#DLM378433), for the purposes of subsection (1)(m), goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
 
 (3) The forfeiture of goods extends to the forfeiture of the case, covering, or other enclosure, not being a bulk cargo container, pallet or a similar device, in or on which the goods are contained at the time of seizure, importation, or exportation.
 
-(4) Notwithstanding subsection (3) of this section, forfeiture of goods extends to the forfeiture of a bulk cargo container, pallet or a similar device where that bulk cargo container, pallet, or other similar device has been adapted for the purpose of concealing goods.
+(4) Notwithstanding subsection (3), forfeiture of goods extends to the forfeiture of a bulk cargo container, pallet or a similar device where that bulk cargo container, pallet, or other similar device has been adapted for the purpose of concealing goods.
 
-(5) Every craft, vehicle, or any other thing, including any machinery or equipment on or in the craft or vehicle or thing, or any animal that is being or has been used for the carriage, handling, deposit, or concealment of any goods referred to in subsection (1) of this section, whether at or after the time of any alleged offence in relation to those goods, is also forfeited to the Crown.
+(5) Every craft, vehicle, or any other thing, including any machinery or equipment on or in the craft or vehicle or thing, or any animal that is being or has been used for the carriage, handling, deposit, or concealment of any goods referred to in subsection (1), whether at or after the time of any alleged offence in relation to those goods, is also forfeited to the Crown.
 
 (6) Without limiting subsection (5), a craft is also forfeited to the Crown if—
 
@@ -7338,13 +7409,13 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 225(1)(d): substituted, on 9 October 2002, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)(d): substituted (with effect on 9 October 2002), on 2 July 2004, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 225(1)(d): amended, on 6 March 2007, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 225(1)(da): inserted, on 9 October 2002, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)(da): inserted (with effect on 9 October 2002), on 2 July 2004, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 225(1)(da): amended, on 6 March 2007, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 225(1)(l): amended, on 9 October 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 225(1)(la): inserted, on 9 October 2002, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 225(6): inserted, on 2 July 2004, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(6): added, on 2 July 2004, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -7362,20 +7433,20 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 
 (5) A Customs officer or constable may use such force as is reasonably necessary for effecting the seizure and securing the goods.
 
-(6) Except as provided in subsections (7) and (8) of this section, all goods seized shall be taken to such place of security as a Customs officer directs, and there detained.
+(6) Except as provided in subsections (7) and (8), all goods seized shall be taken to such place of security as a Customs officer directs, and there detained.
 
 (7) Where goods, including any craft, vehicle, or animal, have been seized under this section, any Customs officer may leave those goods in the custody of either—
 
 - (a) the person from whom the goods have been seized; or
 - (b) any other person authorised by the Customs officer and who consents to having such custody.
 
-(8) Every person who has the custody of goods under subsection (7) of this section must hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs, until a final decision is made as to whether or not they are to remain forfeit, and must—
+(8) Every person who has the custody of goods under subsection (7) must hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs, until a final decision is made as to whether or not they are to remain forfeit, and must—
 
 - (a) make the goods available to a Customs officer on request; and
 - (b) not alter, or dispose of, or remove the goods from New Zealand, unless he or she is authorised to do so by a Customs officer; and
 - (c) return the goods on demand to the custody of the Customs.
 
-1966 No 19 ss 275, 276; 1986 No 44 s 26; 1982 No 112 s 16
+1966 No 19 ss 275, 276; 1982 No 112 s 16; 1986 No 44 s 26
 
 <details><summary>Amendment history</summary>
 
@@ -7388,7 +7459,7 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 
 #### 227 Notice of seizure
 
-(1) When any goods have been seized under [section 226](#DLM379920) of this Act, the Customs must, as soon thereafter as is reasonably practicable in the circumstances, give notice in writing of the seizure and the reasons for the seizure, in the prescribed form, to any person known or believed to have an interest in the goods, or where that person is overseas, to his or her agent in New Zealand.
+(1) When any goods have been seized under [section 226](#DLM379920), the Customs must, as soon thereafter as is reasonably practicable in the circumstances, give notice in writing of the seizure and the reasons for the seizure, in the prescribed form, to any person known or believed to have an interest in the goods, or where that person is overseas, to his or her agent in New Zealand.
 
 (2) A seizure is not invalidated or illegal by reason of any failure to give such notice if reasonable steps were taken to give the notice.
 
@@ -7398,7 +7469,7 @@ This Part of this Act shall apply to all forfeitures that arise under this Act.
 
 #### 228 Forfeiture to relate back
 
-Where, pursuant to [section 225](#DLM379912) of this Act, goods are forfeited and the goods are seized the forfeiture relates back to the date of the act or event from which the forfeiture arose.
+Where, pursuant to [section 225](#DLM379912), goods are forfeited and the goods are seized the forfeiture relates back to the date of the act or event from which the forfeiture arose.
 
 1966 No 19 s 274
 
@@ -7406,14 +7477,14 @@ Where, pursuant to [section 225](#DLM379912) of this Act, goods are forfeited an
 
 #### 229 Delivery of goods seized on deposit of value
 
-(1) Where any goods have been seized as forfeited, the Chief Executive may, at any time before their condemnation, deliver the goods to the owner or other person from whom they were seized, on the deposit with the Customs of a cash sum equal,—
+(1) Where any goods have been seized as forfeited, the chief executive may, at any time before their condemnation, deliver the goods to the owner or other person from whom they were seized, on the deposit with the Customs of a cash sum equal,—
 
 - (a) in the case of imported goods, to the Customs value of the goods; or
-- (b) in the case of goods manufactured in a Customs controlled area, to the excise value of the goods as determined in accordance with [Schedule 4](#DLM380297) to this Act,—
+- (b) in the case of goods manufactured in a Customs controlled area, to the excise value of the goods as determined in accordance with [Schedule 4](#DLM380297),—
 
-together with any duty to which the goods may be liable as determined by the Chief Executive.
+together with any duty to which the goods may be liable as determined by the chief executive.
 
-(2) The money deposited is deemed to be substituted for the goods seized, and all the provisions of this Part of this Act so far as they are applicable extend and apply to the money accordingly.
+(2) The money deposited is deemed to be substituted for the goods seized, and all the provisions of this Part so far as they are applicable extend and apply to the money accordingly.
 
 1966 No 19 s 284
 
@@ -7424,13 +7495,13 @@ together with any duty to which the goods may be liable as determined by the Chi
 (1) Where—
 
 - (a) a living creature; or
-- (b) any thing that, in the opinion of the Chief Executive, is of a perishable nature; or
-- (c) any thing that, in the opinion of the Chief Executive, is likely to deteriorate or diminish in value by keeping; or
-- (d) any thing that, in the opinion of the Chief Executive, it is desirable to sell—
+- (b) any thing that, in the opinion of the chief executive, is of a perishable nature; or
+- (c) any thing that, in the opinion of the chief executive, is likely to deteriorate or diminish in value by keeping; or
+- (d) any thing that, in the opinion of the chief executive, it is desirable to sell—
 
-has been seized as forfeited, the Chief Executive may sell the thing seized before its condemnation.
+has been seized as forfeited, the chief executive may sell the thing seized before its condemnation.
 
-(2) The net proceeds of sale are deemed to be substituted for the thing sold, and all the provisions of this Part of this Act so far as they are applicable extend and apply to those proceeds accordingly.
+(2) The net proceeds of sale are deemed to be substituted for the thing sold, and all the provisions of this Part so far as they are applicable extend and apply to those proceeds accordingly.
 
 1966 No 19 s 285
 
@@ -7446,12 +7517,12 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 #### 231 Application for review of seizure
 
-(1) Any person who has an interest in goods that have been seized under [section 226](#DLM379920) may, within the time specified in subsection (2), apply in writing to the Chief Executive for a review of the seizure.
+(1) Any person who has an interest in goods that have been seized under [section 226](#DLM379920) may, within the time specified in subsection (2), apply in writing to the chief executive for a review of the seizure.
 
 (2) The time is—
 
 - (a) 20 working days after the date on which the notice of seizure is given to the applicant; or
-- (b) any further time allowed by the Chief Executive if satisfied that the applicant did not receive the notice of seizure or that a further period is otherwise required in the interests of justice.
+- (b) any further time allowed by the chief executive if satisfied that the applicant did not receive the notice of seizure or that a further period is otherwise required in the interests of justice.
 
 (3) An application under this section may be made on either or both of the following grounds:
 
@@ -7462,7 +7533,7 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 - (a) state the ground or grounds on which it is made; and
 - (b) give an address at which the applicant wishes to receive correspondence relating to the application; and
-- (c) be sent to the Chief Executive.
+- (c) be sent to the chief executive.
 
 <details><summary>Amendment history</summary>
 
@@ -7474,14 +7545,14 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 #### 232 Conduct of review
 
-(1) On receipt of an application under [section 231](#DLM379926), the Chief Executive must conduct the review on the papers unless the Chief Executive otherwise directs.
+(1) On receipt of an application under [section 231](#DLM379926), the chief executive must conduct the review on the papers unless the chief executive otherwise directs.
 
-(2) In undertaking the review, the Chief Executive—
+(2) In undertaking the review, the chief executive —
 
 - (a) must consider the application and any written submissions made by the applicant; and
-- (b) may consider any statement, document, information, or matter that in the Chief Executive’s opinion may assist the Chief Executive to deal effectively with the subject of the review, whether or not it would be admissible in a court of law.
+- (b) may consider any statement, document, information, or matter that in the chief executive’s opinion may assist the chief executive to deal effectively with the subject of the review, whether or not it would be admissible in a court of law.
 
-(3) The Chief Executive may ask the applicant for supplementary information and have regard to that supplementary information.
+(3) The chief executive may ask the applicant for supplementary information and have regard to that supplementary information.
 
 (4) The applicant must establish, on the balance of probabilities, that the applicant has an interest in the seized goods and acquired that interest in good faith.
 
@@ -7495,19 +7566,19 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 #### 233 Decision on review
 
-(1) The Chief Executive must dispose of the application for review by making 1 of the following decisions:
+(1) The chief executive must dispose of the application for review by making one of the following decisions:
 
 - (a) to dismiss the application for review:
 - (b) if satisfied that there was no legal basis for the seizure of all or any of the goods, to disallow the seizure (in whole or in part) and to direct that the goods be given (in whole or in part) to—
   - (i) the person from whom the goods were seized; or
-  - (ii) if the goods were not seized from a particular person, the person who, in the opinion of the Chief Executive, is entitled to possess the goods:
+  - (ii) if the goods were not seized from a particular person, the person who, in the opinion of the chief executive, is entitled to possess the goods:
 - (c) to grant relief by making any of the determinations described in [section 235](#DLM379933) (either unconditionally or subject to any conditions described in that section), if satisfied that it is equitable to do so, having regard to the matters specified in [section 234](#DLM379930).
 
-(2) The Chief Executive must make his or her decision on the application within 20 working days after the day on which the Chief Executive receives the application.
+(2) The chief executive must make his or her decision on the application within 20 working days after the day on which the chief executive receives the application.
 
-(3) If, in the opinion of the Chief Executive, the circumstances of the case do not permit a decision to be made within the period specified in subsection (2), the Chief Executive may extend that period by a further period that is reasonable in the circumstances.
+(3) If, in the opinion of the chief executive, the circumstances of the case do not permit a decision to be made within the period specified in subsection (2), the chief executive may extend that period by a further period that is reasonable in the circumstances.
 
-(4) As soon as practicable after making a decision on the application, the Chief Executive must give written notice of the decision to—
+(4) As soon as practicable after making a decision on the application, the chief executive must give written notice of the decision to—
 
 - (a) the applicant; and
 - (b) any other person on whom the notice of seizure was served under [section 227](#DLM379921); and
@@ -7515,7 +7586,7 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 (5) If the application for review is dismissed, the written notice must contain the reasons for the decision.
 
-(6) The written notice must state that a person who is dissatisfied with the decision of the Chief Executive has a right to appeal to a Customs Appeal Authority against the decision.
+(6) The written notice must state that a person who is dissatisfied with the decision of the chief executive has a right to appeal to a Customs Appeal Authority against the decision.
 
 <details><summary>Amendment history</summary>
 
@@ -7527,7 +7598,7 @@ has been seized as forfeited, the Chief Executive may sell the thing seized befo
 
 #### 234 Matters concerning grant of relief
 
-The matters the Chief Executive may take into account when deciding whether or not to grant relief include, without limitation,—
+The matters the chief executive may take into account when deciding whether or not to grant relief include, without limitation,—
 
 - (a) the seriousness and nature of any act or omission giving rise to the seizure:
 - (b) whether or not the person who is alleged to have done any act or omitted to do any act giving rise to the seizure has previously engaged in any similar conduct:
@@ -7559,29 +7630,27 @@ The matters the Chief Executive may take into account when deciding whether or n
 
 #### 235 Determinations where relief granted
 
-(1) If the Chief Executive decides, under [section 233(1)(c)](#DLM379928), to grant relief, the Chief Executive may do so by making any of the following determinations:
+(1) If the chief executive decides, under [section 233(1)(c)](#DLM379928), to grant relief, the chief executive may do so by making any of the following determinations:
 
 - (a) that the goods be given to the applicant or to another person who, but for the seizure, is entitled to their possession:
-- (b) that the goods be sold and that 1 or more of the following persons be paid the part or parts of the proceeds that the Chief Executive specifies:
+- (b) that the goods be sold and that 1 or more of the following persons be paid the part or parts of the proceeds that the chief executive specifies:
   - (i) the applicant:
   - (ii) any other person who has an interest in the goods:
   - (iii) the Crown.
 
-(2) The Chief Executive may make a determination described in this section subject to any conditions that the Chief Executive thinks just.
+(2) The chief executive may make a determination described in this section subject to any conditions that the chief executive thinks just.
 
-(3) Without limiting subsection (2), the Chief Executive may impose any of the following conditions:
+(3) Without limiting subsection (2), the chief executive may impose any of the following conditions:
 
 - (a) that there be paid to the Customs in respect of the seized goods a sum equal to the whole or any part of 1 or more of the following:
   - (i) any costs or expenses incurred by the Customs in transporting, storing, or disposing of the goods (including returning or giving the goods to any person), or any incidental costs or expenses relating to their detention:
   - (ii) any duty not already paid:
   - (iii) any duty already refunded:
-  - (iv) the value of the detained goods, as determined by the Chief Executive:
-- (b) that the goods be modified, in a manner directed by the Chief Executive, so as to render them inoperable for unlawful purposes:
+  - (iv) the value of the detained goods, as determined by the chief executive:
+- (b) that the goods be modified, in a manner directed by the chief executive, so as to render them inoperable for unlawful purposes:
 - (c) that the costs or expenses incurred by the Customs in modifying the goods in accordance with a direction under paragraph (b) be paid to the Customs.
 
-(4) The Chief Executive must not make a determination described in this section if he or she is of the opinion that all or any of the goods may be required to be produced in evidence in any criminal proceedings.
-
-1966 No 19 s 287; 1970 No 28 s 10
+(4) The chief executive must not make a determination described in this section if he or she is of the opinion that all or any of the goods may be required to be produced in evidence in any criminal proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -7593,9 +7662,9 @@ The matters the Chief Executive may take into account when deciding whether or n
 
 #### 235A Condemnation of seized goods
 
-(1) If the Chief Executive dismisses an application for review, the dismissal is deemed to be an order for condemnation of the goods to the Crown.
+(1) If the chief executive dismisses an application for review, the dismissal is deemed to be an order for condemnation of the goods to the Crown.
 
-(2) The order for condemnation of the goods takes effect on the close of the 20th working day after the Chief Executive gives his or her decision on the application unless an appeal against the decision on the application is lodged before then.
+(2) The order for condemnation of the goods takes effect on the close of the 20th working day after the chief executive gives his or her decision on the application unless an appeal against the decision on the application is lodged before then.
 
 (3) If no application for review is made within the time specified by [section 231(2)](#DLM379926), or if such an application is discontinued, the seized goods are condemned to the Crown.
 
@@ -7617,7 +7686,7 @@ The matters the Chief Executive may take into account when deciding whether or n
 
 #### 235B Right of appeal to Customs Appeal Authority from decision on review
 
-(1) A person who is dissatisfied with a decision of the Chief Executive made under [section 233](#DLM379928) (including any determination or condition described in [section 235](#DLM379933)) may appeal to a Customs Appeal Authority against the decision or any part of the decision.
+(1) A person who is dissatisfied with a decision of the chief executive made under [section 233](#DLM379928) (including any determination or condition described in [section 235](#DLM379933)) may appeal to a Customs Appeal Authority against the decision or any part of the decision.
 
 (2) The appeal must be brought within 20 working days after the date on which notice of the decision under [section 233](#DLM379928) is given.
 
@@ -7636,7 +7705,7 @@ The goods that are the subject of an appeal under [section 235B](#DLM2382448) ar
 - (a) the appeal is discontinued; or
 - (b) the decision of the Customs Appeal Authority on the appeal neither—
   - (i) disallows the seizure of the goods under [section 233(1)(b)](#DLM379928) (as applied by [section 255(1)](#DLM379960)); nor
-  - (ii) grants relief under section 233(1)(b) (as applied by section 255(1)).
+  - (ii) grants relief under [section 233(1)(c)](#DLM379928) (as applied by [section 255(1)](#DLM379960)).
 
 <details><summary>Amendment history</summary>
 
@@ -7650,16 +7719,16 @@ The goods that are the subject of an appeal under [section 235B](#DLM2382448) ar
 
 #### 236 Condemnation of seized goods on conviction
 
-(1) Subject to subsection (2) of this section, where this Act provides that on the commission of any offence any goods are forfeited, the conviction of any person for that offence has effect as a condemnation, without suit or judgment, of any goods that have been seized in accordance with this Act and—
+(1) Subject to subsection (2), where this Act provides that on the commission of any offence any goods are forfeited, the conviction of any person for that offence has effect as a condemnation, without suit or judgment, of any goods that have been seized in accordance with this Act and—
 
 - (a) in respect of which the offence was committed; or
-- (b) which were forfeited under any of subsections (3), (4), or (5) of section 225 of this Act.
+- (b) which were forfeited under any of subsections (3), (4), or (5) of [section 225](#DLM379912).
 
-(2) Where the Court imposes a sentence on any person on the conviction of that person for an offence to which subsection (1) of this section applies, the Court may, if it thinks fit, order the restoration of the goods forfeited to the person from whom the goods were seized and, where such an order is made, the conviction does not have effect as a condemnation of those goods.
+(2) Where the court imposes a sentence on any person on the conviction of that person for an offence to which subsection (1) applies, the court may, if it thinks fit, order the restoration of the goods forfeited to the person from whom the goods were seized and, where such an order is made, the conviction does not have effect as a condemnation of those goods.
 
-(3) In making an order pursuant to subsection (2) of this section the Court may impose such conditions as it thinks fit.
+(3) In making an order pursuant to subsection (2) the court may impose such conditions as it thinks fit.
 
-(4) Subsection (2) of this section does not apply where the goods have, before the conviction, been sold, or restored to the person from whom they were seized, or otherwise disposed of by the Chief Executive under any other provision of this Act.
+(4) Subsection (2) does not apply where the goods have, before the conviction, been sold, or restored to the person from whom they were seized, or otherwise disposed of by the chief executive under any other provision of this Act.
 
 1966 No 19 s 283(1); 1983 No 41 s 23
 
@@ -7667,9 +7736,9 @@ The goods that are the subject of an appeal under [section 235B](#DLM2382448) ar
 
 #### 237 Disposal of forfeited goods
 
-(1) The Crown has the property in forfeited goods, or in any deposit made under [section 229](#DLM379923) of this Act or in the proceeds of sale under [section 230](#DLM379924) of this Act, as the case may be.
+(1) The Crown has the property in forfeited goods, or in any deposit made under [section 229](#DLM379923) or in the proceeds of sale under [section 230](#DLM379924), as the case may be.
 
-(2) In the case of goods, the goods may be sold, used, destroyed, or otherwise disposed of after their condemnation as the Chief Executive may direct.
+(2) In the case of goods, the goods may be sold, used, destroyed, or otherwise disposed of after their condemnation as the chief executive may direct.
 
 1966 No 19 s 286
 
@@ -7698,7 +7767,7 @@ All the provisions of this Act with respect to the forfeiture of goods extend an
 
 shall be presumed to be true unless the contrary is proved.
 
-(2) The presumption in subsection (1) of this section shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
+(2) The presumption in subsection (1) shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
 
 (3) The provisions of this section shall extend and apply to proceedings in which the existence of an intent to defraud the revenue of the Customs is in issue.
 
@@ -7710,19 +7779,19 @@ shall be presumed to be true unless the contrary is proved.
 
 #### 240 Documents made overseas
 
-In any proceeding under this Act (other than a prosecution for an indictable offence) the Court may admit in evidence as proof of any fact in issue a document made in a country outside New Zealand, whether the document is legally admissible as evidence in other proceedings or not.
+In any proceeding under this Act (other than a prosecution for an indictable offence) the court may admit in evidence as proof of any fact in issue a document made in a country outside New Zealand, whether the document is legally admissible as evidence in other proceedings or not.
 
-1966 No 19 s 302.
+1966 No 19 s 302
 
 <a id="DLM379942"></a>
 
 #### 241 Proof of rules made under section 288
 
-(1) The production of a copy of the *Gazette* purporting to contain a copy of any rule made under [section 288(1)](#DLM380176) of this Act that is required to be published in the *Gazette* shall, in all courts and in all proceedings, be sufficient evidence, until the contrary is proved, of the existence, publication, and provisions of the rule, and of the date of its coming into force.
+(1) The production of a copy of the *Gazette* purporting to contain a copy of any rule made under [section 288(1)](#DLM380176) that is required to be published in the *Gazette* shall, in all courts and in all proceedings, be sufficient evidence, until the contrary is proved, of the existence, publication, and provisions of the rule, and of the date of its coming into force.
 
 (2) The production of—
 
-- (a) any document under the hand of a Customs officer purporting to be a rule or an extract from a rule that is required to be notified in the *Gazette* in accordance with [section 288(6)](#DLM380176) of this Act, or a copy of any such rule or extract; and
+- (a) any document under the hand of a Customs officer purporting to be a rule or an extract from a rule that is required to be notified in the *Gazette* in accordance with [section 288(6)](#DLM380176), or a copy of any such rule or extract; and
 - (b) a copy of the *Gazette* in which the rule was notified,—
 
 shall, in all courts and in all proceedings, be sufficient evidence, until the contrary is proved, of the existence, notification, and provisions of the rule, and of the date of its coming into force.
@@ -7731,13 +7800,13 @@ shall, in all courts and in all proceedings, be sufficient evidence, until the c
 
 #### 242 Customs record of computer transmission admissible in evidence
 
-In any proceedings under this Act or any other Act a computer printout of an extract of a record kept by the Customs under [section 136](#DLM378944) of this Act, certified by or on behalf of the Chief Executive under the seal of the Customs as a true copy, shall in all Courts, be admissible as evidence of the electronic message received by or sent to the Customs set out in that printout, unless the contrary is proved.
+In any proceedings under this Act or any other Act a computer printout of an extract of a record kept by the Customs under [section 136](#DLM378944), certified by or on behalf of the chief executive under the seal of the Customs as a true copy, shall in all courts, be admissible as evidence of the electronic message received by or sent to the Customs set out in that printout, unless the contrary is proved.
 
 <a id="DLM379944"></a>
 
 #### 243 Presumption of authenticity of documents
 
-All documents purporting to be signed by or on behalf of the Chief Executive, or to be sealed with the seal of the Customs, are, in all Courts and in all proceedings under this Act and any other Act, deemed to have been so signed or sealed with due authority, unless the contrary is proved.
+All documents purporting to be signed by or on behalf of the chief executive, or to be sealed with the seal of the Customs, are, in all courts and in all proceedings under this Act and any other Act, deemed to have been so signed or sealed with due authority, unless the contrary is proved.
 
 1966 No 19 s 301
 
@@ -7751,17 +7820,23 @@ All documents purporting to be signed by or on behalf of the Chief Executive, or
 
 #### 244 Establishment of Customs Appeal Authorities
 
-(1) There shall be established one or more Customs Appeal Authorities.
+(1) There shall be established 1 or more Customs Appeal Authorities.
 
-(2) If more than one, any Authority may be given such distinctive designation as the Governor-General determines, and any such designation may from time to time be changed by the Governor-General.
+(2) If more than 1, any Authority may be given such distinctive designation as the Governor-General determines, and any such designation may from time to time be changed by the Governor-General.
 
-(3) Every Authority shall consist of one person, being a District Court Judge or a barrister or solicitor of the High Court of not less than 7 years' practice.
+(3) Every Authority shall consist of 1 person, being a District Court Judge or a barrister or solicitor of the High Court of not less than 7 years' practice.
 
 (4) Every Authority shall be appointed by the Governor-General on the joint recommendation of the Minister of Customs and the Minister of Justice.
 
 (5) No person shall be deemed to be employed in the service of Her Majesty for the purpose of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person being an Authority.
 
-(6) Customs Appeal Authorities shall be administered by the Department for Courts.
+(6) Customs Appeal Authorities shall be administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 244(6): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+
+</details>
 
 <a id="DLM379948"></a>
 
@@ -7769,9 +7844,9 @@ All documents purporting to be signed by or on behalf of the Chief Executive, or
 
 (1) Except as otherwise provided in this Act, every person appointed as an Authority shall be appointed for such term, not exceeding 7 years, as the Governor-General thinks fit, and may from time to time be reappointed.
 
-(2) Subject to subsection (3) of this section, any person appointed as an Authority may at any time be suspended or removed from office by the Governor-General for engaging in any occupation for reward outside the duties of his or her office, or for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his or her office by writing addressed to the Minister of Customs and the Minister of Justice.
+(2) Subject to subsection (3), any person appointed as an Authority may at any time be suspended or removed from office by the Governor-General for engaging in any occupation for reward outside the duties of his or her office, or for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his or her office by writing addressed to the Minister of Customs and the Minister of Justice.
 
-(3) Where the terms of appointment of any person appointed as an Authority permit that person to engage in any occupation for reward outside the duties of his or her office, he or she is not liable to be suspended or removed from office under subsection (2) of this section by reason of his or her so engaging in any occupation for reward so permitted.
+(3) Where the terms of appointment of any person appointed as an Authority permit that person to engage in any occupation for reward outside the duties of his or her office, he or she is not liable to be suspended or removed from office under subsection (2) by reason of his or her so engaging in any occupation for reward so permitted.
 
 (4) Notwithstanding that the term of office of a person appointed as an Authority has expired or that the person has resigned his or her office, he or she shall be deemed to continue to be an Authority for the purpose of deciding any appeal that was wholly heard before the expiration of his or her term of office or before his or her resignation took effect, as the case may be.
 
@@ -7805,19 +7880,19 @@ There shall be paid out of money appropriated by Parliament for the purpose to a
 
 #### 249 Validity of appointment not to be questioned in proceedings
 
-No appointment of a person under [section 248](#DLM379952) of this Act and no act done by any person by virtue of such appointment shall in any proceedings be questioned on the ground that the occasion of the appointment had not arisen or had ceased.
+No appointment of a person under [section 248](#DLM379952) and no act done by any person by virtue of such appointment shall in any proceedings be questioned on the ground that the occasion of the appointment had not arisen or had ceased.
 
 <a id="DLM379954"></a>
 
 #### 250 Authority not personally liable
 
-No person appointed as an Authority and no person appointed under [section 248](#DLM379952) of this Act is personally liable for any act done or omitted to be done by him or her in good faith in pursuance or intended pursuance of his or her powers and authorities under this Act.
+No person appointed as an Authority and no person appointed under [section 248](#DLM379952) is personally liable for any act done or omitted to be done by him or her in good faith in pursuance or intended pursuance of his or her powers and authorities under this Act.
 
 <a id="DLM379955"></a>
 
 #### 251 Registrars of Authorities
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such Registrars of the Authorities as may be required, and one person may be appointed Registrar of 2 or more Authorities.
+(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such Registrars of the Authorities as may be required, and 1 person may be appointed Registrar of 2 or more Authorities.
 
 (2) The office of Registrar may be held either separately or in conjunction with any other office in the Public Service.
 
@@ -7825,13 +7900,13 @@ No person appointed as an Authority and no person appointed under [section 248](
 
 #### 252 Seal
 
-Every Authority shall have a seal which shall be judicially noted in all Courts.
+Every Authority shall have a seal which shall be judicially noted in all courts.
 
 <a id="DLM379957"></a>
 
 #### 253 Functions of Authority
 
-The functions of an Authority shall be to sit as a judicial authority for hearing and deciding such appeals as are authorised by this Act or any other Act against assessments, decisions, rulings, determinations, and directions of the Chief Executive.
+The functions of an Authority shall be to sit as a judicial authority for hearing and deciding such appeals as are authorised by this Act or any other Act against assessments, decisions, rulings, determinations, and directions of the chief executive.
 
 ### Proceedings
 
@@ -7849,7 +7924,7 @@ The functions of an Authority shall be to sit as a judicial authority for hearin
 
 (1) Appeals shall be by way of a hearing *de novo*.
 
-(2) For the purpose of hearing and deciding any appeal, an Authority shall have all the powers, duties, functions, and discretions of the Chief Executive in making the assessment, decision, ruling, determination, or direction appealed from.
+(2) For the purpose of hearing and deciding any appeal, an Authority shall have all the powers, duties, functions, and discretions of the chief executive in making the assessment, decision, ruling, determination, or direction appealed from.
 
 <a id="DLM379961"></a>
 
@@ -7861,18 +7936,18 @@ Where under this Act a person is entitled to appeal to a Customs Appeal Authorit
 
 #### 257 Hearing
 
-(1) Subject to [section 258](#DLM379963) of this Act, as soon as an Authority considers that an appeal is ready to be heard, the Authority shall fix a date, time, and place for the hearing of the appeal and shall notify the appellant and the Chief Executive of the date, time, and place fixed.
+(1) Subject to [section 258](#DLM379963), as soon as an Authority considers that an appeal is ready to be heard, the Authority shall fix a date, time, and place for the hearing of the appeal and shall notify the appellant and the chief executive of the date, time, and place fixed.
 
-(2) A notice to the appellant under subsection (1) of this section—
+(2) A notice to the appellant under subsection (1)—
 
-- (a) shall, in addition to the matters referred to in subsection (1) of this section, inform the appellant of the provisions of subsections (5) and (6) of this section; and
-- (b) shall be served on the appellant by personal service or by post in accordance with [section 284(4)(b)](#DLM380160) of this Act.
+- (a) shall, in addition to the matters referred to in subsection (1), inform the appellant of the provisions of subsections (5) and (6); and
+- (b) shall be served on the appellant by personal service or by post in accordance with [section 284(4)(b)](#DLM380160).
 
-(3) At the hearing of an appeal before an Authority the appellant and the Chief Executive may call evidence and shall be given an opportunity to be heard either in person or by a person authorised by the appellant or the Chief Executive, as the case may be, in that behalf whether or not that person is a barrister or solicitor of the High Court.
+(3) At the hearing of an appeal before an Authority the appellant and the chief executive may call evidence and shall be given an opportunity to be heard either in person or by a person authorised by the appellant or the chief executive, as the case may be, in that behalf whether or not that person is a barrister or solicitor of the High Court.
 
-(4) If the appellant or the Chief Executive, or both, fail to appear before an Authority at the time and place appointed, the Authority may nevertheless, upon proof of service of the notice of the hearing, proceed to determine the appeal.
+(4) If the appellant or the chief executive, or both, fail to appear before an Authority at the time and place appointed, the Authority may nevertheless, upon proof of service of the notice of the hearing, proceed to determine the appeal.
 
-(5) Subject to subsection (6) of this section, the hearing of an appeal before an Authority shall be in public.
+(5) Subject to subsection (6), the hearing of an appeal before an Authority shall be in public.
 
 (6) If the Authority is of the opinion that it is proper to do so, having regard to the interests of any party and to the public interest, it may hold a hearing or any part of a hearing in private.
 
@@ -7882,9 +7957,9 @@ Where under this Act a person is entitled to appeal to a Customs Appeal Authorit
 
 #### 258 Authority may decide appeal without oral hearing if both parties consent
 
-(1) Notwithstanding [section 257](#DLM379962) of this Act, an Authority may, if it thinks fit and if both parties consent, decide an appeal without holding an oral hearing.
+(1) Notwithstanding [section 257](#DLM379962), an Authority may, if it thinks fit and if both parties consent, decide an appeal without holding an oral hearing.
 
-(2) If an Authority at any time during its consideration of an appeal in accordance with subsection (1) of this section considers that an oral hearing should be held, the Authority shall fix a date, time, and place for the hearing of the appeal in accordance with [section 257](#DLM379962) of this Act.
+(2) If an Authority at any time during its consideration of an appeal in accordance with subsection (1) considers that an oral hearing should be held, the Authority shall fix a date, time, and place for the hearing of the appeal in accordance with [section 257](#DLM379962).
 
 <a id="DLM379964"></a>
 
@@ -7896,7 +7971,7 @@ For the purposes of dealing with the matters before it, an Authority shall have 
 
 #### 260 Evidence
 
-(1) An Authority may receive as evidence any statement, document, information, or matter that, in the opinion of the Authority, may assist the Authority to deal effectually with the proceedings, whether or not it would be admissible in a Court of law.
+(1) An Authority may receive as evidence any statement, document, information, or matter that, in the opinion of the Authority, may assist the Authority to deal effectually with the proceedings, whether or not it would be admissible in a court of law.
 
 (2) An Authority may take evidence on oath.
 
@@ -7916,7 +7991,7 @@ For the purposes of dealing with the matters before it, an Authority shall have 
 
 (3) For the purposes of dealing with the matters before it, an Authority may of its own motion, or on application, order that any information or particulars, or a copy of the whole or any part of any paper, document, or record, furnished or produced to it be supplied to any person appearing before the Authority, and in the order impose such terms and conditions as it thinks fit in respect of such supply and of the use that is to be made of the information, particulars, or copy.
 
-(4) Every person shall have the same privileges in relation to the giving of information to the Authority, the answering of questions put by the Authority, and the production of papers, documents, records, and things to the Authority as witnesses have in Courts of law.
+(4) Every person shall have the same privileges in relation to the giving of information to the Authority, the answering of questions put by the Authority, and the production of papers, documents, records, and things to the Authority as witnesses have in courts of law.
 
 <a id="DLM379967"></a>
 
@@ -7935,16 +8010,16 @@ For the purposes of dealing with the matters before it, an Authority may of its 
 
 (2) The summons shall—
 
-- (a) where it is served under subsection (1)(a) of this section, be served at least 24 hours before the attendance of the witness is required:
-- (b) where it is served under subsection (1)(b) of this section, be served at least 10 days before the date on which the attendance of the witness is required.
+- (a) where it is served under subsection (1)(a), be served at least 24 hours before the attendance of the witness is required:
+- (b) where it is served under subsection (1)(b), be served at least 10 days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter it shall be deemed for the purposes of subsection (2)(b) of this section to have been served at the time when the letter would be delivered in the ordinary course of post.
+(3) If the summons is posted by registered letter it shall be deemed for the purposes of subsection (2)(b) to have been served at the time when the letter would be delivered in the ordinary course of post.
 
 <a id="DLM379969"></a>
 
 #### 264 Protection of persons appearing
 
-Every witness giving evidence, and every counsel or agent or other person appearing before the Authority, shall have the same privileges and immunities as witnesses and counsel in Courts of law.
+Every witness giving evidence, and every counsel or agent or other person appearing before the Authority, shall have the same privileges and immunities as witnesses and counsel in courts of law.
 
 <a id="DLM379970"></a>
 
@@ -7952,11 +8027,11 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 (1) Every witness attending the hearing to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
 
-(2) On each occasion on which the Authority issues a summons under [section 262](#DLM379967) of this Act, the Authority shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
+(2) On each occasion on which the Authority issues a summons under [section 262](#DLM379967), the Authority shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
-(3) The amount fixed under subsection (2) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Authority, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
+(3) The amount fixed under subsection (2) shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Authority, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
-(4) The whole or part of any amount fixed under subsection (2) of this section may, with the consent of the witness, be paid or tendered in the form of vouchers or tickets.
+(4) The whole or part of any amount fixed under subsection (2) may, with the consent of the witness, be paid or tendered in the form of vouchers or tickets.
 
 <a id="DLM379971"></a>
 
@@ -7967,7 +8042,7 @@ Every witness giving evidence, and every counsel or agent or other person appear
 - (a) shall be liable for payment of the witness's fees, allowances, and expenses; and
 - (b) shall, on making application for the issue of a witness summons, deposit with the Authority such sums as the Authority thinks sufficient.
 
-(2) The amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (1)(b) of this section.
+(2) The amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (1)(b).
 
 (3) Where the Authority has of its own motion issued the witness summons, the Authority may direct that the amount of those fees, allowances, and travelling expenses shall be paid by the Crown.
 
@@ -7975,7 +8050,7 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 #### 267 Grounds of appeal and burden of proof
 
-(1) Subject to subsection (2) of this section, in an appeal the appellant is limited to the grounds stated in the appellant's notice of appeal, and the burden of proof is on the appellant.
+(1) Subject to subsection (2), in an appeal the appellant is limited to the grounds stated in the appellant's notice of appeal, and the burden of proof is on the appellant.
 
 (2) The Authority may, either on the application of the appellant or of its own motion, amend the grounds stated in the notice of appeal.
 
@@ -8001,7 +8076,7 @@ An Authority may at any time dismiss an appeal if it is satisfied that the appea
 
 (1) Every decision of an Authority shall be given in writing, with a statement of the Authority's reasons for the decision.
 
-(2) A copy of the decision shall be given to the appellant and to the Chief Executive and shall be accompanied by a written statement of the provisions of [section 272(1)](#DLM379977) of this Act.
+(2) A copy of the decision shall be given to the appellant and to the chief executive and shall be accompanied by a written statement of the provisions of [section 272(1)](#DLM379977).
 
 <a id="DLM379976"></a>
 
@@ -8019,33 +8094,33 @@ An Authority may at any time dismiss an appeal if it is satisfied that the appea
 
 (2) Every such appeal shall be made by filing a notice of appeal in the appropriate registry of the High Court within 20 working days after the date of the decision appealed against or within such further time as the High Court may allow.
 
-(3) Where a notice of appeal is filed in accordance with subsection (2) of this section, the appellant shall also, within the time specified in that subsection, file with the Authority a notice of appeal specifying the registry of the High Court in which the appellant intends to file the case on appeal, and, except in the case of an appeal by the Chief Executive, shall give security for the costs of the appeal of such amount and in such form as may be fixed by the Authority.
+(3) Where a notice of appeal is filed in accordance with subsection (2), the appellant shall also, within the time specified in that subsection, file with the Authority a notice of appeal specifying the registry of the High Court in which the appellant intends to file the case on appeal, and, except in the case of an appeal by the chief executive, shall give security for the costs of the appeal of such amount and in such form as may be fixed by the Authority.
 
 (4) The appellant shall prepare a case setting forth the facts and the questions of law or fact arising for the determination of the High Court, and shall, within 2 months after the date of the giving by the Authority of his or her decision, submit the case to the Authority.
 
-(5) An Authority may return to an appellant a case submitted to the Authority under subsection (4) of this section or further submitted under this subsection for such amendment as the Authority shall direct, and the appellant shall further submit the case to the Authority within such time as the Authority shall allow.
+(5) An Authority may return to an appellant a case submitted to the Authority under subsection (4) or further submitted under this subsection for such amendment as the Authority shall direct, and the appellant shall further submit the case to the Authority within such time as the Authority shall allow.
 
-(6) Where an Authority accepts a case submitted or further submitted to him or her under subsection (4) or subsection (5) of this section, the Authority shall sign the case, and shall deliver the case to the appellant.
+(6) Where an Authority accepts a case submitted or further submitted to him or her under subsection (4) or subsection (5), the Authority shall sign the case, and shall deliver the case to the appellant.
 
-(7) The appellant shall, within 14 days after the date of receipt of the case delivered by the Authority pursuant to subsection (6) of this section, transmit it to the Registrar of the High Court in the registry specified in the notice of appeal, and the Registrar shall thereupon enter the appeal for hearing at the first practicable sitting of the Court.
+(7) The appellant shall, within 14 days after the date of receipt of the case delivered by the Authority pursuant to subsection (6), transmit it to the Registrar of the High Court in the registry specified in the notice of appeal, and the Registrar shall thereupon enter the appeal for hearing at the first practicable sitting of the court.
 
-(8) On the hearing of the appeal the High Court may, if it thinks fit, cause the case so stated to be sent back to the Authority for amendment, and subsections (5), (6) and (7) of this section shall, with any necessary modifications, apply as if the case had been submitted to the Authority under subsection (4) of this section.
+(8) On the hearing of the appeal the High Court may, if it thinks fit, cause the case so stated to be sent back to the Authority for amendment, and subsections (5), (6) and (7) shall, with any necessary modifications, apply as if the case had been submitted to the Authority under subsection (4).
 
 <a id="DLM379978"></a>
 
 #### 273 Appeal to Court of Appeal
 
-Any party who is dissatisfied with a decision of the High Court on any case on appeal under [section 272](#DLM379977) of this Act as being erroneous in point of law may appeal to the Court of Appeal.
+Any party who is dissatisfied with a decision of the High Court on any case on appeal under [section 272](#DLM379977) as being erroneous in point of law may appeal to the Court of Appeal.
 
 <a id="DLM379979"></a>
 
 #### 274 Stating case for High Court
 
-(1) An Authority may at any time, on the application of the appellant or the Chief Executive or of its own motion, state a case for the opinion of the High Court on any question of law arising in respect of any appeal before the Authority.
+(1) An Authority may at any time, on the application of the appellant or the chief executive or of its own motion, state a case for the opinion of the High Court on any question of law arising in respect of any appeal before the Authority.
 
-(2) The Authority shall give notice to the Chief Executive and the appellant of the Authority's intention to state a case under this section specifying the registry of the High Court in which the case is to be filed.
+(2) The Authority shall give notice to the chief executive and the appellant of the Authority's intention to state a case under this section specifying the registry of the High Court in which the case is to be filed.
 
-(3) Subsections (4), (5), (6), (7), and (8) of section 272 of this Act shall apply to a case stated under this section as if the case were an appeal to the High Court on a question of law in which the party on whose application the Authority intends to state the case, or the Chief Executive where the Authority intends to state the case of its own motion, is the appellant, except that the time for submitting a case to the Authority shall be within 20 working days after the date of the giving by the Authority of notice under subsection (2) of this section, or such further time as the Authority may allow.
+(3) Subsections (4), (5), (6), (7), and (8) of section 272 shall apply to a case stated under this section as if the case were an appeal to the High Court on a question of law in which the party on whose application the Authority intends to state the case, or the chief executive where the Authority intends to state the case of its own motion, is the appellant, except that the time for submitting a case to the Authority shall be within 20 working days after the date of the giving by the Authority of notice under subsection (2), or such further time as the Authority may allow.
 
 <a id="DLM379980"></a>
 
@@ -8151,14 +8226,14 @@ Migration Act 1958 (Aust) s 495B
 
 <a id="DLM379981"></a>
 
-#### 275 Payments by Chief Executive out of public money
+#### 275 Payments by chief executive out of public money
 
-Subject to any limitations imposed in regulations made under this Act, the Chief Executive may incur expenses without further appropriation than this section to pay—
+Subject to any limitations imposed in regulations made under this Act, the chief executive may incur expenses without further appropriation than this section to pay—
 
 - (a) all lawful refunds of duty:
 - (b) all lawful drawbacks of duty:
-- (c) all lawful refunds of administrative penalties under [section 129(2)](#DLM378931) of this Act:
-- (d) all lawful payments of interest pursuant to [section 93(1)](#DLM378671) of this Act.
+- (c) all lawful refunds of administrative penalties under [section 129(2)](#DLM378931):
+- (d) all lawful payments of interest pursuant to [section 93(1)](#DLM378671).
 
 1966 No 19 s 226; 1989 No 44 [s 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
 
@@ -8166,14 +8241,14 @@ Subject to any limitations imposed in regulations made under this Act, the Chief
 
 #### 276 Application of Act to postal articles
 
-(1) Subject to any regulations made under subsection (3) of this section, the provisions of this Act apply to postal articles and to goods contained in postal articles in the same manner as those provisions apply to other goods.
+(1) Subject to any regulations made under subsection (3), the provisions of this Act apply to postal articles and to goods contained in postal articles in the same manner as those provisions apply to other goods.
 
 (2) In this section,—
 
-- (a) the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies
+- (a) the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies:
 - (b) the term **postal operator** means a postal operator within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257).
 
-(3) Without limiting the power to make regulations conferred by [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(3) Without limiting the power to make regulations conferred by [section 286](#DLM380168), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing that any separate postal articles and goods contained in them, whether addressed to the same or to different persons, may be treated for the purposes of this Act as a single postal article consigned to a single person:
 - (b) prescribing the persons who are to be deemed for the purposes of this Act to be the importers or exporters of such postal articles or goods.
@@ -8198,9 +8273,9 @@ Subject to any limitations imposed in regulations made under this Act, the Chief
 
 <a id="DLM379987"></a>
 
-#### 278 Power of Chief Executive to determine seals, etc
+#### 278 Power of chief executive to determine seals, etc
 
-The Chief Executive may, from time to time, determine any seal, stamp, mark, marking, substance, or device for the use of the Customs.
+The chief executive may, from time to time, determine any seal, stamp, mark, marking, substance, or device for the use of the Customs.
 
 <details><summary>Amendment history</summary>
 
@@ -8225,7 +8300,7 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 (1) In this section, unless the context otherwise requires, the term **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
 
 - (a) a lump sum payable under [section 61DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (c) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 (2) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for all or any of the following purposes:
@@ -8234,7 +8309,7 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 - (b) to verify the amount of any benefit to which a person is or was entitled or for which a person is or was eligible:
 - (c) to enable the recovery of any debt due to the Crown in respect of any benefit.
 
-(3) For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the Chief Executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
+(3) For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the chief executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
 
 (4) Nothing in subsection (3) applies in respect of persons who are exempted, by regulations made under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or by virtue of any special direction under that Act, from the requirement to surrender an arrival card pursuant to [section 126(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, or, as the case may be, a departure card pursuant to section 126(2) of that Act.
 
@@ -8249,17 +8324,16 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 - (g) if the person arrived or, as the case may be, departed by ship, the name of the ship:
 - (h) the date on which the person arrived in or, as the case may be, departed from New Zealand.
 
-(6) On receipt of a request made under subsection (3), the Chief Executive of the Customs may supply the information requested to any officer or employee or agent of the other department who is authorised for the purpose by the chief executive of that department.
+(6) On receipt of a request made under subsection (3), the chief executive of the Customs may supply the information requested to any officer or employee or agent of the other department who is authorised for the purpose by the chief executive of that department.
 
 (7) Information supplied under a request made under subsection (3) may be supplied in such a form as is determined by agreement between those chief executives.
-
-1966 No 19 s 305B; 1991 No 130 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 280: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 280 heading: amended, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
-- Section 280(1)(c): inserted, on 6 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 280(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 280(1)(c): added, on 6 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 280(2): substituted, on 9 April 2008, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
 
 </details>
@@ -8278,11 +8352,11 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 **social security agreement** means an agreement or convention, or alteration to an agreement or convention, in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
 
-1994 No 166 [ss 85B](../1994/166-tax-administration-act-1994.md#DLM352812) and [85C](../1994/166-tax-administration-act-1994.md#DLM352822)
+1994 No 166 [ss 85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85C](../1994/166-tax-administration-act-1994.md#DLM352822)
 
 <details><summary>Amendment history</summary>
 
-- Section 280A: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280A: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 
 </details>
 
@@ -8319,7 +8393,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 
 </details>
 
@@ -8331,7 +8405,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 **authorised officer**—
 
-- (a) means any officer, employee, or agent of the Department who is authorised by the chief executive of the Department to supply information to, or receive information from, the chief executive of the Customs under section 280D; and
+- (a) means any officer, employee, or agent of the Department who is authorised by the chief executive of the Department to supply information to, or receive information from, the chief executive of the Customs under [sections 280D](#DLM380121); and
 - (b) includes a constable
 
 **Department** means the Ministry of Justice or other department of State that, with the authority of the Prime Minister, is for the time being responsible for the enforcement of fines
@@ -8340,7 +8414,8 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957 or an amount of reparation:
 - (b) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
-- (c) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies
+- (c) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies:
+- (d) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
@@ -8361,8 +8436,9 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280C: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280C: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
 - Section 280C **authorised officer** paragraph (b): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 280C **fine** paragraph (d): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 
 </details>
 
@@ -8398,7 +8474,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280D: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280D: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -8417,7 +8493,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280E: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280E: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -8446,12 +8522,12 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 - (a) who owes—
   - (i) an amount of $5,000 (or any other amount that may be fixed by the Governor-General by Order in Council) or more in relation to 1 or more unpaid fines (other than an amount of reparation); or
-  - (ii) any amount of reparation within the meaning of that term in section 280C; and
+  - (ii) any amount of reparation within the meaning of that term in [section 280C](#DLM380105); and
 - (b) for whom a warrant to arrest has been issued (and not withdrawn or executed) in respect of the non-payment of the whole or any part of any amount referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Section 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -8473,7 +8549,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280G: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280G: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -8487,18 +8563,18 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 - (b) whether borrowers are New Zealand based or overseas based for the purposes of that Act:
 - (c) whether borrowers are resident or non-resident for the purposes of that Act.
 
-(2) For the purpose of this section, the Commissioner may supply any identifying information to the Chief Executive.
+(2) For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
-(3) If, in relation to any borrower, identifying information is supplied in accordance with subsection (2), the Chief Executive may compare that information with any arrival and departure information held by the Customs that relates to that borrower.
+(3) If, in relation to any borrower, identifying information is supplied in accordance with subsection (2), the chief executive may compare that information with any arrival and departure information held by the Customs that relates to that borrower.
 
-(4) If the Customs has arrival or departure information relating to a borrower, the Chief Executive may, for the purpose of this section, supply to the Commissioner any of the following information held by the Customs:
+(4) If the Customs has arrival or departure information relating to a borrower, the chief executive may, for the purpose of this section, supply to the Commissioner any of the following information held by the Customs:
 
 - (a) the borrower's name:
 - (b) the borrower's date of birth:
 - (c) the borrower's tax file number:
 - (d) the time and date on which the borrower arrived in, or, as the case may be, departed from, New Zealand.
 
-(5) The Chief Executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
+(5) The chief executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
 
 - (a) the frequency with which information may be supplied; and
 - (b) the form in which information may be supplied; and
@@ -8506,7 +8582,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280H: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280H: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -8516,12 +8592,12 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 (1) The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to verify—
 
-- (a) borrowers' entitlements to a interest under [section 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
+- (a) borrowers' entitlements to a full interest write-off under [section 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
 - (b) whether borrowers are New Zealand based or overseas based for the purposes of that Act:
 - (c) whether borrowers are resident or non-resident for the purposes of that Act:
 - (d) for the purposes of that Act, whether borrowers are in New Zealand.
 
-(2) The Chief Executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the Chief Executive and the Commissioner.
+(2) The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
 (3) In accessing a database for the purpose of this section, the Commissioner—
 
@@ -8549,7 +8625,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -8572,11 +8648,11 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 **officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-**serious default** means the state of having an amount of financial support debt due and owing to the Commissioner of Inland Revenue and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the Chief Executive.
+**serious default** means the state of having an amount of financial support debt due and owing to the Commissioner of Inland Revenue and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Section 280J inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 280J: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8589,11 +8665,11 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 - (a) locate any person who is in serious default in the payment of any financial support debt; and
 - (b) take appropriate debt recovery action against that person.
 
-(2) For the purpose of this section, the Commissioner may supply any identifying information to the Chief Executive.
+(2) For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
-(3) If, in relation to a person who is in serious default, identifying information is supplied in accordance with subsection (2), the Chief Executive may compare that information with any arrival and departure information held by the Customs that may relate to that person.
+(3) If, in relation to a person who is in serious default, identifying information is supplied in accordance with subsection (2), the chief executive may compare that information with any arrival and departure information held by the Customs that may relate to that person.
 
-(4) If the Customs has arrival or departure information relating to a person who is in serious default, the Chief Executive may, for the purpose of this section, supply to the Commissioner any of the following information held by the Customs:
+(4) If the Customs has arrival or departure information relating to a person who is in serious default, the chief executive may, for the purpose of this section, supply to the Commissioner any of the following information held by the Customs:
 
 - (a) the person's name:
 - (b) the person's date of birth:
@@ -8601,7 +8677,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 - (d) the time and date on which the person arrived in New Zealand or, as the case may be, departed from New Zealand:
 - (e) information provided by the person when arriving in New Zealand or, as the case may be, departing from New Zealand.
 
-(5) The Chief Executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
+(5) The chief executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
 
 - (a) the frequency with which information may be supplied:
 - (b) the form in which information may be supplied:
@@ -8609,7 +8685,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 <details><summary>Amendment history</summary>
 
-- Section 280K inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 280K: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8622,7 +8698,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 - (a) locate any person who is in serious default in the payment of any financial support debt:
 - (b) take appropriate debt recovery action against that person.
 
-(2) The Chief Executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the Chief Executive and the Commissioner.
+(2) The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
 (3) In accessing a database for the purpose of this section, the Commissioner—
 
@@ -8658,7 +8734,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 #### 281 Disclosure of information overseas
 
-(1) The Chief Executive may disclose any information specified in [section 282(1)](#DLM380154) to an overseas agency, body, or person, whose functions include—
+(1) The chief executive may disclose any information specified in [section 282(1)](#DLM380154) to an overseas agency, body, or person, whose functions include—
 
 - (a) the prevention, detection, investigation, prosecution, or punishment of offences that are, or that if committed in New Zealand would be,—
   - (i) customs offences of any kind; or
@@ -8670,10 +8746,10 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 (2) The disclosure of information under subsection (1) must be—
 
-- (a) in accordance with an agreement between the Chief Executive and the agency, body, or person concerned that complies with subsections (3) and (4); or
+- (a) in accordance with an agreement between the chief executive and the agency, body, or person concerned that complies with subsections (3) and (4); or
 - (b) in accordance with subsection (8).
 
-(3) The Chief Executive must not enter into an agreement for the purpose of subsection (2)(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
+(3) The chief executive must not enter into an agreement for the purpose of subsection (2)(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
 
 - (a) in the case of an agreement with an international agency or body, to help prevent, identify, or respond to actions of a kind whose prevention or identification, or responding to which, is among the functions of the agency or body:
 - (b) in any other case, to help prevent, identify, or respond to violations of the law of the State concerned.
@@ -8692,32 +8768,32 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
   - (ii) the method by which the information may be disclosed; and
 - (e) may be varied from time to time.
 
-(5) The Chief Executive—
+(5) The chief executive—
 
 - (a) must consult the Privacy Commissioner before entering into an agreement under this section, or varying such an agreement; and
 - (b) if the Privacy Commissioner so requires, must undertake a review of the agreement under this section, and the arrangements for disclosure under it; and
 - (c) as soon as practicable after conducting a review required to be undertaken under paragraph (b), must report the result to the Privacy Commissioner.
 
-(6) The Privacy Commissioner must not require the Chief Executive to undertake a review of an agreement under subsection (5)(b) within 12 months of last doing so.
+(6) The Privacy Commissioner must not require the chief executive to undertake a review of an agreement under subsection (5)(b) within 12 months of last doing so.
 
-(7) This section does not limit the general powers. of the Chief Executive to enter into agreements not related to the disclosure of information with any overseas agency, body, or person.
+(7) This section does not limit the general powers of the chief executive to enter into agreements not related to the disclosure of information with any overseas agency, body, or person.
 
-(8) The Chief Executive may disclose information to an overseas agency, body, or person without a written agreement specified in subsection (2)(a) if—
+(8) The chief executive may disclose information to an overseas agency, body, or person without a written agreement specified in subsection (2)(a) if—
 
 - (a) the functions of the agency, body, or person include the prevention, detection, investigation, prosecution, or punishment of customs offences of any kind or of other offences punishable by imprisonment; and
 - (b) the information is disclosed subject to conditions stating—
-  - (i) the use that the agency, body, or person may make of it, and
+  - (i) the use that the agency, body, or person may make of it; and
   - (ii) either—
     - (A) that the agency, body, or person must not disclose it to any other agency, body, or person; or
     - (B) the other agencies, bodies, or persons to which the agency, body, or person may disclose any of it, and the extent to which, and conditions subject to which, the agency, body, or person may do so; and
-- (c) the Chief Executive makes and keeps a record of—
+- (c) the chief executive makes and keeps a record of—
   - (i) the information that was disclosed; and
   - (ii) the agency, body, or person to which it was disclosed; and
   - (iii) the conditions subject to which it was disclosed.
 
-(9) If, before the commencement of this Act, the Government of New Zealand or Chief Executive has entered into any agreement or arrangement with any overseas agency, body, or person and that agreement or arrangement could have been made or entered into under this section, the agreement or arrangement continues and has effect as if it had been made or entered into under this section. This subsection prevails over subsection (4).
+(9) If, before the commencement of this Act, the Government of New Zealand or chief executive has entered into any agreement or arrangement with any overseas agency, body, or person and that agreement or arrangement could have been made or entered into under this section, the agreement or arrangement continues and has effect as if it had been made or entered into under this section. This subsection prevails over subsection (4).
 
-(10) The Chief Executive must not disclose any information under subsection (8) unless satisfied that it relates to a suspected violation of New Zealand law or,—
+(10) The chief executive must not disclose any information under subsection (8) unless satisfied that it relates to a suspected violation of New Zealand law or,—
 
 - (a) in the case of disclosure to an international agency or body, to a suspected action of a kind whose prevention or identification, or responding to which, is among the functions of the agency or body:
 - (b) in any other case, to a suspected violation of the law of the State concerned.
@@ -8741,7 +8817,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 - (e) general history of specified people (which may include associates and networks):
 - (f) modus operandi of specified people:
 - (g) known currency and other financial transactions of relevant interest, including involvement in money laundering:
-- (h) intelligence analysis assessments and reports:—
+- (h) intelligence analysis assessments and reports:
 - (i) details of mail interceptions:
 - (j) personal identification details (which may include photographs, distinguishing features, and details of identity or travel documents):
 - (k) names and details of Customs personnel, freight forwarding and transport personnel, and personnel in the trade and travel business:
@@ -8795,9 +8871,9 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 <a id="DLM380158"></a>
 
-#### 283 Chief Executive to give written reasons for decisions open to appeal to Customs Appeal Authority
+#### 283 Chief executive to give written reasons for decisions open to appeal to Customs Appeal Authority
 
-Without limiting any other obligation imposed on the Chief Executive to give notice in writing or to give reasons, in any case where a decision of the Chief Executive is open to an appeal to a Customs Appeal Authority, the notice of the decision of the Chief Executive must be given without undue delay and shall include or be accompanied by a written statement of the reasons for that decision.
+Without limiting any other obligation imposed on the chief executive to give notice in writing or to give reasons, in any case where a decision of the chief executive is open to an appeal to a Customs Appeal Authority, the notice of the decision of the chief executive must be given without undue delay and shall include or be accompanied by a written statement of the reasons for that decision.
 
 <details><summary>Amendment history</summary>
 
@@ -8809,7 +8885,7 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 #### 284 Giving of notice
 
-(1) A notice by the Chief Executive or an officer of Customs to a company may be given,—
+(1) A notice by the chief executive or an officer of Customs to a company may be given,—
 
 - (a) in the case of a company within the meaning of section 2 of the Companies Act 1955, by delivery to a person named as a director in the most recent particulars sent to the Registrar under section 200 of that Act; or
 - (b) in the case of a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, by delivery to a person named as a director of the company on the New Zealand register; or
@@ -8819,16 +8895,16 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 - (f) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or its head office or principal place of business; or
 - (g) where an individual who is a director, or an employee, or an agent of the company is a registered user of a Customs computerised entry processing system and uses the system for the purposes of the business of the company, by transmitting it by electronic means to the registered user at the company's registered office or at its head office or principal place of business or otherwise in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that registered user in respect of the business of the company.
 
-(2) A notice by the Chief Executive or an officer of Customs to an overseas company may be given,—
+(2) A notice by the chief executive or an officer of Customs to an overseas company may be given,—
 
 - (a) by delivery to a person named in the overseas register as a director of the overseas company and who is resident in New Zealand; or
 - (b) by delivery to a person named in the overseas register as being authorised to accept service in New Zealand of documents on behalf of the overseas company; or
-- (c) by delivery to an employee of the overseas company at the overseas company's place of business in New Zealand or, if the overseas company has more than one place of business in New Zealand, at the overseas company's principal place of business in New Zealand; or
+- (c) by delivery to an employee of the overseas company at the overseas company's place of business in New Zealand or, if the overseas company has more than 1 place of business in New Zealand, at the overseas company's principal place of business in New Zealand; or
 - (d) by posting it to the address of the overseas company's principal place of business in New Zealand or delivering it to a box at a document exchange which the overseas company is using at the time; or
 - (e) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal place of business in New Zealand of the overseas company; or
 - (f) where an individual who is a director, or an employee, or an agent of the overseas company is a registered user of a Customs computerised entry processing system and uses the system for the purposes of the business of the overseas company, by transmitting it by electronic means to the registered user at the principal place of business in New Zealand of the overseas company or otherwise in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that registered user in respect of the business of the overseas company.
 
-(3) A notice by the Chief Executive or an officer of Customs to a body corporate, other than a company or an overseas company, may be given,—
+(3) A notice by the chief executive or an officer of Customs to a body corporate, other than a company or an overseas company, may be given,—
 
 - (a) by delivery to a person who is a principal officer of the body corporate; or
 - (b) by delivery to an employee of the body corporate at the principal office or principal place of business of the body corporate; or
@@ -8836,7 +8912,7 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 - (d) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal office or principal place of business of the body corporate; or
 - (e) where an individual who is an employee or an agent of the body corporate is a registered user of a Customs computerised entry processing system and uses the system for the purposes of the business of the body corporate, by transmitting it by electronic means to the registered user at the principal office or principal place of business of the body corporate or otherwise in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that registered user in respect of the business of the body corporate.
 
-(4) A notice by the Chief Executive or an officer of Customs to an individual may be given,—
+(4) A notice by the chief executive or an officer of Customs to an individual may be given,—
 
 - (a) by delivery to that person; or
 - (b) by posting it to that person's address or delivering it to a box at a document exchange which that person is using at the time; or
@@ -8845,9 +8921,9 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 <details><summary>Amendment history</summary>
 
-- Section 284(1)(g): substituted, on 3 June 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 284(2)(f): substituted, on 3 June 1998, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
-- Section 284(3)(e): substituted, on 3 June 1998, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 284(1)(g): substituted, on 3 June 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 284(2)(f): substituted, on 3 June 1998, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 284(3)(e): substituted, on 3 June 1998, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 
 </details>
 
@@ -8855,13 +8931,13 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 #### 285 Additional provision relating to notices under this Act
 
-(1) For the purposes of this Act, a notice is deemed to be given when it is deemed to be received in accordance with subsection (2) of this section.
+(1) For the purposes of this Act, a notice is deemed to be given when it is deemed to be received in accordance with subsection (2).
 
 (2) For the purposes of this Act,—
 
 - (a) a notice posted or delivered to a document exchange is deemed to be received 5 working days after it is posted or delivered:
 - (b) a notice sent by facsimile machine is deemed to have been received on the working day following the day on which it was sent, except that a notice sent under [section 56(2D)](#DLM378465) is deemed to have been received at the time it is sent:
-- (c) a notice transmitted by electronic means is deemed to have been received on the working day following the day on which it was transmitted, except that a notice sent under section 56(2D) is deemed to have been received at the time it is sent:
+- (c) a notice transmitted by electronic means is deemed to have been received on the working day following the day on which it was transmitted, except that a notice sent under [section 56(2D)](#DLM378465) is deemed to have been received at the time it is sent:
 - (d) in proving the giving of notice by post or by delivery to a document exchange, it is sufficient to prove that—
   - (i) the document was properly addressed; and
   - (ii) all postal or delivery charges were paid; and
@@ -8886,44 +8962,44 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing purposes in respect of which areas used for those purposes are or are not required to be licensed as Customs controlled areas; and prescribing circumstances in respect of which areas used in any or all of those circumstances are—
-  - (i) exempted from the requirement to be licensed as a Customs controlled area (whether or not the exemption is on terms and conditions set by the Chief Executive):
+  - (i) exempted from the requirement to be licensed as a Customs controlled area (whether or not the exemption is on terms and conditions set by the chief executive):
   - (ii) required to be licensed as a Customs controlled area:
 - (b) prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a Customs controlled area:
 - (ba) prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a CASE:
 - (c) prescribing the circumstances in which and the period or periods of time for which no charges shall be made by the licensee of a Customs controlled area for the reception or storage of imported goods:
-- (d) prescribing the content of the notice required to be given to the Customs by the person in charge of a craft under [section 21](#DLM378199) of this Act, and prescribing the period of advance notice required to be given for the purposes of that section:
+- (d) prescribing the content of the notice required to be given to the Customs by the person in charge of a craft under [section 21](#DLM378199), and prescribing the period of advance notice required to be given for the purposes of that section:
 - (e) prescribing the time within which inward reports must be delivered under this Act:
-- (f) prescribing the persons or classes of persons who are exempted from the requirements of [sections 28](#DLM378214), [29](#DLM378215), [30](#DLM378217), and [32](#DLM378219) of this Act:
-- (g) prescribing the craft or classes of craft that are exempt from the application of [section 33](#DLM378240) or [section 37](#DLM378248) of this Act:
+- (f) prescribing the persons or classes of persons who are exempted from the requirements of [sections 28](#DLM378214), [29](#DLM378215), [30](#DLM378217), and [32](#DLM378219):
+- (g) prescribing the craft or classes of craft that are exempt from the application of [section 33](#DLM378240) or [section 37](#DLM378248):
 - (ga) prescribing the time within which outward reports required by [section 34](#DLM378241) must be delivered to the Customs:
 - (gb) prescribing, for the purposes of paragraph (e) of the definition of **person concerned in the movement of goods, persons, or craft** in [section 38A](#DLM378254), persons, or classes of persons, involved in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes:
 - (gc) prescribing the form and manner in which the Customs must be given access to information under [section 38D](#DLM378268) or [section 38E](#DLM378270) or both:
-- (h) prescribing the time within which goods to which [section 39(1)](#DLM378408) of this Act applies must be entered:
-- (i) prescribing the time within which goods must be claimed for the purposes of section 39(4)(b) of this Act:
+- (h) prescribing the time within which goods to which [section 39(1)](#DLM378408) applies must be entered:
+- (i) prescribing the time within which goods must be claimed for the purposes of [section 39(4)(b)](#DLM378408):
 - (j) prescribing the circumstances in which goods subject to the control of the Customs may be unloaded:
-- (k) prescribing the time within which goods to which [section 49(1)](#DLM378425) of this Act applies must be entered:
-- (l) prescribing the method by which the Chief Executive shall notify the rates of exchange of foreign currency to New Zealand currency:
-- (m) prescribing the time within which goods to which [section 70](#DLM378610) of this Act applies must be entered, the time within which excise duty owing must be paid, and the manner in which the volume of alcohol is to be specified on entry:
+- (k) prescribing the time within which goods to which [section 49(1)](#DLM378425) applies must be entered:
+- (l) prescribing the method by which the chief executive shall notify the rates of exchange of foreign currency to New Zealand currency:
+- (m) prescribing the time within which goods to which [section 70](#DLM378610) applies must be entered, the time within which excise duty owing must be paid, and the manner in which the volume of alcohol is to be specified on entry:
 - (n) prescribing the manner in which the volume of alcohol in an alcoholic beverage shall be specified on entry:
-- (o) prescribing, for the purposes of [section 85(2)](#DLM378661) of this Act, the circumstances in which a licensee may claim as a duty credit excise duty or excise-equivalent duty already paid on goods repurchased by that licensee:
-- (p) prescribing the records that are required to be kept for the purposes of [section 95](#DLM378675) of this Act by each category or sub-category of persons described in subsection (1) of that section, and the period of time, not exceeding 7 years, for which the records are required to be kept:
+- (o) prescribing, for the purposes of [section 85(2)](#DLM378661), the circumstances in which a licensee may claim as a duty credit excise duty or excise-equivalent duty already paid on goods repurchased by that licensee:
+- (p) prescribing the records that are required to be kept for the purposes of [section 95](#DLM378675) by each category or sub-category of persons described in subsection (1) of that section, and the period of time, not exceeding 7 years, for which the records are required to be kept:
 - (pa) prescribing the form and manner in which the Customs must be given access to information under [section 95A](#DLM378676):
-- (q) prescribing exceptions, restrictions, or conditions to which the Chief Executive's power to refund or remit duty is subject:
+- (q) prescribing exceptions, restrictions, or conditions to which the chief executive's power to refund or remit duty is subject:
 - (r) prescribing the nature or value of sample goods that may be delivered free of duty and the conditions subject to which sample goods may be delivered free of duty:
 - (s) prescribing the conditions subject to which a person may be released from a security given for the payment of duty on goods temporarily imported:
-- (t) Prescribing the conditions subject to which drawbacks of duty may be allowed, and the amounts of drawback that may be allowed:
-- (u) prescribing the times within which Customs rulings must be made by the Chief Executive, which time shall, in the case of a ruling described in [section 119(1)(c)](#DLM378913) of this Act, not exceed 150 days after the requirements specified in [section 120(2)](#DLM378914) of this Act have been met:
-- (v) providing for the manner of taking, use, and disposal of samples of goods taken by Customs officers for the purpose of [section 151](#DLM379218) of this Act:
-- (w) prescribing the kinds of securities that may be taken under [section 156](#DLM379229) of this Act:
+- (t) prescribing the conditions subject to which drawbacks of duty may be allowed, and the amounts of drawback that may be allowed:
+- (u) prescribing the times within which Customs rulings must be made by the chief executive, which time shall, in the case of a ruling described in [section 119(1)(c)](#DLM378913), not exceed 150 days after the requirements specified in [section 120(2)](#DLM378914) have been met:
+- (v) providing for the manner of taking, use, and disposal of samples of goods taken by Customs officers for the purpose of [section 151](#DLM379218):
+- (w) prescribing the kinds of securities that may be taken under [section 156](#DLM379229):
 - (x) prescribing the form of application for registration as a user of a Customs computerised entry processing system, and the information to be provided by the applicant:
-- (xa) prescribing, for the purposes of [section 135(1)(d)](#DLM378942), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user.
+- (xa) prescribing, for the purposes of [section 135(1)(d)](#DLM378942), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user:
 - (y) prescribing the period for which records of transmissions to or from a Customs computerised entry processing system shall be kept by the Customs:
-- (z) prescribing the documents that a Customs officer may require and the form of declaration to be completed under [section 147(2)](#DLM378967) of this Act:
-- (aa) prescribing the form and content of the written report required by [section 171(8)](#DLM379274) of this Act:
+- (z) prescribing the documents that a Customs officer may require and the form of declaration to be completed under [section 147(2)](#DLM378967):
+- (aa) prescribing the form and content of the written report required by [section 171(8)](#DLM379274):
 - (bb) prescribing the procedure to be followed in the making of applications to Customs Appeal Authorities and in the conduct of appeals by Customs Appeal Authorities:
 - (cc) making any provision which may be necessary or desirable to enable Customs Appeal Authorities to publish their decisions:
-- (dd) prescribing the manner by which the Chief Executive may exercise any power to sell goods under this Act, and the manner (including the order of priority) in which the proceeds of sale shall be dispersed:
-- (ee) prescribing the working hours of the Customs, and providing for the fixing by the Chief Executive of particular working hours in respect of any particular place:
+- (dd) prescribing the manner by which the chief executive may exercise any power to sell goods under this Act, and the manner (including the order of priority) in which the proceeds of sale shall be dispersed:
+- (ee) prescribing the working hours of the Customs, and providing for the fixing by the chief executive of particular working hours in respect of any particular place:
 - (ff) prescribing the form of warrants, declarations, and notices for the purposes of this Act:
 - (gg) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and prescribing the fines, not exceeding $1,000, that may be imposed in respect of any such offence:
 - (hh) conferring or providing for exemptions from any provision of any regulation made under this Act:
@@ -8937,7 +9013,7 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 - (d) limiting the age of any person involved in the manufacture or use of the goods:
 - (e) limiting the quantity of goods that may be produced by any measure or other form of description.
 
-(2) Different dates for the payment of excise duty may be prescribed in accordance with subsection (1)(m) of this section in respect of different classes of goods subject to excise duty, or different classes of persons, or on any other differential basis.
+(2) Different dates for the payment of excise duty may be prescribed in accordance with subsection (1)(m) in respect of different classes of goods subject to excise duty, or different classes of persons, or on any other differential basis.
 
 1966 No 19 s 306; 1990 No 89 s 9
 
@@ -8946,7 +9022,8 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 - Section 286(1)(a): substituted, on 1 October 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Section 286(1)(ba): inserted, on 2 July 2004, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(ga): substituted, on 24 September 2009, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 286(1)(gb) and (gc): inserted, on 1 October 2004, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(gb): inserted, on 1 October 2004, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(gc): inserted, on 1 October 2004, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(o): amended, on 9 October 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 286(1)(pa): inserted, on 1 October 2004, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(xa): inserted, on 2 July 2004, by [section 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -8963,13 +9040,13 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 - (a) prescribing the amounts of fees and charges payable under this Act or the method by which they are to be assessed, and the persons liable for payment of the fees and charges:
 - (b) prescribing a rate or rates of charges for the attendance of Customs officers for the purposes of this Act:
 - (c) providing for the liability of any person to pay any actual and reasonable expenses incurred by any Customs officer in respect of any attendance by that officer for the purposes of this Act:
-- (d) prescribing the person or persons or classes of persons by whom the charges or expenses referred to in paragraphs (b) and (c) of this subsection shall be paid, or authorising the Chief Executive to determine the person by whom they shall be paid.
+- (d) prescribing the person or persons or classes of persons by whom the charges or expenses referred to in paragraphs (b) and (c) shall be paid, or authorising the chief executive to determine the person by whom they shall be paid.
 
-(2) Different rates of fees or charges, or both, may be prescribed in accordance with subsection (1)(a) of this section in respect of different classes of persons, or different types of Customs controlled areas, or on any other differential basis.
+(2) Different rates of fees or charges, or both, may be prescribed in accordance with subsection (1)(a) in respect of different classes of persons, or different types of Customs controlled areas, or on any other differential basis.
 
-(3) Different rates of charges may be prescribed in accordance with subsection (1)(b) of this section in respect of attendances during the working hours of the Customs or attendances outside the working hours of the Customs, or on any other differential basis.
+(3) Different rates of charges may be prescribed in accordance with subsection (1)(b) in respect of attendances during the working hours of the Customs or attendances outside the working hours of the Customs, or on any other differential basis.
 
-(4) Any regulation made under subsection (1) of this section may—
+(4) Any regulation made under subsection (1) may—
 
 - (a) prescribe the circumstances in which any fee, charge, or expense may be refunded, remitted, or waived, in whole or in part:
 - (b) fix a date by which any fee or charge is to be paid.
@@ -9079,56 +9156,55 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 <a id="DLM380176"></a>
 
-#### 288 Chief Executive may make rules for certain purposes
+#### 288 Chief executive may make rules for certain purposes
 
-(1) The Chief Executive may from time to time make rules for all or any of the following purposes:
+(1) The chief executive may from time to time make rules for all or any of the following purposes:
 
 - (a) prescribing the form and content of, and the particulars to be verified by declaration in, inward reports or outward reports required to be delivered under this Act and the manner in which those reports must be delivered to the Customs:
 - (b) *\[Repealed\]*
 - (c) prescribing the form, or forms, of certificates of clearance to be issued under this Act:
-- (d) prescribing the form and manner in which goods to which [section 39(1)](#DLM378408) of this Act applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
-- (e) prescribing the form and manner in which goods to which [section 49(1)](#DLM378425) of this Act applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
-- (f) prescribing the form and manner in which goods to which [section 70](#DLM378610) of this Act applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
+- (d) prescribing the form and manner in which goods to which [section 39(1)](#DLM378408) applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
+- (e) prescribing the form and manner in which goods to which [section 49(1)](#DLM378425) applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
+- (f) prescribing the form and manner in which goods to which [section 70](#DLM378610) applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
 - (g) prescribing the manner in which the volume of alcohol in an alcoholic beverage is to be ascertained for the purposes of this Act:
-- (h) prescribing the form of application for a Customs ruling.
+- (h) prescribing the form of application for a Customs ruling:
 - (i) prescribing the form and manner in which, and the time within which, the following goods must be reported to the Customs:
-  - (i) goods exempted from the requirements of section 39(1) by regulations made under [section 40(c)](#DLM378410):
-  - (ii) goods deemed to be entered for the purposes of section 39(1) by regulations made under section 40(d):
-  - (iii) goods exempted from the requirements of section 49(1) by regulations made under [section 50(a)](#DLM378427):
-  - (iv) goods deemed to be entered for the purposes of section 49(1) by regulations made under section 50(b).
+  - (i) goods exempted from the requirements of [section 39(1)](#DLM378408) by regulations made under [section 40(c)](#DLM378410):
+  - (ii) goods deemed to be entered for the purposes of [section 39(1)](#DLM378408) by regulations made under [section 40(d)](#DLM378410):
+  - (iii) goods exempted from the requirements of [section 49(1)](#DLM378425) by regulations made under [section 50(a)](#DLM378427):
+  - (iv) goods deemed to be entered for the purposes of [section 49(1)](#DLM378425) by regulations made under [section 50(b)](#DLM378427).
 
 (2) The power to prescribe forms under this section includes the power to prescribe electronic message formats to be used for the electronic transmission of data to or between computers.
 
-(3) Every rule made under this section shall be signed by the Chief Executive.
+(3) Every rule made under this section shall be signed by the chief executive.
 
-(4) The power of the Chief Executive to make rules under this section shall not be delegated to any other person.
+(4) The power of the chief executive to make rules under this section shall not be delegated to any other person.
 
-(5) Every rule made under paragraph (a), (b), (c), (g), (h), or (i) of subsection (1) of this section shall be published in the *Gazette*.
+(5) Every rule made under paragraph (a), (b), (c), (g), (h), or (i) of subsection (1) shall be published in the *Gazette*.
 
-(6) Where any rule is made under paragraph (d), (e), or (f) of subsection (1) of this section, the Chief Executive shall arrange for the publication in the *Gazette* of a notice indicating that the rule has been made.
+(6) Where any rule is made under paragraph (d), (e), or (f) of subsection (1), the chief executive shall arrange for the publication in the *Gazette* of a notice indicating that the rule has been made.
 
-(7) Where any rule is published or notified in the *Gazette* in accordance with subsections (5) and (6) of this section, there shall also be included a notice showing a place at which copies of the rules made under subsection (1) of this section are available for inspection free of charge and for purchase.
+(7) Where any rule is published or notified in the *Gazette* in accordance with subsections (5) and (6), there shall also be included a notice showing a place at which copies of the rules made under subsection (1) are available for inspection free of charge and for purchase.
 
-(8) The Chief Executive shall make copies of the rules available—
+(8) The chief executive shall make copies of the rules available—
 
 - (a) for inspection by members of the public free of charge; and
 - (b) for purchase by members of the public at a reasonable price.
 
-(9) On the revocation of any rule made under subsection (1) of this section, subsection (8) of this section shall cease to apply in relation to that rule.
+(9) On the revocation of any rule made under subsection (1), subsection (8) shall cease to apply in relation to that rule.
 
 (10) Every rule made under this section shall come into force on the 28th day after the date of its publication or notification, as the case may be, in the *Gazette* in accordance with the provisions of this section, or on such later date as may be specified in the rule.
 
-(11) Every rule made under subsection (1) of this section is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(11) Every rule made under subsection (1) is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-(12) The Chief Executive may, from time to time, amend or revoke any rules made under subsection (1) of this section, and the provisions of this section, with all necessary modifications, shall apply in respect of any such amendment or revocation.
+(12) The chief executive may, from time to time, amend or revoke any rules made under subsection (1), and the provisions of this section, with all necessary modifications, shall apply in respect of any such amendment or revocation.
 
 <details><summary>Amendment history</summary>
 
 - Section 288(1)(a): amended, on 24 September 2009, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 288(1)(a): amended, on 2 July 2004, by [section 45(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 288(1)(b): amended, on 2 July 2004, by [section 45(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(1)(b): repealed, on 6 March 2007, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 288(1)(i): inserted, on 9 October 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 288(1)(i): added, on 9 October 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 288(1)(i): amended, on 2 July 2004, by [section 45(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(5): amended, on 6 March 2007, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
@@ -9138,7 +9214,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### 288A Use of reasonable force must be reported
 
-A Customs officer must, within 5 working days of using reasonable force under any provision of this Act, give the Chief Executive a written report on—
+A Customs officer must, within 5 working days of using reasonable force under any provision of this Act, give the chief executive a written report on—
 
 - (a) the use of the force; and
 - (b) the circumstances in which it was used.
@@ -9153,17 +9229,17 @@ A Customs officer must, within 5 working days of using reasonable force under an
 
 #### 289 Acts and regulations amended
 
-(1) The Acts specified in [Schedule 5](#DLM380404) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The Acts specified in [Schedule 5](#DLM380404) are hereby amended in the manner indicated in that schedule.
 
-(2) The regulations specified in [Schedule 6](#DLM380832) to this Act are hereby amended in the manner indicated in that Schedule.
+(2) The regulations specified in [Schedule 6](#DLM380832) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM380186"></a>
 
 #### 290 Repeals and revocations
 
-(1) The enactments specified in [Schedule 7](#DLM381216) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 7](#DLM381216) are hereby repealed.
 
-(2) The regulations, orders, and notices specified in [Schedule 8](#DLM381217) to this Act are hereby revoked.
+(2) The regulations, orders, and notices specified in [Schedule 8](#DLM381217) are hereby revoked.
 
 ### Validation and savings provisions
 
@@ -9179,10 +9255,10 @@ Any act done pursuant to and in accordance with the provisions of the Customs Du
 
 (1) The repeal of the Customs Act 1966 by [section 290](#DLM380186) of this Act does not affect—
 
-- (a) proceedings commenced in any Court before the commencement of this Act:
+- (a) proceedings commenced in any court before the commencement of this Act:
 - (b) the laying of any information pursuant to section 259 of the Customs Act 1966 by any person who was a Collector under that Act in respect of an alleged offence committed before the commencement of this Act:
-- (c) an application under  of section 19A of the Customs Act 1966 made before the commencement of this Act:
-- (d) any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after the 1st day of May 1994 or by the Comptroller of Customs on or after the 9th day of December 1994:
+- (c) an application under subsection (1) of section 19A of the Customs Act 1966 made before the commencement of this Act:
+- (d) any Tariff classification opinion given by a Collector of Customs under section 19A of the Customs Act 1966 on or after 1 May 1994 or by the Comptroller of Customs on or after 9 December 1994:
 - (e) any referral under section 19B(2) of the Customs Act 1966 made before the commencement of this Act:
 - (f) any appeal under section 19C(1) of the Customs Act 1966 made before the commencement of this Act or the right of appeal under that section where the initial application made under section 19A of that Act was made before the commencement of this Act:
 - (g) any application under section 140(3) of the Customs Act 1966 made before the commencement of this Act:
@@ -9194,13 +9270,13 @@ Any act done pursuant to and in accordance with the provisions of the Customs Du
 - (m) any application made to the Comptroller of Customs under section 287 of the Customs Act 1966 for the waiver by the Minister of any forfeiture:
 - (n) the condemnation of any goods in accordance with section 283 of the Customs Act 1966.
 
-(2) For the purposes of subsection (1) of this section, the provisions of the Customs Act 1966 referred to in that subsection shall continue in force as if that Act had not been repealed.
+(2) For the purposes of subsection (1), the provisions of the Customs Act 1966 referred to in that subsection shall continue in force as if that Act had not been repealed.
 
 <a id="DLM380190"></a>
 
 #### 293 Savings provision in relation to Customs officers
 
-A person who, immediately before the commencement of this Act, was an officer of Customs appointed in accordance with section 8 of the Customs Act 1966 shall be deemed to be a Customs officer appointed by the Chief Executive for the purposes of this Act.
+A person who, immediately before the commencement of this Act, was an officer of Customs appointed in accordance with section 8 of the Customs Act 1966 shall be deemed to be a Customs officer appointed by the chief executive for the purposes of this Act.
 
 ### Transitional provisions
 
@@ -9212,7 +9288,7 @@ A person who, immediately before the commencement of this Act, was an officer of
 
 (2) Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to an officer of Customs shall, on and after the commencement of this Act, be read as a reference to a Customs officer appointed under this Act.
 
-(3) Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to the Comptroller of Customs shall, on and after the commencement of this Act, also be read as a reference to the Chief Executive of the New Zealand Customs Service.
+(3) Subject to any other provisions of this Act, and unless the context otherwise requires, every reference in any enactment, regulation, rule, order, or in any document in force or existing immediately before the commencement of this Act to the Comptroller of Customs shall, on and after the commencement of this Act, also be read as a reference to the chief executive of the New Zealand Customs Service.
 
 (4) On and after the commencement of this Act,—
 
@@ -9245,7 +9321,7 @@ as if this Act had not been passed.
 
 #### 296 Examination station deemed to be Customs controlled area
 
-Any place that was, immediately before the commencement of this Act, an examination station appointed by the Comptroller of Customs in accordance with section 31 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) of this Act for the purposes described in paragraphs (d) and (e) of [section 10](#DLM378162)of this Act.
+Any place that was, immediately before the commencement of this Act, an examination station appointed by the Comptroller of Customs in accordance with section 31 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) for the purposes described in paragraphs (d) and (e) of [section 10](#DLM378162).
 
 <a id="DLM380195"></a>
 
@@ -9257,9 +9333,9 @@ Any place that was, immediately before the commencement of this Act, an examinat
 - (b) a Customs containerbase appointed by the Comptroller of Customs in accordance with section 32A of the Customs Act 1966; or
 - (c) a sufferance wharf appointed by the Comptroller of Customs in accordance with section 29 of the Customs Act 1966—
 
-shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) of this Act for the purpose described in [section 10(c)](#DLM378162) of this Act.
+shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) for the purpose described in [section 10(c)](#DLM378162).
 
-(2) Any place that was, immediately before the commencement of this Act, a wharf appointed by the Comptroller of Customs in accordance with section 28 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) of this Act for the purpose described in [section 10(d)](#DLM378162) of this Act.
+(2) Any place that was, immediately before the commencement of this Act, a wharf appointed by the Comptroller of Customs in accordance with section 28 of the Customs Act 1966 shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) for the purpose described in [section 10(d)](#DLM378162).
 
 <a id="DLM380196"></a>
 
@@ -9270,7 +9346,7 @@ shall be deemed for the purposes of this Act to be a Customs controlled area lic
 - (a) staff accommodation or facilities directed by the Minister of Customs to be for the exclusive use of officers of Customs pursuant to section 33(1)(a) of the Customs Act 1966; or
 - (b) a transit building declared by the Minister of Customs to be required pursuant to section 33(1)(b) of the Customs Act 1966—
 
-shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) of this Act for the purposes described in paragraphs (d) and (e) of [section 10](#DLM378162) of this Act.
+shall be deemed for the purposes of this Act to be a Customs controlled area licensed under [section 12](#DLM378164) for the purposes described in paragraphs (d) and (e) of [section 10](#DLM378162).
 
 (2) Where any area in any place referred to in subsection (1)(a) of this section was, immediately before the commencement of this Act, entitled to be exempt from charges in accordance with section 33(2A) of the Customs Act 1966, that area shall continue to be exempt from those charges until an application in respect of that area has been made in accordance with [section 302](#DLM380200) of this Act and dealt with in accordance with this Act.
 
@@ -9290,21 +9366,21 @@ Any place that was, immediately before the commencement of this Act, a manufactu
 
 #### 301 Transitional provision relating to conditions of appointment or licence
 
-Any specification, limitation, condition, or restriction that, immediately before the commencement of this Act, applied to any examination station, examining place, Customs containerbase, wharf, sufferance wharf, export warehouse, or manufacturing area shall continue to apply notwithstanding the passing of this Act until an application in respect of that area has been made in accordance with [section 302](#DLM380200) of this Act and dealt with in accordance with this Act.
+Any specification, limitation, condition, or restriction that, immediately before the commencement of this Act, applied to any examination station, examining place, Customs containerbase, wharf, sufferance wharf, export warehouse, or manufacturing area shall continue to apply notwithstanding the passing of this Act until an application in respect of that area has been made in accordance with [section 302](#DLM380200) and dealt with in accordance with this Act.
 
 <a id="DLM380200"></a>
 
 #### 302 Application for licence as Customs controlled area to be made within 40 working days
 
-Not later than 40 working days after the commencement of this Act the owner or occupier of or person operating in any area to which [sections 296 to 300](#DLM380194) of this Act apply shall make an application in accordance with [section 11](#DLM378163) of this Act for the area to be licensed as a Customs controlled area and all the provisions of this Act shall apply to that application.
+Not later than 40 working days after the commencement of this Act the owner or occupier of or person operating in any area to which [sections 296 to 300](#DLM380194) apply shall make an application in accordance with [section 11](#DLM378163) for the area to be licensed as a Customs controlled area and all the provisions of this Act shall apply to that application.
 
 <a id="DLM380201"></a>
 
 #### 303 Transitional status to continue until application made and disposed of
 
-(1) Subject to subsection (2) of this section, an area that is deemed to be a Customs controlled area under any of [sections 296 to 300](#DLM380194) of this Act shall continue to be a Customs controlled area until an application in respect of that area has been made in accordance with [section 302](#DLM380200) of this Act and dealt with in accordance with this Act.
+(1) Subject to subsection (2), an area that is deemed to be a Customs controlled area under any of [sections 296 to 300](#DLM380194) shall continue to be a Customs controlled area until an application in respect of that area has been made in accordance with [section 302](#DLM380200) and dealt with in accordance with this Act.
 
-(2) Where, at the expiry of the period specified in [section 302](#DLM380200) of this Act, no application has been made in accordance with that section in respect of an area to which any of [sections 296 to 300](#DLM380194) of this Act apply, that area shall cease to be a Customs controlled area.
+(2) Where, at the expiry of the period specified in [section 302](#DLM380200), no application has been made in accordance with that section in respect of an area to which any of [sections 296 to 300](#DLM380194) apply, that area shall cease to be a Customs controlled area.
 
 <a id="DLM380202"></a>
 
@@ -9312,23 +9388,23 @@ Not later than 40 working days after the commencement of this Act the owner or o
 
 (1) Subject to subsection (2) of this section, every person who, immediately before the commencement of this Act, was approved under section 152A(2) of the Customs Act 1966 to defer the payment of duty shall be deemed to be an approved person for the purposes of [section 86(6)](#DLM378664) of this Act.
 
-(2) As soon as practicable after the commencement of this Act the Chief Executive shall issue to the person referred to in subsection (1) of this section a notice under this Act specifying the terms and conditions applicable for the deferment of duty in place of the conditions imposed under section 152A of the Customs Act 1966.
+(2) As soon as practicable after the commencement of this Act the chief executive shall issue to the person referred to in subsection (1) a notice under this Act specifying the terms and conditions applicable for the deferment of duty in place of the conditions imposed under section 152A of the Customs Act 1966.
 
-(3) Notwithstanding the provisions of subsection (2) of this section, the Chief Executive may vary or cancel any approval to which subsection (1) of this section applies, or may vary or cancel any term or condition affecting the approval.
+(3) Notwithstanding the provisions of subsection (2), the chief executive may vary or cancel any approval to which subsection (1) applies, or may vary or cancel any term or condition affecting the approval.
 
 <a id="DLM380203"></a>
 
 #### 305 Transitional provision relating to businesses not required to be licensed
 
-(1) Where, immediately before the commencement of this Act, a person carrying on business as a manufacturer of goods specified in [Schedule 3](#DLM380251) to this Act was, pursuant to a direction given by the Minister of Customs under section 110 of the Customs Act 1966, not required to be licensed, the area in which that person carries on the business shall be deemed to be an area in respect of which the Chief Executive has given a direction under [section 12(4)](#DLM378164) of this Act.
+(1) Where, immediately before the commencement of this Act, a person carrying on business as a manufacturer of goods specified in [Schedule 3](#DLM380251) of this Act was, pursuant to a direction given by the Minister of Customs under section 110 of the Customs Act 1966, not required to be licensed, the area in which that person carries on the business shall be deemed to be an area in respect of which the chief executive has given a direction under [section 12(4)](#DLM378164) of this Act.
 
-(2) A direction of the Chief Executive deemed to be given under subsection (1) of this section shall be deemed to be given in respect of the part of the business and the areas specified in the direction given by the Minister under the Customs Act 1966.
+(2) A direction of the chief executive deemed to be given under subsection (1) shall be deemed to be given in respect of the part of the business and the areas specified in the direction given by the Minister under the Customs Act 1966.
 
-(3) Not later than 40 working days after the commencement of this Act, a person to whom this section applies shall make an application under this Act for the area in which the person carries on business as described in subsection (1) of this section to be licensed as a Customs controlled area, and all the provisions of this Act shall apply to that application.
+(3) Not later than 40 working days after the commencement of this Act, a person to whom this section applies shall make an application under this Act for the area in which the person carries on business as described in subsection (1) to be licensed as a Customs controlled area, and all the provisions of this Act shall apply to that application.
 
-(4) An area described in subsection (1) of this section shall continue to be deemed to be an area in respect of which the Chief Executive has given a direction under [section 12(4)](#DLM378164) of this Act until an application in respect of that area has been made in accordance with subsection (3) of this section and dealt with in accordance with this Act.
+(4) An area described in subsection (1) of this section shall continue to be deemed to be an area in respect of which the chief executive has given a direction under [section 12(4)](#DLM378164) until an application in respect of that area has been made in accordance with subsection (3) of this section and dealt with in accordance with this Act.
 
-(5) Where, at the expiry of the period specified in subsection (3) of this section, no application has been made in accordance with that subsection, that area shall cease to be an area in respect of which the Chief Executive has given a direction under [section 12(4)](#DLM378164) of this Act.
+(5) Where, at the expiry of the period specified in subsection (3) of this section, no application has been made in accordance with that subsection, that area shall cease to be an area in respect of which the chief executive has given a direction under [section 12(4)](#DLM378164).
 
 <a id="DLM380204"></a>
 
@@ -9340,17 +9416,18 @@ Not later than 40 working days after the commencement of this Act the owner or o
 
 - (a) in relation to any offence in [sections 152(1)](#DLM379222), [165(1)](#DLM379243), [166(1)](#DLM379244), and [167(1)](#DLM379259):
 - (b) in relation to goods in [section 160(1)](#DLM379234):
-- (c) in relation to a thing in section 167(1)(c),—
+- (c) in relation to a thing in [section 167(1)(c)](#DLM379259),—
 
 is taken to include a reference to the Customs Act 1966.
 
-(3) After exercising, by virtue of subsection (1), any power under this Act in relation to a suspected offence against the Customs Act 1966, the Chief Executive or a Customs officer, as the case may be, must not exercise any corresponding power under the Customs Act 1966 in relation to that suspected offence.
+(3) After exercising, by virtue of subsection (1), any power under this Act in relation to a suspected offence against the Customs Act 1966, the chief executive or a Customs officer, as the case may be, must not exercise any corresponding power under the Customs Act 1966 in relation to that suspected offence.
 
-(4) Nothing in this section limits or affects the application of section 20(h) of the [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md) in relation to the prosecution of offences against the Customs Act 1966.
+(4) Nothing in this section limits or affects the application of [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 in relation to the prosecution of offences against the Customs Act 1966.
 
 <details><summary>Amendment history</summary>
 
-- Section 305A: inserted, on 3 June 1998, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment (No 2) 1998 (1998 No 38).
+- Section 305A: inserted, on 3 June 1998, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 305A(4): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 
 </details>
 
@@ -9374,7 +9451,7 @@ is taken to include a reference to the Customs Act 1966.
 
 (1) *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM82734).*
 
-(2) This section shall apply to supplies made on or after the 1st day of October 1986.
+(2) This section shall apply to supplies made on or after 1 October 1986.
 
 ### Amendments to Tariff Act 1988
 
@@ -9424,9 +9501,9 @@ Every pipe or other utensil whose importation into New Zealand is absolutely pro
 
 <details><summary>Amendment history</summary>
 
-- An item relating to all publications within the meaning of the Films, Videos, and Publications Classification Act 1993 that are objectionable: repealed, on 22 February 2005, by [section 44](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333754) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- The item relating to articles: amended, on 6 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- The item relating to pipes and other utensils: inserted, on 21 August 1997, by [section 3](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410757) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Schedule 1: amended, on 6 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Schedule 1: amended, on 22 February 2005, by [section 44](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333754) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Schedule 1: amended, on 21 August 1997, by [section 3](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410757) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 
 </details>
 
@@ -9434,25 +9511,25 @@ Every pipe or other utensil whose importation into New Zealand is absolutely pro
 
 ## Schedule 2 Valuation of goods for the purposes of the Tariff
 
-[s 60](#DLM378495), [61](#DLM378496)
+[ss 60](#DLM378495), [61](#DLM378496)
 
 <a id="DLM380218"></a>
 
 #### 1 Interpretation
 
-(1) In this Schedule—
+(1) In this schedule—
 
-**computed value** means the value determined in accordance with [clause 7](#DLM380248) of this Schedule
+**computed value** means the value determined in accordance with [clause 7](#DLM380248)
 
 **country of export**, or **the country from which any goods are exported**, means the country from which the goods are shipped directly to New Zealand, or, as the case may be, the country from which the goods are deemed to be shipped pursuant to this Act
 
-**deductive value** means the value determined in accordance with [clause 6](#DLM380247) of this Schedule
+**deductive value** means the value determined in accordance with [clause 6](#DLM380247)
 
 **goods of the same class or kind**, means imported goods that—
 
 - (a) are within a group or range of imported goods produced by a particular industry or industry sector that includes identical goods or similar goods in relation to the goods being valued; and
 - (b) for the purposes of—
-  - (i) clause 6, were exported from any country; and
+  - (i) [clause 6](#DLM380247), were exported from any country; and
   - (ii) [clause 7](#DLM380248), were produced in and exported from the country in and from which the goods being valued were produced and exported
 
 **identical goods** means imported goods that—
@@ -9477,28 +9554,28 @@ but does not include imported goods where engineering, development work, artwork
 
 **sufficient information**, in respect of the determination of any amount, difference, or adjustment, means objective and quantifiable information that clearly establishes the accuracy of the amount, difference, or adjustment
 
-**transaction value** means the value determined in accordance with [clauses 2](#DLM380241) and [3](#DLM380242) of this Schedule.
+**transaction value** means the value determined in accordance with [clauses 2](#DLM380241) and [3](#DLM380242).
 
-(2) For the purposes of this Schedule, persons shall be deemed to be related only if—
+(2) For the purposes of this schedule, persons shall be deemed to be related only if—
 
 - (a) they are officers or directors of one another's business; or
 - (b) they are legally recognised partners in business; or
 - (c) they are employer and employee; or
-- (d) any person directly or indirectly owns, controls, or holds 5 percent or more of the outstanding voting stock or shares of both of them; or
+- (d) any person directly or indirectly owns, controls, or holds 5% or more of the outstanding voting stock or shares of both of them; or
 - (e) one of them directly or indirectly controls the other; or
 - (f) both of them are directly or indirectly controlled by a third person; or
 - (g) together they directly or indirectly control a third person; or
 - (h) they are members of the same family.
 
-(3) For the purposes of this Schedule persons shall be deemed to be members of the same family if—
+(3) For the purposes of this schedule persons shall be deemed to be members of the same family if—
 
 - (a) they are connected by blood relationship within the fourth degree of relationship; or
 - (b) they are married to, or in a civil union or a de facto relationship with, one another or if one is married to, or in a civil union or a de facto relationship with, a person who is within the fourth degree of relationship to the other; or
 - (c) one has been adopted as the child of the other or as a child of a person who is within the third degree of relationship to the other.
 
-(4) For the purposes of this Schedule, where there are no goods that were produced by or on behalf of the person who produced the goods being valued and that are otherwise identical goods or similar goods, goods that were produced by or on behalf of a different person and that are otherwise identical goods or similar goods shall be deemed to be identical goods or similar goods, as the case may be.
+(4) For the purposes of this schedule, where there are no goods that were produced by or on behalf of the person who produced the goods being valued and that are otherwise identical goods or similar goods, goods that were produced by or on behalf of a different person and that are otherwise identical goods or similar goods shall be deemed to be identical goods or similar goods, as the case may be.
 
-(5) For the purposes of this Schedule, charges for interest under a financing arrangement entered into by the buyer and relating to the purchase of imported goods shall not be regarded as part of the Customs value in any case where—
+(5) For the purposes of this schedule, charges for interest under a financing arrangement entered into by the buyer and relating to the purchase of imported goods shall not be regarded as part of the Customs value in any case where—
 
 - (a) the charges are distinguished from the price actually paid or payable for the goods; and
 - (b) such goods are actually sold at the price declared as the price actually paid or payable; and
@@ -9508,7 +9585,7 @@ but does not include imported goods where engineering, development work, artwork
 
 <details><summary>Amendment history</summary>
 
-- Clause 1(3)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 2 clause 1(3)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -9516,27 +9593,27 @@ but does not include imported goods where engineering, development work, artwork
 
 #### 2 Transaction value as primary basis of valuation
 
-(1) The Customs value of imported goods shall be their transaction value, that is, the price paid or payable for the goods when sold for export to New Zealand, adjusted in accordance with [clause 3](#DLM380242) of this Schedule, if—
+(1) The Customs value of imported goods shall be their transaction value, that is, the price paid or payable for the goods when sold for export to New Zealand, adjusted in accordance with [clause 3](#DLM380242), if—
 
 - (a) there are no restrictions respecting the disposition or use of the goods by the buyer, other than restrictions that—
   - (i) are imposed by law; or
   - (ii) limit the geographical area in which the goods may be resold; or
   - (iii) do not substantially affect the value of the goods; or
 - (b) the sale of the goods or the price paid or payable for the goods is not subject to some condition or consideration in respect of which a value cannot be determined; or
-- (c) where any part of the proceeds of any subsequent resale, disposal, or use of the goods by the buyer is to accrue, directly or indirectly, to the seller, the price paid or payable for the goods includes the value of that part of the proceeds or can be adjusted in accordance with clause 3 of this Schedule; or
+- (c) where any part of the proceeds of any subsequent resale, disposal, or use of the goods by the buyer is to accrue, directly or indirectly, to the seller, the price paid or payable for the goods includes the value of that part of the proceeds or can be adjusted in accordance with clause 3; or
 - (d) the buyer and seller of the goods are not related at the time the goods are sold for export or, where the buyer and seller are related at that time,—
   - (i) their relationship did not influence the price paid or payable for the goods; or
-  - (ii) the importer demonstrates that the transaction value of the goods meets the requirements set out in subclause (2) of this clause.
+  - (ii) the importer demonstrates that the transaction value of the goods meets the requirements set out in subclause (2).
 
 (2) In a sale between related persons, for the purpose of showing that the relationship did not influence the transaction value, the importer shall produce evidence that the transaction value of the goods being valued, taking into consideration any relevant factors including such factors and differences as may be prescribed, closely approximates the Customs value of other goods exported at the time or substantially at the same time as the goods being valued, being—
 
 - (a) the transaction value of identical goods or similar goods in respect of a sale of those goods for export to New Zealand between a seller and buyer who are not related at the time of the sale; or
-- (b) the deductive value of identical or similar goods determined in accordance with [clause 6](#DLM380247) of this Schedule; or
-- (c) the computed value of identical or similar goods determined in accordance with [clause 7](#DLM380248) of this Schedule.
+- (b) the deductive value of identical or similar goods determined in accordance with [clause 6](#DLM380247); or
+- (c) the computed value of identical or similar goods determined in accordance with [clause 7](#DLM380248).
 
-(3) In any case where the Chief Executive is of the opinion that the relationship between the buyer and seller of any goods influenced the price paid or payable for the goods, the Chief Executive shall inform the importer, in writing if so requested, of the grounds on which the Chief Executive formed that opinion, and shall give the importer a reasonable opportunity to satisfy the Chief Executive that the relationship did not influence the price.
+(3) In any case where the chief executive is of the opinion that the relationship between the buyer and seller of any goods influenced the price paid or payable for the goods, the chief executive shall inform the importer, in writing if so requested, of the grounds on which the chief executive formed that opinion, and shall give the importer a reasonable opportunity to satisfy the chief executive that the relationship did not influence the price.
 
-(4) Where subclause (2) of this clause applies, the importer shall, without limiting the generality of subclause (2) , provide the following information:
+(4) Where subclause (2) applies, the importer shall, without limiting the generality of subclause (2), provide the following information:
 
 - (a) the nature of the goods being valued:
 - (b) the nature of the industry that produces the goods being valued:
@@ -9544,23 +9621,23 @@ but does not include imported goods where engineering, development work, artwork
 - (d) whether a difference in values is commercially significant:
 - (e) the trade levels at which the sales take place:
 - (f) the quantity levels of the sales:
-- (g) any of the amounts referred to in [clause 3](#DLM380242) of this Schedule:
+- (g) any of the amounts referred to in [clause 3](#DLM380242):
 - (h) the costs, charges, or expenses incurred by a seller when the seller sells to a buyer to whom the seller is not related that are not incurred when the seller sells to a buyer to whom the seller is related.
 
 (5) Where,—
 
-- (a) in the opinion of the Chief Executive, the Customs value cannot be determined under this clause; or
-- (b) the Chief Executive has reason to doubt the truth or accuracy of the declared Customs value and, after having sought further explanation or other evidence that the declared Customs value represents the total amount actually paid or payable for the imported goods, the Chief Executive is still not satisfied that the Customs value can be determined under this clause—
+- (a) in the opinion of the chief executive, the Customs value cannot be determined under this clause; or
+- (b) the chief executive has reason to doubt the truth or accuracy of the declared Customs value and, after having sought further explanation or other evidence that the declared Customs value represents the total amount actually paid or payable for the imported goods, the chief executive is still not satisfied that the Customs value can be determined under this clause—
 
-the Chief Executive may determine the Customs value of the goods by proceeding sequentially through [clauses 4 to 8](#DLM380245) of this Schedule to the first such clause of this Schedule under which the Customs value can, in the opinion of the Chief Executive, be determined.
+the chief executive may determine the Customs value of the goods by proceeding sequentially through [clauses 4 to 8](#DLM380245) to the first such clause of this schedule under which the Customs value can, in the opinion of the chief executive, be determined.
 
-(6) Notwithstanding subclause (5) of this clause, on the written request of the importer to the Chief Executive, the order of consideration of the valuation basis provided for in [clauses 6](#DLM380247) and [7](#DLM380248) of this Schedule shall be reversed.
+(6) Notwithstanding subclause (5), on the written request of the importer to the chief executive, the order of consideration of the valuation basis provided for in [clauses 6](#DLM380247) and [7](#DLM380248) shall be reversed.
 
 <a id="DLM380242"></a>
 
 #### 3 Adjustment of price paid or payable
 
-(1) In determining the transaction value of goods under [clause 2](#DLM380241) of this Schedule, the price paid or payable for the goods shall be adjusted—
+(1) In determining the transaction value of goods under [clause 2](#DLM380241), the price paid or payable for the goods shall be adjusted—
 
 - (a) by adding thereto amounts, to the extent that each such amount is not otherwise included in the price paid or payable for the goods and is determined on the basis of sufficient information, equal to—
   - (i) commissions and brokerage in respect of the goods incurred by the buyer, other than fees paid or payable by the buyer to the buyer's agent for the service of representing the buyer overseas in respect of the purchase of the goods; and
@@ -9571,14 +9648,14 @@ the Chief Executive may determine the Customs value of the goods by proceeding s
     - (C) materials consumed in the production of the imported goods:
     - (D) engineering, development work, artwork, designwork, plans, and sketches undertaken elsewhere than in New Zealand and necessary for the production of the imported goods,—
 
-    determined in accordance with subclause (2) of this clause, that are supplied, directly or indirectly, by the buyer free of charge or at a reduced cost for use in connection with the production and sale for export of the imported goods, apportioned to the imported goods in a reasonable manner and in accordance with generally accepted accounting principles; and
+    determined in accordance with subclause (2), that are supplied, directly or indirectly, by the buyer free of charge or at a reduced cost for use in connection with the production and sale for export of the imported goods, apportioned to the imported goods in a reasonable manner and in accordance with generally accepted accounting principles; and
 
   - (iv) royalties and licence fees, including payments for patents, trademarks, and copyrights in respect of the imported goods that the buyer must pay, directly or indirectly, as a condition of the sale of the goods for export to New Zealand, exclusive of charges for the right to reproduce the imported goods in New Zealand; and
   - (v) the value of any part of the proceeds of any subsequent resale, disposal, or use of the goods by the buyer that accrues or is to accrue, directly or indirectly, to the seller; and
   - (vi) the value of any materials, component parts, and other goods incorporated in the imported goods for the purpose of repair to, or refurbishment of, those goods prior to export of the goods to New Zealand, and the price paid for the service of repair or refurbishment, as the case may be; and
   - (vii) the costs of transportation and insurance of, and the loading, unloading, and handling charges, and other charges and expenses associated with the transportation of, the imported goods until the goods have left the country of export if such costs, charges, and expenses are paid or payable by the buyer, directly or indirectly, to or for the benefit of the seller as a condition of the transaction:
 - (b) by deducting therefrom amounts, to the extent that each such amount is otherwise included in the price paid or payable for the goods, equal to—
-  - (i) the costs of transportation and insurance of, and the loading, unloading, and handling charges, and other charges and expenses associated with the transportation of, the imported goods from the time the goods have left the country of export, other than any cost, charge, or expense referred to in subparagraph (ii)(B) of this clause; and
+  - (i) the costs of transportation and insurance of, and the loading, unloading, and handling charges, and other charges and expenses associated with the transportation of, the imported goods from the time the goods have left the country of export, other than any cost, charge, or expense referred to in subparagraph (ii)(B); and
   - (ii) any of the following costs, charges, or expenses:
     - (A) any reasonable cost, charge, or expense that is incurred for the construction, erection, assembly, or maintenance of, or technical assistance provided in respect of, the goods after the goods are imported:
     - (B) any reasonable cost, charge, or expense that is incurred in respect of the transportation or insurance of the goods within New Zealand and any reasonable cost, charge, or expense associated therewith:
@@ -9590,7 +9667,7 @@ the Chief Executive may determine the Customs value of the goods by proceeding s
   - (i) the value of the data or instructions is distinguished from the cost or value of the carrier media; and
   - (ii) the data or instructions are not incorporated in data processing equipment.
 
-(2) The value of the goods and services described in subclause (1)(a)(iii) of this clause shall be determined—
+(2) The value of the goods and services described in subclause (1)(a)(iii) shall be determined—
 
 - (a) in the case of materials, components, parts and other goods incorporated in the goods being valued or any materials consumed in the production of the goods being valued—
   - (i) by ascertaining—
@@ -9608,132 +9685,135 @@ the Chief Executive may determine the Customs value of the goods by proceeding s
   - (ii) by adding thereto—
     - (A) the cost of their transportation to the place of production of the goods being valued; and
     - (B) the value added to them by any repairs or modifications made to them after they were so acquired or produced; and
-  - (iii) by deducting therefrom an amount to account for any previous use of the goods made after the goods were so acquired or produced.
+  - (iii) by deducting therefrom an amount to account for any previous use of the goods made after the goods were so acquired or produced:
 - (c) in the case of engineering, development work, artwork, designwork, plans and sketches, undertaken elsewhere than in New Zealand and necessary for the production of the goods being valued by ascertaining—
   - (i) their cost of acquisition or of the lease thereof, where they were acquired or leased by the buyer from a person who was not related to the buyer at the time they were so acquired or leased and are not generally available to the public; or
   - (ii) their cost of acquisition or of the lease thereof incurred by the person related to the buyer, where they were acquired or leased by the buyer from a person related to the buyer at the time they were so acquired or leased, but who did not produce them and are not generally available to the public; or
   - (iii) the cost to the public of obtaining them where they are available generally to the public; or
   - (iv) the cost of production thereof where they were produced by the buyer or a person related to the buyer at the time of their production.
 
-(3) For the purposes of paragraph (c) of subclause (1) of this clause, the expression **carrier media** does not include integrated circuits, semi-conductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
+(3) For the purposes of paragraph (c) of subclause (1), the expression **carrier media** does not include integrated circuits, semi-conductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
 
-(4) Where any adjustment in terms of the foregoing subclause cannot, in the opinion of the Chief Executive, be made because of the lack of sufficient information, the transaction value of the goods being valued cannot be determined under [clause 2](#DLM380241) of this Schedule.
+(4) Where any adjustment in terms of the foregoing subclause cannot, in the opinion of the chief executive, be made because of the lack of sufficient information, the transaction value of the goods being valued cannot be determined under [clause 2](#DLM380241).
 
 <a id="DLM380245"></a>
 
 #### 4 Transaction value of identical goods as Customs value
 
-(1) Subject to subclauses (2) to (4) of this clause, where the Customs value of imported goods cannot, in the opinion of the Chief Executive, be determined under [clause 2](#DLM380241) of this Schedule, the Customs value of the goods shall be the transaction value of identical goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the identical goods and the identical goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
+(1) Subject to subclauses (2) to (4), where the Customs value of imported goods cannot, in the opinion of the chief executive, be determined under [clause 2](#DLM380241), the Customs value of the goods shall be the transaction value of identical goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the identical goods and the identical goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
 
 - (a) to a buyer at the same or substantially the same trade level as the buyer of the goods being valued; and
 - (b) in the same or substantially the same quantities as the goods being valued.
 
-(2) Where the Customs value of imported goods cannot be determined under subclause (1) of this clause because identical goods were not sold under the conditions described in subclause (1)(a) and (b) of this clause, there shall be substituted therefor identical goods sold under any of the following conditions:
+(2) Where the Customs value of imported goods cannot be determined under subclause (1) because identical goods were not sold under the conditions described in subclause (1)(a) and (b), there shall be substituted therefor identical goods sold under any of the following conditions:
 
 - (a) to a buyer at the same or substantially the same trade level as the buyer of the goods being valued but in quantities different from the quantities in which those goods were sold; or
 - (b) to a buyer at a trade level different from that of the buyer of the goods being valued but in the same or substantially the same quantities as the quantities in which those goods were sold; or
 - (c) to a buyer at a trade level different from that of the buyer of the goods being valued and in quantities different from the quantities in which those goods were sold.
 
-(3) For the purposes of determining the Customs value of imported goods under subclause (1) of this clause, the transaction value of identical goods shall be adjusted by adding thereto or deducting therefrom, as the case may be, amounts to account for—
+(3) For the purposes of determining the Customs value of imported goods under subclause (1), the transaction value of identical goods shall be adjusted by adding thereto or deducting therefrom, as the case may be, amounts to account for—
 
-- (a) commercially significant differences between the costs, charges, and expenses referred to in [clause 3(1)(a)(vii)](#DLM380242) of this Schedule in respect of the identical goods and those costs, charges, and expenses in respect of the goods being valued that are attributable to differences in distances and modes of transport:
-- (b) where the transaction value is in respect of identical goods sold under the conditions described in any of paragraphs (a) to (c) of subclause (2) of this clause, differences in the trade levels of the buyers of the identical goods and the goods being valued or the quantities in which the identical goods and the goods being valued were sold or both, as the case may be,—
+- (a) commercially significant differences between the costs, charges, and expenses referred to in [clause 3(1)(a)(vii)](#DLM380242) in respect of the identical goods and those costs, charges, and expenses in respect of the goods being valued that are attributable to differences in distances and modes of transport:
+- (b) where the transaction value is in respect of identical goods sold under the conditions described in any of paragraphs (a) to (c) of subclause (2), differences in the trade levels of the buyers of the identical goods and the goods being valued or the quantities in which the identical goods and the goods being valued were sold or both, as the case may be,—
 
-if each amount can, in the opinion of the Chief Executive, be determined on the basis of sufficient information. Where any such amount cannot be so determined, the Customs value of the goods being valued shall not be determined on the basis of the transaction value of those identical goods under this clause.
+if each amount can, in the opinion of the chief executive, be determined on the basis of sufficient information. Where any such amount cannot be so determined, the Customs value of the goods being valued shall not be determined on the basis of the transaction value of those identical goods under this clause.
 
-(4) Where, in relation to imported goods being valued, there are 2 or more transaction values of identical goods that meet all the requirements set out in subclauses (1) and (3) of this clause or where there is no such transaction value but there are 2 or more transaction values of identical goods sold under the conditions described in any of paragraphs (a) to (c) of subclause (2) of this clause that meet all the requirements set out in this clause that are applicable by virtue of subclause (2) of this clause, the Customs value of the goods being valued shall be determined on the basis of the lowest such transaction value.
+(4) Where, in relation to imported goods being valued, there are 2 or more transaction values of identical goods that meet all the requirements set out in subclauses (1) and (3) or where there is no such transaction value but there are 2 or more transaction values of identical goods sold under the conditions described in any of paragraphs (a) to (c) of subclause (2) that meet all the requirements set out in this clause that are applicable by virtue of subclause (2), the Customs value of the goods being valued shall be determined on the basis of the lowest such transaction value.
 
 <a id="DLM380246"></a>
 
 #### 5 Transaction value of similar goods as Customs value
 
-(1) Subject to subclause (2) of this clause and subclauses (2) to (4) of [clause 4](#DLM380245) of this Schedule, where the Customs value of imported goods cannot, in the opinion of the Chief Executive, be determined under clause 4 of this Schedule, the Customs value of the goods shall be the transaction value of similar goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the similar goods and the similar goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
+(1) Subject to subclause (2) of this clause and subclauses (2) to (4) of [clause 4](#DLM380245), where the Customs value of imported goods cannot, in the opinion of the chief executive, be determined under clause 4, the Customs value of the goods shall be the transaction value of similar goods in respect of a sale of those goods for export to New Zealand if that transaction value is the Customs value of the similar goods and the similar goods were exported at the same or substantially the same time as the goods being valued and were sold under the following conditions:
 
 - (a) to a buyer at the same or substantially the same trade level as the buyer of the goods being valued; and
 - (b) in the same or substantially the same quantities as the goods being valued.
 
-(2) Subclauses (2) to (4) of [clause 4](#DLM380245) of this Schedule shall apply to this clause in respect of similar goods as if every reference in those subclauses to **identical goods** were a reference to **similar goods**.
+(2) Subclauses (2) to (4) of [clause 4](#DLM380245) shall apply to this clause in respect of similar goods as if every reference in those subclauses to “identical goods” were a reference to “similar goods”.
 
 <a id="DLM380247"></a>
 
 #### 6 Deductive value as Customs value
 
-(1) Subject to subclauses (5) and (6) of clause 2 of this Schedule, where the Customs value cannot, in the opinion of the Chief Executive, be determined under [clause 5](#DLM380246) of this Schedule, the Customs value of the goods shall be the deductive value in respect of the goods.
+(1) Subject to subclauses (5) and (6) of [clause 2](#DLM380241), where the Customs value cannot, in the opinion of the chief executive, be determined under [clause 5](#DLM380246), the Customs value of the goods shall be the deductive value in respect of the goods.
 
-(2) Where the goods being valued or identical goods or similar goods are sold in New Zealand in the condition in which they were imported at the same or substantially the same time as the time of importation of the goods being valued, the deductive value of the goods being valued shall be the price per unit in respect of sales described in subclause (5) of this clause, determined in accordance with that subclause and adjusted in accordance with subclause (6) of this clause, at which the greatest number of units of the goods being valued or identical goods or similar goods are so sold.
+(2) Where the goods being valued or identical goods or similar goods are sold in New Zealand in the condition in which they were imported at the same or substantially the same time as the time of importation of the goods being valued, the deductive value of the goods being valued shall be the price per unit in respect of sales described in subclause (5), determined in accordance with that subclause and adjusted in accordance with subclause (6), at which the greatest number of units of the goods being valued or identical goods or similar goods are so sold.
 
-(3) Where the goods being valued or identical goods or similar goods are sold in New Zealand in the condition in which they were imported before the expiration of 90 days after the importation of the goods being valued but are not so sold at the same or substantially the same time as the time of that importation, the deductive value of the goods being valued shall be the price per unit in respect of sales described in subclause (5) of this clause, determined in accordance with that subclause and adjusted in accordance with subclause (6) of this clause, at which the greatest number of units of the goods being valued or identical goods or similar goods are so sold at the earliest date after the importation of the goods being valued.
+(3) Where the goods being valued or identical goods or similar goods are sold in New Zealand in the condition in which they were imported before the expiration of 90 days after the importation of the goods being valued but are not so sold at the same or substantially the same time as the time of that importation, the deductive value of the goods being valued shall be the price per unit in respect of sales described in subclause (5), determined in accordance with that subclause and adjusted in accordance with subclause (6), at which the greatest number of units of the goods being valued or identical goods or similar goods are so sold at the earliest date after the importation of the goods being valued.
 
-(4) Where the goods being valued or identical goods or similar goods are not sold in New Zealand in the circumstances described in subclause (2) or subclause (3) of this clause, but the goods being valued, after being assembled, packaged, or further processed in New Zealand, are sold in New Zealand before the expiration of 90 days after the importation thereof and the importer of the goods being valued requests that this subclause be applied in the determination of the Customs value of those goods, the deductive value of the goods being valued shall be the price per unit, in respect of sales described in subclause (5) of this clause, determined in accordance with that subclause and adjusted in accordance with subclause (6) of this clause, at which the greatest number of units of the goods being valued are so sold.
+(4) Where the goods being valued or identical goods or similar goods are not sold in New Zealand in the circumstances described in subclause (2) or subclause (3), but the goods being valued, after being assembled, packaged, or further processed in New Zealand, are sold in New Zealand before the expiration of 90 days after the importation thereof and the importer of the goods being valued requests that this subclause be applied in the determination of the Customs value of those goods, the deductive value of the goods being valued shall be the price per unit, in respect of sales described in subclause (5), determined in accordance with that subclause and adjusted in accordance with subclause (6), at which the greatest number of units of the goods being valued are so sold.
 
-(5) For the purposes of subclauses (2) to (4) of this clause, the price per unit in respect of any goods being valued or identical goods or similar goods, shall be determined by ascertaining the unit price in respect of sales of the goods at the first trade level after their importation to persons who—
+(5) For the purposes of subclauses (2) to (4), the price per unit in respect of any goods being valued or identical goods or similar goods, shall be determined by ascertaining the unit price in respect of sales of the goods at the first trade level after their importation to persons who—
 
 - (a) are not related to the persons from whom they buy the goods at the time the goods are sold to them; and
-- (b) have not supplied, directly or indirectly, free of charge or at a reduced cost for use in connection with the production and sale for export of the goods, any of the goods or services referred to in [clause 3(1)(a)(iii)](#DLM380242) of this Schedule,—
+- (b) have not supplied, directly or indirectly, free of charge or at a reduced cost for use in connection with the production and sale for export of the goods, any of the goods or services referred to in [clause 3(1)(a)(iii)](#DLM380242),—
 
-at which the greatest number of units of the goods is sold where, in the opinion of the Chief Executive, a sufficient number of such sales have been made to permit a determination of the price per unit of the goods.
+at which the greatest number of units of the goods is sold where, in the opinion of the chief executive, a sufficient number of such sales have been made to permit a determination of the price per unit of the goods.
 
-(6) For the purposes of subclauses (2) to (4) of this clause, the price per unit in respect of any goods being valued or identical goods or similar goods, shall be adjusted by deducting therefrom an amount equal to the aggregate of—
+(6) For the purposes of subclauses (2) to (4), the price per unit in respect of any goods being valued or identical goods or similar goods, shall be adjusted by deducting therefrom an amount equal to the aggregate of—
 
-- (a) an amount, determined in accordance with subclause (7) of this clause, equal to—
+- (a) an amount, determined in accordance with subclause (7), equal to—
   - (i) the amount of commission generally earned on a unit basis; or
   - (ii) the amount for profit and general expenses, including all costs of marketing the goods, considered together as a whole, that is generally reflected on a unit basis—
 
   in connection with sales in New Zealand of goods of the same class or kind as those goods:
 
-- (b) reasonable costs, charges, and expenses that are incurred in respect of the transportation and insurance of the goods within New Zealand and reasonable costs, charges, and expenses associated therewith to the extent that an amount for such costs, charges, and expenses is not deducted in respect of general expenses under paragraph (a) of this subclause:
-- (c) the costs, charges, and expenses referred to in [clause 3(1)(b)(i)](#DLM380242) of this Schedule incurred in respect of the goods, to the extent that an amount for such costs, charges, and expenses is not deducted in respect of general expenses under paragraph (a) of this subclause:
-- (d) any Customs duties or other taxes payable in New Zealand by reason of the importation or sale of the goods, to the extent that an amount for such duties and taxes is not deducted in respect of general expenses under paragraph (a) of this subclause:
-- (e) where subclause (4) of this clause applies, the amount of the value added to the goods that is attributable to the assembly, packaging, or further processing in New Zealand of the goods, if that amount is determined, in the opinion of the Chief Executive, on the basis of sufficient information.
+- (b) reasonable costs, charges, and expenses that are incurred in respect of the transportation and insurance of the goods within New Zealand and reasonable costs, charges, and expenses associated therewith to the extent that an amount for such costs, charges, and expenses is not deducted in respect of general expenses under paragraph (a):
+- (c) the costs, charges, and expenses referred to in [clause 3(1)(b)(i)](#DLM380242) incurred in respect of the goods, to the extent that an amount for such costs, charges, and expenses is not deducted in respect of general expenses under paragraph (a) of this subclause:
+- (d) any Customs duties or other taxes payable in New Zealand by reason of the importation or sale of the goods, to the extent that an amount for such duties and taxes is not deducted in respect of general expenses under paragraph (a):
+- (e) where subclause (4) applies, the amount of the value added to the goods that is attributable to the assembly, packaging, or further processing in New Zealand of the goods, if that amount is determined, in the opinion of the chief executive, on the basis of sufficient information.
 
 (7) The amount considered to be equal to the amount of commission or the amount for profit and general expenses referred to in subclause (6)(a) shall be calculated on a percentage basis and determined on the basis of information prepared in a manner consistent with generally accepted accounting principles that is supplied—
 
 - (a) by or on behalf of the importer of the goods being valued; or
-- (b) where the information supplied by or on behalf of the importer of the goods being valued is not sufficient information, but an examination of sales in New Zealand of the narrowest group or range of goods of the same class or kind as the goods being valued from which sufficient information can, in the opinion of the Chief Executive, be obtained.
+- (b) where the information supplied by or on behalf of the importer of the goods being valued is not sufficient information, but an examination of sales in New Zealand of the narrowest group or range of goods of the same class or kind as the goods being valued from which sufficient information can, in the opinion of the chief executive, be obtained.
 
-(8) Where an amount referred to in subclause (6)(e) of this clause in respect of any goods being valued cannot, in the opinion of the Chief Executive, be determined on the basis of sufficient information, the Customs value of the goods cannot be determined on the basis of the deductive value under subclause (4) of this clause.
+(8) Where an amount referred to in subclause (6)(e) in respect of any goods being valued cannot, in the opinion of the chief executive, be determined on the basis of sufficient information, the Customs value of the goods cannot be determined on the basis of the deductive value under subclause (4).
 
 <a id="DLM380248"></a>
 
 #### 7 Computed value as Customs value
 
-(1) Subject to subclauses (3) and (5) of [clause 2](#DLM380241) of this Schedule, where the Customs value of imported goods cannot, in the opinion of the Chief Executive be determined under [clause 6](#DLM380247) of this Schedule, the Customs value of the goods shall be the computed value in respect of those goods.
+(1) Subject to subclauses (3) and (5) of [clause 2](#DLM380241), where the Customs value of imported goods cannot, in the opinion of the chief executive be determined under [clause 6](#DLM380247), the Customs value of the goods shall be the computed value in respect of those goods.
 
 (2) The computed value of the goods being valued is the aggregate of amounts equal to—
 
 - (a) the costs, charges, and expenses incurred in respect of, or the value of,—
   - (i) materials employed in producing the goods being valued; and
   - (ii) the production or other processing of the goods being valued,—
-  - determined on the basis of—
-    - (A) the commercial accounts of the producer of the goods being valued; or
-    - (B) any other sufficient information relating to the production of the goods being valued—
+
+  determined on the basis of—
+
+  |  |
+  | --- |
+  | - (A) the commercial accounts of the producer of the goods being valued; or<br>- (B) any other sufficient information relating to the production of the goods being valued— |
 
   that are supplied by or on behalf of the producer of the goods and prepared in a manner consistent with the generally accepted accounting principles of the country of production of the goods being valued, including, without limiting the generality of the foregoing,—
 
-  - (iii) the costs, charges, and expenses referred to in [clause 3(1)(a)(ii)](#DLM380242) of this Schedule:
-  - (iv) the value of any of the goods and services referred to in clause 3(1)(a)(iii) and (vi) of this Schedule, determined and apportioned to the goods being valued as referred to in that clause, whether or not such goods and services have been supplied free of charge or at a reduced cost:
-  - (v) the costs, charges, and expenses incurred by the producer in respect of engineering, development work, artwork, designwork, plans, or sketches undertaken in New Zealand that were supplied, directly or indirectly, by the buyer of the goods being valued for use in connection with the production and sale for export of those goods to the extent that such elements are charged to the producer of the goods, apportioned to the goods being valued as referred to in clause 3(1)(a)(iii) of this Schedule:
-- (b) the amount, determined in accordance with subclause (4) of this clause, for profit and general expenses, considered together as a whole, generally reflected in sales for export to New Zealand of goods of the same class or kind as the goods being valued, made by the producers of the goods to buyers in New Zealand who are not related to the producers from whom they buy the goods at the time the goods are sold to them.
+  - (iii) the costs, charges, and expenses referred to in [clause 3(1)(a)(ii)](#DLM380242):
+  - (iv) the value of any of the goods and services referred to in [clause 3(1)(a)(iii) and (vi)](#DLM380242), determined and apportioned to the goods being valued as referred to in that clause, whether or not such goods and services have been supplied free of charge or at a reduced cost:
+  - (v) the costs, charges, and expenses incurred by the producer in respect of engineering, development work, artwork, designwork, plans, or sketches undertaken in New Zealand that were supplied, directly or indirectly, by the buyer of the goods being valued for use in connection with the production and sale for export of those goods to the extent that such elements are charged to the producer of the goods, apportioned to the goods being valued as referred to in [clause 3(1)(a)(iii)](#DLM380242):
+- (b) the amount, determined in accordance with subclause (4), for profit and general expenses, considered together as a whole, generally reflected in sales for export to New Zealand of goods of the same class or kind as the goods being valued, made by the producers of the goods to buyers in New Zealand who are not related to the producers from whom they buy the goods at the time the goods are sold to them.
 
-(3) For the purposes of this clause, the expression **general expenses** means the direct and indirect costs, charges, and expenses of producing and selling goods for export, other than the costs, charges, and expenses referred to in subclause (2)(a) of this clause.
+(3) For the purposes of this clause, the expression **general expenses** means the direct and indirect costs, charges, and expenses of producing and selling goods for export, other than the costs, charges, and expenses referred to in subclause (2)(a).
 
-(4) The amount of profit and general expenses referred to in subclause (2)(b) of this clause shall be calculated on a percentage basis and determined on the basis of information prepared in a manner consistent with generally acceptable accounting principles of the country of production of the goods being valued and that is supplied—
+(4) The amount of profit and general expenses referred to in subclause (2)(b) shall be calculated on a percentage basis and determined on the basis of information prepared in a manner consistent with generally acceptable accounting principles of the country of production of the goods being valued and that is supplied—
 
 - (a) by or on behalf of the producer of the goods being valued; or
-- (b) where the information supplied by or on behalf of the producer of the goods being valued is not sufficient information, by an examination of sales for export to New Zealand of the narrowest group or range of goods of the same class or kind from which sufficient information can, in the opinion of the Chief Executive, be obtained.
+- (b) where the information supplied by or on behalf of the producer of the goods being valued is not sufficient information, by an examination of sales for export to New Zealand of the narrowest group or range of goods of the same class or kind from which sufficient information can, in the opinion of the chief executive, be obtained.
 
 <a id="DLM380250"></a>
 
 #### 8 Residual basis of valuation
 
-(1) Where the Customs value of imported goods cannot, in the opinion of the Chief Executive, be determined under [clause 7](#DLM380248) of this Schedule, it shall be determined on information available in New Zealand on the basis of a value derived from the methods of valuation set out in [clauses 2 to 7](#DLM380241) of this Schedule interpreted in a flexible manner and reasonably adjusted to the extent necessary to arrive at a Customs value of the goods.
+(1) Where the Customs value of imported goods cannot, in the opinion of the chief executive, be determined under [clause 7](#DLM380248), it shall be determined on information available in New Zealand on the basis of a value derived from the methods of valuation set out in [clauses 2 to 7](#DLM380241) interpreted in a flexible manner and reasonably adjusted to the extent necessary to arrive at a Customs value of the goods.
 
 (2) A Customs value shall not be determined on the basis of—
 
 - (a) the selling price in New Zealand of goods produced in New Zealand; or
 - (b) a basis which provides for the acceptance of the higher of 2 alternative values; or
 - (c) the price of goods on the domestic market of the country of exportation; or
-- (d) the cost of production, other than computed values that have been determined for identical or similar goods in accordance with [clause 7](#DLM380248) of this Schedule; or
+- (d) the cost of production, other than computed values that have been determined for identical or similar goods in accordance with [clause 7](#DLM380248); or
 - (e) the price of goods for export to a country other than New Zealand, unless the goods were imported into New Zealand; or
 - (f) minimum customs values; or
 - (g) arbitrary or fictitious values.
@@ -9742,7 +9822,7 @@ at which the greatest number of units of the goods is sold where, in the opinion
 
 ## Schedule 3 Excise and excise-equivalent duties
 
-[s 68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
+[ss 68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
 
 <details><summary>Amendment history</summary>
 
@@ -9760,22 +9840,22 @@ at which the greatest number of units of the goods is sold where, in the opinion
 
 #### 1 Value of goods for excise duty
 
-The value of any goods for the purposes of [section 73(3)](#DLM378618) of this Act shall be the price at which the goods are sold exclusive of excise duty and goods and services tax by a person licensed under [section 12](#DLM378164) of this Act if—
+The value of any goods for the purposes of [section 73(3)](#DLM378618) shall be the price at which the goods are sold exclusive of excise duty and goods and services tax by a person licensed under [section 12](#DLM378164) if—
 
-- (a) the sale is a sale in the open market as defined in [clause 4(1)(c)](#DLM380401) of this Schedule; and
+- (a) the sale is a sale in the open market as defined in [clause 4(1)(c)](#DLM380401); and
 - (b) the sale is made on or prior to the date on which the goods are removed from the manufacturing area.
 
 <a id="DLM380299"></a>
 
 #### 2 Value of goods manufactured by contractor
 
-The value of any goods for the purposes of [section 69](#DLM378609) of this Act that are deemed to have been manufactured by a contractor shall be their fair market value as determined under [clause 4](#DLM380401) of this Schedule.
+The value of any goods for the purposes of [section 69](#DLM378609) that are deemed to have been manufactured by a contractor shall be their fair market value as determined under [clause 4](#DLM380401).
 
 <a id="DLM380400"></a>
 
 #### 3 Value of goods not sold in open market
 
-Where the value of the goods cannot be determined under [clause 1](#DLM380298) of this Schedule for the reason that the goods were not sold under the conditions specified in paragraphs (a) and (b) of that clause, the value shall be the fair market value of those goods as determined under [clause 4](#DLM380401) of this Schedule.
+Where the value of the goods cannot be determined under [clause 1](#DLM380298) for the reason that the goods were not sold under the conditions specified in paragraphs (a) and (b) of that clause, the value shall be the fair market value of those goods as determined under [clause 4](#DLM380401).
 
 <a id="DLM380401"></a>
 
@@ -9788,25 +9868,25 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) o
 - (c) a sale in the open market means—
   - (i) that the price is the sole consideration; and
   - (ii) that the price is not influenced by any commercial, financial, or other ties, whether by contract or otherwise, between the seller, or any person associated in business with the seller, and the buyer, or any person associated in business with the buyer (other than the relationship created by the sale of the goods in question); and
-  - (iii) that no part of the proceeds of any subsequent resale, use, or disposal of the goods will accrue, either directly or indirectly, to the seller, or to any person associated in business with the seller.
-- (d) two persons shall be deemed to be associated in business with each other if, whether directly or indirectly, either of them has any interest in the business or property of the other, or both have a common interest in any business or property, or some third person has an interest in the business or property of both of them:
-- (e) in determining a fair market value in accordance with this section, the Chief Executive shall—
+  - (iii) that no part of the proceeds of any subsequent resale, use, or disposal of the goods will accrue, either directly or indirectly, to the seller, or to any person associated in business with the seller:
+- (d) 2 persons shall be deemed to be associated in business with each other if, whether directly or indirectly, either of them has any interest in the business or property of the other, or both have a common interest in any business or property, or some third person has an interest in the business or property of both of them:
+- (e) in determining a fair market value in accordance with this section, the chief executive shall—
   - (i) use only those prices which represent a sale between buyers and sellers independent of each other; and
   - (ii) exclude from the price any excise duty and goods and services tax.
 
-(2) For the purposes of this Schedule, the fair market value of any goods shall be determined by proceeding sequentially through subclauses (3) to (8) of this clause to the first such subclause under which fair market value can be determined.
+(2) For the purposes of this schedule, the fair market value of any goods shall be determined by proceeding sequentially through subclauses (3) to (8) to the first such subclause under which fair market value can be determined.
 
-(3) The fair market value of any goods at the date of removal shall be the lowest price for which identical goods in the same or substantially the same quantities are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164) of this Act, other than a contractor.
+(3) The fair market value of any goods at the date of removal shall be the lowest price for which identical goods in the same or substantially the same quantities are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164), other than a contractor.
 
-(4) Where, in the opinion of the Chief Executive, the fair market value cannot be determined under subclause (3) of this clause, it shall be deemed to be the lowest price for which identical goods in quantities different from those being sold are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164) of this Act, other than a contractor.
+(4) Where, in the opinion of the chief executive, the fair market value cannot be determined under subclause (3), it shall be deemed to be the lowest price for which identical goods in quantities different from those being sold are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164), other than a contractor.
 
-(5) Where, in the opinion of the Chief Executive, the fair market value cannot be determined under subclause (4) of this clause, it shall be deemed to be the lowest price for which similar goods in the same or substantially the same quantities are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164) of this Act, other than a contractor.
+(5) Where, in the opinion of the chief executive, the fair market value cannot be determined under subclause (4), it shall be deemed to be the lowest price for which similar goods in the same or substantially the same quantities are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164), other than a contractor.
 
-(6) Where, in the opinion of the Chief Executive, the fair market value cannot be determined under subclause (5) of this clause, it shall be deemed to be the lowest price for which similar goods in quantities different from those being sold are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164) of this Act, other than a contractor.
+(6) Where, in the opinion of the chief executive, the fair market value cannot be determined under subclause (5), it shall be deemed to be the lowest price for which similar goods in quantities different from those being sold are generally sold at that date in the open market in New Zealand on sales freely offered and made on ordinary trade terms by the licensee of an area licensed under [section 12](#DLM378164), other than a contractor.
 
-(7) Where, in the opinion of the Chief Executive, the fair market value cannot be determined under subclause (6) of this clause, the Chief Executive shall ascertain the price which the goods would generally fetch at the retail level and deduct from that price such amount as would reasonably represent the profit margin and other costs beyond the manufacturing level on those goods.
+(7) Where, in the opinion of the chief executive, the fair market value cannot be determined under subclause (6), the chief executive shall ascertain the price which the goods would generally fetch at the retail level and deduct from that price such amount as would reasonably represent the profit margin and other costs beyond the manufacturing level on those goods.
 
-(8) Where, in the opinion of the Chief Executive, the fair market value cannot be determined under subclause (7) of this clause, the Chief Executive shall compute the value of the goods by taking the costs of the production of the goods and adding such amount as reasonably represents the profit margin and other costs to the manufacturing level of those goods.
+(8) Where, in the opinion of the chief executive, the fair market value cannot be determined under subclause (7), the chief executive shall compute the value of the goods by taking the costs of the production of the goods and adding such amount as reasonably represents the profit margin and other costs to the manufacturing level of those goods.
 
 <a id="DLM380404"></a>
 
@@ -9818,103 +9898,103 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) o
 
 #### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215299"></a>
 
 #### Air Facilitation Act 1993 (1993 No 6)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md).*
 
 <a id="DLM2215400"></a>
 
 #### Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md).*
 
 <a id="DLM2215401"></a>
 
 #### Alcoholic Liquor Advisory Council Act 1976 (1976 No 143)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215402"></a>
 
 #### Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215403"></a>
 
 #### Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md).*
 
 <a id="DLM2215404"></a>
 
-#### Animal Remedies Act 1967 (1967 No 51)
+#### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215405"></a>
 
-#### Antiquities Act 1975 (1975 No 41)
+#### Antiquities Act 1975 (1975 No 41) (RS Vol 26, p 31)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215406"></a>
 
 #### Biosecurity Act 1993 (1993 No 95)
 
-*Amendment(s) incorporated into the [Act(s)](../1993/95-biosecurity-act-1993.md#DLM314622).*
+*Amendment(s) incorporated in the [Act(s)](../1993/95-biosecurity-act-1993.md#DLM314622).*
 
 <a id="DLM2215407"></a>
 
 #### Civil Aviation Act 1990 (1990 No 98)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).*
 
 <a id="DLM2215408"></a>
 
-#### Companies Act 1955 (1955 No 63)
+#### Companies Act 1955 (1955 No 63) (RS Vol 15, p 89)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215409"></a>
 
 #### Companies Act 1993 (1993 No 105)
 
-*Amendment(s) incorporated into the [Act(s)](../1993/105-companies-act-1993.md#DLM319569).*
+*Amendment(s) incorporated in the [Act(s)](../1993/105-companies-act-1993.md#DLM319569).*
 
 <a id="DLM2215410"></a>
 
-#### Cook Islands Act 1915 (1915 No 40)
+#### Cook Islands Act 1915 (1915 No 40) (Reprinted 1976, Vol 4, p 3119)
 
-*Amendment(s) incorporated into the [Act(s)](../1915/40-cook-islands-act-1915.md#DLM181593).*
+*Amendment(s) incorporated in the [Act(s)](../1915/40-cook-islands-act-1915.md#DLM181593).*
 
 <a id="DLM2215412"></a>
 
-#### Cook Islands Amendment Act 1961 (1961 No 15)
+#### Cook Islands Amendment Act 1961 (1961 No 15) (Reprinted 1976, Vol 4, p 3313)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md).*
 
 <a id="DLM2215413"></a>
 
 #### Copyright Act 1994 (1994 No 143)
 
-*Amendment(s) incorporated into the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633).*
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633).*
 
 <a id="DLM2215414"></a>
 
-#### Customs Law Act 1908 (1908 No 36)
+#### Customs Law Act 1908 (1908 No 36) (RS Vol 2, p 273)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/36-customs-law-act-1908.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/36-customs-law-act-1908.md).*
 
 <a id="DLM2215415"></a>
 
-#### Dangerous Goods Act 1974 (1974 No 26)
+#### Dangerous Goods Act 1974 (1974 No 26) (RS Vol 24, p 241)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215416"></a>
 
@@ -9924,297 +10004,309 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) o
 
 <a id="DLM2215417"></a>
 
-#### Explosives Act 1957 (1957 No 19)
+#### Explosives Act 1957 (1957 No 19) (RS Vol 6, p 361)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215418"></a>
 
 #### Fair Trading Act 1986 (1986 No 121)
 
-Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438)*.
+*Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438).*
 
 <a id="DLM2215419"></a>
 
 #### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
-*Amendment(s) incorporated into the [Act(s)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894).*
+*Amendment(s) incorporated in the [Act(s)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894).*
 
 <a id="DLM2215420"></a>
 
 #### Finance Act 1989 (1989 No 13)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).*
 
 <a id="DLM2215421"></a>
 
 #### Finance Act (No 2) 1993 (1993 No 83)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md).*
 
 <a id="DLM2215422"></a>
 
 #### Financial Transactions Reporting Act 1996 (1996 No 9)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).*
 
 <a id="DLM2215423"></a>
 
 #### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-*Amendment(s) incorporated into the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357).*
+*Amendment(s) incorporated in the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357).*
 
 <a id="DLM2215424"></a>
 
 #### Food Act 1981 (1981 No 45)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).*
 
 <a id="DLM2215425"></a>
 
-#### Forests Act 1949 (1949 No 19)
+#### Forests Act 1949 (1949 No 19) (RS Vol 23, p 473)
 
-*Amendment(s) incorporated into the [Act(s)](../1949/19-forests-act-1949.md#DLM255625).*
+*Amendment(s) incorporated in the [Act(s)](../1949/19-forests-act-1949.md#DLM255625).*
 
 <a id="DLM2215426"></a>
 
-#### Goods and Services Tax Act 1985 (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141) (RS Vol 27, p 425)
 
-*Amendment(s) incorporated into the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).*
+*Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81039).*
 
 <a id="DLM2215427"></a>
 
 #### Goods and Services Tax Amendment Act 1986 (1986 No 43)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215428"></a>
 
 #### Goods and Services Tax Amendment Act 1988 (1988 No 7)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215429"></a>
 
-#### Goods and Services Tax Amendment Act 1989 (1989 No 8)
+#### Goods and Services Tax Amendment Act 1989 (1989 No 8) (RS Vol 27, p 595)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215430"></a>
 
-#### Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152)
+#### Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) (RS Vol 27, p 598)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215431"></a>
 
-#### Goods and Services Tax Amendment Act 1990 (1990 No 64)
+#### Goods and Services Tax Amendment Act 1990 (1990 No 64) (RS Vol 27, p 601)
 
-*Amendment(s) incorporated into the [Act(s)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212692).*
+*Amendment(s) incorporated in the [Act(s)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213004).*
 
 <a id="DLM2215432"></a>
 
 #### Goods and Services Tax Amendment Act 1992 (1992 No 2)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215433"></a>
 
-#### Harbours Act 1950 (1950 No 34)
+#### Harbours Act 1950 (1950 No 34) (RS Vol 2, p 551)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215434"></a>
 
 #### Harbours Amendment Act (No 2) 1988 (1988 No 92)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215435"></a>
 
 #### Heavy Engineering Research Levy Act 1978 (1978 No 81)
 
-*Amendment(s) incorporated into the [Act(s)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390).*
+*Amendment(s) incorporated in the [Act(s)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25985).*
 
 <a id="DLM2215436"></a>
 
 #### Immigration Act 1987 (1987 No 74)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
 
 <a id="DLM2215437"></a>
 
 #### Import Control Act 1988 (1988 No 157)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215438"></a>
 
 #### Income Tax Act 1994 (1994 No 164)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215439"></a>
 
-#### Insolvency Act 1967 (1967 No 54)
+#### Insolvency Act 1967 (1967 No 54) (RS Vol 18, p 289)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).*
 
 <a id="DLM2215440"></a>
 
-#### Limitation Act 1950 (1950 No 65)
+#### Limitation Act 1950 (1950 No 65) (RS Vol 6, p 845)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md).*
 
 <a id="DLM2215441"></a>
 
 #### Marine Mammals Protection Act 1978 (1978 No 80)
 
-*Amendment(s) incorporated into the [Act(s)](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).*
+*Amendment(s) incorporated in the [Act(s)](../1978/80-marine-mammals-protection-act-1978.md#DLM25319).*
 
 <a id="DLM2215442"></a>
 
 #### Maritime Transport Act 1994 (1994 No 104)
 
-*Amendment(s) incorporated into the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM334659).*
+*Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM335660).*
 
 <a id="DLM2215443"></a>
 
-#### Meat Export Control Act 1921–22 (1921–22 No 73)
+#### Meat Export Control Act 1921–22 (1921–22 No 73) (RS Vol 26, p 537)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215444"></a>
 
 #### Medicines Act 1981 (1981 No 118)
 
-*Amendment(s) incorporated into the [Act(s)](../1981/118-medicines-act-1981.md#DLM53789).*
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM53795).*
 
 <a id="DLM2215445"></a>
 
-#### Misuse of Drugs Act 1975 (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116) (RS Vol 26, p 567)
 
-*Amendment(s) incorporated into the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).*
+*Amendment(s) incorporated in the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436557).*
 
 <a id="DLM2215446"></a>
 
-#### Misuse of Drugs Amendment Act 1978 (1978 No 65)
+#### Misuse of Drugs Amendment Act 1978 (1978 No 65) (RS Vol 26, p 618)
 
-*Amendment(s) incorporated into the [Act(s)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069).*
+*Amendment(s) incorporated in the [Act(s)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23089).*
 
 <a id="DLM2215447"></a>
 
-#### Niue Act 1966 (1966 No 38)
+#### Niue Act 1966 (1966 No 38) (Reprinted 1976, Vol 5, p 4005)
 
-*Amendment(s) incorporated into the [Act(s)](../1966/38-niue-act-1966.md#DLM374780).*
+*Amendment(s) incorporated in the [Act(s)](../1966/38-niue-act-1966.md#DLM377454).*
 
 <a id="DLM2215448"></a>
 
-#### Ombudsmen Act 1975 (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
-*Amendment(s) incorporated into the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).*
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431204).*
 
 <a id="DLM2215449"></a>
 
 #### Ozone Layer Protection Act 1990 (1990 No 50)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215450"></a>
 
 #### Ozone Layer Protection Amendment Act 1993 (1993 No 3)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215451"></a>
 
 #### Passports Act 1992 (1992 No 92)
 
-*Amendment(s) incorporated into the [Act(s)](../1992/92-passports-act-1992.md#DLM277432).*
+*Amendment(s) incorporated in the [Act(s)](../1992/92-passports-act-1992.md#DLM278324).*
+
+<a id="DLM3176801"></a>
+
+#### Postal Services Act 1987 (1987 No 113)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215452"></a>
 
 #### Privacy Act 1993 (1993 No 28)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
 <a id="DLM2215453"></a>
 
 #### Ship Registration Act 1992 (1992 No 89)
 
-*Amendment(s) incorporated into the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM275026).*
+*Amendment(s) incorporated in the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM275032).*
 
 <a id="DLM2215454"></a>
 
 #### State Sector Act 1988 (1988 No 20)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
 
 <a id="DLM2215455"></a>
 
-#### Summary Proceedings Act 1957 (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
-*Amendment(s) incorporated into the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307).*
 
 <a id="DLM2215457"></a>
 
 #### Tariff Act 1988 (1988 No 155)
 
-*Amendment(s) incorporated into the [Act(s)](../1988/155-tariff-act-1988.md#DLM136767).*
+*Amendment(s) incorporated in the [Act(s)](../1988/155-tariff-act-1988.md#DLM136773).*
 
 <a id="DLM2215458"></a>
 
 #### Tariff Amendment Act 1989 (1989 No 48)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215459"></a>
 
 #### Temporary Safeguard Authorities Act 1987 (1987 No 88)
 
-*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md).*
+
+<a id="DLM3176802"></a>
+
+#### Toxic Substances Act 1979 (1979 No 27)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215461"></a>
 
 #### Trade in Endangered Species Act 1989 (1989 No 18)
 
-*Amendment(s) incorporated into the [Act(s)](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965).*
+*Amendment(s) incorporated in the [Act(s)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146563).*
 
 <a id="DLM2215462"></a>
 
 #### Trade in Endangered Species Amendment Act 1991 (1991 No 100)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215463"></a>
 
-#### Trade Marks Act 1953 (1953 No 66)
+#### Trade Marks Act 1953 (1953 No 66) (RS Vol 11, p 563)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215464"></a>
 
 #### Transit New Zealand Act 1989 (1989 No 75)
 
-*Amendment(s) incorporated into the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368).*
+*Amendment(s) incorporated in the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173374).*
 
 <a id="DLM2215465"></a>
 
 #### Wheat Industry Research Levies Act 1989 (1989 No 64)
 
-*Amendment(s) incorporated into the [Act(s)](../1989/64-wheat-industry-research-levies-act-1989.md#DLM167916).*
+*Amendment(s) incorporated in the [Act(s)](../1989/64-wheat-industry-research-levies-act-1989.md#DLM167922).*
 
 <a id="DLM2215466"></a>
 
 #### Wine Makers Act 1981 (1981 No 125)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215467"></a>
 
-#### Wool Industry Act 1977 (1977 No 92)
+#### Wool Industry Act 1977 (1977 No 92) (RS Vol 24, p 861)
 
-*Amendment(s) incorporated into the Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM380832"></a>
 
@@ -10226,97 +10318,97 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 #### Anthrax Prevention Regulations 1987 (SR 1987/345)
 
-*Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md).*
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md).*
 
 <a id="DLM2215469"></a>
 
 #### Copyright (Border Protection) Regulations 1994 (SR 1994/309)
 
-*Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md#DLM198197).*
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md#DLM198506).*
 
 <a id="DLM2215470"></a>
 
 #### Forest Produce Import and Export Regulations 1989 (SR 1989/235)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215471"></a>
 
 #### Immigration Regulations 1991 (SR 1991/241)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215472"></a>
 
 #### Trade Marks (Border Protection and Transitional Applications) Regulations 1994 (SR 1994/306)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215473"></a>
 
 #### United Nations Sanctions (Angola) Regulations 1993 (SR 1993/336)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215474"></a>
 
 #### United Nations Sanctions (Federal Republic of Yugoslavia (Serbia and Montenegro)) Regulations 1992 (SR 1992/160)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215475"></a>
 
 #### United Nations Sanctions (Haiti) Regulations 1994 (SR 1994/113)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215476"></a>
 
 #### United Nations Sanctions (Iraq) Regulations 1991 (SR 1991/92)
 
-*Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md#DLM146838).*
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md#DLM146843).*
 
 <a id="DLM2215477"></a>
 
 #### United Nations Sanctions (Liberia) Regulations 1992 (SR 1992/371)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215478"></a>
 
 #### United Nations Sanctions (Libya) Regulations 1993 (SR 1993/377)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215479"></a>
 
 #### United Nations Sanctions (Republic of Bosnia and Herzegovina) Regulations 1994 (SR 1994/281)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215480"></a>
 
 #### United Nations Sanctions (Rwanda) Regulations 1994 (SR 1994/114)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215481"></a>
 
 #### United Nations Sanctions (Somalia) Regulations 1992 (SR 1992/42)
 
-*Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md).*
+*Amendment(s) incorporated into the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md).*
 
 <a id="DLM2215482"></a>
 
 #### United Nations Sanctions (Yugoslavia) Regulations 1991 (SR 1991/237)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2215483"></a>
 
 #### Wine Makers Regulations 1990 (SR 1990/77)
 
-*Amendment(s) incorporated into the regulation(s).*
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM381216"></a>
 
@@ -10326,7 +10418,7 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 <a id="DLM2215484"></a>
 
-#### Age of Majority Act 1970 (1970 No 137)
+#### Age of Majority Act 1970 (1970 No 137) (RS Vol 21, p 1)
 
 *Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810).*
 
@@ -10338,67 +10430,43 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 <a id="DLM2215486"></a>
 
-#### Customs Act 1966 (1966 No 19)
+#### Customs Act 1966 (1966 No 19) (RS Vol 2, p 57)
 
 <a id="DLM2215487"></a>
 
-#### Customs Acts Amendment Act 1966 (1966 No 96)
-
-<a id="DLM2215488"></a>
-
-#### Customs Amendment Act 1967 (1967 No 137)
-
-<a id="DLM2215489"></a>
-
-#### Customs Amendment Act 1968 (1968 No 31)
+#### Customs Acts Amendment Act 1966 (1966 No 96) (RS Vol 2, p 246)
 
 <a id="DLM2215490"></a>
 
-#### Customs Acts Amendment Act 1970 (1970 No 28)
-
-<a id="DLM2215491"></a>
-
-#### Customs Amendment Act 1971 (1971 No 42)
-
-<a id="DLM2215492"></a>
-
-#### Customs Amendment Act 1972 (1972 No 7)
-
-<a id="DLM2215493"></a>
-
-#### Customs Amendment Act 1973 (1973 No 110 )
+#### Customs Acts Amendment Act 1970 (1970 No 28) (RS Vol 2, p 249)
 
 <a id="DLM2215494"></a>
 
-#### Customs Acts Amendment Act 1974 (1974 No 4)
+#### Customs Acts Amendment Act 1974 (1974 No 4) (RS Vol 2, p 249)
 
 <a id="DLM2215495"></a>
 
-#### Customs Acts Amendment Act (No 2) 1974 (1974 No 142)
+#### Customs Acts Amendment Act (No 2) 1974 (1974 No 142) (RS Vol 2, p 251)
 
 <a id="DLM2215496"></a>
 
-#### Customs Acts Amendment Act 1975 (1975 No 3)
+#### Customs Acts Amendment Act 1975 (1975 No 3) (RS Vol 2, p 252)
 
 <a id="DLM2215497"></a>
 
-#### Customs Acts Amendment Act 1976 (1976 No 5)
-
-<a id="DLM2215498"></a>
-
-#### Customs Amendment Act 1976 (1976 No 15)
+#### Customs Acts Amendment Act 1976 (1976 No 5) (RS Vol 2, p 255)
 
 <a id="DLM2215499"></a>
 
-#### Customs Acts Amendment Act (No 2) 1977 (1977 No 85)
+#### Customs Acts Amendment Act (No 2) 1977 (1977 No 85) (RS Vol 2, p 266)
 
 <a id="DLM2215500"></a>
 
-#### Customs Acts Amendment Act 1978 (1978 No 2)
+#### Customs Acts Amendment Act 1978 (1978 No 2) (RS Vol 2, p 268)
 
 <a id="DLM2215501"></a>
 
-#### Customs Acts Amendment Act (No 2) 1978 (1978 No 78)
+#### Customs Acts Amendment Act (No 2) 1978 (1978 No 78) (RS Vol 2, p 269)
 
 <a id="DLM2215502"></a>
 
@@ -10420,10 +10488,6 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 #### Customs Acts Amendment Act (No 2) 1981 (1981 No 6)
 
-<a id="DLM2215507"></a>
-
-#### Customs Amendment Act 1981 (1981 No 20)
-
 <a id="DLM2215508"></a>
 
 #### Customs Acts Amendment Act 1982 (1982 No 9)
@@ -10431,10 +10495,6 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 <a id="DLM2215509"></a>
 
 #### Customs Acts Amendment Act (No 2) 1982 (1982 No 112)
-
-<a id="DLM2215510"></a>
-
-#### Customs Amendment Act 1982 (1982 No 126)
 
 <a id="DLM2215511"></a>
 
@@ -10448,13 +10508,45 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 #### Customs Acts Amendment Act 1984 (1984 No 6)
 
-<a id="DLM2215514"></a>
-
-#### Customs Amendment Act 1985 (1985 No 131)
-
 <a id="DLM2215515"></a>
 
 #### Customs Acts Amendment Act 1985 (1985 No 145)
+
+<a id="DLM2215488"></a>
+
+#### Customs Amendment Act 1967 (1967 No 137) (RS Vol 2, p 217)
+
+<a id="DLM2215489"></a>
+
+#### Customs Amendment Act 1968 (1968 No 31) (RS Vol 2, p 219)
+
+<a id="DLM2215491"></a>
+
+#### Customs Amendment Act 1971 (1971 No 42) (RS Vol 2, p 221)
+
+<a id="DLM2215492"></a>
+
+#### Customs Amendment Act 1972 (1972 No 7) (RS Vol 2, p 225)
+
+<a id="DLM2215493"></a>
+
+#### Customs Amendment Act 1973 (1973 No 110) (RS Vol 2, p 225)
+
+<a id="DLM2215498"></a>
+
+#### Customs Amendment Act 1976 (1976 No 15) (RS Vol 2, p 232)
+
+<a id="DLM2215507"></a>
+
+#### Customs Amendment Act 1981 (1981 No 20)
+
+<a id="DLM2215510"></a>
+
+#### Customs Amendment Act 1982 (1982 No 126)
+
+<a id="DLM2215514"></a>
+
+#### Customs Amendment Act 1985 (1985 No 131)
 
 <a id="DLM2215516"></a>
 
@@ -10538,7 +10630,7 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 <a id="DLM2215535"></a>
 
-#### Goods and Services Tax Amendment Act 1986 (1986 No 43)
+#### Goods and Services Tax Amendment Act 1986 (1986 No 43) (RS Vol 19, p 485)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -10556,7 +10648,7 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 <a id="DLM2215538"></a>
 
-#### Official Information Amendment Act 1987 (1987 No 8)
+#### Official Information Amendment Act 1987 (1987 No 8) (RS Vol 21, p 634)
 
 *Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101358).*
 
@@ -10596,307 +10688,307 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 <a id="DLM2215546"></a>
 
-#### Appointment of Customs Airports Notice 1969 (*Gazette*, 1969, p 1836)
+#### Appointment of Customs Airports Notice 1969 (*Gazette* 1969, p 1836)
 
 <a id="DLM2215545"></a>
 
-#### Customs Acts Amendment Act Commencement Order 1967 (1967/135)
+#### Customs Acts Amendment Act Commencement Order 1967 (SR 1967/135)
 
 <a id="DLM2215585"></a>
 
-#### Customs Airports Examination Stations Notice 1987 (1987/35)
+#### Customs Airports Examination Stations Notice 1987 (SR 1987/35)
 
 <a id="DLM2215605"></a>
 
-#### Customs Amendment Act Commencement Order 1992 (1992/339)
+#### Customs Amendment Act Commencement Order 1992 (SR 1992/339)
 
 <a id="DLM2215615"></a>
 
-#### Customs Amendment Act Commencement Order 1994 (1994/313)
+#### Customs Amendment Act Commencement Order 1994 (SR 1994/313)
 
 <a id="DLM2215619"></a>
 
-#### Customs Amendment Act Commencement Order 1995 (1995/9)
+#### Customs Amendment Act Commencement Order 1995 (SR 1995/9)
 
 <a id="DLM2215596"></a>
 
-#### Customs Districts Notice 1989 (1989/349)
+#### Customs Districts Notice 1989 (SR 1989/349)
 
 <a id="DLM2215547"></a>
 
-#### Customs Duties (Timber) Suspension Order 1974 (1974/97)
+#### Customs Duties (Timber) Suspension Order 1974 (SR 1974/97)
 
 <a id="DLM2215578"></a>
 
-#### Customs Duty on Government Goods Order 1986 (1986/212)
+#### Customs Duty on Government Goods Order 1986 (SR 1986/212)
 
 <a id="DLM2215577"></a>
 
-#### Customs Examining Place Fees Regulations 1985 (1985/275)
+#### Customs Examining Place Fees Regulations 1985 (SR 1985/275)
 
 <a id="DLM2215581"></a>
 
-#### Customs Examining Place Fees Regulations 1985, Amendment No 1 (1986/317)
+#### Customs Examining Place Fees Regulations 1985, Amendment No 1 (SR 1986/317)
 
 <a id="DLM2215590"></a>
 
-#### Customs (Excise) Amendment Order 1988 (1988/307)
+#### Customs (Excise) Amendment Order 1988 (SR 1988/307)
 
 <a id="DLM2215602"></a>
 
-#### Customs Import Prohibition (Brazilian Fila Dogs) Order 1991 (1991/31)
+#### Customs Import Prohibition (Brazilian Fila Dogs) Order 1991 (SR 1991/31)
 
 <a id="DLM2215564"></a>
 
-#### Customs Ports of Entry Notice 1980 (1980/122)
+#### Customs Ports of Entry Notice 1980 (SR 1980/122)
 
 <a id="DLM2215576"></a>
 
-#### Customs Ports of Entry Notice 1980, Amendment No 1 (1984/311)
+#### Customs Ports of Entry Notice 1980, Amendment No 1 (SR 1984/311)
 
 <a id="DLM2215582"></a>
 
-#### Customs Ports of Entry Notice 1980, Amendment No 2 (*Gazette*, 1986, p 5095)
+#### Customs Ports of Entry Notice 1980, Amendment No 2 (*Gazette* 1986, p 5095)
 
 <a id="DLM2215584"></a>
 
-#### Customs Ports of Entry Notice 1980, Amendment No 3 (1987/25)
+#### Customs Ports of Entry Notice 1980, Amendment No 3 (SR 1987/25)
 
 <a id="DLM2215594"></a>
 
-#### Customs Ports of Entry Notice 1980, Amendment No 4 (1989/273)
+#### Customs Ports of Entry Notice 1980, Amendment No 4 (SR 1989/273)
 
 <a id="DLM2215600"></a>
 
-#### Customs Ports of Entry Notice 1980, Amendment No 5 (1990/253)
+#### Customs Ports of Entry Notice 1980, Amendment No 5 (SR 1990/253)
 
 <a id="DLM2215548"></a>
 
-#### Customs Regulations 1968 (1968/169)
+#### Customs Regulations 1968 (SR 1968/169)
 
 <a id="DLM2215549"></a>
 
-#### Customs Regulations 1968, Amendment No 1 (1969/196)
+#### Customs Regulations 1968, Amendment No 1 (SR 1969/196)
 
 <a id="DLM2215550"></a>
 
-#### Customs Regulations 1968, Amendment No 2 (1969/260)
+#### Customs Regulations 1968, Amendment No 2 (SR 1969/260)
 
 <a id="DLM2215551"></a>
 
-#### Customs Regulations 1968, Amendment No 3 (1970/189)
+#### Customs Regulations 1968, Amendment No 3 (SR 1970/189)
 
 <a id="DLM2215552"></a>
 
-#### Customs Regulations 1968, Amendment No 4 (1970/241)
+#### Customs Regulations 1968, Amendment No 4 (SR 1970/241)
 
 <a id="DLM2215553"></a>
 
-#### Customs Regulations 1968, Amendment No 5 (1971/258)
+#### Customs Regulations 1968, Amendment No 5 (SR 1971/258)
 
 <a id="DLM2215554"></a>
 
-#### Customs Regulations 1968, Amendment No 6 (1972/238)
+#### Customs Regulations 1968, Amendment No 6 (SR 1972/238)
 
 <a id="DLM2215555"></a>
 
-#### Customs Regulations 1968, Amendment No 7 (1973/66)
+#### Customs Regulations 1968, Amendment No 7 (SR 1973/66)
 
 <a id="DLM2215556"></a>
 
-#### Customs Regulations 1968, Amendment No 8 (1974/154)
+#### Customs Regulations 1968, Amendment No 8 (SR 1974/154)
 
 <a id="DLM2215557"></a>
 
-#### Customs Regulations 1968, Amendment No 9 (1975/229)
+#### Customs Regulations 1968, Amendment No 9 (SR 1975/229)
 
 <a id="DLM2215558"></a>
 
-#### Customs Regulations 1968, Amendment No 10 (1976/331)
+#### Customs Regulations 1968, Amendment No 10 (SR 1976/331)
 
 <a id="DLM2215559"></a>
 
-#### Customs Regulations 1968, Amendment No 11 (1977/69)
+#### Customs Regulations 1968, Amendment No 11 (SR 1977/69)
 
 <a id="DLM2215560"></a>
 
-#### Customs Regulations 1968, Amendment No 12 (1977/146)
+#### Customs Regulations 1968, Amendment No 12 (SR 1977/146)
 
 <a id="DLM2215562"></a>
 
-#### Customs Regulations 1968, Amendment No 13 (1978/278)
+#### Customs Regulations 1968, Amendment No 13 (SR 1978/278)
 
 <a id="DLM2215563"></a>
 
-#### Customs Regulations 1968, Amendment No 14 (1979/97)
+#### Customs Regulations 1968, Amendment No 14 (SR 1979/97)
 
 <a id="DLM2215565"></a>
 
-#### Customs Regulations 1968, Amendment No 15 (1980/190)
+#### Customs Regulations 1968, Amendment No 15 (SR 1980/190)
 
 <a id="DLM2215566"></a>
 
-#### Customs Regulations 1968, Amendment No 16 (1980/238)
+#### Customs Regulations 1968, Amendment No 16 (SR 1980/238)
 
 <a id="DLM2215567"></a>
 
-#### Customs Regulations 1968, Amendment No 17 (1981/163)
+#### Customs Regulations 1968, Amendment No 17 (SR 1981/163)
 
 <a id="DLM2215569"></a>
 
-#### Customs Regulations 1968, Amendment No 18 (1981/238)
+#### Customs Regulations 1968, Amendment No 18 (SR 1981/238)
 
 <a id="DLM2215570"></a>
 
-#### Customs Regulations 1968, Amendment No 19 (1981/303)
+#### Customs Regulations 1968, Amendment No 19 (SR 1981/303)
 
 <a id="DLM2215571"></a>
 
-#### Customs Regulations 1968, Amendment No 20 (1982/136)
+#### Customs Regulations 1968, Amendment No 20 (SR 1982/136)
 
 <a id="DLM2215572"></a>
 
-#### Customs Regulations 1968, Amendment No 21 (1983/143)
+#### Customs Regulations 1968, Amendment No 21 (SR 1983/143)
 
 <a id="DLM2215573"></a>
 
-#### Customs Regulations 1968, Amendment No 22 (1983/183)
+#### Customs Regulations 1968, Amendment No 22 (SR 1983/183)
 
 <a id="DLM2215575"></a>
 
-#### Customs Regulations 1968, Amendment No 23 (1984/277)
+#### Customs Regulations 1968, Amendment No 23 (SR 1984/277)
 
 <a id="DLM2215580"></a>
 
-#### Customs Regulations 1968, Amendment No 24 (1986/282)
+#### Customs Regulations 1968, Amendment No 24 (SR 1986/282)
 
 <a id="DLM2215583"></a>
 
-#### Customs Regulations 1968, Amendment No 26 (1986/383)
+#### Customs Regulations 1968, Amendment No 26 (SR 1986/383)
 
 <a id="DLM2215586"></a>
 
-#### Customs Regulations 1968, Amendment No 27 (1987/94)
+#### Customs Regulations 1968, Amendment No 27 (SR 1987/94)
 
 <a id="DLM2215587"></a>
 
-#### Customs Regulations 1968, Amendment No 28 (1988/21)
+#### Customs Regulations 1968, Amendment No 28 (SR 1988/21)
 
 <a id="DLM2215588"></a>
 
-#### Customs Regulations 1968, Amendment No 29 (1988/236)
+#### Customs Regulations 1968, Amendment No 29 (SR 1988/236)
 
 <a id="DLM2215591"></a>
 
-#### Customs Regulations 1968, Amendment No 30 (1989/129)
+#### Customs Regulations 1968, Amendment No 30 (SR 1989/129)
 
 <a id="DLM2215593"></a>
 
-#### Customs Regulations 1968, Amendment No 31 (1989/244)
+#### Customs Regulations 1968, Amendment No 31 (SR 1989/244)
 
 <a id="DLM2215606"></a>
 
-#### Customs Regulations 1968, Amendment No 32 (1992/340)
+#### Customs Regulations 1968, Amendment No 32 (SR 1992/340)
 
 <a id="DLM2215607"></a>
 
-#### Customs Regulations 1968, Amendment No 33 (1992/389)
+#### Customs Regulations 1968, Amendment No 33 (SR 1992/389)
 
 <a id="DLM2215612"></a>
 
-#### Customs Regulations 1968, Amendment No 34 (1994/146)
+#### Customs Regulations 1968, Amendment No 34 (SR 1994/146)
 
 <a id="DLM2215613"></a>
 
-#### Customs Regulations 1968, Amendment No 35 (1994/238)
+#### Customs Regulations 1968, Amendment No 35 (SR 1994/238)
 
 <a id="DLM2215616"></a>
 
-#### Customs Regulations 1968, Amendment No 36 (1994/314)
+#### Customs Regulations 1968, Amendment No 36 (SR 1994/314)
 
 <a id="DLM2215617"></a>
 
-#### Customs Regulations 1968, Amendment No 37 (1995/4)
+#### Customs Regulations 1968, Amendment No 37 (SR 1995/4)
 
 <a id="DLM2215618"></a>
 
-#### Customs Regulations 1968, Amendment No 38 (1995/8)
+#### Customs Regulations 1968, Amendment No 38 (SR 1995/8)
 
 <a id="DLM2215589"></a>
 
-#### Customs Tariff Classification Opinion Fees Regulations 1988 (1988/237)
+#### Customs Tariff Classification Opinion Fees Regulations 1988 (SR 1988/237)
 
 <a id="DLM2215598"></a>
 
-#### Customs Wharves Notice 1990 (1990/137)
+#### Customs Wharves Notice 1990 (SR 1990/137)
 
 <a id="DLM2215603"></a>
 
-#### Customs Wharves Notice 1990, Amendment No 1 (1991/48)
-
-<a id="DLM2215568"></a>
-
-#### Distillation Regulations 1977, Amendment No 1 (1981/164)
+#### Customs Wharves Notice 1990, Amendment No 1 (SR 1991/48)
 
 <a id="DLM2215561"></a>
 
-#### Distillation Regulations 1977 (1977/284)
+#### Distillation Regulations 1977 (SR 1977/284)
+
+<a id="DLM2215568"></a>
+
+#### Distillation Regulations 1977, Amendment No 1 (SR 1981/164)
 
 <a id="DLM2215574"></a>
 
-#### Distillation Regulations 1977, Amendment No 2 (1983/261)
+#### Distillation Regulations 1977, Amendment No 2 (SR 1983/261)
 
 <a id="DLM2215579"></a>
 
-#### Distillation Regulations 1977, Amendment No 3 (1986/280)
-
-<a id="DLM2215609"></a>
-
-#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1994 (1994/6)
-
-<a id="DLM2215608"></a>
-
-#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1993 (1993/10)
-
-<a id="DLM2215604"></a>
-
-#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1991 (1991/74)
+#### Distillation Regulations 1977, Amendment No 3 (SR 1986/280)
 
 <a id="DLM2215595"></a>
 
-#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1989 (1989/347)
+#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1989 (SR 1989/347)
+
+<a id="DLM2215604"></a>
+
+#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1991 (SR 1991/74)
+
+<a id="DLM2215608"></a>
+
+#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1993 (SR 1993/10)
+
+<a id="DLM2215609"></a>
+
+#### Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1994 (SR 1994/6)
 
 <a id="DLM2215597"></a>
 
-#### Excise Duty (Tobacco Products Indexation) Amendment Order 1990 (1990/20)
+#### Excise Duty (Tobacco Products Indexation) Amendment Order 1990 (SR 1990/20)
 
 <a id="DLM2215599"></a>
 
-#### Excise Duty (Tobacco Products Indexation) Amendment Order (No 2) 1990 (1990/184)
+#### Excise Duty (Tobacco Products Indexation) Amendment Order (No 2) 1990 (SR 1990/184)
 
 <a id="DLM2215601"></a>
 
-#### Excise Duty (Tobacco Products Indexation) Amendment Order 1991 (1991/12)
+#### Excise Duty (Tobacco Products Indexation) Amendment Order 1991 (SR 1991/12)
 
 <a id="DLM2215610"></a>
 
-#### Excise Duty (Tobacco Products Indexation) Amendment Order 1994 (1994/72)
+#### Excise Duty (Tobacco Products Indexation) Amendment Order 1994 (SR 1994/72)
 
 <a id="DLM2215614"></a>
 
-#### Excise Duty (Tobacco Products Indexation) Amendment Order (No 2) 1994 (1994/247)
+#### Excise Duty (Tobacco Products Indexation) Amendment Order (No 2) 1994 (SR 1994/247)
 
 <a id="DLM2215611"></a>
 
-#### Excise Duty (Tobacco Substitutes) Amendment Order 1994 (1994/102)
+#### Excise Duty (Tobacco Substitutes) Amendment Order 1994 (SR 1994/102)
 
 <a id="DLM2215544"></a>
 
-#### Order Prohibiting the Importation of certain Egg Pulp, and White or Yolk of Eggs made on the 21st day of April 1921 (*Gazette*, 1921, p 1019)
+#### Order Prohibiting the Importation of certain Egg Pulp, and White or Yolk of Eggs made on 21 April 1921 (*Gazette* 1921, p 1019)
 
 <a id="DLM2215592"></a>
 
-#### Tariff Classification Opinion Fees Regulations 1988, Amendment No 2 (1989/130)
+#### Tariff Classification Opinion Fees Regulations 1988, Amendment No 2 (SR 1989/130)
 
 <a id="DLM381219"></a>
 
@@ -10922,6 +11014,30 @@ Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.m
 
 </details>
 
+**Goods and Services Tax Act 1985**
+
+1985-12-03
+
+3 December 1985
+
+<a id="DLM3153103"></a>
+
+#### 1 Short Title, etc
+
+(1) This Act may be cited as the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+(2) This Act, other than section 12, is hereby declared to be one of the Inland Revenue Acts within the meaning of the Tax Administration Act 1994.
+
+(3) [Section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of this Act shall be deemed to be part of the Customs and Excise Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(2): amended, on 1 October 1996, by section 51 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 1(3): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
 **Customs and Excise Amendment Act (No 3) 2008**
 
 2008-09-16
@@ -10941,6 +11057,12 @@ This Act is the [Customs and Excise Amendment Act (No 3) 2008](https://github.co
 (2) Sections 4, 8, 9, 20, and 23 come into force on 1 October 2008.
 
 (3) The rest of this Act comes into force on a day to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): sections 5–7, 11, 13–19, 21, 22, and 24 brought into force, on 24 September 2009, by the Customs and Excise Amendment Act (No 3) 2008 Commencement Order 2009 (SR 2009/252).
+
+</details>
 
 ## Part 2 Consequential amendments and transitional provisions
 
@@ -10962,56 +11084,135 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. The eprint incorporates all the amendments to the Act as at 29 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-[Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) (2010 No 23)
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
 [Customs and Excise Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) (2009 No 61)
 
-[Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/339-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) (SR 2009/339)
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
-Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/221-excise-and-excise-equivalent-duties-motor-spirits-amendment-order-2009.md)
-
 [Customs and Excise (AANZFTA) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/21-customs-and-excise-aanzfta-amendment-act-2009.md) (2009 No 21)
-
-[Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/146-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) (SR 2009/146)
 
 Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9): [section 14](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935999)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 180–182](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451415)
 
-Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441)
+Policing Act 2008 (2008 No 72): [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) (2008 No 68)
 
 [Customs and Excise Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) (2008 No 61)
 
-[Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) (SR 2008/260)
-
 [Customs and Excise Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) (2008 No 50)
 
-Land Transport Management Amendment Act 2008 (2008 No 47) [section 49](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616)
-
-Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md)
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 49](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616)
 
 [Customs and Excise (Social Assistance) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) (2008 No 25)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310)
 
-Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
+Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
+
+[Customs and Excise Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) (2007 No 9)
+
+Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
+
+Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63): [section 6(2)](../2006/69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
+[Customs and Excise Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 7)
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [sections 39–44](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740)
+
+[Customs and Excise Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) (2004 No 55)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29): [section 13](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344)
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+[Customs and Excise Amendment Act (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) (2002 No 31)
+
+Crimes Amendment Act 2002 (2002 No 20): [section 8](../2002/20-crimes-amendment-act-2002.md#DLM145458)
+
+Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+[Customs and Excise Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) (2001 No 61)
+
+[Customs and Excise Amendment Act (No 2) 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) (2000 No 58)
+
+Ministry of Economic Development Act 2000 (2000 No 28): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+Companies Amendment Act 1999 (1999 No 19): [section 19](../1999/19-companies-amendment-act-1999.md#DLM22787)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+[Customs and Excise Amendment Act (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) (1998 No 38)
+
+Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785)
+
+Misuse of Drugs Amendment Act 1997 (1997 No 57): [section 3](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410757)
+
+[Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220006) (SR 1996/229)
+
+Customs and Excise Amendment Act 1996 (1996 No 80)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
