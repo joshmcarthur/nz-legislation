@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 26 June 1975
 
@@ -23,7 +23,7 @@ This Act is administered in the Ministry of Justice.
 
 An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1962
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM430988"></a>
 
@@ -31,9 +31,9 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Ombudsmen Act 1975.
 
-(2) Part [3](#DLM431685) of Schedule 1 to this Act, and sections [13](#DLM431123), [18](#DLM431144), and [22](#DLM431166) of this Act so far as they relate to that Part, shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(2) [Part 3](#DLM431685) of Schedule 1 to this Act, and [sections 13](#DLM431123), [18](#DLM431144), and [22](#DLM431166) of this Act so far as they relate to that Part, shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
-(3) Except as provided in subsection [(2)](#DLM430988) of this section, this Act shall come into force upon its passing.
+(3) Except as provided in subsection (2) of this section, this Act shall come into force upon its passing.
 
 <a id="DLM430989"></a>
 
@@ -45,38 +45,38 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **State enterprise** means—
 
-- (a) An organisation that is a State enterprise within the meaning of section [2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) and that is named in Part [2](#DLM431296) of Schedule 1 to this Act:
-- (b) An organisation that was a State enterprise within the meaning of section [2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) but which continues to be named in Part [2](#DLM431296) of Schedule 1 to this Act.
+- (a) an organisation that is a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 and that is named in [Part 2](#DLM431296) of Schedule 1 to this Act:
+- (b) an organisation that was a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 but which continues to be named in [Part 2](#DLM431296) of Schedule 1 to this Act.
 
-(2) For the purposes of Part [2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a State enterprise if the State enterprise whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
+(2) For the purposes of [Part 2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a State enterprise if the State enterprise whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
 
-- (a) In the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
-- (b) In the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company, (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
-
-as the case may be.
-
-(3) For the purposes of Part [2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a Crown Research Institute if the Crown Research Institute, whether alone or together with any other Crown Research Institute, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
-
-- (a) In the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
-- (b) In the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
+- (a) iIn the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
+- (b) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company, (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
 
 as the case may be.
 
-(4) For the purposes of Part [2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a district health board if the district health board, whether alone or together with any other district health board, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
+(3) For the purposes of [Part 2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a Crown Research Institute if the Crown Research Institute, whether alone or together with any other Crown Research Institute, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
 
-- (a) In the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
-- (b) In the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
+- (a) in the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
+- (b) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
+
+as the case may be.
+
+(4) For the purposes of [Part 2](#DLM431296) of Schedule 1 to this Act, a company is a related company of a district health board if the district health board, whether alone or together with any other district health board, directly or indirectly owns, or controls the exercise of all the voting rights attaching to,—
+
+- (a) in the case of a company registered under the Companies Act 1955, the equity share capital (as defined in section 158 of the Companies Act 1955) of the company; or
+- (b) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital),—
 
 as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 2 was substituted, as from 10 April 1992, by section 2 Ombudsmen Amendment Act 1992 (1992 No 25).
-- Subsection (2) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (3) was inserted, as from 1 July 1992, by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
-- Subsection (3) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- The original subsection (4) was inserted, as from 11 May 1993, by section [30(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Subsection (4) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (2) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (3) was inserted, as from 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
+- Subsection (3) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- The original subsection (4) was inserted, as from 11 May 1993, by [section 30(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Subsection (4) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (4) was amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words “hospital and health service” for the words “Crown health enterprise”.
 - Subsection (4) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board” for the words “hospital and health service” wherever they occur.
 
@@ -92,7 +92,7 @@ as the case may be.
 
 (1) There shall be appointed, as officers of Parliament and Commissioners for Investigations, one or more Ombudsmen.
 
-(2) Subject to the provisions of section [7](#DLM431110) of this Act, each Ombudsman shall be appointed by the Governor-General on the recommendation of the House of Representatives.
+(2) Subject to the provisions of [section 7](#DLM431110) of this Act, each Ombudsman shall be appointed by the Governor-General on the recommendation of the House of Representatives.
 
 (3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his appointment as an Ombudsman.
 
@@ -106,8 +106,8 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (3) the reference to “the Government Superannuation Fund Act 1956” was substituted for a reference to “the Superannuation Act 1956” by section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30), as from 1 November 1976.
-- Subsection (3) was amended, as from 1 April 1988, by section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 4) by substituting the words “State Sector Act 1988” for the words “State Services Act 1962”.
+- In subsection (3) the reference to “the Government Superannuation Fund Act 1956” was substituted for a reference to “the Superannuation Act 1956” by [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30), as from 1 November 1976.
+- Subsection (3) was amended, as from 1 April 1988, by [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 4) by substituting the words “State Sector Act 1988” for the words “State Services Act 1962”.
 
 </details>
 
@@ -127,7 +127,7 @@ An Ombudsman shall not be capable of being a member of Parliament or of a local 
 
 (2) Unless his office sooner becomes vacant, every person appointed as an Ombudsman shall hold office until his successor is appointed. Every such person may from time to time be reappointed.
 
-(3) Any Ombudsman may at any time resign his office by writing addressed to the Speaker of the House of Representatives, or to the Prime Minister if there is no Speaker or the Speaker is absent from New Zealand, and (except in the case of an Ombudsman appointed under section [8](#DLM431111) of this Act) shall so resign his office on attaining the age of 72 years.
+(3) Any Ombudsman may at any time resign his office by writing addressed to the Speaker of the House of Representatives, or to the Prime Minister if there is no Speaker or the Speaker is absent from New Zealand, and (except in the case of an Ombudsman appointed under [section 8](#DLM431111) of this Act) shall so resign his office on attaining the age of 72 years.
 
 1962 No 10 s 4
 
@@ -143,7 +143,7 @@ An Ombudsman shall not be capable of being a member of Parliament or of a local 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
+- Subsections (1) and (2) was amended, as from 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
 
 </details>
 
@@ -155,12 +155,12 @@ An Ombudsman shall not be capable of being a member of Parliament or of a local 
 
 (2) If any vacancy in the office of an Ombudsman occurs at any time while Parliament is in session, it shall be filled by the appointment of an Ombudsman by the Governor-General on the recommendation of the House of Representatives:
 
-Provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection [(3)](#DLM431110) of this section shall apply as if the vacancy had occurred while Parliament was not in session.
+Provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection (3) of this section shall apply as if the vacancy had occurred while Parliament was not in session.
 
 (3) If any such vacancy occurs at any time while Parliament is not in session, the following provisions shall apply:
 
-- (a) The Governor-General in Council may appoint an Ombudsman to fill the vacancy, and the person so appointed shall, unless his office sooner becomes vacant, hold office until his appointment is confirmed by the House of Representatives:
-- (b) If the appointment is not so confirmed within 2 months after the commencement of the next ensuing session, the appointment shall lapse and there shall be deemed to be a further vacancy in the office of an Ombudsman.
+- (a) the Governor-General in Council may appoint an Ombudsman to fill the vacancy, and the person so appointed shall, unless his office sooner becomes vacant, hold office until his appointment is confirmed by the House of Representatives:
+- (b) if the appointment is not so confirmed within 2 months after the commencement of the next ensuing session, the appointment shall lapse and there shall be deemed to be a further vacancy in the office of an Ombudsman.
 
 1962 No 10 s 6
 
@@ -168,15 +168,15 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 #### 8 Temporary appointments of Ombudsmen
 
-(1) The Governor-General may, at any time during the illness or absence of any Ombudsman, or for any other temporary purpose whatsoever, appoint an Ombudsman to hold office in accordance with this section, and every such Ombudsman shall be paid such salary, not exceeding the amount payable in accordance with section [9](#DLM431112) of this Act to an Ombudsman other than the Chief Ombudsman, as the Governor-General thinks fit.
+(1) The Governor-General may, at any time during the illness or absence of any Ombudsman, or for any other temporary purpose whatsoever, appoint an Ombudsman to hold office in accordance with this section, and every such Ombudsman shall be paid such salary, not exceeding the amount payable in accordance with [section 9](#DLM431112) of this Act to an Ombudsman other than the Chief Ombudsman, as the Governor-General thinks fit.
 
 (2) The power conferred by this section shall be exercised only on a certificate signed by the Chief Ombudsman to the effect that, in his opinion, it is necessary for the due conduct of the business of the Ombudsmen under this Act that an additional Ombudsman should be temporarily appointed.
 
-(3) Subject to sections [5 to 7](#DLM431107) of this Act, every Ombudsman appointed under this section on account of the illness or absence of an Ombudsman shall hold office during the pleasure of the Governor-General, and every other Ombudsman appointed for a temporary purpose shall hold office for such period, not exceeding 2 years, as may be specified in his warrant of appointment.
+(3) Subject to [sections 5 to 7](#DLM431107) of this Act, every Ombudsman appointed under this section on account of the illness or absence of an Ombudsman shall hold office during the pleasure of the Governor-General, and every other Ombudsman appointed for a temporary purpose shall hold office for such period, not exceeding 2 years, as may be specified in his warrant of appointment.
 
 (4) An Ombudsman appointed under this section may from time to time be reappointed, but no Ombudsman shall hold office under this section for more than 5 years in the aggregate.
 
-(5) The provisions of section [7](#DLM431110) of this Act shall apply, with any necessary modifications, to the temporary appointment of an Ombudsman under this section as if the Ombudsman were being appointed under that section to fill a vacancy.
+(5) The provisions of [section 7](#DLM431110) of this Act shall apply, with any necessary modifications, to the temporary appointment of an Ombudsman under this section as if the Ombudsman were being appointed under that section to fill a vacancy.
 
 <a id="DLM431112"></a>
 
@@ -184,20 +184,20 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) There shall be paid to each Ombudsman out of public money, without further appropriation than this section,—
 
-- (a) A salary at such rate as the Remuneration Authority from time to time determines; and
-- (b) Such allowances as are from time to time determined by the Remuneration Authority.
+- (a) a salary at such rate as the Remuneration Authority from time to time determines; and
+- (b) such allowances as are from time to time determined by the Remuneration Authority.
 
 (2) In the case of the Chief Ombudsman, the rate of salary and the allowances determined may be higher than those of the other Ombudsmen.
 
 (3) The salary of an Ombudsman is not to be diminished during the continuance of the Ombudsman's appointment.
 
-(4) Notwithstanding anything in subsection [(1)](#DLM431112) of this section, there shall be paid to each Ombudsman, in respect of time spent in travelling in the exercise of his functions, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the Ombudsman were a member of a statutory Board and the travelling were in the service of a statutory Board.
+(4) Notwithstanding anything in subsection (1) of this section, there shall be paid to each Ombudsman, in respect of time spent in travelling in the exercise of his functions, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the Ombudsman were a member of a statutory Board and the travelling were in the service of a statutory Board.
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, as from 14 February 1978, by section [33(1)](../1977/110-higher-salaries-commission-act-1977.md#DLM16424) Higher Salaries Commission Act 1977 (1977 No 110) and was further substituted, as from 1 April 1985, by section [9(2)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
-- Subsection (1) was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”.
-- Subsection (1) was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in both places where they appear.
+- Section 9 was substituted, as from 14 February 1978, by [section 33(1)](../1977/110-higher-salaries-commission-act-1977.md#DLM16424) Higher Salaries Commission Act 1977 (1977 No 110) and was further substituted, as from 1 April 1985, by section [9(2)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Subsection (1) was amended, as from 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”.
+- Subsection (1) was amended, as from 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in both places where they appear.
 
 </details>
 
@@ -205,7 +205,7 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 #### 10 Oath to be taken by Ombudsmen
 
-(1) Before entering upon the exercise of the duties of his office an Ombudsman shall take an oath that he will faithfully and impartially perform the duties of his office, and that he will not, except in accordance with section [21](#DLM431157) of this Act, divulge any information received by him under this Act.
+(1) Before entering upon the exercise of the duties of his office an Ombudsman shall take an oath that he will faithfully and impartially perform the duties of his office, and that he will not, except in accordance with [section 21](#DLM431157) of this Act, divulge any information received by him under this Act.
 
 (2) The oath shall be administered by the Speaker or the Clerk of the House of Representatives.
 
@@ -217,15 +217,15 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) The Chief Ombudsman may appoint such officers and employees (including acting, temporary, or casual officers and employees) as may be necessary for the efficient carrying out of the functions, duties, and powers of the Ombudsmen under this Act.
 
-(2) Except where this Act otherwise expressly provides, the Chief Ombudsman shall have all the rights, duties, and powers of an employer in respect of the persons appointed under subsection [(1)](#DLM431117) of this section.
+(2) Except where this Act otherwise expressly provides, the Chief Ombudsman shall have all the rights, duties, and powers of an employer in respect of the persons appointed under subsection (1) of this section.
 
 (3) The Chief Ombudsman shall operate a personnel policy that complies with the principle of being a good employer.
 
-(4) No person appointed under subsection [(1)](#DLM431117) of this section shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
+(4) No person appointed under subsection (1) of this section shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
 
 <details><summary>Amendment history</summary>
 
-- In section 11(4) the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956 by section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30), as from 1 November 1976, and the reference to the State Sector Act 1988 was substituted for a reference to the State Services Act 1962.
+- In section 11(4) the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956 by [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30), as from 1 November 1976, and the reference to the State Sector Act 1988 was substituted for a reference to the State Services Act 1962.
 - Section 11 was substituted, as from 2 September 1996, by section 2 Ombudsmen Amendment Act 1996 (1996 No 137).
 
 </details>
@@ -252,32 +252,32 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 #### 13 Functions of Ombudsmen
 
-(1) Subject to section [14](#DLM431126) of this Act, it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the Departments or organisations named or specified in Parts [1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act, or by any officer, employee, or member of any such Department or organisation in his capacity as such officer, employee, or member.
+(1) Subject to [section 14](#DLM431126) of this Act, it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the Departments or organisations named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act, or by any officer, employee, or member of any such Department or organisation in his capacity as such officer, employee, or member.
 
-(2) Subject to section [14](#DLM431126) of this Act, and without limiting the generality of subsection [(1)](#DLM431123) of this section, it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such Department, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act, as the case may be.
+(2) Subject to [section 14](#DLM431126) of this Act, and without limiting the generality of subsection (1) of this section, it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such Department, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act, as the case may be.
 
 (3) Each Ombudsman may make any such investigation either on a complaint made to an Ombudsman by any person or of his own motion; and where a complaint is made he may investigate any decision, recommendation, act, or omission to which the foregoing provisions of this section relate, notwithstanding that the complaint may not appear to relate to that decision, recommendation, act, or omission.
 
-(4) Without limiting the foregoing provisions of this section, it is hereby declared that any Committee of the House of Representatives may at any time refer to an Ombudsman, for investigation and report by an Ombudsman, any petition that is before that Committee for consideration, or any matter to which the petition relates. In any such case, an Ombudsman shall, subject to any special directions of the Committee, investigate the matters so referred, so far as they are within his jurisdiction, and make such report to the Committee as he thinks fit. Nothing in section [17](#DLM431136) or section [22](#DLM431166) or section [24](#DLM431172) of this Act shall apply in respect of any investigation or report made under this subsection.
+(4) Without limiting the foregoing provisions of this section, it is hereby declared that any Committee of the House of Representatives may at any time refer to an Ombudsman, for investigation and report by an Ombudsman, any petition that is before that Committee for consideration, or any matter to which the petition relates. In any such case, an Ombudsman shall, subject to any special directions of the Committee, investigate the matters so referred, so far as they are within his jurisdiction, and make such report to the Committee as he thinks fit. Nothing in [section 17](#DLM431136) or [section 22](#DLM431166) or [section 24](#DLM431172) of this Act shall apply in respect of any investigation or report made under this subsection.
 
-(5) Without limiting the foregoing provisions of this section, it is hereby declared that at any time the Prime Minister may, with the consent of the Chief Ombudsman, refer to an Ombudsman for investigation and report any matter, other than a matter concerning a judicial proceeding, which the Prime Minister considers should be investigated by an Ombudsman. Where a matter is referred to an Ombudsman pursuant to this subsection, he shall, notwithstanding anything to the contrary in this Act, forthwith investigate that matter and report thereon to the Prime Minister, and may thereafter make such report to Parliament on the matter as he thinks fit. Nothing in section [22](#DLM431166) of this Act shall apply in respect of any investigation or report made under this subsection.
+(5) Without limiting the foregoing provisions of this section, it is hereby declared that at any time the Prime Minister may, with the consent of the Chief Ombudsman, refer to an Ombudsman for investigation and report any matter, other than a matter concerning a judicial proceeding, which the Prime Minister considers should be investigated by an Ombudsman. Where a matter is referred to an Ombudsman pursuant to this subsection, he shall, notwithstanding anything to the contrary in this Act, forthwith investigate that matter and report thereon to the Prime Minister, and may thereafter make such report to Parliament on the matter as he thinks fit. Nothing in [section 22](#DLM431166) of this Act shall apply in respect of any investigation or report made under this subsection.
 
 (6) The powers conferred on Ombudsmen by this Act may be exercised notwithstanding any provision in any enactment to the effect that any such decision, recommendation, act, or omission shall be final, or that no appeal shall lie in respect thereof, or that no proceeding or decision of the person or organisation whose decision, recommendation, act, or omission it is shall be challenged, reviewed, quashed, or called in question.
 
 (7) Nothing in this Act shall authorise an Ombudsman to investigate—
 
-- (a) Any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any Court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
+- (a) any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any Court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
 
-  Provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
+  provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
-- (b) Any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
-- (c) Any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
-- (d) Any decision, recommendation, act, or omission of any member of the Police, other than any matter relating to the terms and conditions of service of any person as a member of the Police.
+- (b) any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
+- (c) any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
+- (d) any decision, recommendation, act, or omission of any member of the Police, other than any matter relating to the terms and conditions of service of any person as a member of the Police.
 
 (8) Nothing in this Act shall authorise an Ombudsman to investigate any matter relating to any person who is or was a member of or provisional entrant to the New Zealand Naval Forces, the New Zealand Army, or the Royal New Zealand Air Force, so far as the matter relates to—
 
-- (a) The terms and conditions of his service as such member or entrant; or
-- (b) Any order, command, decision, penalty, or punishment given to or affecting him in his capacity as such member or entrant.
+- (a) the terms and conditions of his service as such member or entrant; or
+- (b) any order, command, decision, penalty, or punishment given to or affecting him in his capacity as such member or entrant.
 
 (9) If any question arises whether an Ombudsman has jurisdiction to investigate any case or class of cases under this Act, he may, if he thinks fit, apply to the High Court for a declaratory order determining the question in accordance with the [Declaratory Judgments Act 1908](../1908/220-declaratory-judgments-act-1908.md#DLM176192), and the provisions of that Act shall extend and apply accordingly.
 
@@ -285,8 +285,8 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 <details><summary>Amendment history</summary>
 
-- Subsection (7)(d) was substituted, as from 1 April 1989, by section [39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) Police Complaints Authority Act 1988 (1988 No 2).
-- Subsection (9) was amended, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the reference to the “High Court” for a reference to the “Supreme Court”.
+- Subsection (7)(d) was substituted, as from 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) Police Complaints Authority Act 1988 (1988 No 2).
+- Subsection (9) was amended, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the reference to the “High Court” for a reference to the “Supreme Court”.
 
 </details>
 
@@ -294,7 +294,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 #### 14 Limitation of time for certain complaints in respect of local organisations
 
-Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to investigate any decision or recommendation made, or any act done or omitted, in or by any committee or subcommittee of any organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act (other than an Education Board or a Hospital Board), or by any officer, employee, or member of any such organisation to which this subsection applies in his capacity as such officer, employee, or member, unless the decision or recommendation was made, or the act or omission occurred or continued within 6 months before Part [3](#DLM431685) of Schedule 1 to this Act came into force.
+Nothing in [section 13](#DLM431123) of this Act shall permit an Ombudsman to investigate any decision or recommendation made, or any act done or omitted, in or by any committee or subcommittee of any organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act (other than an Education Board or a Hospital Board), or by any officer, employee, or member of any such organisation to which this subsection applies in his capacity as such officer, employee, or member, unless the decision or recommendation was made, or the act or omission occurred or continued within 6 months before [Part 3](#DLM431685) of Schedule 1 to this Act came into force.
 
 <a id="DLM431127"></a>
 
@@ -311,11 +311,11 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 July 1982, by section 2(1) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by inserting the words “under this Act or under the Official Information Act 1982”.
-- Subsections (1) and (2) were amended, as from 1 March 1988, by section [57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987”.
-- Subsection (1) was amended, as from 22 October 2003, by section [3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “under the Local Government Official Information and Meetings Act 1987 or under the Protected Disclosures Act 2000” for the words “the Local Government Official Information and Meetings Act 1987”.
-- Subsection (2) was amended, as from 1 July 1982, by section 2(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by inserting the words “or under the Official Information Act 1982”. Section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) substituted the words “House of Representatives” for the word “Parliament”, as from 1 January 1987.
-- Subsection (2) was amended, as from 22 October 2003, by section [3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “under the Local Government Official Information and Meetings Act 1987 or under the Protected Disclosures Act 2000” for the words “the Local Government Official Information and Meetings Act 1987”.
-- Subsection (3) was amended, as from 19 December 1989, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142) by substituting the words “Acts and Regulations Publication Act 1989” for the words “Regulations Act 1936”.
+- Subsections (1) and (2) were amended, as from 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987”.
+- Subsection (1) was amended, as from 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “under the Local Government Official Information and Meetings Act 1987 or under the Protected Disclosures Act 2000” for the words “the Local Government Official Information and Meetings Act 1987”.
+- Subsection (2) was amended, as from 1 July 1982, by section 2(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by inserting the words “or under the Official Information Act 1982”. [Section 27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) substituted the words “House of Representatives” for the word “Parliament”, as from 1 January 1987.
+- Subsection (2) was amended, as from 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “under the Local Government Official Information and Meetings Act 1987 or under the Protected Disclosures Act 2000” for the words “the Local Government Official Information and Meetings Act 1987”.
+- Subsection (3) was amended, as from 19 December 1989, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142) by substituting the words “Acts and Regulations Publication Act 1989” for the words “Regulations Act 1936”.
 
 </details>
 
@@ -343,14 +343,14 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 (1) An Ombudsman may—
 
-- (a) Refuse to investigate a complaint that is within his jurisdiction or to investigate any such complaint further if it appears to him that under the law or existing administrative practice there is an adequate remedy or right of appeal, other than the right to petition the House of Representatives, to which it would have been reasonable for the complainant to resort; or
-- (b) Refuse to investigate any such complaint further if in the course of the investigation of the complaint it appears to him that, having regard to all the circumstances of the case, any further investigation is unnecessary.
+- (a) refuse to investigate a complaint that is within his jurisdiction or to investigate any such complaint further if it appears to him that under the law or existing administrative practice there is an adequate remedy or right of appeal, other than the right to petition the House of Representatives, to which it would have been reasonable for the complainant to resort; or
+- (b) refuse to investigate any such complaint further if in the course of the investigation of the complaint it appears to him that, having regard to all the circumstances of the case, any further investigation is unnecessary.
 
 (2) Without limiting the generality of the powers conferred on Ombudsmen by this Act, it is hereby declared that an Ombudsman may in his discretion decide not to investigate, or, as the case may require, not to investigate further, any complaint if it relates to any decision, recommendation, act, or omission of which the complainant has had knowledge for more than 12 months before the complaint is received by the Ombudsman, or if in his opinion—
 
-- (a) The subject-matter of the complaint is trivial; or
-- (b) The complaint is frivolous or vexatious or is not made in good faith; or
-- (c) The complainant has not a sufficient personal interest in the subject-matter of the complaint.
+- (a) the subject-matter of the complaint is trivial; or
+- (b) the complaint is frivolous or vexatious or is not made in good faith; or
+- (c) the complainant has not a sufficient personal interest in the subject-matter of the complaint.
 
 (3) In any case where an Ombudsman decides not to investigate or make further investigation of a complaint he shall inform the complainant of that decision, and shall state his reasons therefor.
 
@@ -358,7 +358,7 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
+- Subsection (1)(a) was amended, as from 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
 
 </details>
 
@@ -368,7 +368,7 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 (1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the Ombudsman shall forthwith consult with the Privacy Commissioner in order to determine the appropriate means of dealing with the complaint.
 
-(2) As soon as practicable after consulting with the Privacy Commissioner under subsection [(1)](#DLM431138) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
+(2) As soon as practicable after consulting with the Privacy Commissioner under subsection (1) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
 
 (3) If the Ombudsman determines that the complaint should be dealt with, in whole or in part, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the Ombudsman shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Privacy Commissioner to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
 
@@ -384,13 +384,13 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 (1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), the Ombudsman shall forthwith consult with the Health and Disability Commissioner in order to determine the appropriate means of dealing with the complaint.
 
-(2) As soon as practicable after consulting with the Health and Disability Commissioner under subsection [(1)](#DLM431140) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
+(2) As soon as practicable after consulting with the Health and Disability Commissioner under subsection (1) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
 
 (3) If the Ombudsman determines that the complaint should be dealt with, in whole or in part, under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), the Ombudsman shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Health and Disability Commissioner to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
 
 <details><summary>Amendment history</summary>
 
-- Section 17B was inserted, as from 1 July 1996, by section [76(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209630) [Health and Disability Commissioner Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209625) (SR 1996/79).
+- Section 17B was inserted, as from 1 July 1996, by [section 76(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209630) [Health and Disability Commissioner Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209625) (SR 1996/79).
 
 </details>
 
@@ -398,15 +398,15 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 #### 17C Referral of complaint to Inspector-General of Intelligence and Security
 
-(1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Inspector-General of Intelligence and Security holding office under section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), the Ombudsman shall forthwith consult with the Inspector-General of Intelligence and Security in order to determine the appropriate means of dealing with the complaint.
+(1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Inspector-General of Intelligence and Security holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996, the Ombudsman shall forthwith consult with the Inspector-General of Intelligence and Security in order to determine the appropriate means of dealing with the complaint.
 
-(2) As soon as practicable after consulting with the Inspector-General of Intelligence and Security under subsection [(1)](#DLM431142) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
+(2) As soon as practicable after consulting with the Inspector-General of Intelligence and Security under subsection (1) of this section, the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
 
 (3) If the Ombudsman determines that the complaint should be dealt with, in whole or in part, under the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), the Ombudsman shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Inspector-General of Intelligence and Security to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
 
 <details><summary>Amendment history</summary>
 
-- Section 17C was inserted, as from 2 July 1996, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 17C was inserted, as from 2 July 1996, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
 
 </details>
 
@@ -422,9 +422,9 @@ Nothing in section [13](#DLM431123) of this Act shall permit an Ombudsman to inv
 
 Provided that if at any time during the course of an investigation it appears to an Ombudsman that there may be sufficient grounds for his making any report or recommendation that may adversely affect any Department or organisation or person, he shall give to that Department or organisation or person an opportunity to be heard.
 
-(4) In the case of an investigation relating to a Department or organisation named or specified in Parts [1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, an Ombudsman may in his discretion at any time during or after the investigation consult a Minister who is concerned in the matter of the investigation, and an Ombudsman shall consult any Minister who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection [(1)](#DLM431166) or subsection [(2)](#DLM431166) of section 22 of this Act.
+(4) In the case of an investigation relating to a Department or organisation named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, an Ombudsman may in his discretion at any time during or after the investigation consult a Minister who is concerned in the matter of the investigation, and an Ombudsman shall consult any Minister who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection (1) or subsection (2) of [section 22](#DLM431166) of this Act.
 
-(5) In the case of an investigation relating to an organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act, an Ombudsman may in his discretion at any time during or after the investigation consult the Mayor or chairperson of the organisation concerned, and an Ombudsman shall consult the Mayor or chairperson of the organisation who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection [(1)](#DLM431166) or subsection [(2)](#DLM431166) of section 22 of this Act.
+(5) In the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act, an Ombudsman may in his discretion at any time during or after the investigation consult the Mayor or chairperson of the organisation concerned, and an Ombudsman shall consult the Mayor or chairperson of the organisation who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection (1) or subsection (2) of [section 22](#DLM431166) of this Act.
 
 (6) If, during or after any investigation, an Ombudsman is of opinion that there is substantial evidence of any significant breach of duty or misconduct on the part of any officer or employee of any Department or organisation, he shall refer the matter to the appropriate authority.
 
@@ -434,8 +434,8 @@ Provided that if at any time during the course of an investigation it appears to
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (5) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the word “chairperson” for the words “Chairman” in both places where it occurs. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (5) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the word “chairperson” for the words “Chairman” in both places where it occurs. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (6) was amended, as from 23 November 1982, by section 2 Ombudsmen Amendment Act 1982 (1982 No 89) by substituting the words “an Ombudsman” for the words “a Commissioner”.
 
 </details>
@@ -444,37 +444,37 @@ Provided that if at any time during the course of an investigation it appears to
 
 #### 19 Evidence
 
-(1) Subject to the provisions of this section and of section [20](#DLM431156) of this Act, an Ombudsman may from time to time require any person who in his opinion is able to give any information relating to any matter that is being investigated by the Ombudsman to furnish to him any such information, and to produce any documents or papers or things which in the Ombudsman's opinion relate to any such matter as aforesaid and which may be in the possession or under the control of that person. This subsection shall apply whether or not the person is an officer, employee, or member of any Department or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any Department or organisation.
+(1) Subject to the provisions of this section and of [section 20](#DLM431156) of this Act, an Ombudsman may from time to time require any person who in his opinion is able to give any information relating to any matter that is being investigated by the Ombudsman to furnish to him any such information, and to produce any documents or papers or things which in the Ombudsman's opinion relate to any such matter as aforesaid and which may be in the possession or under the control of that person. This subsection shall apply whether or not the person is an officer, employee, or member of any Department or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any Department or organisation.
 
 (2) An Ombudsman may summon before him and examine on oath—
 
-- (a) Any person who is an officer or employee or member of any Department or organisation named or specified in Schedule [1](#DLM431204) to this Act and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
-- (b) Any complainant; or
-- (c) With the prior approval of the Attorney-General in each case, any other person who in the Ombudsman's opinion is able to give any such information—
+- (a) any person who is an officer or employee or member of any Department or organisation named or specified in [Schedule 1](#DLM431204) to this Act and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
+- (b) any complainant; or
+- (c) with the prior approval of the Attorney-General in each case, any other person who in the Ombudsman's opinion is able to give any such information—
 
-and for that purpose may administer an oath. Every such examination by the Ombudsman shall be deemed to be a judicial proceeding within the meaning of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to perjury).
+and for that purpose may administer an oath. Every such examination by the Ombudsman shall be deemed to be a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
-(3) Subject to this section and to subsection [(1)](#DLM431156) of section 20 of this Act, any person who is bound by the provisions of any enactment (being any Act of Parliament or any regulations within the meaning of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, notwithstanding that compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
+(3) Subject to this section and to subsection (1) of section 20 of this Act, any person who is bound by the provisions of any enactment (being any Act of Parliament or any regulations within the meaning of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, notwithstanding that compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
 
-(4) Compliance with a requirement of an Ombudsman (being a requirement made pursuant to subsection [(3)](#DLM431148) of this section) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
+(4) Compliance with a requirement of an Ombudsman (being a requirement made pursuant to subsection (3) of this section) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
 (5) Every person shall have the same privileges in relation to the giving of information, the answering of questions, and the production of documents and papers and things as witnesses have in any Court.
 
-(5A) In any investigation carried out under this Act pursuant to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), nothing in subsection [(5)](#DLM431148) prevents an Ombudsman from—
+(5A) In any investigation carried out under this Act pursuant to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), nothing in subsection (5) prevents an Ombudsman from—
 
-- (a) Requiring, under subsection [(1)](#DLM431148), the furnishing of any information or the production of any document, paper, or thing for which privilege is claimed by any person; and
-- (b) Considering the information or inspecting any such document, paper, or thing—
+- (a) requiring, under subsection (1), the furnishing of any information or the production of any document, paper, or thing for which privilege is claimed by any person; and
+- (b) considering the information or inspecting any such document, paper, or thing—
 
 for the purpose of determining whether the information, document, paper, or thing would be properly withheld, but not so as to give the Ombudsman any information, or enable the Ombudsman to make any use of the information, document, paper, or thing that he or she would not, apart from this subsection, be entitled to.
 
-(5B) On the production of any information, document, paper, or thing pursuant to subsection [(5A)](#DLM431148), the Ombudsman—
+(5B) On the production of any information, document, paper, or thing pursuant to subsection (5A), the Ombudsman—
 
-- (a) Must not release the information, document, paper, or thing, or any information derived from the document, paper, or thing to any person other than—
-  - (i) The producer of the information, document, paper, or thing; or
-  - (ii) Any barrister or solicitor engaged by the Ombudsman for the purpose of providing legal advice as to whether the information, document, paper, or thing would be properly withheld by that producer under subsection [(5)](#DLM431148); or
-  - (iii) A court:
-- (b) May give his or her opinion only to the producer of the information, document, paper or thing and the complainant as to whether or not the claim of privilege is valid:
-- (c) Must not take into account the information or any information in the document, paper, or thing in forming any opinion concerning the release of any other information, unless the Ombudsman considers the claim of privilege is not valid and has notified the person concerned of that decision.
+- (a) must not release the information, document, paper, or thing, or any information derived from the document, paper, or thing to any person other than—
+  - (i) the producer of the information, document, paper, or thing; or
+  - (ii) any barrister or solicitor engaged by the Ombudsman for the purpose of providing legal advice as to whether the information, document, paper, or thing would be properly withheld by that producer under subsection (5); or
+  - (iii) a court:
+- (b) may give his or her opinion only to the producer of the information, document, paper or thing and the complainant as to whether or not the claim of privilege is valid:
+- (c) must not take into account the information or any information in the document, paper, or thing in forming any opinion concerning the release of any other information, unless the Ombudsman considers the claim of privilege is not valid and has notified the person concerned of that decision.
 
 (6) Except on the trial of any person for perjury within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) in respect of his sworn testimony, no statement made or answer given by that or any other person in the course of any inquiry by or any proceedings before an Ombudsman shall be admissible in evidence against any person in any Court or at any inquiry or in any other proceedings, and no evidence in respect of proceedings before an Ombudsman shall be given against any person.
 
@@ -486,12 +486,12 @@ for the purpose of determining whether the information, document, paper, or thin
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3) and (4) were substituted, as from 1 April 1987, by section [24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- Subsection (3) was amended, as from 19 December 1989, by section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142) by substituting the words “Acts and Regulations Publication Act 1989” for the words “Regulations Act 1936”.
-- Subsection (5A) was inserted, as from 17 September 1997, by section [2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) Ombudsman Amendment Act 1997 (1997 No 72).
-- Subsection (5A) was amended, as from 22 October 2003, by section [4](../2003/91-ombudsmen-amendment-act-2003.md#DLM218159) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
-- Subsection (5A) was amended, as from 15 December 2005, by section [3](../2005/109-ombudsmen-amendment-act-2005.md#DLM362245) Ombudsmen Amendment Act 2005 (2005 No 109) by omitting the words “or the Protected Disclosures Act 2000”.
-- Subsection (5B) was inserted, as from 17 September 1997, by section [2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) Ombudsman Amendment Act 1997 (1997 No 72).
+- Subsections (3) and (4) were substituted, as from 1 April 1987, by [section 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Subsection (3) was amended, as from 19 December 1989, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142) by substituting the words “Acts and Regulations Publication Act 1989” for the words “Regulations Act 1936”.
+- Subsection (5A) was inserted, as from 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) Ombudsman Amendment Act 1997 (1997 No 72).
+- Subsection (5A) was amended, as from 22 October 2003, by [section 4](../2003/91-ombudsmen-amendment-act-2003.md#DLM218159) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
+- Subsection (5A) was amended, as from 15 December 2005, by [section 3](../2005/109-ombudsmen-amendment-act-2005.md#DLM362245) Ombudsmen Amendment Act 2005 (2005 No 109) by omitting the words “or the Protected Disclosures Act 2000”.
+- Subsection (5B) was inserted, as from 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) Ombudsman Amendment Act 1997 (1997 No 72).
 - Subsection (7) was amended, as from 1 July 1983, by section 3(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by omitting the words “the Official Secrets Act 1951 or”.
 
 </details>
@@ -502,13 +502,13 @@ for the purpose of determining whether the information, document, paper, or thin
 
 (1) Where the Attorney-General certifies that the giving of any information or the answering of any question or the production of any document or paper or thing—
 
-- (a) Might prejudice the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation), or the investigation or detection of offences; or
-- (b) Might involve the disclosure of the deliberations of Cabinet; or
-- (c) Might involve the disclosure of proceedings of Cabinet, or of any committee of Cabinet, relating to matters of a secret or confidential nature, and would be injurious to the public interest—
+- (a) might prejudice the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation), or the investigation or detection of offences; or
+- (b) might involve the disclosure of the deliberations of Cabinet; or
+- (c) might involve the disclosure of proceedings of Cabinet, or of any committee of Cabinet, relating to matters of a secret or confidential nature, and would be injurious to the public interest—
 
 an Ombudsman shall not require the information or answer to be given or, as the case may be, the document or paper or thing to be produced.
 
-(2) Subject to the provisions of subsection [(1)](#DLM431156) of this section, the rule of law which authorises or requires the withholding of any document or paper, or the refusal to answer any question, on the ground that the disclosure of the document or paper or the answering of the question would be injurious to the public interest shall not apply in respect of any investigation by or proceedings before an Ombudsman.
+(2) Subject to the provisions of subsection (1) of this section, the rule of law which authorises or requires the withholding of any document or paper, or the refusal to answer any question, on the ground that the disclosure of the document or paper or the answering of the question would be injurious to the public interest shall not apply in respect of any investigation by or proceedings before an Ombudsman.
 
 1962 No 10 s 17
 
@@ -516,29 +516,29 @@ an Ombudsman shall not require the information or answer to be given or, as the 
 
 #### 21 Ombudsmen and staff to maintain secrecy
 
-(1) Every Ombudsman and every person holding any office or appointment under the Chief Ombudsman shall be deemed for the purposes of sections [105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) to be officials.
+(1) Every Ombudsman and every person holding any office or appointment under the Chief Ombudsman shall be deemed for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961 to be officials.
 
 (2) Every Ombudsman and every such person as aforesaid shall maintain secrecy in respect of all matters that come to their knowledge in the exercise of their functions.
 
 (3) Every person holding any office or appointment under the Chief Ombudsman shall, before he begins to perform any official duty under this Act, take an oath, to be administered by an Ombudsman, that he will not divulge any information received by him under this Act except for the purpose of giving effect to this Act.
 
-(4) Notwithstanding anything in subsections [(1) to (3)](#DLM431157) of this section, an Ombudsman may disclose such matters as in the Ombudsman's opinion ought to be disclosed for the purposes of an investigation or in order to establish grounds for the Ombudsman's conclusions and recommendations.
+(4) Notwithstanding anything in subsections (1) to (3) of this section, an Ombudsman may disclose such matters as in the Ombudsman's opinion ought to be disclosed for the purposes of an investigation or in order to establish grounds for the Ombudsman's conclusions and recommendations.
 
-(5) The power conferred by subsection [(4)](#DLM431157) of this section shall not extend to—
+(5) The power conferred by subsection (4) of this section shall not extend to—
 
-- (a) Any matter that might prejudice—
-  - (i) The security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
-  - (ii) Any interest protected by section [7](../1982/156-official-information-act-1982.md#DLM65368) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
-  - (iii) The prevention, investigation, or detection of offences; or
-- (b) Any matter that might involve the disclosure of the deliberations of Cabinet; or
-- (c) Any information, answer, document, paper, or thing obtained by an Ombudsman by reason only of compliance with a requirement made pursuant to subsection [(3)](#DLM431148) of section 19 of this Act.
+- (a) any matter that might prejudice—
+  - (i) the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
+  - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
+  - (iii) the prevention, investigation, or detection of offences; or
+- (b) any matter that might involve the disclosure of the deliberations of Cabinet; or
+- (c) any information, answer, document, paper, or thing obtained by an Ombudsman by reason only of compliance with a requirement made pursuant to subsection (3) of [section 19](#DLM431148) of this Act.
 
 1962 No 10 s 18
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 July 1982, by section 4 Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by substituting the words “sections 105 and 105A of the Crimes Act 1961 to be officials” for the words “Official Secrets Act 1951 to be persons holding office under Her Majesty”.
-- Subsection (4) was substituted and subsection (5) inserted, as from 1 April 1987, by section [24(2)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Subsection (4) was substituted and subsection (5) inserted, as from 1 April 1987, by [section 24(2)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -546,11 +546,11 @@ an Ombudsman shall not require the information or answer to be given or, as the 
 
 #### 21A Consultation with Privacy Commissioner
 
-Notwithstanding anything in section [21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in [section 21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
-- (a) For the purposes of making a determination under section [17A](#DLM431138) of this Act:
-- (b) In relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
-- (c) In relation to any matter relating to privacy, whether or not the matter arises out of a particular complaint made under this Act,—
+- (a) for the purposes of making a determination under [section 17A](#DLM431138) of this Act:
+- (b) in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
+- (c) in relation to any matter relating to privacy, whether or not the matter arises out of a particular complaint made under this Act,—
 
 and for the purposes of any such consultation, an Ombudsman may disclose to the Privacy Commissioner such information as the Ombudsman considers necessary for that purpose.
 
@@ -564,17 +564,17 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 
 #### 21B Consultation with Health and Disability Commissioner
 
-Notwithstanding anything in section [21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in [section 21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
-- (a) For the purposes of making a determination under section [17B](#DLM431140) of this Act:
-- (b) In relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
-- (c) In relation to any matter that is within the jurisdiction of the Health and Disability Commissioner, whether or not the matter arises out of a particular complaint made under this Act,—
+- (a) for the purposes of making a determination under [section 17B](#DLM431140) of this Act:
+- (b) in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
+- (c) in relation to any matter that is within the jurisdiction of the Health and Disability Commissioner, whether or not the matter arises out of a particular complaint made under this Act,—
 
 and, for the purposes of any such consultation, an Ombudsman may disclose to the Health and Disability Commissioner such information as the Ombudsman considers necessary for that purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 21B was inserted, as from 1 July 1996, by section [76(2)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209630) [Health and Disability Commissioner Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209625) (SR 1996/79).
+- Section 21B was inserted, as from 1 July 1996, by [section 76(2)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209630) [Health and Disability Commissioner Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209625) (SR 1996/79).
 
 </details>
 
@@ -582,17 +582,17 @@ and, for the purposes of any such consultation, an Ombudsman may disclose to the
 
 #### 21C Consultation with Inspector-General of Intelligence and Security
 
-Notwithstanding anything in section [21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Inspector-General of Intelligence and Security holding office under section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in [section 21](#DLM431157) of this Act, an Ombudsman may from time to time undertake consultation with the Inspector-General of Intelligence and Security holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996 in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
-- (a) For the purposes of making a determination under section [17C](#DLM431142) of this Act:
-- (b) In relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
-- (c) In relation to any matter that is within the jurisdiction of the Inspector-General of Intelligence and Security, whether or not the matter arises out of a particular complaint made under this Act,—
+- (a) for the purposes of making a determination under [section 17C](#DLM431142) of this Act:
+- (b) in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
+- (c) in relation to any matter that is within the jurisdiction of the Inspector-General of Intelligence and Security, whether or not the matter arises out of a particular complaint made under this Act,—
 
 and for the purposes of any such consultation, an Ombudsman may disclose to the Inspector-General of Intelligence and Security such information as the Ombudsman considers necessary for that purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 21C was inserted, as from 2 July 1996, by section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 21C was inserted, as from 2 July 1996, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
 
 </details>
 
@@ -602,30 +602,30 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 
 (1) The provisions of this section shall apply in every case where, after making any investigation under this Act, an Ombudsman is of opinion that the decision, recommendation, act, or omission which was the subject-matter of the investigation—
 
-- (a) Appears to have been contrary to law; or
-- (b) Was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or a provision of any Act, regulation, or bylaw or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
-- (c) Was based wholly or partly on a mistake of law or fact; or
-- (d) Was wrong.
+- (a) appears to have been contrary to law; or
+- (b) was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or a provision of any Act, regulation, or bylaw or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
+- (c) was based wholly or partly on a mistake of law or fact; or
+- (d) was wrong.
 
 (2) The provisions of this section shall also apply in any case where an Ombudsman is of opinion that in the making of the decision or recommendation, or in the doing or omission of the act, a discretionary power has been exercised for an improper purpose or on irrelevant grounds or on the taking into account of irrelevant considerations, or that, in the case of a decision made in the exercise of any discretionary power, reasons should have been given for the decision.
 
 (3) If in any case to which this section applies an Ombudsman is of opinion—
 
-- (a) That the matter should be referred to the appropriate authority for further consideration; or
-- (b) That the omission should be rectified; or
-- (c) That the decision should be cancelled or varied; or
-- (d) That any practice on which the decision, recommendation, act, or omission was based should be altered; or
-- (e) That any law on which the decision, recommendation, act, or omission was based should be reconsidered; or
-- (f) That reasons should have been given for the decision; or
-- (g) That any other steps should be taken—
+- (a) that the matter should be referred to the appropriate authority for further consideration; or
+- (b) that the omission should be rectified; or
+- (c) that the decision should be cancelled or varied; or
+- (d) that any practice on which the decision, recommendation, act, or omission was based should be altered; or
+- (e) that any law on which the decision, recommendation, act, or omission was based should be reconsidered; or
+- (f) that reasons should have been given for the decision; or
+- (g) that any other steps should be taken—
 
-the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate Department or organisation, and may make such recommendations as he thinks fit. In any such case he may request the Department or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations. The Ombudsman shall also, in the case of an investigation relating to a Department or organisation named or specified in Parts [1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act, send a copy of his report or recommendations to the Mayor or chairperson of the organisation concerned.
+the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate Department or organisation, and may make such recommendations as he thinks fit. In any such case he may request the Department or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations. The Ombudsman shall also, in the case of an investigation relating to a Department or organisation named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1 to this Act, send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act, send a copy of his report or recommendations to the Mayor or chairperson of the organisation concerned.
 
 (4) If within a reasonable time after the report is made no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any Department or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
 
-(5) The Ombudsman shall attach to every report sent or made under subsection [(4)](#DLM431166) of this section a copy of any comments made by or on behalf of the Department or organisation affected.
+(5) The Ombudsman shall attach to every report sent or made under subsection (4) of this section a copy of any comments made by or on behalf of the Department or organisation affected.
 
-(6) Subsections [(4)](#DLM431166) and [(5)](#DLM431166) of this section shall not apply in the case of an investigation relating to an organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act.
+(6) Subsections (4) and [(5)](#DLM431166) of this section shall not apply in the case of an investigation relating to an organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act.
 
 (7) Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this Act, make any comment that is adverse to any person unless the person has been given an opportunity to be heard.
 
@@ -908,7 +908,6 @@ Section [13](#DLM431123)
 - The National Provident Fund Department.
 - The New Zealand Customs Service
 - The New Zealand Defence Force.
-- New Zealand Food Safety Authority
 - The Office of the State Services Commission.
 - The Parliamentary Counsel Office.
 - The Serious Fraud Office.
@@ -918,6 +917,7 @@ Section [13](#DLM431123)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894891) of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 - The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by section [5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - The Ministry of Agriculture: this item was omitted, as from 1 March 1998, by section [4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - The Ministry of Agriculture and Fisheries: this item was omitted, as from 1 July 1995, by section [5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -1070,6 +1070,7 @@ Section [13](#DLM431123)
 - Landcorp Farming Limited
 - Law Commission
 - Learning Media Limited
+- Learning State Limited
 - The Legal Services Agency
 - The Maori Heritage Council
 - The Maori Purposes Fund Board
@@ -1151,6 +1152,7 @@ Section [13](#DLM431123)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967011) of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
 - Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 Part 2: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616212) of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
 - Schedule 1 Part 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539531) of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
@@ -1605,15 +1607,19 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967005) (SR 2010/132)
+
+[Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894885) (SR 2010/92)
 
 [Ombudsmen Act (Schedule 1) Order (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616206) (SR 2009/399)
 
