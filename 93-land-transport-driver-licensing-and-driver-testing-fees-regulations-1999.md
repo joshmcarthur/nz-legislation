@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 July 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -212,27 +212,64 @@ An application under [section 199(4) or (6)](../../../act/public/1998/110-land-t
 
 An application for an exemption from a requirement of the Driving Licensing rule must be accompanied by the fee specified in [Part 10](#DLM279559) of the Schedule.
 
+<a id="DLM3079301"></a>
+
+#### 14A Rescheduling driver test
+
+(1) An application to reschedule a driver test (including a test undertaken to obtain an endorsement of a licence) must be accompanied by the fee specified in [Part 10A](#DLM3079318) of the Schedule.
+
+(2) The applicant must make the application on a working day that leaves, after that working day, 2 clear working days, ie, 2 clear periods of 24 hours, before the day on which the test was scheduled to occur.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
+
+</details>
+
 <a id="DLM279520"></a>
 
 #### 15 Refunds
 
-(1) An applicant for the issue or renewal of an endorsement of Type I, O, P, or V whose application is declined, and who has paid the fees required to be paid on application, is entitled to the appropriate refund specified in [Part 11](#DLM279562) of the Schedule (if any), less a deduction to cover the costs of processing the application.
+(1) Subclause (2) applies to an applicant who—
 
-(1A) Despite subclause (1), an applicant for the issue or renewal of 2 or more endorsements of Type I, O, P, or V—
+- (a) makes—
+  - (i) an application for the issue or renewal of an endorsement of 1 of Type I, O, P, or V; or
+  - (ii) applications for the issue or renewal of an endorsement of 2 or more of Type I, O, P, or V; and
+- (b) pays the fee or fees prescribed for the application or applications; and
+- (c) may or may not pay a fit and proper person checking fee; and
+- (d) has—
+  - (i) the application declined; or
+  - (ii) all the applications declined.
 
-- (a) is not entitled to a refund if 1 or more of the applications for issue or renewal are granted:
-- (b) is entitled to the appropriate refund specified in [Part 11](#DLM279562) of the Schedule in respect of the 1 application fee paid by the applicant, less a deduction to cover the cost of processing the applications, if all the applications for issue or renewal are declined.
+(2) The applicant is entitled to the following:
 
-(2) An applicant for the issue or renewal of an endorsement of Type I, O, P, or V whose application is declined, and who has paid a fit and proper person checking fee, is entitled to a refund of the proportion of the fit and proper person checking fee that relates to vetting yet to be undertaken, less a deduction to cover the costs of processing the application.
+- (a) the appropriate refund specified in [Part 11](#DLM279562) of the Schedule minus the refund processing fee also specified in that Part; and
+- (b) if the applicant paid a fit and proper person checking fee, a refund of the proportion of the fee relating to vetting not undertaken.
 
-(3) An applicant for a driver licence (including an endorsement of a licence) who gives at least 2 days' notice of the applicant's intention to withdraw from a driver test required for the issue of the licence, and who has paid the prescribed fee for the test, is entitled to a refund of the prescribed fee for the test, less a deduction to recover the costs of arranging the test.
+(3) Subclause (4) applies to an applicant who—
 
-(4) The Agency may waive a fee prescribed or assessed under these regulations, provide for a rebate of that fee, or, if all or any part of the fee has been paid, refund to the person who paid it the amount already paid, if the Agency is satisfied that there are special circumstances applicable to the particular case.
+- (a) makes applications for the issue or renewal of an endorsement of 2 or more of Type I, O, P, or V; and
+- (b) pays the fees prescribed for the applications; and
+- (c) may or may not pay a fit and proper person checking fee; and
+- (d) has 1 or more of the applications granted.
+
+(4) The applicant is not entitled to any refund for any of the applications that were declined.
+
+(5) Subclause (6) or (7) applies to an applicant who—
+
+- (a) applies for a driver licence or an endorsement of a licence; and
+- (b) pays the fee prescribed for a driver test; and
+- (c) gives notice of his or her intention to withdraw from the test.
+
+(6) If the applicant gives the notice on a working day that leaves, after that working day, 2 clear working days, ie, 2 clear periods of 24 hours, before the day on which the test was scheduled to occur, the applicant is entitled to a refund of the fee paid minus the refund processing fee specified in [Part 11](#DLM279562) of the Schedule.
+
+(7) If the applicant gives the notice on a working day that leaves, after that working day, fewer than 2 clear working days, ie, 2 clear periods of 24 hours, before the day on which the test was scheduled to occur, the applicant is entitled to a refund of the fee paid minus the refund processing fee specified in [Part 11](#DLM279562) of the Schedule only if the time scheduled for the test is reallocated to another applicant.
+
+(8) If the Agency is satisfied in a particular case that there are special circumstances applicable to the case, it may waive, refund, or rebate a fee prescribed in these regulations or assessed under them.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1A): inserted, on 4 October 1999, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999 (SR 1999/278).
-- Regulation 15(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 15: substituted, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
@@ -240,45 +277,25 @@ An application for an exemption from a requirement of the Driving Licensing rule
 
 #### 15A Refund on conversion of endorsement
 
-(1) Subclause (2) applies to a person who was issued with an endorsement of Type I, O, P, or V before 4 October 1999, and who applies on or after that date, while that endorsement is still in force or after having voluntarily surrendered that endorsement, for a new endorsement of the same type as was issued to the person before 4 October 1999 (being an endorsement of Type I, O, P, or V).
-
-(2) If this subclause applies, a person who applies for an endorsement to be issued for a period of 1 year is entitled to a refund in respect of any relevant monthly fees paid for the endorsement issued before 4 October 1999 that the new endorsement is to replace.
-
-(3) The refund referred to in subclause (2) is the product of the number of months from the date of application for a refund until the expiry date specified in the endorsement issued before 4 October 1999 and the relevant monthly fee for that type of endorsement, less a deduction to cover the costs of processing the application for a refund.
-
-(4) For the purposes of this regulation, the relevant monthly fee for a type of endorsement is the appropriate fee specified in [Part 6](#DLM279549) of the Schedule of the principal regulations, immediately before its revocation by these regulations.
-
-(5) Subclause (2) does not apply if the relevant monthly fees referred to in that subclause—
-
-- (a) have not been paid; or
-- (b) have been refunded in whole or in part under [regulation 15B](#DLM279524).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 15A: inserted, on 4 October 1999, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999 (SR 1999/278).
+- Regulation 15A: revoked, on 1 July 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM279524"></a>
 
 #### 15B Transitional refunds
 
-(1) A person who was issued with 2 or more endorsements of Type I, O, P, or V by or on behalf of the Director under the Driver Licensing rule before 4 October 1999, and is the holder of those endorsements is entitled, if the person paid the appropriate fees in [Parts 2](#DLM279534), [5](#DLM279546), and [6](#DLM279549) of the Schedule of the principal regulations (as specified immediately before their amendment or revocation by these regulations), to a refund in respect of those fees, in accordance with this regulation.
-
-(2) The refund referred to in subclause (1) is the total amount of the fees specified in [Parts 2](#DLM279534), [5](#DLM279546), and [6](#DLM279549) of the Schedule of the principal regulations that was paid in respect of all the applications by the person for 2 or more endorsements of Type I, O, P, or V, less the amounts referred to in subclause (3).
-
-(3) The amounts to be deducted from the refund referred to in subclause (2) are—
-
-- (a) the higher or highest of the total amounts payable under [Parts 2](#DLM279534), [5](#DLM279546), and [6](#DLM279549) of the Schedule of the principal regulations in respect of each endorsement of Type I, O, P, or V that was applied for; and
-- (b) a deduction to cover the costs of processing the application for a refund.
-
-(4) A person who holds an endorsement of Type P on 4 October 1999, and on or after that date provides an undertaking to a licensing agent in a form approved by that agent that the person will use that endorsement only for the purpose of driving large passenger service vehicles, is entitled, if the person paid the fee in [Part 5](#DLM279546) of the Schedule of the principal regulations (as specified immediately before that Part was amended by these regulations), to a refund of $112.80.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 15B: inserted, on 4 October 1999, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999 (SR 1999/278).
+- Regulation 15B: revoked, on 1 July 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM279526"></a>
 
@@ -304,35 +321,27 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: substituted, on 31 December 2001, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 1: substituted, on 1 July 2010, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [3(1)(a)](#DLM279505) | Fee to obtain a class of learner licence | 39.30 |
-| 2 | [3(1)(a)](#DLM279505) | Fee to obtain a class of restricted licence | 39.30 |
-| 3 | [3(1)(a)](#DLM279505) | Fee to obtain a class of full licence | 44.30 |
-| 4 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is under 75 at the time of application— |  |
-|  |  | - (a) if the new licence will be valid for 1 year or less | 10.00 |
-|  |  | - (b) if the new licence will be valid for more than 1 year but not more than 2 years | 12.00 |
-|  |  | - (c) if the new licence will be valid for more than 2 years but not more than 3 years | 14.50 |
-|  |  | - (d) if the new licence will be valid for more than 3 years but not more than 4 years | 16.50 |
-|  |  | - (e) if the new licence will be valid for more than 4 years but not more than 5 years | 18.50 |
-|  |  | - (f) if the new licence will be valid for more than 5 years but not more than 6 years | 21.00 |
-|  |  | - (g) if the new licence will be valid for more than 6 years but not more than 7 years | 23.00 |
-|  |  | - (h) if the new licence will be valid for more than 7 years but not more than 8 years | 25.00 |
-|  |  | - (i) if the new licence will be valid for more than 8 years but not more than 9 years | 27.50 |
-|  |  | - (j) if the new licence will be valid for more than 9 years but not more than 11 years | 44.30 |
-| 5 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is aged 75 years or over at the time of the application | 18.30 |
-| 6 | *\[Revoked\]* |  |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule Part 1 item 5: amended, on 4 December 2006, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006 (SR 2006/299).
-- Schedule Part 1 item 6: revoked, on 4 December 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006 (SR 2006/299).
-
-</details>
+| 1 | [3(1)(a)](#DLM279505) | Fee to obtain a class of learner licence | 47.20 |
+| 2 | [3(1)(a)](#DLM279505) | Fee to obtain a class of restricted licence | 47.20 |
+| 3 | [3(1)(a)](#DLM279505) | Fee to obtain a class of full licence | 48.50 |
+| 4 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is under 75 years at the time of application— |  |
+|  |  | - (a) if the new licence will be valid for 1 year or less | 12.00 |
+|  |  | - (b) if the new licence will be valid for more than 1 year but not more than 2 years | 14.40 |
+|  |  | - (c) if the new licence will be valid for more than 2 years but not more than 3 years | 14.40 |
+|  |  | - (d) if the new licence will be valid for more than 3 years but not more than 4 years | 19.80 |
+|  |  | - (e) if the new licence will be valid for more than 4 years but not more than 5 years | 19.80 |
+|  |  | - (f) if the new licence will be valid for more than 5 years but not more than 6 years | 25.20 |
+|  |  | - (g) if the new licence will be valid for more than 6 years but not more than 7 years | 25.20 |
+|  |  | - (h) if the new licence will be valid for more than 7 years but not more than 8 years | 30.00 |
+|  |  | - (i) if the new licence will be valid for more than 8 years but not more than 9 years | 30.00 |
+|  |  | - (j) if the new licence will be valid for more than 9 years but not more than 11 years | 43.00 |
+| 5 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is aged 75 years or over at the time of application | 18.30 |
 
 <a id="DLM279534"></a>
 
@@ -340,45 +349,45 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2: substituted, on 31 December 2001, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 2: substituted, on 1 July 2010, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [4(a)](#DLM279506) | Fee to obtain a Type I endorsement to be issued for a period of 5 years if the applicant is not the current holder of a Type O, P, or V endorsement | 276.75 |
-| 2 | [4(a)](#DLM279506) | Fee to obtain a Type I endorsement to be issued for a period of 1 year if the applicant is not the current holder of a Type O, P, or V endorsement | 72.60 |
-| 3 | [4(a)](#DLM279506) | Fee to obtain a Type O endorsement to be issued for a period of 5 years if the applicant is not the current holder of a Type I, P, or V endorsement | 276.75 |
-| 4 | [4(a)](#DLM279506) | Fee to obtain a Type O endorsement to be issued for a period of 1 year if the applicant is not the current holder of a Type I, P, or V endorsement | 72.60 |
-| 5 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 5 years if the applicant is not the current holder of a Type I, O, or V endorsement | 272.75 |
-| 6 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 1 year if the applicant is to use the endorsement only for the purpose of driving large passenger service vehicles and is not the current holder of a Type I, O, or V endorsement | 70.10 |
-| 7 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 1 year if the applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles, and is not the current holder of a Type I, O, or V endorsement | 70.10 |
-| 8 | [4(a)](#DLM279506) | Fee to obtain a Type V endorsement to be issued for a period of 5 years if the applicant is not the current holder of a Type I, O, or P endorsement | 272.75 |
-| 9 | [4(a)](#DLM279506) | Fee to obtain a Type V endorsement to be issued for a period of 1 year if the applicant is not the current holder of a Type I, O, or P endorsement | 70.10 |
-| 10 | [4(a)](#DLM279506) | Fee to obtain a Type D, F, R, T, or W endorsement | 37.20 |
+| 1 | [4(a)](#DLM279506) | Fee to obtain a Type I endorsement to be issued for a period of 5 years, if applicant is not the current holder of a Type O, P, or V endorsement | 241.00 |
+| 2 | [4(a)](#DLM279506) | Fee to obtain a Type I endorsement to be issued for a period of 1 year, if applicant is not the current holder of a Type O, P, or V endorsement | 63.00 |
+| 3 | [4(a)](#DLM279506) | Fee to obtain a Type O endorsement to be issued for a period of 5 years, if applicant is not the current holder of a Type I, P, or V endorsement | 241.00 |
+| 4 | [4(a)](#DLM279506) | Fee to obtain a Type O endorsement to be issued for a period of 1 year, if applicant is not the current holder of a Type I, P, or V endorsement | 63.00 |
+| 5 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 5 years, if applicant is not the current holder of a Type I, O, or V endorsement | 241.00 |
+| 6 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 1 year, if applicant is to use the endorsement only for the purpose of driving large passenger service vehicles and is not the current holder of a Type I, O, or V endorsement | 63.00 |
+| 7 | [4(a)](#DLM279506) | Fee to obtain a Type P endorsement to be issued for a period of 1 year, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles and is not the current holder of a Type I, O, or V endorsement | 63.00 |
+| 8 | [4(a)](#DLM279506) | Fee to obtain a Type V endorsement to be issued for a period of 5 years, if applicant is not the current holder of a Type I, O, or P endorsement | 241.00 |
+| 9 | [4(a)](#DLM279506) | Fee to obtain a Type V endorsement to be issued for a period of 1 year, if applicant is not the current holder of a Type I, O, or P endorsement | 63.00 |
+| 10 | [4(a)](#DLM279506) | Fee to obtain a Type D, F, R, T, or W endorsement | 43.00 |
 
 <a id="DLM279538"></a>
 
-### Part 3 Applications for renewal of endorsements
+### Part 3 Application for renewal of endorsements
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: substituted, on 31 December 2001, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 3: substituted, on 1 July 2010, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type D endorsement | 37.20 |
-| 2 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type I endorsement for a period of 5 years | 273.50 |
-| 3 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type I endorsement for a period of 1 year | 70.65 |
-| 4 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type O endorsement for a period of 5 years | 273.50 |
-| 5 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type O endorsement for a period of 1 year | 70.65 |
-| 6 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type P endorsement for a period of 5 years | 256.90 |
-| 7 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type P endorsement for a period of 1 year if the applicant is to use the endorsement only for the purpose of driving large passenger service vehicles | 63.20 |
-| 8 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type P endorsement for a period of 1 year if the applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 63.20 |
-| 9 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type V endorsement for a period of 5 years | 256.90 |
-| 10 | [5(1)(a)](#DLM279508) | Fee for the renewal of a Type V endorsement for a period of 1 year | 63.20 |
+| 1 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type D endorsement | 43.00 |
+| 2 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type I endorsement for a period of 5 years | 241.00 |
+| 3 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type I endorsement for a period of 1 year | 63.00 |
+| 4 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type O endorsement for a period of 5 years | 241.00 |
+| 5 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type O endorsement for a period of 1 year | 63.00 |
+| 6 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type P endorsement for a period of 5 years | 241.00 |
+| 7 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type P endorsement for a period of 1 year, if applicant is to use the endorsement only for the purpose of driving large passenger service vehicles | 63.00 |
+| 8 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type P endorsement for a period of 1 year, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 63.00 |
+| 9 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type V endorsement for a period of 5 years | 241.00 |
+| 10 | [5(1)(a)](#DLM279508) | Fee for renewal of a Type V endorsement for a period of 1 year | 63.00 |
 
 <a id="DLM279542"></a>
 
@@ -386,31 +395,23 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 4: substituted, on 31 December 2001, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 4: substituted, on 1 July 2010, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [3(1)(b)](#DLM279505) | Fee to undertake the tests required for a class of learner licence | 39.70 |
-| 2 | [3(1)(b)](#DLM279505) | Fee to undertake the tests required for a class of restricted licence | 48.90 |
-| 3 | [3(1)(b)](#DLM279505) | Fee to undertake the tests required for a full licence of Class 1 | 70.80 |
-| 4 | [3(1)(b)](#DLM279505) | Fee to undertake the tests required for a full licence of Class 2, 3, 4, or 5 | 48.90 |
-| 5 | [3(1)(b)](#DLM279505) | Fee to undertake the tests required for a full licence of Class 6 | 70.80 |
-| 6 | [3(1)(b)](#DLM279505) | Fee to undertake a motorcycle basic handling skills test required for a learner licence of Class 6 | 41.00 |
+| 1 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of learner licence | 44.70 |
+| 2 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of restricted licence | 58.60 |
+| 3 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 1 | 84.70 |
+| 4 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 2, 3, 4, or 5 | 58.60 |
+| 5 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 6 | 84.70 |
+| 6 | [3(1)(b)](#DLM279505) | Fee to undertake the motor cycle basic handling skills test required for a learner licence of Class 6 | 41.00 |
 | 7 | [3(1)(b)](#DLM279505) | Fee to undertake the on-road safety test that an applicant for a driver licence may be required to pass under the Driver Licensing rule | 41.00 |
 | 8 | [3(1)(b)](#DLM279505) | Fee for the first retake of the on-road safety test that an applicant for a driver licence may be required to pass under the Driver Licensing rule | 0.00 |
 | 9 | [3(1)(b)](#DLM279505) | Fee for the second retake (and subsequent retakes) of the on-road safety test that an applicant for a driver licence may be required to pass under the Driver Licensing rule | 41.00 |
-| 10 | [4(b)](#DLM279506) | Fee to undertake the tests required for a Type I, P, or V endorsement | 70.80 |
-| 11 | [4(b)](#DLM279506) | Fee to undertake the tests required for a Type O endorsement | 466.00 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule Part 4 item 7: amended, on 4 December 2006, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006 (SR 2006/299).
-- Schedule Part 4 item 8: amended, on 4 December 2006, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006 (SR 2006/299).
-- Schedule Part 4 item 9: amended, on 4 December 2006, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006 (SR 2006/299).
-
-</details>
+| 10 | [4(b)](#DLM279506) | Fee to undertake tests required for a Type I, P, or V endorsement | 84.70 |
+| 11 | [4(b)](#DLM279506) | Fee to undertake tests required for a Type O endorsement | 466.00 |
 
 <a id="DLM279546"></a>
 
@@ -452,18 +453,18 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 7: substituted, on 31 December 2001, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 7: substituted, on 1 July 2010, by [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [7](#DLM279512) | Fee to obtain a limited licence | 46.50 |
-| 2 | [8](#DLM279513) | Fee for the issue or renewal of a driver identification card if the applicant is also an applicant for the issue or renewal of an endorsement | 8.50 |
-| 3 | [8](#DLM279513) | Fee for the issue or renewal of a driver identification card if the applicant is not also an applicant for the issue or renewal of an endorsement | 11.20 |
-| 4 | [9(1)](#DLM279514) | Fee to obtain a replacement licence | 31.10 |
-| 5 | [9(2)](#DLM279514) | Fee to obtain a replacement driver identification card | 11.20 |
-| 6 | [10](#DLM279515) | Fee to convert an overseas licence into a New Zealand licence | 44.30 |
+| 1 | [7](#DLM279512) | Fee to obtain limited licence | 38.50 |
+| 2 | [8](#DLM279513) | Fee for issue or renewal of driver identification card if applicant is also an applicant for the issue or renewal of an endorsement | 8.50 |
+| 3 | [8](#DLM279513) | Fee for issue or renewal of driver identification card if applicant is not also an applicant for the issue or renewal of an endorsement | 13.40 |
+| 4 | [9(1)](#DLM279514) | Fee to obtain replacement licence | 37.40 |
+| 5 | [9(2)](#DLM279514) | Fee to obtain replacement driver identification card | 13.40 |
+| 6 | [10](#DLM279515) | Fee to convert overseas licence into New Zealand licence | 51.00 |
 
 <a id="DLM279554"></a>
 
@@ -480,13 +481,13 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 9: substituted, on 31 December 2001, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 9: substituted, on 1 July 2010, by [regulation 7(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [13](#DLM279518) | Fee to obtain information from the national register of driver licences | 9.10 |
+| 1 | [13](#DLM279518) | Fee to obtain information from national register of driver licences | 10.90 |
 
 <a id="DLM279559"></a>
 
@@ -494,14 +495,27 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 10: substituted, on 31 December 2001, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 10: substituted, on 1 July 2010, by [regulation 7(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-|  |  |  |  |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| **Item** | **Regulation** | **Description** | **Fee**<br>**($)** |
-| 1 | [14](#DLM279519) | Fee to obtain an exemption from a requirement of the Driver Licencing rule | 22.20 |
+| 1 | [14](#DLM279519) | Fee to obtain exemption from a requirement of the Driver Licensing rule | 26.70 |
+
+<a id="DLM3079318"></a>
+
+### Part 10A Fees for test booking rescheduling
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 10A: inserted, on 1 July 2010, by [regulation 7(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
+
+</details>
+
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
+| --- | --- | --- | --- |
+| 1 | [14A](#DLM3079301) | Fee for rescheduling driver licence test (including a test required as part of obtaining an endorsement of a licence) | 16.00 |
 
 <a id="DLM279562"></a>
 
@@ -509,25 +523,26 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 11: substituted, on 31 December 2001, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 (SR 2001/366).
+- Schedule Part 11: substituted, on 1 July 2010, by [regulation 7(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
 
 </details>
 
-| **Item** | **Regulation** | **Description** | **Refund**<br>**($)** |
+| **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type P or V endorsement for a period of 5 years if the applicant is not the current holder of a Type I, O, P, or V endorsement | 228.50 |
-| 2 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type V endorsement for a period of 1 year if the applicant is not the current holder of a Type I, O, or P endorsement | 44.00 |
-| 3 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type P endorsement for a period of 1 year if the applicant was to use the endorsement only for the purpose of driving large passenger service vehicles and was not the current holder of a Type I, O, or V endorsement | 44.00 |
-| 4 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type P endorsement for a period of 1 year if the applicant was to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles and was not the current holder of a Type I, O, or V endorsement | 44.00 |
-| 5 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal a Type P or V endorsement for a period of 5 years | 212.65 |
-| 6 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal a Type V endorsement for a period of 1 year | 37.10 |
-| 7 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal of a Type P endorsement for a period of 1 year if the applicant was to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 37.10 |
-| 8 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal of a Type P endorsement for a period of 1 year if the applicant was to use the endorsement only for the purpose of driving large passenger service vehicles | 37.10 |
-| 9 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type I or O endorsement for a period of 5 years if the applicant is not the current holder of a Type I, O, P, or V endorsement | 232.50 |
-| 10 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue of a Type I or O endorsement for a period of 1 year if the applicant is not the current holder of a Type I, O, P, or V endorsement | 46.50 |
-| 11 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal of a Type I or O endorsement for a period of 5 years | 229.25 |
-| 12 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the renewal of a Type I or O endorsement for a period of 1 year | 44.55 |
-| 13 | [15](#DLM279520) | Refund payable to an unsuccessful applicant for the issue or renewal of a Type I, O, P, or V endorsement who is required to apply for a driver identification card and whose application for a driver identification card is declined | 8.50 |
+| 1 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type P or V endorsement for a period of 5 years, if applicant not the current holder of a Type I, O, P, or V endorsement | 192.80 |
+| 2 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type V endorsement for a period of 1 year, if applicant not the current holder of a Type I, O, or P endorsement | 50.40 |
+| 3 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type P endorsement for a period of 1 year, if applicant was to use the endorsement only for the purpose of driving large passenger service vehicles and was not the current holder of a Type I, O, or V endorsement | 50.40 |
+| 4 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type P endorsement for a period of 1 year, if applicant was to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles and was not the current holder of a Type I, O, or V endorsement | 50.40 |
+| 5 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type P or V endorsement for a period of 5 years | 192.80 |
+| 6 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type V endorsement for a period of 1 year | 50.40 |
+| 7 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type P endorsement for a period of 1 year, if applicant was to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 50.40 |
+| 8 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type P endorsement for a period of 1 year, if applicant was to use the endorsement only for the purpose of driving large passenger service vehicles | 50.40 |
+| 9 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type I or O endorsement for a period of 5 years, if applicant not the current holder of a Type I, O, P or V endorsement | 192.80 |
+| 10 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue of a Type I or O endorsement for a period of 1 year, if applicant not the current holder of a Type I, O, P, or V endorsement | 50.40 |
+| 11 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type I or O endorsement for a period of 5 years | 192.80 |
+| 12 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the renewal of a Type I or O endorsement for a period of 1 year | 50.40 |
+| 13 | [15](#DLM279520) | Refund payable to unsuccessful applicant for the issue or renewal of a Type I, O, P, or V endorsement who is required to apply for a driver identification card and whose application for a driver identification card is declined | 8.50 |
+| 14 | [15](#DLM279520) | Refund processing fee | 16.00 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -539,9 +554,9 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -551,7 +566,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -580,12 +595,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2010/138)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-[Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/299-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2006/299)
-
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-[Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2001/366)
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 1999/278)
