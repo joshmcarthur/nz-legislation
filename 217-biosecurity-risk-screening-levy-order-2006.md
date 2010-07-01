@@ -10,9 +10,9 @@ gazetted: "2006-08-10"
 
 # Biosecurity (Risk Screening Levy) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/217/en/2006-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/217/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2006
+**Version as at:** 1 July 2010
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Biosecurity (Risk Screening Levy) Order 2006 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Biosecurity (Risk Screening Levy) Order 2006: revoked, on 1 July 2010, by [clause 21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) of the Biosecurity (System Entry Levy) Order 2010 (SR 2010/137).
+
+</details>
 
 Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the Biosecurity Act 1993, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -274,18 +280,6 @@ The costs of the arbitration (including the arbitrator’s remuneration) must, u
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM401336"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 October 2006, imposes a levy on goods imported into New Zealand.
-
-However, no levy is imposed on goods that are specified in [regulation 24A(4)](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of the Customs and Excise Regulations 1996.
-
-The levy must be collected by the chief executive of the New Zealand Customs Service, on behalf of the Director-General.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 August 2006.
@@ -294,7 +288,7 @@ Date of notification in *Gazette*: 10 August 2006.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Risk Screening Levy) Order 2006. The reprint incorporates all the amendments to the Biosecurity (Risk Screening Levy) Order 2006 as at 11 August 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Risk Screening Levy) Order 2006. The reprint incorporates all the amendments to the order as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -334,3 +328,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity (System Entry Levy) Order 2010 (SR 2010/137): [clause 21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md)
