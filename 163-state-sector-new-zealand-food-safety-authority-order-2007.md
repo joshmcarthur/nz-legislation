@@ -10,9 +10,21 @@ gazetted: "2007-06-21"
 
 # State Sector (New Zealand Food Safety Authority) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/163/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/163/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector (New Zealand Food Safety Authority) Order 2007: revoked, on 1 July 2010, by [clause 6](../2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894857) of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
+
+</details>
 
 <a id="DLM440075"></a>
 
@@ -58,26 +70,22 @@ Rebecca Kitteridge,
 
 for Clerk of the Executive Council.
 
-<a id="DLM440084"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 July 2007, does 3 things.
-
-First, the order adds the name of the New Zealand Food Safety Authority to the list of the Departments of the Public Service that is contained in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md). Currently, the New Zealand Food Safety Authority is part of the Ministry of Agriculture and Forestry. This order establishes it as a Department in its own right.
-
-Secondly, the order applies some of the employee provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to employees affected by the transfer of some of the functions of the Ministry of Agriculture and Forestry to the New Zealand Food Safety Authority. The provisions applied are—
-
-- • section [30E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), which relates to the restriction of compensation for technical redundancy. As a result, a Ministry of Agriculture and Forestry employee who is offered equivalent employment with the New Zealand Food Safety Authority, or who accepts other employment with that Authority, is not entitled to receive compensation for technical redundancy:
-- • section [30F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), which disapplies some of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) provisions that usually apply to appointments. As a result, the New Zealand Food Safety Authority is not obliged to comply with some standard obligations, for example, the obligation to notify a vacancy before appointing a Ministry of Agriculture and Forestry employee:
-- • section [30G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), which relates to the application of collective agreements. As a result, any collective employment agreement that relates to transferring employees will continue to apply to those employees after the transfer, but only in so far as it relates to those employees.
-
-The functions that are transferred, and to which this order relates, are the functions of the Ministry of Agriculture and Forestry which are currently performed by the existing New Zealand Food Safety Authority.
-
-Thirdly, the order applies sections [30H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), which concern consequential changes to references to Departments and chief executives following reorganisations, to things coming into force, entered into, or created during a 7-month transitional period, beginning on 1 July 2007 and ending on 31 January 2008, after the transfer of functions to the new New Zealand Food Safety Authority.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 June 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the State Sector (New Zealand Food Safety Authority) Order 2007. The eprint incorporates all the amendments to the order as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93): [clause 6](../2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894857)
