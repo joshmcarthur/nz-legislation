@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2009-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2009
+**Version as at:** 1 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -164,42 +164,54 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 ### Part 1 Digital certificates
 
-| **Subject** | **Charge**<br>**($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: substituted, on 1 July 2010, by [regulation 4(1)](../2010/110-land-information-new-zealand-fees-and-charges-amendment-regulations-2010.md#DLM2927659) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2010 (SR 2010/110).
+
+</details>
+
+| **Service** | **Charge**<br> **($)** |
 | --- | --- |
-| For the initial registration and issue of a digital certificate to an authorised user | 72 |
-| For the renewal of a digital certificate | 46 per annum |
-| For the revocation and reissue of a digital certificate | 85 |
-| For the administration associated with setting up of a new authorised user | 15 |
+| For the initial registration and issue of a digital certificate to an authorised user | 76 |
+| For the annual renewal of a digital certificate | 55 per annum |
+| For the revocation and reissue of a digital certificate | 86 |
+| For the setting up of a new authorised user | 17 |
 
 <a id="DLM191886"></a>
 
 ### Part 2 Access to departmental databases
 
-| **Subject** | **Charge ($)**<br>**For issue** | **Annual maintenance** |
-| --- | --- | --- |
-| Dealing licence | 600 | 105 |
-| Dealing plus licence | 1,000 | 200 |
-| Search licence | 500 | 80 |
-| Search plus licence | 1,000 | 200 |
-| Survey licence | 1,200 | 350 |
-
-<a id="DLM191888"></a>
-
-### Part 3 Searches of departmental databases
-
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: substituted, on 1 September 2007, by [regulation 4](../2007/217-land-information-new-zealand-fees-and-charges-amendment-regulations-2007.md#DLM444545) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2007 (SR 2007/217).
+- Schedule Part 2: substituted, on 1 July 2010, by [regulation 4(1)](../2010/110-land-information-new-zealand-fees-and-charges-amendment-regulations-2010.md#DLM2927659) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2010 (SR 2010/110).
 
 </details>
 
-| **Description of item** | **Charge ($)**<br>**Manual** | **Auto registration** |
-| --- | --- | --- |
-| For providing access to spatial data through a spatial window |  | 0.37 per every 5 minutes or part of a minute |
-| For providing a copy of a survey plan | 8 | 3 |
-| For providing prints of survey records— |  |  |
-| - (a) for the first page | 6 | n/a |
-| - (b) for each subsequent page | 1 | n/a |
+| **Item issued** | **Charge**<br>**($)** |
+| --- | --- |
+| Dealing licence | 600 |
+| Dealing plus licence | 1,000 |
+| Search licence | 500 |
+| Search plus licence | 1,000 |
+| Survey licence | 1,200 |
+
+<a id="DLM191888"></a>
+
+### Part 3 Searches for cadastral data
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: substituted, on 1 July 2010, by [regulation 4(1)](../2010/110-land-information-new-zealand-fees-and-charges-amendment-regulations-2010.md#DLM2927659) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2010 (SR 2010/110).
+
+</details>
+
+| **Service** | **Charge**<br>**($)** |
+| --- | --- |
+| For providing a copy of a survey plan via an approved electronic workspace facility | 4 |
+| For manually providing a copy of a survey plan | 9 |
+| For manually providing a copy of survey records— |  |
+| - (a) for the first page | 9 |
+| - (b) for each subsequent page | 1 |
 
 <a id="DLM191892"></a>
 
@@ -292,7 +304,7 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (d) a compensation certificate issued by the Minister under [section 19](../../../act/public/1981/35-public-works-act-1981.md#DLM45786) | 300.00 |
 |  | - (e) discharge of a compensation certificate issued by the Minister under [section 19](../../../act/public/1981/35-public-works-act-1981.md#DLM45786) | 300.00 |
 |  | - (f) a notice under [section 23(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 420.00 |
-|  | - (g) a notice under s[ection 23(4)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
+|  | - (g) a notice under [section 23(4)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
 |  | - (h) withdrawal of a notice under [section 23(8)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
 |  | - (i) a recommendation by the Minister under [section 26(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM46014) and a Proclamation by the Governor-General under section 26(2) | 440.00 |
 |  | - (j) an easement taken or acquired by the Crown under [section 28](../../../act/public/1981/35-public-works-act-1981.md#DLM46029) | 380.00 |
@@ -334,11 +346,18 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (a) legal description only | 22.50 |
 |  | - (b) other than of legal description only | 67.50 |
 | 2 | Issuing appellations by endorsement | $100.00 plus $22.00 per additional parcel |
+| 2A | Lodging plans that are not cadastral survey datasets (as defined by [section 4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002) | 144.00 |
 | 3 | Digital source data for topographic maps (extraction of entire database)— |  |
 |  | - (a) at 1:250,000 | 84.00 |
 |  | - (b) at 1:50,000 | 84.00 |
 | 4 | Survey and titles data supplied digitally in bulk from the automated survey and titles transaction system | 53.00 |
 | 5 | Miscellaneous publications | dissemination costs, including postage and packing |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 7 item 2A: inserted, on 1 July 2010, by [regulation 4(2)](../2010/110-land-information-new-zealand-fees-and-charges-amendment-regulations-2010.md#DLM2927659) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2010 (SR 2010/110).
+
+</details>
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
@@ -350,9 +369,9 @@ Date of notification in *Gazette*: 29 May 2003.
 
 ### 1 General
 
-This is a reprint of the Land Information New Zealand (Fees and Charges) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 11 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Information New Zealand (Fees and Charges) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -362,7 +381,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -390,6 +409,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Information New Zealand (Fees and Charges) Amendment Regulations 2010](../2010/110-land-information-new-zealand-fees-and-charges-amendment-regulations-2010.md#DLM2927652) (SR 2010/110)
 
 [Land Information New Zealand (Fees and Charges) Amendment Regulations 2009](../2009/218-land-information-new-zealand-fees-and-charges-amendment-regulations-2009.md#DLM2259114) (SR 2009/218)
 
