@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 July 2010
 
 Michael Hardie Boys, Governor General
 
@@ -581,11 +581,12 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 24A Import entry transaction fee
 
-(1) The following persons must pay an import entry transaction fee of $24.75:
+(1) An import entry transaction fee of $24.75 must be paid by every person who—
 
-- (a) every person who makes an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to goods on which the total duty payable is $50 or more:
-- (b) every person who lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
-- (c) every person who lodges a document that the Chief Executive requires under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft for a single importer on which the total duty payable is $50 or more.
+- (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
+- (c) lodges a document required by the Chief Executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
+- (d) gives security for goods that the Chief Executive is satisfied have been temporarily imported in accordance with [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -595,29 +596,33 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 (3) The import entry transaction fee is payable with the duty payable on the goods in relation to which the import entry or the document described in subclause (1) is made or lodged.
 
-(4) Despite subclause (1), an import entry transaction fee is not payable if the import entry or document described in subclause (1) relates only to—
+(4) Despite subclause (1), an import entry transaction fee is not payable if the import entry, document, or transaction described in subclause (1) relates only to—
 
-- (a) goods that the Chief Executive is satisfied, under [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, have been temporarily imported; or
-- (b) goods conveyed, removed, or transhipped for export; or
-- (c) goods subject to the control of the Customs that are to be transported from 1 Customs controlled area to another Customs controlled area for future Customs clearance; or
-- (d) goods in relation to which an entry has already been made and the duty paid because an entry was made in respect of those goods when an earlier consignment was found to be short packed, short shipped, or short landed; or
-- (e) goods in relation to which full details are not available in order to make a full or complete entry; or
-- (f) goods that—
-  - (i) are for the person's own personal, non-commercial use and not for resale; and
-  - (ii) have a Customs value that, together with the Customs value of any other goods imported by or for the person on the same craft on which those goods arrived, or, in the case of a postal article, together with the Customs value of any other goods imported by or for the person in the same dispatch of mail, amounts to less than $1,000.
+- (a) goods conveyed, removed, or trans-shipped for export; or
+- (b) goods subject to the control of the Customs that are to be transported from one Customs controlled area to another Customs controlled area for future Customs clearance; or
+- (c) goods in relation to which an entry has already been made and the duty paid because an entry was made in respect of those goods when an earlier consignment was found to be short-packed, short-shipped, or short-landed; or
+- (d) goods in relation to which full details are not available in order to make a full or complete entry; or
+- (e) goods that—
+  - (i) accompany a passenger on a craft; and
+  - (ii) are for the person's own personal, non-commercial use and not for resale; or
+- (f) any recreational craft that has arrived under its own power from a point outside New Zealand and any goods (being goods of a class for use or consumption on board a craft) carried on that craft.
 
 (5) An import entry transaction fee is not payable, or if already paid must be refunded, if—
 
-- (a) the import entry to which it relates is cancelled under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (a) the import entry to which it relates is cancelled under [section 155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
 - (b) the document described in subclause (1) to which it relates is withdrawn or cancelled with the permission of a Customs officer.
 
 (6) The import entry transaction fee is inclusive of goods and services tax.
 
+(7) In subclause (4)(f), **recreational craft** means any yacht or boat that is used primarily for recreational purposes (including use as the owner's residence) and is not offered or used for hire or reward (for example, as a passenger carrier).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
-- Regulation 24A(1): amended, on 1 July 2008, by [regulation 4](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057207) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
-- Regulation 24A: inserted, on 1 December 2002, by [regulation 3](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166762) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Regulation 24A(1): substituted, on 1 July 2010, by [regulation 4(1)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(5)(a): amended, on 1 July 2010, by [regulation 4(3)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(7): added, on 1 July 2010, by [regulation 4(4)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 
 </details>
 
@@ -12319,15 +12324,17 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the regulations as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Customs and Excise Regulations 1996. The eprint incorporates all the amendments to the regulations as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise Amendment Regulations 2010](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912014) (SR 2010/127)
 
 [Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552300) (SR 2009/349)
 
