@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2010
+**Version as at:** 1 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -5681,7 +5681,7 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 304 Interpretation
 
-In this rule and [rules 305 to 332](#DLM148218), unless the context otherwise requires,—
+(1) In this rule and [rules 305 to 332](#DLM148218), unless the context otherwise requires,—
 
 **Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -5693,6 +5693,29 @@ In this rule and [rules 305 to 332](#DLM148218), unless the context otherwise re
 - (b) a tenancy order:
 - (c) an ancillary furniture order:
 - (d) a furniture order.
+
+(2) For the purposes of [rule 312](#DLM148225) and the forms in [Schedule 5](#DLM151500), **applicant** includes—
+
+- (a) a person for whose safety a temporary protection order has been issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (b) a victim of an offence for whose protection a protection order has been made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+
+(3) For the purposes of [rule 319](#DLM148232), **applicant** includes a person for whose safety a temporary protection order has been issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+
+(4) For the purposes of this rule and [rules 307](#DLM148220), [312](#DLM148225), and [323](#DLM148236) and the forms in [Schedule 5](#DLM151500), **respondent** includes—
+
+- (a) a person against whom a temporary protection order is issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (b) an offender against whom a protection order is made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+
+(5) For the purposes of [rules 315](#DLM148228) and [327](#DLM148240), **respondent** includes a person against whom a temporary protection order is issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 304(2): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(3): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(4): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(5): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+
+</details>
 
 <a id="DLM148218"></a>
 
@@ -5959,13 +5982,19 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) If a notice of objection is filed, a Registrar must—
 
-- (a) arrange for a copy of the notice to be served on the person applying for the protection order; and
+- (a) arrange for a copy of the notice to be served on the applicant; and
 - (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any submissions of that kind must be received within 5 days after the day on which the notice is served on him or her; and
 - (c) if the objector wishes to be heard, advise the applicant that the applicant is entitled to appear and be heard in person, or to have his or her lawyer appear on his or her behalf.
 
 (3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 36(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
 
 SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 319(2)(a): substituted, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+
+</details>
 
 <a id="DLM148233"></a>
 
@@ -8025,6 +8054,49 @@ SR 1992/109 [r 69(7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/
 Any person is, on payment of the prescribed fee (if any), entitled during office hours to search a document or record filed or lodged in the court more than 60 years before.
 
 SR 1992/109 [r 69(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<a id="DLM3076026"></a>
+
+#### 431A Information requested by District Court for purposes of section 124N of Domestic Violence Act 1995
+
+(1) In this rule,—
+
+**Person A** means a person against whom a Police safety order has been issued under [section 124B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**Person B** means the person named in the Police safety order for whose safety the order was issued.
+
+(2) This rule applies when a complaint has been made to a District Court under [section 124L(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 for a direction or an order under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act in respect of person A.
+
+(3) The Registrar of the District Court may, on receipt of a complaint, request the Registrar of a Family Court to confirm whether there is, in the Family Courts, an application filed by person B for a protection order against person A currently pending determination.
+
+(4) A Registrar of a Family Court to whom a request under subclause (3) is made must respond to that request without delay.
+
+<details><summary>Amendment history</summary>
+
+- Rule 431A: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+
+</details>
+
+<a id="DLM3076031"></a>
+
+#### 431B Information requested by sentencing court for purposes of section 123B of Sentencing Act 2002
+
+(1) This rule applies where—
+
+- (a) a court convicts an offender of a domestic violence offence; and
+- (b) the victim of the offence does not object to the court making, for his or her protection, a protection order against the offender under [section 123B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+
+(2) The Registrar of the court may request the Registrar of a Family Court to confirm whether there is currently in force a protection order against the offender made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the protection of the victim of the offence.
+
+(3) A Registrar of a Family Court to whom a request under subclause (2) is made must respond to that request without delay.
+
+(4) In this rule, **domestic violence offence** and **victim of the offence** have the meanings given to them by [section 123A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051159) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Rule 431B: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+
+</details>
 
 <a id="DLM150150"></a>
 
@@ -13121,13 +13193,15 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 305](#DLM148218)
 
-[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Sections 14, 77, and 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (Heading—Form DV 2)
 
 \*On application, the court makes a protection order against \[*full name*\], the respondent.
 
 \*On application without notice, the court made a temporary protection order against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part *or* with modifications *or* without modification).
+
+\*The temporary protection order made against \[*full name*\], the respondent, on \[*date*\] by the District Court after the court had been satisfied that the respondent had refused or failed to comply with a Police safety order, is now final in whole (*or* in part *or* with modifications *or* without modifications).
 
 ###### \*Order to apply against other person(s) (*or* associated respondent(s))
 
@@ -13342,6 +13416,8 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 15 heading: amended, on 1 July 2010, by [rule 7(1)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Schedule 5 form DV 15: amended, on 1 July 2010, by [rule 7(2)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Schedule 5 form DV 15: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Schedule 5 form DV 15: amended, on 1 July 2005, by [rule 33(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -20142,7 +20218,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 27 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -20182,6 +20258,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Amendment Rules (No 2) 2010](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976763) (SR 2010/122)
 
 [Family Courts Amendment Rules 2010](../2010/97-family-courts-amendment-rules-2010.md#DLM2912038) (SR 2010/97)
 
