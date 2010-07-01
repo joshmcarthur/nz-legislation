@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 1 November 2007
 
@@ -4996,63 +4996,31 @@ amount , calculation method , FIF income
 
 <a id="DLM1512894"></a>
 
-#### CR 1 Income of life insurer
+#### CR 1 Policyholder base income of life insurer
 
-**Income: premium loading**
+If, but for this section, a life insurer has an amount of policyholder base income for an income year, and that amount is not income under this Part, the amount is income of the life insurer for the income year.
 
-(1) The premium loading that a life insurer has in an income year is income of the life insurer in the income year.
+amount , income , income year , life insurer , policyholder base income
 
-**Income: mortality profit**
+<details><summary>Amendment history</summary>
 
-(2) The mortality profit that a life insurer has in an income year is income of the life insurer in the income year.
+- Section CR 1: substituted, on 1 July 2010, by [section 33(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Income: discontinuance profit**
-
-(3) The discontinuance profit that a life insurer has in an income year is income of the life insurer in the income year.
-
-**Income: policyholder income**
-
-(4) The policyholder income that a life insurer has in an income year is income of the life insurer in the income year.
-
-**Income: disposal amount**
-
-(5) An amount that a life insurer derives from disposing of any property of their life insurance business is income of the life insurer.
-
-**Disposals at below market value**
-
-(6) [Section GC 3](#DLM1517076) (Disposals by life insurers) may apply to treat a life insurer as receiving an amount on disposal of property.
-
-amount , business , discontinuance profit , income , income year , life insurance , life insurer , mortality profit , policyholder income , premium loading , property
-
-2004 No 35 s [CR 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1512896"></a>
 
-#### CR 2 Amount of income of life insurer
+#### CR 2 Shareholder base income of life insurer
 
-**Premium loading**
+If, but for this section, a life insurer has an amount of shareholder base income for an income year, and that amount is not income under this Part, the amount is income of the life insurer for the income year.
 
-(1) The premium loading that a life insurer has in an income year is quantified under sections [EY 15](#DLM1515815) to EY 24 (which relate to premium loading).
+amount , income , income year , life insurer , shareholder base income
 
-**Mortality profit**
+<details><summary>Amendment history</summary>
 
-(2) The mortality profit that a life insurer has in an income year is quantified under sections [EY 25](#DLM1515855) to EY 34 (which relate to mortality profit).
+- Section CR 2: substituted, on 1 July 2010, by [section 33(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Discontinuance profit**
-
-(3) The discontinuance profit that a life insurer has in an income year is quantified under sections [EY 35](#DLM1515901) to EY 41 (which relate to discontinuance profit).
-
-**Policyholder income**
-
-(4) The policyholder income that a life insurer has in an income year is quantified under sections [EY 42](#DLM1515933) to EY 45 (which relate to policyholder income).
-
-**Disposal of property**
-
-(5) The amount of income that a life insurer derives from disposing of any property of their life insurance business is quantified under [section EY 46](#DLM1515963) (Income from disposal of property).
-
-amount , business , discontinuance profit , income , income year , life insurance , life insurer , mortality profit , policyholder income , premium loading , property
-
-2004 No 35 s [CR 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1512898"></a>
 
@@ -8911,6 +8879,20 @@ amount , distribution , exempt income , income , Niue International Trust Fund ,
 
 </details>
 
+<a id="DLM3110702"></a>
+
+#### CW 59C Life reinsurance outside New Zealand
+
+An amount of life reinsurance claim derived by a life insurer is exempt income to the extent to which, for the relevant life reinsurance policy, deductions for premiums are denied under [section DR 3](#DLM1514017) (Life reinsurance outside New Zealand).
+
+amount , claim , deduction , exempt income , income , life insurer , life reinsurance , life reinsurance policy , New Zealand , premium
+
+<details><summary>Amendment history</summary>
+
+- Section CW 59C: inserted, on 1 July 2010, by [section 49(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178435) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 <a id="DLM1513316"></a>
 
 #### CW 60 Stake money
@@ -9817,23 +9799,13 @@ business use , car , employee , employer , employment , motor vehicle , work-rel
 
 #### CX 39 Life insurers and fully reinsured persons
 
-**Persons to whom this section applies**
+<details><summary>Amendment history</summary>
 
-(1) The amounts described in subsection (2) are excluded income of—
+- Section CX 39: repealed, on 1 July 2010, by [section 55(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400206) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a life insurer:
-- (b) a person who is carrying on a business of providing life insurance but who is treated as not carrying on a business of providing life insurance because they have full reinsurance.
+</details>
 
-**Excluded income**
-
-(2) The amounts are—
-
-- (a) a premium derived by the life insurer or the person under a life insurance policy; or
-- (b) a claim receivable by the life insurer or the person under a life reinsurance policy.
-
-amount , business , claim , excluded income , full reinsurance , life insurance , life insurance policy , life insurer , life reinsurance policy , premium
-
-2004 No 35 s [CX 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513427"></a>
 
@@ -15860,87 +15832,97 @@ capital limitation , deduction , general limitation , general permission , incom
 
 <a id="DLM1514013"></a>
 
-#### DR 1 Mortality profit formula: negative result
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a life insurer follows the steps in [section EY 26(2)](#DLM1515857) (Mortality profit: when life insurers providing life insurance at start of income year) or EY 27(2) (Mortality profit: when life insurers not providing life insurance at start of income year) for an income year and gets a negative result; and
-- (b) the negative result is not treated as zero because 1 of the exceptions in section EY 33(2) to (4) (Mortality profit formula: individual result may be negative only in some cases) applies.
+#### DR 1 Policyholder base allowable deduction of life insurer
 
 **Deduction**
 
-(2) The life insurer is allowed a deduction of the amount quantified in [section EY 34(2)](#DLM1515898) (Mortality profit formula: negative result).
+(1) If, but for this section, a life insurer has an amount of policyholder base allowable deduction for an income year and that amount is neither a deduction under this Part nor denied as a deduction under this Part, the amount is a deduction of the life insurer for the income year.
 
-**Timing of deduction**
+**No cross-deducting: section EY 2**
 
-(3) The deduction is allocated to the income year described in [section EY 34(3)](#DLM1515898).
+(2) A policyholder base allowable deduction is not allowed against shareholder base income. [Section EY 2](#DLM1515761) (Policyholder base) deals with allowing policyholder base allowable deductions against policyholder base income, and deals with deductions that relate to the life insurer's schedular income derived by their life fund PIE that is a multi-rate PIE.
 
-**Link with subpart [DA](#DLM1513554)**
+**Link with subpart DA**
 
-(4) This section supplements the general permission. The general limitations still apply.
+(3) Subsections (1) and (2) override the general permission.
 
-amount , deduction , general limitation , general permission , income year , life insurer , mortality profit formula , supplement
+amount , deduction , general permission , income year , life fund PIE , life insurer , multi-rate PIE , policyholder base allowable deduction , policyholder base income , shareholder base income
 
-2004 No 35 s [DR 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section DR 1: substituted, on 1 July 2010, by [section 94(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400259) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1514015"></a>
 
-#### DR 2 Disposal of property
-
-**When this section applies**
-
-(1) This section applies when a life insurer disposes of any property of their life insurance business.
-
-**Exclusions**
-
-(2) This section does not apply when the property is—
-
-- (a) a share to which [section DB 24](#DLM1513627) (Share losses) applies; or
-- (b) a financial arrangement; or
-- (c) property for whose cost the life insurer has already been allowed a deduction, other than for an amount of depreciation loss.
+#### DR 2 Shareholder base allowable deduction of life insurer
 
 **Deduction**
 
-(3) The life insurer is allowed a deduction of the amount quantified in [section EY 47(2)](#DLM1515965) (Deductions for disposal of property).
+(1) If, but for this section, a life insurer has an amount of shareholder base allowable deduction for an income year and that amount is neither a deduction under this Part nor denied as a deduction under this Part, the amount is a deduction of the life insurer for the income year.
 
-**Timing of deduction**
+**No cross-deducting**
 
-(4) The deduction is allocated to the income year described in [section EY 47(3)](#DLM1515965).
+(2) A shareholder base allowable deduction is not allowed against policyholder base income.
 
-**Link with subpart [DA](#DLM1513554)**
+**Link with subpart DA**
 
-(5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+(3) Subsections (1) and (2) override the general permission.
 
-amount , business , capital limitation , deduction , depreciation loss , financial arrangement , general limitation , general permission , income year , life insurance , life insurer , property , share , supplement
+amount , deduction , general permission , income year , life insurer , policyholder base income , shareholder base allowable deduction
 
-2004 No 35 s [DR 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section DR 2: substituted, on 1 July 2010, by [section 94(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400259) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1514017"></a>
 
-#### DR 3 Specific deductions denied to life insurers and fully reinsured persons
+#### DR 3 Life reinsurance outside New Zealand
 
 **No deduction**
 
-(1) A life insurer is denied a deduction for—
+A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,––
 
-- (a) a claim payable by the life insurer under a life insurance policy; or
-- (b) expenditure or loss incurred by the life insurer in deriving policyholder income; or
-- (c) a bonus or other discretionary amount added to the actuarial reserves; or
-- (d) a premium payable by the life insurer under a life reinsurance policy.
+- (a) was not offered in New Zealand:
+- (b) was not entered into in New Zealand.
 
-**Inclusion**
+amount , deduction , general permission , income year , life insurer , life reinsurance , life reinsurance policy , New Zealand
 
-(2) This section applies to a person who is carrying on a business of providing life insurance but who is treated as not carrying on a business of providing life insurance because they have full reinsurance.
+<details><summary>Amendment history</summary>
 
-**Link with subpart [DA](#DLM1513554)**
+- Section DR 3: substituted, on 1 July 2010, by [section 94(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400259) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(3) This section overrides the general permission.
+</details>
 
-actuarial reserves , amount , business , claim , deduction , full reinsurance , general permission , life insurance , life insurance policy , life insurer , life reinsurance policy , loss , pay , policyholder income , premium
+<a id="DLM3111005"></a>
 
-2004 No 35 s [DR 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+#### DR 4 Life insurers' claims reserves
+
+**No deduction on account of claims**
+
+(1) For a life insurer's life insurance policies, the life insurer is denied a deduction relating to the life insurer's outstanding claims or for a claim's expenditure or loss for an income year, except as provided by––
+
+- (a) [section EY 24](#DLM1515852) (Outstanding claims reserving amount: non-participation policies not annuities):
+- (b) subsection (2).
+
+**Deduction for payments of current claims**
+
+(2) The life insurer is allowed a deduction for the amount of expenditure or loss of a claim paid under a life insurance policy for the income year.
+
+**Link with subpart DA**
+
+(3) This section supplements the general permission. The general limitations still apply.
+
+claim , deduction , general limitation , general permission , life insurance policy , life insurer
+
+<details><summary>Amendment history</summary>
+
+- Section DR 4: added, on 1 July 2010, by [section 94(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400259) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1514019"></a>
 
@@ -27514,7 +27496,7 @@ excepted financial arrangement , financial arrangement , legal defeasance
 
 **Annuity**
 
-(2) Each of the following is an excepted financial arrangement:
+(2) Each of the following is an excepted financial arrangement to the extent to which it is not life financial reinsurance:
 
 - (a) an annuity for a term contingent on human life:
 - (b) an annuity for a term not contingent on human life to which [section EY 8(2)(c)](#DLM1515783) (Meaning of life insurance) applies.
@@ -27553,7 +27535,7 @@ excepted financial arrangement , financial arrangement , legal defeasance
 
 **Insurance contract**
 
-(8) An insurance contract is an excepted financial arrangement.
+(8) An insurance contract to the extent to which it is not life financial reinsurance is an excepted financial arrangement.
 
 **Lease not finance lease**
 
@@ -27648,21 +27630,24 @@ excepted financial arrangement , financial arrangement , legal defeasance
 
 (25) A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under [section EW 8](#DLM1515249), if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-agreement for the sale and purchase of property or services , arrangement , bloodstock , cash basis person , emissions unit , excepted financial arrangement , farm-out arrangement , finance lease , group investment fund , hire purchase agreement , income year , insurance contract , lease , New Zealand , New Zealand resident , non-Kyoto greenhouse gas unit , non-resident , pay , property , share , share-lending arrangement , short-term agreement for sale and purchase , short-term option , superannuation scheme , transitional resident , variable principal debt instrument , withdrawable share
+agreement for the sale and purchase of property or services , arrangement , bloodstock , cash basis person , emissions unit , excepted financial arrangement , farm-out arrangement , finance lease , group investment fund , hire purchase agreement , income year , insurance contract , lease , life financial reinsurance , New Zealand , New Zealand resident , non-Kyoto greenhouse gas unit , non-resident , pay , property , share , share-lending arrangement , short-term agreement for sale and purchase , short-term option , superannuation scheme , transitional resident , variable principal debt instrument , withdrawable share
 
 2004 No 35 s [EW 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EW 5(2): amended, on 1 July 2010, by [section 132(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B) heading: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B): substituted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B) heading: inserted, on 26 September 2008, by [section 74(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131376) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EW 5(3B): inserted, on 26 September 2008, by [section 74(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131376) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EW 5(3C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3C): inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5(8): amended, on 1 July 2010, by [section 132(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 132(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **ETS unit**: inserted, on 26 September 2008, by [section 74(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131376) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5 list of defined terms **life financial reinsurance**: inserted, on 1 July 2010, by [section 132(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -34713,141 +34698,181 @@ amount , assessment , attributed CFC income , attributed repatriation , attribut
 
 #### EY 1 What this subpart does
 
-**Life insurance rules**
+**Two bases**
 
-(1) This subpart contains most of the life insurance rules.
+(1) This subpart provides for the taxation of life insurers on 2 separate bases, the policyholder base and the shareholder base. [Sections EY 2](#DLM1515761) and [EY 3](#DLM1515771) describe the general apportionment of income and deductions between the 2 bases under this Part. [Section LA 8B](#DLM3113000) (General rules particular to life insurers) provides some general rules for tax credits relating to the 2 bases. [Parts L](#DLM1517891) and [O](#DLM1518630) include tax credit rules and memorandum account rules specific to the 2 bases.
 
-**Meaning of life insurance rules**
+**Schedular policyholder base income and PIE schedular income**
 
-(2) **Life insurance rules** means—
+(2) [Section EY 2](#DLM1515761) uses the assessable income in a life insurer's policyholder base income, and the life insurer's policyholder base allowable deductions, to calculate their schedular policyholder base income. A life insurer's schedular income derived by their life fund PIE that is a multi-rate PIE is excluded from their schedular policyholder base income, along with deductions for that income.
 
-- (a) the sections in this subpart; and
-- (b) subpart [CR](#DLM1512893) (Income from life insurance); and
-- (c) [section CX 39](#DLM1513425) (Life insurers and fully reinsured persons); and
-- (d) subpart [DR](#DLM1514012) (Life insurance business expenditure); and
-- (e) [section DZ 2](#DLM1514206) (Life insurers acquiring property before 1 April 1988); and
-- (f) [section EZ 1](#DLM1515974) (Life insurers acquiring property before 1 April 1988); and
-- (g) [section GC 3](#DLM1517076) (Disposals by life insurers); and
-- (h) [section IT 1](#DLM1517837) (Life insurers’ policyholder net losses).
+**Counting once**
 
-life insurance rules
+(3) Income and deductions must be apportioned to either the policyholder base or the shareholder base. There is no double-counting.
 
-2004 No 35 s [EY 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+assessable income , deduction , income , life fund PIE , life insurance , life insurer , life reinsurance , memorandum account , multi-rate PIE , policyholder base , policyholder base income , schedular policyholder base income , shareholder base , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section EY 1: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515761"></a>
 
-#### EY 2 Matters to which this subpart relates
+#### EY 2 Policyholder base
 
-The matters to which this subpart relates are—
+**Policyholder base income**
 
-- (a) the meaning of **actuarial reserves**, **claim**, **life insurance**, **life insurance policy**, **life insurer**, **life reinsurance**, **life reinsurer**, and **life reinsurance policy**, *see*sections [EY 3](#DLM1515771) to EY 14:
-- (b) life insurers’ premium loading, *see*sections [EY 15](#DLM1515815) to EY 24:
-- (c) life insurers’ mortality profit, *see*sections [EY 25](#DLM1515855) to EY 34:
-- (d) life insurers’ discontinuance profit, *see*sections [EY 35](#DLM1515901) to EY 41:
-- (e) life insurers’ policyholder income, *see*sections [EY 42](#DLM1515933) to EY 45:
-- (f) life insurers’ income and deductions when disposing of property, *see*sections [EY 46](#DLM1515963) and EY 47:
-- (g) non-resident life insurers, *see*sections [EY 48](#DLM1515968) and EY 49.
+(1) A life insurer has policyholder base income,—
 
-actuarial reserves , claim , deduction , discontinuance profit , income , life insurance , life insurance policy , life insurer , life reinsurance , life reinsurance policy , life reinsurer , mortality profit , non-resident , premium loading , property
+- (a) for savings product policies that are not profit participation policies, under [section EY 15](#DLM1515815):
+- (b) for profit participation policies, under [section EY 17](#DLM1515820):
+- (c) under [section EY 27(4)](#DLM1515860).
 
-2004 No 35 s [EY 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Policyholder base allowable deductions**
+
+(2) A life insurer has policyholder base allowable deductions,—
+
+- (a) for savings product policies that are not profit participation policies, under [section EY 16](#DLM1515817):
+- (b) for profit participation policies, under [section EY 18](#DLM1515823):
+- (c) under [section EY 27(4)](#DLM1515860):
+- (d) under [section EZ 61](#DLM3112432) (Allowance for cancelled amount: spreading):
+- (e) under [section LE 2B](#DLM3113117) (Use of remaining credits by life insurer on policyholder base).
+
+**Schedular policyholder base income**
+
+(3) A life insurer's **schedular policyholder base income** is the amount given by subtracting their policyholder base allowable deductions for an income year, and any amount carried forward to the income year under subsection (5), from the assessable income in their policyholder base income for the income year.
+
+**Cap on subtracting: ring-fencing policyholder base allowable deductions**
+
+(4) Despite subsection (3), the total amount that is subtracted under subsection (3), including an amount carried forward to the current year under subsection (5), is no more than the amount of the assessable income in the life insurer’s policyholder base income for the income year.
+
+**Excess allocations: carrying forward and re-instating next year**
+
+(5) Any excess not able to be subtracted in the current year because of subsection (4) is carried forward to the next income year.
+
+**Exception**
+
+(6) Despite subsections (3) to (5) a life insurer's schedular income derived by their life fund PIE that is a multi-rate PIE is excluded from their schedular policyholder base income, along with deductions for that income.
+
+amount , assessable income , income year , life fund PIE , life insurance , life insurer , multi-rate PIE , policyholder base allowable deduction , policyholder base income , profit participation policy , savings product policy , schedular income , schedular policyholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 2: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515771"></a>
 
-#### EY 3 Meaning of actuarial reserves
+#### EY 3 Shareholder base
 
-**Meaning**
+**Shareholder base income**
 
-(1) **Actuarial reserves** means a life insurer’s reserves as calculated under [section EY 4](#DLM1515774).
+(1) A life insurer has shareholder base income,—
 
-**Link between actuarial reserves and life insurer**
+- (a) for policies that are not profit participation policies, under [section EY 19](#DLM1515835): *see also* subsection (3), for reserves:
+- (b) for profit participation policies, under [sections EY 21](#DLM1515843), [EY 28](#DLM1515863), and [EY 29](#DLM1515880):
+- (c) for annuities, under [section EY 31](#DLM1515888).
 
-(2) Actuarial reserves, for a life insurer at any time, means the life insurer’s actuarial reserves at that time.
+**Shareholder base allowable deductions**
 
-actuarial reserves , life insurer
+(2) A life insurer has shareholder base allowable deductions,—
 
-2004 No 35 s [EY 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- (a) for policies that are not profit participation policies, under [section EY 20](#DLM1515840): *see also* subsection (3), for reserves:
+- (b) for profit participation policies, under [sections EY 22](#DLM1515846) and [EY 28](#DLM1515863):
+- (c) for the period and policies described in [section EY 30](#DLM1515885), under that section:
+- (d) for annuities, under [section EY 31](#DLM1515888).
+
+**Reserves**
+
+(3) Under [sections EY 23 to EY 27](#DLM1515849), a life insurer calculates reserving amounts for life insurance policies, other than annuities, that have a life risk component and are not profit participation policies. A reserving amount may be income included in their shareholder base income, or a deduction that is included in their shareholder base allowable deduction, as provided by the relevant sections.
+
+deduction , life insurance , life insurance policy , life insurer , life risk , profit participation policy , shareholder base allowable deduction , shareholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 3: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515774"></a>
 
-#### EY 4 Actuarial reserves: calculation
+#### EY 4 Apportionment of income of particular source or nature, and of tax credits
 
-**Calculation by actuary**
+**Default basis**
 
-(1) The life insurer’s actuarial reserves must be calculated by an actuary.
+(1) For a class of policies, income of a particular source or nature, and tax credits received, are apportioned between the policyholder base and shareholder base––
 
-**All reserves or 1 or more amounts**
+- (a) in the same proportion as the policyholder base income relating to the particular source, nature, or credits bears to the life insurer's total gross gains relating to the particular source, nature, or credits, in the case of the policyholder base:
+- (b) in the same proportion as the shareholder base income relating to the particular source, nature, or credits bears to the life insurer's total gross gains relating to the particular source, nature, or credits, in the case of the shareholder base.
 
-(2) The actuary may calculate—
+**More equitable or reasonable basis**
 
-- (a) the actuarial reserves for all the life insurance policies for which the life insurer is the insurer; or
-- (b) the amount in the life insurer’s actuarial reserves for 1 or more life insurance policies for which the life insurer is the insurer.
+(2) For a class of policies, the life insurer may use a basis of apportionment that is different from the basis described in subsection (1), if that basis results in an amount, actuarially determined, that is more equitable and reasonable than an amount determined using the basis described in subsection (1).
 
-**Interest, mortality, and other assumptions and bases of calculation**
+actuarially determined , amount , class of policies , income , life insurer , policyholder base , policyholder base income , shareholder base , shareholder base income , tax credit
 
-(3) The actuary must do the calculation using interest, mortality, and other assumptions and bases of calculation that—
+<details><summary>Amendment history</summary>
 
-- (a) are based on the same principles as those used in the actuarial advice on which the following are calculated:
-  - (i) the level of surplus funds available to the life insurer for allotment or payment to shareholders or policyholders; or
-  - (ii) the level of surplus funds available to the life insurer, if a superannuation scheme, for allotment to objects of the scheme other than the object of providing for members’ benefits; and
-- (b) are likely to produce a reasonable estimation of the future experience of the life insurer in relation to life insurance policies of which the life insurer is the insurer, having regard to the past experience of the life insurer in relation to life insurance policies of which the life insurer was the insurer; and
-- (c) conform with commercially acceptable practice.
+- Section EY 4: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Reserves for policy never negative**
-
-(4) The amount in the actuarial reserves for a life insurance policy must never be negative.
-
-**Reserves for all policies never less than total of surrender values**
-
-(5) The actuarial reserves at any time must not be less than the total of the surrender values of all the life insurance policies they cover at that time.
-
-**Reserves for policies same at end of one, and start of next, income year**
-
-(6) The amount in the actuarial reserves for life insurance policies at the start of an income year is the same as the amount in the actuarial reserves for the life insurance policies at the end of the previous income year.
-
-**Effect of partial reinsurance**
-
-(7) The actuarial reserves of a life insurer who has partial reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
-
-actuarial reserves , actuary , amount , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance , pay , shareholder , superannuation scheme
-
-2004 No 35 s [EY 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1515776"></a>
 
-#### EY 5 Actuarial reserves: actuary’s declaration
+#### EY 5 Part-year tax calculations
 
-**Content**
+**Part-year tax calculations**
 
-(1) The actuary responsible for actuarial control of a life insurer must provide, with the life insurer’s return of income, a declaration that—
+(1) For their life insurance and for their general insurance contracts outstanding claims reserve, a life insurer does part-year tax calculations, described in subsection (2), if they do not have an early life regime application day and 1 July 2010 is not the first day of their income year.
 
-- (a) states that the actuary is the actuary responsible for actuarial control of the life insurer; and
-- (b) states the specific interest, mortality, and other assumptions and bases of calculation applied in calculating the life insurer’s premium loading, mortality profit, discontinuance profit, and policyholder income or policyholder net loss for the income year of the return; and
-- (c) states that the assumptions and bases of calculation comply with [section EY 4](#DLM1515774).
+**First year part-year calculations: description**
 
-**Form**
+(2) For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the new life insurance rules and in the rules they replace, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010. A rule to calculate an opening reserve amount under [sections EY 23 to EY 27](#DLM1515849) at the beginning of an income year under the new rules means the calculation is done on 1 July 2010, at the beginning of the relevant part-year).
 
-(2) The declaration must be in the form, if any, required by the Commissioner.
+**First year part-year calculations: effect**
 
-actuarial reserves , actuary , Commissioner , discontinuance profit , income year , life insurer , mortality profit , policyholder income , policyholder net loss , premium loading , return of income
+(3) The part-year calculations may give rise to income and deductions for the income year, but they do not create any part-year tax return obligations. The 2 part-year calculations compose 1 income tax liability for 1 income year.
 
-2004 No 35 s [EY 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Part-year calculations for transfers**
+
+(4) Where a life insurer (the **transferor**) transfers life insurance business to another life insurer (the **transferee**), the transferor does a part-year calculation, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs. The transferee also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening part-year reserve amounts under [sections EY 23 to EY 27](#DLM1515849) equal the transferor's relevant closing part-year reserve amounts.
+
+**Part-year calculations for transfers: effect**
+
+(5) Transferor's and transferee's part-year calculations may give rise to income and deductions for the income year, but they do not create any part-year tax return obligations.
+
+**Part-year calculations for transfers: adjustments**
+
+(6) If life reinsurance, associated with a class of policies transferred, is assigned by the transferor to the transferee, then the transferor's relevant closing part-year reserve amounts and the transferee's relevant opening part-year reserve amounts are adjusted, by adding the life reinsurance's value to the transferee's opening, and subtracting it from the transferor's closing.
+
+**Part-year calculations: end of transitional adjustments**
+
+(7) Where, for relevant life insurance policies, the life insurer has a relevant period under [section EY 30(5)](#DLM1515885) that ends on 30 June 2015, and 1 July 2015 is not the first day of their income year, the life insurer does part-year tax calculations for the income year that includes 1 July 2015, as described in subsection (2), for the policies, but the income year is divided by 1 July 2015. The effect of the part-year calculations is described in subsection (3).
+
+amount , class of policies , deduction , early life regime application day , income , income tax liability , income year , life insurance , life insurance policies , life insurer , life reinsurance , outstanding claims reserve
+
+<details><summary>Amendment history</summary>
+
+- Section EY 5: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515778"></a>
 
-#### EY 6 Actuarial reserves: powers of Commissioner
+#### EY 6 Actuarial advice and guidance
 
-**Seeking advice from Government Actuary or other actuary**
+The Commissioner may seek the advice of the Government Actuary or any other actuary on anything that is required to be actuarially determined, or any related matter.
 
-(1) The Commissioner may seek the advice of the Government Actuary or any other actuary on the interest, mortality, and other assumptions and bases of calculation used by the actuary who did the calculation under [section EY 4(3)](#DLM1515774).
+actuarially determined , actuary , Commissioner
 
-**Assessment on different basis**
+<details><summary>Amendment history</summary>
 
-(2) Whether or not the Commissioner seeks or obtains any such advice, the Commissioner may make an assessment for a life insurer and an income year on the basis of interest, mortality, and other assumptions and bases of calculation different from those used by the actuary who did the calculation under [section EY 4(3)](#DLM1515774).
+- Section EY 6: substituted, on 1 July 2010, by [section 186(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400407) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-actuarial reserves , actuary , assessment , Commissioner , income year , life insurer
-
-2004 No 35 s [EY 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1515780"></a>
 
@@ -34858,7 +34883,7 @@ actuarial reserves , actuary , assessment , Commissioner , income year , life in
 (1) In the life insurance rules, **claim**—
 
 - (a) means the amount that a life insurer is liable to pay under a life insurance policy because the contingency against which the life insured is covered under the policy has occurred; subsections (2) to (5) expand on “the amount that a life insurer is liable to pay”:
-- (b) includes a payment made by a life insurer on the transfer of some or all of its life insurance business:
+- (b) excludes a payment made by a life insurer on the transfer of some or all of its life insurance business:
 - (c) in the expression “claim arising”, does not have the meaning given to the word “claim” in paragraph (a) or (b).
 
 **Cash and non-cash benefits**
@@ -34894,6 +34919,12 @@ actuarial reserves , actuary , assessment , Commissioner , income year , life in
 actuarial reserves , amount , business , claim , interest , life insurance , life insurance policy , life insurance rules , life insured , life insurer , pay , premium
 
 2004 No 35 s [EY 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 7(1)(b): amended, on 1 July 2010, by [section 187(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2145206) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515783"></a>
 
@@ -35083,7 +35114,16 @@ associated , company , employee , employer , income year , life insurance , life
 
 **Meaning**
 
-(1) **Life reinsurance** means insurance provided to a life insurer by another person (**person C**), under which person C secures the life insurer, fully or partially, against the life insurer’s liability under a life insurance policy. The words “fully” and “partially” describe the extent to which the life insurer is secured against the life insurer’s liability under the life insurance policy; they do not describe the term for which the reinsurance is provided.
+(1) **Life reinsurance**—
+
+- (a) means a contract of insurance between a life insurer and another person (**person C**) under which the life insurer is secured, fully or partially, against a risk by person C:
+- (b) does not include a contract that—
+  - (i) secures against financial risk unless, in the contract, it is incidental to securing against life risk:
+  - (ii) is, or is part of, a tax avoidance arrangement.
+
+**“Fully” and “partially”**
+
+(1B) The words “fully” and “partially” describe the extent to which the life insurer is secured against life risk; they do not describe the term for which the reinsurance is provided.
 
 **Full reinsurance**
 
@@ -35109,13 +35149,48 @@ associated , company , employee , employer , income year , life insurance , life
   - (ii) in the case of a life insurer not resident in New Zealand, as part of their New Zealand business; and
 - (c) the life insurer offered or was offered or entered into the life reinsurance policy or policies in New Zealand.
 
-**Life reinsurer**
+**Exclusion: financial arrangements and general insurance**
 
-(4) **Life reinsurer** means a person in the position of person C.
+(4) To the extent to which a contract is a financial arrangement or is insurance that secures a life insurer against liability that arises from insurable events other than death or survival of a human being, that contract is not life reinsurance.
 
-business , full reinsurance , life insurance , life insurance policy , life insurer , life reinsurance , life reinsurance policy , life reinsurer , New Zealand business , offered or was offered or entered into , partial reinsurance , resident in New Zealand
+**Other definitions**
+
+(5) In this Act,—
+
+**life financial reinsurance** is a contract that may be life reinsurance under subsection (1)(a), but is not included under subsection (1)(b)
+
+**financial risk**––
+
+- (a) means risk, whether or not specific to a party to the relevant arrangement relating to risk, that is contingent on a valuation or disposal of financial arrangements, or contingent on profitability or creditworthiness, or contingent on a variable such as future expenditure:
+- (b) does not include life risk
+
+**life reinsurer** means a person in the position of person C.
+
+**Relationship with subject matter**
+
+(6) [Section EZ 62](#DLM3112435) (Reinsurance transition: life financial reinsurance may be life reinsurance) overrides this section.
+
+business , financial arrangement , financial risk , full reinsurance , life financial reinsurance , life insurance , life insurance policy , life insurer , life reinsurance , life reinsurance policy , life reinsurer , New Zealand business , offered or was offered or entered into , partial reinsurance , resident in New Zealand
 
 2004 No 35 s [EY 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 12(1) heading: substituted, on 1 July 2010, by [section 189(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1): substituted, on 1 July 2010, by [section 189(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B) heading: inserted, on 1 July 2010, by [section 189(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B): inserted, on 1 July 2010, by [section 189(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4) heading: substituted, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4): substituted, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5) heading: added, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5): added, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6) heading: added, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6): added, on 1 July 2010, by [section 189(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms **financial arrangement**: inserted, on 1 July 2010, by [section 189(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms **financial risk**: inserted, on 1 July 2010, by [section 189(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms **life financial reinsurance**: inserted, on 1 July 2010, by [section 189(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515807"></a>
 
@@ -35147,972 +35222,1091 @@ life insurance , life insurer , life reinsurance , life reinsurer
 
 2004 No 35 s [EY 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Premium loading
+### Policyholder base
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Non-participation policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515815"></a>
 
-#### EY 15 How premium loading is calculated
+#### EY 15 Policyholder base income: non-participation policies
 
-**Life insurer providing life insurance at start of income year**
+**What is included**
 
-(1) [Section EY 16](#DLM1515817) sets out the steps that a life insurer follows to calculate the life insurer’s premium loading for an income year if the life insurer is in the business of providing life insurance at the start of the income year.
+(1) For an income year, a life insurer's income is included as their policyholder base income if it relates to life insurance policies that are not profit participation policies, and it––
 
-**Life insurer not providing life insurance at start of income year**
+- (a) does not relate to life risk components of premiums and claims:
+- (b) is investment income that––
+  - (i) is included in investment income gains or losses in the financial statements of the life insurer; and
+  - (ii) is not a premium; and
+  - (iii) is fairly attributable to savings product policies.
 
-(2) [Section EY 17](#DLM1515820) sets out the steps that a life insurer follows to calculate the life insurer’s premium loading for an income year if the life insurer starts the business of providing life insurance in the income year.
+**Certain income: basis of apportionment**
 
-**Premium loading formula (life)**
+(2) Despite subsection (1), if an amount of investment income is included in a life insurer's policyholder base income under subsection (1), but may also be shareholder base income under [section EY 19](#DLM1515835), ignoring section EY 19(1)(d), then the investment income is included in policyholder base income to the extent provided by the formula—
 
-(3) [Section EY 18(1)](#DLM1515823) sets out the premium loading formula (life). This is the formula a life insurer uses, as the first step in calculating the life insurer’s premium loading for an income year, to calculate an amount for a life insured under a life insurance policy, except to the extent to which an annuity is being paid under the policy at some time in the income year.
-
-**Premium loading formula (active annuities)**
-
-(4) [Section EY 18(2)](#DLM1515823) sets out the premium loading formula (active annuities). This is the formula a life insurer uses, as the first step in calculating the life insurer’s premium loading for an income year, to calculate an amount for a life insured under a life insurance policy, to the extent to which an annuity is being paid under the policy at some time in the income year.
-
-business , income year , life insurance , life insurance policy , life insured , life insurer , pay , premium loading , premium loading formula
-
-2004 No 35 s [EY 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515817"></a>
-
-#### EY 16 Premium loading: when life insurers providing life insurance at start of income year
-
-**Calculation of premium loading**
-
-(1) If a life insurer is in the business of providing life insurance at the start of an income year, the life insurer calculates their **premium loading** for the income year by following the steps in subsection (2).
-
-**Steps**
-
-(2) The steps are,—
-
-- (a) first, use the relevant premium loading formula to calculate an amount for each life insured under each life insurance policy existing at the start of the income year:
-- (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
-- (c) third, add together the totals reached under paragraph (b).
-
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , premium loading , premium loading formula
-
-2004 No 35 s [EY 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515820"></a>
-
-#### EY 17 Premium loading: when life insurers not providing life insurance at start of income year
-
-**Calculation of premium loading**
-
-(1) If a life insurer has started to carry on a business of providing life insurance in an income year, the life insurer calculates the life insurer’s **premium loading** for the income year by following the steps in subsection (2).
-
-**Steps**
-
-(2) The steps are,—
-
-- (a) first, use the relevant premium loading formula, adjusted as described in [section EY 19](#DLM1515835), to calculate an amount for each life insured under each life insurance policy existing at some time in the income year:
-- (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
-- (c) third, add together the totals reached under paragraph (b).
-
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , premium loading , premium loading formula
-
-2004 No 35 s [EY 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515823"></a>
-
-#### EY 18 Premium loading formulas
-
-**Premium loading formula (life)**
-
-(1) The **premium loading formula** (life) is—
-
-0.2 × claim probability × (opening sum assured - opening actuarial reserves).
-
-**Premium loading formula (active annuities)**
-
-(2) The **premium loading formula** (active annuities) is—
-
-0.01 × claim probability × opening actuarial reserves.
-
-**Definition of items in formulas**
-
-(3) The items in the formulas are defined in subsections (4) to (6).
-
-**Claim probability**
-
-(4) **Claim probability** is the probability of a claim arising under the policy for the life insured’s death in the income year. It is determined at the start of the income year using the same mortality assumptions as are used to calculate the life insurer’s actuarial reserves at the start of the income year. It is expressed as a decimal. Variations to **claim probability** are in sections [EY 19(2)](#DLM1515835) and EY 20(2).
-
-**Opening sum assured**
-
-(5) **Opening sum assured** is the claim that would be payable under the policy for the life insured’s death in the income year or, if no such claim would be payable, the claim that would be payable under the policy for the life insured’s survival to the relevant date or age specified in the policy. It is determined at the start of the income year. It may be zero. Variations to **opening sum assured** are in sections [EY 19(3)](#DLM1515835), EY 21(2), EY 22(3), and EY 23(2).
-
-**Opening actuarial reserves**
-
-(6) **Opening actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insured under the policy. It is determined at the start of the income year. A variation to **opening actuarial reserves** is in [section EY 19(4)](#DLM1515835).
-
-actuarial reserves , amount , claim , income year , life insured , life insurer , pay , premium loading formula
-
-2004 No 35 s [EY 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515835"></a>
-
-#### EY 19 Premium loading formulas: when life insurers not providing life insurance at start of income year
-
-**When this section applies**
-
-(1) This section applies when a life insurer has started to carry on a business of providing life insurance in an income year.
-
-**Claim probability**
-
-(2) In using the relevant premium loading formula, the life insurer treats the reference in **claim probability** to the start of the income year as a reference to the date on which the life insurance policy started to cover the life insured.
-
-**Opening sum assured**
-
-(3) In using the premium loading formula (life), the life insurer treats the reference in **opening sum assured** to the start of the income year as a reference to the date on which the life insurance policy started to cover the life insured.
-
-**Opening actuarial reserves**
-
-(4) In using the relevant premium loading formula, the life insurer treats the reference in **opening actuarial reserves** to the start of the income year as a reference to the end of the income year.
-
-business , income year , life insurance , life insurance policy , life insurer , premium loading formula
-
-2004 No 35 s [EY 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515840"></a>
-
-#### EY 20 Premium loading formulas: option when more than 1 life insured
-
-**When this section applies**
-
-(1) This section applies when a life insurance policy covers more than 1 life insured.
-
-**Claim probability**
-
-(2) In using the relevant premium loading formula, the life insurer may use as **claim probability** a common factor for all the lives insured under the policy.
-
-**Features of common factor**
-
-(3) The common factor must be a reasonable approximation of the average probability of a claim arising under the policy for each life insured’s death in the income year. It must be weighted as necessary to take account of—
-
-- (a) differing claims for individual lives insured under the policy; and
-- (b) differing amounts in the life insurer’s actuarial reserves for individual lives insured under the policy.
-
-actuarial reserves , amount , claim , income year , life insurance policy , life insured , life insurer , premium loading formula
-
-2004 No 35 s [EY 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515843"></a>
-
-#### EY 21 Premium loading formula (life): when annuity payable on death
-
-**When this section applies**
-
-(1) This section applies when, and to the extent to which, a life insurance policy provides for the payment of an annuity the start of which is contingent on the life insured’s death.
-
-**Opening sum assured**
-
-(2) In using the premium loading formula (life), the life insurer uses as **opening sum assured** the net present value of the annuity. The net present value is determined—
-
-- (a) at the start of the income year; and
-- (b) on the assumption that the life insured died at the start of the income year; and
-- (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
-
-actuarial reserves , income year , life insurance policy , life insured , life insurer , pay , premium loading formula
-
-2004 No 35 s [EY 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515846"></a>
-
-#### EY 22 Premium loading formulas: when annuity payable on survival to date or age specified in policy
-
-**When this section applies**
-
-(1) This section applies when, and to the extent to which, a life insurance policy provides for the payment of an annuity the start of which is contingent on the life insured’s survival to the relevant date or age specified in the policy.
-
-**Claim probability**
-
-(2) In using the relevant premium loading formula, the life insurer must use **claim probability** as defined in section EY 18(4), without regard to the fact that the payment of the annuity is not contingent on the life insured’s death.
-
-**Opening sum assured**
-
-(3) In using the premium loading formula (life), the life insurer must use as **opening sum assured** the net present value of the annuity. The net present value is determined—
-
-- (a) at the relevant date or age specified in the policy; and
-- (b) on the assumption that the life insured survived to the date or age; and
-- (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
-
-actuarial reserves , income year , life insurance policy , life insured , life insurer , pay , premium loading formula
-
-2004 No 35 s [EY 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515849"></a>
-
-#### EY 23 Premium loading formula (life): when partial reinsurance exists
-
-**When this section applies**
-
-(1) This section applies when a life insurer has partial reinsurance.
-
-**Opening sum assured**
-
-(2) In using the premium loading formula (life), the life insurer must reduce **opening sum assured** by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
-
-claim , life insurance policy , life insured , life insurer , life reinsurance policy , partial reinsurance , premium loading formula
-
-2004 No 35 s [EY 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515852"></a>
-
-#### EY 24 Premium loading formulas: individual result may never be negative
-
-If a life insurer gets a negative result from using a premium loading formula to calculate an amount for a life insured under a life insurance policy for an income year, the result is treated as zero.
-
-income year , life insurance policy , life insured , life insurer , premium loading formula
-
-2004 No 35 s [EY 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-### Mortality profit
-
-<a id="DLM1515855"></a>
-
-#### EY 25 How mortality profit is calculated
-
-**Life insurer providing life insurance at start of income year**
-
-(1) [Section EY 26](#DLM1515857) sets out the steps that a life insurer follows to calculate their mortality profit for an income year if they are in the business of providing life insurance at the start of the income year.
-
-**Life insurer not providing life insurance at start of income year**
-
-(2) [Section EY 27](#DLM1515860) sets out the steps that a life insurer follows to calculate their mortality profit for an income year if they start the business of providing life insurance in the income year.
-
-**Mortality profit formula**
-
-(3) [Section EY 28](#DLM1515863) sets out the mortality profit formula that a life insurer uses, as the first step in calculating the life insurer’s mortality profit for an income year, to calculate an amount for a life insured under a life insurance policy.
-
-business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
-
-2004 No 35 s [EY 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515857"></a>
-
-#### EY 26 Mortality profit: when life insurers providing life insurance at start of income year
-
-**Calculation of mortality profit**
-
-(1) If a life insurer is in the business of providing life insurance at the start of an income year, the life insurer calculates the life insurer’s **mortality profit** for the income year by following the steps in subsection (2).
-
-**Steps**
-
-(2) The steps are,—
-
-- (a) first, use the mortality profit formula to calculate an amount for each life insured under each life insurance policy existing at the start of the income year:
-- (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
-- (c) third, add together the totals reached under paragraph (b):
-- (d) fourth, if the result is positive, take it as the mortality profit. If the result is negative, sections [EY 33](#DLM1515895) and EY 34 apply.
-
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
-
-2004 No 35 s [EY 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515860"></a>
-
-#### EY 27 Mortality profit: when life insurers not providing life insurance at start of income year
-
-**Calculation of mortality profit**
-
-(1) If a life insurer has started to carry on a business of providing life insurance in an income year, the life insurer calculates the life insurer’s **mortality profit** for the income year by following the steps in subsection (2).
-
-**Steps**
-
-(2) The steps are,—
-
-- (a) first, use the mortality profit formula, adjusted as described in [section EY 29](#DLM1515880), to calculate an amount for each life insured under each life insurance policy existing at some time in the income year:
-- (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
-- (c) third, add together the totals reached under paragraph (b):
-- (d) fourth, if the result is positive, take it as the mortality profit. If the result is negative, sections [EY 33](#DLM1515895) and EY 34 apply.
-
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
-
-2004 No 35 s [EY 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1515863"></a>
-
-#### EY 28 Mortality profit formula
-
-**Formula**
-
-(1) The **mortality profit formula** is—
-
-claim probability × (opening sum assured - opening actuarial reserves) - (closing sum assured - opening actuarial reserves).
+|  |  |
+| --- | --- |
+| income × | average surrender value |
+| average savings assets. |  |
 
 **Definition of items in formula**
 
-(2) The items in the formula are defined in subsections (3) to (8).
+(3) In the formula,—
 
-**Claim probability**
+- (a) **income** is the income described in subsection (2):
+- (b) **average surrender value** is, for the savings product policies to which the income relates, the average surrender value of the policies for the income year. The life insurer may determine an equitable and reasonable basis for the measurement of the average:
+- (c) **average savings assets** is, for the savings product policies to which the income relates, the average market value of assets held by the life insurer for the policies for the income year. The life insurer may determine an equitable and reasonable basis for the measurement of the average.
 
-(3) **Claim probability** is the probability of a claim arising under the policy for the life insured’s death in the income year. It is determined at the start of the income year using the same mortality assumptions as are used to calculate the life insurer’s actuarial reserves at the start of the income year. It is expressed as a decimal. Variations to **claim probability** are in sections [EY 29(2)](#DLM1515880) and EY 30(2).
+**More equitable or reasonable basis of apportionment**
 
-**Opening sum assured**
+(4) Despite subsections (2) and (3), for investment income described in subsection (2), the life insurer may use a basis of apportionment that is different from the one described in subsections (2) and (3), if that basis results in an amount, actuarially determined, that is more equitable and reasonable than an amount determined using the basis described in subsections (2) and (3).
 
-(4) **Opening sum assured** is the claim that would be payable under the policy for the life insured’s death in the income year. It is determined at the start of the income year. It may be zero. Variations to **opening sum assured** are in sections [EY 29(3)](#DLM1515880), EY 31(2), and EY 32(2).
+**Treatment of de minimis life risk component amounts**
 
-**Opening actuarial reserves**
+(5) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the relevant life risk component for the purposes of subsection (1), if––
 
-(5) **Opening actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insured under the policy. It is determined at the start of the income year. A variation to **opening actuarial reserves** is in [section EY 29(4)](#DLM1515880).
+- (a) the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
+- (b) chooses to apply this subsection for the policy.
 
-**Closing sum assured if life insured dies in current income year**
+actuarially determined , amount , claim , income , income year , life insurance policy , life insurer , life reinsurance , life risk , life risk component , market value , premium , policyholder base income , profit participation policy , savings product policy , shareholder base income , surrender value
 
-(6) If a life insured dies in the income year to which the formula is being applied, **closing sum assured** is the claim payable under the policy for the death. It may be zero. A variation to **closing sum assured** is in [section EY 32(3)](#DLM1515891).
+<details><summary>Amendment history</summary>
 
-**Closing sum assured if life insured dies in 1990–91 income year or year up to current income year**
+- Section EY 15: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 15(5): amended, on 1 July 2010 (applying for income years beginning on or after 1 July 2010), by [section 32(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516233) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-(7) If a life insured dies in the 1990–91 income year or a later income year before the income year to which the formula is being applied, and the claim has not already been included in **closing sum assured** for an income year, **closing sum assured** is the claim payable under the policy for the death. It may be zero. A variation to **closing sum assured** is in [section EY 32(3)](#DLM1515891).
+</details>
 
-**Closing sum assured if subsections (6) and (7) do not apply**
+<a id="DLM1515817"></a>
 
-(8) If subsections (6) and (7) do not apply, **closing sum assured** is the same as **opening actuarial reserves**.
+#### EY 16 Policyholder base allowable deductions: non-participation policies
 
-actuarial reserves , amount , claim , income year , life insured , life insurer , mortality profit formula , pay
+**What is included**
 
-2004 No 35 s [EY 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(1) For an income year, a life insurer's deduction that relates to life insurance policies that are not profit participation policies is included as their policyholder allowable deduction to the extent to which it is incurred in relation to their policyholder base income under [section EY 15](#DLM1515815).
+
+**Basis of apportionment**
+
+(2) Despite subsection (1), if a deduction is included in a life insurer's policyholder base allowable deduction under subsection (1), but may also be a shareholder base allowable deduction under [section EY 20](#DLM1515840), ignoring section EY 20(1)(d), the life insurer must use a basis of apportionment for the deduction which is––
+
+- (a) the same as in [section EY 15(2)](#DLM1515815) and (3) with necessary modifications; or
+- (b) is the same as in [section EY 15(4)](#DLM1515815) with necessary modifications.
+
+deduction , income year , life insurance policy , life insurer , premium loading , premium loading formula , policyholder base allowable deduction , policyholder base income , profit participation policy , shareholder base allowable deduction
+
+<details><summary>Amendment history</summary>
+
+- Section EY 16: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Profit participation policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515820"></a>
+
+#### EY 17 Policyholder base income: profit participation policies
+
+**What is included**
+
+(1) For an income year, a life insurer has policyholder base income to the extent to which they have an amount for profit participation policies calculated using the formula—
+
+|  |
+| --- |
+| asset base gross income × (1 − retained earnings average − future shareholder transfers average) + net transfers. |
+|  |
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the policies' asset base, if––
+  - (i) the life insurer is treated as having no assets other than the asset base; and
+  - (ii) amounts under [sections EY 28](#DLM1515863) and [EY 29](#DLM1515880) are ignored:
+- (b) **retained earnings average** is an actuarially determined amount that is the average of the following 2 proportions:
+  - (i) the proportion of the value of the policies' asset base that is attributable to the life insurer's shareholder's retained earnings at the end of the year before the income year:
+  - (ii) the proportion of the value of the policies' asset base that is attributable to the life insurer's shareholder's retained earnings at the end of the income year:
+- (c) **future shareholder transfers average** is an actuarially determined amount that is the average of the following 2 proportions:
+  - (i) the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the beginning of the income year:
+  - (ii) the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the end of the income year:
+- (d) **net transfers** is the amount transferred to the benefit of policyholders from shareholders in relation to profit participation policies.
+
+**Meaning of supporting asset base**
+
+(3) **Supporting asset base** means the asset base for relevant policies excluding—
+
+- (a) the value of assets supporting the life insurer's policyholder unvested liabilities:
+- (b) the value of assets attributable to the life insurer's shareholders.
+
+actuarially determined , amount , annual gross income , asset base , income year , life insurer , policyholder base income , present value (net) , profit participation policy , supporting asset base
+
+<details><summary>Amendment history</summary>
+
+- Section EY 17: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 17(2)(b)(i): amended, on 1 July 2010, by [section 33(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516234) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 17(2)(b)(ii): amended, on 1 July 2010, by [section 33(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516234) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 17(2)(d): amended, on 1 July 2010, by [section 33(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516234) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 17(3)(a): amended, on 1 July 2010, by [section 33(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516234) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM1515823"></a>
+
+#### EY 18 Policyholder base allowable deductions: profit participation policies
+
+For an income year, a life insurer has policyholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 17(1)](#DLM1515820), if––
+
+- (a) the life insurer is treated as having no assets other than the asset base; and
+- (b) the item **asset base gross income** is treated as being the annual total deduction for the policies' asset base; and
+- (c) the item **net transfers** is ignored.
+
+amount , annual total deduction , asset base , income year , life insurer , policyholder base allowable deduction , profit participation policy
+
+<details><summary>Amendment history</summary>
+
+- Section EY 18: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 18(b): amended, on 1 July 2010, by [section 34(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516235) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 18(c): added, on 1 July 2010, by [section 34(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516235) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+### Shareholder base
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Non-participation policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515835"></a>
+
+#### EY 19 Shareholder base income: non-participation policies
+
+**What is included**
+
+(1) For an income year, a life insurer's income is included as their shareholder base income if it relates to life insurance policies that are not profit participation policies, and it––
+
+- (a) relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (d):
+- (b) relates to fees and commissions:
+- (c) relates to the life risk component of life reinsurance claims:
+- (d) is investment income that is not included as their policyholder base income under [section EY 15](#DLM1515815):
+- (e) is not otherwise accounted for in this subpart, for the income year.
+
+**Treatment of de minimis life risk component amounts**
+
+(2) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the life risk component for the purposes of subsection (1), if––
+
+- (a) the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
+- (b) chooses to apply [section EY 15(5)](#DLM1515815) for the policy.
+
+**No double-counting**
+
+(3) If an amount is included as shareholder base income under [sections EY 23 to EY 29](#DLM1515849), it is not included under this section.
+
+actuarially determined , amount , claim , income year , life insurer , life insurance policy , life reinsurance , life risk , life risk component , policyholder base income , premium , profit participation policy , shareholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 19: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 19(2): amended, on 1 July 2010 (applying for all income years beginning on or after 1 July 2010), by [section 35(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516236) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM1515840"></a>
+
+#### EY 20 Shareholder base allowable deductions: non-participation policies
+
+**What is included**
+
+(1) For an income year, a life insurer's deduction is included as their shareholder base allowable deduction if it relates to life insurance policies that are not profit participation policies, and it––
+
+- (a) relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (e):
+- (b) relates to fees and commissions:
+- (c) relates to the life risk component of life reinsurance premiums:
+- (d) is a deduction in relation to investment income that is not included as their policyholder base allowable deduction under [section EY 16](#DLM1515817):
+- (e) is a premium payback amount, and––
+  - (i) [section EY 19](#DLM1515835) applies or has applied to include the original premium as shareholder base income; and
+  - (ii) [section EY 30(7)](#DLM1515885) does not apply or has not applied to calculate a transitional amount for the original premium:
+- (f) is not otherwise accounted for in this subpart, for the income year.
+
+**No double-counting**
+
+(2) If an amount is included as shareholder base allowable deduction under [sections EY 23 to EY 29](#DLM1515849), it is not included under this section.
+
+amount , claim , deduction , income year , life insurance policy , life insurer , life reinsurance , life risk component , policyholder base allowable deduction , premium , premium payback amount , profit participation policy , shareholder base allowable deduction , shareholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 20: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Profit participation policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515843"></a>
+
+#### EY 21 Shareholder base income: profit participation policies
+
+**What is included**
+
+(1) For an income year, a life insurer has shareholder base income to the extent to which they have an amount for profit participation policies calculated using the formula—
+
+|  |
+| --- |
+| asset base gross income × (retained earnings average + future shareholder transfers average) − net transfers. |
+|  |
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the profit participation policies' asset base, if––
+  - (i) the life insurer is treated as having no assets other than the asset base; and
+  - (ii) amounts under [sections EY 28](#DLM1515863) and [EY 29](#DLM1515880) are ignored:
+- (b) **retained earnings average** is an actuarially determined amount that is the average of the following 2 proportions:
+  - (i) the proportion of the value of the policies' asset base that is attributable to the life insurer's shareholder's retained earnings at the end of the year before the income year:
+  - (ii) the proportion of the value of the policies' asset base that is attributable to the life insurer's shareholder's retained earnings at the end of the income year:
+- (c) **future shareholder transfers average** is an actuarially determined amount that is the average of the following 2 proportions:
+  - (i) the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the beginning of the income year:
+  - (ii) the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the end of the income year:
+- (d) **net transfers** is the amount transferred to the benefit of policyholders from shareholders in relation to profit participation policies.
+
+actuarially determined , amount , annual gross income , asset base , income , income year , life insurer , present value (net) , profit participation policy , shareholder base income , supporting asset base
+
+<details><summary>Amendment history</summary>
+
+- Section EY 21: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 21(2)(b)(i): amended, on 1 July 2010, by [section 36(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516237) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 21(2)(b)(ii): amended, on 1 July 2010, by [section 36(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516237) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 21(2)(d): amended, on 1 July 2010, by [section 36(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516237) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM1515846"></a>
+
+#### EY 22 Shareholder base allowable deductions: profit participation policies
+
+For an income year, a life insurer has shareholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 21(1)](#DLM1515843) if––
+
+- (a) the life insurer is treated as having no assets other than the asset base; and
+- (b) the item **asset base gross income** is treated as being the annual total deduction for the policies' asset base; and
+- (c) the item **net transfers** is ignored.
+
+amount , annual total deduction , asset base , income year , life insurer , profit participation policy, shareholder base allowable deduction
+
+<details><summary>Amendment history</summary>
+
+- Section EY 22: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 22(b): amended, on 1 July 2010, by [section 37(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516238) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 22(c): added, on 1 July 2010, by [section 37(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516238) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+### Non-participation policies: reserves
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515849"></a>
+
+#### EY 23 Reserving amounts for life insurers: non-participation policies
+
+**Reserves**
+
+(1) [Sections EY 24 to EY 27](#DLM1515852) apply to calculate a life insurer's reserving amounts for life insurance policies, other than annuities, that have a life risk component and that are not profit participation policies.
+
+**Actuarial determination**
+
+(2) All reserving amounts must be actuarially determined, for each class of policies.
+
+**Positive and negative amounts: shareholder base income or shareholder base allowable deduction**
+
+(3) If a reserving amount calculated under [sections EY 24 to EY 27](#DLM1515852) is a positive amount, the life insurer has that amount as income included in their shareholder base income. If a reserving amount calculated under sections EY 24 to EY 27 is a negative amount, the life insurer has that amount as a deduction included in their shareholder base allowable deductions.
+
+**Which reserve can be used when?**
+
+(4) For an income year, for a relevant class of policies, a life insurer has a reserving amount described in—
+
+- (a) [section EY 24](#DLM1515852), for outstanding claims reserves (the **outstanding claims reserving amount**):
+- (b) [section EY 25](#DLM1515855), for premium smoothing reserves (the **premium smoothing reserving amount**) if the life insurer chooses to calculate a premium smoothing reserving amount and the PSR periods for policies in the class of policies begins, continues or ends in the income year:
+- (c) [section EY 26](#DLM1515857), for unearned premium reserves (the **unearned premium reserving amount**), if the life insurer chooses to not calculate a premium smoothing reserving amount:
+- (d) [section EY 27](#DLM1515860), for capital guarantee reserves (the **capital guarantee reserving amount**).
+
+**Choice**
+
+(5) Despite subsection (4)(b) and (c), a life insurer may not change between calculating a premium smoothing reserving amount and an unearned premium reserving amount for a class of policies once the premium smoothing reserving amount is used for the class of policies. If a policy in a class of policies does not meet the relevant requirements described in subsection (6), then a life insurer has an unearned premium reserving amount for that class of policy.
+
+**Meaning of PSR period**
+
+(6) **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which––
+
+- (a) premiums payable are level or substantially level, and the period is 1 or more years; or
+- (b) there is a material mismatch between the incidence of life risk components and the timing of premiums payable, and the period is 1 or more years.
+
+actuarially determined , amount , class of policies , deduction , income year , life insurance policy , life insurer , life risk , life risk component , premium , profit participation policy , PSR period , shareholder base allowable deduction , shareholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 23: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515852"></a>
+
+#### EY 24 Outstanding claims reserving amount: non-participation policies not annuities
+
+**Calculation of reserving amount**
+
+(1) For an income year (the **current year**), a life insurer has an outstanding claims reserving amount for a class of policies calculated using the formula—
+
+|  |
+| --- |
+| opening outstanding claims reserve<br> − closing outstanding claims reserve. |
+
+**Definition of items in formula**
+
+(2) In the formula in subsection (1),—
+
+- (a) **opening outstanding claims reserve** is—
+  - (i) the amount of the life insurer’s closing outstanding claims reserve for the class of policies, for the income year before the current year (the **prior year**); or
+  - (ii) if the life insurer has no closing outstanding claims reserve for the prior year, the amount of the life insurer's outstanding claims reserve under subsections (3) and (4) for the class of policies, calculated at the beginning of the current year, but excluding amounts that were included in the closing sum insured for the calculation of mortality profit for the prior year or an earlier income year:
+- (b) **closing outstanding claims reserve** is the amount of the life insurer’s outstanding claims reserve calculated under subsections (3) and (4) for the class of policies at the end of the current year.
+
+**Outstanding claims reserve calculation**
+
+(3) A life insurer’s outstanding claims reserve is calculated for the relevant policies using the formula—
+
+|  |
+| --- |
+| life risk claims incurred + life risk claims reported + risk margin. |
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **life risk claims incurred** is the actuarially determined estimate of present values (gross) for the life risk components of claims not yet reported to the life insurer before the end of the current year, but the insured-against event has occurred. The life risk components must take into account the probability of the claims being paid, and future expenses for administering the claims, but the present value (gross) of relevant life reinsurance claims must be subtracted from the total:
+- (b) **life risk claims reported** is the present values (gross) of the life risk components of claims reported but not yet paid. The life risk components must take into account the probability of the claims being paid, and future expenses for administering the claims, but the present values (gross) of relevant life reinsurance claims must be subtracted from the total:
+- (c) **risk margin** is the appropriate margin for the life risk components of claims described in paragraph (a) or (b), to the extent to which the margin is actuarially determined, reflects the uncertainty of the estimates that arise from the use of the relevant best estimate assumptions, and is not already included in the life risk components of the claims.
+
+amount , best estimate assumptions , claim , class of policies , income year , life insurer , life reinsurance , life risk , life risk component mortality profit present value (gross)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 24: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515855"></a>
+
+#### EY 25 Premium smoothing reserving amount: non-participation policies not annuities
+
+**Calculation of reserving amount**
+
+(1) For an income year (the **current year**), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula––
+
+|  |
+| --- |
+| opening premium smoothing reserve <br>− closing premium smoothing reserve. |
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **opening premium smoothing reserve** is––
+  - (i) the amount of the life insurer’s closing premium smoothing reserve for the class of policies, for the income year (the **prior year**) before the current year; or
+  - (ii) the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing premium smoothing reserve for the prior year:
+- (b) **closing premium smoothing reserve** is the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the end of the current year.
+
+**Premium smoothing reserve calculation: principles**
+
+(3) A premium smoothing reserve for policies in a class of policies, during their PSR periods, is calculated using the following principles:
+
+- (a) the premium smoothing reserve must allow the calculation of a reserving amount for an income year, such that the reserving amount plus the life risk component of premiums for the policies for the income year must equal the expected life risk proportion:
+- (b) the life risk component of premiums plus reserving amount recognised for tax purposes during the policies' PSR periods must equal the total life risk component of premiums recognised for financial reporting purposes during the PSR periods.
+
+**Best estimate assumptions for PSR**
+
+(4) Closing and opening premium smoothing reserve amounts must be actuarially determined, using best estimate assumptions.
+
+**Special grouping rule for the purposes of best estimate assumptions**
+
+(5) For the purposes of determining premium smoothing reserve amounts, life insurance policies may be grouped together if the policies have in common,––
+
+- (a) substantially the same contractual terms and conditions, other than their PSR periods; and
+- (b) substantially the same assumptions for pricing their life risk.
+
+**Meaning of expected life risk proportion**
+
+(6) In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of––
+
+- (a) the end of the income year:
+- (b) immediately before the end of the policies' PSR period.
+
+amount, actuarially determined , best estimate assumptions , class of policies , expected life risk proportion , income year , life insurance policy , life insurer , life risk , life risk component , premium , PSR period
+
+<details><summary>Amendment history</summary>
+
+- Section EY 25: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515857"></a>
+
+#### EY 26 Unearned premium reserving amount: non-participation policies not annuities
+
+**Calculation of reserving amount**
+
+(1) For an income year (the **current year**), a life insurer has an unearned premium reserving amount for a class of policies calculated using the formula—
+
+|  |
+| --- |
+| opening unearned premium reserve<br> − closing unearned premium reserve. |
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **opening unearned premium reserve** is—
+  - (i) the amount of the life insurer’s closing unearned premium reserve for the class of policies, for the income year before the current year; or
+  - (ii) the amount of the life insurer’s unearned premium reserve under subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing unearned premium reserve for the income year before the current year:
+- (b) **closing unearned premium reserve** is the amount of the life insurer’s unearned premium reserve under subsection (3) for the class of policies, calculated at the end of the current year.
+
+**Unearned premium reserve**
+
+(3) A life insurer's unearned premium reserve is the amount of the premium in the current year or a prior year, for the relevant policies, that relates to life risk components and relevant costs, in income years after the current year, but subtracting relevant life reinsurance premiums.
+
+amount , class of policies , income year , life insurer , life reinsurance , life risk component
+
+<details><summary>Amendment history</summary>
+
+- Section EY 26: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515860"></a>
+
+#### EY 27 Capital guarantee reserving amount: non-participation policies not annuities
+
+**Calculation of reserving amount**
+
+(1) For an income year (the **current year**), a life insurer has a reserving amount for a class of policies calculated using the formula—
+
+|  |
+| --- |
+| opening capital guarantee reserve − closing capital guarantee reserve. |
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **opening capital guarantee reserve** is—
+  - (i) the amount of the life insurer’s closing capital guarantee reserve for the class of policies, for the income year before the current year; or
+  - (ii) the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing capital guarantee reserve for the income year before the current year:
+- (b) **closing capital guarantee reserve** is the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the end of the current year.
+
+**Capital guarantee reserve**
+
+(3) A life insurer’s capital guarantee reserve is the net amount of credits and debits on account of a risk-linked provision for future obligations in relation to a guarantee, for the class of policies, by the life insurer that capital invested will be returned or that a minimum return on capital will be paid.
+
+**Reflex in policyholder base**
+
+(4) For the current year, if the reserving amount under this section is positive, the life insurer has that amount as a deduction included in their policyholder base allowable deductions. For the current year, if the reserving amount under this section is negative, the life insurer has that amount as income included in their policyholder base income.
+
+**Reflex in policyholder base: exception**
+
+(5) Despite subsection (4), for the current year, the life insurer does not have that amount as income included in their policyholder base income to the extent to which the amount represents payment on account of lost capital in the policyholder base.
+
+amount , class of policies , income year , life insurer , pay , policyholder base , policyholder base allowable deduction , policyholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 27: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Shareholder base other profit: profit participation policies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1515863"></a>
+
+#### EY 28 Shareholder base other profit: profit participation policies that are existing business
+
+**Calculation of income**
+
+(1) For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula––
+
+|  |  |  |
+| --- | --- | --- |
+|  | other profit × | gate |
+| (1 + gate). |  |  |
+
+**Definition of items in formula**
+
+(2) In the formula in subsection (1),—
+
+- (a) **other profit** is the amount calculated for the income year under subsection (4):
+- (b) **gate** is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)(iii) of the definition of **profit participation policy**.
+
+**Formula: negative amounts and positive amounts**
+
+(3) If, for an income year, the formula in subsection (1) calculates a positive amount, that amount is included as income in the life insurer’s shareholder base income. If it is a negative amount, then that amount is included as a deduction in the life insurer’s shareholder base allowable deductions.
+
+**Other profit**
+
+(4) For the purposes of the item **other profit** in subsection (2), an amount is calculated, for the income year (the **current year**) for profit participation policies that are existing business, using the following formula:
+
+|  |
+| --- |
+| (premiums − premiums estimate) − (claims − claims estimate)<br> − (closing policy liabilities − estimated closing policy liabilities). |
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4),—
+
+- (a) **premiums** is the amount of premiums for policies for the current year, but subtracting relevant life reinsurance premiums:
+- (b) **premiums estimate** is the actuarially determined total amount of premiums that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that were in force at the start of the current year or are first entered into in the current year, after subtracting the present value (net) of relevant life reinsurance premiums:
+- (c) **claims** is the amount of claims for the current year, after subtracting relevant life reinsurance claims:
+- (d) **claims estimate** is the actuarially determined total amount of claims that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that were in force at the start of the current year or are first entered into in the current year, after subtracting the present value (net) of relevant life reinsurance claims:
+- (e) **closing policy liabilities** is the total amount of policy liabilities for policies determined at the end of the current year for vested benefits after the previous year's bonus declaration:
+- (f) **estimated closing policy liabilities** is the total estimated policy liabilities at the end of the current year for policies in force at the start of the current year and expected to be in force at the end of the current year, taking into account vested benefits after the previous year's bonus. The estimated policy liabilities must not take into account any future bonus declarations, and must use best estimate assumptions.
+
+**Meaning of policy liabilities**
+
+(6) For the purposes of subsection (5), **policy liabilities** means, for a policy, an actuarially determined amount that is the present value (net) of future claims, plus the present value (net) of future expenditure or loss, plus the present value (net) of future tax payments, less the present value (net) of future premiums. Relevant life reinsurance premiums and claims must be subtracted.
+
+**Basis of best estimate assumptions in actuarially determining items**
+
+(7) The same best estimate assumptions must be used for actuarially determining the items **premiums estimate**, **claims estimate**, and **policy liabilities** in this section. The assumptions may be appropriate for the start of the year, or for the end of the year, but once the choice is made between start of the year and end of the year, that basis may not be changed.
+
+**Meaning of existing business**
+
+(8) For the purposes of this section and [section EY 29](#DLM1515880), **existing business** means, for a policy, that it is––
+
+- (a) issued on or before 30 June 2009; or
+- (b) issued after 30 June 2009, if––
+  - (i) issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
+  - (ii) issued as the result of conversion rights in a policy issued on or before 30 June 2009.
+
+actuarially determined , amount , best estimate assumptions , claim , existing business , income year , life insurance , life insurance policy , life insurer , life reinsurance , premium , present value (net) , profit participation policy
+
+<details><summary>Amendment history</summary>
+
+- Section EY 28: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515880"></a>
 
-#### EY 29 Mortality profit formula: when life insurers not providing life insurance at start of income year
+#### EY 29 Shareholder base other profit: profit participation policies that are new business
 
-**When this section applies**
+**Calculation of income**
 
-(1) This section applies when a life insurer starts to carry on a business of providing life insurance in an income year.
+(1) For an income year, a life insurer has an amount, for profit participation policies that are new business, that is calculated using the formula—
 
-**Claim probability**
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  | other profit × | gate | – previous negative amount. |
+| (1 + gate) |  |  |  |
 
-(2) In using the mortality profit formula, the life insurer treats the reference in **claim probability** to the start of the income year as a reference to the date on which the life insurance policy started to cover the life insured.
+**Definition of items in formula**
 
-**Opening sum assured**
+(2) In the formula in subsection (1),—
 
-(3) In using the mortality profit formula, the life insurer treats the reference in **opening sum assured** to the start of the income year as a reference to the date on which the life insurance policy started to cover the life insured.
+- (a) **other profit** is the amount calculated for the income year under subsections (5) to (9):
+- (b) **gate** is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)(iii) of the definition of **profit participation policy**:
+- (c) **previous negative amount** is the amount from the previous year described in subsections (3) and (4).
 
-**Opening actuarial reserves**
+**Formula: negative amounts and positive amounts**
 
-(4) In using the mortality profit formula, the life insurer treats the reference in **opening actuarial reserves** to the start of the income year as a reference to the end of the income year.
+(3) If, for an income year, the formula in subsection (1) calculates a positive amount, that amount is included as income in the life insurer’s shareholder base income. If it is a negative amount, then that amount is not included as a deduction in the life insurer’s shareholder base allowable deductions, but *see* subsection (4).
 
-business , income year , life insurance , life insurance policy , life insurer , mortality profit formula
+**Negative amounts: carry forward**
 
-2004 No 35 s [EY 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(4) The amount by which the amount calculated using the formula in subsection (1) is less than zero is carried forward to the next income year, to be used under this section in the formula as the item **previous negative amount** in that next year.
+
+**Other profit**
+
+(5) For the purposes of the item **other profit** in subsection (2), an amount is calculated, for the income year (the **current year**) for profit participation policies that are new business, using the following formula:
+
+|  |
+| --- |
+| (premiums − premiums estimate) − (claims − claims estimate)<br> − (closing policy liabilities − estimated closing policy liabilities). |
+
+**Definition of items in formula**
+
+(6) In the formula in subsection (5),—
+
+- (a) **premiums** is the amount of premiums for policies for the current year, but subtracting relevant life reinsurance premiums:
+- (b) **premiums estimate** is the amount of valuation premiums that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, after subtracting the present value (net) of relevant life reinsurance premiums:
+- (c) **claims** is the amount of claims for the current year, after subtracting relevant life reinsurance claims:
+- (d) **claims estimate** is the actuarially determined amount of claims that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, ignoring surrenders and after subtracting the present value (net) of relevant life reinsurance claims:
+- (e) **closing policy liabilities** is the amount of policy liabilities for policies determined at the end of the current year for vested benefits after the previous year's bonus declaration:
+- (f) **estimated closing policy liabilities** is the estimated policy liabilities at the end of the current year for policies in force at the start of the current year and expected to be in force at the end of the current year, taking into account vested benefits after the previous year's bonus. The estimated policy liabilities must not take into account any future bonus declarations, and must use best estimate assumptions.
+
+**Meaning of valuation premiums**
+
+(7) In this section, **valuation premiums** means the amount of premiums payable for a policy, actuarially determined by reference to the premium formula used when the policy was first entered into, or, if the premium formula is unavailable, by reference to mortality, expense, and other assumptions applicable to premiums for similar policies at the beginning of the income year in which the policy was first entered into. The valuation premiums must not include any allowance for future bonus declarations or future shareholder profits. The amount of the valuation premium for a policy must not change, unless significant changes to the policy justify changing the valuation premium.
+
+**Meaning of policy liabilities**
+
+(8) In this section, **policy liabilities** means, for a policy, an actuarially determined amount that is the present value (net) of future mortality and maturity claims, plus the present value (net) of future expenditure or loss, plus the present value (net) of future tax payments, less the present value (net) of future valuation premiums. The amount of policy liabilities must not include any allowance for surrenders or the payment of surrender values and relevant life reinsurance premiums and claims must be subtracted. The minimum amount of policy liabilities for a policy is the current surrender value of the policy.
+
+**Basis of best estimate assumptions in actuarially determining items**
+
+(9) The same best estimate assumptions must be used for actuarially determining the items **premiums estimate**, **claims estimate,** and **policy liabilities** in this section. The assumptions may be appropriate for the start of the year, or for the end of the year, but once the choice is made between start of the year and end of the year, the assumptions must not be changed.
+
+**Meaning of new business**
+
+(10) For the purposes of this section, **new business** means, for a policy, that it is not existing business under [section EY 28](#DLM1515863).
+
+actuarially determined , amount , best estimate assumptions , claim , existing business , income year , life insurance policy , life insurer , life reinsurance , new business , premium , present value (net) , profit participation policy , valuation premiums
+
+<details><summary>Amendment history</summary>
+
+- Section EY 29: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Transitional adjustments and annuities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515885"></a>
 
-#### EY 30 Mortality profit formula: option when more than 1 life insured
+#### EY 30 Transitional adjustments: life risk
 
-**When this section applies**
+**When this section applies: treatment of old and new policies**
 
-(1) This section applies when a life insurance policy covers more than 1 life insured.
+(1) This section applies to life insurance policies described in subsections (2) to (4). For the purposes of this section, a policy (the **new policy**) is treated as being issued at the same time as another policy (the **old policy**) that the new policy replaces, if the replacement is caused by––
 
-**Claim probability**
+- (a) reinstating the old policy due to a lapse by the insured in premium payments, if the new policy comes into force within 90 days of the lapse, and the life insurer treats the new policy and old policy the same; or
+- (b) the life insurer being sold, or the life insurer selling its rights and obligations under the old policy.
 
-(2) In using the mortality profit formula, the life insurer may use as **claim probability** a common factor for all the lives insured under the policy.
+**Life insurance policies**
 
-**Features of common factor**
+(2) This section applies to a life insurance policy, excluding an annuity, a group life master policy, credit card repayment insurance, and an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
-(3) The common factor must be a reasonable approximation of the average probability of a claim arising under the policy for each life insured’s death in the income year. It must be weighted as necessary to take account of—
+- (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
+- (b) the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
+- (c) the amount of life insurance cover does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
+  - (i) 10% of the insurance cover at the beginning of the cover review period; and
+  - (ii) the percentage change in consumer price index for the cover review period.
 
-- (a) differing claims for individual lives insured under the policy; and
-- (b) differing amounts in the life insurer’s actuarial reserves for individual lives insured under the policy.
+**Group life master policies**
 
-actuarial reserves , amount , claim , income year , life insurance policy , life insured , life insurer , mortality profit formula
+(3) This section applies to a group life master policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
-2004 No 35 s [EY 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
+- (b) the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a); and
+- (c) to the extent to which, looking through to the individual lives covered, the cover was first in place before the grandparenting start day; and
+- (d) the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
+- (e) the amount of life insurance cover, looking through to the individual lives covered, does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
+  - (i) 10% of the life insurance cover at the beginning of the cover review period; and
+  - (ii) the percentage change in consumer price index for the cover review period.
+
+**Credit card repayment insurance and workplace group policies**
+
+(4) This section applies to a credit card repayment insurance and to an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
+
+- (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
+- (b) the policy, if it is a credit card repayment insurance, meets the requirements for the period described in subsection (5)(c), or, if it is a workplace group policy, meets the requirements for the period described in subsection (5)(d); and
+- (c) *\[Repealed\]*
+- (d) the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day.
+
+**Requirements and periods for which this section applies**
+
+(5) The following are the requirements and periods for the purposes of subsections (2)(b), (3)(b), and (4)(b), for a policy:
+
+- (a) for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that––
+  - (i) starts on the grandparenting start day; and
+  - (ii) finishes on the day that the policy ceases to be in force:
+- (b) for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and the premium does not go up in the period (the **continuous rate period**), the period that starts on the grandparenting start day and ends on the later of the following:
+  - (i) the day that is the last day of the continuous rate period:
+  - (ii) whichever day described in paragraph (c)(i) and (ii) is earlier:
+- (c) for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
+  - (i) the day that the policy expires:
+  - (ii) the day that is before the 5 years anniversary of the grandparenting start day:
+- (d) for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
+  - (i) the day that the policy expires:
+  - (ii) the day that is before the 3 years anniversary of the grandparenting start day.
+
+**When this section does not apply: once-only opt out**
+
+(6) This section does not apply to a class of policies after the life insurer irrevocably chooses in a notice received by the Commissioner that this section does not apply for the class.
+
+**Adjustment**
+
+(7) For the income year, a life insurer has an amount of shareholder base allowable deduction calculated for a class of policies using the formula––
+
+|  |
+| --- |
+| premiums − total net reserving amounts<br> − (1.2 × expected death strain). |
+
+**Definition of items in formula**
+
+(8) In the formula,—
+
+- (a) **premiums** is the life insurer’s total premiums for the income year for the policies, but subtracting relevant life reinsurance premiums:
+- (b) **total net reserving amounts** is the total of reserving amounts for the income year under [sections EY 24 to EY 27](#DLM1515852), but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
+- (c) **expected death strain** is the amount calculated under the expected death strain formula (life) in accordance with [sections EZ 53 to EZ 60](#DLM3112409) (which relate to the transitional adjustment for expected death strain) for the income year.
+
+**Negative amounts**
+
+(9) If subsection (7) gives a negative amount for a policy, it is ignored for that policy.
+
+**Meaning of cover review period**
+
+(10) **Cover review period** means––
+
+- (a) the relevant income year, if the life insurer has not chosen a different period under paragraph (b):
+- (b) a period of a year that has a starting and anniversary date that the life insurer irrevocably chooses, for a class of policies, in a return of income for the tax year corresponding to the income year in which the grandparenting start day is included.
+
+**Meaning of credit card repayment insurance**
+
+(11) **Credit card repayment insurance** means a life insurance policy, if the benefits of the cover are for the repayment of an outstanding debt balance of a credit card.
+
+**Meaning of employer sponsored group policies**
+
+(12) *\[Repealed\]*
+
+**Meaning of grandparenting start day**
+
+(13) **Grandparenting start day** means––
+
+- (a) 1 July 2010, if paragraph (b) does not apply:
+- (b) a life insurer's early life regime application day, if the life insurer irrevocably chooses that day as their grandparenting start day.
+
+**Meaning of group life master policies**
+
+(14) **Group life master policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if the group of individuals is identified in the policy and the general public are excluded. Life reinsurance policies are group life master policies but credit card repayment insurance and workplace group policies are not group life master policies.
+
+**Meaning of workplace group policy**
+
+(15) **Workplace group policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if––
+
+- (a) the group of individuals is a class of employees of an employer, and the employer is the sponsor of the policy, or are members of a union registered under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), and the trade union is the sponsor of the policy; and
+- (b) the general public is excluded; and
+- (c) where the sponsor is the employer, joining the life insurance policy is compulsory for the relevant class of employees, and the employer must pay the premiums.
+
+amount , Commissioner , cover review period , credit card repayment insurance , class of policies , early life regime application day , grandparenting start day , group life master policy , income year , life insurance , life insurer , life reinsurance , policyholder base allowable deduction , policyholder base income , shareholder base allowable deduction , shareholder base income , workplace group policy
+
+<details><summary>Amendment history</summary>
+
+- Section EY 30: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 30(2): amended, on 1 July 2010, by [section 38(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(3)(b): amended, on 1 July 2010, by [section 38(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4) heading: amended, on 1 July 2010, by [section 38(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4): amended, on 1 July 2010, by [section 38(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4)(b): substituted, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4)(c): repealed, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5): amended, on 1 July 2010, by [section 38(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)(c)(ii): amended, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)(d): added, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(11) heading: substituted, on 1 July 2010, by [section 38(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(11): substituted, on 1 July 2010, by [section 38(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(12) heading: repealed, on 1 July 2010, by [section 38(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(12): repealed, on 1 July 2010, by [section 38(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(14): amended, on 1 July 2010, by [section 38(10)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(15) heading: added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(15): added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **employer sponsored group policy**: repealed, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **workplace group policy**: added, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
 
 <a id="DLM1515888"></a>
 
-#### EY 31 Mortality profit formula: when annuity payable on death
+#### EY 31 Annuities
 
 **When this section applies**
 
-(1) This section applies when, and to the extent to which, a life insurance policy provides for the payment of an annuity the start of which is contingent on the life insured’s death.
+(1) This section applies when a life insurance policy is an annuity.
 
-**Opening sum assured**
+**Adjustment**
 
-(2) In using the mortality profit formula, the life insurer uses as **opening sum assured** the net present value of the annuity. The net present value is determined—
+(2) For the income year, a life insurer has an amount calculated for the relevant annuities using the formula—
 
-- (a) at the start of the income year; and
-- (b) on the assumption that the life insured died at the start of the income year; and
-- (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
+|  |
+| --- |
+| closing actuarial reserves − (0.99 × expected death strain). |
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , mortality profit formula , pay
+**Definition of items in formula**
 
-2004 No 35 s [EY 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(3) In the formula,—
+
+- (a) **closing actuarial reserves**  is the life insurer’s closing actuarial reserves (active annuities), calculated in accordance with [section EZ 59(2)](#DLM3112424) (Meaning of actuarial reserves):
+- (b) **expected death strain** is the amount calculated under the expected death strain formula (active annuities) in accordance with [sections EZ 53 to EZ 60](#DLM3112409) (which relate to the transitional adjustment for expected death strain) for the income year.
+
+**Positive and negative amounts**
+
+(4) If the formula in subsection (2) gives a positive amount, the life insurer has that amount as income included in their shareholder base income. If the formula in subsection (2) gives a negative amount, the life insurer has that amount as a deduction included in their shareholder base allowable deductions.
+
+amount , income year , life insurance policy, life insurer , shareholder base allowable deduction , shareholder base income
+
+<details><summary>Amendment history</summary>
+
+- Section EY 31: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515891"></a>
 
 #### EY 32 Mortality profit formula: when partial reinsurance exists
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer has partial reinsurance.
+- Section EY 32: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Opening sum assured**
+</details>
 
-(2) In using the mortality profit formula, the life insurer must reduce **opening sum assured** by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
-
-**Closing sum assured**
-
-(3) In using the mortality profit formula, the life insurer must reduce **closing sum assured** by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
-
-claim , life insurance policy , life insured , life insurer , life reinsurance policy , mortality profit formula , partial reinsurance
-
-2004 No 35 s [EY 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515895"></a>
 
 #### EY 33 Mortality profit formula: individual result may be negative only in some cases
 
-**Rule: not negative**
+<details><summary>Amendment history</summary>
 
-(1) If a life insurer gets a negative result from using the mortality profit formula to calculate an amount for a life insured under a life insurance policy for an income year, the result is treated as zero. However, a negative result is not treated as zero if 1 of the exclusions in subsections (2) to (4) applies.
+- Section EY 33: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Exclusion: death in income year**
+</details>
 
-(2) The first exception is when the life insured died in the income year.
-
-**Exclusion: death in 1990–91 income year or later**
-
-(3) The second exception is when—
-
-- (a) the life insured died in the 1990–91 income year or a later income year before the income year for which the formula is being used; and
-- (b) the claim has not already been included in **closing sum assured** for an income year.
-
-**Exclusion: annuity being paid**
-
-(4) The third exception is when, and to the extent to which, the benefit under the policy is an annuity that is being paid at some time in the income year.
-
-claim , income year , life insurance policy , life insured , life insurer , mortality profit formula , pay
-
-2004 No 35 s [EY 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515898"></a>
 
 #### EY 34 Mortality profit formula: negative result
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer is allowed a deduction under [section DR 1](#DLM1514013) (Mortality profit formula: negative result).
+- Section EY 34: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Amount of deduction**
+</details>
 
-(2) The amount of the deduction is the negative result.
-
-**Timing of deduction**
-
-(3) The life insurer is allowed the deduction in the income year.
-
-amount , deduction , income year , life insurer , mortality profit formula
-
-2004 No 35 s [EY 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-### Discontinuance profit
+*\[Repealed\]*
 
 <a id="DLM1515901"></a>
 
 #### EY 35 How discontinuance profit is calculated
 
-**Life insurer providing life insurance at any time**
+<details><summary>Amendment history</summary>
 
-(1) [Section EY 36](#DLM1515903) sets out the steps that a life insurer follows to calculate the life insurer’s discontinuance profit for an income year.
+- Section EY 35: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Discontinuance profit formula (existing policies)**
+</details>
 
-(2) [Section EY 37](#DLM1515906) sets out the discontinuance profit formula (existing policies). This is the formula a life insurer uses, as the first step in calculating the life insurer’s discontinuance profit for an income year, to calculate an amount for a life insurance policy that exists at the start of the income year and to which 1 of the following applies in the income year:
-
-- (a) it terminates, wholly or partly, for a reason other than the life insured’s death or the life insured’s survival to the relevant date or age specified in the policy; or
-- (b) a claim is paid under it for a reason other than the life insured’s death or the life insured’s survival to the relevant date or age specified in the policy.
-
-**Discontinuance profit formula (new policies)**
-
-(3) [Section EY 38](#DLM1515914) sets out the discontinuance profit formula (new policies). This is the formula a life insurer uses, as the first step in calculating the life insurer’s discontinuance profit for an income year, to calculate an amount for a life insurance policy to which both the following apply:
-
-- (a) it does not exist at the start of the income year; and
-- (b) it terminates in the income year for a reason other than the life insured’s death or the life insured’s survival to the relevant date or age specified in the policy.
-
-claim , discontinuance profit , discontinuance profit formula , income year , life insurance , life insurance policy , life insured , life insurer , pay
-
-2004 No 35 s [EY 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515903"></a>
 
 #### EY 36 Discontinuance profit for income year
 
-**Calculation of discontinuance profit**
+<details><summary>Amendment history</summary>
 
-(1) A life insurer calculates the life insurer’s **discontinuance profit** for an income year by following the steps in subsection (2).
+- Section EY 36: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Steps**
+</details>
 
-(2) The steps are,—
-
-- (a) first, use the relevant discontinuance profit formula to calculate an amount for each life insurance policy existing at some time in the income year:
-- (b) second, add all the amounts together.
-
-amount , discontinuance profit , discontinuance profit formula , income year , life insurance policy , life insurer
-
-2004 No 35 s [EY 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515906"></a>
 
 #### EY 37 Discontinuance profit formula (existing policies)
 
-**Formula**
+<details><summary>Amendment history</summary>
 
-(1) The **discontinuance profit formula** (existing policies) is—
+- Section EY 37: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-pre-termination actuarial reserves - post-termination actuarial reserves - termination payment.
+</details>
 
-**Definition of items in formula**
-
-(2) The items in the formula are defined in subsections (3) to (5).
-
-**Pre-termination actuarial reserves**
-
-(3) **Pre-termination actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insurance policy, determined immediately before the event described in [section EY 35(2)(a) or (b)](#DLM1515901). It is calculated using the same assumptions and bases of calculation as were used at the start of the income year to calculate the amount in the life insurer’s actuarial reserves for the policy.
-
-**Post-termination actuarial reserves**
-
-(4) **Post-termination actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insurance policy, determined immediately after the event described in [section EY 35(2)(a) or (b)](#DLM1515901) and having regard to the fact that the event has occurred. It is calculated using the same assumptions and bases of calculation as were used at the start of the income year to calculate the amount in the life insurer’s actuarial reserves for the policy.
-
-**Termination payment**
-
-(5) **Termination payment** is the claim payable by the life insurer on the occurrence of the event described in [section EY 35(2)(a) or (b)](#DLM1515901). It may be zero. A variation to **termination payment** is in [section EY 39(2)](#DLM1515922).
-
-actuarial reserves , amount , claim , discontinuance profit formula , income year , life insurance policy , life insurer , pay
-
-2004 No 35 s [EY 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515914"></a>
 
 #### EY 38 Discontinuance profit formula (new policies)
 
-**Formula**
+<details><summary>Amendment history</summary>
 
-(1) The **discontinuance profit formula** (new policies) is—
+- Section EY 38: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-premium - termination payment.
+</details>
 
-**Definition of items in formula**
-
-(2) The items in the formula are defined in subsections (3) and (4).
-
-**Premium**
-
-(3) **Premium** is all the premiums paid to the life insurer for the life insurance policy, including a premium due before, but paid after, it terminates. A variation to **premium** is in [section EY 40(2)](#DLM1515925).
-
-**Termination payment**
-
-(4) **Termination payment** is the claim payable by the life insurer when the life insurance policy terminates. It may be zero. A variation to **termination payment** is in [section EY 40(3)](#DLM1515925).
-
-claim , discontinuance profit formula , life insurance policy , life insurer , pay , premium
-
-2004 No 35 s [EY 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515922"></a>
 
 #### EY 39 Discontinuance profit formula (existing policies): when partial reinsurance exists
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer has partial reinsurance.
+- Section EY 39: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Termination payment**
+</details>
 
-(2) In using the discontinuance profit formula (existing policies), the life insurer must reduce **termination payment** by the claim receivable by the life insurer under the life reinsurance policy on the occurrence of the event described in [section EY 35(2)(a) or (b)](#DLM1515901).
-
-claim , discontinuance profit formula , life insurer , life reinsurance policy , partial reinsurance
-
-2004 No 35 s [EY 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515925"></a>
 
 #### EY 40 Discontinuance profit formula (new policies): when partial reinsurance exists
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer has partial reinsurance.
+- Section EY 40: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Premium**
+</details>
 
-(2) In using the discontinuance profit formula (new policies), the life insurer must reduce **premium** by an amount to which both the following apply:
-
-- (a) it is part of the premiums payable by the life insurer in the income year for a life reinsurance policy or policies (the **life reinsurance premiums**); and
-- (b) it is the part of the life reinsurance premiums that relates to the life insurance policy.
-
-**Termination payment**
-
-(3) In using the discontinuance profit formula (new policies), the life insurer must reduce **termination payment** by the claim receivable by the life insurer under the life reinsurance policy for the termination of the life insurance policy.
-
-amount , claim , discontinuance profit formula , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance , pay , premium
-
-2004 No 35 s [EY 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515930"></a>
 
 #### EY 41 Discontinuance profit formulas: individual result may never be negative
 
-If a life insurer gets a negative result from using a discontinuance profit formula to calculate an amount for a life insurance policy for an income year, the result is treated as zero.
+<details><summary>Amendment history</summary>
 
-discontinuance profit formula , income year , life insurance policy , life insurer
+- Section EY 41: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-2004 No 35 s [EY 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
-### Policyholder income
+*\[Repealed\]*
 
 <a id="DLM1515933"></a>
 
 #### EY 42 How policyholder income is calculated
 
-[Section EY 43](#DLM1515935) sets out the policyholder income formula that a life insurer uses for each income year to calculate the life insurer’s policyholder income for the income year.
+<details><summary>Amendment history</summary>
 
-income year , life insurer , policyholder income , policyholder income formula
+- Section EY 42: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-2004 No 35 s [EY 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1515935"></a>
 
 #### EY 43 Policyholder income formula
 
-**Formula**
-
-(1) The **policyholder income formula** is—
-
-|  |
-| --- |
-| claim due + (closing actuarial reserves – opening actuarial reserves) <br>– (FDR adjustment + PILF adjustment) – (premium – underwriting result) |
-| (1 – tax rate). |
-
-**Definition of items in formula**
-
-(2) The items in the formula are defined in subsections (3) to (8).
-
-**Claim due**
-
-(3) **Claim due** is the total of—
-
-- (a) each claim that became due and payable in the income year; and
-- (b) each claim that became due and payable in an earlier income year to the extent to which—
-  - (i) the claim relates to a contingency that was met in the 1990–91 income year or a later income year before the income year for which the formula is being used; and
-  - (ii) the claim has not already been included in **claim** in an income year.
-
-**Closing actuarial reserves**
-
-(4) **Closing actuarial reserves** is the life insurer’s actuarial reserves, determined at the end of the income year. A variation to **closing actuarial reserves** is in [section EY 45(2)](#DLM1515958).
-
-**Opening actuarial reserves**
-
-(5) **Opening actuarial reserves** is the life insurer’s actuarial reserves, determined at the start of the income year. A variation to **opening actuarial reserves** is in [section EY 45(3)](#DLM1515958).
-
-**FDR adjustment**
-
-(5B) **FDR adjustment** is the amount set out in [section EY 43B](#DLM1702339) to the extent to which it applies.
-
-**PILF adjustment**
-
-(5C) **PILF adjustment** is the amount set out in [section EY 43C](#DLM1702347) to the extent to which it applies.
-
-These two subsections + headings inserted using pursuant to wording in history note (after checking with JP), as the amending wording refers to wrong section.
-
-**Premium**
-
-(6) **Premium** is all the premiums due and payable to the life insurer in the income year. **Premium** does not include a premium due and payable to the life insurer in an earlier income year. A variation to **premium** is in section EY 44.
-
-**Underwriting result**
-
-(7) **Underwriting result** is the total of the following that the life insurer has in the income year:
-
-- (a) the premium loading; and
-- (b) the mortality profit; and
-- (c) the discontinuance profit.
-
-**Tax rate**
-
-(8) **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 8 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
-
-**Positive result**
-
-(9) A positive result from using the policyholder income formula is policyholder income in the income year.
-
-**Negative result**
-
-(10) A negative result from using the policyholder income formula is policyholder net loss for the income year, and is dealt with under [section IT 1](#DLM1517837) (Life insurers’ policyholder net losses).
-
-actuarial reserves , claim , discontinuance profit , income year , life insurer , mortality profit , pay , policyholder income , policyholder income formula , policyholder net loss , premium , premium loading , tax
-
-2004 No 35 s [EY 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section EY 43(1) heading: substituted, on 1 April 2008, by [section 402(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(1): substituted, on 1 April 2008, by [section 402(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(5B) heading: inserted, on 1 April 2008, pursuant to [section 402(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(5B): inserted, on 1 April 2008, pursuant to [section 402(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(5C) heading: inserted, on 1 April 2008, pursuant to [section 402(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(5C): inserted, on 1 April 2008, pursuant to [section 402(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172549) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43(8): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1702339"></a>
 
 #### EY 43B Policyholder income formula: FDR adjustment
 
-**What this section applies to**
-
-(1) This section applies for the purposes of [section EY 43(5B)](#DLM1515935) to property that supports only actuarial reserves to the extent to which—
-
-- (a) property is an attributing interest in a FIF held by a life insurer or by a multi-rate PIE that the life insurer has invested in, directly or indirectly; and
-- (b) the life insurer or the multi-rate PIE uses the fair dividend rate method for the property; and
-- (c) [section EY 43C](#DLM1702347) does not apply.
-
-**When has life insurer indirectly invested in multi-rate PIE?**
-
-(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a multi-rate PIE (**PIE A**) when a multi-rate PIE has invested in PIE A and the investment may be traced through an unbroken chain of investments in multi-rate PIEs to a direct investment by the life insurer in a multi-rate PIE.
-
-**FDR adjustment**
-
-(3) In using the policyholder income formula, the life insurer may calculate the item **FDR adjustment** —
-
-- (a) using the formula in subsection (5); or
-- (b) by calculating, using a reasonable method for the information available to the life insurer, the amount credited to actuarial reserves in relation to the property, but excluding amounts that are related to FIF income under the fair dividend rate method.
-
-**Consistency requirement**
-
-(4) (4) In using the policyholder income formula, the life insurer must calculate the item **FDR adjustment** by always applying whichever of subsection (3)(a) or (b) is first used.
-
-**Formula**
-
-(5) The formula referred to in subsection (3)(a) is—
-
-0.6 × (FIF result − FDR income).
-
-**Definition of items in formula**
-
-(6) The items in the formula are defined in subsections (7) and (8).
-
-**FIF result**
-
-(7) **FIF result** is the life insurer's gains and losses for the income year, for the property, calculated using accepted accounting practice.
-
-**FDR income**
-
-(8) **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property, calculated using a reasonable method for the information available to the life insurer.
-
-amount , attributing interest , fair dividend rate method , FIF , FIF income , FIF loss , income , multi-rate PIE , PIE
-
-2004 No 35 s [EY 42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section EY 43B: inserted, on 1 April 2008, by [section 403](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172555) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43B(1)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B list of defined terms **multi-rate PIE**: added, on 1 April 2010, by [section 191(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B list of defined terms **PIE**: added, on 1 April 2010, by [section 191(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43B list of defined terms **portfolio investment-linked life fund**: repealed, on 1 April 2010, by [section 191(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1702347"></a>
 
 #### EY 43C Policyholder income formula: PILF adjustment
 
-**What this section applies to**
-
-(1) This section applies for the purposes of [section EY 42(5C)](#DLM1515935) to property that supports only actuarial reserves for a life fund PIE to the extent to which the property is—
-
-- (a) an attributing interest in a FIF—
-  - (i) held by a life insurer or a multi-rate PIE that the life insurer has invested in directly or indirectly; and
-  - (ii) for which the life insurer or multi-rate PIE uses the fair dividend rate method:
-- (b) shares described in [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) held by the life insurer.
-
-section EY 42(5C) linked to s EY 43 (which is where the new (5C) has been inserted)
-
-**When has life insurer invested indirectly in multi-rate PIE?**
-
-(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a multi-rate PIE (**PIE A**) when a multi-rate PIE has invested in PIE A and the investment may be traced through an unbroken chain of investments in multi-rate PIEs to a direct investment by the life insurer in a multi-rate PIE.
-
-**PIE adjustment**
-
-(3) In using the policyholder income formula, the life insurer may calculate the item **PILF adjustment** —
-
-- (a) using the formula in subsection (5); or
-- (b) by calculating, using a reasonable method for the information available to the life insurer, the amount credited to actuarial reserves in relation to the property, but excluding amounts that are—
-  - (i) related to FIF income under the fair dividend rate method:
-  - (ii) dividends or distributions for shares described in subsection (1)(b) other than a distribution from a multi-rate PIE to which [section CX 56B](#DLM2891825) (Distributions to investors in multi-rate PIEs) applies.
-
-**Consistency requirement**
-
-(4) In using the policyholder income formula, the life insurer must calculate the item **PILE adjustment** by always applying whichever of subsection (3)(a) or (b) is first used.
-
-**Formula**
-
-(5) In using the policyholder income formula, the life insurer must calculate the item **PILF adjustment** using the following formula:
-
-0.9 × (FIF result − FDR income) + 0.9 × excluded shares.
-
-**Definition of items in formula**
-
-(6) The items in the fonnula are defined in subsections (7) to (9).
-
-**FIF result**
-
-(7) **FIF result** is the life insurer's gains or losses for the income year, for the property described in subsection (1)(a), calculated using accepted accounting practice.
-
-**FDR income**
-
-(8) **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property described in subsection (1)(a), calculated using a reasonable method for the information available to the life insurer.
-
-**Excluded shares**
-
-(9) **Excluded shares** is the total for the life insurer, for shares described in subsection (1)(b), of—
-
-- (a) the positive amount of income excluded by [section CX 55(2)](#DLM1513475):
-- (b) the negative amount of a deduction not allowed by [section DB 23(3)(b)](#DLM1513625) (Cost of revenue account property):
-- (c) the gains and losses for the shares, calculated using accepted accounting practice, but excluding—
-  - (i) amounts already accounted for under paragraphs (a) and (b) or under subsection (7); and
-  - (ii) dividends and distributions for the shares, other than distributions from a multi-rate PIE to which [section CX 56B](#DLM2891825) applies.
-
-amount , attributing interest , deduction , dividend , excluded income , fair dividend rate method , FIF , FIF income , FIF loss , income , life fund PIE , multi-rate PIE , PIE , share
-
-2004 No 35 s [EY 42C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section EY 43C: inserted, on 1 April 2008, by [section 403](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172555) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EY 43C(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C(1)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C(2) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 39(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 43C(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 39(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 43C(3)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C(9)(c)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C list of defined terms **life fund PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C list of defined terms **PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 43C list of defined terms **portfolio investment-linked life fund**: repealed, on 1 April 2010, by [section 192(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1515950"></a>
 
 #### EY 44 Policyholder income formula: when partial reinsurance exists
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer has partial reinsurance.
+- Section EY 44: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Premium**
+</details>
 
-(2) In using the policyholder income formula, the life insurer must reduce **premium** by an amount calculated using the formula—
-
-reinsurance premium - reinsurance claim.
-
-**Definition of items in formula**
-
-(3) The items in the formula are defined in subsections (4) and (5).
-
-**Reinsurance premium**
-
-(4) **Reinsurance premium** is the total of the premiums due and payable by the life insurer in the income year under the life reinsurance policies under which the life insurer has partial reinsurance. **Reinsurance premium** does not include premiums due and payable by the life insurer in earlier income years.
-
-**Reinsurance claim**
-
-(5) **Reinsurance claim** is the total of the claims receivable by the life insurer in the income year under the life reinsurance policies under which the life insurer has partial reinsurance. **Reinsurance claim** does not include claims receivable by the life insurer in earlier income years.
-
-amount , claim , income year , life insurer , life reinsurance policy , partial reinsurance , pay , policyholder income formula , premium
-
-2004 No 35 s [EY 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515958"></a>
 
 #### EY 45 Policyholder income formula: when life insurance business transferred
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurance business is transferred in a transfer to which all the following apply:
+- Section EY 45: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) the transferor and the transferee, whether or not resident in New Zealand, are part of the same wholly-owned group of companies immediately before and immediately after the transfer; and
-- (b) 1 of the following is met:
-  - (i) if the transferor is resident in New Zealand, all the transferor’s life insurance business is transferred to the transferee; or
-  - (ii) if the transferor is not resident in New Zealand, all the life insurance policies offered or entered into in New Zealand that are held by the transferor are transferred to the transferee; and
-- (c) the Commissioner receives confirmation from the Government Actuary that—
-  - (i) the requirements of paragraph (b) are met; and
-  - (ii) no policyholder will be unduly disadvantaged as a result of the transfer; and
-- (d) the Commissioner is satisfied that the transfer is being undertaken for commercial reasons and that no undue tax advantage to either the transferor or the transferee will arise as a result of the transfer.
+</details>
 
-**Closing actuarial reserves**
-
-(2) In using the policyholder income formula for the income year in which the transfer occurs, the transferor must use as **closing actuarial reserves** the transferor’s actuarial reserves immediately before the transfer.
-
-**Opening actuarial reserves**
-
-(3) In using the policyholder income formula for the income year in which the transfer occurs, the transferee must use as **opening actuarial reserves** the total of—
-
-- (a) the transferee’s actuarial reserves, determined at the start of the income year; and
-- (b) the transferee’s actuarial reserves for the business or policies transferred to the transferee, determined immediately after the transfer.
-
-actuarial reserves , business , Commissioner , income year , life insurance , life insurance policy , offered or entered into in New Zealand , policyholder income formula , resident in New Zealand , wholly-owned group of companies
-
-2004 No 35 s [EY 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-### Disposal of property
+*\[Repealed\]*
 
 <a id="DLM1515963"></a>
 
 #### EY 46 Income from disposal of property
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer disposes of any property of their life insurance business.
+- Section EY 46: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Property generally**
+</details>
 
-(2) An amount that a life insurer derives from disposing of any property of their life insurance business is income of the life insurer under [section CR 1(5)](#DLM1512894) (Income of life insurer). However, if the property is a financial arrangement, subsections (3) to (5) apply instead of this subsection.
-
-**Financial arrangement: application of financial arrangements rules**
-
-(3) If the life insurer disposes of a financial arrangement to which the financial arrangements rules apply, subpart [EW](#DLM1515229) (Financial arrangements rules) applies.
-
-**Financial arrangement: application of old financial arrangements rules**
-
-(4) If the life insurer disposes of a financial arrangement to which the old financial arrangements rules apply, sections [EZ 33](#DLM1516108) to EZ 52 (which relate to the old financial arrangements rules) apply.
-
-**Financial arrangement: before old financial arrangements rules**
-
-(5) If the life insurer receives an amount on or after 1 April 1982 as repayment or partial repayment of a financial arrangement to which the old financial arrangements rules would have applied if [section EZ 45](#DLM1516132) (Application of old financial arrangements rules) had not existed, the amount is income of the life insurer.
-
-amount , business , financial arrangement , financial arrangements rules , income , life insurance , life insurer , old financial arrangements rules , pay , property
-
-2004 No 35 s [EY 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515965"></a>
 
 #### EY 47 Deductions for disposal of property
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a life insurer is allowed a deduction under [section DR 2](#DLM1514015) (Disposal of property).
+- Section EY 47: repealed, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Amount of deduction**
+</details>
 
-(2) The amount of the deduction is—
-
-- (a) the property’s acquisition value or cost; or
-- (b) the amount described in [section EZ 2(1)](#DLM1515981) (Deductions for disposal of property: 1982–83 and 1989–90 income years); or
-- (c) the amount described in [section EZ 2(2)](#DLM1515981).
-
-**Timing of deduction**
-
-(3) The life insurer is allowed the deduction in the income year in which they dispose of the property.
-
-amount , deduction , income year , life insurer , property
-
-2004 No 35 s [EY 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Non-resident life insurers
 
@@ -36128,20 +36322,28 @@ amount , deduction , income year , life insurer , property
 
 (2) The life insurer’s income from the business of providing life insurance, as determined under this section, is income derived from New Zealand.
 
-**Underwriting result and policyholder income**
+**Shareholder base and policyholder base**
 
-(3) The life insurer applies the items of the premium loading formula, the mortality profit formula, the discontinuance profit formula, and the policyholder income formula only to—
+(3) The life insurer's income and deductions are apportioned between their policyholder base or shareholder base under the provisions of this subpart to the extent to which the income or deductions relate to—
 
-- (a) the life insurance policies the life insurer, as insurer, offered or was offered or entered into in New Zealand; and
-- (b) the life reinsurance policies held by the life insurer that relate exclusively to the life insurance policies the life insurer, as insurer, offered or was offered or entered into in New Zealand.
+- (a) life insurance policies that the life insurer, as insurer, offered or was offered or entered into in New Zealand:
+- (b) life reinsurance policies held by the life insurer that relate exclusively to life insurance policies described in paragraph (a).
 
 **Other income**
 
-(4) The life insurer’s income from the business of providing life insurance, other than under a formula referred to in subsection (3), is determined only in relation to the life insurer’s New Zealand business.
+(4) The life insurer’s income from the business of providing life insurance, other than under the provisions of this subpart, is determined only in relation to the life insurer’s New Zealand business.
 
 business , discontinuance profit formula , income , income derived from New Zealand , life insurance , life insurance policy , life insurer , life reinsurance policy , mortality profit formula , New Zealand , New Zealand business , non-resident , offered or was offered or entered into , policyholder income formula , premium loading formula , resident in New Zealand
 
 2004 No 35 s [EY 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 48(3) heading: substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 48(3): substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 48(4): amended, on 1 July 2010, by [section 193(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515970"></a>
 
@@ -36242,16 +36444,16 @@ amount , deduction , financial arrangement , income year , Life Insurance Fund ,
 
 #### EZ 2 Deductions for disposal of property: 1982–83 and 1989–90 income years
 
-**[Section EY 47(2)(b)](#DLM1515965)**
+**Deduction**
 
-(1) For the purposes of [section EY 47(2)(b)](#DLM1515965) (Deductions for disposal of property), for property to which both the following apply, the amount of the deduction is the market value of the property on the last day of the 1989–90 income year:
+(1) For the purposes of this Act, for property to which both the following apply, the amount of the deduction is the market value of the property on the last day of the 1989–90 income year:
 
 - (a) the property is land or buildings acquired on or before the last day of the 1989–90 income year; and
 - (b) the profit from the property’s disposal on or before the last day of the 1989–90 income year, had it been disposed of then at a profit, would have been a capital profit or gain and not a profit on disposal of an investment subject to income tax under section 204 of the Income Tax Act 1976 (as that section was immediately before its repeal and substitution by section 13(1) of the Income Tax Amendment Act (No 2) 1990).
 
-**[Section EY 47(2)(c)](#DLM1515965)**
+**Deduction**
 
-(2) For the purposes of [section EY 47(2)(c)](#DLM1515965), for property to which both the following apply, the amount of the deduction is the specified base cost for 1983 income year property:
+(2) For the purposes of this Act, for property to which both the following apply, the amount of the deduction is the specified base cost for 1983 income year property:
 
 - (a) the property was acquired on or before the last day of the 1982–83 income year; and
 - (b) subsection (1) does not apply to the property.
@@ -36259,6 +36461,15 @@ amount , deduction , financial arrangement , income year , Life Insurance Fund ,
 amount , deduction , income year , property , specified base cost for 1983 income year property
 
 2004 No 35 s [EZ 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 2(1) heading: substituted, on 1 July 2010, by [section 194(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266306) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 2(1): amended, on 1 July 2010, by [section 194(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266306) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 2(2) heading: substituted, on 1 July 2010, by [section 194(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266306) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 2(2): amended, on 1 July 2010, by [section 194(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266306) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Petroleum mining
 
@@ -38191,6 +38402,346 @@ creditor workout , financial arrangement , IFRS , income year
 
 </details>
 
+### ***Life insurance transitional adjustment: expected death strain***
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Expected death strain formulas
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112409"></a>
+
+#### EZ 53 How expected death strain is calculated
+
+**Calculation of expected death strain: steps**
+
+(1) For an income year, the life insurer calculates their expected death strain by following these steps:
+
+- (a) first, use the relevant expected death strain formula to calculate an amount for each life insured under each life insurance policy existing at the start of the income year (*see:* subsections (2) and (3) for guidance on the relevant expected death strain formula):
+- (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
+- (c) third, add together the totals reached under paragraph (b).
+
+**Expected death strain formula (life)**
+
+(2) [Section EZ 54(1)](#DLM3112411) sets out the expected death strain formula (life). This is the formula a life insurer uses for an income year, to calculate an amount for a life insured under a life insurance policy, except to the extent to which an annuity is being paid under the policy at some time in the income year.
+
+**Expected death strain formula (active annuities)**
+
+(3) [Section EZ 54(2)](#DLM3112411) sets out the expected death strain formula (active annuities). This is the formula a life insurer uses for an income year, to calculate an amount for a life insured under a life insurance policy, to the extent to which an annuity is being paid under the policy at some time in the income year.
+
+business , income year , life insurance , life insurance policy ,  life insured , life insurer , pay
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 53: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112411"></a>
+
+#### EZ 54 Expected death strain formulas
+
+**Expected death strain formula (life)**
+
+(1) The expected death strain formula (life) is—
+
+|  |
+| --- |
+| claim probability × (opening sum assured<br> − opening actuarial reserves). |
+
+**Expected death strain formula (active annuities)**
+
+(2) The expected death strain formula (active annuities) is—
+
+|  |
+| --- |
+| claim probability × opening actuarial reserves. |
+
+**Definition of items in formulas**
+
+(3) The items in the formulas are defined in subsections (4) to (6).
+
+**Claim probability**
+
+(4) **Claim probability** is the probability of a claim arising under the policy for the life insured’s death in the income year. It is determined at the start of the income year using the same mortality assumptions as are used to calculate the life insurer’s actuarial reserves at the start of the income year. It is expressed as a decimal. Variations to **claim probability** are in [sections EZ 55(2)](#DLM3112415) and [EZ 57(2)](#DLM3112419).
+
+**Opening sum assured**
+
+(5) **Opening sum assured** is the claim that would be payable under the policy for the life insured’s death in the income year or, if no such claim would be payable, the claim that would be payable under the policy for the life insured’s survival to the relevant date or age specified in the policy. It is determined at the start of the income year. It may be zero. Variations to **opening sum assured** are in [sections EZ 56(2)](#DLM3112417), [EZ 57(3)](#DLM3112419), and [EZ 58(2)](#DLM3112421).
+
+**Opening actuarial reserves**
+
+(6) **Opening actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insured under the policy. It is determined at the start of the income year.
+
+actuarial reserves , amount , claim , income year , life insured , life insurer , pay
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 54: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112415"></a>
+
+#### EZ 55 Expected death strain formulas: option when more than 1 life insured
+
+**When this section applies**
+
+(1) This section applies when a life insurance policy covers more than 1 life insured.
+
+**Claim probability**
+
+(2) In using the relevant expected death strain formula, the life insurer may use as **claim probability** a common factor for all the lives insured under the policy.
+
+**Features of common factor**
+
+(3) The common factor must be a reasonable approximation of the average probability of a claim arising under the policy for each life insured’s death in the income year. It must be weighted as necessary to take account of—
+
+- (a) differing claims for individual lives insured under the policy; and
+- (b) differing amounts in the life insurer’s actuarial reserves for individual lives insured under the policy.
+
+actuarial reserves , amount , claim , income year , life insurance policy , life insured , life insurer
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 55: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112417"></a>
+
+#### EZ 56 Expected death strain formula (life): when annuity payable on death
+
+**When this section applies**
+
+(1) This section applies when, and to the extent to which, a life insurance policy provides for the payment of an annuity the start of which is contingent on the life insured’s death.
+
+**Opening sum assured**
+
+(2) In using the expected death strain formula (life), the life insurer uses as **opening sum assured** the present value (net) of the annuity. The present value (net) is determined—
+
+- (a) at the start of the income year; and
+- (b) on the assumption that the life insured died at the start of the income year; and
+- (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
+
+actuarial reserves , income year , life insurance policy , life insured , life insurer payment present value (net)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 56: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112419"></a>
+
+#### EZ 57 Expected death strain formulas: when annuity payable on survival to date or age specified in policy
+
+**When this section applies**
+
+(1) This section applies when, and to the extent to which, a life insurance policy provides for the payment of an annuity the start of which is contingent on the life insured’s survival to the relevant date or age specified in the policy.
+
+**Claim probability**
+
+(2) In using the relevant expected death strain formula, the life insurer must use **claim probability** as defined in [section EZ 54(4)](#DLM3112411), without regard to the fact that the payment of the annuity is not contingent on the life insured’s death.
+
+**Opening sum assured**
+
+(3) In using the expected death strain formula (life), the life insurer must use as **opening sum assured** the present value (net) of the annuity. The present value (net) is determined—
+
+- (a) at the relevant date or age specified in the policy; and
+- (b) on the assumption that the life insured survived to the date or age; and
+- (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
+
+actuarial reserves , income year , life insurance policy , life insured , life insurer , pay payment present value (net)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 57: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112421"></a>
+
+#### EZ 58 Expected death strain formula (life): when partial reinsurance exists
+
+**When this section applies**
+
+(1) This section applies when a life insurer has partial life reinsurance.
+
+**Opening sum assured**
+
+(2) In using the expected death strain formula (life), the life insurer must reduce **opening sum assured** by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
+
+claim , life insurance policy , life insured , life insurer , life reinsurance policy , partial reinsurance
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 58: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Actuarial reserves
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112424"></a>
+
+#### EZ 59 Meaning of actuarial reserves
+
+**Actuarial reserves generally**
+
+(1) For the purposes of [sections EZ 53 to EZ 58](#DLM3112409), **actuarial reserves** means a life insurer’s reserves as calculated under [section EZ 60](#DLM3112429).
+
+**Closing actuarial reserves for annuities**
+
+(2) For the purposes of the item **closing actuarial reserves** in [section EY 31(3)](#DLM1515888) (Annuities), **closing actuarial reserves (active annuities)** means a life insurer's opening actuarial reserves under [section EZ 54(6)](#DLM3112411) for a life insurance policy, to the extent to which an annuity is being paid under the policy where the life insured dies in the income year for which the formula in section EY 31 is applied. Where the life insured survives to the end of that income year, the **closing actuarial reserves (active annuities)** is zero.
+
+**Link between actuarial reserves and life insurer**
+
+(3) Actuarial reserves, for a life insurer at any time, means the life insurer’s actuarial reserves at that time.
+
+actuarial reserves , life insurance policy , life insurer
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 59: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112429"></a>
+
+#### EZ 60 Actuarial reserves: calculation
+
+**Calculation by actuary**
+
+(1) The life insurer’s actuarial reserves must be actuarially determined.
+
+**All reserves or 1 or more amounts**
+
+(2) The actuary may calculate—
+
+- (a) the actuarial reserves for all the life insurance policies for which the life insurer is the insurer; or
+- (b) the amount in the life insurer’s actuarial reserves for 1 or more life insurance policies for which the life insurer is the insurer.
+
+**Interest, mortality, and other assumptions and bases of calculation**
+
+(3) The actuary must do the calculation using interest, mortality, and other assumptions and bases of calculation that—
+
+- (a) are based on the same principles as those used in the actuarial advice on which the following are calculated:
+  - (i) the level of surplus funds available to the life insurer for allotment or payment to shareholders or policyholders; or
+  - (ii) the level of surplus funds available to the life insurer, if a superannuation scheme, for allotment to objects of the scheme other than the object of providing for members’ benefits; and
+- (b) are likely to produce a reasonable estimation of the future experience of the life insurer in relation to life insurance policies of which the life insurer is the insurer, having regard to the past experience of the life insurer in relation to life insurance policies of which the life insurer was the insurer; and
+- (c) conform with commercially acceptable practice.
+
+**Reserves for policy never negative**
+
+(4) The amount in the actuarial reserves for a life insurance policy must never be negative.
+
+**Reserves for all policies never less than total of surrender values**
+
+(5) The actuarial reserves at any time must not be less than the total of the surrender values of all the life insurance policies they cover at that time.
+
+**Reserves for policies same at end of one, and start of next, income year**
+
+(6) The amount in the actuarial reserves for life insurance policies at the start of an income year is the same as the amount in the actuarial reserves for the life insurance policies at the end of the previous income year.
+
+**Effect of partial reinsurance**
+
+(7) The actuarial reserves of a life insurer who has partial life reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
+
+actuarial reserves , actuary , amount , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance payment shareholder , superannuation scheme
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 60: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Entry to new life insurance regime: transitional and miscellaneous provisions**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112432"></a>
+
+#### EZ 61 Allowance for cancelled amount: spreading
+
+**Policyholder base allowable deduction**
+
+(1) For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the **deduction amount**) is included as their policyholder base allowable deduction for the income year, if––
+
+- (a) the life insurer has no taxable income, other than in relation to its policyholder base, for the tax year corresponding to the income year, and no taxable income, other than in relation to its policyholder base, for every earlier tax year going back to, and including, the tax year that corresponds with the income year that includes 1 July 2010; and
+- (b) the deduction amount is stated in the notice and it is equal to or less than the least of the following:
+  - (i) the available tax loss for the tax year that corresponds with the income year, before applying this section; and
+  - (ii) the available concession amount for the income year, described in subsection (2); and
+  - (iii) the amount that would be the life insurer's schedular policyholder base income for the income year, before applying this section for the year.
+
+**Available concession amount**
+
+(2) For the purposes of subsection (1), the available concession amount for the income year is a positive amount calculated using the formula—
+
+|  |
+| --- |
+| base concession amount − used. |
+|  |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **base concession amount** is the lesser of the following:
+  - (i) the cancelled amount described in [section IT 1](#DLM1517837) (Cancellation of life insurer's policyholder net losses); and
+  - (ii) the amount of available tax loss for the tax year that corresponds with the income year that includes 1 July 2010, before applying this section for the year:
+- (b) **used** is the total amount of policyholder base allowable deductions that have arisen under this section for income years before the income year.
+
+amount , Commissioner , income year , life insurer , net loss , policyholder base , policyholder base allowable deduction , return of income , schedular policyholder base income , tax loss , tax year , taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 61: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3112435"></a>
+
+#### EZ 62 Reinsurance transition: life financial reinsurance may be life reinsurance
+
+(1) If a life contract that is entered into before a life insurer's reinsurance grandparenting start day would be a contract for life financial reinsurance but for this section, then it is treated as life reinsurance, instead of life financial reinsurance, for the period starting on the reinsurance grandparenting start day, and ending on the earlier of,––
+
+- (a) the last day of the term of the contract, as that term is stated in the contract before the reinsurance grandparenting start day; and
+- (b) the day 5 years after the reinsurance grandparenting start day.
+
+**Meaning of reinsurance grandparenting start day**
+
+(2) **Reinsurance grandparenting start day** means––
+
+- (a) 1 July 2010, if the life insurer does not have an early life regime application day; or
+- (b) a life insurer's early life regime application day, if the life insurer has an early life regime application day.
+
+early life regime application day , income year , life financial reinsurance , life insurer , life reinsurance , reinsurance grandparenting start day
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 62: inserted, on 1 July 2010, by [section 199(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400494)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 <a id="DLM3066600"></a>
 
 #### EZ 63 Disposal and acquisition upon entry
@@ -38210,7 +38761,7 @@ creditor workout , financial arrangement , IFRS , income year
 
 (3) Property that is an interest in a PIE that is not a listed PIE is excluded from the disposal and re-acquisition described in subsection (2).
 
-actuarial reserves , amount , dispose early life regime application day income year , life insurer , listed PIE , market value , PIE portfolio-listed company
+actuarial reserves , amount , dispose , early life regime application day , income year , life insurer , listed PIE , market value , PIE portfolio-listed company
 
 <details><summary>Amendment history</summary>
 
@@ -53594,7 +54145,7 @@ company , consolidated group , group of companies , tax loss
 
 **Policyholder net losses**
 
-(3) The general rules do not apply to a life insurer’s policyholder net loss under [section EY 43(10)](#DLM1515935) (Policyholder income formula). The provision that deals with this net loss is [section IT 1](#DLM1517837) (Life insurers’ policyholder net losses).
+(3) *\[Repealed\]*
 
 **Investment funds’ excess expenditure**
 
@@ -53627,7 +54178,7 @@ company , consolidated group , group of companies , tax loss
 
 (10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
-amount , associated person , attributed CFC net loss , FIF net loss , LAQC , life insurer , loss-attributing qualifying company , loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , policyholder net loss , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
+amount , associated person , attributed CFC net loss , FIF net loss , LAQC , loss-attributing qualifying company , loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
 
 2004 No 35 ss DV 5(4)(b), DV 7(2), EY 42(10), HG 16, IE 1(2BB), (2C), IE 3(5), IE 4(6), IG 4(4), IG 5(4), IG 7(2), (3), IH 1, IH 2(1), IH 3–IH 5, II 1(1), (2)
 
@@ -53636,14 +54187,18 @@ amount , associated person , attributed CFC net loss , FIF net loss , LAQC , lif
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 59(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(3): repealed, on 1 July 2010, by [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by [section 59(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **life insurer**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **loss balance**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **policyholder net loss**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 296(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **provisional tax**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **ring-fenced tax loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -53658,6 +54213,7 @@ amount , associated person , attributed CFC net loss , FIF net loss , LAQC , lif
 
 (1) For the purposes of [section BC 7](#DLM1512351) (Income tax liability of person with schedular income), a person must not take a tax loss into account in calculating a schedular income tax liability for a tax year for income described in the following paragraphs of the definition of **schedular income**:
 
+- (aa) paragraph (a), which relates to life insurers' schedular policyholder base income; or
 - (a) *\[Repealed\]*
 - (b) paragraph (f), for non-resident passive income described in [section RB 3](#DLM1519791) (Schedular income tax liability for filing taxpayers for non-resident passive income); or
 - (c) paragraph (g), which relates to non-resident shippers; or
@@ -53672,13 +54228,15 @@ amount , associated person , attributed CFC net loss , FIF net loss , LAQC , lif
 
 (3) This section overrides sections [IA 3](#DLM1517691) to IA 7.
 
-company , general insurance , group of companies , income , insurer , non-resident , non-resident entertainer , non-resident passive income , schedular income , schedular income tax liability , tax loss , tax year
+company , general insurance , group of companies , income , insurer , non-resident , non-resident entertainer , non-resident passive income , schedular income , schedular income tax liability , schedular policyholder base income , tax loss , tax year
 
 2004 No 35 s [ID 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section IA 8(1)(aa): inserted, on 1 July 2010, by [section 297(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 8(1)(a): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 297(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 8 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 297(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -55228,55 +55786,61 @@ loss balance , mining company , tax year
 
 <a id="DLM1517836"></a>
 
-### Subpart IT Life insurers’ net losses
-
-<a id="DLM1517837"></a>
-
-#### IT 1 Life insurers’ policyholder net losses
-
-**Amounts available**
-
-(1) In calculating their policyholder base income tax liability for a tax year, a life insurer may use an amount of a policyholder net loss carried forward from an earlier tax year. The policyholder net loss includes an unused policyholder net loss determined under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).
-
-**Loss carried forward**
-
-(1B) If a life insurer has a balance of a policyholder net loss remaining for a tax year after the uses described in this section, the balance, including all unused amounts from earlier tax years, is carried forward to the next tax year as a policyholder net loss carried forward.
-
-**Treatment as tax loss component**
-
-(1C) For the purposes of the application of [section IA 10](#DLM1517713) (Amended assessments), a policyholder net loss under this section is treated as if it were a tax loss component.
-
-**Use of policyholder net losses**
-
-(2) A life insurer may use a policyholder net loss only for the purpose of calculating their policyholder base income tax liability.
-
-**Restrictions on use**
-
-(2B) A life insurer must not use a policyholder net loss to reduce a net loss of another life insurer in a tax year except as described in subsection (3).
-
-**Transfer of life insurance business**
-
-(3) If a life insurer transfers their life insurance business to another company in the way described in [section EY 45(1)](#DLM1515958) (Policyholder income formula: when life insurance business transferred), the life insurer may choose to have their policyholder net loss for the tax year of the transfer treated as the other company’s policyholder net loss instead of their own. This subsection applies to both a policyholder net loss calculated for a tax year and a loss balance carried forward to a tax year.
-
-**Notifying Commissioner**
-
-(4) If the life insurer chooses to have the policyholder net loss treated as the other company’s policyholder net loss, they must notify the Commissioner of their election.
-
-amount , business , Commissioner , company , life insurance , life insurer , loss balance , notify , policyholder base income tax liability , policyholder net loss , tax loss , tax loss component , tax year
-
-2004 No 35 ss [II 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4), II 3
+### Subpart IT Cancellation of life insurer's losses
 
 <details><summary>Amendment history</summary>
 
-- Section IT 1(1) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(1): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(1C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(1C): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(2B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1(2B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 72(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IT 1 list of defined terms **tax loss component**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Subpart IT: substituted, on 1 July 2010, by [section 307(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400824) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517837"></a>
+
+#### IT 1 Cancellation of life insurer's policyholder net losses
+
+**What this section applies to**
+
+(1) This section applies to the amount of a life insurer's tax loss to be carried forward to the tax year corresponding to the income year that includes 1 July 2010 (the **tax year**), to the extent to which the amount (the **cancelled amount**) would be a ring-fenced tax loss for policyholder net losses under [section IA 7(3)](#DLM1517705) (Restrictions relating to ring-fenced losses) if the enactment of the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) were ignored.
+
+**Cancellation of life insurer's policyholder net losses**
+
+(2) The cancelled amount—
+
+- (a) is removed from the life insurer's available tax loss for the tax year, except as provided by [section EY 5(2)](#DLM1515776) (Part-year tax calculations) for the first part-year; and
+- (b) must not be subtracted from the life insurer's net income under [section BC 5](#DLM1512344) (Taxable income) for the tax year, except as provided by [section EY 5(2)](#DLM1515776) for the first part-year; and
+- (c) is not a tax loss component on and after 1 July 2010; and
+- (d) is cancelled on and after 1 July 2010.
+
+available tax loss , income year , life insurer , net income , policyholder net loss , ring-fenced tax loss , tax loss , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IT 1: substituted, on 1 July 2010, by [section 307(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400824) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3113300"></a>
+
+#### IT 2 Cancellation of life insurer's tax loss when allowed into policyholder base
+
+**What this section applies to**
+
+(1) This section applies to the amount of a life insurer's tax loss to be carried forward to a tax year corresponding to an income year that includes 1 July 2010 and later tax years.
+
+**Cancellation of life insurer's tax loss**
+
+(2) When the life insurer has for an income year a policyholder base allowable deduction as provided by [section EZ 61](#DLM3112432) (Allowance for cancelled amount: spreading), an equal amount—
+
+- (a) is removed from the life insurer's available tax loss for the tax year corresponding to the income year; and
+- (b) must not be subtracted from the life insurer's net income under [section BC 5](#DLM1512344) for the tax year; and
+- (c) is not a tax loss component; and
+- (d) is cancelled.
+
+available tax loss , income year , life insurer , net income , policyholder base allowable deduction , tax loss , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IT 2: added, on 1 July 2010, by [section 307(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400824) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -55834,6 +56398,39 @@ Commissioner , family scheme income , tax credit , tax year
 Commissioner , non-resident withholding tax , tax credit , tax year
 
 2004 No 35 ss [LD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), MD 1
+
+<a id="DLM3113000"></a>
+
+#### LA 8B General rules particular to life insurers
+
+**Apportionment**
+
+(1) For the purposes of this subpart, a life insurer’s total tax credit is apportioned between their policyholder base and shareholder base, to the extent to which [section EY 4](#DLM1515774) (Apportionment of income of particular source or nature, and of tax credits) applies and apportions the credit.
+
+**Unsatisfied income tax liability**
+
+(2) Despite [section LA 3](#DLM1517897),—
+
+- (a) a life insurer has an unsatisfied income tax liability to the extent to which—
+  - (i) the tax credit apportioned to their policyholder base is less than their schedular income tax liability for schedular policyholder base income (the **policyholder base income tax liability**):
+  - (ii) the tax credit apportioned to their shareholder base is less than their income tax liability for the tax year, calculating their income tax liability (the **shareholder base income tax liability**) as if they only had shareholder base income and allowable deductions:
+- (b) the amount of unsatisfied income tax liability is the total of the difference, if any, described in paragraph (a)(i) and the difference, if any, described in paragraph (a)(ii):
+- (c) the amount of unsatisfied income tax liability under paragraph (b) is satisfied when the life insurer pays their terminal tax for the tax year.
+
+**Use of credits**
+
+(3) Despite [section LA 4](#DLM1517899),—
+
+- (a) if the tax credit apportioned to the policyholder base or the shareholder base is greater than the relevant base income tax liability described in subsection (2)(a)(i) or (ii), the tax credit is used, in the order prescribed in [section LA 4(1)](#DLM1517899), to satisfy the relevant base income tax liability. There is no cross-crediting:
+- (b) tax credits not used under paragraph (a) are treated as remaining tax credits referred to in [section LA 4(2)](#DLM1517899) and the life insurer must deal with the credits under [section LA 5](#DLM1517901).
+
+income tax liability , life insurer , policyholder base , schedular policyholder base income , shareholder base , shareholder base allowable deduction , shareholder base income , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LA 8B: inserted, on 1 July 2010, by [section 310(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400833) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517909"></a>
 
@@ -56985,19 +57582,22 @@ amount , assessable income , attributing interest , credit transfer notice , div
 
 **When this section applies**
 
-(1) This section applies when a person described in subsection (2) has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits).
+(1) This section applies when––
+
+- (a) a person described in subsection (2) has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits):
+- (b) a life insurer has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for their shareholder base.
 
 **Certain persons only**
 
-(2) The person referred to in subsection (1) must be—
+(2) The person referred to in subsection (1)(a) must be—
 
-- (a) a company; or
+- (a) a company that is not a life insurer; or
 - (b) a trustee (other than the Maori trustee); or
 - (c) a Maori authority.
 
 **Calculating amount of tax loss component**
 
-(3) The person has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
+(3) The person or the life insurer, as applicable, has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
 
 ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.l_spt.le_s.le_2_ssg.148_ss.3_eqn.149_gph.150_v1.jpg)
 
@@ -57005,16 +57605,56 @@ amount , assessable income , attributing interest , credit transfer notice , div
 
 (4) In the formula,—
 
-- (a) **person’s remaining credit** is the amount of the tax credit remaining for the tax year under [section LA 5(4)](#DLM1517901):
+- (a) **person’s remaining credit** is the amount of the tax credit remaining for the tax year under [section LA 5(4)](#DLM1517901), but, for a life insurer, only to the extent to which the amount is for their shareholder base:
 - (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part [A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-amount , company , corresponding income year , income tax , Maori authority , tax loss component , tax year , trustee
+amount , company , corresponding income year , income tax , life insurer , Maori authority , shareholder base , tax loss component , tax year , trustee
 
 2004 No 35 ss [GC 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5), (9), GC 23, GC 24, LB 2(2B), (3)
 
 <details><summary>Amendment history</summary>
 
+- Section LE 2(1) heading: substituted, on 1 July 2010, by [section 325(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(1): substituted, on 1 July 2010, by [section 325(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(2): amended, on 1 July 2010, by [section 325(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(2)(a): amended, on 1 July 2010, by [section 325(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(3): amended, on 1 July 2010, by [section 325(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(4)(a): amended, on 1 July 2010, by [section 325(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(4)(b): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 2 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 325(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2 list of defined terms **shareholder base**: inserted, on 1 July 2010, by [section 325(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400862) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3113117"></a>
+
+#### LE 2B Use of remaining credits by life insurer on policyholder base
+
+**When this section applies**
+
+(1) This section applies to a life insurer who has an amount of tax credit remaining for a tax year (the **surplus credit year**) under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits), but only to the extent to which the amount is for their policyholder base.
+
+**Policyholder base allowable deduction**
+
+(2) The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula––
+
+|  |  |
+| --- | --- |
+|  | policyholder remaining credit |
+| policyholder rate. |  |
+
+**Definition of items in formula**
+
+(3) In the formula,––
+
+- (a) **policyholder remaining credit** is the amount of the tax credit remaining for the surplus credit year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for the life insurer's policyholder base:
+- (b) **policyholder rate** is the basic rate of income tax set out in schedule 1, part A, [clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+amount , deduction , income tax , income year , life insurer , policyholder base , policyholder base allowable deduction , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LE 2B: inserted, on 1 July 2010, by [section 326(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400863) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -57024,7 +57664,7 @@ amount , company , corresponding income year , income tax , Maori authority , ta
 
 **When this section applies**
 
-(1) This section applies when a person other than a person referred to in [section LE 2(2)](#DLM1518028) has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits).
+(1) This section applies when a person other than a person referred to in [section LE 2(2)](#DLM1518028) or a life insurer has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits).
 
 **Amount carried forward**
 
@@ -57034,9 +57674,16 @@ amount , company , corresponding income year , income tax , Maori authority , ta
 
 (3) The person’s credit is reduced by an amount equal to the amount carried forward and extinguished by the Commissioner under [section 177C](../1994/166-tax-administration-act-1994.md#DLM358357) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-amount , Commissioner , tax credit , tax year
+amount , Commissioner , life insurer , tax credit , tax year
 
 2004 No 35 ss LB 1(1)(hb), LB 2(2B), (3B), (3C)
+
+<details><summary>Amendment history</summary>
+
+- Section LE 3(1): amended, on 1 July 2010, by [section 327(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400869) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 3 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 327(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400869) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518036"></a>
 
@@ -62501,13 +63148,13 @@ memorandum account
 
 (1) The following accounts are dealt with in this Part
 
-- (a) an imputation credit account, *see*subparts [OB](#DLM1518694) and OP:
-- (b) a foreign dividend payment (FDP) account, *see*subparts [OC](#DLM1518962) and OP:
-- (c) a conduit tax relief (CTR) account, *see*subparts [OD](#DLM1519096) and OP:
-- (d) a branch equivalent tax account, *see*subparts [OE](#DLM1519177) and OP:
-- (e) an available subscribed capital (ASC) account, *see*subpart [OF](#DLM1519260):
-- (f) a policyholder credit account, *see*subparts [OJ](#DLM1519284) and OP:
-- (g) a Maori authority credit account, *see*subpart [OK](#DLM1519338).
+- (a) an imputation credit account, *see* subparts [OB](#DLM1518694) and OP:
+- (b) a foreign dividend payment (FDP) account, *see* subparts [OC](#DLM1518962) and OP:
+- (c) a conduit tax relief (CTR) account, *see* subparts [OD](#DLM1519096) and OP:
+- (d) a branch equivalent tax account, *see* subparts [OE](#DLM1519177) and OP:
+- (e) an available subscribed capital (ASC) account, *see* subpart [OF](#DLM1519260):
+- (f) *\[Repealed\]*
+- (g) a Maori authority credit account, *see* subpart [OK](#DLM1519338).
 
 **Role of accounts**
 
@@ -62532,6 +63179,12 @@ memorandum account
 ASC account , branch equivalent tax account , Commissioner , CTR account , FDP account , imputation credit account , Maori authority credit account , memorandum account , policyholder credit account , tax year
 
 2004 No 35 ss ME 1(1), ME 3(1), ME 10(1), (1A)–(1C), ME 15, ME 17(1), ME 20, ME 21(1), ME 22(1), ME 25, ME 26(2), ME 40, MF 1(1), MF 3(1), MF 6, MF 7(1), MF 11(1), MF 12(1), MG 2(1), MG 3(1), MG 12, MG 13(1), MG 14(1), MG 15(1), MI 2(1), (4), MI 3(1), MI 14, MI 17(1), MI 18(1), MJ 1(1), MJ 3(1), MJ 8, MK 1(1), MK 3(1), MK 9
+
+<details><summary>Amendment history</summary>
+
+- Section OA 2(1)(f): repealed, on 1 July 2010, by [section 372(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400921) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518637"></a>
 
@@ -62585,7 +63238,8 @@ company , consolidated group , memorandum account
 (2) A credit is an **imputation credit** if it is an amount—
 
 - (a) set out in any of sections [OA 7](#DLM1518661), OB 4 to OB 29, and OP 7 to OP 27:
-- (b) described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups.
+- (b) described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups:
+- (c) credited under [section OZ 18](#DLM3067300) (Credit-back of PCA balance).
 
 **FDP credits**
 
@@ -62624,17 +63278,7 @@ company , consolidated group , memorandum account
 
 **Policyholder credits**
 
-(7) A credit is a **policyholder credit** if it is an amount,—
-
-- (a) for a policyholder credit account (PCA) company,—
-  - (i) set out in any of sections [OA 7](#DLM1518661) and OJ 3 to OJ 7:
-  - (ii) described in a row of table O13: policyholder credits:
-- (b) for a PCA person,—
-  - (i) set out in any of sections [OA 7](#DLM1518661), OJ 14, and OJ 15:
-  - (ii) described in a row of table O15: person’s policyholder credits:
-- (c) for a consolidated group with a policyholder credit account,—
-  - (i) set out in any of sections [OA 7](#DLM1518661) and OP 110 to OP 114:
-  - (ii) described in a row of table O27: policyholder credits of consolidated groups.
+(7) *\[Repealed\]*
 
 **Maori authority credits**
 
@@ -62643,7 +63287,17 @@ company , consolidated group , memorandum account
 - (a) set out in any of sections [OA 7](#DLM1518661) and OK 2 to OK 9:
 - (b) described in a row of table O17: Maori authority credits.
 
-amount , ASC credit , BETA company , BETA person , branch equivalent tax credit , CTR credit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP credit , imputation credit , Maori authority credit , memorandum account , PCA company , PCA person , policyholder credit
+amount , ASC credit , BETA company , BETA person , branch equivalent tax credit , CTR credit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP credit , imputation credit , Maori authority credit , memorandum account , PCA company , PCA person
+
+<details><summary>Amendment history</summary>
+
+- Section OA 5(2)(b): amended, on 1 July 2010, by [section 373(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(2)(c): added, on 1 July 2010, by [section 373(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(7) heading: repealed, on 1 July 2010, pursuant to [section 373(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(7): repealed, on 1 July 2010, by [section 373(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5 list of defined terms **policyholder credit**: repealed, on 1 July 2010, by [section 373(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518651"></a>
 
@@ -62697,17 +63351,7 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 
 **Policyholder debits**
 
-(7) A debit is a **policyholder debit** if it is an amount,—
-
-- (a) for a PCA company,—
-  - (i) set out in any of sections [OA 7](#DLM1518661) and OJ 8 to OJ 11:
-  - (ii) described in a row of table O14: policyholder debits:
-- (b) for a PCA person,—
-  - (i) set out in any of sections [OA 7](#DLM1518661) and OJ 16 to OJ 18:
-  - (ii) described in a row of table O16: person’s policyholder debits:
-- (c) for a consolidated group with a policyholder credit account,—
-  - (i) set out in any of sections [OA 7](#DLM1518661), OP 115, and OP 116:
-  - (ii) described in a row of table O28: policyholder debits of consolidated groups.
+(7) *\[Repealed\]*
 
 **Maori authority debits**
 
@@ -62716,7 +63360,15 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 - (a) set out in any of sections [OA 7](#DLM1518661) and OK 10 to OK 18:
 - (b) described in a row of table O18: Maori authority debits.
 
-amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , CTR debit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP debit , imputation debit , Maori authority debit , memorandum account , PCA company , PCA person , policyholder debit
+amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , CTR debit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP debit , imputation debit , Maori authority debit , memorandum account , PCA company , PCA person
+
+<details><summary>Amendment history</summary>
+
+- Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to [section 374(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6(7): repealed, on 1 July 2010, by [section 374(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms **policyholder debit**: repealed, on 1 July 2010, by [section 374(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Opening balances
 
@@ -62740,10 +63392,7 @@ amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , 
   - (ii) of a BETA person, the first day of the income year; or
   - (iii) of a consolidated BETA group, the first day of the tax year:
 - (e) for an ASC account, the first day of the tax year:
-- (f) for a policyholder credit account—
-  - (i) of a PCA company, the first day of the tax year; or
-  - (ii) of a PCA person, the first day of the income year; or
-  - (iii) of a consolidated group, the first day of the tax year:
+- (f) *\[Repealed\]*
 - (g) for a Maori authority credit account, the first day of the tax year.
 
 **First year**
@@ -62754,9 +63403,16 @@ amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , 
 - (b) when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see*[section OP 3(3)](#DLM1519416):
 - (c) to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see*[section OP 4](#DLM1519418) (Resident imputation subgroups).
 
-ASC account , BETA company , BETA person , branch equivalent tax account , company , CTR account , consolidated BETA account , consolidated group , consolidated imputation group , FDP account , imputation credit account , imputation group , income year , Maori authority credit account , memorandum account , PCA company , PCA person , policyholder credit account , resident imputation subgroup , tax year , trans-Tasman imputation group
+ASC account , BETA company , BETA person , branch equivalent tax account , company , CTR account , consolidated BETA account , consolidated group , consolidated imputation group , FDP account , imputation credit account , imputation group , income year , Maori authority credit account , memorandum account , PCA company , PCA person , resident imputation subgroup , tax year , trans-Tasman imputation group
 
 2004 No 35 ss ME 3(2), ME 10(1A)–(1C), (2), ME 17(2), ME 22(2), ME 26(1), MF 3(2), MF 8(1), MF 12(2), MG 3(2), MG 13(3), MI 3(2), MI 15, MJ 3(2), MK 3(2)
+
+<details><summary>Amendment history</summary>
+
+- Section OA 7(2)(f): repealed, on 1 July 2010, by [section 375(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7 list of defined terms **policyholder credit account**: repealed, on 1 July 2010, by [section 375(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Shareholder continuity requirements
 
@@ -63278,6 +63934,20 @@ consolidated imputation group , ICA company , imputation credit account , memora
 
 2004 No 35 s [ME 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM3113400"></a>
+
+#### OB 3B General rule for life insurer's policyholder base
+
+An imputation credit does not arise in relation to a life insurer's policyholder base. Similarly, an imputation debit does not arise in relation to a life insurer's policyholder base.
+
+imputation credit , imputation debit , life insurer , policyholder base
+
+<details><summary>Amendment history</summary>
+
+- Section OB 3B: inserted, on 1 July 2010, by [section 380(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400929) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Imputation credits
 
 <a id="DLM1518705"></a>
@@ -63298,7 +63968,7 @@ consolidated imputation group , ICA company , imputation credit account , memora
 
 - (a) a transfer from a tax pooling account to a tax account with the Commissioner; or
 - (b) income tax paid on income derived when the company is not an ICA company; or
-- (c) income tax paid by a life insurer to satisfy its policyholder base income tax liability; or
+- (c) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (d) income tax paid under sections [LA 2](#DLM1517895) and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
 - (e) income tax paid under [subpart LA](#DLM1517892) and [section LF 1](#DLM1518066) (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
 - (eb) income tax paid by a tax credit under [subpart LA](#DLM1517892) and [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (which relate to tax credits for research development and their use); or
@@ -63315,16 +63985,20 @@ consolidated imputation group , ICA company , imputation credit account , memora
 
 (5) No amount may give rise to more than 1 imputation credit.
 
-amount , branch equivalent tax account , category A income , Commissioner , company , tax credit , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , policyholder base income tax liability , provisional tax , tax account with the Commissioner , tax pooling account , tax year , trustee
+amount , branch equivalent tax account , category A income , Commissioner , company , tax credit , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , provisional tax , schedular income tax liability , schedular policyholder base income , tax account with the Commissioner , tax pooling account , tax year , trustee
 
 2004 No 35 s [ME 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (1C), (2)(a)
 
 <details><summary>Amendment history</summary>
 
+- Section OB 4(3)(c): substituted, on 1 July 2010, by [section 381(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(c): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 86](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226573) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 381(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 381(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by [section 494](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172830) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 4 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 381(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -63449,7 +64123,7 @@ amount , Commissioner , ICA company , imputation credit , return of income , tax
 
 **Credit**
 
-(1) An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under [section RA 9(1)(b)](#DLM1519743) (Treatment of amounts withheld as received) as derived by the company.
+(1) An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under [section RA 9(1)(b)](#DLM1519743) (Treatment of amounts withheld as received) as derived by the company other than as policyholder base income.
 
 **Table reference**
 
@@ -63459,9 +64133,16 @@ amount , Commissioner , ICA company , imputation credit , return of income , tax
 
 (3) The credit date is the day the amount of tax is withheld.
 
-amount , amount of tax , ICA company , imputation credit , resident passive income , resident withholding tax , RWT
+amount , amount of tax , ICA company , imputation credit , policyholder base income , resident passive income , resident withholding tax , RWT
 
 2004 No 35 s [ME 4(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(g)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 8(1): amended, on 1 July 2010, by [section 382(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400933) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 8 list of defined terms **policyholder base income**: inserted, on 1 July 2010, by [section 382(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400933) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518716"></a>
 
@@ -63678,21 +64359,13 @@ amount , ICA company , imputation credit , imputation credit account , qualifyin
 
 #### OB 17 ICA transfer from policyholder credit account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) An ICA company has an imputation credit for an amount equal to the amount of a debit under [section OJ 9](#DLM1519306) (PCA transfer to imputation credit account) for a transfer of a credit balance from its policyholder credit account.
+- Section OB 17: repealed, on 1 July 2010, by [section 386(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400941) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 15 (transfer from policyholder credit account). The policyholder debit in subsection (1) is referred to in table O14: policyholder debits, row 3 (transfer to imputation credit account).
-
-**Credit date**
-
-(3) The credit date is the day the amount is transferred.
-
-amount , ICA company , imputation credit , policyholder credit account
-
-2004 No 35 s [ME 4(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(h)
+*\[Repealed\]*
 
 <a id="DLM1518734"></a>
 
@@ -64036,6 +64709,7 @@ amount , Commissioner , company , ICA company , imputation debit , notify , prov
 (2) A debit under subsection (1) does not include—
 
 - (a) a refund of income tax paid for a period when the company was not an ICA company; or
+- (ab) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (b) a refund of income tax paid before a debit arises under [section OB 41](#DLM1518791), but only to the extent to which the amount of the refund is less than the amount of the debit; or
 - (c) a refund under subpart [LP](#DLM1518277) (Tax credits for supplementary dividends) because the supplementary dividend generating the refund was paid before a debit arises under [section OB 41](#DLM1518791), but only to the extent to which the amount of the refund is less than the amount of the debit.
 
@@ -64068,14 +64742,18 @@ amount , Commissioner , company , ICA company , imputation debit , notify , prov
 
 (7) This section does not apply to an amount that gives rise to a debit under [section OB 37](#DLM1518780).
 
-amount , company , ICA company , imputation debit , income tax , pay , shareholder , supplementary dividend , tax year
+amount , company , ICA company , imputation debit , income tax , life insurer , pay , schedular income tax liability , schedular policyholder base income , shareholder , supplementary dividend , tax year
 
 2004 No 35 s [ME 5(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(e)
 
 <details><summary>Amendment history</summary>
 
+- Section OB 32(2)(ab): inserted, on 1 July 2010, by [section 388(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 388(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 388(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 388(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 388(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 388(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -64207,6 +64885,30 @@ amount , ICA company , imputation credit , imputation credit account , imputatio
 <details><summary>Amendment history</summary>
 
 - Section OB 35(4)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400945) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3113445"></a>
+
+#### OB 35B ICA debit for transfer from tax pooling account for policyholder base liability
+
+**Debit**
+
+(1) An ICA company has an imputation debit for the amount transferred from a tax pooling account to their tax account with the Commissioner, to the extent to which the company is a life insurer, and the amount satisfies its schedular income tax liability for schedular policyholder base income or its income tax liability for a life fund PIE that is a multi-rate PIE.
+
+**Table reference**
+
+(2) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 7B (debit for transfer from tax pooling account for policyholder base liability).
+
+**Debit date**
+
+(3) The debit date is the last day of the tax year.
+
+ICA company , imputation credit , imputation debit , life insurer , schedular income tax liability , schedular policyholder base income , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section OB 35B: inserted, on 1 July 2010, by [section 392(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400946) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -64576,73 +65278,27 @@ amount , basic rate , ICA company , imputation debit , master fund , tax year
 
 <a id="DLM1518825"></a>
 
-#### OB 47 ICA transfer to policyholder credit account
+#### OB 47 Debit for policyholder base imputation credits
 
-**Election**
+**Debit**
 
-(1) An ICA company that is also a policyholder credit account (PCA) company may, for a tax year,—
+(1) An ICA company has an imputation debit for the amount of an imputation credit attached to a dividend derived by the company, to the extent to which it is derived by it as a life insurer and apportioned to their policyholder base.
 
-- (a) choose to transfer some or all of a credit balance in the company’s imputation credit account to the company’s policyholder credit account; or
-- (b) be treated as choosing to transfer an imputation credit to the policyholder credit account.
+**Table reference**
 
-**Debit and credit**
+(2) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 20 (debit for policyholder base imputation credits).
 
-(2) A credit balance or credit transferred under this section is—
+**Debit date**
 
-- (a) an imputation debit in the company’s imputation credit account; and
-- (b) a policyholder credit under [section OJ 3](#DLM1519293) (PCA transfer from imputation credit account) in the company’s policyholder credit account.
+(3) The debit date is the last day of the tax year.
 
-**Table references**
+ICA company , imputation credit , imputation debit , life insurer , policyholder base , tax year
 
-(3) The imputation debit in subsection (2) is referred to in table O2: imputation debits, row 20 (transfer to policyholder credit account). The policyholder credit in subsection (2) is referred to in table O13: policyholder credits, row 2 (transfer from imputation credit account).
+<details><summary>Amendment history</summary>
 
-**Method of election**
+- Section OB 47: substituted, on 1 July 2010, by [section 396(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400950) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(4) The company makes the election by recording the balance transferred as—
-
-- (a) a debit in the company’s imputation credit account; and
-- (b) a credit in the company’s policyholder credit account.
-
-**Election for some credits**
-
-(5) The company must make the election no later than the last day of the tax year for an amount of the credit balance that arises in the following circumstances:
-
-- (a) the company has adopted a non-standard accounting year; and
-- (b) during the tax year the company derives a dividend that gives rise to a credit in the company’s imputation credit account under—
-  - (i) [section OB 9](#DLM1518716) (table O1: imputation credits, row 7 (dividend derived with imputation credit)); or
-  - (ii) [section OB 10](#DLM1518718) (table O1: imputation credits, row 8 (dividend derived with FDP credit)); and
-- (c) the credit is included in the credit balance because it has not been used, and no loss of shareholder continuity as required by [section OA 8](#DLM1518664) (Shareholder continuity requirements for memorandum accounts) has occurred.
-
-**Mandatory transfer for company with non-standard accounting year**
-
-(6) Despite the absence of an election during the tax year, a company that has adopted a non-standard accounting year is treated as having chosen at the end of the tax year to transfer the credit described in subsection (7) from the imputation credit account to the policyholder credit account.
-
-**Credit**
-
-(7) The company is treated as having made an election for a tax year to the extent to which—
-
-- (a) during the tax year, or no later than the end of the accounting year corresponding with the tax year, a credit arises under—
-  - (i) [section OB 4](#DLM1518705) (table O1: imputation credits row 2 (payment of tax)) for a payment of provisional tax; or
-  - (ii) [section OB 11](#DLM1518720) (table O1: imputation credits row 9 (payment of FDP)) for a payment of FDP; and
-- (b) during the tax year, the credit has not been cancelled by a later debit arising under—
-  - (i) [section OB 32](#DLM1518766) (table O2: imputation debits row 4 (refund of income tax)) for a refund of provisional tax paid during the accounting year:
-  - (ii) [section OB 36](#DLM1518778) (table O2: imputation debits row 8 (refund of FDP)) for a refund of FDP paid during the accounting year; and
-- (c) the credit has not been included in a credit balance transferred by an election under subsection (4).
-
-**Ordering rule**
-
-(8) For the purpose of determining under subsection (7)(b) whether a debit has cancelled a credit, debits are treated as cancelling credits in the order in which the credits arise.
-
-**Credit and debit dates**
-
-(9) The credit dates and debit dates for the credit balance and credit transferred are—
-
-- (a) the day of election for the credit balance transferred under subsection (4); and
-- (b) the last day of the tax year for a credit that the company is treated as having chosen under subsection (5) to transfer.
-
-accounting year , amount , dividend , FDP , FDP credit , ICA company , imputation credit , imputation credit account , imputation debit , income tax , non-standard accounting year , pay , PCA company , policyholder credit , policyholder credit account , provisional tax , shareholder , tax year
-
-2004 No 35 ss [ME 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b), ME 7
+</details>
 
 <a id="DLM1518827"></a>
 
@@ -65872,7 +66528,7 @@ Table O1
 | 12 | Additional income tax payable when company leaves wholly-owned group | day of payment | section OB 14 |
 | 13 | Additional income tax when company joins wholly-owned group | day of payment | section OB 15 |
 | 14 | Attribution for personal services if company is not qualifying company | 31 March | section OB 16 |
-| 15 | Transfer from policyholder credit account | day of transfer | section OB 17 |
+| 15 | *\[Repealed\]* |  |  |
 | 16 | Transfer from ASC account | day of transfer | section OB 18 |
 | 17 | Transfer from master fund by company | day of transfer | section OB 19 |
 | 18 | Maori authority credit attached to day of distribution | day of distribution | section OB 20 |
@@ -65894,6 +66550,7 @@ Table O1
 - Table O1 row 7B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 399(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 399(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 14: amended (with effect on 1 April 2008), on 6 October 2009, by [section 399(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O1 row 15: repealed, on 1 July 2010, by [section 399(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -65910,6 +66567,7 @@ Table O2
 | 5 | Overpaid income tax applied to meet another tax liability | day of application | section OB 33 |
 | 6 | Refund from tax pooling account | day of refund | section OB 34 |
 | 7 | Transfer of entitlement to another person in tax pooling account | set out in section OB 35 | section OB 35 |
+| 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | [section OB 35B](#DLM3113445) |
 | 8 | Refund of FDP when not FDPA company | day of refund | section OB 36 |
 | 9 | Transfer, refund, or use of tax credit | day of transfer, refund, or use | [section OB 37](#DLM1518780) |
 | 10 | Overpaid FDP applied to satisfy liability when not FDPA company | day of application | section OB 38 |
@@ -65922,7 +66580,7 @@ Table O2
 | 17 | Transfer for debit balance when company leaves wholly-owned group | day on which company leaves group | section OB 44 |
 | 18 | Redemption debit for unit trust or group investment fund for income year | day on which return of income for income year is filed | section OB 45 |
 | 19 | Transfer from member fund to master fund | 31 March | section OB 46 |
-| 20 | Transfer to company's policyholder credit account | set out in section OB 47 | section OB 47 |
+| 20 | Debit for policyholder base imputation credits | 31 March | [section OB 47](#DLM1518825) |
 | 21 | Credit balance when Maori authority credit account starts | day of becoming Maori authority | section OB 48 |
 | 22 | Credit attached to replacement payment paid by company under share-lending arrangement | day of payment | section OB 49 |
 | 23 | Credit attached to dividend paid to company shown in returning share transfer | day of payment | section OB 50 |
@@ -65938,9 +66596,11 @@ Table O2
 
 <details><summary>Amendment history</summary>
 
+- Table O2 row 7B: inserted, on 1 July 2010, by [section 400(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 400(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 400(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 14: amended (with effect on 1 April 2008), on 7 December 2009, by [section 88](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516265) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Table O2 row 20: substituted, on 1 July 2010, by [section 400(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -66015,6 +66675,20 @@ amount , assessable income , company , dividend , exempt income , FDP account , 
 consolidated group , FDP account , FDPA company , memorandum account
 
 2004 No 35 s [MG 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4)
+
+<a id="DLM3113512"></a>
+
+#### OC 2B General rule for life insurer's policyholder base
+
+An FDP credit does not arise in relation to a life insurer's policyholder base. Similarly, an FDP debit does not arise in relation to a life insurer's policyholder base.
+
+FDP credit , FDP debit , life insurer , policyholder base
+
+<details><summary>Amendment history</summary>
+
+- Section OC 2B: inserted, on 1 July 2010, by [section 402(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400961) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518968"></a>
 
@@ -66424,65 +67098,27 @@ amount , CTR account , CTR credit , FDP account , FDP credit , FDP debit , FDPA 
 
 <a id="DLM1519004"></a>
 
-#### OC 20 FDPA transfer to policyholder credit account
+#### OC 20 Debit for policyholder base FDP credits
 
-**Election**
+**Debit**
 
-(1) An FDPA company that is also a policyholder credit account (PCA) company may, for a tax year,—
+(1) An FDP company has an FDP debit for the amount of an FDP credit attached to a dividend derived by the company, to the extent to which it is derived by it as a life insurer and apportioned to their policyholder base.
 
-- (a) choose to transfer some or all of a credit balance in the company’s FDP account to its policyholder credit account; or
-- (b) be treated as choosing to transfer a credit in the FDP account to the policyholder credit account.
+**Table reference**
 
-**Debit and credit**
+(2) The FDP debit in section (1) is referred to in table O4: FDP debits, row 9 (debit for policyholder base FDP credits).
 
-(2) The credit balance or the amount of the credit transferred is—
+**Debit date**
 
-- (a) an FDP debit; and
-- (b) a policyholder credit under [section OJ 4](#DLM1519295) (PCA transfer from FDP account).
+(3) The debit date is the last day of the tax year.
 
-**Method of election**
+FDP company FDP credit , FDP debit , life insurer , policyholder base , tax year
 
-(3) The FDPA company makes the election by recording the amount transferred as—
+<details><summary>Amendment history</summary>
 
-- (a) a debit in the FDP account; and
-- (b) a credit in the policyholder credit account.
+- Section OC 20: substituted, on 1 July 2010, by [section 410(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400971) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Scope of election**
-
-(4) If the credit balance in subsection (1)(a) includes an FDP credit under [section OC 7](#DLM1518977), the company must make the election under subsection (1) no later than the end of the tax year in which the debit date for the transfer of the FDP credit occurs.
-
-**Mandatory transfer**
-
-(5) In the absence of an election under subsection (1)(a), an FDPA company is treated as having chosen to transfer a credit balance that includes an FDP credit under [section OC 6](#DLM1518975) during the tax year when the FDP credit has not been cancelled by a later FDP debit under [section OC 14](#DLM1518992) before the end of the company’s accounting year corresponding to the tax year.
-
-**Cancellation order**
-
-(6) For the purposes of subsection (5), debits are treated as reducing credits in the order in which the credits arise.
-
-**Table references**
-
-(7) The table references are as follows:
-
-- (a) the FDP debit in subsection (2)(a) is referred to in table O4: FDP debits, row 9 (transfer to policyholder credit account):
-- (b) the policyholder credit in subsection (2)(b) is referred to in table O13: policyholder credits, row 3 (transfer from FDP account):
-- (c) the FDP credit in subsection (4) is referred to in table O3: FDP credits, row 4 (dividend derived with FDP credit):
-- (d) the FDP credit in subsection (5) is referred to in table O3: FDP credits, row 2 (payment of FDP):
-- (e) the FDP debit in subsection (5) is referred to in table O4: FDP debits, row 3 (refund of FDP).
-
-**CTR companies**
-
-(8) Despite subsection (1), an FDPA company that is also a CTR company may not choose to make the transfer.
-
-**Credit and debit dates**
-
-(9) The credit dates and the debit dates for the credit balance and the credits transferred are—
-
-- (a) the day of election for the credit balance transferred at the company’s election under subsection (1); and
-- (b) the last day of the tax year for a credit that the company is treated under subsection (5) as having chosen to transfer.
-
-accounting year , amount , CTR company , dividend , FDP , FDP account , FDP credit , FDP debit , FDPA company , pay , PCA company , policyholder credit , policyholder credit account , tax year
-
-2004 No 35 ss [MG 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b), MG 7
+</details>
 
 <a id="DLM1519006"></a>
 
@@ -66542,44 +67178,13 @@ amount , benchmark dividend , dividend , FDP account , FDP credit , FDP debit , 
 
 #### OC 23 FDPA breach of FDP ratio by PCA company
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for a tax year for an amount described in subsection (2) when—
+- Section OC 23: repealed, on 1 July 2010, by [section 411(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400974) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) the company is also a PCA company; and
-- (b) the company is not also a CTR company; and
-- (c) during the tax year the company pays a dividend with an FDP credit attached; and
-- (d) the dividend does not result from an election by—
-  - (i) a statutory producer board under sections [OB 73](#DLM1518899) to OB 75 (which relate to producer boards’ notional distributions); or
-  - (ii) a co-operative company under sections [OB 78](#DLM1518932) to OB 80 (which relate to co-operative companies’ notional distributions); and
-- (e) a positive amount exists for the total amount of the company’s policyholder income and policyholder net loss for the tax year under the policyholder base calculation for each tax year of the FDP reference period; and
-- (f) the shareholder FDP ratio for the FDP reference period is more than the policyholder FDP ratio.
+</details>
 
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 12 (breach of FDP ratio by PCA company).
-
-**Amount of debit**
-
-(3) The amount of the debit is—
-
-- (a) the maximum deficit debit if the credit balance in the FDP account at the end of the tax year, but before the debit arises, is more than the maximum deficit debit; or
-- (b) the reduced deficit debit if paragraph (a) does not apply.
-
-**Consolidated group**
-
-(4) This section applies, modified as necessary, to a consolidated group with a policyholder credit account as if the group were a single company. In the application of this section to the group,—
-
-- (a) the definition of the item **total credits** in the definition of **policyholder FDP ratio** in [section OC 37(3)](#DLM1519066) is read as referring to a transfer under [section FM 30(3) and (4)](#DLM1516711) (Application of certain provisions to consolidated groups) to the group’s policyholder credit account; and
-- (b) a dividend paid between group companies is disregarded.
-
-**Debit date**
-
-(5) The debit date is the last day of the tax year.
-
-amount , company , CTR company , consolidated group , co-operative company , dividend , FDP , FDP account , FDP credit , FDP debit , FDP ratio , FDP reference period , FDPA company , income tax , maximum deficit debit , PCA company , policyholder base , policyholder credit account , policyholder FDP ratio , policyholder income , policyholder net loss , reduced deficit debit , shareholder , shareholder FDP ratio , statutory producer board , tax year
-
-2004 No 35 ss [MG 5(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(e), MG 8B, MG 16A(1B)
+*\[Repealed\]*
 
 <a id="DLM1519018"></a>
 
@@ -66960,155 +67565,71 @@ company , consolidated FDP group , FDPA company , further income tax , income ta
 
 ### Some definitions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 <a id="DLM1519055"></a>
 
 #### OC 35 Meaning of FDP reference period
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies for the purposes of sections [OC 23](#DLM1519014) and OC 36 to OC 39.
+- Section OC 35: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Meaning**
+</details>
 
-(2) **FDP reference period**, for an FDPA company, means the period comprising the tax year and the longest period of consecutive tax years in which the FDPA company did not pay a dividend with an FDP credit attached that—
-
-- (a) starts on or after the debit date for the debit; and
-- (b) ends on the last day of the tax year that falls before the tax year in which the dividend referred to in [section OC 23(1)(c)](#DLM1519014) is paid.
-
-dividend , FDP credit , FDPA company , pay , tax year
-
-2004 No 35 ss MG 8B(4), OB 1 **DWP reference period**
+*\[Repealed\]*
 
 <a id="DLM1519058"></a>
 
 #### OC 36 Meaning of maximum deficit debit
 
-**When this section applies**
-
-(1) This section applies for the purposes of [section OC 23](#DLM1519014).
-
-**Meaning**
-
-(2) **Maximum deficit debit** means the amount calculated using the formula—
-
-(shareholder ratio – policyholder ratio) × net result × (1 – tax rate).
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **shareholder ratio** is an FDPA company’s shareholder FDP ratio for the FDP reference period:
-- (b) **policyholder ratio** is the company’s policyholder FDP ratio for the FDP reference period:
-- (c) **net result** is the amount of the company’s policyholder income less its policyholder net losses for the FDP reference period under the policyholder base calculation for each tax year:
-- (d) **tax rate** is the basic rate of income tax set out in—
-  - (i) schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
-  - (ii) schedule 1, part A, clause 7 if the company is a Maori authority.
-
-amount , basic rate , FDP reference period , income tax , Maori authority , policyholder base , policyholder FDP ratio , policyholder income , policyholder net loss , shareholder FDP ratio , tax year
-
-2004 No 35 ss MG 8B(4), OB 1 **maximum deficit debit**
-
 <details><summary>Amendment history</summary>
 
-- Section OC 36(3)(d)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 36: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519066"></a>
 
 #### OC 37 Meaning of policyholder FDP ratio
 
-**When this section applies**
-
-(1) This section applies for the purposes of sections [OC 23](#DLM1519014) and OC 36.
-
-**Meaning**
-
-(2) **Policyholder FDP ratio** means the ratio of credits to the underlying amount that is calculated using the formula—
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.o_spt.oc_sg.750_s.oc_37_ssg.760_ss.2_eqn.761_gph.762_v1.jpg)
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **total credits** is the total policyholder credits under [section OJ 4](#DLM1519295) (PCA transfer from FDP account) (table O13: policyholder credits, row 3 (transfer from FDP account)) in an FDPA company’s policyholder credit account during the FDP reference period:
-- (b) **net result** is the amount of the company’s policyholder income less the amount of policyholder net losses for the FDP reference period under the policyholder base calculation for each tax year:
-- (c) **tax rate** is the basic rate of income tax set out in—
-  - (i) schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
-  - (ii) schedule 1, part A, clause 7 if the company is a Maori authority.
-
-amount , basic rate , FDP reference period , FDPA company , income tax , Maori authority , policyholder base , policyholder credit , policyholder credit account , policyholder income , policyholder net loss , tax year
-
-2004 No 35 ss MG 8B(4), OB 1 **policyholder DWP ratio**
-
 <details><summary>Amendment history</summary>
 
-- Section OC 37(3)(c)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 37: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519074"></a>
 
 #### OC 38 Meaning of reduced deficit debit
 
-**When this section applies**
-
-(1) This section applies for the purposes of [section OC 23](#DLM1519014).
-
-**Meaning**
-
-(2) **Reduced deficit debit** means the amount calculated for a tax year using the formula—
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.o_spt.oc_sg.750_s.oc_38_ssg.766_ss.2_eqn.767_gph.768_v2.jpg)
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **balance** is the credit balance in an FDPA company’s FDP account at the end of the previous tax year:
-- (b) **FDPC** is the total amount of all FDP credits attached to dividends paid by the company during the FDP reference period:
-- (c) **dividends** is the total amount of all dividends paid by the company during the FDP reference period:
-- (d) **PCAC** is the total amount of policyholder credits under [section OJ 4](#DLM1519295) (PCA transfer from FDP account) (table O13: policyholder credits, row 3 (transfer from FDP account)) in the company’s policyholder credit account during the FDP reference period:
-- (e) **net result** is the amount of the company’s policyholder income less the amount of policyholder net losses for the FDP reference period under the policyholder base calculation for each tax year:
-- (f) **tax rate** is the basic rate of income tax set out in—
-  - (i) schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
-  - (ii) schedule 1, part A, clause 7 if the company is a Maori authority.
-
-amount , basic rate , dividend , FDP account , FDP credit , FDP reference period , FDPA company , income tax , Maori authority , pay , policyholder base , policyholder credit , policyholder credit account , policyholder income , policyholder net loss , tax year
-
-2004 No 35 ss MG 8B(4), OB 1 **reduced deficit debit**
-
 <details><summary>Amendment history</summary>
 
-- Section OC 38(3)(f)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 38: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519085"></a>
 
 #### OC 39 Meaning of shareholder FDP ratio
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies for the purposes of sections [OC 23](#DLM1519014) and OC 36.
+- Section OC 39: repealed, on 1 July 2010, by [section 418(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Meaning**
+</details>
 
-(2) **Shareholder FDP ratio** means the ratio of the credits to the underlying amount that is calculated using the formula—
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.o_spt.oc_sg.750_s.oc_39_ssg.772_ss.2_eqn.773_gph.774_v1.jpg)
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **credits attached** is the total amount of all FDP credits attached to dividends paid by an FDPA company during the FDP reference period:
-- (b) **total dividends** is the total amount of all dividends paid by the company during the FDP reference period.
-
-amount , dividend , FDP credit , FDP reference period , pay
-
-2004 No 35 ss MG 8B(4), OB 1 **shareholder DWP ratio**
+*\[Repealed\]*
 
 ### Table O3: FDP credits
 
@@ -67147,7 +67668,7 @@ amount , dividend , FDP credit , FDP reference period , pay
 | 6 | FDP credit attached to dividend and shown in credit transfer notice | day of payment | section OC 17 |
 | 7 | Transfer of closing credit balance to companyy's imputation credit account | 31 March | section OC 18 |
 | 8 | Transfer of credit balance to company's conduit tax relief account | 31 March | section OC 19 |
-| 9 | Transfer of credit balance to company's policyholder credit account | set out in section 20 | section OC 20 |
+| 9 | Debit for policyholder base FDP credits | 31 March | [section OC 20](#DLM1519004) |
 | 10 | Transfer of credit to group FDP account | credit date under in group account | section OC 21 |
 | 11 | Debit for breach of FDP ratio | 31 March | section OC 22 |
 | 12 | Breach of FDP ratio by FDPA company that is also PCA company | 31 March | section OC 23 |
@@ -67158,6 +67679,7 @@ amount , dividend , FDP credit , FDP reference period , pay
 <details><summary>Amendment history</summary>
 
 - Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 420(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O4 row 9: substituted, on 1 July 2010, by [section 420(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O4 row 13: amended (with effect on 1 April 2008), on 7 December 2009, by [section 90](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516267) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -68768,588 +69290,331 @@ amount , ASC account , ASC account company , ASC debit , ICA company , imputatio
 
 ### Subpart OJ Policyholder credit accounts (PCA)
 
+<details><summary>Amendment history</summary>
+
+- Subpart OJ: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Introductory provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519286"></a>
 
 #### OJ 1 General rules for companies and other persons with policyholder credit accounts
 
-**PCA company**
+<details><summary>Amendment history</summary>
 
-(1) A company resident in New Zealand and carrying on a life insurance business is a policyholder credit account (PCA) company.
+- Section OJ 1: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**PCA person**
+</details>
 
-(2) A person other than a PCA company who carries on a life insurance business and has policyholder income to which [section CR 1(4)](#DLM1512894) (Income of life insurer) applies, may choose to have a policyholder credit account.
-
-**General rules: PCA company**
-
-(3) The general rules on memorandum accounts set out in sections [OA 2](#DLM1518635) and OA 3 (which relate to the treatment of memorandum accounts) apply to a PCA company’s policyholder credit account.
-
-**General rules: PCA person**
-
-(4) Sections [OA 2](#DLM1518635) and OA 3 apply to a PCA person and their policyholder credit account as if references in those sections to a tax year were references to an income year.
-
-business , company , income year , life insurance , memorandum account , PCA company , PCA person , policyholder credit account , policyholder income , resident in New Zealand , tax year
-
-2004 No 35 ss [ME 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), ME 21, ME 22(1)
+*\[Repealed\]*
 
 ### Companies with policyholder credit accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Introductory provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519290"></a>
 
 #### OJ 2 Policyholder credit accounts of companies
 
-**Accounts**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company must maintain a policyholder credit account for a tax year. The account is a record of policyholder credits and policyholder debits that arise in the account during the tax year.
+- Section OJ 2: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Credits**
+</details>
 
-(2) Credits to the account may include a transfer of an amount from the PCA company’s imputation credit account or foreign dividend payment (FDP) account.
-
-**Debits**
-
-(3) Debits to the account may include a credit balance applied to satisfy a PCA company’s policyholder base income tax liability.
-
-**Consolidated groups**
-
-(4) A consolidated group has a policyholder credit account if a group company is a PCA company.
-
-**Credit and debits arising in group accounts**
-
-(5) Certain credits and debits arise in the policyholder credit account of the group and not in the account of a group company.
-
-amount , consolidated group , FDP account , imputation credit account , PCA company , policyholder base income tax liability , policyholder credit , policyholder credit account , policyholder debit , tax year
-
-2004 No 35 ss [ME 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), ME 17(1), ME 27(1), (3)
+*\[Repealed\]*
 
 ### Policyholder credits of PCA company
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519293"></a>
 
 #### OJ 3 PCA transfer from imputation credit account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company has a policyholder credit for an amount equal to the amount of an imputation debit, as applicable,—
+- Section OJ 3: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) under [section OB 47](#DLM1518825) (ICA transfer to policyholder credit account) if the company is not part of a consolidated group; or
-- (b) under [section OP 44](#DLM1519503) (Consolidated ICA transfer to policyholder credit account) if the company is part of a consolidated imputation group.
+</details>
 
-**Table references**
-
-(2) The table references are as follows:
-
-- (a) the policyholder credit in subsection (1) is referred to in table O13: policyholder credits, row 2 (transfer from imputation credit account):
-- (b) the imputation debit in subsection (1)(a) is referred to in table O2: imputation debits, row 20 (transfer to policyholder credit account):
-- (c) the imputation debit in subsection (1)(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 18 (transfer to policyholder credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date recorded for the transfer in the imputation credit account.
-
-amount , consolidated group , imputation credit account , imputation debit , PCA company , policyholder credit
-
-2004 No 35 ss [ME 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), ME 18(1)(a), (2)(a)
+*\[Repealed\]*
 
 <a id="DLM1519295"></a>
 
 #### OJ 4 PCA transfer from FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company has a policyholder credit for an amount equal to the amount of an FDP debit under [section OC 20](#DLM1519004) (FDPA transfer to policyholder credit account) for the transfer of a credit balance or the amount of a credit from the company’s FDP account.
+- Section OJ 4: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The policyholder credit in subsection (1) is referred to in table O13: policyholder credits, row 3 (transfer from FDP account). The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 9 (transfer to policyholder credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date recorded for the transfer in the FDP account.
-
-amount , FDP account , FDP debit , PCA company , policyholder credit
-
-2004 No 35 s [ME 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b)
+*\[Repealed\]*
 
 <a id="DLM1519297"></a>
 
 #### OJ 5 PCA transfer of life insurance business
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a PCA company or a PCA person transfers a life insurance business to another PCA company.
+- Section OJ 5: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Credit**
+</details>
 
-(2) The PCA company that is the transferee has a policyholder credit for an amount equal to an amount of a policyholder debit under [section OJ 11](#DLM1519310).
-
-**Table reference**
-
-(3) The policyholder credit in subsection (2) is referred to in table O13: policyholder credits, row 4 (transfer of life insurance business).
-
-**Credit date**
-
-(4) The credit date is the day the life insurance business is transferred.
-
-amount , business , life insurance , PCA company , PCA person , policyholder credit , policyholder credit account , policyholder debit
-
-2004 No 35 s [ME 18(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(c)
+*\[Repealed\]*
 
 <a id="DLM1519299"></a>
 
 #### OJ 6 PCA credit for maximum deficit in FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company has a policyholder credit for a tax year for an amount equal to the amount of an FDP debit—
+- Section OJ 6: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) that arises in the company’s FDP account under [section OC 23](#DLM1519014) (FDPA breach of FDP ratio by PCA company); and
-- (b) whose amount is calculated under sections [OC 23](#DLM1519014) and OC 36 (Meaning of maximum deficit debit).
+</details>
 
-**Table references**
-
-(2) The policyholder credit in subsection (1) is referred to in table O13: policyholder credits, row 5 (credit for maximum deficit in FDP account). The FDP debit in subsection (1)(a) is referred to in table O4: FDP debits, row 12 (breach of FDP ratio by PCA company).
-
-**Credit date**
-
-(3) The credit date is the last day of the tax year.
-
-amount , FDP account , FDP debit , FDP ratio , PCA company , policyholder credit , tax year
-
-2004 No 35 s ME 18(1)(bb), (2)(bb)
+*\[Repealed\]*
 
 <a id="DLM1519301"></a>
 
 #### OJ 7 PCA credit for reduced deficit in FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company has a policyholder credit for a tax year for an amount equal to the amount of an FDP debit—
+- Section OJ 7: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) that arises in the company’s FDP account under [section OC 23](#DLM1519014) (FDPA breach of FDP ratio by PCA company); and
-- (b) whose amount is calculated under sections [OC 23](#DLM1519014) and OC 38 (Meaning of reduced deficit debit).
+</details>
 
-**Table references**
-
-(2) The policyholder credit in subsection (1) is referred to in table O13: policyholder credits, row 6 (credit for reduced deficit in FDP account). The FDP debit in subsection (1)(a) is referred to in table O4: FDP debits, row 12 (breach of FDP ratio by PCA company).
-
-**Credit date**
-
-(3) The credit date is the last day of the tax year.
-
-amount , FDP account , FDP debit , FDP ratio , PCA company , policyholder credit , tax year
-
-2004 No 35 s ME 18(1)(bc), (2)(bb)
+*\[Repealed\]*
 
 ### Policyholder debits of PCA company
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519304"></a>
 
 #### OJ 8 PCA payment of tax relating to policyholder base
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company may choose that some or all of a credit balance in the company’s policyholder credit account is treated as applied to satisfy—
+- Section OJ 8: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a policyholder base income tax liability of the company; or
-- (b) a provisional tax liability of the company for its policyholder base.
+</details>
 
-**Manner of election**
-
-(2) A company makes an election under subsection (1) by recording as a debit the balance applied to satisfy the policyholder base income tax liability or policyholder base provisional tax.
-
-**Effect of election**
-
-(3) As a result of an election under this section,—
-
-- (a) a policyholder debit arises in the company’s policyholder credit account; and
-- (b) the company’s liability for the income tax or provisional tax is satisfied.
-
-**Table reference**
-
-(4) The policyholder debit in subsection (3) is referred to in table O14: policyholder debits, row 2 (payment of tax relating to policyholder base).
-
-**Debit date**
-
-(5) The debit date is the last day of the company’s income year corresponding to the tax year for which the policyholder base income tax liability or policyholder base provisional tax arises.
-
-amount , income tax , income year , pay , PCA company , policyholder base , policyholder base income tax liability , policyholder credit account , policyholder debit , provisional tax , tax year
-
-2004 No 35 ss [ME 18(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4)(a), ME 19(1), (2)
+*\[Repealed\]*
 
 <a id="DLM1519306"></a>
 
 #### OJ 9 PCA transfer to imputation credit account
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company may choose to treat some or all of a credit balance in the company’s policyholder credit account as transferred to an imputation credit account. Subsection (2) overrides this subsection.
+- Section OJ 9: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Exclusion**
+</details>
 
-(2) An election under subsection (1) excludes an amount that arises when—
-
-- (a) the company has adopted a non-standard accounting year; and
-- (b) during the accounting year, the company has made an election that means the credit balance includes a credit under [section OJ 3](#DLM1519293) or OJ 4; and
-- (c) the election would result in a debit to the policyholder credit account during the tax year that corresponds to the accounting year.
-
-**Debit and credit**
-
-(3) The amount of the credit balance transferred is—
-
-- (a) a debit in the company’s policyholder credit account; and
-- (b) a credit under, as applicable,—
-  - (i) [section OB 17](#DLM1518732) (ICA transfer from policyholder credit account) in the company’s imputation credit account; or
-  - (ii) [section OP 20](#DLM1519451) (Consolidated ICA transfer from group company’s policyholder credit account) in the consolidated imputation group’s imputation credit account.
-
-**Table references**
-
-(4) The table references are as follows:
-
-- (a) the policyholder debit in subsection (3)(a) is referred to in table O14: policyholder debits, row 3 (transfer to imputation credit account):
-- (b) the imputation credit in subsection (3)(b)(i) is referred to in table O1: imputation credits, row 15 (transfer from policyholder credit account):
-- (c) the imputation credit in subsection (3)(b)(ii) is referred to in table O19: imputation credits of consolidated imputation groups, row 15 (transfer from company’s policyholder credit account).
-
-**Credit balance reduced**
-
-(5) Despite subsection (2)(b), the credit balance includes a credit that is cancelled by a later debit to the account. Whether a debit cancels a credit is determined by treating a debit as offsetting a credit in the order in which credits arise in the account.
-
-**Other accounts**
-
-(6) The company may treat the amount of a credit balance that can be transferred as transferred to—
-
-- (a) the company’s imputation credit account; or
-- (b) the imputation credit account of an imputation group, if the company is part of the group.
-
-**Manner of election**
-
-(7) The company makes the election by recording the amount of the credit balance transferred as—
-
-- (a) a debit in the company’s policyholder credit account; and
-- (b) a credit in the imputation credit account of, as applicable,—
-  - (i) the company; or
-  - (ii) the imputation group.
-
-**Debit date**
-
-(8) The debit date is the day of election.
-
-accounting year , amount , consolidated imputation group , FDP account , imputation credit , imputation credit account , imputation group , non-standard accounting year , PCA company , policyholder credit , policyholder credit account , tax year
-
-2004 No 35 ss ME 18(3)(b), (4)(b), ME 19(3)–(6)
+*\[Repealed\]*
 
 <a id="DLM1519308"></a>
 
 #### OJ 10 PCA transfer to group account
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company has a policyholder debit in a tax year for an amount equal to the amount of a policyholder credit under [section OP 112](#DLM1519697) (Consolidated PCA group company’s credit) for a credit transferred to the policyholder credit account of the consolidated group of which the company is part.
+- Section OJ 10: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The policyholder debit in subsection (1) is referred to in table O14: policyholder debits, row 4 (transfer to group account). The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 4 (group company’s credit).
-
-**Debit date**
-
-(3) The debit date is the credit date recorded in the group account for the transfer.
-
-amount , consolidated group , PCA company , policyholder credit , policyholder credit account , policyholder debit , tax year
-
-2004 No 35 s [ME 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519310"></a>
 
 #### OJ 11 PCA company’s transfer of life insurance business
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA company may choose to transfer a credit balance in the company’s policyholder credit account to another person on the transfer of the company’s life insurance business to—
+- Section OJ 11: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) another PCA company; or
-- (b) a PCA person.
+</details>
 
-**Requirements**
-
-(2) A PCA company may make an election under subsection (1) if—
-
-- (a) the transfer meets the requirements of [section EY 45(1)](#DLM1515958) (Policyholder income formula: when life insurance business transferred); and
-- (b) after the transfer, the company is no longer required to maintain a policyholder credit account.
-
-**Debit**
-
-(3) As a result of the election, the PCA company that is the transferor has a debit for the amount of the credit balance transferred under subsection (1).
-
-**Table reference**
-
-(4) The policyholder debit in subsection (3) is referred to in table O14: policyholder debits, row 5 (transfer of life insurance business).
-
-**Manner of election**
-
-(5) The company makes the election by recording the amount of the credit balance transferred as a debit in the company’s policyholder credit account.
-
-**Debit date**
-
-(6) The debit date is the day the life insurance business is transferred.
-
-amount , business , life insurance , PCA company , PCA person , policyholder credit , policyholder credit account , policyholder debit
-
-2004 No 35 ss [ME 18(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4)(c), ME 19A
+*\[Repealed\]*
 
 ### Persons with policyholder credit accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519314"></a>
 
 #### OJ 12 Choosing to become PCA person
 
-**Notifying Commissioner**
+<details><summary>Amendment history</summary>
 
-(1) A person who is eligible under [section OJ 1(2)](#DLM1519286) and who chooses to be a PCA person must notify the Commissioner of their election—
+- Section OJ 12: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) no later than 21 days after the election; or
-- (b) by a later date if the Commissioner allows.
+</details>
 
-**Effect of election**
-
-(2) A PCA person must maintain the policyholder credit account referred to in [section OJ 1(2)](#DLM1519286) from the start of the income year in which the PCA person makes the election.
-
-Commissioner , income year , notify , PCA person , policyholder credit account
-
-2004 No 35 s [ME 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)
+*\[Repealed\]*
 
 <a id="DLM1519316"></a>
 
 #### OJ 13 Choosing to stop being PCA person
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA person may choose to stop being a PCA person.
+- Section OJ 13: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**When election made**
+</details>
 
-(2) An election under subsection (1) may be made only in an income year that is later than the income year in which the person chooses to become a PCA person.
-
-**When person’s status as PCA person ends**
-
-(3) The person ends their status as a PCA person from the start of the income year following the year of election but only if they file an annual PCA return for the year of election in the time allowed by [section 66(3)](../1994/166-tax-administration-act-1994.md#DLM351828) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
-
-annual PCA return , Commissioner , income year , PCA person
-
-2004 No 35 s [ME 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4)
+*\[Repealed\]*
 
 ### Policyholder credits of PCA person
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519319"></a>
 
 #### OJ 14 PCA person’s equivalent credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA person has a policyholder credit for an equivalent credit, described in a row of table O1: imputation credits, that would arise in the imputation credit account of an imputation credit account (ICA) company if that company were carrying on the person’s life insurance business.
+- Section OJ 14: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Determining credits arising**
+</details>
 
-(2) The following paragraphs apply to determine what are the equivalent credits:
-
-- (a) a credit under the following sections and described in the following rows of table O1: imputation credits, is excluded:
-  - (i) [section OB 9](#DLM1518716) (ICA dividend derived with imputation credit) row 7 (dividend derived with imputation credit):
-  - (ii) [section OB 10](#DLM1518718) (ICA dividend derived with FDP credit) row 8 (dividend derived with FDP credit):
-  - (iii) [section OB 17](#DLM1518732) (ICA transfer from policyholder credit account) row 15 (transfer from policyholder credit account):
-- (b) a credit under [section OB 4](#DLM1518705) (ICA payment of tax) must not be more than the income tax liability that would arise if—
-  - (i) the person’s only activity related to life insurance policies offered or entered into in New Zealand; and
-  - (ii) [section RF 2(4)](#DLM1520312) (Non-resident passive income) is disregarded.
-
-**Table references**
-
-(3) The policyholder credit in subsection (1) is referred to in table O15: person’s policyholder credits, row 2 (treatment of imputation credit account). The imputation credit in subsection (2)(b) is referred to in table O1: imputation credits, row 2 (payment of tax).
-
-**Credit date**
-
-(4) The credit date is—
-
-- (a) the same as the credit date for the equivalent credit; and
-- (b) the day the relevant dividend is paid if the equivalent credit is for income tax treated as paid by the person under [section LE 1](#DLM1518026), LF 1, or OE 19 (which relate to imputation credits, FDP credits, and foreign tax paid on branch equivalent income).
-
-business , dividend , FDP credit , ICA company , imputation credit account , income tax , income tax liability , life insurance , life insurance policy , offered or entered into in New Zealand , pay , PCA person , policyholder credit
-
-2004 No 35 s [ME 23(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(a), (3), (6)(a)
+*\[Repealed\]*
 
 <a id="DLM1519321"></a>
 
 #### OJ 15 PCA person’s credit for transfer of life insurance business
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a PCA company or a PCA person transfers a life insurance business to another PCA person.
+- Section OJ 15: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Credit**
+</details>
 
-(2) The PCA person who is the transferee has a policyholder credit for an amount equal to an amount of a policyholder debit under [section OJ 18](#DLM1519328).
-
-**Table reference**
-
-(3) The policyholder credit in subsection (2) is referred to in table O15: person’s policyholder credits, row 3 (transfer of life insurance business).
-
-**Credit date**
-
-(4) The credit date is the day the life insurance business is transferred.
-
-amount , business , life insurance , PCA company , PCA person , policyholder credit , policyholder debit
-
-2004 No 35 s [ME 23(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b)
+*\[Repealed\]*
 
 ### Policyholder debits of PCA person
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519324"></a>
 
 #### OJ 16 PCA person’s payment of tax relating to policyholder base
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA person may choose that some or all of the credit balance in the person’s policyholder credit account is applied to satisfy—
+- Section OJ 16: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a policyholder base income tax liability of the person; or
-- (b) a provisional tax liability of the person for the person’s policyholder base.
+</details>
 
-**Manner of election**
-
-(2) The person makes an election under subsection (1) by recording as a debit the balance applied to satisfy the policyholder base income tax liability or policyholder base provisional tax liability.
-
-**Effect of election**
-
-(3) As a result of the election,—
-
-- (a) a policyholder debit arises in the person’s policyholder credit account; and
-- (b) the person’s liability for the income tax or provisional tax is satisfied.
-
-**Table reference**
-
-(4) The policyholder credit in subsection (3)(a) is referred to in table O16: person’s policyholder debits, row 2 (payment of tax relating to policyholder base).
-
-**Debit date**
-
-(5) The debit date is the date of the election referred to in subsections (1) to (3).
-
-income tax , income year , pay , PCA person , policyholder base , policyholder base income tax liability , policyholder credit account , policyholder debit , provisional tax , tax year
-
-2004 No 35 ss [ME 23(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(a), ME 24
+*\[Repealed\]*
 
 <a id="DLM1519326"></a>
 
 #### OJ 17 PCA person’s equivalent debit
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A PCA person has a policyholder debit for an equivalent debit, described in a row of table O2: imputation debits, that would arise in the imputation credit account of an ICA company if that company were carrying on the person’s life insurance business.
+- Section OJ 17: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Determining debits arising**
+</details>
 
-(2) The following paragraphs apply to determine what are the equivalent debits:
-
-- (a) a debit under the following sections and described in the following rows of table O2: imputation debits, is excluded—
-  - (i) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity), row 14 (debit for loss of shareholder continuity):
-  - (ii) [section OB 42](#DLM1518793) (ICA on-market cancellation), row 15 (on-market cancellation):
-  - (iii) [section OB 47](#DLM1518825) (ICA transfer to policyholder credit account), row 20 (transfer to policyholder credit account):
-- (b) the amount of a refund of a payment of income tax that gave rise to a credit under [section OJ 14](#DLM1519319) is treated as a debit in the person’s policyholder credit account.
-
-**Table references**
-
-(3) The policyholder debit in subsection (1) is referred to in table O16: person’s policyholder debits, row 3 (treatment of imputation credit account). The policyholder credit in subsection (2)(b) is referred to in table O15: person’s policyholder credits, row 2 (equivalent credit).
-
-**Debit date**
-
-(4) The debit date is—
-
-- (a) the same as the debit date for the equivalent debit; or
-- (b) the date the credit would have arisen in the imputation credit account of the PCA person if—
-  - (i) they were an ICA company in relation to the business of providing life insurance; and
-  - (ii) their policyholder credit account were an imputation credit account.
-
-amount , business , ICA company , imputation credit account , imputation debit , income tax , life insurance , pay , PCA person , policyholder credit account , policyholder debit
-
-2004 No 35 s [ME 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(b)
+*\[Repealed\]*
 
 <a id="DLM1519328"></a>
 
 #### OJ 18 PCA person’s debit for transfer of life insurance business
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A PCA person may choose to transfer a credit balance in their policyholder credit account to another person on the transfer of the person’s life insurance business to—
+- Section OJ 18: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a PCA company; or
-- (b) another PCA person.
+</details>
 
-**Requirements**
-
-(2) A PCA person may make an election under subsection (1) if—
-
-- (a) the transfer meets the requirements of [section EY 45(1)](#DLM1515958) (Policyholder income formula: when life insurance business transferred); and
-- (b) after the transfer, the person is no longer required to maintain a policyholder credit account.
-
-**Debit**
-
-(3) As a result of the election, the transferor has a debit described in table O16: person’s policyholder debits, row 4 (transfer of life insurance business) for the amount of the credit balance transferred under subsection (1).
-
-**Manner of election**
-
-(4) The person makes the election by recording as a debit the amount of the credit balance transferred in the person’s policyholder credit account.
-
-**Debit date**
-
-(5) The debit date is the day the life insurance business is transferred.
-
-amount , business , life insurance , PCA company , PCA person , policyholder credit account , policyholder debit
-
-2004 No 35 s [ME 23(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(c)
+*\[Repealed\]*
 
 ### Table O13 policy holder credits
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Policyholder credit** | *Credit date* | **Further defined** |
-| 1 | Opening credit balance | 1 April | section OA 7 |
-| 2 | Transfer of credit balance from imputation credit account | debit date in imputation credit account for transfer | section OJ 3 |
-| 3 | Transfer of credit balance from imputation account | Debit date in FDP account for transfer | section OJ 4 |
-| 4 | Credit balance transferred from another policyholder account on acquisition of life insurance business | day of transfer of life insurance business | section OJ 5 |
-| 5 | Credit for maximum deficit in FDP account arising during tax year | 31 March | section OJ 6 |
-| 6 | Transfer of credit balance from FDP account for debit for reduced deficit that arises during tax year | 31 March | section OJ 7 |
+<details><summary>Amendment history</summary>
+
+- Table O13: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Table O14 policyholder debits
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Policyholder credit** | **Debit date** | **Further defined** |
-| 1 | Open debit balance | 1 April | section OA 7 |
-| 2 | Credit balance applied to satisfy policyholder base income tax or provisional tax liability | last day of income year | section OJ 8 |
-| 3 | Credit balance transferred to imputation credit account of company or group | day of election | section OJ 9 |
-| 4 | Transfer of credit to group account | credit date in group account for credit transferred | section OJ 10 |
-| 5 | Credit balance transferred to another policyholder credit account on transfer of life insurance business | day of transfer of life insurance business | section OJ 11 |
+<details><summary>Amendment history</summary>
+
+- Table O14: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Table O15 person's policyholder credits
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Policyholder credit** | **Credit date** | **Further defined** |
-| 1 | Opening credit balance | 1 April | section OA 7 |
-| 2 | Equivalent credit that would arise for ICA company from life insurance business | set out section OJ 14 | section OJ 14 |
-| 3 | Credit balance transferred from another policyholder credit account on acquisition of life insurance business | day of transfer of life insurance business | section OJ 15 |
+<details><summary>Amendment history</summary>
+
+- Table O15: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Table O16 person's policyholder debits
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Policyholder credit** | **Debit date** | **Further defined** |
-| 1 | Open debit balance | 1 April | section OA 7 |
-| 2 | Credit balance applied to satisfy policyholder base income tax or provisional tax liability for income year | day of election | section OJ 16 |
-| 3 | Equivalent debt that would arise for imputation credit account company from life insurance business | debit date of equivalent debit | section OJ 17 |
-| 4 | Credit balance transferred to another policyholder credit account on transfer of life insurance business | day of transfer of life insurance business | section OJ 18 |
+<details><summary>Amendment history</summary>
+
+- Table O16: repealed, on 1 July 2010, by [section 439(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401009) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519338"></a>
 
@@ -70254,13 +70519,15 @@ company , imputation credit account , imputation group , resident imputation sub
 - (b) [section OP 30](#DLM1519472), row 4 (refund of income tax):
 - (c) [section OP 32](#DLM1519476), row 6 (refund from tax pooling account):
 - (d) [section OP 33](#DLM1519478), row 7 (transfer to tax pooling account):
+- (db) [section OP 33B](#DLM3114222), row 7B (debit for transfer from tax pooling account for policyholder base liability):
 - (e) [section OP 34](#DLM1519480), row 8 (refund of FDP):
 - (f) [section OP 35](#DLM1519482), row 9 (refund of tax credit):
 - (g) [section OP 37](#DLM1519486), row 11 (group company’s debit):
 - (h) [section OP 39](#DLM1519493), row 13 (replacement payment under share-lending arrangement):
 - (i) [section OP 40](#DLM1519495), row 14 (returning share transfer):
 - (j) [section OP 41](#DLM1519497), row 15 (credit transfer):
-- (k) [section OP 43](#DLM1519501), row 17 (breach of imputation ratio).
+- (k) [section OP 43](#DLM1519501), row 17 (breach of imputation ratio):
+- (l) [section OP 44](#DLM1519503), row 18 (debit for policyholder base imputation credits).
 
 company , consolidated imputation group , imputation credit , imputation credit account , imputation debit
 
@@ -70271,6 +70538,9 @@ company , consolidated imputation group , imputation credit , imputation credit 
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by [section 513](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172858) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OP 5(2)(d): amended (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(db): inserted, on 1 July 2010, by [section 445(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(k): amended, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(l): added, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -70373,7 +70643,7 @@ Commissioner , company , consolidated group , consolidated imputation group , fu
 - (a) income tax paid as a trustee, unless paid on category A income; or
 - (b) a transfer from a tax pooling account to a tax account with the Commissioner; or
 - (c) income tax paid on income derived by a company that is not an imputation credit account (ICA) company; or
-- (d) income tax paid by a life insurer subject to [section EY 48](#DLM1515968) (Non-resident life insurers with life insurance policies in New Zealand) to satisfy the tax year’s policyholder base income tax liability; or
+- (d) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (e) income tax paid under [section LE 1](#DLM1518026) (Tax credits for imputation credits) by crediting an imputation credit; or
 - (f) income tax paid under [section LF 1](#DLM1518066) (Tax credits for FDP credits) by crediting a foreign dividend payment (FDP) credit; or
 - (fb) income tax paid by a tax credit under [subpart LA](#DLM1517892) (Tax credits and other credits) and [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (Tax credits relating to expenditure on research and development); or
@@ -70385,14 +70655,18 @@ Commissioner , company , consolidated group , consolidated imputation group , fu
 
 (4) The credit date is the day the tax is paid.
 
-amount , category A income , Commissioner , company , consolidated imputation group , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , policyholder base income tax liability , provisional tax , tax account with the Commissioner , tax pooling account , tax year , trustee
+amount , category A income , Commissioner , company , consolidated imputation group , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , provisional tax , schedular income tax liability , schedular policyholder base income , tax account with the Commissioner , tax pooling account , tax year , trustee
 
 2004 No 35 s [ME 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(a)
 
 <details><summary>Amendment history</summary>
 
+- Section OP 7(3)(d): substituted, on 1 July 2010, by [section 447(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7(3)(fb): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 447(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7(3)(fb): inserted, on 1 April 2008, by [section 514](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172859) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 7 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 447(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -70606,7 +70880,7 @@ amount , company , consolidated imputation group , credit transfer notice , impu
 
 **Credit**
 
-(1) A consolidated imputation group has an imputation credit for resident withholding tax (RWT) that is treated under [section RA 9(1)(b)](#DLM1519743) (Treatment of amounts withheld as received) as derived by a group company.
+(1) A consolidated imputation group has an imputation credit for resident withholding tax (RWT) that is treated under [section RA 9(1)(b)](#DLM1519743) (Treatment of amounts withheld as received) as derived by a group company other than as policyholder base income.
 
 **Table reference**
 
@@ -70616,9 +70890,16 @@ amount , company , consolidated imputation group , credit transfer notice , impu
 
 (3) The credit date is the day the interest or dividend relating to the resident passive income is paid.
 
-company , consolidated imputation group , dividend , imputation credit , interest , pay , resident passive income , RWT
+company , consolidated imputation group , dividend , imputation credit , interest , pay , policyholder base income , resident passive income , RWT
 
 2004 No 35 s [ME 11(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(c)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 17(1): amended, on 1 July 2010, by [section 449(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401021) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 17 list of defined terms **policyholder base income**: inserted, on 1 July 2010, by [section 449(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401021) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519447"></a>
 
@@ -70664,41 +70945,25 @@ amount , consolidated group , consolidated imputation group , FDP account , impu
 
 #### OP 20 Consolidated ICA transfer from group company’s policyholder credit account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation credit for an amount equal to the amount of a debit under [section OJ 9](#DLM1519306) (PCA transfer to imputation credit account) for the transfer of a credit balance from a group company’s policyholder credit account.
+- Section OP 20: repealed, on 1 July 2010, by [section 450(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401022) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 15 (transfer from company’s policyholder credit account). The policyholder debit in subsection (1) is referred to in table O14: policyholder debits, row 3 (transfer to imputation credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date for the transfer.
-
-amount , company , consolidated imputation group , imputation credit , policyholder credit account
-
-2004 No 35 s ME 11(1)(jb), (2)(eb)
+*\[Repealed\]*
 
 <a id="DLM1519453"></a>
 
 #### OP 21 Consolidated ICA transfer from group’s policyholder credit account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation credit for an amount equal to the amount of a debit under [section OP 116](#DLM1519706) for a transfer from the policyholder credit account of a consolidated group.
+- Section OP 21: repealed, on 1 July 2010, by [section 451(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401023) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 16 (transfer from group’s policyholder credit account). The policyholder debit in subsection (1) is referred to in table O28: policyholder debits of consolidated groups, row 3 (transfer to imputation credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date for the transfer.
-
-amount , consolidated group , consolidated imputation group , imputation credit , policyholder credit account
-
-2004 No 35 s [ME 11(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(d)
+*\[Repealed\]*
 
 <a id="DLM1519455"></a>
 
@@ -70910,11 +71175,14 @@ amount , Commissioner , company , consolidated imputation group , imputation deb
 
 **No debit**
 
-(2) The debit does not include a refund of income tax paid before a debit arises under [section OP 42](#DLM1519499) to the extent to which the amount of the refund is less than the amount of the debit.
+(2) The debit in subsection (1) does not include––
+
+- (a) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
+- (b) a refund of income tax paid before a debit arises under [section OP 42](#DLM1519499) to the extent to which the amount of the refund is less than the amount of the debit.
 
 **Table references**
 
-(3) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 4 (refund of income tax). The imputation debit in subsection (2) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
+(3) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 4 (refund of income tax). The imputation debit in subsection (2)(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
 
 **Debit date**
 
@@ -70924,14 +71192,20 @@ amount , Commissioner , company , consolidated imputation group , imputation deb
 
 (5) This section does not apply to an amount that gives rise to a debit under [section OP 35](#DLM1519482).
 
-amount , consolidated imputation group , imputation debit , income tax , pay , provisional tax
+amount , consolidated imputation group , imputation debit , income tax , life insurer , pay , provisional tax , schedular income tax liability , schedular policyholder base income
 
 2004 No 35 s [ME 12(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(d)
 
 <details><summary>Amendment history</summary>
 
+- Section OP 30(2) heading: substituted, on 1 July 2010, by [section 452(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(2): substituted, on 1 July 2010, by [section 452(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(3): amended, on 1 July 2010, by [section 452(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 452(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 452(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms **schedular income tax liability**: added, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms **schedular policyholder base income**: added, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -71031,6 +71305,30 @@ amount , consolidated imputation group , deposit , imputation credit , imputatio
 amount , consolidated imputation group , imputation credit , imputation credit account , imputation debit , tax pooling account , tax year
 
 2004 No 35 s ME 12(1)(db), (2)(da)
+
+<a id="DLM3114222"></a>
+
+#### OP 33B Consolidated ICA debit for transfer from tax pooling account for policyholder base liability
+
+**Debit**
+
+(1) A consolidated imputation group has an imputation debit for the amount transferred from a tax pooling account to their tax account with the Commissioner, to the extent to which the amount satisfies its schedular income tax liability for schedular policyholder base income or its income tax liability for a life fund PIE that is a multi-rate PIE.
+
+**Table reference**
+
+(2) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 7B (debit for transfer from tax pooling account for policyholder base liability).
+
+**Debit date**
+
+(3) The debit date is the last day of the tax year.
+
+ICA company , imputation credit , imputation debit , life insurer , schedular income tax liability , schedular policyholder base income , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section OP 33B: inserted, on 1 July 2010, by [section 454(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401026) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519480"></a>
 
@@ -71284,57 +71582,25 @@ amount , company , consolidated imputation group , imputation credit account , i
 
 <a id="DLM1519503"></a>
 
-#### OP 44 Consolidated ICA transfer to policyholder credit account
+#### OP 44 Consolidated ICA debit for policyholder base imputation credits
 
-**Election**
+**Debit**
 
-(1) The nominated company of a consolidated imputation group may choose to transfer some or all of a credit balance in the group’s imputation credit account to the policyholder credit account of a group company. Subsection (2) overrides this subsection.
+(1) A consolidated imputation group has an imputation debit for the amount of an imputation credit attached to a dividend derived by a group company, to the extent to which it is derived by a group company that is a life insurer and apportioned to that life insurer's policyholder base.
 
-**Restriction**
+**Table reference**
 
-(2) Subsection (1) does not apply to a consolidation imputation group that is also a resident imputation subgroup.
-
-**Method and result of election**
-
-(3) The company makes the election by recording the credit balance transferred as—
-
-- (a) a debit in the group’s imputation credit account; and
-- (b) a credit in the group’s policyholder credit account under [section OP 110](#DLM1519693).
-
-**Table references**
-
-(4) The imputation debit in subsection (3)(a) is referred to in table O20: imputation debits of consolidated imputation groups, row 18 (transfer to policyholder credit account). The policyholder credit in subsection (3)(b) is referred to in table O27: policyholder credits of consolidated groups, row 2 (transfer from imputation credit account).
+(2) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 18 (debit for policyholder base imputation credits).
 
 **Debit date**
 
-(5) The debit date is the day the election is made.
+(3) The debit date is the last day of the tax year.
 
-**Mandatory transfer for group with non-standard accounting year**
-
-(6) Despite the absence of an election during the tax year, a consolidated imputation group that has adopted a non-standard accounting year is treated as having chosen at the end of the tax year to transfer the credit described in subsection (7) from the imputation credit account to the policyholder credit account.
-
-**Credit**
-
-(7) The consolidated imputation group is treated as having made an election for a tax year to the extent to which—
-
-- (a) during the tax year, or no later than the end of the accounting year corresponding to the tax year, a credit arises under—
-  - (i) [section OP 7](#DLM1519425): table O19 (imputation credits of consolidated imputation groups), row 2 (income tax paid for group tax liability) for a payment of provisional tax; or
-  - (ii) [section OP 14](#DLM1519439): table O19 (imputation credits of consolidated imputation groups), row 9 (FDP paid by group company) for a payment of FDP; and
-- (b) during the tax year, the credit has not been cancelled by a later debit arising under—
-  - (i) [section OP 30](#DLM1519472): table O20 (imputation debits of consolidated imputation groups), row 4 (refund of income tax or provisional tax to group) for a refund of provisional tax paid during the accounting year:
-  - (ii) [section OP 34](#DLM1519480): table O20 (imputation debits of consolidated imputation groups), row 8 (refund of FDP when no FDP account) for a refund of FDP paid during the accounting year; and
-- (c) the credit has not been included in a credit balance transferred by an election under subsection (3).
-
-**Ordering rule**
-
-(8) For the purpose of determining under subsection (7)(b) whether a debit has cancelled a credit, debits are treated as cancelling credits in the order in which the credits arise.
-
-accounting year , company , consolidated imputation group , FDP , imputation credit account , imputation debit , nominated company , pay , policyholder credit account , provisional tax , resident imputation subgroup , tax year
-
-2004 No 35 ss [ME 12(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b), ME 14(1)
+consolidated imputation group , imputation credit , imputation debit , life insurer , policyholder base , tax year
 
 <details><summary>Amendment history</summary>
 
+- Section OP 44: substituted, on 1 July 2010, by [section 458(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401031) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 44(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 457(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178686) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 44(6): added (with effect on 1 April 2008), on 6 October 2009, by [section 457(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178686) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 44(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 457(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178686) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -71538,8 +71804,8 @@ amount , Australian ICA company , consolidated imputation group , imputation cre
 | 12 | RWT withheld | day on which interest is paid | section OP 17 |
 | 13 | Transfer from group company's FDP account | debit day for transfer | section OP 18 |
 | 14 | Transfer from consolidated group's FDP account | debit date for transfer | section OP 19 |
-| 15 | Transfer from company's policyholder account | debit date for transfer | section OP 20 |
-| 16 | Transfer from consolidated group's policyholder credit account | debit date for transfer | section OP 21 |
+| 15 | *\[Repealed\]* |  |  |
+| 16 | *\[Repealed\]* |  |  |
 | 17 | Group company's credit | set out in section O 22 | section OP 22 |
 | 18 | Debit for loss of shareholder continuity that cancels credit for tax pooling account deposit that is refunded | day of refund | section OP 23 |
 | 19 | Reversal of debt for tax advantage arrangement | debit day of debit | section OP 24 |
@@ -71551,6 +71817,8 @@ amount , Australian ICA company , consolidated imputation group , imputation cre
 
 - Table O19 row 6B: inserted, on 1 April 2008, by [section 516](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172863) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Table O19 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 459(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O19 row 15: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O19 row 16: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -71566,6 +71834,7 @@ amount , Australian ICA company , consolidated imputation group , imputation cre
 | 5 | Income tax overpaid that is applied to satisfy amount of tax, other than income tax, due by group company | day of application | section OP 31 |
 | 6 | Refund from tax pooling account | set out in section OP 32 | section OP 32 |
 | 7 | Transfer to another taxpayer of funds in tax pooling account | set out in section OP 33 | section OP 33 |
+| 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | [section OP 33B](#DLM3114222) |
 | 8 | Refund of FDP when no FDP account | day of refund | section OP 34 |
 | 9 | Transfer, refund, or use of tax credit | day of transfer, refund, or use | [section OP 35](#DLM1519482) |
 | 10 | Overpaid FDP applied, when group does not have FDP account, to satisfy amount due that is not income tax or FDP | day of application | section OP 36 |
@@ -71576,7 +71845,7 @@ amount , Australian ICA company , consolidated imputation group , imputation cre
 | 15 | Credit attached to dividend and shown in credit transfer notice | day of payment | section OP 41 |
 | 16 | Debit for loss of shareholder continuity | time of loss of continuity | section OP 42 |
 | 17 | Debit for breach of imputation ratio | 31 March | section OP 43 |
-| 18 | Transfer to policyholder credit account of group or group company | set out in [section OP 44](#DLM1519503) | [section OP 44](#DLM1519503) |
+| 18 | Debit for policyholder base imputation credits | 31 March | [section OP 44](#DLM1519503) |
 | 19 | Redemption debit for unit trust or group investment fund for income year | day on which return of income for income year is filed | section OP 45 |
 | 20 | Debit for tax arrangement | last day of tax year in which arrangement began | section OP 46 |
 | 21 | Credit balance of group's imputation credit account when group stops being consolidated imputation group | day of cessation | section OP 47 |
@@ -71586,8 +71855,10 @@ amount , Australian ICA company , consolidated imputation group , imputation cre
 
 <details><summary>Amendment history</summary>
 
+- Table O20 row 7B: inserted, on 1 July 2010, by [section 460(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 460(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 460(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O20 row 18: substituted, on 1 July 2010, by [section 460(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 18: amended (with effect on 1 April 2008), on 6 October 2009, by [section 460(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 20: amended (with effect on 1 April 2008), on 7 December 2009, by [section 96](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516273) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -71694,7 +71965,8 @@ amount , annual FDPA return , consolidated FDP group , emigrating company , FDPA
 - (a) [section OP 64](#DLM1519560), row 2 (payment of dividend):
 - (b) [section OP 66](#DLM1519564), row 4 (refund of FDP):
 - (c) [section OP 68](#DLM1519568), row 6 (refund of tax credit):
-- (d) [section OP 72](#DLM1519576), row 10 (breach of FDP ratio).
+- (d) [section OP 72](#DLM1519576), row 10 (breach of FDP ratio):
+- (e) [section OP 74](#DLM1519580), row 12 (debit for policyholder base FDP credits).
 
 company , consolidated FDP group , FDP account
 
@@ -71703,6 +71975,8 @@ company , consolidated FDP group , FDP account
 <details><summary>Amendment history</summary>
 
 - Section OP 54(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 461(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 54(4)(d): amended, on 1 July 2010, by [section 461(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 54(4)(e): added, on 1 July 2010, by [section 461(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -72128,23 +72402,27 @@ amount , consolidated FDP group , FDP account , FDP credit , FDP debit , shareho
 
 <a id="DLM1519580"></a>
 
-#### OP 74 Consolidated FDPA transfer to policyholder credit account
+#### OP 74 Consolidated FDPA debit for policyholder base FDP credits
 
 **Debit**
 
-(1) A consolidated FDP group has an FDP debit for the amount equal to a credit balance transferred under [section FM 30(3) and (4)](#DLM1516711) (Application of certain provisions to consolidated groups) to the group’s policyholder credit account.
+(1) A consolidated FDP group has an FDP debit for the amount of an FDP credit attached to a dividend derived by a group company, to the extent to which it is derived by a group company that is a life insurer and apportioned to that life insurer's policyholder base.
 
 **Table reference**
 
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 12 (transfer to policyholder credit account).
+(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 12 (debit for policyholder base FDP credits).
 
 **Debit date**
 
-(3) The debit date is the day of election under [section FM 30(2)](#DLM1516711).
+(3) The debit date is the last day of the tax year.
 
-amount , consolidated FDP group , FDP account , FDP debit , policyholder credit account
+consolidated FDP group , FDP credit , FDP debit , life insurer , policyholder base , tax year
 
-2004 No 35 s [MG 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b)
+<details><summary>Amendment history</summary>
+
+- Section OP 74: substituted, on 1 July 2010, by [section 467(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401046) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519582"></a>
 
@@ -72246,7 +72524,7 @@ consolidated FDP group , FDP account , FDP debit
 | 9 | Debit that would increase debit balance for group company | set out in section OP 71 | section OP 71 |
 | 10 | Debit for breach of FDP ratio | 31 March | section OP 72 |
 | 11 | Debit for loss of shareholder continuity | time of loss of continuity | section OP 73 |
-| 12 | Transfer of credit balance to group's policyholder credit account | day of election | section OP 74 |
+| 12 | Debit for policyholder base FDP credits | 31 March | [section OP 74](#DLM1519580) |
 | 13 | Branch of FDP ratio by group company that is PCA company | 31 March | section OP 75 |
 | 14 | Debit for tax advantage arrangement | last day of tax year in which arrangement begun | section OP 76 |
 | 15 | Credit balance when group stops being consolidated FDP group | days on which group stops being consolidated FDP group | section OP 77 |
@@ -72255,6 +72533,7 @@ consolidated FDP group , FDP account , FDP debit
 
 - Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 469(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O22 row 11: amended (with effect on 1 April 2008), on 7 December 2009, by [section 98](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516275) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Table O22 row 12: substituted, on 1 July 2010, by [section 469(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -73142,254 +73421,147 @@ branch equivalent tax account , branch equivalent tax debit , consolidated BETA 
 
 ### Consolidated groups and policyholder credit accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Introductory provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519690"></a>
 
 #### OP 109 Policyholder credit accounts of consolidated groups
 
-A consolidated group has a policyholder credit account if a group company is a policyholder credit account (PCA) company.
+<details><summary>Amendment history</summary>
 
-company , consolidated group , PCA company , policyholder credit account
+- Section OP 109: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-2004 No 35 s [ME 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 ### Policyholder credits of consolidated groups
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519693"></a>
 
 #### OP 110 Consolidated PCA transfer from imputation credit account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group has a policyholder credit for an amount equal to an imputation debit under [section OP 44](#DLM1519503).
+- Section OP 110: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 2 (transfer from imputation credit account). The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 18 (transfer to policyholder credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date recorded for the transfer in the imputation credit account.
-
-amount , consolidated group , imputation credit account , imputation debit , policyholder credit
-
-2004 No 35 s [ME 26(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(a)
+*\[Repealed\]*
 
 <a id="DLM1519695"></a>
 
 #### OP 111 Consolidated PCA transfer from FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group has a policyholder credit for an amount equal to the amount of an FDP debit under [section OP 74](#DLM1519580).
+- Section OP 111: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Table references**
+</details>
 
-(2) The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 3 (transfer from FDP account). The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 12 (transfer to policyholder credit account).
-
-**Credit date**
-
-(3) The credit date is the day of election referred to in [section OP 74](#DLM1519580).
-
-amount , consolidated group , FDP debit , policyholder credit
-
-2004 No 35 s [ME 26(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(b)
+*\[Repealed\]*
 
 <a id="DLM1519697"></a>
 
 #### OP 112 Consolidated PCA group company’s credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group has a policyholder credit for the amount of a credit arising as follows:
+- Section OP 112: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a policyholder credit described in a row of table O13: policyholder credits, arises in the policyholder credit account of a group company; and
-- (b) a policyholder debit described in a row of table O28: policyholder debits of consolidated groups, arises in the policyholder credit account of the group; and
-- (c) the debit is not offset by a credit arising in the group account before or on the same date on which the credit arose in the group company’s account.
+</details>
 
-**Table reference**
-
-(2) The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 4 (group company’s credit).
-
-**Offsetting debits**
-
-(3) For the purposes of subsection (1)(c), to determine whether a debit has been offset by a credit in the group account—
-
-- (a) credits are treated as reducing debits in the order in which the credits arise; and
-- (b) a credit, whether some or all, is counted only once in determining whether the debit has been offset; and
-- (c) credits in the accounts of more than 1 group company become a credit to the group account—
-  - (i) in the order of their credit date; and
-  - (ii) as chosen by the group, if the credits arise on the same credit date; and
-  - (iii) on a pro rata basis, if no election is made under subparagraph (ii).
-
-**Credit date**
-
-(4) The credit date is the day the debit is recorded in the group account.
-
-amount , company , consolidated group , policyholder credit , policyholder credit account , policyholder debit
-
-2004 No 35 ss [ME 26(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(c), ME 27(1), (3)
+*\[Repealed\]*
 
 <a id="DLM1519699"></a>
 
 #### OP 113 Consolidated PCA maximum deficit debit in FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group has a policyholder credit for a tax year for an amount equal to the amount of the FDP debit—
+- Section OP 113: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) that arises during the tax year in the group’s FDP account under [section OP 75](#DLM1519582); and
-- (b) whose amount is calculated under sections [OC 23](#DLM1519014) and OC 36 (which relate to the maximum deficit debit).
+</details>
 
-**Table references**
-
-(2) The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 5 (credit for FDP account maximum deficit). The FDP debit in subsection (1)(a) is referred to in table O22: FDP debits of consolidated FDP groups, row 13 (breach of FDP ratio by PCA company).
-
-**Credit date**
-
-(3) The credit date is the last day of the tax year.
-
-amount , consolidated group , FDP account , FDP debit , policyholder credit , tax year
-
-2004 No 35 s [ME 26(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(d)
+*\[Repealed\]*
 
 <a id="DLM1519701"></a>
 
 #### OP 114 Consolidated PCA reduced deficit debit in FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group has a policyholder credit for a tax year for an amount equal to the amount of the FDP debit—
+- Section OP 114: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) that arises during the tax year in the group’s FDP account under [section OP 75](#DLM1519582); and
-- (b) whose amount is calculated under sections [OC 23](#DLM1519014) and OC 38 (which relate to the reduced deficit debit).
+</details>
 
-**Table references**
-
-(2) The policyholder credit in subsection (1) is referred to in table O27: policyholder credits of consolidated groups, row 6 (credit for FDP account reduced deficit). The FDP debit in subsection (1)(a) is referred to in table O22: FDP debits of consolidated FDP groups, row 13 (breach of FDP ratio by PCA company).
-
-**Credit date**
-
-(3) The credit date is the last day of the tax year.
-
-amount , consolidated group , FDP account , FDP debit , policyholder credit , tax year
-
-2004 No 35 s [ME 26(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(d)
+*\[Repealed\]*
 
 ### Policyholder debits of consolidated groups
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519704"></a>
 
 #### OP 115 Consolidated PCA payment of tax relating to policyholder base
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) The nominated company of a consolidated group may choose for a tax year to apply some or all of a credit balance in the group’s policyholder credit account to satisfy—
+- Section OP 115: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) a policyholder base income tax liability of the group; or
-- (b) a provisional tax liability of the group for its policyholder base.
+</details>
 
-**Manner of election**
-
-(2) The company makes an election under subsection (1) by recording as a debit in the group account the amount of the credit balance applied to satisfy the policyholder base income tax liability.
-
-**Effect of election**
-
-(3) As a result of the election—
-
-- (a) a policyholder debit arises in the policyholder credit account; and
-- (b) the group’s liability for the income tax or provisional tax is satisfied.
-
-**Table reference**
-
-(4) The policyholder debit in subsection (3)(a) is referred to in table O28: policy-holder debits of consolidated groups, row 2 (payment of tax relating to policyholder base).
-
-**Debit date**
-
-(5) The debit date is the last day of the income year corresponding to the tax year.
-
-amount , consolidated group , income tax , income year , nominated company , policyholder base , policyholder base income tax liability , policyholder credit account , policyholder debit , provisional tax , tax year
-
-2004 No 35 ss [ME 26(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(a), ME 28(1), (2)
+*\[Repealed\]*
 
 <a id="DLM1519706"></a>
 
 #### OP 116 Consolidated PCA transfer to imputation credit account
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) The nominated company of a consolidated group may choose for a tax year to transfer some or all of a credit balance in the group’s policyholder credit account to the imputation credit account of—
+- Section OP 116: repealed, on 1 July 2010, by [section 483(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) the consolidated imputation group that the company is part of; or
-- (b) the imputation group that includes the companies in the consolidated group.
+</details>
 
-**Exclusion**
+*\[Repealed\]*
 
-(2) Despite subsection (1), the election must exclude an amount of the credit balance that arises in the following circumstances:
+### Table O27: policyholder credits of consolidated groups
 
-- (a) the group has adopted a non-standard accounting year; and
-- (b) during the accounting year that includes the last day of the tax year, an election has been made that means the credit balance includes a credit under the following sections and described in the following rows of table O27: policyholder credits of consolidated groups:
-  - (i) [section OP 110](#DLM1519693), row 2 (transfer from imputation credit account):
-  - (ii) [section OP 111](#DLM1519695), row 3 (transfer from FDP account); and
-- (c) an election under this section would result in a debit to the policyholder credit account during the tax year.
+<details><summary>Amendment history</summary>
 
-**Debit and credit**
+- Table O27: repealed, on 1 July 2010, by [section 484(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401070) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(3) The amount of the credit balance transferred under subsection (1) is—
+</details>
 
-- (a) a debit in the group’s policyholder credit account; and
-- (b) a credit under [section OP 21](#DLM1519453) in the imputation credit account of the relevant group.
+### Table O28: policyholder debits of consolidated groups
 
-**Table references**
+<details><summary>Amendment history</summary>
 
-(4) The policyholder debit in subsection (3)(a) is referred to in table O28: policyholder debits of consolidated groups, row 3 (transfer to imputation credit account). The imputation credit in subsection (3)(b) is referred to in table O19: imputation credits of consolidated imputation groups, row 16 (transfer from group’s policyholder credit account).
+- Table O28: repealed, on 1 July 2010, by [section 484(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401070) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Credit balance reduced**
-
-(5) Despite subsection (2)(b), the credit balance includes a credit that is cancelled by a later debit to the account.
-
-**Cancellation**
-
-(6) Whether a debit cancels a credit for the purposes of subsection (3) is found by treating debits as offsetting credits in the order in which the credits arise in the account.
-
-**Manner of election**
-
-(7) The company makes the election by recording the amount of the credit balance transferred as—
-
-- (a) a debit in the group’s policyholder credit account; and
-- (b) a credit in the imputation credit account of—
-  - (i) the consolidated imputation group; or
-  - (ii) the imputation group.
-
-**Debit date**
-
-(8) The debit date is the day of election.
-
-accounting year , amount , company , consolidated group , consolidated imputation group , imputation credit account , imputation group , nominated company , non-standard accounting year , PCA company , policyholder credit , policyholder credit account , policyholder debit , tax year
-
-2004 No 35 ss [ME 26(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(b), ME 28(3), (4)
-
-**Table O27: policyholder credits of consolidated groups**
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Polictyholder credit** | **Credit date** | **Further defined** |
-| 1 | Opening credit balance | 1 April | section OA 7 |
-| 2 | Transfer of credit balance from imputation credit account | debit date in imputation credit account for transfer | section OP 110 |
-| 3 | Transfer of credit balance from FDP account | day of election under section OP 74 | section OP 111 |
-| 4 | Credit transferred from group company's policyholder credit account | debit date in group company's account for transfer | section OP 112 |
-| 5 | Debit of FDP account maximum deficit that arises during tax year | 31 March | section OP 113 |
-| 6 | Transfer of credit balance from FDP account for reduced deficit debit that arises during tax year | 31 March | section OP 114 |
-
-**Table O28: policyholder debits of consolidated groups**
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Row** | **Policyholder debit** | **Debit date** | **Further defined** |
-| 1 | Opening debit balance | 1 April | section OA 7 |
-| 2 | Credit balance applied to satisfy policyholder base income tax or provisional tax liability for income year | last day of income year | section OP 115 |
-| 3 | Credit balance transferred to imputation credit account | day of election | section OP 116 |
+</details>
 
 <a id="DLM1519709"></a>
 
@@ -82536,7 +82708,7 @@ In this Act, unless the context requires otherwise,—
 
 **active service area** is defined in [section CW 24(2)](#DLM1513215) (Deferred military pay for active service) for the purposes of that section
 
-**actuarial reserves** is defined in [section EY 3](#DLM1515771) (Meaning of actuarial reserves)
+**actuarial reserves** is defined in [section EZ 59](#DLM3112424) (Meaning of actuarial reserves)
 
 **actuarially determined**, for an amount, means a requirement that is met when an actuary has calculated the amount using relevant actuarial standards and a proper and reasonable calculation methodology
 
@@ -82697,6 +82869,8 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section CU 11](#DLM1513000) (Meaning of asset for sections [CU 3](#DLM1512982) to CU 10) for the purposes of sections [CU 3](#DLM1512982) to CU 10 (which relate to income from mining):
 - (b) is defined in [section DU 8](#DLM1514118) (Meaning of asset for sections [DU 1](#DLM1514092) to DU 7) for the purposes of sections [DU 1](#DLM1514092) to DU 7 (which relate to deductions for mining)
 
+**asset base** means a segregated or identifiable group of assets or proportion of a group of assets attributable to profit participation policies
+
 **associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in [sections YB 1 to YB 16](#DLM1522999) (which relate to associated persons)
 
 **associated internal software developer** is defined in [section LH 17](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) (Some definitions) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
@@ -82792,6 +82966,12 @@ In this Act, unless the context requires otherwise,—
 - (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
 - (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
 - (d) does not attribute amounts to investors
+
+**best estimate assumptions** means assumptions about the future that––
+
+- (a) are actuarially determined; and
+- (b) are made using professional judgement, training and experience; and
+- (c) are not deliberately overstated or understated
 
 **BETA** has the same meaning as **branch equivalent tax account**
 
@@ -82961,6 +83141,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means a category of livestock listed in [schedule 17](#DLM1523350), column 2 (Types and classes of livestock); and
 - (b) when used of a particular type of livestock, means any of the categories listed for that particular type
+
+**class of policies** means life insurance policies that have substantially the same terms and conditions, and that are priced by the life insurer using substantially the same assumptions
 
 **close company**—
 
@@ -83267,11 +83449,15 @@ In this Act, unless the context requires otherwise,—
 
 **counted associate** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
+**cover review period** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
+
 **credit account continuity provisions** means—
 
 - (a) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
 - (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity); and
 - (c) [section OE 10](#DLM1519215) (BETA credit for loss of shareholder continuity)
+
+**credit card repayment insurance** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
 **credit of tax** has the same meaning as **tax credit**
 
@@ -83506,6 +83692,8 @@ In this Act, unless the context requires otherwise,—
 **double tax agreement** is defined in [section BH 1](#DLM1512385) (Double tax agreements)
 
 **early balance date** has the meaning given in [section YE 1(6)](#DLM1523164) (References to balance dates and years)
+
+**early life regime application day** means, for a life insurer that chooses to apply the new life insurance rules, as provided in the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100), for an income year that includes 1 July 2010, the first day of that income year
 
 **early-payment discount** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of sections [RC 37](#DLM1519920) to RC 39 (which relate to discounts of income tax)
 
@@ -83747,6 +83935,8 @@ In this Act, unless the context requires otherwise,—
 
 **exemption certificate** means a certificate provided by the Commissioner under section 24M of the Tax Administration Act 1994
 
+**existing business** is defined in [section EY 28](#DLM1515863) (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business)
+
 **existing farmer** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
 **existing privilege** is defined in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
@@ -83754,6 +83944,8 @@ In this Act, unless the context requires otherwise,—
 **exit level**, for a multi-rate PIE, means the relationship of the entity’s tax liability to the value of the investor’s interest described in [section HM 62](#DLM2888848) (Exit levels for investors)
 
 **exit period**, for an investor in a multi-rate PIE, means a period set out in [section HM 63](#DLM2888851) (Exit periods)
+
+**expected life risk proportion** is defined in [section EY 25](#DLM1515855) (Premium smoothing reserving amount: non-participation policies not annuities) for the purposes of that section
 
 **expenditure**—
 
@@ -83928,6 +84120,8 @@ In this Act, unless the context requires otherwise,—
 **financial asset** has the same meaning as in NZIAS 32
 
 **financial assistance** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
+
+**financial risk** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
 **financial statements** is defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
 
@@ -84210,6 +84404,8 @@ In this Act, unless the context requires otherwise,—
 - (e) powder drying buildings:
 - (f) site huts
 
+**grandparenting start day** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
+
 **grant-related suspensory loan** means a loan—
 
 - (a) that—
@@ -84243,6 +84439,8 @@ In this Act, unless the context requires otherwise,—
 - (a) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) ; or
 - (b) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) ; or
 - (c) Public Trust Office Act 1957
+
+**group life master policy** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
 **group of companies** is defined in [section IC 3](#DLM1517723) (Common ownership: group of companies)
 
@@ -84680,13 +84878,13 @@ In this Act, unless the context requires otherwise,—
 - (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
 - (d) holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund
 
-**life insurance** is defined in [sections EY 8](#DLM1515783) (Meaning of life insurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life insurance** is defined in [sections EY 8](#DLM1515783) (Meaning of life insurance) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate)
 
 **Life Insurance Fund** means a Life Insurance Fund as defined in [section 15](../1908/105-life-insurance-act-1908.md#DLM169746) of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) and, for a life insurer, means the life insurer’s Life Insurance Fund
 
 **life insurance policy**—
 
-- (a) is defined in [sections EY 9](#DLM1515790) (Meaning of life insurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
+- (a) is defined in [sections EY 9](#DLM1515790) (Meaning of life insurance policy) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate); and
 - (b) when referred to in relation to a life insurer, means a life insurance policy under which the life insurer is the insurer
 
 **life insurance rules** is defined in [section EY 1(2)](#DLM1515758) (What this subpart does)
@@ -84698,18 +84896,27 @@ In this Act, unless the context requires otherwise,—
 
 **life insurer**—
 
-- (a) is defined in [sections EY 10](#DLM1515794) (Meaning of life insurer) and EY 14 (Life insurance and life reinsurance: how sections relate):
+- (a) is defined in [sections EY 10](#DLM1515794) (Meaning of life insurer) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate):
 - (b) is defined in [section CX 11(3)](#DLM1513352) (Employment-related loans: loans by life insurers) for the purposes of that section:
 - (c) in [section YC 17](#DLM1523115) (Demutualisation of insurers), and in the FBT rules, means a person carrying on a business of providing life insurance
 
-**life reinsurance** is defined in [sections EY 12](#DLM1515800) (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life reinsurance** is defined in [sections EY 12](#DLM1515800) (Meaning of life reinsurance) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate)
 
 **life reinsurance policy**—
 
-- (a) is defined in [sections EY 13](#DLM1515807) (Meaning of life reinsurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
+- (a) is defined in [sections EY 13](#DLM1515807) (Meaning of life reinsurance policy) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate); and
 - (b) when referred to in relation to a life reinsurer, means a life reinsurance policy under which the life reinsurer is the reinsurer
 
-**life reinsurer** is defined in [sections EY 12(4)](#DLM1515800) (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life reinsurer** is defined in [sections EY 12(4)](#DLM1515800) (Meaning of life reinsurance) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate)
+
+**life risk** means an actuarially determined risk contingent on human life
+
+**life risk component**––
+
+- (a) means––
+  - (i) for a premium paid under a life insurance policy, the amount of the premium that gives rise to income derived by the life insurer for providing services, including the bearing of life risk:
+  - (ii) for a claim payable under a life insurance policy, the amount of the claim that gives rise to deductions for the life insurer for providing services, including the bearing of life risk:
+- (b) does not include an amount that is a savings component
 
 **limitation rule** is defined in [section DD 1(3)](#DLM1513809) (Entertainment expenditure generally)
 
@@ -85059,10 +85266,6 @@ In this Act, unless the context requires otherwise,—
 
 **monthly instalment plan** is defined in [section EZ 30(3)](#DLM1516097) (Base premium for 1998–99 premium year under Accident Insurance Act 1998) for the purposes of that section
 
-**mortality profit** means the amount calculated by a life insurer following the steps in [section EY 26(2)](#DLM1515857) (Mortality profit: when life insurers providing life insurance at start of income year) or EY 27(2) (Mortality profit: when life insurers not providing life insurance at start of income year), as applicable
-
-**mortality profit formula** means the formula in [section EY 28](#DLM1515863) (Mortality profit formula)
-
 **mortgage** means a mortgage, charge, or other security, whether legal or equitable
 
 **motor vehicle**,—
@@ -85081,7 +85284,7 @@ In this Act, unless the context requires otherwise,—
 - (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
 - (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
 - (d) is not a benefit fund PIE; and
-- (e) is not a life fund PIE
+- (e) *\[Repealed\]*
 
 **mutual transaction** means a transaction of the kind described in [section HE 2](#DLM1517461) (Classes of mutual transaction) entered into between an association and its members, or with members and other persons who are not members
 
@@ -85120,6 +85323,8 @@ In this Act, unless the context requires otherwise,—
 **net mining loss** is defined in [section IS 1(3)](#DLM1517824) (General treatment of mining companies' net losses) for the purposes of [subpart IS](#DLM1517823) (Mining companies' and petroleum miners' tax losses)
 
 **new asset** is defined in [section EZ 24](#DLM1516069) (Meaning of new asset)
+
+**new business** is defined in [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
 **new personal tax rate person** means a person whose basic rate of income tax is calculated under [schedule 1, part A, clause 1](#DLM1523194) for the 2008–09 income year or a later income year
 
@@ -85622,29 +85827,21 @@ In this Act, unless the context requires otherwise,—
 
 **plant variety rights** means proprietary rights granted for a plant variety under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand
 
-**planting** is defined in [section DO 8](#DLM1513950) (Meaning of planting and plot) for the purposes of sections [DO 5](#DLM1513926) to DO 8 (which relate to horticultural plants)
+**planting** is defined in [section DO 8](#DLM1513950) (Meaning of planting and plot) for the purposes of [sections DO 5 to DO 8](#DLM1513926) (which relate to horticultural plants)
 
 **pleasure craft** is defined in [section CW 21(2)](#DLM1513194) (Amounts derived by visiting crew of pleasure craft) for the purposes of that section
 
-**plot** is defined in [section DO 8](#DLM1513950) (Meaning of planting and plot) for the purposes of sections [DO 5](#DLM1513926) to DO 8 (which relate to horticultural plants)
+**plot** is defined in [section DO 8](#DLM1513950) (Meaning of planting and plot) for the purposes of [sections DO 5 to DO 8](#DLM1513926) (which relate to horticultural plants)
 
-**policyholder base**, for a life insurer and for an income year, means the benefits accruing to policyholders by way of claims paid and payable and amounts included in the life insurer’s actuarial reserves
+**policy liabilities** is defined in [section EY 29(8)](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of section EY 29
 
-**policyholder base income tax liability** means the schedular income tax liability for a tax year of a life insurer for the policyholder base, determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
+**policyholder base** means, for a life insurer, the base for policyholder base income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under [section EY 4](#DLM1515774) (Apportionment of income of particular source or nature, and of tax credits)
 
-**policyholder credit** means a credit referred to in [section OA 5(7)](#DLM1518642) (Credits)
+**policyholder base allowable deductions** means policyholder base allowable deductions described in [section EY 2(2)](#DLM1515761) (Policyholder base)
 
-**policyholder credit account** is the account referred to in [section OA 2(1)(f)](#DLM1518635) (Memorandum accounts)
+**policyholder base income** means policyholder base income described in [section EY 2(1)](#DLM1515761) (Policyholder base)
 
-**policyholder debit** means a debit referred to in [section OA 6(7)](#DLM1518651) (Debits)
-
-**policyholder FDP ratio** is defined in [section OC 37](#DLM1519066) (Meaning of policyholder FDP ratio) for the purposes of sections [OC 23](#DLM1519014) and OC 36 (which relate to FDP credits and debits)
-
-**policyholder income** means a positive result of the application of the policyholder income formula
-
-**policyholder income formula** means the formula in [section EY 43](#DLM1515935) (Policyholder income formula)
-
-**policyholder net loss** means a negative result of the application of the policyholder income formula, including a policyholder net loss referred to in section II 2 (Policyholder net loss for tax year preceding 1990–91) of the Income Tax Act 2004
+**policyholder unvested liabilities** means benefits that are allocated to policyholders of profit participation policies but are not vested in a specific policyholder
 
 **pool** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
@@ -85711,14 +85908,13 @@ In this Act, unless the context requires otherwise,—
 - (a) for life insurance,—
   - (i) means any consideration, however described, payable under a life insurance policy to a life insurer; and
   - (ii) does not include interest on an unpaid premium:
+  - (iii) does not include consideration received by a life insurer for the transfer of life insurance business:
 - (b) in sections [CR 3](#DLM1512898), HD 16, HD 17, and YD 8 (which relate to non-resident general insurers), for general insurance or guarantee against risk, means an amount payable in relation to the contract of insurance or guarantee, as applicable, entered into by the insured person:
 - (c) in [section EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993) and for the purposes of [section DZ 9](#DLM1514229) (Premium paid on land leased before 1 April 1993),—
   - (i) includes a payment in the nature of a fine, a payment for goodwill attaching to the land, and a payment in consideration of the grant, transfer, or renewal of the lease; and
   - (ii) does not include rent
 
-**premium loading** means the amount calculated by a life insurer following the steps in [section EY 16(2)](#DLM1515817) (Premium loading: when life insurers providing life insurance at start of income year) or EY 17(2) (Premium loading: when life insurers not providing life insurance at start of income year), as applicable
-
-**premium loading formula** means the formula in [section EY 18(1)](#DLM1515823) (Premium loading formulas) or the formula in [section EY 18(2)](#DLM1515823)
+**premium payback amount** means an amount of life risk component premium refunded in accordance with the terms and conditions of the relevant life insurance policy or the discretion of the life insurer
 
 **prepaid expenditure** means expenditure to which [section EA 3](#DLM1514272) (Prepayments) applies
 
@@ -85738,6 +85934,16 @@ In this Act, unless the context requires otherwise,—
 **prescribed proportion** is defined in [section CU 29](#DLM1513056) (Other definitions)
 
 **prescribed rate of interest** means the rate of interest declared by regulations made under [section RA 21(3)](#DLM1519779) (Regulations) to be the rate applying to employment-related loans
+
+**present value (gross)** means––
+
+- (a) a present value calculated using the risk-free rate of return as the discount rate, gross of tax; but
+- (b) face value, if the whole discount period is less than a year
+
+**present value (net)** means––
+
+- (a) a present value calculated using the risk-free rate of return as the discount rate, net of tax; but
+- (b) face value, if the whole discount period is less than a year
 
 **price**—
 
@@ -85786,6 +85992,16 @@ In this Act, unless the context requires otherwise,—
 
 **profit** is defined in [section DB 28(6)](#DLM1513639) (Amount from land affected by change and not already in income) for the purposes of that section
 
+**profit participation policy**––
+
+- (a) means a class of life insurance policy having––
+  - (i) a segregated or identifiable asset base; and
+  - (ii) policyholders who are entitled to a share of profits that is distributed to, or vested in, the policyholders from the asset base, and the policies provide for the entitlement; and
+  - (iii) a fixed formula, expressed in terms of a proportion of a policyholder's share of profits from the asset base, that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, and that fixed formula is consistently applied:
+- (b) includes a class of life insurance policy that substantially meets the requirements of paragraph (a) and that has a guarantee by the life insurer that capital invested will be returned or that a minimum return on capital will be paid, if—
+  - (i) the life insurer has irrevocably chosen that the class be treated as a profit participation policy; and
+  - (ii) the Commissioner receives a notice of the election before the start of the first income year to which it relates
+
 **profit-related debenture** is defined in [section FA 2(4)](#DLM1516258) (Recharacterisation of certain debentures)
 
 **profit-sharing arrangement** means an arrangement under which—
@@ -85823,6 +86039,8 @@ In this Act, unless the context requires otherwise,—
 **provisional tax** means an amount payable as provisional tax under the provisional tax rules
 
 **provisional tax rules** means the provisions listed in [section RC 2](#DLM1519802) (Provisional tax rules and their application)
+
+**PSR period** is defined in [section EY 23](#DLM1515849) (Reserving amounts for life insurers: non-participation policies)
 
 **public authority**—
 
@@ -85937,6 +86155,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) a cover note:
 - (b) a renewal of a reinsurance contract
+
+**reinsurance grandparenting start day** is defined in [section EZ 62](#DLM3112435) (Reinsurance transition: life financial reinsurance may be life reinsurance)
 
 **reinvestment profit** is defined in [section CU 29](#DLM1513056) (Other definitions)
 
@@ -86157,9 +86377,19 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section RD 5](#DLM1519947) (Salary or wages):
 - (b) is further defined in [section RD 65(13)](#DLM1520142) (Employer’s superannuation contributions) and [schedule 28](#DLM1695106), clause 7 (Requirements for complying fund rules) for the purposes of those sections
 
+**savings component** means,––
+
+- (a) for a premium paid under a life insurance policy, the actuarially determined amount of the premium that is like the policyholder making an investment and is accounted for as increasing policyholder liabilities:
+- (b) for a claim payable under a life insurance policy, the actuarially determined amount of the claim that is like the policyholder withdrawing an investment and is accounted for as reducing policyholder liabilities
+
+**savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which––
+
+- (a) is greater than zero; and
+- (b) does not arise wholly from the payback of a portion of a policyholder's premiums
+
 **schedular income** means income of any of the following types
 
-- (a) policyholder income under [section CR 1(4)](#DLM1512894) (Income of life insurer):
+- (a) schedular policyholder base income:
 - (b) income derived from a mining venture by a non-resident mining operator:
 - (c) *\[Repealed\]*
 - (d) category A income derived by a trustee of a group investment fund:
@@ -86173,6 +86403,8 @@ In this Act, unless the context requires otherwise,—
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
 
 **schedular payment** is defined in [section RD 8](#DLM1519955) (Schedular payments)
+
+**schedular policyholder base income** means schedular policyholder base income described in [section EY 2(3)](#DLM1515761) (Policyholder base)
 
 **schedular taxable income**, for a tax year and a person who has schedular income of a particular kind for the tax year, means the amount of taxable income that the person has in calculating the schedular income tax liability for the kind for the tax year
 
@@ -86298,6 +86530,12 @@ In this Act, unless the context requires otherwise,—
   - (i) the company's constitution:
   - (ii) the terms of a debt security:
   - (iii) the terms of the company's shares
+
+**shareholder base**, for a life insurer, means the base for shareholder income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under [section EY 4](#DLM1515774) (Apportionment of income of particular source or nature, and of tax credits)
+
+**shareholder base allowable deductions** means shareholder base allowable deductions described in [section EY 3(2)](#DLM1515771) (Shareholder base)
+
+**shareholder base income** means shareholder base income described in [section EY 3(1)](#DLM1515771) (Shareholder base)
 
 **shareholder decision-making right** means a right, carried by a share issued by a company or an option over a share issued by a company, to vote or participate in any decision-making concerning—
 
@@ -86582,7 +86820,11 @@ In this Act, unless the context requires otherwise,—
 
 **supply** is defined in [section GC 14](#DLM1517114) (Definitions for sections [GC 6](#DLM1517090) to GC 13) for the purposes of sections [GC 6](#DLM1517090), GC 9 and GC 10 (which relate to transfer pricing arrangements)
 
+**supporting asset base** is defined in [section EY 17](#DLM1515820) (Policyholder base income: profit participation policies)
+
 **surrender**, for an emissions unit, means surrender as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
+**surrender value** means the amount paid (the **surrender amount**) when a life insurance policy is cancelled before it reaches the maturity or expiry date contracted for under the policy, excluding an amount that is the repayment of unexpired premiums. There is no netting off against the surrender amount of unpaid premiums, outstanding loans, or interest balances (the **debt obligations**) owed by an insured unless the policy is terminated by the insurer and the debt obligations are greater than the surrender amount
 
 **systematic, investigative, and experimental activities** is defined in [section LH 7(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172685) (Research and development activities and related terms) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 
@@ -86877,7 +87119,9 @@ In this Act, unless the context requires otherwise,—
 
 **unlisted widely-held trust** means a widely-held trust the units or interests in which are not quoted on the official list of a recognised exchange
 
-**unwind** is defined in section HR 10 (What happens when vehicle stops being RMBS special purpose vehicle?)
+**unwind** is defined in [section HR 10](#DLM2575746) (What happens when vehicle stops being RMBS special purpose vehicle?)
+
+**valuation premiums** is defined in [section EY 29(7)](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
 **variable principal debt instrument**,—
 
@@ -86961,6 +87205,8 @@ In this Act, unless the context requires otherwise,—
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 - (b) a day in the period starting on 25 December in a year and ending on 15 January (both dates inclusive) in the following year
 
+**workplace group policy** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
+
 **work-related relocation** is defined in [section CW 17B(4)](#DLM2539604) (Relocation payments)
 
 **work-related vehicle** is defined in [section CX 38](#DLM1513421) (Meaning of work-related vehicle)
@@ -86982,6 +87228,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **1990 version provisions**: repealed, on 1 April 2010, by [section 557(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 550(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **actuarial reserves**: amended, on 1 July 2010, by [section 557(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **actuarially determined**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax loss**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -86989,6 +87236,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **asset base**: inserted, on 1 July 2010, by [section 557(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated internal software developer**: inserted, on 1 April 2008, by [section 550(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **associated non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(14)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87000,6 +87248,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 550(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **benefit fund PIE** : inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **best estimate assumptions**: inserted, on 1 July 2010, by [section 557(20)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent income**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(22)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87012,6 +87261,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **company** paragraph (ab): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -87024,7 +87274,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: inserted, on 26 September 2008, by [section 76(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **credit account continuity provisions** paragraph (c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(34)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **credit card repayment insurance**: inserted, on 1 July 2010, by [section 557(35)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by [section 135(3)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **creditable membership** paragraph (b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership** paragraph (b)(ib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87045,6 +87297,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dividend** paragraph (d)(i): substituted, on 1 April 2010, by [section 557(44)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **early life regime application day**: inserted, on 1 July 2010, by [section 557(46)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emergency event**: inserted, on 6 October 2009, by [section 557(47)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(48)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employee** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(49)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87061,6 +87314,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer-sourced superannuation savings** paragraph (a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(i)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(ii)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer sponsored group policy**: repealed, on 1 July 2010, by [section 118(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **employer sponsored group policy**: inserted, on 1 July 2010, by [section 557(56)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer's superannuation cash contribution** : inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by [section 550(13)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -87074,8 +87329,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded ancillary tax** paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(62)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded fixed rate security**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(63)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exit level**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exit period**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **expected life risk proportion**: inserted, on 1 July 2010, by [section 557(67)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair dividend rate method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(68)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(69)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: inserted, on 1 April 2008, by [section 550(15)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -87086,6 +87343,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial asset**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(71)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial statements**: substituted, on 1 April 2010, by [section 557(73)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(75)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87112,8 +87370,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **government screen production payment**: inserted, on 6 October 2009, by [section 557(86)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **grandparenting start day**: inserted, on 1 July 2010, by [section 557(87)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grey list company**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(88)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grey list dividend**: repealed (with effect on 30 June 2008), on 6 October 2009, by [section 557(89)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **group life master policy**: inserted, on 1 July 2010, by [section 557(90)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87160,6 +87420,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **lessor** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life fund PIE** : inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **life risk**: inserted, on 1 July 2010, by [section 557(112)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **life risk component**: inserted, on 1 July 2010, by [section 557(113)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited partner**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership deduction**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87177,11 +87439,15 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **mortality profit**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **mortality profit formula**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE** : inserted, on 1 April 2010, by [section 557(121)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **multi-rate PIE** paragraph (e): repealed, on 1 July 2010, by [section 557(122)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net family scheme income**: amended, on 1 April 2008, by [section 550(30)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(14)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **new business**: inserted, on 1 July 2010, by [section 557(124)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **new personal tax rate person**: inserted (with effect from 1 April 2008), on 29 May 2008, by [section 48(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(15)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **new start grant**: substituted, on 6 October 2009, by [section 557(125)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87241,6 +87507,19 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **PIE**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PIE rules**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PIE rules** paragraph (a)(vii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(18)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **policy liabilities**: inserted, on 1 July 2010, by [section 557(151)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder base**: substituted, on 1 July 2010, by [section 557(152)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder base allowable deductions**: inserted, on 1 July 2010, by [section 557(152)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder base income**: inserted, on 1 July 2010, by [section 557(152)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder credit**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder credit account**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder debit**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder FDP ratio**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder income**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder income formula**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder net loss**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **policyholder unvested liabilities**: inserted, on 1 July 2010, by [section 118(19)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable New Zealand superannuation**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable veteran's pension**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portfolio allocation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87283,13 +87562,21 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **pre-1990 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: inserted, on 26 September 2008, by [section 76(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **premium** paragraph (a)(iii): added, on 1 July 2010, by [section 557(161)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **premium loading**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **premium loading formula**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **premium payback amount**: inserted, on 1 July 2010, by [section 557(163)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **prescribed investor rate**: inserted, on 1 April 2010, by [section 557(167)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **prescribed investor rate**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(22)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **present value (gross)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **profit-related debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(170)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **proportional-stapling company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(171)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **protected family support**: repealed, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **protected family tax credit**: inserted, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **PSR period**: inserted, on 1 July 2010, by [section 557(172)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **recognised seasonal employment scheme**: inserted, on 6 October 2009, by [section 557(174)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **redundancy payment**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(175)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87299,6 +87586,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **refundable tax credit** paragraph (d): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **refundable tax credit** paragraph (e): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **related person**: substituted, on 1 April 2010, by [section 557(179)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative**: substituted, on 1 April 2010, by [section 557(180)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative** paragraph (a): amended, on 1 April 2010, by [section 118(23)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -87333,9 +87621,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RWT proxy**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(27)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **salary or wages** paragraph (b): amended (with effect on 1 April 2009), on 6 October 2009, by [section 557(188)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **savings component**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **savings product policy**: substituted, on 1 July 2010, by [section 118(28)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **savings product policy**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **schedular income** paragraph (a): substituted, on 1 July 2010, by [section 557(190)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(191)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scientific or technological uncertainty**: inserted, on 1 April 2008, by [section 550(59)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **secured amounts**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(195)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87345,6 +87638,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **share reorganisation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(199)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder** paragraph (c): amended, on 1 April 2008, by [section 550(60)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **shareholder agreement**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(200)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder base**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder base allowable deductions**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder base income**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87352,8 +87648,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **superannuation scheme** paragraph (ii): repealed, on 1 April 2008, by [section 135(7)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **supporting asset base**: inserted, on 1 July 2010, by [section 557(205)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender**: inserted, on 26 September 2008, by [section 76(11)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **systematic, investigative, and experimental activities**: inserted, on 1 April 2008, by [section 550(62)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **tax charity**: inserted, on 1 July 2008, by [section 48(5)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -87374,12 +87672,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **work-related relocation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(222)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **workplace group policy**: inserted, on 1 July 2010, by [section 118(34)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **zero-rated investor**: added, on 1 April 2010, by [section 557(223)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **zero-rated investor**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **zero-rated portfolio investor**: repealed, on 1 April 2010, by [section 557(223)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -89699,9 +89999,16 @@ The basic rate of income tax for a Maori authority on each dollar of the Maori a
 
 <a id="DLM1523207"></a>
 
-#### 8 Schedular taxable income: policyholder income
+#### 8 Schedular taxable income: schedular policyholder base income
 
-The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for policyholder income is 0.30.
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for schedular policyholder base income is 0.30.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 8 heading: amended, on 1 July 2010, by [section 577(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 part A clause 8: amended, on 1 July 2010, by [section 577(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523208"></a>
 
@@ -104290,6 +104597,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
+<a id="DLM3121732"></a>
+
+#### 33 Sections CR 1 and CR 2 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2692158"></a>
 
 #### 34 New section CR 4 added
@@ -104398,6 +104716,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) the final application for the large budget screen production grant is made on or after 1 October 2009; and
 - (b) the company does not incur before 1 July 2008 an amount of $3,000,000 or more in expenditure on the project to which the large budget screen production grant relates.
 
+<a id="DLM3121739"></a>
+
+#### 49 New section CW 59C inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2692198"></a>
 
 #### 50 New section CW 62B inserted
@@ -104423,6 +104752,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM3121743"></a>
+
+#### 55 Section CX 39 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2692210"></a>
 
@@ -104592,6 +104932,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
+
+<a id="DLM3121745"></a>
+
+#### 94 Sections DR 1 to DR 3 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2692297"></a>
 
@@ -104813,6 +105164,25 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
+
+<a id="DLM3121755"></a>
+
+#### 132 What is an excepted financial arrangement?
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) *Amendments incorporated in the principal Act.*
+
+(5) *Amendments incorporated in the principal Act.*
+
+(6) Subsections (1) and (3) apply—
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies; or
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2692370"></a>
 
@@ -105110,6 +105480,39 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
+<a id="DLM3121800"></a>
+
+#### 185 Sections EY 1 to EY 5 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121812"></a>
+
+#### 186 Section EY 6 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121816"></a>
+
+#### 187 Meaning of claim
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2692487"></a>
 
 #### 188 Superannuation schemes providing life insurance
@@ -105121,6 +105524,62 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
+
+<a id="DLM3121818"></a>
+
+#### 189 Meaning of life reinsurance
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) Subsections (1) and (2) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121829"></a>
+
+#### 190 Sections EY 15 to EY 47 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121909"></a>
+
+#### 193 Non-resident life insurers with life insurance policies in New Zealand
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsections (1) and (2) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121910"></a>
+
+#### 194 Deductions for disposal of property: 1982–83 and 1989–90 income years
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) *Amendments incorporated in the principal Act.*
+
+(5) Subsections (1) to (4) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2692579"></a>
 
@@ -105137,6 +105596,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM3121917"></a>
+
+#### 199 New headings and sections EZ 53 to EZ 62 added
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2692623"></a>
 
@@ -105880,7 +106350,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 296 Restrictions relating to ring-fenced tax losses
 
-(1) Section IA 7(3) is repealed.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
@@ -105888,7 +106358,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) In section IA 7, in the list of defined terms, “life insurer” and “policyholder net loss” are omitted.
+(5) *Amendments incorporated in the principal Act.*
 
 (6) *Amendments incorporated in the principal Act.*
 
@@ -105905,15 +106375,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 297 Restrictions relating to schedular income
 
-(1) After the opening words in section IA 8(1), the following is inserted:
-
-> - (aa) paragraph (a), which relates to life insurers' schedular policyholder base income; or
-
-.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section IA 8, in the list of defined terms, “schedular policyholder base income” is inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (3) apply––
 
@@ -106004,6 +106470,28 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
+<a id="DLM3121949"></a>
+
+#### 307 Subpart IT replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121956"></a>
+
+#### 310 New section LA 8B inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693006"></a>
 
 #### 311 Use of tax credits
@@ -106067,6 +106555,49 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (6) Subsection (1) applies for the 2008–09 and later income years.
 
 (7) Subsection (3) applies for the 2010–11 and later income years.
+
+<a id="DLM3121960"></a>
+
+#### 325 Use of remaining credits by companies and trustees
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) *Amendments incorporated in the principal Act.*
+
+(5) *Amendments incorporated in the principal Act.*
+
+(6) Subsections (1) to (4) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121961"></a>
+
+#### 326 New section LE 2B inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121967"></a>
+
+#### 327 Use of remaining credits by others
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693049"></a>
 
@@ -106378,6 +106909,58 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
+<a id="DLM3121976"></a>
+
+#### 372 Memorandum accounts
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121978"></a>
+
+#### 373 Credits
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) Subsections (1) and (2) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121979"></a>
+
+#### 374 Debits
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121980"></a>
+
+#### 375 Opening balances of memorandum accounts
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693128"></a>
 
 #### 377 Section OA 12 repealed
@@ -106416,26 +106999,43 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
+<a id="DLM3121988"></a>
+
+#### 380 New section OB 3B inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693134"></a>
 
 #### 381 ICA payment of tax
 
-(1) Section OB 4(3)(c) is replaced by the following:
-
-> - (c) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-
-.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section OB 4, in the list of defined terms,—
-
-- (a) “policyholder base income tax liability” is omitted:
-- (b) “schedular income tax liability” and “schedular policyholder base income” are inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (2) applies for the 2008–09 and later income years.
 
 (5) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121992"></a>
+
+#### 382 ICA resident withholding tax withheld
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies––
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -106447,6 +107047,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for dividends received in all income years beginning on or after 1 July 2009.
+
+<a id="DLM3121995"></a>
+
+#### 386 Section OB 17 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693144"></a>
 
@@ -106460,15 +107071,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 388 ICA refund of income tax
 
-(1) After section OB 32(2)(a), the following is inserted:
-
-> - (ab) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-
-.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section OB 32, in the list of defined terms, “life insurer”, “schedular income tax liability”, and “schedular policyholder base income” are inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies––
 
@@ -106501,6 +107108,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) the refund is received in the company's 2008–09 income year but before 2 July 2008; and
 - (c) the company has relied on section OB 34(4), as it was before the amendment made by this section, to determine the date of the debit.
 
+<a id="DLM3121997"></a>
+
+#### 392 New section OB 35B inserted
+
+(1) *Amendments incorporated in the principal Act.*\\
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693152"></a>
 
 #### 393 ICA refund of tax credit
@@ -106526,6 +107144,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
+
+<a id="DLM3122001"></a>
+
+#### 396 Section OB 47 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693158"></a>
 
@@ -106561,7 +107190,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) Table O1, row 15 is repealed.
+(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (2) applies for the 2009–10 and later income years.
 
@@ -106578,21 +107207,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 400 Table O2: imputation debits
 
-(1) In table O2, after row 7, the following is inserted:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | section OB 35B |
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In table O2, row 20 is replaced by the following:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 20 | Debit for policyholder base imputation credits | 31 March | section OB 47 |
+(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (4) apply––
 
@@ -106616,6 +107237,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (4) Subsection (1) applies for the 2010–11 and later income years.
 
 (5) Subsection (2) applies for all income years beginning on or after 1 July 2009.
+
+<a id="DLM3122005"></a>
+
+#### 402 New section OC 2B inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693171"></a>
 
@@ -106675,6 +107307,28 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
+<a id="DLM3122009"></a>
+
+#### 410 Section OC 20 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3122012"></a>
+
+#### 411 Section OC 23 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693183"></a>
 
 #### 413 Payment of further FDP for closing debit balance
@@ -106731,6 +107385,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
+<a id="DLM3122015"></a>
+
+#### 418 Heading and sections OC 35 to OC 39 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693193"></a>
 
 #### 419 Table O3: FDP credits
@@ -106745,11 +107410,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) In table O4, row 9 is replaced by the following:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 9 | Debit for policyholder base FDP credits | 31 March | section OC 20 |
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -106904,6 +107565,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
+<a id="DLM3122017"></a>
+
+#### 439 Subpart OJ repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693219"></a>
 
 #### 440 MACA payment of tax
@@ -106950,15 +107622,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) After section OP 5(4)(d), the following is inserted:
+(2) *Amendments incorporated in the principal Act.*
 
-> - (db) section OP 33B, row 7B (debit for transfer from tax pooling account for policyholder base liability):
-
-.
-
-(3) In section OP 5(4)(k), “ratio).” is replaced by “ratio):” and the following is added:
-
-> - (l) section OP 44, row 18 (debit for policyholder base imputation credits).
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -106983,18 +107649,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 447 Consolidated ICA payment of tax
 
-(1) Section OP 7(3)(d) is replaced by the following:
-
-> - (d) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-
-.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section OP 7, in the list of defined terms,—
-
-- (a) “policyholder base income tax liability” is omitted:
-- (b) “schedular income tax liability” and “schedular policyholder base income” are inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies––
 
@@ -107011,24 +107670,52 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
+<a id="DLM3122019"></a>
+
+#### 449 Consolidated ICA resident withholding tax withheld
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3122020"></a>
+
+#### 450 Section OP 20 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3122021"></a>
+
+#### 451 Section OP 21 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693234"></a>
 
 #### 452 Consolidated ICA refund of income tax
 
-(1) Section OP 30(2) is replaced by the following:
+(1) *Amendments incorporated in the principal Act.*
 
-> **No debit**
->
-> (2) The debit in subsection (1) does not include––
->
-> - (a) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-> - (b) a refund of income tax paid before a debit arises under section OP 42 to the extent to which the amount of the refund is less than the amount of the debit.
-
-(2) In section OP 30(3), “subsection (2)” is replaced by “subsection (2)(b)”.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In section OP 30, in the list of defined terms, “life insurer”, “schedular income tax liability”, and “schedular policyholder base income” are inserted.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (2) apply––
 
@@ -107044,6 +107731,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM3122026"></a>
+
+#### 454 New section OP 33B inserted
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693239"></a>
 
@@ -107075,13 +107773,24 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
+<a id="DLM3122030"></a>
+
+#### 458 Section OP 44 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693245"></a>
 
 #### 459 Table O19: imputation credits of consolidated imputation groups
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Table O19, rows 15 and 16 are repealed.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -107094,11 +107803,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 460 Table O20: imputation debits of consolidated imputation groups
 
-(1) In table O20, after row 7, the following is inserted:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | section OP 33B |
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
@@ -107106,11 +107811,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) In table O20, row 18 is replaced by the following:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 18 | Debit for policyholder base imputation credits | 31 March | section OP 44 |
+(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (5) apply––
 
@@ -107127,9 +107828,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) In section OP 54(4)(d), “ratio).” is replaced by “ratio):” and the following is added:
-
-> - (e) section OP 74, row 12 (debit for policyholder base FDP credits).
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -107180,6 +107879,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
+<a id="DLM3122034"></a>
+
+#### 467 Section OP 74 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2693259"></a>
 
 #### 468 Table O21: FDP credits of consolidated FDP groups
@@ -107194,11 +107904,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) In table O22, row 12 is replaced by the following:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 12 | Debit for policyholder base FDP credits | 31 March | section OP 74 |
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -107310,6 +108016,28 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
+
+<a id="DLM3122038"></a>
+
+#### 483 Headings and sections OP 109 to OP 116 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3122040"></a>
+
+#### 484 Tables O27 and O28 repealed
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693280"></a>
 
@@ -107929,7 +108657,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) In the definition of **actuarial reserves**, “section EY 3” is replaced by “section EZ 59”.
+(6) *Amendments incorporated in the principal Act.*
 
 (7) *Amendments incorporated in the principal Act.*
 
@@ -107941,11 +108669,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (11) *Amendments incorporated in the principal Act.*
 
-(12) After the definition of **asset**, the following is inserted:
-
-> **asset base** means a segregated or identifiable group of assets or proportion of a group of assets attributable to profit participation policies
-
-.
+(12) *Amendments incorporated in the principal Act.*
 
 (13) *Amendments incorporated in the principal Act.*
 
@@ -107961,15 +108685,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (19) *Amendments incorporated in the principal Act.*
 
-(20) After the definition of **benefit fund PIE**, the following is inserted:
-
-> **best estimate assumptions** means assumptions about the future that––
->
-> - (a) are actuarially determined; and
-> - (b) are made using professional judgement, training and experience; and
-> - (c) are not deliberately overstated or understated
-
-.
+(20) *Amendments incorporated in the principal Act.*
 
 (21) *Amendments incorporated in the principal Act.*
 
@@ -107983,11 +108699,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (26) *Amendments incorporated in the principal Act.*
 
-(27) After the definition of **class**, the following is inserted:
-
-> **class of policies** means life insurance policies that have substantially the same terms and conditions, and that are priced by the life insurer using substantially the same assumptions
-
-.
+(27) *Amendments incorporated in the principal Act.*
 
 (28) *Amendments incorporated in the principal Act.*
 
@@ -107999,19 +108711,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (32) *Amendments incorporated in the principal Act.*
 
-(33) After the definition of **counted associate**, the following is inserted:
-
-> **cover review period** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(33) *Amendments incorporated in the principal Act.*
 
 (34) *Amendments incorporated in the principal Act.*
 
-(35) After the definition of **credit account continuity provisions**, the following is inserted:
-
-> **credit card repayment insurance** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(35) *Amendments incorporated in the principal Act.*
 
 (36) *Amendments incorporated in the principal Act.*
 
@@ -108033,11 +108737,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (45) *Amendments incorporated in the principal Act.*
 
-(46) After the definition of **early balance date**, the following is inserted:
-
-> **early life regime application day** means, for a life insurer that chooses to apply the new life insurance rules, as provided in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, for an income year that includes 1 July 2010, the first day of that income year
-
-.
+(46) *Amendments incorporated in the principal Act.*
 
 (47) *Amendments incorporated in the principal Act.*
 
@@ -108057,11 +108757,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (55) *Amendments incorporated in the principal Act.*
 
-(56) After the definition of **employer-sourced superannuation savings**, the following is inserted:
-
-> **employer sponsored group policy** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(56) *Amendments incorporated in the principal Act.*
 
 (57) *Amendments incorporated in the principal Act.*
 
@@ -108079,19 +108775,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (64) *Amendments incorporated in the principal Act.*
 
-(65) After the definition of **exemption certificate**, the following is inserted:
-
-> **existing business** is defined in section EY 28 (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and section EY 29 (Shareholder base other profit: profit participation policies that are new business)
-
-.
+(65) *Amendments incorporated in the principal Act.*
 
 (66) *Amendments incorporated in the principal Act.*
 
-(67) Before the definition of **expenditure**, the following is inserted:
-
-> **expected life risk proportion** is defined in section EY 25 (Premium smoothing reserving amount: non-participation policies not annuities) for the purposes of that section
-
-.
+(67) *Amendments incorporated in the principal Act.*
 
 (68) *Amendments incorporated in the principal Act.*
 
@@ -108101,11 +108789,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (71) *Amendments incorporated in the principal Act.*
 
-(72) After the definition of **financial assistance**, the following is inserted:
-
-> **financial risk** is defined in section EY 12 (Meaning of life reinsurance)
-
-.
+(72) *Amendments incorporated in the principal Act.*
 
 (73) *Amendments incorporated in the principal Act.*
 
@@ -108135,21 +108819,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (86) *Amendments incorporated in the principal Act.*
 
-(87) After the definition of **grandparented consolidated company**, the following is inserted:
-
-> **grandparenting start day** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(87) *Amendments incorporated in the principal Act.*
 
 (88) *Amendments incorporated in the principal Act.*
 
 (89) *Amendments incorporated in the principal Act.*
 
-(90) After the definition of **group investment fund**, the following is inserted:
-
-> **group life master policy** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(90) *Amendments incorporated in the principal Act.*
 
 (91) *Amendments incorporated in the principal Act.*
 
@@ -108193,22 +108869,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (111) *Amendments incorporated in the principal Act.*
 
-(112) After the definition of **life reinsurer**, the following is inserted:
+(112) *Amendments incorporated in the principal Act.*
 
-> **life risk** means an actuarially determined risk contingent on human life
-
-.
-
-(113) Before the definition of **limitation rule**, the following is inserted:
-
-> **life risk component**––
->
-> - (a) means––
->   - (i) for a premium paid under a life insurance policy, the amount of the premium that gives rise to income derived by the life insurer for providing services, including the bearing of life risk:
->   - (ii) for a claim payable under a life insurance policy, the amount of the claim that gives rise to deductions for the life insurer for providing services, including the bearing of life risk:
-> - (b) does not include an amount that is a savings component
-
-.
+(113) *Amendments incorporated in the principal Act.*
 
 (114) *Amendments incorporated in the principal Act.*
 
@@ -108222,19 +108885,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (119) *Amendments incorporated in the principal Act.*
 
-(120) The definitions of **mortality profit** and **mortality profit formula** are repealed.
+(120) *Amendments incorporated in the principal Act.*
 
 (121) *Amendments incorporated in the principal Act.*
 
-(122) In the definition of **multi-rate PIE**, paragraph (e) is repealed.
+(122) *Amendments incorporated in the principal Act.*
 
 (123) *Amendments incorporated in the principal Act.*
 
-(124) After the definition of **new asset**, the following is inserted:
-
-> **new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
-
-.
+(124) *Amendments incorporated in the principal Act.*
 
 (125) *Amendments incorporated in the principal Act.*
 
@@ -108288,23 +108947,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (150) *Amendments incorporated in the principal Act.*
 
-(151) After the definition of **plot**, the following is inserted:
+(151) *Amendments incorporated in the principal Act.*
 
-> **policy liabilities** is defined in section EY 29(8) (Shareholder base other profit: profit participation policies that are new business) for the purposes of section EY 29
+(152) *Amendments incorporated in the principal Act.*
 
-.
-
-(152) The definition of **policyholder base** is replaced by the following:
-
-> **policyholder base** means, for a life insurer, the base for policyholder base income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under section EY 4 (Apportionment of income of particular source or nature, and of tax credits)
->
-> **policyholder base allowable deductions** means policyholder base allowable deductions described in section EY 2(2) (Policyholder base)
->
-> **policyholder base income** means policyholder base income described in section EY 2(1) (Policyholder base)
-
-.
-
-(153) The definitions of **policyholder base income tax liability**, **policyholder credit**, **policyholder credit account**, **policyholder debit**, **policyholder FDP ratio**, **policyholder income**, **policyholder income formula**, and **policyholder net loss** are repealed.
+(153) *Amendments incorporated in the principal Act.*
 
 (154) *Amendments incorporated in the principal Act.*
 
@@ -108320,19 +108967,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (160) *Amendments incorporated in the principal Act.*
 
-(161) In the definition of **premium**, in paragraph (a), the following is added:
+(161) *Amendments incorporated in the principal Act.*
 
-> - (iii) does not include consideration received by a life insurer for the transfer of life insurance business:
+(162) *Amendments incorporated in the principal Act.*
 
-.
-
-(162) The definitions of **premium loading** and **premium loading formula** are repealed.
-
-(163) Before the definition of **prepaid expenditure**, the following is inserted:
-
-> **premium payback amount** means an amount of life risk component premium refunded in accordance with the terms and conditions of the relevant life insurance policy or the discretion of the life insurer
-
-.
+(163) *Amendments incorporated in the principal Act.*
 
 (164) *Amendments incorporated in the principal Act.*
 
@@ -108342,43 +108981,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (167) *Amendments incorporated in the principal Act.*
 
-(168) After the definition of **prescribed rate of interest**, the following is inserted:
+(168) *Amendments incorporated in the principal Act.*
 
-> **present value (gross)** means––
->
-> - (a) a present value calculated using the risk-free rate of return as the discount rate, gross of tax; but
-> - (b) face value, if the whole discount period is less than a year
->
-> **present value (net)** means––
->
-> - (a) a present value calculated using the risk-free rate of return as the discount rate, net of tax; but
-> - (b) face value, if the whole discount period is less than a year
-
-.
-
-(169) After the definition of **profit**, the following is inserted:
-
-> **profit participation policy**––
->
-> - (a) means a class of life insurance policy having––
->   - (i) a segregated or identifiable asset base; and
->   - (ii) policyholders who are entitled to a share of profits that is distributed to, or vested in, the policyholders from the asset base, and the policies provide for the entitlement; and
->   - (iii) a fixed formula, expressed in terms of a proportion of a policyholder's share of profits from the asset base, that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, and that fixed formula is consistently applied:
-> - (b) includes a class of life insurance policy that substantially meets the requirements of paragraph (a) and that has a guarantee by the life insurer that capital invested will be returned or that a minimum return on capital will be paid, if—
->   - (i) the life insurer has irrevocably chosen that the class be treated as a profit participation policy; and
->   - (ii) the Commissioner receives a notice of the election before the start of the first income year to which it relates
-
-.
+(169) *Amendments incorporated in the principal Act.*
 
 (170) *Amendments incorporated in the principal Act.*
 
 (171) *Amendments incorporated in the principal Act.*
 
-(172) After the definition of **provisional tax rules**, the following is inserted:
-
-> **PSR period** is defined in section EY 23 (Reserving amounts for life insurers: non-participation policies)
-
-.
+(172) *Amendments incorporated in the principal Act.*
 
 (173) *Amendments incorporated in the principal Act.*
 
@@ -108390,11 +109001,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (177) *Amendments incorporated in the principal Act.*
 
-(178) After the definition of **reinsurance contract**, the following is inserted:
-
-> **reinsurance grandparenting start day** is defined in section EZ 62 (Reinsurance transition: life financial reinsurance may be life reinsurance)
-
-.
+(178) *Amendments incorporated in the principal Act.*
 
 (179) *Amendments incorporated in the principal Act.*
 
@@ -108416,22 +109023,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (188) *Amendments incorporated in the principal Act.*
 
-(189) After the definition of **salary or wages**, the following is inserted:
+(189) *Amendments incorporated in the principal Act.*
 
-> **savings component** means,––
->
-> - (a) for a premium paid under a life insurance policy, the actuarially determined amount of the premium that is like the policyholder making an investment and is accounted for as increasing policyholder liabilities:
-> - (b) for a claim payable under a life insurance policy, the actuarially determined amount of the claim that is like the policyholder withdrawing an investment and is accounted for as reducing policyholder liabilities
->
-> **savings product policy** means a life insurance policy, other than annuity, that has or will have a surrender value greater than zero, but the policy may have a life risk component
-
-.
-
-(190) In the definition of **schedular income**, paragraph (a) is replaced by the following:
-
-> - (a) schedular policyholder base income:
-
-.
+(190) *Amendments incorporated in the principal Act.*
 
 (191) *Amendments incorporated in the principal Act.*
 
@@ -108439,11 +109033,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (193) *Amendments incorporated in the principal Act.*
 
-(194) After the definition of **schedular payment**, the following is inserted:
-
-> **schedular policyholder base income** means schedular policyholder base income described in section EY 2(3) (Policyholder base)
-
-.
+(194) *Amendments incorporated in the principal Act.*
 
 (195) *Amendments incorporated in the principal Act.*
 
@@ -108457,15 +109047,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (200) *Amendments incorporated in the principal Act.*
 
-(201) After the definition of **shareholder agreement**, the following is inserted:
-
-> **shareholder base**, for a life insurer, means the base for shareholder income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under section EY 4 (Apportionment of income of particular source or nature, and of tax credits)
->
-> **shareholder base allowable deductions** means shareholder base allowable deductions described in section EY 3(2) (Shareholder base)
->
-> **shareholder base income** means shareholder base income described in section EY 3(1) (Shareholder base)
-
-.
+(201) *Amendments incorporated in the principal Act.*
 
 (202) *Amendments incorporated in the principal Act.*
 
@@ -108473,19 +109055,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (204) *Amendments incorporated in the principal Act.*
 
-(205) After the definition of **supply**, the following is inserted:
-
-> **supporting asset base** is defined in section EY 17 (Policyholder base income: profit participation policies)
-
-.
+(205) *Amendments incorporated in the principal Act.*
 
 (206) *Amendments incorporated in the principal Act.*
 
-(207) After the definition of **surrender**, the following is inserted:
-
-> **surrender value** means the amount paid (the **surrender amount**) when a life insurance policy is cancelled before it reaches the maturity or expiry date contracted for under the policy, excluding an amount that is the repayment of unexpired premiums. There is no netting off against the surrender amount of unpaid premiums, outstanding loans, or interest balances (the **debt obligations**) owed by an insured unless the policy is terminated by the insurer and the debt obligations are greater than the surrender amount
-
-.
+(207) *Amendments incorporated in the principal Act.*
 
 (208) *Amendments incorporated in the principal Act.*
 
@@ -108507,11 +109081,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (217) *Amendments incorporated in the principal Act.*
 
-(218) After the definition of **unwind**, the following is inserted:
-
-> **valuation premiums** is defined in section EY 29(7) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
-
-.
+(218) *Amendments incorporated in the principal Act.*
 
 (219) *Amendments incorporated in the principal Act.*
 
@@ -108610,6 +109180,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM3122042"></a>
+
+#### 577 Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) Subsection (1) applies—
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2693994"></a>
 
@@ -108874,6 +109457,91 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years. However, subsection (1) does not apply to a person in relation to a tax position taken by the person in a return of income filed before the date of Royal assent of this Act in relation to the calculation of an income interest in a FIF, relying on section EX 49(6) before the amendment made by this section.
+
+<a id="DLM3121700"></a>
+
+#### 33 Policyholder base income: profit participation policies
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) *Amendment(s) incorporated in the Act(s).*
+
+(5) Subsections (1) to (4) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121706"></a>
+
+#### 34 Policyholder base allowable deductions: profit participation policies
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121709"></a>
+
+#### 36 Shareholder base income: profit participation policies
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) Subsections (1) to (3) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121714"></a>
+
+#### 37 Shareholder base allowable deductions: profit participation policies
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3121717"></a>
+
+#### 38 Transitional adjustments: life risk
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) *Amendment(s) incorporated in the Act(s).*
+
+(5) *Amendment(s) incorporated in the Act(s).*
+
+(6) *Amendment(s) incorporated in the Act(s).*
+
+(7) *Amendment(s) incorporated in the Act(s).*
+
+(8) *Amendment(s) incorporated in the Act(s).*
+
+(9) *Amendment(s) incorporated in the Act(s).*
+
+(10) *Amendment(s) incorporated in the Act(s).*
+
+(11) *Amendment(s) incorporated in the Act(s).*
+
+(12) Subsections (1) to (11) apply––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2726960"></a>
 
@@ -109313,7 +109981,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (5) *Amendment(s) incorporated in the Act(s).*
 
-(6) The definition of **employer sponsored group policy** is omitted.
+(6) *Amendment(s) incorporated in the Act(s).*
 
 (7) *Amendment(s) incorporated in the Act(s).*
 
@@ -109339,11 +110007,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (18) *Amendment(s) incorporated in the Act(s).*
 
-(19) After the definition of **policyholder base income**, the following is inserted:
-
-> **policyholder unvested liabilities** means benefits that are allocated to policyholders of profit participation policies but are not vested in a specific policyholder
-
-.
+(19) *Amendment(s) incorporated in the Act(s).*
 
 (20) *Amendment(s) incorporated in the Act(s).*
 
@@ -109361,14 +110025,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (27) *Amendment(s) incorporated in the Act(s).*
 
-(28) The definition of **savings product policy** is replaced by the following:
-
-> **savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which––
->
-> - (a) is greater than zero; and
-> - (b) does not arise wholly from the payback of a portion of a policyholder's premiums
-
-.
+(28) *Amendment(s) incorporated in the Act(s).*
 
 (29) *Amendment(s) incorporated in the Act(s).*
 
@@ -109380,11 +110037,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (33) *Amendment(s) incorporated in the Act(s).*
 
-(34) After the definition of **working day**, the following is inserted:
-
-> **workplace group policy** is defined in section EY 30 (Transitional adjustments: life risk)
-
-.
+(34) *Amendment(s) incorporated in the Act(s).*
 
 (35) The definition of **year of payment** is omitted.
 
@@ -109459,7 +110112,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 30 June 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -109473,11 +110126,11 @@ Taxation (Budget Measures) Act 2010 (2010 No 27): [59(1)](../2010/27-taxation-bu
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–31](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [39–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [83–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [118(2)–(5), (7)–(18), (20), (22)-(27), (29), (31)–(33), (36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1),(2), (4)-(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123–126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [83–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [118(2)–(20), (22)-(29), (31)–(34), (36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1),(2), (4)-(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123–126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633)
 
 Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 4–32](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114), [34–48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700), [50–54](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193), [56–93](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400207), [95–131](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264), [132(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313), [133–184](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178483), [188](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512), [191](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489), [192](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490), [195–198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400492), [201–295](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400528), [296(2)-(4), (6), (8), (9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816), [297(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817), [298–306](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818), [308](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830), [309](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400831), [311–314](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400836), [318–324](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843), [328](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870), [329–371](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871), [376–385](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925), [387](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178678), [388(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942), [389–391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400943), [393–395](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949), [397](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178680), [398](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681), [399(1)–(4), (6)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953), [200](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178535), [400(2), (3), (6), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956), [401](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960), [403–409](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964), [417](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982), [419](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986), [420(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987), [421–444](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400990), [445(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018), [446](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685), [447(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019), [448](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401020), [452(3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024), [453](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401025), [455–457](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029), [459(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034), [460(2)–(4), (7), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035), [461(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039), [462–466](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401040), [468](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049), [469(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050), [470–482](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178687), [485–556](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [557(2)-(5), (7)–(11), (13)-(19), (21)- (26), (28)–(32), (34), (36)– (45), (47)–(55), (57)–(64), (66), (68)–(86), (88), (89), (91)–(111), (114)-(119), (121), (123), (125)-(150), (154)–(160), (164)–(167), (170), (171), (173)–(177), (179)–(188), (191), (193), (195)-(200), (202)–(204), (206), (208)–(217), (219)-(225), (227)-(229)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117), [558–576](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494), [577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549), [578–594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 4–594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29– 31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
 
