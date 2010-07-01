@@ -10,9 +10,21 @@ gazetted: "2007-09-20"
 
 # Securities Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/274/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/274/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Regulations 2007: revoked, on 1 July 2010, pursuant to [regulation 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 <a id="DLM972993"></a>
 
@@ -189,28 +201,22 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM973012"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 21 September 2007, amend the Securities Regulations 1983. The effect of the amendments is to prescribe additional clauses that are deemed to be included in the trust deeds of certain finance companies. The finance companies affected are issuers that continuously offer debt securities to the public and either lend money or provide financial services, but that are not a building society, credit union, or co-operative company. The new deemed clauses apply to both existing and future trust deeds.
-
-Under the new clauses, each issuer affected by these regulations will be obliged, with respect to the trustee under a trust deed, to—
-
-- • provide regular reports to the trustee about the issuer's financial position and to regularly certify compliance with the trust deed; and
-- • keep the trustee informed of matters relevant to the trustee's duties; and
-- • have the borrowing group's half-yearly financial statements audited or, if that requirement is waived by the trustee, have them reviewed; and
-- • provide the trustee with copies of the borrowing group's annual and half-yearly financial statements; and
-- • consult the trustee on the appointment of auditors and inform the trustee if an auditor resigns or declines appointment or reappointment; and
-- • include specific conditions in the terms of appointment of auditors, which will give auditors responsibilities vis-à-vis the trustee.
-
-The new clauses will also provide that a trustee has the power to—
-
-- • appoint an independent auditor to audit the financial statements of the borrowing group; and
-- • appoint an expert to assist the trustee to determine the true financial position of an issuer, and recover the fees and expenses from the issuer.
-
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 20 September 2007.-
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Amendment Regulations 2007. The eprint incorporates all the amendments to the regulations as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Regulations 2009 (SR 2009/230): [regulation 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
