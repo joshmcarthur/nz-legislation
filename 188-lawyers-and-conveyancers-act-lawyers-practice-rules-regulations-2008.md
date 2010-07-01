@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations were administered by the Ministry of Justice.
 
 Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -180,15 +188,33 @@ Every lawyer must advise the Law Society, as soon as practicable, if any of the 
 
 (1) For the purposes of [section 30(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the requirements and other criteria that must be met before a lawyer may commence practice on his or her own account as a barrister and solicitor are—
 
-- (a) that during the 8 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; and
+- (a) that during the 5 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; and
 - (b) that the lawyer has received, during the 3 years immediately before the date of commencing practice on his or her own account, adequate (in the view of the Law Society) instruction and examination on the duties of lawyers under the Act, and any regulations and rules made under it, that relate to the receipt and handling of client money and the operation of lawyers' trust accounts; and
-- (c) that the lawyer has satisfied the Council of the Law Society that he or she is a suitable person to practise on his or her own account as a barrister and solicitor, having regard to—
+- (c) that the lawyer has satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister and solicitor, having regard to—
   - (i) the lawyer's legal experience; and
   - (ii) how the lawyer intends to practise on his or her own account (for instance, in sole practice, as a partner in a firm, or otherwise); and
   - (iii) the fields of law in which the lawyer intends to practise; and
-  - (iv) any other matters that the Council considers are relevant.
+  - (iv) any other matters that the Law Society considers are relevant.
 
-(2) In the case of a lawyer wishing to practise on his or her own account as a barrister sole, the only requirement or criteria is that the lawyer has satisfied the Council of the Law Society that he or she is a suitable person to practise on his or her own account as a barrister sole, having regard to the matters set out in subclause (1)(c)(i), (iii), and (iv).
+(2) For the purposes of [section 30(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the requirements and other criteria that must be met before a lawyer may commence practice on his or her own account as a barrister sole are—
+
+- (a) that during the 5 years immediately before the date of commencing practice on his or her own account as a barrister sole, the lawyer has had not less than 3 years' legal experience in New Zealand; and
+- (b) that the lawyer has satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister sole, having regard to—
+  - (i) the lawyer's legal experience; and
+  - (ii) the fields of law in which the lawyer intends to practise; and
+  - (iii) any other matters that the Law Society considers are relevant.
+
+(3) Despite subclauses (1)(a) and (2)(a), the Law Society may grant an application by a lawyer who does not meet the legal experience requirement set out in those subclauses to commence practice on his or her own account, if the lawyer satisfies the Law Society that special circumstances apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(a): amended, on 1 July 2010, by [regulation 4(1)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 12(1)(c): amended, on 1 July 2010, by [regulation 4(2)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 12(1)(c)(iv): amended, on 1 July 2010, by [regulation 4(3)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 12(2): substituted, on 1 July 2010, by [regulation 4(4)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 12(3): added, on 1 July 2010, by [regulation 4(4)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+
+</details>
 
 <a id="DLM1385723"></a>
 
@@ -198,19 +224,35 @@ Every lawyer must advise the Law Society, as soon as practicable, if any of the 
 
 - (a) that the lawyer has received, during the 3 years immediately before the date of commencing practice on his or her own account, adequate (in the view of the Law Society) instruction and examination on the duties of lawyers under the Act, and any regulations and rules made under it, that relate to the receipt and handling of client money and the operation of lawyers' trust accounts; and
 - (b) that either—
-  - (i) during the 8 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; or
-  - (ii) the Council of the Law Society is satisfied that the person is suitable to practise on his or her own account as a barrister and solicitor, having regard to the matters set out in [regulation 12(1)(c)](#DLM1385720); and
+  - (i) during the 5 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; or
+  - (ii) the Law Society is satisfied that the person is suitable to practise on his or her own account as a barrister and solicitor, having regard to the matters set out in [regulation 12(1)(c)](#DLM1385720); and
 - (c) that the High Court is satisfied that the lawyer is a suitable person to practise on his or her own account as a barrister and solicitor, having regard to—
   - (i) the lawyer's legal experience; and
   - (ii) how the lawyer intends to practise on his or her own account (for instance, in sole practice, as a partner in a firm, or otherwise); and
   - (iii) the fields of law in which the lawyer intends to practise; and
   - (iv) any other matters that the High Court considers are relevant.
 
-(2) In the case of a lawyer wishing to practise on his or her own account as a barrister sole, the only ground on which the High Court may grant leave is that the High Court is satisfied that the person is a suitable person to practise on his or her own account as a barrister sole, having regard to the matters set out in subclause (1)(c)(i), (iii), and (iv).
+(2) For the purposes of [section 30(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the grounds on which the High Court may grant a lawyer leave to practise on his or her own account as a barrister sole are—
+
+- (a) that either—
+  - (i) during the 5 years immediately before the date of commencing practice on his or her own account as a barrister sole, the lawyer has had not less than 3 years' legal experience in New Zealand; or
+  - (ii) the Law Society is satisfied that the person is suitable to practise on his or her own account as a barrister sole, having regard to the matters set out in [regulation 12(2)(b)](#DLM1385720); and
+- (b) that the High Court is satisfied that the lawyer is a suitable person to practise on his or her own account as a barrister sole, having regard to—
+  - (i) the lawyer's legal experience; and
+  - (ii) the fields of law in which the lawyer intends to practise; and
+  - (iii) any other matters that the High Court considers are relevant.
 
 (3) If a lawyer applies to the High Court for leave to practise on his or her own account (whether as a barrister and solicitor or as a barrister sole), the application must be served on the Law Society and the Law Society is entitled to be heard on the application.
 
 (4) If the High Court grants leave for a lawyer to practise on his or her own account, the court may impose any conditions on that leave as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(b)(i): amended, on 1 July 2010, by [regulation 5(1)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 13(1)(b)(ii): amended, on 1 July 2010, by [regulation 5(2)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 13(2): substituted, on 1 July 2010, by [regulation 5(3)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+
+</details>
 
 <a id="DLM1385764"></a>
 
@@ -330,25 +372,53 @@ Before the changeover date,—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1385783"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, set out certain practice rules of the New Zealand Law Society that are enacted as regulations (under [section 108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006 (the **Act**)) to ensure that they are binding on all persons.
-
-The regulations set out the rules relating to—
-
-- the application for, and issue of, practising certificates:
-- the maintenance and content of, and access to, the register of lawyers:
-- criteria for eligibility to practise on own account:
-- a definition of direct supervision, as required by [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act:
-- the amendment and replacement of practice rules, as required by [section 94(r)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) of the Act:
-- transitional provisions.
-
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940200) (SR 2010/131)
