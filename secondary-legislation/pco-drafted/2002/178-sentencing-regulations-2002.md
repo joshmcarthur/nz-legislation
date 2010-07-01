@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -109,15 +109,33 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM3075509"></a>
+
+#### 4B Information relating to making of protection order under section 123B of Act to be sent to Family Court
+
+(1) This regulation applies if a protection order is made under [section 123B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Act.
+
+(2) As soon as possible after complying with [section 123F(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051176) of the Act, the court must send to the Registrar of the Family Court,—
+
+- (a) if the offender has been served with a copy of the order, proof of service; and
+- (b) if the court has directed the offender to attend a specified programme, a copy of that direction; and
+- (c) if requested by the Registrar of the Family Court, copies of any other specified information relating to the making of the protection order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 1 July 2010, by [regulation 5](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997625) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+
+</details>
+
 <a id="DLM131782"></a>
 
 #### 5 Prescribed forms
 
 (1) A reference in these regulations to a numbered form is a reference to that form as set out in the [Schedule](#DLM131783).
 
-(2) [Forms 1 to 12](#DLM131784), or forms to the same effect, may be used in connection with proceedings under the Act.
+(2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), and [12](#DLM1116505), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
 
-(3) [Forms 13 to 27](#DLM2605605), or forms to the same effect, must be used in connection with proceedings under the Act that relate to instrument forfeiture orders.
+(3) [Forms 10](#DLM1116501), [12A](#DLM2606143) and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
 
 (4) A form specified in subclause (2) or (3) is used in accordance with that subclause even if the form is used with either or both of the following, so long as the form is not misleading:
 
@@ -127,6 +145,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5: substituted, on 1 December 2009, by [regulation 4](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438747) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+- Regulation 5(2): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Regulation 5(3): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
 
 </details>
 
@@ -763,6 +783,234 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
 </details>
 
+<a id="DLM3075512"></a>
+
+### 11AA Protection order
+
+[Section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172), Sentencing Act 2002
+
+\*In the High Court of New Zealand, \[*name of registry*\] Registry
+
+\*In the District Court at \[*place*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+No: \[*numbers of proceeding*\]
+
+**To** \[*full name, address, occupation*\], the offender
+
+The court on \[*date*\] makes a protection order against you under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+
+###### Person(s) protected by the order
+
+This order protects the following person(s):
+
+\[*Full name of person against whom the offence was committed by the offender*\]
+
+\*\[*Full name of each child who ordinarily or periodically resides with the person against whom the offence was committed by the offender*\].
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+###### Conditions of order
+
+###### 1 Standard conditions prohibiting domestic violence and contact
+
+- It is a condition of this order that—
+  - (a) the offender must not—
+    - (i) physically or sexually abuse any protected person; or
+    - (ii) threaten to physically or sexually abuse any protected person; or
+    - (iii) damage, or threaten to damage, property of any protected person; or
+    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
+    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the offender, would be prohibited by the order; and
+  - (b) unless the protected person and the offender are living in the same dwellinghouse with the express consent (footnote: The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf.) of the protected person (which may be withdrawn at any time), the offender must not—
+    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
+    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
+    - (iii) without the protected person's express consent<sup>1</sup>, enter or remain on any land or building occupied by any protected person; or
+    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
+    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
+      - (A) that is reasonably necessary in any emergency; or
+      - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
+      - (C) that is permitted under any special condition of this protection order; or
+      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+###### Omit this paragraph if it does not apply.
+
+- (2) **Standard conditions relating to weapons**
+- It is also a condition of this order that the offender—
+  - (a) must not possess, or have under his or her control, any weapon; and
+  - (b) must not hold a firearms licence; and
+  - (c) must,—
+    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
+    - (ii) on demand made, at any time, by any constable,—
+
+    surrender to a member of the Police—
+
+    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
+    - (iv) any firearms licence held by him or her.
+- **Notes**
+  - The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a **weapon** as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+  - If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order, set out the terms of the court's decision.
+
+###### Omit this paragraph if it does not apply.
+
+- (3) **Special conditions**
+- The court also imposes the following special conditions: \[*specify*\].
+- Unless otherwise stated, these conditions last for the duration of this order.
+
+###### Omit this paragraph if it does not apply.
+
+- (4) **Attendance at programme**
+- The court directs (*or* has directed) \[*full name of offender*\] to attend the following programme: \[*name of programme and programme provider*\].
+- The offender must attend the programme—
+  - (\*(a) for \[*number*\] sessions per month.
+  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
+  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+- The offender must attend the programme for the first time—
+  - (\*(a) on \[*date, time*\] at \[*place*\].
+  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Registrar:
+
+###### Important information for offender
+
+**Effect of protection order**
+
+This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
+
+###### Omit this paragraph if it does not apply.
+
+**Effect of standard condition relating to weapons**
+
+The effect of this condition is that any firearms licence held by you is automatically revoked.
+
+If you have not already done so, you must surrender to a member of the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a constable. If you do not, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
+
+This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
+
+###### Omit this paragraph if it does not apply.
+
+**Direction to attend programme**
+
+The court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+
+###### Prohibition on contact with protected person
+
+The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person. If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Modification or discharge of this order
+
+You or a protected person may apply to a Family Court at any time—
+
+- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- (c) for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- (d) for this order to be discharged.
+
+###### Consequences of breach of this order
+
+You commit an offence if you breach the order by—
+
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition in this order.
+
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for protected persons
+
+**Effect of protection order**
+
+This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
+
+###### Offender prohibited from contact with you
+
+The effect of this order is to prohibit the offender from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the offender.
+
+If you expressly consent to living in the same dwellinghouse with the offender, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the offender must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Attendance at programme
+
+You may request to attend a programme, or that any child protected by the order attend a programme, or that both yourself and a child protected by the order attend a programme. If you wish to make such a request, you may do so by contacting the Registrar of a Family Court.
+
+###### Modification or discharge of this order
+
+You (or the offender) may apply to a Family Court at any time—
+
+- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- (c) for the variation or discharge of a direction that the offender attend a programme, or for that direction to be made:
+- (d) for this order to be discharged.
+
+If the offender makes any of these applications, you will be notified and have an opportunity to dispute the application.
+
+###### Consequences of breach of this order
+
+The offender commits an offence if he or she—
+
+- (a) does any act in contravention of this order; or
+- (b) fails to comply with any condition in this order.
+
+The offender will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that the offender has breached the order, the offender may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, the offender may apply to a Judge for bail.
+
+###### Consequences of failing to comply with direction
+
+The offender commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 11AA: inserted, on 1 July 2010, by [regulation 6(1)](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997612) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+
+</details>
+
 <a id="DLM2606132"></a>
 
 ### 11A Warning notice to secured party
@@ -994,7 +1242,7 @@ Signature:
 
 <a id="DLM2606143"></a>
 
-### 13 Warrant for recovery of motor vehicle
+### 12A Warrant for recovery of motor vehicle
 
 [Section 137B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602774), Sentencing Act 2002
 
@@ -1036,7 +1284,8 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule first form 13: added, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 12A: added, as form 13, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 12A form number: amended, on 1 July 2010, by [regulation 6(2)](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997612) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
 
 </details>
 
@@ -1060,7 +1309,7 @@ In the matter of an instrument forfeiture order
 
 <details><summary>Amendment history</summary>
 
-- Schedule second form 13: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+- Schedule form 13: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
 
 </details>
 
@@ -1768,9 +2017,9 @@ Date of notification in *Gazette*: 20 June 2002.
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 December 2009 as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1780,7 +2029,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1808,6 +2057,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing Amendment Regulations 2010](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997617) (SR 2010/123)
 
 [Sentencing Amendment Regulations 2009](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544470) (SR 2009/360)
 
