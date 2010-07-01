@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 20 December 1994
 
@@ -6748,49 +6748,13 @@ Every controlled petroleum mining entity shall furnish to the Commissioner, with
 
 #### 66 Annual and other returns for PCA persons
 
-(1) Every PCA person shall furnish to the Commissioner an annual PCA return in the prescribed form for each income year in respect of which the person is required to maintain such an account.
-
-(2) The annual return shall show—
-
-- (a) the opening and closing balances of the account for the income year:
-- (b) the amount and source of all credits and debits that have arisen during the income year in accordance with sections OJ 12 to OJ 18 of the Income Tax Act 2007:
-- (c) such further information as may be prescribed or as may be required by the Commissioner.
-
-(3) Every person liable to furnish an annual return under this section in respect of any income year shall furnish the return not later than the time allowed in accordance with [section 37](#DLM351161) for the furnishing of a return of income in respect of the income year.
-
-(4) The Commissioner may require a PCA person to furnish, within such time as the Commissioner may allow, a PCA return in respect of any period specified by the Commissioner.
-
-(5) A PCA person may furnish to the Commissioner, at any time, a PCA return in respect of the period commencing on the first day of any income year and ending with any day specified by the person within that income year, being a day that is not more than 7 days earlier than the date upon which the PCA return is furnished to the Commissioner.
-
-(6) A return referred to in subsection (4) or subsection (5) shall, except as the Commissioner may otherwise specify, contain the information referred to in subsection (2) as if the references in that subsection to an income year were,—
-
-- (a) in the case of a return required to be furnished under subsection (4), references to the period specified by the Commissioner:
-- (b) in the case of a return furnished under subsection (5), references to the period referred to in that subsection.
-
-1976 No 65 s 394ZZZI
-
 <details><summary>Amendment history</summary>
 
-- Section 66 heading: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 66(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 66(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(1): amended, on 1 April 2005, by [section 225(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 66(2)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(2)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(2)(a): amended, on 1 April 2005, by [section 225(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 66(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 66(2)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(2)(b): amended, on 1 April 2005, by [section 225(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 66(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(3): amended, on 1 April 2005, by [section 225(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 66(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 66(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 66(5): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(5): amended, on 1 April 2005, by [section 225(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 66(6): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 66(6): amended, on 1 April 2005, by [section 225(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370400) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 66: repealed, on 1 July 2010, by [section 629(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401631) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351841"></a>
 
@@ -9050,12 +9014,7 @@ the Commissioner may take action under subsection (6).
 - (b) an amount of reparation as defined in [section 145D](../2002/9-sentencing-act-2002.md#DLM136888) of the Sentencing Act 2002:
 - (c) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (d) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies
-
-<details><summary>Amendment history</summary>
-
-- fines defaulter: this definition was substituted, as from 10 April 2006, by section [4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) Tax Administration Amendment Act 2006 (2006 No 14).
-
-</details>
+- (e) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002
 
 **fines defaulter information**—
 
@@ -9075,6 +9034,8 @@ the Commissioner may take action under subsection (6).
 - Section 85A: inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 85A(4)(c): substituted, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
 - Section 85A(4)(d) to (f): inserted, on 10 April 2006, by [section 4(1)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- fines defaulter: this definition was substituted, as from 10 April 2006, by section [4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) **fines defaulter** paragraph (e): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 
 </details>
 
@@ -13897,8 +13858,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 120D: substituted, by a new Part 7 (comprising sections 120A to 120U) by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120D(4): inserted, by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 120E: substituted, by a new Part 7 (comprising sections 120A to 120U) by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120E(4): inserted, by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 
 </details>
 
@@ -13906,15 +13867,13 @@ where—
 
 #### 120EA Amount of interest payable to or by life insurers
 
-Where a life insurer derives policyholder income in an income year and fails to pay or overpays income tax in relation to the policyholder base income tax liability, no interest under [section 120E](#DLM355143) is payable on the proportion of the unpaid or overpaid income tax that is attributable to the amount of underwriting income represented by underwriting result in the formula in [section EY 43(1)](../2007/97-income-tax-act-2007.md#DLM1515935) of the Income Tax Act 2007.
-
 <details><summary>Amendment history</summary>
 
-- Section 120EA: inserted, by section 462 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 120EA: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120EA: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 120EA: repealed, on 1 July 2010, by [section 663(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401671) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM355151"></a>
 
@@ -22157,6 +22116,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
+<a id="DLM3072601"></a>
+
+#### 629 Section 66 repealed
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
 <a id="DLM2473607"></a>
 
 #### 631 Statements in relation to research and development tax credits: single persons
@@ -22402,6 +22372,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM3072603"></a>
+
+#### 663 Section 120EA repealed
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, unless paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 <a id="DLM2472558"></a>
 
@@ -22673,7 +22654,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -22691,7 +22672,9 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-acc
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–628](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [630–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632)
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
 
