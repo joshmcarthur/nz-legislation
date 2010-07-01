@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 24 October 1957
 
@@ -2578,12 +2578,18 @@ Except as otherwise provided in this Act, every fine shall be paid within 28 day
 - (a) Allowing a greater time than 28 days for payment:
 - (b) Allowing payment to be made by instalments.
 
+(1A) Where a levy is payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002, an order made under subsection (1)—
+
+- (a) must require payment of the levy; and
+- (b) must not result in amounts owed by an offender being paid in a different order of priority to that set out in [section 105C](../2002/9-sentencing-act-2002.md#DLM3051113) of the Sentencing Act 2002.
+
 (2) Where a fine may be paid by instalments and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
 
 <details><summary>Amendment history</summary>
 
 - The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 81(1A): inserted, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 
 </details>
 
@@ -2626,6 +2632,8 @@ Except as otherwise provided in this Act, every fine shall be paid within 28 day
 
 the Court may order the defendant to pay the fine immediately.
 
+(1A) Where a levy is payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002, an order made under subsection (1) must require payment of the levy at the same time as any other amount payable under the order.
+
 (2) Where any order under subsection [(1)](#DLM311891) of this section is not complied with, the Court may—
 
 - (a) Direct that a warrant to seize property be issued in the prescribed form; or
@@ -2648,6 +2656,7 @@ the Court may order the defendant to pay the fine immediately.
 - Subsection (1) was substituted, as from 1 September 1993, by section [13(1)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (1)(b) was amended, as from 1 November 1998, by section [15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the expression “; or”.
 - Subsection (1)(c) was inserted, as from 1 November 1998, by section [15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(1A): inserted, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Subsection (2)(b) was amended, as from 1 September 1993, by section [13(2)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302296) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “Subject to subsection (3A) of this section, direct” for the word “Direct”.
 - Subsection (2)(b) was amended, as from 1 November 1998, by section [15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91), by adding the expression “; or”.
 - Subsection (2)(c) was inserted, as from 1 November 1998, by section [15](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428857) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
@@ -9580,7 +9589,7 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 June 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9589,6 +9598,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
