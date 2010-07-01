@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 1 July 2010
 
 **Assent:** 16 September 2008
 
@@ -1588,29 +1588,33 @@ In any proceedings,—
   - (v) a particular crest, badge, emblem, design, logogram, or other distinguishing article was a Police article; and
 - (b) the Commissioner’s certificate is, in the absence of proof to the contrary, sufficient evidence of the matters certified.
 
-1958 No 109 ss [44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [51A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+1958 No 109 [ss 44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [51A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
 <a id="DLM1351215"></a>
 
 #### 99 Police involvement in elections
 
-(1) No constable, authorised officer, or supervisor may take part in any election of a member of the House of Representatives or a member of a local authority other than—
+(1) No constable, authorised officer, or supervisor may take part in any election of a member of the House of Representatives other than—
 
 - (a) by voting; or
-- (b) as a candidate in accordance with sections [52](../1993/87-electoral-act-1993.md#DLM308524) and [53](../1993/87-electoral-act-1993.md#DLM308526) of the Electoral Act 1993 or subsections (2) to (4) of this section; or
+- (b) as a candidate in accordance with sections [52](../1993/87-electoral-act-1993.md#DLM308524) and [53](../1993/87-electoral-act-1993.md#DLM308526) of the Electoral Act 1993; or
 - (c) in the discharge of his or her duties as a constable, authorised officer, or supervisor.
 
-(2) If a constable, authorised officer, or supervisor desires to become a candidate for election as a member of a local authority,—
+(2) *\[Repealed\]*
 
-- (a) he or she must be placed on leave of absence for the purposes of his or her candidature; and
-- (b) subsections (3) to (6) of [section 52](../1993/87-electoral-act-1993.md#DLM308524) of the Electoral Act 1993 apply accordingly with any necessary modifications.
+(3) *\[Repealed\]*
 
-(3) If a constable, authorised officer, or supervisor is elected as a member of a local authority,—
+(4) *\[Repealed\]*
 
-- (a) he or she must, as soon as he or she is declared to be elected, be treated as having vacated his or her position as a Police employee; and
-- (b) subsections (3) to (6) of [section 53](../1993/87-electoral-act-1993.md#DLM308526) of the Electoral Act 1993 apply accordingly with any necessary modifications.
+<details><summary>Amendment history</summary>
 
-(4) In this section, **local authority** and **member of a local authority** have the meanings given in [section 5(1)](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001.
+- Section 99(1): amended, on 1 July 2010, by [section 4(1)](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013310) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
+- Section 99(1)(b): amended, on 1 July 2010, by [section 4(2)](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013310) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
+- Section 99(2): repealed, on 1 July 2010, by [section 4(3)](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013310) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
+- Section 99(3): repealed, on 1 July 2010, by [section 4(3)](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013310) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
+- Section 99(4): repealed, on 1 July 2010, by [section 4(3)](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013310) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
+
+</details>
 
 <a id="DLM1102338"></a>
 
@@ -1755,28 +1759,13 @@ Until the commencement of regulations under this Act prescribing a Police crest 
 
 #### 115 Sitting members of local authorities
 
-(1) A sitting member does not have to be treated as having vacated his or her position as a Police employee on the commencement of [section 99](#DLM1351215).
+<details><summary>Amendment history</summary>
 
-(2) An elected sitting member does not have to be placed on leave of absence for the purposes of his or her candidature for election as a member of the local authority concerned at a future election if he or she has not, at some earlier future election, failed to be elected as a member of the local authority concerned.
+- Section 115: repealed, on 1 July 2010, by [section 5](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013311) of the Policing (Involvement in Local Authority Elections) Amendment Act 2010 (2010 No 43).
 
-(3) An elected sitting member does not have to be treated as having vacated his or her position as a Police employee on being declared to be elected a member of the local authority concerned at a future election if he or she has not, at some earlier future election, failed to be elected as a member of the local authority concerned.
+</details>
 
-(4) Subsections (1) to (3) override [section 99(2) and (3)](#DLM1351215).
-
-(5) In this section,—
-
-**elected sitting member** means a constable, authorised officer, or supervisor who, immediately before the commencement of [section 99](#DLM1351215), was an elected member of a local authority
-
-**future election** means a triennial general election held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) after the commencement of [section 99](#DLM1351215)
-
-**local authority** and **member of a local authority** have the meanings given by [section 5(1)](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001
-
-**local authority concerned**, in relation to a sitting member,—
-
-- (a) means the local authority of which he or she was a member immediately before the commencement of [section 99](#DLM1351215); and
-- (b) includes a successor to the local authority concerned
-
-**sitting member** means a constable, authorised officer, or supervisor who, immediately before the commencement of [section 99](#DLM1351215), was a member of a local authority.
+*\[Repealed\]*
 
 ### Validation of constable's oaths
 
@@ -3061,9 +3050,9 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3073,7 +3062,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3101,5 +3090,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Policing (Involvement in Local Authority Elections) Amendment Act 2010](../2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md#DLM3013302) (2010 No 43)
 
 [Policing (Constable's Oaths Validation) Amendment Act 2009](../2009/58-policing-constables-oaths-validation-amendment-act-2009.md#DLM2534100) (2009 No 58)
