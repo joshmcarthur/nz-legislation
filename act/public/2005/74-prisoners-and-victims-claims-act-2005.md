@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2010
 
 **Assent:** 3 June 2005
 
@@ -407,15 +407,15 @@ Nothing in this subpart prevents a person under control or supervision from comp
 
 #### 16 Expiry of subpart
 
-This subpart expires with the close of 30 June 2010.
+This subpart expires with the close of 30 June 2012.
 
-2010-07-01
+2012-07-01
 
 [Subpart 1 of Part 2](#DLM351424)
 
 <details><summary>Amendment history</summary>
 
-- Section 16: amended (with effect from 30 June 2007), on 31 July 2007, by [section 4](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411469) of the Prisoners’ and Victims’ Claims Amendment Act 2007 (2007 No 29).
+- Section 16: amended, on 1 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 
 </details>
 
@@ -431,8 +431,12 @@ This subpart expires with the close of 30 June 2010.
 
 (1) A person must pay to the Secretary, immediately, all money that, after the commencement of this Act, the person becomes liable to pay as compensation and—
 
-- (a) in satisfaction of a final judgment of a court or tribunal on a specified claim made before 1 July 2010; or
-- (b) as, or as part of, an out-of-court final settlement of a specified claim made before 1 July 2010.
+- (a) in satisfaction of a court's or tribunal's final judgment—
+  - (i) on a specified claim made before 1 July 2012; and
+  - (ii) given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012; or
+- (b) as, or as part of, an out-of-court final settlement—
+  - (i) of a specified claim made before 1 July 2012; and
+  - (ii) concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2012.
 
 (2) For the purposes of subsection (1)(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
 
@@ -456,8 +460,8 @@ This subpart expires with the close of 30 June 2010.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(a): amended (with effect from 30 June 2007), on 31 July 2007, by [section 5](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411470) of the Prisoners’ and Victims’ Claims Amendment Act 2007 (2007 No 29).
-- Section 17(1)(b): amended (with effect from 30 June 2007), on 31 July 2007, by [section 5](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411470) of the Prisoners’ and Victims’ Claims Amendment Act 2007 (2007 No 29).
+- Section 17(1)(a): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)(b): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 
 </details>
 
@@ -1373,9 +1377,9 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. It incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1385,7 +1389,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1413,6 +1417,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) (2010 No 44)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
