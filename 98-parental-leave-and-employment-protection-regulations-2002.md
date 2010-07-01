@@ -10,9 +10,9 @@ gazetted: "2002-04-18"
 
 # Parental Leave and Employment Protection Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2010
 
 Sian Elias, Administrator of the Government
 
@@ -74,6 +74,14 @@ In these regulations, unless the context otherwise requires,—
 **Act** means the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103)
 
 **mother** means, in a joint adoption case, the person who is nominated to be primarily entitled to a parental leave payment under [section 71H](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121577) of the Act.
+
+**tax advisor** has the meaning given to it in [section 20B(4)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **tax advisor**: added, on 1 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) of the Parental Leave and Employment Protection Amendment Regulations 2010 (SR 2010/98).
+
+</details>
 
 ### Forms about parental leave entitlements
 
@@ -163,12 +171,13 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 
 (2) The application must also be accompanied by either—
 
-- (a) a statement and declaration by a chartered accountant in respect of the mother in the form set out in [form 5](#DLM1985938) of the Schedule; or
+- (a) a statement and declaration by a chartered accountant or a tax advisor in respect of the mother in the form set out in [form 5](#DLM1985938) of the Schedule; or
 - (b) a declaration made by the mother, in accordance with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in the form set out in [form 6](#DLM1985942) of the Schedule.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 1 July 2006, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
+- Regulation 8A(2)(a): amended, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) of the Parental Leave and Employment Protection Amendment Regulations 2010 (SR 2010/98).
 
 </details>
 
@@ -268,12 +277,13 @@ A notice under [section 38](../../../act/public/1987/129-parental-leave-and-empl
 
 If the mother’s spouse or partner to whom all or part of the entitlement to a parental leave payment is to be transferred is a self-employed person, the application must be accompanied by either—
 
-- (a) a statement and declaration by a chartered accountant in respect of the spouse or partner in the form set out in [form 5](#DLM1985938) of the Schedule; or
+- (a) a statement and declaration by a chartered accountant or a tax advisor in respect of the spouse or partner in the form set out in [form 5](#DLM1985938) of the Schedule; or
 - (b) a declaration made by the spouse or partner, in accordance with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in the form set out in [form 6](#DLM1985942) of the Schedule.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11A: inserted, on 1 July 2006, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
+- Regulation 11A(a): amended, on 1 July 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) of the Parental Leave and Employment Protection Amendment Regulations 2010 (SR 2010/98).
 
 </details>
 
@@ -709,43 +719,60 @@ This demand notice is made by \[*full name*\], Labour Inspector, whose address f
 
 <a id="DLM1985938"></a>
 
-### 5 Statement and declaration to be made by chartered accountant in respect of self-employed persons
+### 5 Statement and declaration to be made by chartered accountant or tax advisor in respect of self-employed persons
 
 [rr 8A(2)](#DLM1985879), [11A](#DLM1985895)
 
 This form or [form 6](#DLM1985942) must be completed and accompany the following applications:
 
 - (a) an application for paid parental leave if the person applying is self-employed:
-- (b) an application for the transfer of a parental leave payment if the mother’s spouse or partner to whom all or part of the entitlement to a parental leave payment is to be transferred is self-employed.
+- (b) an application for the transfer of a parental leave payment if the mother's spouse or partner to whom all or part of the entitlement to a parental leave payment is to be transferred is self-employed.
 
 ###### Information to be provided in respect of self-employed person
 
-\[*State name of self-employed person*\] of \[*state place of abode and occupation*\]—
+\[*Name of self-employed person*\] of \[*address, occupation*\]—
 
 - (a) is self-employed because he or she is working, other than as an employee, doing 1 or more of the following:
   - (\*(i) providing goods or services for hire or reward under a contract for services:
   - (\*(ii) carrying on business (including a profession, trade, manufacture, or undertaking carried on for pecuniary profit), including in partnership with another person:
   - (\*(iii) working for a trust in a business (as defined in paragraph (ii)) carried on by the trust; and
-- (b) his or her net income in the \*6 months/\*12 months immediately preceding the \*expected date of delivery of his or her child (or children)/\*date on which he or she will assume the care of a child (or children) with a view to adoption is or will be $\[*state amount*\]; and
-- (c) his or her average weekly earnings in the \*6 months/\*12 months immediately preceding the \*expected date of delivery of his or her child (or children)/\*date on which he or she will assume the care of a child (or children) with a view to adoption are or will be $\[*state amount*\].
+- (b) his or her net income in the \*6 months/\*12 months immediately preceding the \*expected date of delivery of his or her child (or children)/\*date on which he or she will assume the care of a child (or children) with a view to adoption is or will be $\[*amount*\]; and
+- (c) his or her average weekly earnings in the \*6 months/\*12 months immediately preceding the \*expected date of delivery of his or her child (or children)/\*date on which he or she will assume the care of a child (or children) with a view to adoption are or will be $\[*amount*\].
+
+  |  |
+  | --- |
+  | \*Delete if inapplicable. |
+
+###### Declaration by \*chartered accountant/\*tax advisor
+
+I, \[*name*\], am a \*chartered accountant/\*tax advisor for the person named above and I declare that I have nothing in my knowledge or possession to suggest that the information provided above is incorrect.
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
 
-###### Declaration by chartered accountant
+Date:
 
-I, \[*state name*\], am a chartered accountant for the person named above and I declare that I have nothing in my knowledge or possession to suggest that the information provided above is incorrect.
+Signature:
 
-\_\_\_\_ <br>Signature of chartered accountant
+(\*chartered accountant/\*tax advisor)
 
-\_\_\_\_ <br>Name of chartered accountant
+Name of \*chartered accountant/\*tax advisor
 
-\_\_\_\_ <br>Date
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Note
+
+This statement and declaration must be completed by a person who is—
+
+- (a) a chartered accountant; or
+- (b) a tax advisor as defined in [section 20B(4)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 5: added, on 1 July 2006, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) of the Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131).
+- Form 5: substituted, on 1 July 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) of the Parental Leave and Employment Protection Amendment Regulations 2010 (SR 2010/98).
 
 </details>
 
@@ -848,7 +875,7 @@ Date of notification in *Gazette*: 25 May 2006.
 
 ### 1 General
 
-This is a reprint of the Parental Leave and Employment Protection Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parental Leave and Employment Protection Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -888,6 +915,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Parental Leave and Employment Protection Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) (SR 2010/98)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
