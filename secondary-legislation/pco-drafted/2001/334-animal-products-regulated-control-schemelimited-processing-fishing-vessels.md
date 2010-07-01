@@ -10,9 +10,9 @@ gazetted: "2001-11-08"
 
 # Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/334/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/334/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -463,7 +463,7 @@ The register of limited processing fishing vessels must contain the following pa
 - (c) a list of the documents that form the operator documented system, signed by the accredited verifier:
 - (d) the name of the recognised verifying agency that has indicated it is prepared to undertake the external verification functions in respect of the vessel:
 - (e) such further information and other material as may be required by the Director-General:
-- (f) the fee prescribed in [Schedule 1](#DLM91882).
+- (f) *\[Revoked\]*
 
 (2) The application must specify—
 
@@ -475,6 +475,12 @@ The register of limited processing fishing vessels must contain the following pa
 (4) The Director-General may require an applicant to supply further information or other material before determining whether or not to register a fishing vessel.
 
 (5) If the information or material is not supplied within 3 months of the date of request, or within such further time as the Director-General allows, the application for registration lapses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1)(f): revoked, on 1 July 2010, by [regulation 4](../2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM3033115) of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Amendment Regulations 2010 (SR 2010/173).
+
+</details>
 
 <a id="DLM91859"></a>
 
@@ -745,9 +751,13 @@ The ongoing performance of operators of limited processing fishing vessels must 
 
 #### 48 Fees
 
-(1) The fees set out in the [Schedule](#DLM91882) are payable in respect of the matters to which they relate.
+<details><summary>Amendment history</summary>
 
-(2) The fees are inclusive of goods and services tax.
+- Regulation 48: revoked, on 1 July 2010, by [regulation 5](../2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM3033116) of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Amendment Regulations 2010 (SR 2010/173).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM91881"></a>
 
@@ -773,10 +783,11 @@ The ongoing performance of operators of limited processing fishing vessels must 
 
 [r 48](#DLM91880)
 
-| **Matter in respect of which fee payable** | **Fee**<br>**($)** |
-| --- | --- |
-| - (1) Application under [regulation 32](#DLM91858) for registration where vessel not currently registered | 130 |
-| - (2) Application under [regulation 33](#DLM91859) for renewal of registration made before expiry of current registration | 100 |
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 1 July 2010, by [regulation 6](../2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM3033117) of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Amendment Regulations 2010 (SR 2010/173).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -788,7 +799,7 @@ Date of notification in *Gazette*: 8 November 2001.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -828,5 +839,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Amendment Regulations 2010](../2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM3033108) (SR 2010/173)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
