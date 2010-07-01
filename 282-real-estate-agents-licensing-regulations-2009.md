@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2010
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -173,28 +173,13 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 
 #### 11 Interim prescribed qualification to obtain salesperson's, branch manager's, or agent's licence
 
-The prescribed qualification that a person must hold before he or she is entitled to be licensed as a salesperson, a branch manager, or an agent is one of the following:
+<details><summary>Amendment history</summary>
 
-- (a) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
-- (b) registration as a valuer under the [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md#DLM249941), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
-- (c) in the case of a person applying to be licensed as a salesperson,—
-  - (i) a National Certificate in Real Estate (Salesperson) (Level 4); or
-  - (ii) the successful completion of unit standards 23134 to 23138 and 23155 registered on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (d) in the case of a person applying to be licensed as a branch manager,—
-  - (i) a National Certificate in Real Estate (Branch Manager) (Level 5); or
-  - (ii) a Graduate Diploma in Business Studies (Real Estate) conferred by Massey University on or after 1 January 1992; or
-  - (iii) the successful completion of the following 5 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Appraisal 127.263, Real Estate Management 127.361, Planning Studies and Property Structures 127.362 and Land Law for Real Estate Agents 155.216; or
-  - (iv) the successful completion of—
-    - (A) the following 3 modules at a polytechnic: real estate law, accounting and administration, and real estate appraisal; and
-    - (B) the following 4 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, and Advanced Real Estate Management 127.363:
-- (e) in the case of a person applying to be licensed as an agent,—
-  - (i) a National Diploma in Real Estate (Agent) (Level 5); or
-  - (ii) a National Diploma in Real Estate (Licensee) (Level 5); or
-  - (iii) a Graduate Diploma in Business Studies (Real Estate) conferred by Massey University on or after 1 January 1992; or
-  - (iv) the successful completion of the following 6 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Appraisal 127.263, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, Advanced Real Estate Management 127.363, and Land Law for Real Estate Agents 155.216; or
-  - (v) the successful completion of—
-    - (A) the following 3 modules at a polytechnic: real estate law, accounting and administration, and real estate appraisal; and
-    - (B) the following 4 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, and Advanced Real Estate Management 127.363.
+- Regulation 11: expired, on 1 July 2010, by [regulation 4(2)](#DLM2377628).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2375701"></a>
 
@@ -1146,9 +1131,9 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1158,7 +1143,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1187,4 +1172,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4(1)](#DLM2377628)
+Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4(1), (2)](#DLM2377628)
