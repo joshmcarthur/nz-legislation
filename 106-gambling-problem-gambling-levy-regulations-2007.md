@@ -10,9 +10,9 @@ gazetted: "2007-05-17"
 
 # Gambling (Problem Gambling Levy) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/106/en/2008-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/106/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2008
+**Version as at:** 1 July 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Gambling (Problem Gambling Levy) Regulations 2007 are administered by the Department of Internal Affairs.
+These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Gambling (Problem Gambling Levy) Regulations 2007: revoked, on 1 July 2010, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) of the Gambling (Problem Gambling Levy) Regulations 2010 (SR 2010/113).
+
+</details>
 
 Pursuant to [sections 319 to 321](../../../act/public/2003/51-gambling-act-2003.md#DLM210257) of the Gambling Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and in accordance with a recommendation of the Minister of Internal Affairs and the Minister of Health after having considered the report submitted by the Gambling Commission under [section 318(5)](../../../act/public/2003/51-gambling-act-2003.md#DLM210256) of the Gambling Act 2003, makes the following regulations.
 
@@ -153,21 +159,6 @@ The Gambling (Problem Gambling Levy) Regulations 2004 (SR 2004/275) are revoked.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1346800"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2007,—
-
-- • specify the levy rates payable by a gaming machine operator, a casino operator, the Lotteries Commission, and the New Zealand Racing Board for the problem gambling levy to the Commissioner of Inland Revenue (the **Commissioner**):
-- • specify that the levy rates are payable for the period from 1 July 2007 to 30 June 2010 (both dates inclusive):
-- • require gaming machine operators, casino operators, the Lotteries Commission, and the New Zealand Racing Board to provide the Commissioner with a return of the levy payable for the previous month and to pay the levy:
-- • provide that the prescribed levy rates are exclusive of goods and services tax:
-- • provide that the levy payable is subject to goods and services tax:
-- • revoke the Gambling (Problem Gambling Levy) Regulations 2004.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 May 2007.
@@ -176,9 +167,9 @@ Date of notification in *Gazette*: 17 May 2007.
 
 ### 1 General
 
-This is a reprint of the Gambling (Problem Gambling Levy) Regulations 2007. The reprint incorporates all the amendments to the Gambling (Problem Gambling Levy) Regulations 2007 as at 20 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Problem Gambling Levy) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -188,7 +179,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -216,3 +207,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Gambling (Problem Gambling Levy) Regulations 2010 (SR 2010/113): [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md)
