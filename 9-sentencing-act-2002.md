@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 5 May 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Justice and Department of Corrections.
+This Act is administered by the Ministry of Justice and the Department of Corrections.
 
 <a id="DLM135345"></a>
 
@@ -511,11 +511,19 @@ In sentencing or otherwise dealing with an offender the court—
 
 (1) If a court is lawfully entitled under [Part 2](#DLM135593) to impose a sentence of reparation, it must impose it unless it is satisfied that the sentence would result in undue hardship for the offender or the dependants of the offender, or that any other special circumstances would make it inappropriate.
 
+(1A) When considering undue hardship or other special circumstances under subsection (1), a court must not take into account that the offender is required to pay a levy under [section 105B](#DLM3051112).
+
 (2) A sentence of reparation may be imposed, in relation to any particular offence, on its own or in addition to any other sentence.
 
 (3) If a court does not impose a sentence of reparation in a case where it is lawfully entitled to do so, it must give reasons for not doing so.
 
 1985 No 120 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1A): inserted, on 1 July 2010, by [section 4](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826713) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
 
 <a id="DLM135554"></a>
 
@@ -1055,7 +1063,15 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (2) If the court imposes on an offender a sentence of reparation and a sentence of a fine, any payments received from the offender must be applied first in satisfaction of the amount due under the sentence of reparation.
 
+(3) Subsection (2) is subject to [section 105C](#DLM3051113).
+
 1985 No 120 [s 22(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(3): added, on 1 July 2010, by [section 5](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826714) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
 
 <a id="DLM136003"></a>
 
@@ -1142,7 +1158,15 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (4) If a court imposes a fine in addition to a sentence of reparation, it must, in fixing the amount of the fine, take into account the amount payable under the sentence of reparation.
 
+(5) When considering the financial capacity of the offender under subsection (1), the court must not take into account that the offender is required to pay a levy under [section 105B](#DLM3051112).
+
 1985 No 120 [ss 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); Criminal Justice Act 1991 s 18 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(5): added, on 1 July 2010, by [section 6](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826715) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
 
 <a id="DLM136010"></a>
 
@@ -3759,6 +3783,12 @@ In this section and in [sections 86B to 86I](#DLM3023015), unless the context ot
 
 (7) The court must give the offender a written notice that sets out the consequences if the offender is convicted of any serious violent offence committed after the warning given under subsection (1)(a).
 
+The commencement of s 46 of the Sentencing Amendment Act 2007
+
+[Sentencing Act 2002](#DLM135341)
+
+Subsection (6) of this section expires and repeals on the commencement of s 46 of the Sentencing Amendment Act 2007 (see section 6(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33); there's a note in the 2007 Act). (CB)
+
 <details><summary>Amendment history</summary>
 
 - Section 86C: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
@@ -3901,6 +3931,12 @@ In this section and in [sections 86B to 86I](#DLM3023015), unless the context ot
 - (a) if the offender has been sentenced under [section 86D](#DLM3023017), re-sentence the offender for the offence concerned:
 - (b) in the case of a stage-3 offence that is murder, cancel any sentence or order imposed on the offender under [section 86E(2)](#DLM3023018) and any order under section 86E(4) and re-sentence the offender under [subpart 4](#DLM136495) of this Part:
 - (c) administer a first warning to the offender by taking the action described in  [section 86B(1)](#DLM3023015).
+
+The commencement of s 46 of the Sentencing Amendment Act 2007
+
+[Sentencing Act 2002](#DLM135341)
+
+Subsection (4)(b) of this section expires and repeals on the commencement of s 46 of the Sentencing Amendment Act 2007 (see section 6(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33); there's a note in the 2007 Act). (CB)
 
 <details><summary>Amendment history</summary>
 
@@ -4378,6 +4414,162 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under [section 103](#DLM136499) is a sentence.
 
+<a id="DLM3051104"></a>
+
+### Subpart 4A Offender levy and victims' services bank account
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051105"></a>
+
+#### 105A Interpretation
+
+For the purposes of this subpart, unless the context otherwise requires,—
+
+**account** means the Crown bank account known as the victims' services bank account established under [section 105G](#DLM3051117)
+
+**approved agency** means an organisation for the time being approved by the Secretary under [section 105J](#DLM3051120)
+
+**Secretary** means the Secretary for Justice; and includes a person or body authorised by the Secretary to exercise or perform his or her functions, powers, and duties under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051112"></a>
+
+#### 105B Offender to pay levy
+
+(1) This section applies to an offender who has been convicted of an offence.
+
+(2) On being sentenced or otherwise dealt with by a court in relation to 1 or more offences, the offender must pay a levy.
+
+(3) The levy is not a sentence and is in addition to any sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105B: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051113"></a>
+
+#### 105C Priority of payments received from offender
+
+If the court imposes or has previously imposed on an offender a sentence or an order of reparation or a sentence of a fine, or both, any payments received from the offender must be applied in the following order of priority:
+
+- (a) in payment of the amount due under any sentence or order of reparation:
+- (b) in payment of the offender levy:
+- (c) in payment of any fine.
+
+<details><summary>Amendment history</summary>
+
+- Section 105C: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051114"></a>
+
+#### 105D Amount of levy
+
+The amount of the levy payable under [section 105B](#DLM3051112) is $50 unless regulations made under [section 147](#DLM136895) prescribe otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 105D: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051115"></a>
+
+#### 105E Payment of levy
+
+An offender must pay the levy to the Secretary, who must pay the levy into the account.
+
+<details><summary>Amendment history</summary>
+
+- Section 105E: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051116"></a>
+
+#### 105F Distribution of money in account
+
+The Secretary may, from time to time, pay to an approved agency any amount of money from money that is held in the account.
+
+<details><summary>Amendment history</summary>
+
+- Section 105F: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051117"></a>
+
+#### 105G Victims' services bank account
+
+The Secretary must, for the purposes of this subpart, establish through the Treasury a separate Crown bank account to be known as the victims' services bank account.
+
+<details><summary>Amendment history</summary>
+
+- Section 105G: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051118"></a>
+
+#### 105H Payments from, and other operation of, account
+
+The Secretary must ensure that money is paid out of the account, and that the account is otherwise operated, only as permitted or required by this subpart or by regulations made under [section 105I](#DLM3051119).
+
+<details><summary>Amendment history</summary>
+
+- Section 105H: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051119"></a>
+
+#### 105I Regulations on operation of account
+
+The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) providing for the circumstances and manner in which money may or must be paid out of the account:
+- (b) providing for the manner in which, and the conditions subject to which, the Secretary may or must otherwise operate the account.
+
+<details><summary>Amendment history</summary>
+
+- Section 105I: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
+<a id="DLM3051120"></a>
+
+#### 105J Approval of agency
+
+(1) The Secretary may approve an organisation as an approved agency for the purposes of this subpart.
+
+(2) Before approving an organisation as an approved agency, the Secretary must be satisfied that—
+
+- (a) the organisation has as one of its roles providing services to victims of crime; and
+- (b) any amount paid to the organisation under [section 105F](#DLM3051116) will be applied to provide services to victims of crime; and
+- (c) the organisation has members with the knowledge, experience, and skills to provide services to victims of crime; and
+- (d) the organisation has in place administrative arrangements that will enable money received by the organisation to be accounted for.
+
+(3) The Secretary may at any time, by notice in writing to an organisation approved under subsection (1), revoke that approval if the Secretary is no longer satisfied of the matters set out in subsection (2) or of any other matters that the Secretary considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 105J: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
+
 <a id="DLM136805"></a>
 
 ### Subpart 5 Discharge and miscellaneous orders
@@ -4595,9 +4787,15 @@ The court must not convict and discharge an offender unless it is satisfied that
 (4) A copy of the order must be given to—
 
 - (a) the chief executive of the Department of Corrections; and
-- (b) the officer in charge of the Police station nearest to the court in which the order was made.
+- (b) the constable in charge of the Police station nearest to the court in which the order was made.
 
 1985 No 120 [s 28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 115(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM136822"></a>
 
@@ -4722,6 +4920,153 @@ If an offender who is subject to a non-association order (whether or not it is c
 <details><summary>Amendment history</summary>
 
 - Section 123(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+### Protection orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051159"></a>
+
+#### 123A Interpretation of terms used in this section and sections 123B to 123G
+
+In this section and [sections 123B to 123G](#DLM3051172), unless the context otherwise requires,—
+
+**child** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic relationship** has the meaning given to it by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic violence offence** means an offence against any enactment (other than the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) involving the use of violence against a person, other than a child, with whom the offender is, or has been, in a domestic relationship
+
+**domestic violence proceedings** means proceedings in a Family Court or a District Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) that relate wholly or partly to an application for a protection order
+
+**victim of the offence** means the person against whom the offence was committed by the offender
+
+**violence** has the meaning given to it by [section 3(2), (4), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051172"></a>
+
+#### 123B Protection order
+
+(1) This section applies if—
+
+- (a) an offender is convicted of a domestic violence offence; and
+- (b) there is not currently in force a protection order against the offender made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the protection of the victim of the offence.
+
+(2) The court may make a protection order against the offender if—
+
+- (a) it is satisfied that the making of the order is necessary for the protection of the victim of the offence; and
+- (b) the victim of the offence does not object to the making of the order.
+
+(3) A protection order may be made under this section in addition to imposing a sentence or making any other order.
+
+(4) An order may be made under subsection (2) even though domestic violence proceedings have been filed by the victim of the offence against the offender, and those proceedings have not yet been determined.
+
+(5) If an order is made under subsection (2) in the circumstances described in subsection (4), the domestic violence proceedings, in so far as they relate to an application for a protection order against the offender, end.
+
+<details><summary>Amendment history</summary>
+
+- Section 123B: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051173"></a>
+
+#### 123C Provisions applying to protection order made under section 123B
+
+(1) Subject to the modifications set out in subsection (2), the following provisions apply so far as applicable to a protection order made under [section 123B](#DLM3051172) as if that order were a final protection order made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+
+- (a) [sections 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (3)), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (5)), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsections (2)(a), (4), and (5)), [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except paragraph (a)), [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (6)), [32(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; and
+- (b) [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, except that the court may not impose a condition relating to the matters set out in subsection (2) of that section.
+
+(2) The modifications referred to in subsection (1) are as follows:
+
+- (a) every reference to protection order or final order must be read as a reference to an order made under [section 123B](#DLM3051172):
+- (b) every reference to the respondent must be read as a reference to the offender:
+- (c) every reference to the applicant or protected person must be read as a reference to the victim of the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 123C: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051174"></a>
+
+#### 123D Explanation of protection order
+
+(1) On making a protection order, the Judge or Registrar must explain to the offender—
+
+- (a) the effect of—
+  - (i) the order; and
+  - (ii) any direction to attend a programme made under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (as applied by [section 123C(1)(a)](#DLM3051173)); and
+- (b) the consequences that may follow if the offender fails to—
+  - (i) comply with the terms of the order; or
+  - (ii) attend any session of a programme that he or she has been directed to attend; and
+- (c) the means by which the order can be varied or discharged.
+
+(2) Failure to give the explanation required by subsection (1) does not affect the validity of the order made.
+
+<details><summary>Amendment history</summary>
+
+- Section 123D: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051175"></a>
+
+#### 123E Protection order to be issued and served on offender
+
+(1) Where the court makes a protection order under [section 123B](#DLM3051172), the Registrar of that court must—
+
+- (a) immediately issue the order; and
+- (b) wherever practicable, serve a copy of the order on the offender before he or she leaves the court.
+
+(2) For the purpose of subsection (1), the court may direct that the offender be detained in the custody of the court for a period, not exceeding 2 hours, that may be necessary to enable the order to be issued and a copy served on the offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 123E: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051176"></a>
+
+#### 123F Protection order to be sent to Family Court
+
+(1) Immediately after the issue of a protection order in accordance with [section 123E](#DLM3051175), the court must send a copy of the order to the Family Court nearest to where the victim of the offence resides.
+
+(2) On receipt of a copy of an order under subsection (1), the Registrar of the Family Court must enter the order in the records of the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 123F: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+
+</details>
+
+<a id="DLM3051177"></a>
+
+#### 123G Protection order treated as if made by Family Court
+
+As soon as an order has been entered in the records of the Family Court under [section 123F(2)](#DLM3051176),—
+
+- (a) the order is to be treated as if it were a final protection order made by that court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
+- (b) [sections, 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [29 to 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [38 to 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48 to 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 123G: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
 
 </details>
 
@@ -4949,7 +5294,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
   - (i) did not own or have an interest in the motor vehicle at the material time; or
   - (ii) is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender.
 
-(4) On any 1 occasion, a court may only order that 1 written caution is to be served on each recipient described in subsection (2), regardless of the number of convictions entered against the offender.
+(4) On any one occasion, a court may only order that 1 written caution is to be served on each recipient described in subsection (2), regardless of the number of convictions entered against the offender.
 
 (5) A written caution must provide the following information:
 
@@ -5921,13 +6266,29 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 (1) This section applies to—
 
 - (a) any amount that is required to be paid under a sentence of reparation; or
-- (b) any amount that is required to be paid under any order made under [section 106](#DLM136807), [section 108](#DLM136810), or [section 110](#DLM136814).
+- (b) any amount that is required to be paid under any order made under [section 106](#DLM136807), [section 108](#DLM136810), or [section 110](#DLM136814); or
+- (c) the amount of any levy payable under [section 105B](#DLM3051112).
 
 (2) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 or (as the case may require) [sections 19 to 19F](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 apply with all necessary modifications as if the amount to be paid were a fine.
+
+(2A) However, if the only amount payable is the levy,—
+
+- (a) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies (even if [sections 19](../1961/43-crimes-act-1961.md#DLM328088) and [19B to 19F](../1961/43-crimes-act-1961.md#DLM328093) of the Crimes Act 1961 would be applicable); but
+- (b) [sections 83(2)(a) and (b)](../1957/87-summary-proceedings-act-1957.md#DLM311891), [87(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM312228), and [88](../1957/87-summary-proceedings-act-1957.md#DLM312264) of the Summary Proceedings Act 1957 do not apply and the following references must be read as follows:
+  - (i) the reference in [section 88B(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM312502) to the amount of $25 must be read as a reference to the amount of the levy (being $50 or any other amount that may be prescribed by regulation); and
+  - (ii) the reference in [section 88B(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312502) to 3 years must be read as a reference to 1 year.
 
 (3) The remission of the whole or any part of the amount required to be paid under a sentence of reparation does not affect the right of the person who suffered the harm, loss, or damage to bring civil proceedings, or make claims under any accident compensation legislation applicable at the time of the offending, to recover the amount so remitted.
 
 1985 No 120 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 145(1)(b): amended, on 1 July 2010, by [section 8(1)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 145(1)(c): added, on 1 July 2010, by [section 8(1)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 145(2A): inserted, on 1 July 2010, by [section 8(2)](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826734) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
 
 <a id="DLM136880"></a>
 
@@ -6046,9 +6407,16 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) prescribing forms for the purposes of this Act:
 - (b) prescribing the procedure for recording changes to registration details of a motor vehicle when an order for confiscation of a vehicle is made:
 - (c) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act and the amounts of fines that may be imposed in respect of those offences, which fines must not exceed $500:
+- (ca) prescribing the amount of the levy payable under [section 105B](#DLM3051112):
 - (d) generally providing for any other matters that are contemplated by, or necessary for giving full effect to, this Act, and for its due administration.
 
 1985 No 120 [s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 147(ca): inserted, on 1 July 2010, by [section 9](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826735) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+
+</details>
 
 ### Transitional and savings provisions
 
@@ -6756,6 +7124,92 @@ The enactments set out in [Schedule 2](#DLM137604) are repealed.
 
 *Amendment(s) incorporated in the Act(s).*
 
+**Sentencing Amendment Act 2007**
+
+2007-07-31
+
+see section 2
+
+<a id="DLM3049663"></a>
+
+#### 1 Title
+
+This Act is the [Sentencing Amendment Act 2007](../2007/27-sentencing-amendment-act-2007.md#DLM410228).
+
+<a id="DLM3049664"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a day to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: sections 1–4, 6(2), 7–11, 13, 14, 16–44, 47, 48, 49(4), 50, 51, 55–58 and Schedule brought into force, on 1 October 2007, by the [Sentencing Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193) (SR 2007/254).
+
+</details>
+
+### Transitional provisions
+
+<a id="DLM3061706"></a>
+
+#### 55 Transitional arrangements for intensive supervision
+
+If an offender is convicted of an offence committed before the commencement of section 54B, the court may sentence the offender to intensive supervision if—
+
+- (a) the court would have had the power to sentence the offender to supervision if it were dealing with the offence immediately before that date; and
+- (b) the requirements of sections 54B and 54C are satisfied; and
+- (c) the offender consents to the imposition of intensive supervision.
+
+<a id="DLM3061707"></a>
+
+#### 56 Transitional arrangements for community detention
+
+If an offender is convicted of an offence committed before the commencement of section 69B, the court may sentence the offender to community detention if—
+
+- (a) the court would have had the power to sentence the offender to a community-based sentence if it were dealing with the offence immediately before that date; and
+- (b) the requirements of sections 69B and 69C are satisfied; and
+- (c) the offender consents to the imposition of community detention.
+
+<a id="DLM3061708"></a>
+
+#### 57 Transitional arrangements for home detention
+
+If an offender is convicted of an offence committed before the commencement of section 80A, the court may sentence the offender to home detention if—
+
+- (a) the court would have had the power to sentence the offender to imprisonment if it were dealing with the offence immediately before that date; and
+- (b) the requirements of section 80A are satisfied; and
+- (c) the offender consents to the imposition of home detention.
+
+**Sentencing Amendment Act 2009**
+
+2009-04-21
+
+see section 2
+
+<a id="DLM3061700"></a>
+
+#### 1 Title
+
+This Act is the [Sentencing Amendment Act 2009](../2009/10-sentencing-amendment-act-2009.md#DLM1936302).
+
+<a id="DLM3061701"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 December 2009.
+
+<a id="DLM3061702"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is to establish a regime for the forfeiture of instruments of crime as part of the sentencing process.
+
+<a id="DLM3061703"></a>
+
+#### 5 Application
+
+The amendments made to the Sentencing Act 2002 by this Act apply in respect of qualifying instrument forfeiture offences committed, or believed to have been committed, before, on, or after the commencement of this Act.
+
 **Sentencing (Vehicle Confiscation) Amendment Act 2009**
 
 2009-10-27
@@ -6773,6 +7227,15 @@ This Act is the [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/3
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
+
+<a id="DLM3068301"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is to reduce traffic offending by—
+
+- (a) strengthening the powers of the courts to order the confiscation of motor vehicles:
+- (b) empowering the courts to order the destruction of motor vehicles used by persistent illegal street racing offenders.
 
 <a id="DLM2603051"></a>
 
@@ -6807,6 +7270,15 @@ This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-an
 
 (2) Despite subsection (1), section 17(2) comes into force on the commencement of section 49 of the Parole Amendment Act 2007.
 
+<a id="DLM3068302"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to—
+
+- (a) deny parole to certain repeat offenders and to offenders guilty of the worst murders:
+- (b) impose maximum terms of imprisonment on persistent repeat offenders who continue to commit serious violent offences.
+
 <a id="DLM3024305"></a>
 
 #### 12 Transitional provision
@@ -6819,7 +7291,7 @@ This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-an
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6860,9 +7332,13 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Sentencing and Parole Reform Act 2010](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845300) (2010 No 33)
+Sentencing and Parole Reform Act 2010 (2010 No 33): [Part 1](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845320)
 
 [Sentencing Amendment Act (No 3) 2009](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491600) (2009 No 49)
+
+[Sentencing Amendment Act (No 2) 2009](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471509) (2009 No 44)
+
+[Sentencing (Offender Levy) Amendment Act 2009](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826700) (2009 No 42)
 
 [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2095700) (2009 No 37)
 
@@ -6874,7 +7350,7 @@ Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 3
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
@@ -6892,8 +7368,6 @@ Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
-Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
-
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
 [Sentencing Amendment Act 2004 (2004 No 68)](../2004/68-sentencing-amendment-act-2004.md#DLM304573)
@@ -6904,15 +7378,11 @@ Judicature Amendment Act 2004 (2004 No 45): [section 3(3)](https://github.com/jo
 
 District Courts Amendment Act 2004 (2004 No 42): [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md)
 
-Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
 
 [Sentencing Amendment Act 2003 (2003 No 109)](../2003/109-sentencing-amendment-act-2003.md#DLM220303)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
-
-Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
