@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2010
+**Version as at:** 1 July 2010
 
 **Assent:** 4 December 1964
 
@@ -10666,13 +10666,7 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 - (a) A fine within the meaning of Part [3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), or an amount of reparation as defined in section [145D](../2002/9-sentencing-act-2002.md#DLM136888) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
 - (ab) a fine to which any of sections [43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) applies:
 - (b) A fine or other sum of money to which any of sections [19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies.
-
-<details><summary>Amendment history</summary>
-
-- Fine: paragraph (a) of this definition was amended, as from 9 October 2006, by section [37(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) Summary Proceedings Amendment Act 2006 (2006 No 13) by adding the words “, or an amount of reparation as defined in section 145D of the Sentencing Act 2002”.
-- Fine: paragraph (ab) of this definition was inserted, as from 9 October 2006, by section [37(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-</details>
+- (c) a levy payable under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002.
 
 (2) The purpose of this section is to facilitate the disclosure of information by the department to the Department for Courts for the purpose of enabling the Department for Courts to locate any beneficiary who is in default in the payment of any fine.
 
@@ -10687,6 +10681,9 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 - Section 126A was inserted, as from 3 September 1996, by section 2 Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Subsections (3) to (5) were substituted, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Sections 126A and 126B were amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting “department” for “Department of Social Welfare”.
+- Fine: paragraph (a) of this definition was amended, as from 9 October 2006, by section [37(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) Summary Proceedings Amendment Act 2006 (2006 No 13) by adding the words “, or an amount of reparation as defined in section 145D of the Sentencing Act 2002”.
+- Fine: paragraph (ab) of this definition was inserted, as from 9 October 2006, by section [37(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372701) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 126A(1) **fine** paragraph (c): added, on 1 July 2010, by [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Subsection (3) was amended, as from 1 November 1998, by section [30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words “and telephone number”.
 
 </details>
@@ -13340,9 +13337,9 @@ but does not include the following
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section [155](#DLM366354))
 
-- (a) $879, if the person is single; or
-- (b) $1,758, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,636 if the person's spouse or partner is not a resident assessed as requiring care
+- (a) $897, if the person is single; or
+- (b) $1,794, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,690 if the person's spouse or partner is not a resident assessed as requiring care
 
 **personal allowance**
 
@@ -13355,8 +13352,11 @@ but does not include the following
 <details><summary>Amendment history</summary>
 
 - income-from-assets exemption: this definition was substituted, as from 22 November 2006, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2010, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 - Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2009, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2010, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 - Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2009, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2010, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 - Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2009, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 
 </details>
@@ -13696,7 +13696,7 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -13708,7 +13708,11 @@ This eprint has not been officialised. For more information about eprints and of
 
 [Social Security Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) (2010 No 30)
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/125-social-security-long-term-residential-care-amendment-regulations-no-2-2010.md) (SR 2010/125)
+
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
+
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
 War Pensions Amendment Act 2009 (2009 No 41): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md)
 
