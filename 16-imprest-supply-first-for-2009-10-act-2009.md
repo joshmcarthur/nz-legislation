@@ -9,9 +9,9 @@ assent: "2009-06-24"
 
 # Imprest Supply (First for 2009/10) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/16/en/2009-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/16/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2009
+**Version as at:** 1 July 2010
 
 **Assent:** 24 June 2009
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2009/10) Act 2009: repealed, on 1 July 2010, by [section 3(2)](#DLM2168409).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -132,7 +138,7 @@ The purposes of this Act are—
 
 ### 1 General
 
-This is a reprint of the Imprest Supply (First for 2009/10) Act 2009. The reprint incorporates all the amendments to the Act as at 2 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imprest Supply (First for 2009/10) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -173,4 +179,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Imprest Supply (First for 2009/10) Act 2009 (2009 No 16): [section 3(1)](#DLM2168409)
+Imprest Supply (First for 2009/10) Act 2009 (2009 No 16): [section 3](#DLM2168409)
