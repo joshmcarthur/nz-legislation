@@ -9,15 +9,19 @@ assent: "1992-04-10"
 
 # State-Owned Enterprises Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/27/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2010
 
 **Assent:** 10 April 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury
 
 An Act to amend the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM261063"></a>
 
@@ -35,6 +39,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 1(3): section 16 brought into force, on 1 July 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md#DLM2897711) of the State-Owned Enterprises Amendment Act 1992 (MCS Limited) Commencement Order 2010 (SR 2010/91).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “to 18” for the expression “to 19”.
 - Subsection (5) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
@@ -181,3 +186,19 @@ OIC
 ## Schedule Enactments amended
 
 Section [15](#DLM261083)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the State-Owned Enterprises Amendment Act 1992. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[State-Owned Enterprises Amendment Act 1992 (MCS Limited) Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md#DLM2897706) (SR 2010/91).
