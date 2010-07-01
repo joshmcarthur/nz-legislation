@@ -2,6 +2,7 @@
 title: "Securities Amendment Regulations 1997"
 work: "secondary-legislation/pco-drafted/1997/151"
 number: "SR 1997/151"
+made: "1997-08-04"
 gazetted: "1997-08-07"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1997-08-07"
 
 # Securities Amendment Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/151/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/151/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Securities Amendment Regulations 1997: revoked, on 1 July 2010, pursuant to [regulation 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 PURSUANT to section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and in accordance with a recommendation of the Securities Commission, makes the following regulations.
 
@@ -2473,24 +2486,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM238026"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 October 1997, make the amendments to the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) that are necessary to give effect to the [Securities Amendment Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md).
-
-In particular,—
-
-- (a) They prescribe the information that must be included in a registered prospectus for offering units in a unit trust, interests in life insurance policies, and interests in superannuation schemes; and
-- (b) They set out the content of the investment statement that must be given to prospective investors under the Act; and
-- (c) They prescribe the information that the holders of securities are entitled to be supplied with under section [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act.
-
-Most of the amendments closely follow the recommendations of the Working Group on Improved Product and Investment Adviser Disclosure set out in the December 1995 Report of that Working Group.
-
-In addition, these regulations update the financial reporting terminology used in the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 August 1997.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Amendment Regulations 1997. The eprint incorporates all the amendments to the regulations as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Regulations 2009 (SR 2009/230): [regulation 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
