@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2010-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 2 July 2010
 
 Anand Satyanand, Governor-General
 
@@ -540,6 +540,121 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
 - (h) if trees of an exotic forest species have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing.
+
+### Tree weed exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085901"></a>
+
+#### 23 Designation of certain trees as tree weeds
+
+For the purposes of [section 184(9)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act, the trees listed in [Schedule 7](#DLM3085923) are tree weeds.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085902"></a>
+
+#### 24 Applications for declarations of exempt land
+
+An application under [section 184(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act for a declaration that pre-1990 forest land specified in the application is exempt land must be accompanied by the following information, in addition to the information required by section 184(4) of the Act:
+
+- (a) the name and contact details of the applicant; and
+- (b) documentation to establish the legal interest of the applicant in the pre-1990 forest land, including,—
+  - (i) if the applicant is the landowner,—
+    - (A) a copy of the computer freehold register for the pre-1990 forest land; or
+    - (B) if there is no computer freehold register for the pre-1990 forest land, documentation that gives evidence of the applicant's interest in that land, such as the relevant Maori Land Court records; or
+  - (ii) if the applicant is a third party for the purpose of [section 180](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662766) of the Act, further documentation to verify the applicant's status as an eligible third party; and
+- (c) the name and contact details of a person who is able to grant access to the pre-1990 forest land for the purpose of determining any matter relevant to the application; and
+- (d) a declaration that, in relation to the pre-1990 forest land, the applicant—
+  - (i) has not applied for, or been granted, an allocation of units under [section 77](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662639) of the Act; and
+  - (ii) has not applied for, or been granted, a declaration that the pre-1990 forest land is exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; and
+- (e) a declaration that all the information provided with the application is true and accurate to the best of the applicant's knowledge and belief.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085903"></a>
+
+#### 25 Further information required in relation to application
+
+(1) An application made under [section 184(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act must, in relation to the pre-1990 forest land specified in the application, include the following information:
+
+- (a) the tree weed species to which the application relates; and
+- (b) the legal description of the pre-1990 forest land where the applicant proposes to undertake deforestation of tree weeds; and
+- (c) the total area in hectares of the pre-1990 forest land for which the applicant seeks a declaration that the land is exempt land; and
+- (d) the geospatial mapping information about the pre-1990 forest land; and
+- (e) any relevant characteristics in relation to the risk of seed dispersal, including (but not limited to)—
+  - (i) the topography and slope of the pre-1990 forest land:
+  - (ii) the direction of the prevailing wind and the exposure of the pre-1990 forest land to wind:
+  - (iii) the use of any other land within 2 kilometres of the boundary of the pre-1990 forest land specified in the application.
+
+(2) An applicant may include any other relevant information that the applicant considers ought to be taken into account in determining the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085904"></a>
+
+#### 26 Information required in relation to land under statutory protection or control
+
+(1) This regulation applies if any part of the pre-1990 forest land specified in the application is within an area for which there is—
+
+- (a) a pest management strategy, as defined in [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993; or
+- (b) a plan, policy, standard, or other document relating to the management of tree weeds prepared under any other enactment.
+
+(2) The application must include the name of the strategy, plan, policy, standard, or other document referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085905"></a>
+
+#### 27 Information required in relation to land within or near legally protected area
+
+(1) This regulation applies if an applicant knows that any part of the pre-1990 forest land specified in the application—
+
+- (a) is within a protected area; or
+- (b) is within 2 kilometres of a protected area.
+
+(2) The application must include the name of the protected area and the statutory basis for its protection.
+
+(3) In this section, **protected area** means an area where the natural, cultural, or historic values of the area are protected under an enactment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="DLM3085907"></a>
+
+#### 28 Other documentation to be included with application
+
+If a notice of any kind has been issued, or any other action taken, under any enactment against the applicant or any other person to require clearance of tree weeds on the pre-1990 forest land specified in the application, a copy of the notice or other documentation must be included with the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1633700"></a>
 
@@ -1219,6 +1334,79 @@ Signature:
 | 49 | 421 | 289 |  |
 | 50 | 429 | 295 |  |
 
+<a id="DLM3085923"></a>
+
+## Schedule 7 Forest species that are tree weeds
+
+[r 23](#DLM3085901)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: added, on 2 July 2010, by [regulation 12](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048705) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+Alder species (*Alnus* spp)
+
+Ash (*Fraxinus excelsior*)
+
+Birch species *(Betula* spp):
+
+- Hairy/White birch (*B. pubescens*)
+- Silver birch (*B. pendula*)
+
+Cedar species (*Cedrus* spp):
+
+- Atlas cedar (*C. atlantica*)
+- Deodar cedar (*C. deodara*)
+
+Douglas fir (*Pseudotsuga menziesii*)
+
+Larch species (*Larix* spp):
+
+- European larch (*L. decidua*)
+- Japanese larch (*L. kaempferi*)
+
+Lawson's cypress (*Chamaecyparis lawsoniana*)
+
+Leyland cypress (*Cupressocyparis leylandii*)
+
+Pine species (*Pinus* spp):
+
+- Big cone pine (*P. coulteri*)
+- Bishop pine (*P. muricata*)
+- Contorta or lodgepole pine (*P. contorta*)
+- Corsican pine (*P. nigra*)
+- Dwarf mountain pine (*P. mugo*)
+- Maritime pine (*P. pinaster*)
+- Mexican weeping pine (*P. patula*)
+- Mountain pine (*P. uncinata*)
+- Ponderosa pine (*P. ponderosa*)
+- Radiata pine (*P. radiata*)
+- Scots pine (*P. sylvestris*)
+- Western white pine (*P. monticola*)
+
+Poplar species (*Populus* spp)
+
+Redwood (*Sequoia sempervirens*)
+
+Rowan (*Sorbus aucuparia*)
+
+Sierra redwood (*Sequoiadendron giganteum*)
+
+Sycamore (*Acer pseudoplatanus*)
+
+Western hemlock (*Tsuga heterophylla*)
+
+Western red cedar (*Thuja plicata*)
+
+Wild cherry or gean (*Prunus avium*)
+
+Willow species (*Salix* spp):
+
+- Crack willow (*S. fragilis*)
+- Grey willow (*S. cinerea*)
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the Acts and Regulations Publication Act 1989.
@@ -1229,9 +1417,9 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 2 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1241,7 +1429,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1269,5 +1457,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Forestry Sector) Amendment Regulations 2010](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048738) (SR 2010/183)
 
 Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
