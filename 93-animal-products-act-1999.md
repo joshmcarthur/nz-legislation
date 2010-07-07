@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 8 September 1999
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the New Zealand Food Safety Authority.
+This Act is administered by the Ministry of Agriculture and Forestry.
 
 An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to reform and restate the law relating to the processing of animal material into products for use, trade, and export
 
@@ -367,7 +367,7 @@ and **recreational catch product** has a corresponding meaning
 
 **verification** includes the ongoing checks carried out by recognised persons to determine whether—
 
-- (a) operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or of this Act:
+- (a) operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or the scheme or of this Act:
 - (b) animal material or products for whose export an official assurance is required have been produced or processed in a way that meets the requirements for the official assurance
 
 **wholesomeness**, in relation to any regulated animal product, means that the product does not contain or have attached to it, enclosed with it, or in contact with it anything that is offensive, or whose presence would be unexpected or unusual in product of that description
@@ -415,6 +415,7 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **risk factors**: amended, on 26 September 2002, by [section 5(8)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **verification**: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **verification**: amended, on 26 September 2002, by [section 5(9)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **verification** paragraph (a): amended, on 7 July 2010, by [section 4](../2010/47-animal-products-amendment-act-2010.md#DLM3039705) of the Animal Products Amendment Act 2010 (2010 No 47).
 
 </details>
 
@@ -713,6 +714,7 @@ hazards and other risk factors in relation to the production and processing of a
 - Section 17(1)(b): substituted, on 26 September 2002, by [section 12(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 17(1)(c)(ii): amended, on 26 September 2002, by [section 12(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 17(1)(c)(iii): added, on 26 September 2002, by [section 12(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(4): amended, on 7 July 2010, by [section 5](../2010/47-animal-products-amendment-act-2010.md#DLM3039706) of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 17(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17(4): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
@@ -774,7 +776,7 @@ hazards and other risk factors in relation to the production and processing of a
 
 - (a) that records or stores information electronically or by other means; and
 - (b) that permits the information so recorded to be readily inspected or reproduced in usable form; and
-- (c) that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote log-on access.
+- (c) that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote logon access.
 
 <a id="DLM34341"></a>
 
@@ -1058,7 +1060,7 @@ The register of risk management programmes must contain the following particular
 
 <a id="DLM34368"></a>
 
-#### 28A Removal of business operator from coverage of wider risk management programme
+#### 28A Removal of animal product business from coverage of wider risk management programme
 
 (1) The Director-General may at any time remove any animal product business from the coverage of a registered risk management programme that applies to 2 or more comparable businesses if the Director-General is satisfied that deregistration of the programme would be appropriate under [section 28(1)](#DLM34365) if the animal product business were the only one operating under the programme.
 
@@ -1067,6 +1069,7 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 26 September 2002, by [section 20](../2002/29-animal-products-amendment-act-2002.md#DLM148034) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 28A heading: amended, on 7 July 2010, by [section 6](../2010/47-animal-products-amendment-act-2010.md#DLM3039707) of the Animal Products Amendment Act 2010 (2010 No 47).
 
 </details>
 
@@ -1306,7 +1309,7 @@ The object of this Part is to provide for regulated control schemes which are sp
 (3) The Minister may not recommend the making of regulations for the purposes of imposing a regulated control scheme unless he or she—
 
 - (a) is satisfied that any 1 or more of the criteria specified in [section 38(1)](#DLM34391) apply; and
-- (b) has carried out appropriate consultation in accordance with [section 163](#DLM36118).
+- (b) is satisfied that appropriate consultation has been carried out in accordance with [section 163](#DLM36118).
 
 (4) In determining whether or not to recommend the making of a regulated control scheme, or the content of such a scheme, the Minister is to have regard to—
 
@@ -1317,6 +1320,12 @@ The object of this Part is to provide for regulated control schemes which are sp
 - (e) the relative costs of having the scheme or not having it, who bears the cost, and any positive and negative impacts on consumers and users:
 - (f) whether the scheme option proposed or selected is the most cost effective way of achieving its prime purpose:
 - (g) such other matters as the Minister considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(b): substituted, on 7 July 2010, by [section 7](../2010/47-animal-products-amendment-act-2010.md#DLM3039708) of the Animal Products Amendment Act 2010 (2010 No 47).
+
+</details>
 
 <a id="DLM34394"></a>
 
@@ -3050,11 +3059,11 @@ No animal product officer, official assessor, recognised person employed under t
 
 (2) It is to be a condition of every recognition of an agency that, with the exception of administrative functions and related support matters, any verification activities of the agency that are specified in the terms of the recognition are to be carried out only by individuals who have themselves been recognised.
 
-(3) Conditions imposed under subsection (1) may include requirements as to the provision of such returns, records, and other information as the Director-General may reasonably require from time to time to ensure that the recognised agency person is properly carrying out the functions and activities for which they were recognised.
+(3) Conditions imposed under subsection (1) may include requirements as to the provision of such returns, records, and other information as the Director-General may reasonably require from time to time to ensure that the recognised agency or person is properly carrying out the functions and activities for which they were recognised.
 
 (4) The Director-General may at any time, by written notice to a recognised agency or person, revoke, amend, or add to any conditions imposed under subsection (1).
 
-(5) Except where any variation to the conditions of recognition is made on the application of the recognised agency person and in accordance with the terms of that application, the Director-General may not vary any condition of recognition imposed under this section without (to the extent practicable in the circumstances of the variation proposed) first giving the affected agency or person a reasonable opportunity to make written submissions to or be heard by the Director-General in relation to the matter.
+(5) Except where any variation to the conditions of recognition is made on the application of the recognised agency or person and in accordance with the terms of that application, the Director-General may not vary any condition of recognition imposed under this section without (to the extent practicable in the circumstances of the variation proposed) first giving the affected agency or person a reasonable opportunity to make written submissions to or be heard by the Director-General in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
@@ -3062,8 +3071,11 @@ No animal product officer, official assessor, recognised person employed under t
 - Section 105(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 105(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 105(2): amended, on 1 June 2005, by [section 21](../2005/26-animal-products-amendment-act-2005.md#DLM338085) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 105(3): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 105(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 105(4): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 105(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 105(5): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 105(5): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 </details>
@@ -3504,11 +3516,11 @@ they are to be treated as having been revoked with the close of 30 June in that 
 
 they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
 
-2011-07-01
+2013-01-01
 
-[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2010](../../../secondary-legislation/pco-drafted/2010/172-animal-products-fees-charges-and-levies-amendment-regulations-2010.md#DLM3035344)
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011](../../../secondary-legislation/pco-drafted/2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921213)
 
-Regulation deemed revoked on close of 30 June 2011 unless confirmed prior to that date.
+Regulation deemed revoked on close of 31 December 2012 unless confirmed prior to that date.
 
 <a id="DLM35733"></a>
 
@@ -4528,7 +4540,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 *or*
 
-*\[Full name\]*, an animal product officer *or* \[*full name*\] constable
+\[*Full name*\], an animal product officer *or* \[*full name*\] constable
 
 I am satisfied on an application in writing made on oath by \[*full name*\], an animal product officer under the Animal Products Act 1999, that there is reasonable ground for believing that there is (*or* are) at \[*description of place, dwellinghouse, or marae*\] the following thing (*or* things) which or each of which is a thing
 
@@ -4561,9 +4573,9 @@ District Court Judge<br>(*or* Community Magistrate)<br>(*or* Justice of the Peac
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4573,7 +4585,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4601,6 +4613,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products Amendment Act 2010](../2010/47-animal-products-amendment-act-2010.md#DLM3039700) (2010 No 47)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
