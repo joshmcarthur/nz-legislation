@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Airport Authorities (Airport Companies Information Disclosure) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2001
+**Version as at:** 7 July 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -79,13 +79,14 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 
 **qualified auditor**, in relation to an airport company, means a person who is qualified to be appointed as the auditor of the company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or, where the company is a public entity (as defined in [section 4](../../../act/public/2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001), the Auditor-General
 
-**SSAP 23** means the Statement of Standard Accounting Practice No 23 *Financial Reporting for Segments* issued by the Council of the Institute of Chartered Accountants of New Zealand in July 1989.
+**SSAP 23** means the Statement of Standard Accounting Practice No 23 *Financial Reporting for Segments* issued by the Council of the New Zealand Institute of Chartered Accountants in July 1989.
 
 (2) Any term or expression that is not defined in these regulations, but that is defined in the Act, has the meaning given to it by the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **qualified auditor**: amended, on 1 July 2001, by [section 53](../../../act/public/2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Regulation 2(1) **SSAP 23**: amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
 </details>
 
@@ -432,9 +433,9 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -444,7 +445,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -472,5 +473,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../../../act/public/2001/10-public-audit-act-2001.md#DLM88957)
