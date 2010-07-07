@@ -10,9 +10,9 @@ gazetted: "2004-04-22"
 
 # Commodity Levies (Meat) Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/91/en/2010-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/91-commodity-levies-meat-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/91/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2010
+**Version as at:** 7 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -399,12 +399,18 @@ A person appointed as an auditor under [section 15](../../../act/public/1990/127
 - (a) whether or not any person is required to pay the levy; or
 - (b) the amount of levy payable, including a dispute about a demand for an estimated amount under [clause 16](#DLM253693).
 
-(2) Any party to the dispute may ask the President of the Institute of Chartered Accountants of New Zealand to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
+(2) Any party to the dispute may ask the President of the New Zealand Institute of Chartered Accountants to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
 
 (3) The mediator's appointment ends if—
 
 - (a) the parties to the dispute resolve it by agreement; or
 - (b) the mediator resolves the dispute under [clause 33](#DLM254114).
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM254108"></a>
 
@@ -412,12 +418,18 @@ A person appointed as an auditor under [section 15](../../../act/public/1990/127
 
 (1) A mediator must be paid the remuneration (by way of fees and allowances) agreed to by the parties to the dispute.
 
-(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the Institute of Chartered Accountants of New Zealand (or a person authorised by the President to do so) must—
+(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the New Zealand Institute of Chartered Accountants (or a person authorised by the President to do so) must—
 
 - (a) fix an amount or several amounts to be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party is to pay.
 
 (3) Each party must pay to the mediator the amount fixed by the President (or authorised person) and specified as an amount to be paid by that party.
+
+<details><summary>Amendment history</summary>
+
+- Clause 27(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM254109"></a>
 
@@ -495,7 +507,7 @@ Date of notification in *Gazette*: 22 April 2004.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Meat) Order 2004. The reprint incorporates all the amendments to the order as at 19 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Meat) Order 2004. The reprint incorporates all the amendments to the order as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -507,7 +519,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -535,6 +547,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
 Commodity Levies (Meat) Order 2010 (SR 2010/27): [clause 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/27-commodity-levies-meat-order-2010.md)
 
