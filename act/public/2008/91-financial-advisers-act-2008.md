@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 27 September 2008
 
@@ -38,6 +38,12 @@ This Act is the Financial Advisers Act 2008.
 (2) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
 (3) Despite subsection (1), [sections 8 to 15](#DLM1584643) (as enacted by the [Financial Advisers Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)) come into force on the day after the date on which the Financial Advisers Amendment Act 2010 receives the Royal assent.
+
+OIC
+
+[Financial Advisers Act 2008](#DLM1584200)
+
+Sections 116 & 161A still to be brought into force by OIC.
 
 <details><summary>Amendment history</summary>
 
@@ -180,7 +186,7 @@ In this Act, unless the context otherwise requires,—
 - (k) any other product specified by the regulations; or
 - (l) a renewal or variation of the terms or conditions of any existing category 2 product
 
-**chartered accountant** has the same meaning as in [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the Institute of Chartered Accountants of New Zealand Act 1996
+**chartered accountant** has the same meaning as in [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996
 
 **class of financial products** means a group of financial products with similar characteristics
 
@@ -419,6 +425,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **call debt security**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **category 1 product**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **category 2 product**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **chartered accountant**: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 5 **class of financial products**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **class service**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **client**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -4976,7 +4983,7 @@ OIC
 
 (3) [Section 206](../2006/40-kiwisaver-act-2006.md#DLM379446) is amended by omitting “give investment advice and is not an investment broker or a broker, for the purposes of the Investment Advisers (Disclosure) Act 1996” and substituting “perform a financial adviser service for the purposes of the Financial Advisers Act 2008”.
 
-OIC
+OIC SR 2010/232 2010-08-16
 
 [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
@@ -5004,7 +5011,7 @@ OIC 2008/412 2008-12-05
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) subsections (1)-(6) only
 
-OIC
+OIC SR 2010/232 2010-08-16
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)subsection (7)
 
@@ -5026,7 +5033,7 @@ OIC
 
 (7) [Sections 48(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and [49C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) are repealed.
 
-OIC
+OIC SR 2010/232 2011-07-01
 
 [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
@@ -5044,7 +5051,7 @@ The Securities Markets Act (New Zealand Post Limited Bonus Bonds) Exemption Noti
 
 The [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) (1908 No 176) is repealed.
 
-OIC
+OIC SR 2010/232 2011-07-01
 
 [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md)
 
@@ -5054,7 +5061,7 @@ OIC
 
 The [Securities Markets (Investment Advisers and Brokers) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) (SR 2007/374) are revoked.
 
-OIC
+OIC SR 2010/232 2011-07-01
 
 [Securities Markets (Investment Advisers and Brokers) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md)
 
@@ -5094,7 +5101,7 @@ OIC
 
 ### 1 General
 
-This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5134,6 +5141,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Financial Advisers Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) (2010 No 40)
 
