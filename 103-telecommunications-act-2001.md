@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2008-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 19 December 2001
 
@@ -3464,11 +3464,12 @@ A final cost calculation determination made under [section 93C](#DLM127134) must
   - (ii) would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
 - (c) in all cases, the amount (if any) by which the total amount that the TSO provider would receive from all liable persons in relation to the TSO instrument must be reduced because the TSO provider has not complied with the TSO instrument; and
 - (d) an amount payable by each liable person in relation to the TSO instrument to the TSO provider in respect of the financial year calculated in accordance with [section 93F](#DLM127142); and
-- (e) an amount payable by each liable person in relation to the TSO instrument to the TSO provider for the loss of use of the amount referred to in paragraph (c), calculated at the 90-day bank bill rate (as at the date of the final determination) for the period commencing from the end of the TSO provider's financial year and ending with the date of the final determination.
+- (e) an amount payable by each liable person in relation to the TSO instrument to the TSO provider for the loss of use of the amount referred to in paragraph (d), calculated at the 90-day bank bill rate (as at the date of the final determination) for the period commencing from the end of the TSO provider's financial year and ending with the date of the final determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 93E: inserted, on 22 December 2006, by [section 44](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402927) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 93E(e): amended, on 7 July 2010, by [section 4](../2010/90-telecommunications-amendment-act-2010.md#DLM3044805) of the Telecommunications Amendment Act 2010 (2010 No 90).
 
 </details>
 
@@ -3513,7 +3514,7 @@ The amount payable by a liable person in relation to a TSO instrument that must 
 
 #### 94 Payment by liable persons to TSO provider
 
-(1) A liable person in relation to a TSO instrument must pay to the TSO provider the amounts set out in the determination under [section 92(f) and (g)](#DLM127126) not later than 20 working days after the date of the determination.
+(1) A liable person in relation to a TSO instrument must pay to the TSO provider the amounts set out in the determination under [section 93E(d) and (e)](#DLM127138) not later than 20 working days after the date of the determination.
 
 (2) Any amount that is not paid, under subsection (1), to the TSO provider by a liable person in relation to a TSO instrument before the expiration of the 20-working day period is recoverable in any court of competent jurisdiction as a debt due to the TSO provider.
 
@@ -3524,6 +3525,7 @@ The amount payable by a liable person in relation to a TSO instrument that must 
 <details><summary>Amendment history</summary>
 
 - Section 94 heading: amended, on 22 December 2006, by [section 45(1)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402950) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(1): amended, on 7 July 2010, by [section 5](../2010/90-telecommunications-amendment-act-2010.md#DLM3044806) of the Telecommunications Amendment Act 2010 (2010 No 90).
 - Section 94(1): amended, on 22 December 2006, by [section 45(2)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402950) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 94(2): amended, on 22 December 2006, by [section 45(2)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402950) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 94(3): amended, on 22 December 2006, by [section 45(2)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402950) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
@@ -6407,9 +6409,9 @@ Despite the amendments made to the designated access services under Part 2 of Sc
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 11 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -6419,7 +6421,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6447,6 +6449,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Telecommunications Amendment Act 2010](../2010/90-telecommunications-amendment-act-2010.md#DLM3044800) (2010 No 90)
 
 [Telecommunications (National Roaming) Order 2008](../../../secondary-legislation/pco-drafted/2008/251-telecommunications-national-roaming-order-2008.md#DLM1450500) (SR 2008/251)
 
