@@ -9,9 +9,9 @@ assent: "2006-10-24"
 
 # Takeovers Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/48-takeovers-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/48/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/48-takeovers-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/48/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 24 October 2006
 
@@ -875,8 +875,15 @@ The following Part is added after rule [63](../../../secondary-legislation/pco-d
 
 No amendment made by this Act requires a person to comply with the principal Act or the code—
 
-- (a) by reason only of the fact that, on the commencement of this section, a particular proportion of securities have been acquired in a specified company, whether by that person or any other person before the commencement of this section; or
-- (b) by reason of the acquisition of securities in a specified company, whether by that person or any other person, on or after the commencement of this section, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the commencement of this section.
+- (a) by reason only of the fact that, on the commencement of this section, a particular proportion of securities have been acquired in a code company, whether by that person or any other person before the commencement of this section; or
+- (b) by reason of the acquisition of securities in a code company, whether by that person or any other person, on or after the commencement of this section, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(a): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 31(b): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
+
+</details>
 
 <a id="DLM384846"></a>
 
@@ -894,12 +901,16 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is an eprint of the Takeovers Amendment Act 2006. It incorporates all the amendments to the Takeovers Amendment Act 2006 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Takeovers Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625)
 
 [Takeovers Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061122) (SR 2007/368)
