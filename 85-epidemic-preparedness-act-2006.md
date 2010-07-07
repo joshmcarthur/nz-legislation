@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2008-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 18 December 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Epidemic Preparedness Act 2006 is administered by the Ministry of Health.
+This Act is administered by the Ministry of Health.
 
 <a id="DLM404462"></a>
 
@@ -318,37 +318,55 @@ Every immediate modification order must be presented to the House of Representat
 
 #### 17 Disallowance of immediate modification orders
 
-(1) A member of Parliament may give a notice of motion under this section to disallow an immediate modification order within 6 sitting days after the day on which it was made.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies whether or not the order has been presented to the House of Representatives.
+- Section 17: repealed, on 7 July 2010, by [section 4](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042005) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404499"></a>
 
 #### 18 When immediate modification orders disallowed
 
-An immediate modification order is disallowed if a notice of motion under [section 17](#DLM404498) to disallow it is agreed to within 6 sitting days after the day on which it was made.
+An immediate modification order is disallowed if, within 6 sitting days after the day on which it was made, the House of Representatives resolves to disallow it.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 7 July 2010, by [section 4](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042005) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
 
 <a id="DLM404600"></a>
 
 #### 19 Disallowance has effect of revocation
 
-An immediate modification order that is disallowed under [section 18](#DLM404499) is revoked at the close of the day after the day on which the notice of motion to disallow it is agreed to.
+An immediate modification order that is disallowed under [section 18](#DLM404499) is revoked at the close of the day after the day on which the House of Representatives resolves to disallow it.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 7 July 2010, by [section 5](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042007) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
 
 <a id="DLM404601"></a>
 
 #### 20 Lapse of notice of motion to disallow immediate modification order
 
-A notice of motion under [section 17](#DLM404498) to disallow an immediate modification order lapses if—
+<details><summary>Amendment history</summary>
 
-- (a) it is not agreed to within 6 sitting days after the day on which the order was made; or
-- (b) the member of Parliament who gave it withdraws it; or
-- (c) Parliament is dissolved or expires.
+- Section 20: repealed, on 7 July 2010, by [section 6](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042008) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404602"></a>
 
 #### 21 Notice of resolution to disallow immediate modification order
 
-(1) If a resolution disallowing an immediate modification order is agreed to by the House of Representatives, the Clerk of the House of Representatives must promptly give written notice of the disallowance to the Prime Minister and the Chief Parliamentary Counsel.
+(1) If the House of Representatives resolves to disallow an immediate modification order, the Clerk of the House of Representatives must promptly give written notice of the disallowance to the Prime Minister and the Chief Parliamentary Counsel.
 
 (2) The notice must show the date on which the resolution was agreed to and be accompanied by the text of the resolution.
 
@@ -356,14 +374,23 @@ A notice of motion under [section 17](#DLM404498) to disallow an immediate modif
 
 (4) The Chief Parliamentary Counsel must arrange for the notice to be printed and published under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 as if it were a regulation.
 
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 7 July 2010, by [section 7](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042009) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
+
 <a id="DLM404603"></a>
 
 #### 22 Application of Regulations (Disallowance) Act 1989
 
-An immediate modification order cannot be disallowed under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) if a notice of motion under [section 17](#DLM404498) to disallow it—
+An immediate modification order cannot be disallowed under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-- (a) has lapsed; or
-- (b) has not been agreed to.
+<details><summary>Amendment history</summary>
+
+- Section 22: substituted, on 7 July 2010, by [section 8](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042010) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+
+</details>
 
 ### Other matters
 
@@ -419,9 +446,9 @@ While a person’s rights, available remedies or courses of action, or legal sit
 
 ### 1 General
 
-This is a reprint of the Epidemic Preparedness Act 2006. The reprint incorporates all the amendments to the Epidemic Preparedness Act 2006 as at 2 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Epidemic Preparedness Act 2006. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -431,7 +458,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -459,3 +486,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Epidemic Preparedness Amendment Act 2010](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042000) (2010 No 64)
