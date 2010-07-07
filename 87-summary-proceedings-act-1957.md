@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 24 October 1957
 
@@ -5971,7 +5971,7 @@ The following provisions of [Part 2](#DLM311185), as far as they are applicable 
 <details><summary>Amendment history</summary>
 
 - Section 158: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 158(2)(b): amended, on 29 June 2009, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
+- Section 158(2)(b): amended, on 7 July 2010, by [section 4](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044505) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 
 </details>
 
@@ -6220,14 +6220,16 @@ A formal written statement that is admitted in evidence for the purposes of a st
 
 If a person who is in custody has served or has received a notice of an intention to take a statement as provided in [section 164](#DLM313506),—
 
-- (a) any District Court Judge or Justice or Community Magistrate may, by an order in writing, direct the Superintendent of the penal institution in which that person is detained to convey the person to the place mentioned in the notice for the purpose of being present at the taking of the statement (as required by [section 165(2)(c)(i)](#DLM313507); and
-- (b) the Superintendent must convey the person accordingly.
+- (a) any District Court Judge or Justice or Community Magistrate may, by an order in writing, direct the manager of the prison in which that person is detained to convey the person to the place mentioned in the notice for the purpose of being present at the taking of the statement (as required by [section 165(2)(c)(i)](#DLM313507); and
+- (b) the manager must convey the person accordingly.
 
 1927 No 37 s 174; 1957 No 87 s 177
 
 <details><summary>Amendment history</summary>
 
 - Section 166: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 166(a): amended, on 7 July 2010, by [section 5(1)](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044506) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 166(b): amended, on 7 July 2010, by [section 5(2)](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044506) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 
 </details>
 
@@ -6740,13 +6742,14 @@ If the defendant wishes to apply, under [section 109(1)(d)](../2006/69-evidence-
 - (b) [section 38](#DLM311638) (which relates to the issue of a warrant for the appearance of a witness):
 - (c) [section 39](#DLM311640) (which relates to the imprisonment of a witness refusing to give evidence):
 - (d) [section 40(1)](#DLM311641) (which relates to the power to order witnesses to remain outside the Court):
-- (e) [section 60](#DLM311772) (which requires evidence to be given on oath).
+- (e) *\[Repealed\]*
 
 1957 No 87 s 154
 
 <details><summary>Amendment history</summary>
 
 - Section 184: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184(2)(e): repealed, on 7 July 2010, by [section 6](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044507) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 
 </details>
 
@@ -7121,6 +7124,7 @@ No objection on any ground whatever may be taken to any information to which the
 <details><summary>Amendment history</summary>
 
 - Section 184Q: inserted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184Q(6): amended, on 7 July 2010, by [section 7](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044508) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 - Section 184Q(7): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
@@ -7193,16 +7197,25 @@ No objection on any ground whatever may be taken to any information to which the
 - (a) pending and during the defendant's trial; or
 - (b) pending the defendant being brought up for sentence and during his or her sentencing.
 
-(3) Despite subsection (2), the District Court may, instead of issuing a warrant under that subsection, make an order for the defendant's detention in a psychiatric hospital pending the defendant's trial if the District Court is satisfied of the matters in subsection (4).
+(3) Despite subsection (2), the District Court may, instead of issuing a warrant under that subsection, make an order for the defendant's detention in a hospital or secure facility pending the defendant's trial if the District Court is satisfied of the matters in subsection (4).
 
-(4) Before making an order under subsection (3), the District Court must be satisfied, on the production of a certificate or certificates by 2 medical practitioners, that—
+(4) Before making an order under subsection (3), the District Court must be satisfied, on the production of a certificate or certificates by 2 health assessors, that—
 
-- (a) the defendant is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); and
-- (b) the defendant's mental condition requires that, in the defendant's own interest, the defendant be detained in a hospital, within the meaning of that Act, instead of in a prison.
+- (a) the defendant is mentally impaired; and
+- (b) the defendant's mental condition requires that, in the defendant's own interest, the defendant should be detained in a hospital or secure facility instead of in a prison.
+
+(5) In subsections (3) and (4),—
+
+- (a) **health assessor** has the same meaning as in [section 4(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223825) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
+- (b) **hospital** has the same meaning as in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+- (c) **secure facility** has the same meaning as in [section 9(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
 <details><summary>Amendment history</summary>
 
 - Section 184T: inserted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184T(3): amended, on 7 July 2010, by [section 8(1)](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044509) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(4): substituted, on 7 July 2010, by [section 8(2)](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044509) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(5): added, on 7 July 2010, by [section 8(2)](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044509) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 
 </details>
 
@@ -7500,13 +7513,14 @@ Every Court that hears the oral evidence of a complainant at a committal hearing
     - (B) it is apparent to the Court from viewing the video record, or from some other admissible evidence, that the complainant is mentally handicapped; and
   - (ii) the Court is satisfied that the video record has been made, and is identified, in the prescribed manner and form.
 
-(2) If the video record is shown at a committal hearing, only those persons specified in [section 185C(1)](#DLM313743), and any witness involved in, and testifying about, the making of the video record, may be present in the courtroom.
+(2) If the video record is shown at a committal hearing, only those persons specified in [section 185C(2)](#DLM313743), and any witness involved in, and testifying about, the making of the video record, may be present in the courtroom.
 
 (3) No report or account of any matters shown in the video record may be published, and every person who publishes a report or account of those matters commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 185D: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185D(2): amended, on 7 July 2010, by [section 9](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044513) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
 
 </details>
 
@@ -8720,18 +8734,12 @@ Section [6](#DLM311147)
 
 ### Part 2 Indictable offences under other enactments
 
-<details><summary>Amendment history</summary>
-
-- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-
-</details>
-
 | Title of Act | Section of Act | Offence |
 | --- | --- | --- |
 | The Accident Compensation Act 1972 |  |  |
 | Accident Rehabilitation and Compensation Insurance Act 1992 |  |  |
 | The [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) | 28 | Wilful ill-treatment of animals |
+|  | [28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) | Reckless ill-treatment of animals |
 | The Animals Act 1967 |  |  |
 | The [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782) | Part 2 | Mineral resource activities in Antarctica |
 | The Area Health Board Act 1983 |  |  |
@@ -8983,6 +8991,9 @@ Section [6](#DLM311147)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 7 July 2010, by [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - A reference to the Accident Compensation Act 1972 was inserted, as from 1 April 1974, by section 62 Accident Compensation Amendment Act (No 2) 1973.
 - A reference to the Accident Rehabilitation and Compensation Insurance Act 1992 was inserted by section 2(1)(a) Summary Proceedings Amendment Act 1996 (1996 No 66) with application as from the 1997-98 income year.
 - References to the Accident Compensation Act 1972 and the Accident Rehabilitation and Compensation Insurance Act 1992 were repealed, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
@@ -9589,7 +9600,7 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9598,6 +9609,10 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722)
+
+[Summary Proceedings Amendment Act 2010](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044500) (2010 No 87)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
