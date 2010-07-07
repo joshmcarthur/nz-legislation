@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2010-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 20 August 1997
 
@@ -1611,7 +1611,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
-[Plant Variety Rights Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
+[Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
 
 Trade Marks Act 1953
 
@@ -1649,6 +1649,12 @@ The laws specified or described below are excluded from the operation of this Ac
 [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 7 July 2010, by [section 4](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044905) of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
+
+</details>
 
 <a id="DLM411389"></a>
 
@@ -1741,7 +1747,7 @@ to the extent that it deals with any requirement described in [section 10(2)](#D
 
 ### 1 General
 
-This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 30 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1781,6 +1787,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trans-Tasman Mutual Recognition Amendment Act 2010](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044900) (2010 No 91)
 
 [Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/85-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions.md#DLM2840985) (SR 2010/85)
 
