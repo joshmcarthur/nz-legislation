@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 1 April 1990
 
@@ -1529,7 +1529,7 @@ that member’s period of service shall not be deemed to have been completed unt
 
 (10) The appropriate service authority may from time to time vary the objects of any such fund, or abolish any such fund and transfer its assets to any other such fund, having due regard to the purposes for which the varied or abolished fund was established and to any conditions specifically imposed by any person from whom any money in the fund was received.
 
-(11) Notwithstanding anything in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), the assets of any fund established under this section shall be deemed not to be public money within the meaning of that Act, except that the accounts of any such fund may, if considered desirable by the Controller and Auditor-General, be audited by the Auditor-General, which for that purpose shall have all such powers as it has under that Act in respect of public money.
+(11) Notwithstanding anything in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), the assets of any fund established under this section shall be deemed not to be public money within the meaning of that Act, except that the accounts of any such fund may, if considered desirable by the Controller and Auditor-General, be audited by the Auditor-General, who for that purpose has all of the powers that he or she has under the Public Audit Act 2001 for the purposes of exercising or performing his or her functions, duties, or powers.
 
 (12) The Crown shall not be liable in respect of any loss sustained by any fund established under this section, whether arising out of any act or omission of an employee of the Crown or by reason of any other cause.
 
@@ -1553,6 +1553,7 @@ that member’s period of service shall not be deemed to have been completed unt
 - Section 58(5): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 17 May 2005, by [section 7(4)](../2005/49-defence-amendment-act-2005.md#DLM347662) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 58(5)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(11): amended, on 7 July 2010, by [section 4](../2010/61-defence-amendment-act-2010.md#DLM3041705) of the Defence Amendment Act 2010 (2010 No 61).
 - Section 58(11): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
@@ -2156,9 +2157,15 @@ that the person knows to be false concerning any matter in respect of which the 
 
 #### 90 Evidence
 
-Any document that would be evidence in any proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) by virtue of [section 147(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403639) of that Act shall, in like manner, be evidence in proceedings under this Part.
+Any document that would be evidence in any proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) by virtue of [sections 71 to 74](../2007/101-court-martial-act-2007.md#DLM1002026) of the Court Martial Act 2007 shall, in like manner, be evidence in proceedings under this Part.
 
 1971 No 52 s 76
+
+<details><summary>Amendment history</summary>
+
+- Section 90: amended, on 7 July 2010, by [section 5](../2010/61-defence-amendment-act-2010.md#DLM3041706) of the Defence Amendment Act 2010 (2010 No 61).
+
+</details>
 
 <a id="DLM206909"></a>
 
@@ -2587,9 +2594,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Defence Act 1990. It incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Act 1990. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2599,7 +2606,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2627,6 +2634,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Defence Amendment Act 2010](../2010/61-defence-amendment-act-2010.md#DLM3041700) (2010 No 61)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
