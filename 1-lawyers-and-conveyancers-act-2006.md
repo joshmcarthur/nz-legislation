@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 20 March 2006
 
@@ -2407,11 +2407,17 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (d) exempt, or provide for the exemption of, any lawyer or class of lawyer or any conveyancing practitioner or class of conveyancing practitioner or any other person or class of person from all or any regulations made under [section 115(g)](#DLM366145):
 - (e) provide that fees may be charged to any person applying for or undertaking the training required by regulations made under [section 115(g)](#DLM366145).
 
-(5) Regulations made under [section 115](#DLM366145) do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
+(5) Regulations made under [section 115](#DLM366145) do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
 
 (6) Without prejudice to subsection (5), wilful failure to comply with any regulations made under [section 115](#DLM366145) is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.
 
 1982 No 123 [ss 17(2)(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [91(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(5): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 ### Barristers, Senior Counsel, and Queen's Counsel
 
@@ -2965,7 +2971,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 - (c) the Law Society inspectorate or the Conveyancers Society inspectorate, as the case may require:
 - (d) the auditor of the trust account of the practitioner or former practitioner to whom, or of an incorporated firm or former incorporated firm to which, the report relates:
 - (e) the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may require:
-- (f) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996):
+- (f) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996):
 - (g) any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (h) the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment:
 - (i) any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
@@ -2974,6 +2980,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 <details><summary>Amendment history</summary>
 
+- Section 150(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 150(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3605,7 +3612,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
   - (i) a Standards Committee; or
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
-  - (iv) the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
+  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
 - (e) to a Police employee or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (f) to any person who—
   - (i) holds office under [section 109](#DLM366138) as a person appointed to examine the accounts of lawyers or firms of lawyers or incorporated law firms or as a person appointed to examine the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
@@ -3617,6 +3624,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
 
 <details><summary>Amendment history</summary>
 
+- Section 188(2)(d)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 188(2)(e): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7151,7 +7159,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 - (a) to any lawyer or conveyancing practitioner to whom the report relates, or any lawyer representing that lawyer or conveyancing practitioner, or, if that lawyer or conveyancing practitioner is a partner in a firm of lawyers or conveyancing practitioners, to any partner in the firm:
 - (b) to any incorporated law firm or incorporated conveyancing firm to which the report relates, or to any lawyer representing that firm or practice:
 - (c) to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
-- (d) to the Council of the Institute of Chartered Accountants of New Zealand:
+- (d) to the Council of the New Zealand Institute of Chartered Accountants:
 - (e) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (f) to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
@@ -7159,6 +7167,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 6(d): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7173,13 +7182,21 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 
 <a id="DLM368150"></a>
 
-#### 8 Restrictions on publication by Council of Institute of Chartered Accountants
+#### 8 Restrictions on publication by Council of New Zealand Institute of Chartered Accountants
 
-(1) If the contents, or any part of the contents, of any report made by a person appointed under [section 109](#DLM366138) are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under [clause 6](#DLM368148), that Council must consider the information given in private and not otherwise.
+(1) If the contents, or any part of the contents, of any report made by a person appointed under [section 109](#DLM366138) are disclosed to the Council of the New Zealand Institute of Chartered Accountants under [clause 6](#DLM368148), that Council must consider the information given in private and not otherwise.
 
-(2) It is not lawful for any member of the Council of the Institute of Chartered Accountants of New Zealand or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
+(2) It is not lawful for any member of the Council of the New Zealand Institute of Chartered Accountants or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
 
 1982 No 123 [s 85(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8 heading: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 2 clause 8(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 2 clause 8(2): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM368151"></a>
 
@@ -7321,7 +7338,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
   - (i) a Standards Committee; or
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
-  - (iv) the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
+  - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
 - (c) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (d) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
 - (e) in evidence in any court.
@@ -7330,7 +7347,8 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 10(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8027,9 +8045,9 @@ unless the Council or the committee or person has acted in bad faith.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 16 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -8039,7 +8057,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8067,6 +8085,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
