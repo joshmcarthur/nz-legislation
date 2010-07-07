@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 26 July 1989
 
@@ -3355,7 +3355,7 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 (1) All costs, charges, and expenses incurred in connection with any of the matters specified in subsection (2)—
 
 - (a) may be incurred without further appropriation, and must be paid without further authority, than this section; and
-- (b) must be paid from a Crown Bank Account.
+- (b) must be paid from a Crown Bank Account or, if the Minister directs, a Departmental Bank Account.
 
 (2) The matters are—
 
@@ -3368,6 +3368,7 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 <details><summary>Amendment history</summary>
 
 - Section 65J: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65J(1)(b): amended, on 7 July 2010, by [section 4](../2010/78-public-finance-amendment-act-2010.md#DLM3043505) of the Public Finance Amendment Act 2010 (2010 No 78).
 
 </details>
 
@@ -5267,7 +5268,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Public Finance Act 1989. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5276,6 +5277,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Public Finance Amendment Act 2010](../2010/78-public-finance-amendment-act-2010.md#DLM3043500) (2010 No 78)
 
 [Public Finance (Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967309) (SR 2010/133)
 
