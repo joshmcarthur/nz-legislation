@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 27 October 1955
 
@@ -248,16 +248,27 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 
 <a id="DLM292082"></a>
 
-#### 11 Justices of the Peace, etc, may be marriage celebrants
+#### 11 Other persons may be marriage celebrants
 
-(1) Where the Registrar-General is satisfied that for geographical, administrative, or other reasons it would be convenient for the residents of any locality for a Justice of the Peace or other person of good character residing in that locality, who wishes to be a marriage celebrant, to be able to solemnise marriages, the Registrar-General may enter that person's name in the list.
+(1) Any person may apply to the Registrar-General to have his or her name entered on the list.
 
-(2) *\[Repealed\]*
+(2) The application must—
+
+- (a) be made in a form approved for the purpose by the Registrar-General; and
+- (b) contain, or be accompanied by, such information as the Registrar-General requires; and
+- (c) be accompanied by the prescribed fee (if any).
+
+(3) The Registrar-General may approve an application made under subsection (1) and enter the applicant's name on the list if the Registrar-General is satisfied that—
+
+- (a) the applicant is—
+  - (i) a Justice of the Peace; or
+  - (ii) a person who is otherwise of good character; and
+- (b) the applicant will conscientiously perform the duties of a marriage celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); and
+- (c) it is in the interests of the public generally, or of a particular community (whether defined by geography, interest, belief, or some other factor) that the person be a marriage celebrant.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9 to 11 were substituted, as from 1 January 1977, by section [3(1)](../1976/8-marriage-amendment-act-1976.md#DLM437927) Marriage Amendment Act 1976 (1976 No 8).
-- Subsection (2) was repealed, as from 1 September 1995, by section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 11: substituted, on 7 July 2010, by [section 4](../2010/71-marriage-amendment-act-2010.md#DLM3042805) of the Marriage Amendment Act 2010 (2010 No 71).
 
 </details>
 
@@ -1623,12 +1634,16 @@ Section [67(2)](#DLM292636)
 
 ### 1 General
 
-This is an eprint of the Marriage Act 1955. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Marriage Act 1955. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Marriage Amendment Act 2010](../2010/71-marriage-amendment-act-2010.md#DLM3042800) (2010 No 71)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
