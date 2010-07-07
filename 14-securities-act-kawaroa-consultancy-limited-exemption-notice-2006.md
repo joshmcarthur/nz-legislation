@@ -10,15 +10,15 @@ gazetted: "2006-02-09"
 
 # Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/14/en/2010-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/14/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2010
+**Version as at:** 7 July 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
 
 <details><summary>Amendment history</summary>
 
@@ -400,8 +400,15 @@ Material details concerning the manner in which all income and expenses relating
 
 To the extent that it is in the possession or control of the offeror or can reasonably be obtained by the offeror, the following financial information in respect of the real property that is the subject of the scheme:
 
-- (a) a statement of income and expenditure for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand; and
-- (b) a statement of cash flows for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
+- (a) a statement of income and expenditure for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the New Zealand Institute of Chartered Accountants; and
+- (b) a statement of cash flows for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the New Zealand Institute of Chartered Accountants.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19(a): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 1 clause 19(b): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM1388353"></a>
 
@@ -411,7 +418,13 @@ If the offeror's statement contains prospective financial information in respect
 
 - (a) comprise statements of financial position, financial performance, and cash flows; and
 - (b) accord with generally accepted accounting practice; and
-- (c) have been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
+- (c) have been reviewed by a member of the New Zealand Institute of Chartered Accountants.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20(c): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 ### *What are my risks?*
 
@@ -593,13 +606,17 @@ Dated at Wellington this 7th day of February 2006.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-<br>\[Seal\]
+\[Seal\]
 
-<br>N O Todd,<br>Member.
+N O Todd,<br>Member.
 
 <a id="DLM367588"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60)**
 
 This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 9 February 2010.
 
@@ -614,6 +631,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - these exemptions differ from the class notice in that the property will not be offered to the investors through a licensed real estate agent or a trustee company, and a separate certificate of title will only be issued to investors on request. The Commission considers that the appointment of a statutory supervisor for the scheme adds protection for investors to compensate for these differences; and
 - the conditions of these exemptions require disclosure to be made to investors in the form of a modified investment statement and a valuer's report. This disclosure provides key information to potential investors including financial information about the scheme (if applicable), prospective financial information for the scheme, and the financial risks of entering into such a scheme. These exemptions allow tailored disclosure that provides better information for investors in a real estate scheme than is provided by the provisions of the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md); and
 - these exemptions are consistent with the policy of the Commission in relation to proportionate property ownership schemes.
+
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60)**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -651,9 +672,9 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the notice as at 10 February 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the notice as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -663,7 +684,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -691,6 +712,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
 
