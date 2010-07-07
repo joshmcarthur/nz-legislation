@@ -10,9 +10,9 @@ gazetted: "2004-04-22"
 
 # Commodity Levies (Wool) Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/92/en/2010-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/92-commodity-levies-wool-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/92/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2010
+**Version as at:** 7 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -30,7 +30,7 @@ This order is administered by the Ministry of Agriculture and Forestry.
 
 <details><summary>Amendment history</summary>
 
-- Commodity Levies (Wool) Order 2004: expired, on 19 April 2010, pursuant to [section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+- Commodity Levies (Wool) Order 2004: revoked, on 19 April 2010, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
 
 </details>
 
@@ -381,12 +381,18 @@ A person appointed as an auditor under [section 15](../../../act/public/1990/127
 - (a) whether or not any person is required to pay the levy; or
 - (b) the amount of levy payable, including a dispute about a demand for an estimated amount under [clause 15](#DLM254175).
 
-(2) Any party to the dispute may ask the President of the Institute of Chartered Accountants of New Zealand to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
+(2) Any party to the dispute may ask the President of the New Zealand Institute of Chartered Accountants to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
 
 (3) The mediator's appointment ends if—
 
 - (a) the parties to the dispute resolve it by agreement; or
 - (b) the mediator resolves the dispute under [clause 31](#DLM254195).
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM254189"></a>
 
@@ -394,12 +400,18 @@ A person appointed as an auditor under [section 15](../../../act/public/1990/127
 
 (1) A mediator must be paid the remuneration (by way of fees and allowances) agreed to by the parties to the dispute.
 
-(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the Institute of Chartered Accountants of New Zealand (or a person authorised by the President to do so) must—
+(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the New Zealand Institute of Chartered Accountants (or a person authorised by the President to do so) must—
 
 - (a) fix an amount or several amounts to be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party is to pay.
 
 (3) Each party must pay to the mediator the amount fixed by the President (or authorised person) and specified as an amount to be paid by that party.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM254190"></a>
 
@@ -469,14 +481,6 @@ Every party to a dispute, and every representative of a party allowed by the med
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM254198"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 July 2004, imposes a levy on wool produced in New Zealand by sheep farmers and used for commercial purposes. The levy is payable to Meat and Wool New Zealand Limited. Sheep farmers are primarily responsible for paying the levy but a collection agent who buys wool from a sheep farmer or sells, processes, or exports wool on behalf of a sheep farmer must pay the levy to the company and may recover it from the sheep farmer.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 April 2004.
@@ -485,7 +489,7 @@ Date of notification in *Gazette*: 22 April 2004.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Wool) Order 2004. The reprint incorporates all the amendments to the order as at 19 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Wool) Order 2004. The reprint incorporates all the amendments to the order as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -526,4 +530,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Commodity Levies Act 1990 (1990 No 127): [section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
