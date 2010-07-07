@@ -9,9 +9,9 @@ assent: "1953-11-26"
 
 # Court Martial Appeals Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 26 November 1953
 
@@ -243,9 +243,22 @@ Courts-Martial (Appeals) Act 1951 s 1(4) (UK)
 
 (3) For the purposes of an appeal under this section, the failure of a Judge of the Court Martial to impose any condition of bail, or any particular condition of bail, on any occasion on which the condition could lawfully have been imposed is deemed to be a refusal to impose the condition.
 
+(4) On an appeal under this section, the court may—
+
+- (a) confirm the decision; or
+- (b) vary the decision; or
+- (c) set the decision aside.
+
+(5) If subsection (4)(c) applies, the court may make any other decision that—
+
+- (a) could have been made in the first place; and
+- (b) the court thinks appropriate.
+
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 6(4): added, on 7 July 2010, by [section 4](../2010/58-court-martial-appeals-amendment-act-2010.md#DLM3041505) of the Court Martial Appeals Amendment Act 2010 (2010 No 58).
+- Section 6(5): added, on 7 July 2010, by [section 4](../2010/58-court-martial-appeals-amendment-act-2010.md#DLM3041505) of the Court Martial Appeals Amendment Act 2010 (2010 No 58).
 
 </details>
 
@@ -529,15 +542,14 @@ the sentence passed by the Court Martial shall commence when the earlier sentenc
 - (a) give the appellant and the respondent an opportunity to be heard and to present evidence as to whether the appellant is unfit to stand trial; and
 - (b) confirm or quash the finding relating to the appellant’s fitness to stand trial.
 
-(7) If the result of the appeal is that the appellant is fit to stand trial, the court must give written notice of that fact to the Director of Military Prosecutions, who may then lay before the Registrar the charge sheet that, in accordance with section 101E(c) of the Armed Forces Discipline Act 1971, he or she has previously certified in respect of the appellant.
-
-s 101E (referred to in subsection (7)) not inserted at time of compilation (SH)
+(7) If the result of the appeal is that the appellant is fit to stand trial, the court must give written notice of that fact to the Director of Military Prosecutions, who may then lay before the Registrar the charge sheet that, in accordance with [section 101F(c)](../1971/53-armed-forces-discipline-act-1971.md#DLM2096078) of the Armed Forces Discipline Act 1971, he or she has previously certified in respect of the appellant.
 
 <details><summary>Amendment history</summary>
 
 - Section 9EA: substituted, on 1 September 2004, by [section 49(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224531) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 9EA(1): amended, on 1 July 2009, by [section 15(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001833) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9EA(7): substituted, on 1 July 2009, by [section 15(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001833) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9EA(7): amended, on 7 July 2010, by [section 5](../2010/58-court-martial-appeals-amendment-act-2010.md#DLM3041506) of the Court Martial Appeals Amendment Act 2010 (2010 No 58).
 
 </details>
 
@@ -1069,9 +1081,9 @@ Courts-Martial (Appeals) Act 1951 s 27 (UK)
 
 ### 1 General
 
-This is a reprint of the Court Martial Appeals Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court Martial Appeals Act 1953. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1081,7 +1093,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1109,6 +1121,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court Martial Appeals Amendment Act 2010](../2010/58-court-martial-appeals-amendment-act-2010.md#DLM3041500) (2010 No 58)
 
 [Court Martial Appeals Amendment Act 2007](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001800) (2007 No 99)
 
