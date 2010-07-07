@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 28 September 1993
 
@@ -265,6 +265,20 @@ and **related company** has a corresponding meaning.
 - (b) in at least 1 issue of a newspaper circulating in the area in which is situated—
   - (i) the place of business in New Zealand of the overseas company; or
   - (ii) if the overseas company has more than 1 place of business in New Zealand, the principal place of business in New Zealand of the overseas company.
+
+(3) However, subsections (1) and (2) do not apply to the public notice required to be given by the Registrar under [sections 319(1)(c)](#DLM322833), [320(1)](#DLM322841), [328(3)(a)](#DLM322855), and [360A(2)(b)](#DLM323204).
+
+(4) The public notice required to be given by the Registrar under the provisions referred to in subsection (3) must be given by publishing the notice in at least 1 issue of the *Gazette*.
+
+(5) The Registrar must ensure that a copy of the notice referred to in subsection (4) is available on an Internet site maintained by or on behalf of the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(3): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(4): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(5): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+
+</details>
 
 <a id="DLM319998"></a>
 
@@ -3241,11 +3255,11 @@ that director has a relevant interest in the share.
 
 (5) Where a director disposes of shares or securities in contravention of subsection (1)(b) of this section, the director is liable to the person to whom the shares or securities were disposed of for the amount by which the consideration received by the director exceeds the fair value of the shares or securities.
 
-(6) Nothing in this section applies in relation to a company to which [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Amendment Act 1988 applies.
+(6) Nothing in this section applies in relation to a company to which [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 applies.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) was amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
+- Section 149(6): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -4234,7 +4248,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 (1) A person must not be appointed or act as an auditor of a company unless—
 
-- (a) the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996); or
+- (a) the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
 - (b) *\[Repealed\]*
 - (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
   - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this section by the Registrar; and
@@ -4255,11 +4269,12 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (1)(c) was substituted, as from 1 July 1994, by section 24 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- The original subsection (1)(c) was further substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Subsection (1) was substituted, as from 16 September 1996, by section 4 Companies Act 1993 Amendment Act 1996 (1996 No 115).
 - Subsection (1)(a) was substituted, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 199(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1)(b) was repealed, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- The original subsection (1)(c) was substituted, as from 1 July 1994, by section 24 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- The original subsection (1)(c) was further substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -8175,13 +8190,14 @@ as the case may be.
 
 (1) Nothing in [sections 239AEH to 239AEP](#DLM321649) prevents the operation of [section 56](#DLM320176) or, subject to [section 239ACB](#DLM321582), [section 292](#DLM321975), [297](#DLM322306) or [298](#DLM322314) in respect of a transaction that is subject to a netting agreement.
 
-(2) However, nothing in [section 292(3)](#DLM321975) applies to a transaction that is subject to a netting agreement.
+(2) However, nothing in [section 292(4A)](#DLM321975) applies to a transaction that is subject to a netting agreement.
 
 (3) For the purposes of [sections 292](#DLM321975) and [297](#DLM322306), the term **transaction**, in relation to a company, does not include a netting agreement entered into by the company, except to the extent that the effect of entering into the netting agreement is to reduce any amount that was owing by or to the company at the time the company entered into the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 239AEM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AEM(2): amended, on 7 July 2010, by [section 5](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040606) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 
 </details>
 
@@ -9510,7 +9526,7 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 - (c) a liquidation committee:
 - (d) a creditor, shareholder, other entitled person, or a director of the company in liquidation:
 - (e) a receiver appointed in relation to property of the company in liquidation:
-- (f) if the liquidator is a chartered accountant, the President of the Institute of Chartered Accountants of New Zealand:
+- (f) if the liquidator is a chartered accountant, the President of the New Zealand Institute of Chartered Accountants:
 - (g) if the liquidator is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
 - (h) an Official Assignee.
 
@@ -9553,6 +9569,7 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 
 <details><summary>Amendment history</summary>
 
+- Section 286(1)(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1)(f) was amended, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39), by substituting the words “Institute of Chartered Accountants of New Zealand” for the words “New Zealand Society of Accountants”.
 - Section 286(5): substituted, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
@@ -10438,13 +10455,14 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 (1) Nothing in [sections 310A to 310O](#DLM322351) prevents the operation of [section 56](#DLM320176) or [section 292](#DLM321975) or [section 297](#DLM322306) or [section 298](#DLM322314) in respect of a transaction that is subject to a netting agreement.
 
-(2) However, nothing in [section 292(3)](#DLM321975) applies to a transaction that is subject to a netting agreement.
+(2) However, nothing in [section 292(4A)](#DLM321975) applies to a transaction that is subject to a netting agreement.
 
 (3) For the purposes of [sections 292](#DLM321975) and [297](#DLM322306), the term **transaction**, in relation to a company, does not include a netting agreement entered into by the company, except to the extent that the effect of entering into the netting agreement is to reduce any amount that was owing by or to the company at the time the company entered into the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310G(2): amended, on 7 July 2010, by [section 6](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040607) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 
 </details>
 
@@ -12063,7 +12081,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 - (a) [section 261(6A)](#DLM321921) (which relates to the power of liquidators to obtain documents and information):
 - (b) [section 273(2)](#DLM321941) (which relates to certain prohibited conduct):
-- (c) 274(2) section (which relates to the duty to identify and deliver property).
+- (c) [section 274(2)](#DLM321942) (which relates to the duty to identify and deliver property).
 
 (4) A person convicted of an offence against any of the following sections of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $200,000:
 
@@ -13154,7 +13172,7 @@ Except as provided in this Schedule, the board may regulate its own procedure.
   - (iii) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was not required to file an annual return under the Companies Act 1955, since the date of incorporation under that Act; or
   - (iv) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was required to file an annual return under the Companies Act 1955, since the date of that return,—
 
-  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a specified company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993:
+  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993:
 
 - (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) of this Act that no auditor be appointed, the text and date of the resolution:
 - (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619) of this Act, the date on which the resolution was passed:
@@ -13170,11 +13188,13 @@ The information required by paragraph (f)(i) of this Schedule must show separate
 
 The information required under paragraph (i) of this Schedule need relate only to persons who have become shareholders or who have ceased to be shareholders since the date of an annual return filed under this Act for 1 of the 2 preceding years if that annual return contained the information required by that paragraph.
 
-For the purpose of paragraph (j) of this Schedule, a statement whether or not a company was at any material time a specified company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993 does not have to be included in the annual return unless a takeovers code is in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
+For the purpose of paragraph (j) of this Schedule, a statement whether or not a company was at any material time a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993 does not have to be included in the annual return unless a takeovers code is in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
 
 <details><summary>Amendment history</summary>
 
 - Clauses (h) and (i) were amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “stock exchange registered under the Sharebrokers Act 1908”.
+- Schedule 4 paragraph (j): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Schedule 4 Notes: amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
 - The notes were amended, as from 1 December 2002, by [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words “is in force under the Takeovers Act 1993” for the words “has been approved by Order in Council under section 28 of the Takeovers Act 1993 and is in force”.
 
 </details>
@@ -13708,7 +13728,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. The eprint incorporates all the amendments to the Act as at 20 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Companies Act 1993. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -13717,6 +13737,12 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
+
+[Companies Amendment Act (No 2) 2010](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040600) (2010 No 53)
 
 [Companies Amendment Act 2010](../2010/13-companies-amendment-act-2010.md#DLM1594700) (2010 No 13)
 
