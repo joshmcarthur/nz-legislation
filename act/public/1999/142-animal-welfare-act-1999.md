@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 14 October 1999
 
@@ -739,10 +739,18 @@ while the condition or health of that animal is such as to render it unfit to be
 
 A person who commits an offence against [section 12](#DLM50401) or [section 14(1)](#DLM50404) or section 14(2) or [section 21(1)](#DLM50413) or section 21(2) or [section 22(2)](#DLM50415) or [section 23(1)](#DLM50416) or section 23(2) is liable on summary conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
-- (b) in the case of a body corporate to a fine not exceeding $125,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000 or to both; or
+- (b) in the case of a body corporate to a fine not exceeding $250,000.
 
 1960 No 30 s 3; 1993 No 19 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(a): amended, on 7 July 2010, by [section 4(1)(a)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 25(a): amended, on 7 July 2010, by [section 4(1)(b)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 25(b): amended, on 7 July 2010, by [section 4(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
 
 ### Safari parks
 
@@ -771,18 +779,65 @@ The purpose of this Part is to state conduct that is or is not permissible in re
 
 #### 28 Wilful ill-treatment of animals
 
-(1) A person commits an offence who wilfully ill-treats an animal in such a way that—
+(1) A person commits an offence if that person wilfully ill-treats an animal with the result that—
 
 - (a) the animal is permanently disabled; or
 - (b) the animal dies; or
-- (c) the pain or distress caused to the animal is so great that it is necessary to destroy the animal in order to end its suffering.
+- (c) the pain or distress caused to the animal is so great that it is necessary to destroy the animal in order to end its suffering; or
+- (d) the animal is seriously injured or impaired.
 
-(2) A person who commits an offence against this section is liable on conviction on indictment,—
+(2) For the purposes of subsection (1)(d), an animal is **seriously injured or impaired** if the injury or impairment—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000 or to both; or
-- (b) in the case of a body corporate, to a fine not exceeding $250,000.
+- (a) involves—
+  - (i) prolonged pain and suffering; or
+  - (ii) a substantial risk of death; or
+  - (iii) loss of a body part; or
+  - (iv) permanent or prolonged loss of a bodily function; and
+- (b) requires treatment by or under the supervision of a veterinarian.
 
-1960 No 30 ss 2, 4; 1993 No 19 s 3(1)
+(3) A person who commits an offence against this section is liable on conviction on indictment,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000 or to both:
+- (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+1960 No 30 ss 2, 4; 1993 No 19 s 3(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 28: substituted, on 7 July 2010, by [section 5](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747709) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
+
+<a id="DLM3094404"></a>
+
+#### 28A Reckless ill-treatment of animals
+
+(1) A person commits an offence if that person recklessly ill-treats an animal with the result that—
+
+- (a) the animal is permanently disabled; or
+- (b) the animal dies; or
+- (c) the pain or distress caused to the animal is so great that it is necessary to destroy the animal in order to end its suffering; or
+- (d) the animal is seriously injured or impaired.
+
+(2) For the purposes of subsection (1)(d), an animal is **seriously injured or impaired** if the injury or impairment—
+
+- (a) involves—
+  - (i) prolonged pain and suffering; or
+  - (ii) a substantial risk of death; or
+  - (iii) loss of a body part; or
+  - (iv) permanent or prolonged loss of a bodily function; and
+- (b) requires treatment by or under the supervision of a veterinarian.
+
+(3) A person who commits an offence against this section is liable on conviction on indictment,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000 or to both:
+- (b) in the case of a body corporate, to a fine not exceeding $350,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 7 July 2010, by [section 5](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747709) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
 
 <a id="DLM50430"></a>
 
@@ -947,10 +1002,18 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 
 A person who commits an offence against [section 29](#DLM50430) or [section 31(1)](#DLM50434) or [section 34](#DLM50442) or [section 35(1)](#DLM50443) or section 35(2) is liable on summary conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; and
-- (b) in the case of a body corporate, to a fine not exceeding $125,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000 or to both; and
+- (b) in the case of a body corporate, to a fine not exceeding $250,000.
 
 1960 No 30 s 3; 1993 No 19 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(a): amended, on 7 July 2010, by [section 6(1)(a)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 37(a): amended, on 7 July 2010, by [section 6(1)(b)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 37(b): amended, on 7 July 2010, by [section 6(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
 
 <a id="DLM50448"></a>
 
@@ -3136,52 +3199,72 @@ an inspector (not necessarily the inspector who laid the information or filed th
 
 <a id="DLM51920"></a>
 
-#### 169 Power to disqualify persons from having custody of animals
+#### 169 Court may disqualify person from owning or exercising authority in respect of animals
 
-(1) Where any person is convicted of an offence against—
+(1) A court may (in addition to or in substitution for any other penalty) disqualify a person for any period that it thinks fit from being the owner of, or exercising authority in respect of, an animal or animals of a particular kind or description where the court convicts that person of an offence against—
 
-- (a) [section 28](#DLM50429); or
-- (b) any section in [Part 1](#DLM50295) or [Part 2](#DLM50426) and that person has previously been convicted of an offence against—
-  - (i) any section in [Part 1](#DLM50295) or [Part 2](#DLM50426); or
-  - (ii) section 3 or section 4 or section 16(3) of the Animals Protection Act 1960; or
-- (c) any section in [Part 1](#DLM50295) or [Part 2](#DLM50426) and the court is of the opinion that by reason of the serious nature of the offence the person should be disqualified under this subsection; or
+- (a) [section 28](#DLM50429) or [28A](#DLM3094404); or
+- (b) any section in [Part 1](#DLM50295) or [2](#DLM50426) and the person has previously been convicted of an offence against—
+  - (i) any section in [Part 1](#DLM50295) or [2](#DLM50426); or
+  - (ii) any of sections 3, 4, and 16(3) of the Animals Protection Act 1960; or
+- (c) any section in [Part 1](#DLM50295) or [2](#DLM50426) and the court considers that by reason of the serious nature of the offence the person should be disqualified under this section; or
 - (d) [section 152(1)](#DLM51293); or
-- (e) subsection (5),—
+- (e) [section 169B(1)](#DLM3094414).
 
-the court may (in addition to or substitution for any other penalty) disqualify a person, for such period as it thinks fit, from being the owner of, or exercising authority in respect of, an animal or animals of a particular kind or description.
+(2) In making an order under subsection (1), the court may also specify a minimum disqualification period.
 
-(2) Any person who is disqualified under subsection (1) or under section 16(1) of the Animals Protection Act 1960 may, at any time after the expiration of 12 months from the date of the order and from time to time, apply to the court for the removal of the disqualification.
-
-(3) At the hearing of the application, the court may, if it thinks fit, having regard to—
-
-- (a) the character of the applicant; and
-- (b) the applicant's conduct since the order was made; and
-- (c) the nature of the offence of which the applicant was convicted; and
-- (d) any other circumstances of the case,—
-
-order that, as from a date to be specified in the order, the disqualification be removed, or the order of disqualification be varied or refuse the application.
-
-(4) If a court has, under subsection (3), ordered that an order of disqualification be varied, or has refused an application, the person who is disqualified may not make a further application under subsection (2) within 12 months after the date of the order of variation or the refusal.
-
-(5) A person commits an offence who,—
-
-- (a) in contravention of an order made under subsection (1) or under section 16(1) of the Animals Protection Act 1960; or
-- (b) in contravention of an order made under subsection (1) and varied under subsection (3) or an order made under section 16(1) of the Animals Protection Act 1960 and varied under subsection (2) of that section or subsection (3) of this section or both,—
-
-becomes the owner or exercises authority in respect of an animal or animals of a particular kind or description to which the order or the varied order, as the case may be, relates.
-
-(6) A person who commits an offence against subsection (5) is liable on summary conviction,—
-
-- (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $50,000 or to both; or
-- (b) in the case of a body corporate, to a fine not exceeding $250,000.
-
-1960 No 30 s 16; 1993 No 19 ss 2, 3(1)
+1960 No 30 s 16; 1993 No 19 ss 2, 3(1).
 
 <details><summary>Amendment history</summary>
 
-- Section 169(2): amended, on 19 December 2002, by [section 12(a)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167426) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 169(5)(a): amended, on 19 December 2002, by [section 12(b)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167426) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 169(5)(b): amended, on 19 December 2002, by [section 12(c)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167426) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 169: substituted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
+
+<a id="DLM3094413"></a>
+
+#### 169A Disqualified person may apply to court for removal or variation of disqualification
+
+(1) A person who is disqualified under [section 169(1)](#DLM51920) may apply to the court for the removal or variation of the disqualification.
+
+(2) A person may not apply under subsection (1) before—
+
+- (a) the expiry of the minimum disqualification period, if there is one; or
+- (b) if there is no minimum disqualification period, the expiry of 2 years from the date of the disqualification order.
+
+(3) The court may order that, as from a date specified in the order, the disqualification be removed or varied, or that the application be refused.
+
+(4) In deciding an application under this section, the court may have regard to—
+
+- (a) the character of the applicant; and
+- (b) the applicant's conduct since the disqualification order was made; and
+- (c) the nature of the offence of which the applicant was convicted; and
+- (d) any other circumstance of the case.
+
+(5) If the court varies the disqualification or refuses the application, the person who is disqualified may not re-apply under subsection (1) before the expiry of 12 months after the date of the order of variation or the refusal.
+
+<details><summary>Amendment history</summary>
+
+- Section 169A: inserted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
+
+<a id="DLM3094414"></a>
+
+#### 169B Offence of contravening disqualification order
+
+(1) A person commits an offence who, in contravention of an order made under [section 169(1)](#DLM51920), becomes the owner of, or exercises authority in respect of, an animal or animals of a particular kind or description to which the order relates.
+
+(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000 or to both:
+- (b) in the case of a body corporate, to a fine not exceeding $350,000.
+
+(3) In subsection (1), **order** includes an order varied under [section 169A](#DLM3094413).
+
+<details><summary>Amendment history</summary>
+
+- Section 169B: inserted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 
 </details>
 
@@ -3207,13 +3290,26 @@ Where proceedings for an offence against any provision of this Act are institute
 
 <a id="DLM51926"></a>
 
-#### 172 Power of court to order that certain animals be forfeited to the Crown
+#### 172 Power of court to order that certain animals be forfeited to the Crown or approved organisation
 
-(1) If the owner of an animal is convicted of an offence against this Act in respect of that animal, the court may, if it thinks it desirable for the protection of the animal (in addition to or in substitution for any other penalty), order that the animal be forfeited to the Crown or to an approved organisation.
+(1) The court convicting a person (the **offender**) of an offence against this Act in respect of an animal or animals may (in addition to or in substitution for any other penalty) order that any or all of the following animals be forfeited to the Crown or to an approved organisation:
+
+- (a) the animal or animals to which the charge relates and of which the offender is the owner:
+- (b) any other animals at the date of conviction owned by the offender.
+
+(1A) The court may make an order of forfeiture only if it thinks that it is desirable for the protection of the animal or animals in question.
 
 (2) An animal forfeited under this section may be sold or otherwise disposed of as the Minister or the approved organisation, as the case may be, thinks fit.
 
 1960 No 20 s 16A; 1978 No 63 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 172 heading: amended, on 7 July 2010, by [section 9(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747721) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 172(1): substituted, on 7 July 2010, by [section 9(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747721) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 172(1A): inserted, on 7 July 2010, by [section 9(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747721) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+
+</details>
 
 <a id="DLM51927"></a>
 
@@ -4150,13 +4246,37 @@ New Zealand Police.
 
 #### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)
 
+**Animal Welfare Amendment Act 2010**
+
+2010-07-06
+
+see section 2
+
+<a id="DLM3095000"></a>
+
+#### 1 Title
+
+This Act is the [Animal Welfare Amendment Act 2010](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747700).
+
+<a id="DLM3095001"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM3095003"></a>
+
+#### 8 Transitional provision in respect of section 169 of principal Act
+
+Section 169 before amendment by this Act (**old section 169**) continues in force as if it had not been amended in respect of any person who, on the commencement of this Act, is subject to a disqualification order made under old section 169(1) or under section 16(1) of the Animals Protection Act 1960.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Welfare Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Welfare Act 1999. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4166,7 +4286,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4194,6 +4314,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Welfare Amendment Act 2010](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747700) (2010 No 93)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
