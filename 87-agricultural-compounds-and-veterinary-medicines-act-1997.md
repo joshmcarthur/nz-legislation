@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 21 November 1997
 
@@ -564,7 +564,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 - (a) the trade name product is not, and does not contain, a hazardous substance or new organism (within the meaning of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)); and
 - (b) the Minister has advised the Director-General in writing that—
-  - (i) an emergency has arisen under this Act; and
+  - (i) an emergency has arisen under that Act; and
   - (ii) the Minister agrees to the Director-General considering whether to grant a waiver; and
 - (c) the Director-General is of the opinion that the trade name product is likely to be required for use in the emergency.
 
@@ -573,6 +573,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
 - Section 15(1)(b): substituted, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 15(2): substituted, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 - Section 15(3): added, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3)(b)(i): amended, on 7 July 2010, by [section 4](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567562) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
 
 </details>
 
@@ -906,12 +907,19 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (1) The Director-General may, after consultation with the registrant, decide to reassess a trade name product registered under [section 21](#DLM415087) or a group of trade name products registered under section 21 with the same active ingredient and similar formulations if, in the opinion of the Director-General,—
 
-- (a) significant new information on a matter related to the use of the registered trade name product has become available; or
+- (a) significant new information on a matter related to the use of the registered trade name product or group of trade name products has become available; or
 - (b) there has been a significant change in the use of any or all of the registered trade name products.
 
-(2) A decision under subsection (1) must be notified to the registrant or registrants and notified in accordance with [sections 13](#DLM415077) and [14](#DLM415078).
+(2) A decision under subsection (1) must be notified to the registrant or registrants and notified in accordance with [sections 13](#DLM415077) and [14](#DLM415078), and those sections apply with any necessary modifications.
 
 (3) A decision under subsection (1) is deemed to be a new application for the trade name product and the provisions of [sections 11](#DLM415073), [12](#DLM415074), and [17 to 25](#DLM415083) apply to the application with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(a): amended, on 7 July 2010, by [section 5(1)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567563) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 29(2): amended, on 7 July 2010, by [section 5(2)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567563) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+
+</details>
 
 <a id="DLM415099"></a>
 
@@ -958,9 +966,16 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <a id="DLM415100"></a>
 
-#### 31 Director-General may prohibit or restrict product
+#### 31 Director-General may prohibit or restrict product or group of products
 
-Where a decision has been made in accordance with [section 29](#DLM415098) or [section 30](#DLM415099) to reassess a registered trade name product, the Director-General may, if he or she thinks fit, prohibit or restrict the importation, manufacture, sale, or use of that trade name product until a decision is made under [section 21](#DLM415087) or [section 27](#DLM415094).
+Where a decision has been made in accordance with [section 29](#DLM415098) or [section 30](#DLM415099) to reassess a registered trade name product or group of trade name products, the Director-General may, if he or she thinks fit, prohibit or restrict the importation, manufacture, sale, or use of that trade name product or group of trade name products until a decision is made under [section 21](#DLM415087) or [section 27](#DLM415094).
+
+<details><summary>Amendment history</summary>
+
+- Section 31 heading: amended, on 7 July 2010, by [section 6(1)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567564) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 31: amended, on 7 July 2010, by [section 6(2)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567564) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+
+</details>
 
 <a id="DLM415101"></a>
 
@@ -3280,9 +3295,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3292,7 +3307,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3320,6 +3335,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 2010](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567500) (2010 No 46)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
