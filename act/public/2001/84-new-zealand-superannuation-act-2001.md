@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2010
+**Version as at:** 7 July 2010
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -363,12 +363,6 @@ No person is entitled to New Zealand superannuation unless the person—
 
 1990 No 26 [s 13A(1), (2), (3)(d), (3A), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
-2011-02-23
-
-[Social Security (Rates of Benefits and Allowances) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
-
-Order deemed expired on close of 22 February 2011 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 15(1) **CPI**: amended (with effect on 20 May 2010), on 28 May 2010, by [section 3(1)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
@@ -509,10 +503,10 @@ SR 1993/250 cl 4
 (1) This section applies if—
 
 - (a) a person receives New Zealand superannuation; and
-- (b) the person’s spouse or partner is either—
-  - (i) a patient in a hospital as defined in [section 19](#DLM114237); or
-  - (ii) a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (c) that spouse or partner receives a reduced benefit under [section 19(4) or (5)](#DLM114237).
+- (b) the person's spouse or partner is either—
+  - (i) a patient in a hospital (as defined in [section 19(1)](#DLM114237)) who is in receipt of a reduced benefit under section 19(4) or (6); or
+  - (ii) a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+- (c) *\[Repealed\]*
 
 (2) The chief executive must grant a special disability allowance at the rate stated in clause 4 of [Schedule 1](#DLM115004), for the purpose of defraying expenses arising from the spouse’s or partner’s hospitalisation.
 
@@ -522,9 +516,8 @@ SR 1993/250 cl 4
 
 <details><summary>Amendment history</summary>
 
-- Section 20(1)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 20(1)(b)(ii): substituted, on 1 July 2005, by [section 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 20(1)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 20(1)(b): substituted, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
+- Section 20(1)(c): repealed, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
 - Section 20(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 
 </details>
@@ -2828,9 +2821,9 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 28 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2840,15 +2833,15 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
 [Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
 - • omission of unnecessary referential words (such as “of this section” and “of this Act”)
 - • typeface and type size (Times Roman, generally in 11.5 point)
@@ -2868,6 +2861,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043200) (2010 No 75)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2010](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988600) (2010 No 32)
 
