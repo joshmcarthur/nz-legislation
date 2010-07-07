@@ -9,17 +9,19 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 19 December 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** 19 December 1989
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to provide for the management of the radio frequency spectrum
 
@@ -60,11 +62,11 @@ This Act may be cited as the Radiocommunications Act 1989.
 - (b) any Annex or amendment to the Convention accepted under Article 90 of the Convention to the extent adopted by New Zealand; and
 - (c) the international standards and recommended practices from time to time accepted and amended by the International Civil Aviation organisation under Article 37 of the Convention, to the extent adopted by New Zealand
 
-**Court Registrar** means the Registrar of a court; and includes any Deputy Registrar of a court
+**court Registrar** means the Registrar of a court; and includes any Deputy Registrar of a court
 
 **current management rights** has the meaning given to it by [section 47A(1)](#DLM196932)
 
-**eirp** means equivalent isotropically radiated power, being the power supplied to an antenna by a radio transmitter multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna
+**e.i.r.p.** means equivalent isotropically radiated power, being the power supplied to an antenna by a radio transmitter multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna
 
 **emission** means radiation produced, or the production of radiation, by a radio transmitter
 
@@ -74,7 +76,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **inappropriate receiver** means a receiver prescribed as an inappropriate receiver by regulations made under [section 134(1B)](#DLM197395)
 
-**induction** means the process by which 1 electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
+**induction** means the process by which one electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
 
 **infringement fee**, in relation to an infringement offence, means the amount fixed by regulations made under [section 134(1)(jb)](#DLM197395) as the infringement fee for the offence
 
@@ -114,7 +116,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**power floor** means the minimum level of emissions, expressed in terms of eirp, specified in a record of management rights
+**power floor** means the minimum level of emissions, expressed in terms of e.i.r.p., specified in a record of management rights
 
 **programme** has the meaning given to that term by section 2 of the Broadcasting Act 1989
 
@@ -136,7 +138,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **radio transmitter** means apparatus designed to produce radio waves for the purpose of radiocommunications
 
-**radio waves** means electromagnetic waves of frequencies lower than 3000 gigahertz, propagated in space without artificial guide
+**radio waves** means electromagnetic waves of frequencies lower than 3 000 gigahertz, propagated in space without artificial guide
 
 **record of management rights**—
 
@@ -145,10 +147,10 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **reference standard** means a standard or specification issued under [section 133](#DLM197386)
 
-**Register**—
+**register**—
 
 - (a) when used as a noun, means the Register of Radio Frequencies established under [section 5](#DLM196500):
-- (b) when used as a verb, means to record on the Register
+- (b) when used as a verb, means to record on the register
 
 **Registrar** means the Registrar of Radio Frequencies appointed under [section 4](#DLM196299); and includes a Deputy Registrar of Radio Frequencies appointed under that section
 
@@ -176,7 +178,7 @@ This Act may be cited as the Radiocommunications Act 1989.
   - (ii) subject to the adjacent frequencies emission limit specified in the record of management rights to which the spectrum licence relates; and
 - (b) frequencies that are not within the frequency band specified in the spectrum licence.
 
-(2) For the purposes of this Act, information is deemed to be recorded in the Register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the Register.
+(2) For the purposes of this Act, information is deemed to be recorded in the register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the register.
 
 <details><summary>Amendment history</summary>
 
@@ -186,9 +188,6 @@ This Act may be cited as the Radiocommunications Act 1989.
 - Section 2(1) **inappropriate receiver**: inserted, on 31 October 2006, by [section 5(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **infringement offence**: substituted, on 31 October 2006, by [section 5(3)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **interference**: substituted, on 31 October 2006, by [section 5(4)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) **interfering equipment**: amended, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
-- Section 2(1) **mobile transmitter**: inserted, on 31 August 1990, by section 2 of the Radiocommunications Amendment Act 1990 (1990 No 104).
-- Section 2(1) **Radio New Zealand**: substituted, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
 - Section 2(1) **record of management rights**: substituted, on 31 October 2006, by [section 5(5)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](../2007/75-radiocommunications-amendment-act-2007.md#DLM968489) of the Radiocommunications Amendment Act 2007 (2007 No 75).
 - Section 2(1) **Secretary**: substituted, on 31 October 2006, by [section 5(6)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
@@ -231,7 +230,7 @@ This Act binds the Crown.
 
 #### 5 Register of Radio Frequencies
 
-The Registrar must establish and maintain a Register for the purpose of maintaining records of interests or uses relating to radio frequencies.
+The Registrar must establish and maintain a register for the purpose of maintaining records of interests or uses relating to radio frequencies.
 
 <details><summary>Amendment history</summary>
 
@@ -241,13 +240,13 @@ The Registrar must establish and maintain a Register for the purpose of maintain
 
 <a id="DLM196502"></a>
 
-#### 6 Form of Register
+#### 6 Form of register
 
-(1) Subject to this Act, the Register shall be kept in such form as the Registrar considers appropriate.
+(1) Subject to this Act, the register shall be kept in such form as the Registrar considers appropriate.
 
-(2) The Register may be in the form of information stored by means of a computer.
+(2) The register may be in the form of information stored by means of a computer.
 
-(3) The Register shall contain—
+(3) The register shall contain—
 
 - (a) each record of management rights; and
 - (b) particulars of all transfers required by this Act to be registered affecting the frequencies to which each record of management rights relates; and
@@ -306,9 +305,9 @@ Every document purporting to be signed or issued by the Registrar, or by an empl
 
 #### 9 Applications to register radio frequencies
 
-(1) A record of management rights in relation to a radio frequency may be recorded in the Register only on the application of the Secretary.
+(1) A record of management rights in relation to a radio frequency may be recorded in the register only on the application of the Secretary.
 
-(2) Every application to record in the Register a record of management rights in relation to a radio frequency shall be in the prescribed form.
+(2) Every application to record in the register a record of management rights in relation to a radio frequency shall be in the prescribed form.
 
 <a id="DLM196513"></a>
 
@@ -318,7 +317,7 @@ Every document purporting to be signed or issued by the Registrar, or by an empl
 
 (1A) The Secretary may make applications for successive management rights in respect of a radio frequency, but the commencement date specified in each successive application must not be earlier than the day after the expiry date of the preceding management right.
 
-(2) Subject to [section 38](#DLM196907), on receipt of an application that complies with this section, the Registrar shall record the frequencies to which the application relates in the Register, and every such entry shall constitute a record of management rights in relation to those frequencies.
+(2) Subject to [section 38](#DLM196907), on receipt of an application that complies with this section, the Registrar shall record the frequencies to which the application relates in the register, and every such entry shall constitute a record of management rights in relation to those frequencies.
 
 <details><summary>Amendment history</summary>
 
@@ -346,7 +345,7 @@ A record of management rights may be created at any time and from time to time, 
 
 <details><summary>Amendment history</summary>
 
-- Section 11A: inserted, on 12 October 2001, by [section 7](../2000/8-radiocommunications-amendment-act-2000.md#DLM54138) of the Radiocommunications Amendment Act 2000 (2000 No 83).
+- Section 11A: inserted, on 12 October 2001, by [section 7](../2000/8-radiocommunications-amendment-act-2000.md#DLM54138) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -366,13 +365,13 @@ A record of management rights may be created at any time and from time to time, 
 
 - Section 11B: inserted, on 19 December 2002, by [section 3](../2002/74-radiocommunications-amendment-act-2002.md#DLM169247) of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 11B(1): amended, on 31 October 2006, by [section 7(1)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385259) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 11B(1): amended, on 31 October 2006, by [section 7(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385259) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 11B(4): amended, on 31 October 2006, by [section 7(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385259) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 
 </details>
 
 <a id="DLM196524"></a>
 
-#### 12 Part 13 of this Act to cease to apply to frequencies registered under this Act
+#### 12 Part 13 to cease to apply to frequencies registered under this Act
 
 <details><summary>Amendment history</summary>
 
@@ -390,7 +389,7 @@ A record of management rights may be created at any time and from time to time, 
 
 #### 13 When instruments deemed registered
 
-Every instrument registered under this Act shall be deemed to be registered for the purposes of this Act at the time recorded in the Register as the time at which the instrument was registered.
+Every instrument registered under this Act shall be deemed to be registered for the purposes of this Act at the time recorded in the register as the time at which the instrument was registered.
 
 <a id="DLM196528"></a>
 
@@ -431,10 +430,10 @@ Every instrument registered under this Act shall be deemed to be registered for 
 
 On receipt of an application that complies with [section 16](#DLM196531), and is completed to the satisfaction of the Registrar, the Registrar shall—
 
-- (a) record in the Register the particulars set out in the instrument required by this Act to be registered and the time at which the particulars are so recorded; and
-- (b) issue a certificate as to the particulars recorded in the Register pursuant to paragraph (a); and
+- (a) record in the register the particulars set out in the instrument required by this Act to be registered and the time at which the particulars are so recorded; and
+- (b) issue a certificate as to the particulars recorded in the register pursuant to paragraph (a); and
 - (c) retain a record of the instrument in the Registrar's office; and
-- (d) forward the certificate issued under paragraph (b) to the person who presented the instrument for registration
+- (d) forward the certificate issued under paragraph (b) to the person who presented the instrument for registration.
 - (e) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -503,11 +502,11 @@ Where any instrument is returned pursuant to [section 18](#DLM196535) or [sectio
 
 <a id="DLM196542"></a>
 
-#### 23 Application for correction of Register
+#### 23 Application for correction of register
 
-(1) Every person who presents an instrument for registration under [section 16](#DLM196531) may, after receiving the certificate issued under [section 17(b)](#DLM196532), request that the Registrar correct the record on the Register of the particulars set out in the instrument on the grounds that the Register does not record accurately those particulars or is for any other reason incorrect.
+(1) Every person who presents an instrument for registration under [section 16](#DLM196531) may, after receiving the certificate issued under [section 17(b)](#DLM196532), request that the Registrar correct the record on the register of the particulars set out in the instrument on the grounds that the register does not record accurately those particulars or is for any other reason incorrect.
 
-(2) Every application made under subsection (1) shall be in the prescribed form, and shall be accompanied by a copy of the certificate issued under [section 17(b)](#DLM196532) that relates to the record on the Register to which the application relates.
+(2) Every application made under subsection (1) shall be in the prescribed form, and shall be accompanied by a copy of the certificate issued under [section 17(b)](#DLM196532) that relates to the record on the register to which the application relates.
 
 <details><summary>Amendment history</summary>
 
@@ -517,19 +516,19 @@ Where any instrument is returned pursuant to [section 18](#DLM196535) or [sectio
 
 <a id="DLM196544"></a>
 
-#### 24 Correction of Register
+#### 24 Correction of register
 
-(1) Where, upon receipt of a request under [section 23](#DLM196542), the Registrar is satisfied that the Register does not record accurately the particulars set out in the instrument to which the request relates or is for any other reason incorrect, the Registrar shall correct the Register accordingly and record on the Register the nature of the correction and the time at which the correction was made.
+(1) Where, upon receipt of a request under [section 23](#DLM196542), the Registrar is satisfied that the register does not record accurately the particulars set out in the instrument to which the request relates or is for any other reason incorrect, the Registrar shall correct the register accordingly and record on the register the nature of the correction and the time at which the correction was made.
 
-(2) The Registrar may, of the Registrar's own motion, correct the Register (recording on the Register the nature of the correction and the time at which the correction was made) if the Registrar is satisfied that the Register—
+(2) The Registrar may, of the Registrar's own motion, correct the register (recording on the register the nature of the correction and the time at which the correction was made) if the Registrar is satisfied that the register—
 
-- (a) does not record accurately the particulars set out in an instrument to which an entry in the Register relates; or
-- (b) requires updating because a rightholder or manager or holder of a radio licence has changed that person's name or address, or because a name or address is wrongly entered in the Register; or
+- (a) does not record accurately the particulars set out in an instrument to which an entry in the register relates; or
+- (b) requires updating because a rightholder or manager or holder of a radio licence has changed that person's name or address, or because a name or address is wrongly entered in the register; or
 - (c) is incorrect for any other reason.
 
-(2A) Subsection (2) applies whether or not a person has requested that the Registrar correct the Register under [section 23](#DLM196542).
+(2A) Subsection (2) applies whether or not a person has requested that the Registrar correct the register under [section 23](#DLM196542).
 
-(3) As soon as practicable after correcting the Register under subsection (1), the Registrar shall notify the person who made the application under [section 16](#DLM196531) of the correction.
+(3) As soon as practicable after correcting the register under subsection (1), the Registrar shall notify the person who made the application under [section 16](#DLM196531) of the correction.
 
 (4) *\[Repealed\]*
 
@@ -598,7 +597,7 @@ A radio engineer issuing a certificate under [section 25](#DLM196550)—
   - (i) the nature and characteristics of the rights described in the spectrum licence; and
   - (ii) the International Radio Regulations; and
   - (iii) the ITU-R reports and recommendations; and
-  - (iv) Annex 10 to the Convention on International Civil Aviation; and
+  - (iv) Annex 10 of the Convention on International Civil Aviation; and
   - (v) the International Convention for the Safety of Life at Sea; and
   - (vi) the nature of the service proposed to be operated under the spectrum licence; and
   - (vii) any relevant reference standards issued by the Secretary; but
@@ -617,7 +616,7 @@ A radio engineer issuing a certificate under [section 25](#DLM196550)—
 (1) Where—
 
 - (a) an instrument received by the Registrar for registration under [section 16(1)](#DLM196531) is a spectrum licence in the form prescribed for the purposes of [section 48](#DLM196937) or a modification in the form prescribed for the purposes of [sections 57](#DLM196963), [57A](#DLM196965), [57B](#DLM196967), or [57C](#DLM196969); and
-- (b) a mortgage of the management rights pursuant to which the licence is granted is registered under this Act,—
+- (b) a mortgage of the management rights pursuant to which the spectrum licence is granted is registered under this Act,—
 
 the Registrar shall not register that spectrum licence or that modification unless the Registrar receives from the applicant for registration an acknowledgment from the mortgagee that the mortgagee has consented to the grant of that spectrum licence or the making of that modification.
 
@@ -625,8 +624,12 @@ the Registrar shall not register that spectrum licence or that modification unle
 
 <details><summary>Amendment history</summary>
 
-- Section 26: substituted, on 31 August 1990, by section 3 of the Radiocommunications Amendment Act 1990 (1990 No 104).
+- Section 26: substituted, on 28 August 1990, by section 3 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 26 heading: amended, on 12 October 2001, by [section 11](../2000/8-radiocommunications-amendment-act-2000.md#DLM54144) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 26(1): amended, on 12 October 2001, by [section 11(a)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54144) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 26(1)(a): amended, on 12 October 2001, by [section 11(a)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54144) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 26(1)(a): amended, on 12 October 2001, by [section 11(b)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54144) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 26(1)(b): amended, on 12 October 2001, by [section 11(a)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54144) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -654,9 +657,9 @@ shall have effect until it is registered in accordance with this Part.
 
 #### 28 Register to be open for search
 
-(1) Any person may, upon payment of the prescribed fee, have access to the Register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
+(1) Any person may, upon payment of the prescribed fee, have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
 
-(2) The Register must be so arranged that it may be searched by—
+(2) The register must be so arranged that it may be searched by—
 
 - (a) reference number; or
 - (b) frequency band or frequency within a frequency band; or
@@ -679,7 +682,7 @@ shall have effect until it is registered in accordance with this Part.
 
 #### 29 Registrar to issue search copies
 
-(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a copy of any record in the Register.
+(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a copy of any record in the register.
 
 (2) Nothing in subsection (1) requires the Registrar to furnish to any person a copy of any record if permission to search that record has been or could be declined to that person pursuant to [section 28(3)](#DLM196559).
 
@@ -691,9 +694,9 @@ shall have effect until it is registered in accordance with this Part.
 
 <a id="DLM196563"></a>
 
-#### 30 Certified copies of Register to be evidence
+#### 30 Certified copies of register to be evidence
 
-(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a certified copy of any record in the Register.
+(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a certified copy of any record in the register.
 
 (2) Every such certified copy signed by the Registrar shall be received in evidence for all purposes as conclusive evidence that the particulars shown on the certified copy have been duly registered.
 
@@ -705,6 +708,7 @@ shall have effect until it is registered in accordance with this Part.
 
 - Section 30(2): amended, on 15 December 2005, by [section 9](../2005/111-radiocommunications-amendment-act-no-2-2005.md#DLM362274) of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
 - Section 30(3): amended, on 12 October 2001, by [section 14(1)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54148) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 30(4): added, on 12 October 2001, by [section 14(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54148) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -724,7 +728,7 @@ Where any instrument executed for the purpose of transferring or mortgaging mana
 
 #### 32 Court may order registration of interest
 
-(1) Upon proof to the satisfaction of the Court—
+(1) Upon proof to the satisfaction of the court—
 
 - (a) that an instrument to which [section 31](#DLM196566) applies has been lost or destroyed; and
 - (b) that the applicant is entitled to have the interest to which the application relates registered; and
@@ -732,11 +736,11 @@ Where any instrument executed for the purpose of transferring or mortgaging mana
   - (i) to the manager intended to be affected; and
   - (ii) to all other parties having an interest in the application,—
 
-the Court may make an order defining and declaring the interest of the applicant under the instrument, and requiring the Registrar to amend the Register accordingly.
+the court may make an order defining and declaring the interest of the applicant under the instrument, and requiring the Registrar to amend the register accordingly.
 
 (2) The Registrar shall comply with any order made under subsection (1).
 
-(3) Every registration effected pursuant to an order made under subsection (1) shall have effect from the date on which the Registrar amends the Register in compliance with the order as if the original instrument had been duly registered, and that instrument shall for the purposes of this Act be deemed to have been in the terms or to the effect specified in the order.
+(3) Every registration effected pursuant to an order made under subsection (1) shall have effect from the date on which the Registrar amends the register in compliance with the order as if the original instrument had been duly registered, and that instrument shall for the purposes of this Act be deemed to have been in the terms or to the effect specified in the order.
 
 <a id="DLM196569"></a>
 
@@ -744,7 +748,7 @@ the Court may make an order defining and declaring the interest of the applicant
 
 At the close of the day specified in a record of management rights as the expiry date of the record of management rights,—
 
-- (a) all rights conferred by this Act on the manager in relation to the frequencies in the management right, every rightholder in relation to those frequencies, and every other person recorded on the Register as having an interest in those frequencies, expire; and
+- (a) all rights conferred by this Act on the manager in relation to the frequencies in the management right, every rightholder in relation to those frequencies, and every other person recorded on the register as having an interest in those frequencies, expire; and
 - (b) the management rights expire and the provisions of [Part 13](#DLM197325) apply to each frequency until a further record of management rights is created for that frequency.
 
 <details><summary>Amendment history</summary>
@@ -755,7 +759,7 @@ At the close of the day specified in a record of management rights as the expiry
 
 <a id="DLM196571"></a>
 
-## Part 4 Record of Management Rights
+## Part 4 Record of management rights
 
 ### Content of record of management rights
 
@@ -765,24 +769,24 @@ At the close of the day specified in a record of management rights as the expiry
 
 Every record of management rights shall specify—
 
-- (a) the name and address of the manager; and:
+- (a) the name and address of the manager; and
 - (b) the range of frequencies to which the record of management rights relates; and
 - (c) the adjacent frequencies emission limits applying to the frequencies to which the record of management rights relates; and
 - (d) the protection limit applying to the frequencies to which the record of management rights relates; and
-- (da) the power floor applying to the frequencies to which the record of management rights relates; and:
+- (da) the power floor applying to the frequencies to which the record of management rights relates; and
 - (e) any conditions applying to the spectrum licences created in relation to the record of management rights, being,—
-  - (i) in the case of a record of management rights entered on the Register pursuant to [section 10(2)](#DLM196513), any conditions specified in the application pursuant to which the record of management rights was recorded on the Register; or
+  - (i) in the case of a record of management rights entered on the register pursuant to [section 10(2)](#DLM196513), any conditions specified in the application pursuant to which the record of management rights was recorded on the register; or
   - (ii) in the case of a record of management rights that is created pursuant to [section 45(1)](#DLM196923) upon the cancellation of a record of management rights pursuant to [section 44](#DLM196921), any conditions specified on the cancelled record of management rights; or
   - (iii) in the case of a record of management rights that is created under [section 47(1)](#DLM196929) on the cancellation of 2 or more records of management rights under [section 46](#DLM196927), any conditions specified on the cancelled records of management rights; or
   - (iv) in the case of a record of management rights that is created under [section 47B(1)](#DLM196934) on the cancellation of 2 records of management rights under [section 47A](#DLM196932), any conditions specified on the cancelled records of management rights; and
-- (ea) any variation, addition, or removal of a condition that applies to the spectrum licences created in relation to the record of management rights; and.
+- (ea) any variation, addition, or removal of a condition that applies to the spectrum licences created in relation to the record of management rights; and
 - (f) the commencement date of the record of management rights, being,—
-  - (i) in the case of a record of management rights constituted under [section 10(2)](#DLM196513), the commencement date specified on the application pursuant to which the record of management rights was recorded on the Register; or
+  - (i) in the case of a record of management rights constituted under [section 10(2)](#DLM196513), the commencement date specified on the application pursuant to which the record of management rights was recorded on the register; or
   - (ii) in the case of a record of management rights that is created pursuant to [section 45(1)](#DLM196923) upon the cancellation of a record of management rights pursuant to [section 44](#DLM196921), the commencement date specified on the notice of transfer pursuant to which the new record of management rights was created; or
   - (iii) in the case of a record of management rights that is created under [section 47(1)](#DLM196929) on the cancellation of 2 or more records of management rights under [section 46](#DLM196927), the date on which the Registrar creates that new record of management rights; or
   - (iv) in the case of a record of management rights that is created under [section 47B(1)](#DLM196934) on the cancellation of 2 records of management rights under [section 47A](#DLM196932), the date on which the Registrar creates that new record of management rights; and
 - (g) the expiry date applying to the record of management rights, being,—
-  - (i) in the case of a record of management rights constituted under [section 10(2)](#DLM196513), the expiry date specified on the application pursuant to which the record of management rights was recorded on the Register, which expiry date shall in no case be later than the date of the expiry of the period of 20 years from the commencement date of the record of management rights; or
+  - (i) in the case of a record of management rights constituted under [section 10(2)](#DLM196513), the expiry date specified on the application pursuant to which the record of management rights was recorded on the register, which expiry date shall in no case be later than the date of the expiry of the period of 20 years from the commencement date of the record of management rights; or
   - (ii) in the case of a record of management rights that is created pursuant to [section 45(1)](#DLM196923) upon the cancellation of a record of management rights pursuant to [section 44](#DLM196921), the expiry date specified on the cancelled record of management rights; or
   - (iii) in the case of a record of management rights that is created under [section 47(1)](#DLM196929) on the cancellation of 2 or more records of management rights under [section 46](#DLM196927), the expiry date specified on the cancelled records of management rights; or
   - (iv) in the case of a record of management rights that is created under [section 47B(1)](#DLM196934) on the cancellation of 2 records of management rights under [section 47A](#DLM196932), the expiry date specified on the record of management rights for the successive management rights; and
@@ -820,7 +824,7 @@ Every record of management rights shall specify—
 
 (1) Unless [section 34B](#DLM196590) or [section 34C](#DLM196592) applies, the power floor relating to each frequency to which each record of management rights relates is the power floor specified on the application under which the record of management rights is recorded on the register.
 
-(2) Where no power floor is specified in an application for management rights for a frequency, the power floor is -50dbw.
+(2) Where no power floor is specified in an application for management rights for a frequency, the power floor is –50dBW.
 
 <details><summary>Amendment history</summary>
 
@@ -885,7 +889,7 @@ Nothing in [Parts 3 to 12](#DLM196526) or [Part 16](#DLM197931) applies to any e
 
 #### 35 Protection limit applying when radio frequencies registered under Act
 
-(1) Subject to [sections 36](#DLM196902) and [37](#DLM196903), the protection limit relating to the range of frequencies to which each record of management rights relates shall be the protection limit specified on the application pursuant to which the record of management rights was recorded on the Register.
+(1) Subject to [sections 36](#DLM196902) and [37](#DLM196903), the protection limit relating to the range of frequencies to which each record of management rights relates shall be the protection limit specified on the application pursuant to which the record of management rights was recorded on the register.
 
 (2) The Registrar must not register a protection limit in relation to a record of management rights where the protection limit is lower than the power floor specified for any frequency within the range of frequencies to which the record relates.
 
@@ -916,7 +920,6 @@ Where the Secretary and any manager agree to modify the protection limit applyin
 
 - Section 37 heading: amended, on 31 October 2006, by [section 14(1)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385268) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 37(2): substituted, on 31 October 2006, by [section 14(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385268) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 37(2): substituted, on 31 October 2006, by [section 14(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385268) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 
 </details>
 
@@ -926,13 +929,13 @@ Where the Secretary and any manager agree to modify the protection limit applyin
 
 #### 38 Restriction on registration of adjacent frequencies emission limits
 
-Where an application is made to the Registrar under [section 10](#DLM196513) in relation to any radio frequencies, the Registrar shall not register those frequencies under that section if any adjacent frequencies emission limit specified in that application in relation to any frequency exceeds the protection limit specified in relation to that frequency in any record of management rights constituted under subsection (2).
+Where an application is made to the Registrar under [section 10](#DLM196513) in relation to any radio frequencies, the Registrar shall not register those frequencies under that section if any adjacent frequencies emission limit specified in that application in relation to any frequency exceeds the protection limit specified in relation to that frequency in any record of management rights constituted under subsection (2) of that section.
 
 <a id="DLM196908"></a>
 
 #### 39 Adjacent frequencies emission limits applying when radio frequencies registered under Act
 
-(1) The adjacent frequencies emission limits relating to the range of frequencies to which each record of management rights relates shall be the adjacent frequencies emission limits specified in the application pursuant to which the record of management rights was recorded on the Register.
+(1) The adjacent frequencies emission limits relating to the range of frequencies to which each record of management rights relates shall be the adjacent frequencies emission limits specified in the application pursuant to which the record of management rights was recorded on the register.
 
 (2) *\[Repealed\]*
 
@@ -1054,7 +1057,7 @@ If any notice of transfer purports to transfer management rights in respect of a
 
 #### 46 Aggregation of management rights with common boundary
 
-(1) Subject to subsection (3), where a manager has the management rights in respect of ranges of frequencies that share a common boundary, the manager may request that the Registrar cancel the records of management rights relating to those ranges of frequencies, and create one record of management rights relating to all of those ranges of frequencies.
+(1) Subject to subsection (3), where a manager has the management rights in respect of ranges of frequencies that share a common boundary, the manager may request that the Registrar cancel the records of management rights relating to those ranges of frequencies, and create 1 record of management rights relating to all of those ranges of frequencies.
 
 (2) If, upon receipt of a request under subsection (1), the Registrar is satisfied—
 
@@ -1215,6 +1218,7 @@ Every spectrum licence to which [section 48](#DLM196937) applies shall be given 
 
 - Section 52 heading: amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 52: amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 52(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -1445,7 +1449,7 @@ A radio engineer issuing a certificate under [section 57D](#DLM196972)—
   - (i) the nature and characteristics of the rights described in the spectrum licence; and
   - (ii) the International Radio Regulations; and
   - (iii) the ITU-R reports and recommendations; and
-  - (iv) Annex 10 to the Convention on International Civil Aviation; and
+  - (iv) Annex 10 of the Convention on International Civil Aviation; and
   - (v) the International Convention for the Safety of Life at Sea; and
   - (vi) the nature of the service proposed to be operated under the spectrum licence; and
   - (vii) any relevant reference standards issued by the Secretary; but
@@ -1453,7 +1457,7 @@ A radio engineer issuing a certificate under [section 57D](#DLM196972)—
 
 <details><summary>Amendment history</summary>
 
-- Section 57E: added, on 31 October 2006, by [section 22](../2006/54-radiocommunications-amendment-act-2006.md#DLM385279) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 57E: inserted, on 31 October 2006, by [section 22](../2006/54-radiocommunications-amendment-act-2006.md#DLM385279) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 
 </details>
 
@@ -1467,9 +1471,9 @@ A radio engineer issuing a certificate under [section 57D](#DLM196972)—
 
 #### 58 Guarantee of management rights
 
-(1) Subject to subsection (3), the production of a certified copy of a record of management rights in the Register shall, unless the contrary is proved by production of the Register or a certified copy of the Register, be held in every Court of law or equity and for all purposes to be conclusive proof that the manager shown in the certified copy is entitled to the management rights in relation to the radio frequencies to which the certified copy relates.
+(1) Subject to subsection (3), the production of a certified copy of a record of management rights in the register shall, unless the contrary is proved by production of the register or a certified copy of the register, be held in every court of law or equity and for all purposes to be conclusive proof that the manager shown in the certified copy is entitled to the management rights in relation to the radio frequencies to which the certified copy relates.
 
-(2) Subject to subsection (3), the production of a certified copy of a spectrum licence registered under this Act shall, unless the contrary is proved by production of the Register or a certified copy of the Register, be held in every Court of law or equity and for all purposes to be conclusive proof that the rightholder shown in the certified copy is entitled to the rights of a rightholder in relation to the radio frequency to which the certified copy relates.
+(2) Subject to subsection (3), the production of a certified copy of a spectrum licence registered under this Act shall, unless the contrary is proved by production of the register or a certified copy of the register, be held in every court of law or equity and for all purposes to be conclusive proof that the rightholder shown in the certified copy is entitled to the rights of a rightholder in relation to the radio frequency to which the certified copy relates.
 
 (3) Nothing in subsection (1) or subsection (2) shall apply in respect of any action brought by any person deprived of management rights in relation to any radio frequencies, or of any rights as rightholder in relation to any spectrum licence, or of any rights as mortgagee of any management rights or any spectrum licence, by fraud, as against—
 
@@ -1518,7 +1522,8 @@ Notwithstanding any rule of law or equity, except in the case of fraud, no perso
 
 <details><summary>Amendment history</summary>
 
-- Section 60(1): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 60(1)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 60(1)(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 60(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
@@ -1532,7 +1537,7 @@ Notwithstanding any rule of law or equity, except in the case of fraud, no perso
 Any person—
 
 - (a) who sustains loss or damage through any omission, mistake, or misfeasance of the Registrar, or of any employee employed to assist the Registrar in the exercise of the Registrar's functions under this Act, in the execution of their respective duties; or
-- (b) who is deprived of any management rights or spectrum licence in respect of which the person is registered as the manager or rightholder, or of any interest as mortgagee of any management rights or spectrum licence, by the registration of any other person as the manager or rightholder of those management rights or that spectrum licence or, as the case may require, as mortgagee of those management rights or that spectrum licence, or by any error, omission, or misdescription in any record of management rights, or in any entry or memorial in the Register, or has sustained any loss or damage by the wrongful inclusion of management rights in any record of management rights, and who by virtue of [section 58](#DLM196978) is unable to bring an action in respect of those management rights or, as the case may require, that spectrum licence or that interest—
+- (b) who is deprived of any management rights or spectrum licence in respect of which the person is registered as the manager or rightholder, or of any interest as mortgagee of any management rights or spectrum licence, by the registration of any other person as the manager or rightholder of those management rights or that spectrum licence or, as the case may require, as mortgagee of those management rights or that spectrum licence, or by any error, omission, or misdescription in any record of management rights, or in any entry or memorial in the register, or has sustained any loss or damage by the wrongful inclusion of management rights in any record of management rights, and who by virtue of [section 58](#DLM196978) is unable to bring an action in respect of those management rights or, as the case may require, that spectrum licence or that interest—
 
 may bring an action against the Crown for recovery of damages.
 
@@ -1548,7 +1553,7 @@ may bring an action against the Crown for recovery of damages.
 
 (1) In this section, unless the context otherwise requires,—
 
-**first operative period**, in relation to any transaction to which this section applies, means the period of 10 working days commencing with the 9th working day preceding the date on which the transaction is settled
+**first operative period**, in relation to any transaction to which this section applies, means the period of 10 working days commencing with the ninth working day preceding the date on which the transaction is settled
 
 **purchase money** includes, in relation to any mortgage, the amount to be advanced by the mortgagee in consideration of the grant of the mortgage
 
@@ -1562,10 +1567,10 @@ may bring an action against the Crown for recovery of damages.
 
 (3) Any purchaser under a transaction to which this section applies who obtains, at any time during the first operative period, a search copy in respect of the management rights or spectrum licence that is the subject of the transaction and who sustains any loss or damage through the registration or lodging under this Act of any instrument or other document relating to those management rights or that spectrum licence may bring an action against the Crown for the recovery of damages if—
 
-- (a) no entry or memorial in the Register relating to that registration or lodging appears in the search copy; and
+- (a) no entry or memorial in the register relating to that registration or lodging appears in the search copy; and
 - (b) the registration or lodging was effected at any time before the expiry of the second operative period or the sooner registration of all instruments and other documents necessary to give effect to the transaction.
 
-(4) For the purposes of an action under this section, the Court may, on application made to it in that behalf by the purchaser (whether before or after the expiry of the second operative period), extend the second operative period for such length of time as it thinks just where it is satisfied that the registration of all instruments and other documents giving effect to the transaction have not been registered within that period and that the delay in such registration is attributable otherwise than to the fault of the purchaser, or of the purchaser's solicitor or agents.
+(4) For the purposes of an action under this section, the court may, on application made to it in that behalf by the purchaser (whether before or after the expiry of the second operative period), extend the second operative period for such length of time as it thinks just where it is satisfied that the registration of all instruments and other documents giving effect to the transaction have not been registered within that period and that the delay in such registration is attributable otherwise than to the fault of the purchaser, or of the purchaser's solicitor or agents.
 
 <details><summary>Amendment history</summary>
 
@@ -1596,11 +1601,12 @@ may bring an action against the Crown for recovery of damages.
 
 (2) A certificate signed by the Minister of Finance, verifying the fact of the payment of compensation out of public money, shall be prima facie proof that such payment was made.
 
-(3) All money recovered in any action pursuant to subsection (1) shall be paid to the credit of the Crown Bank Account.
+(3) All money recovered in any action pursuant to subsection (1) shall be paid to the credit of a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 64(3): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1614,7 +1620,13 @@ may bring an action against the Crown for recovery of damages.
 
 (3) A certificate signed by the Minister of Finance, verifying the fact of the payment of compensation out of public money, shall, for the purposes of this section, be prima facie proof that such payment was made.
 
-(4) All money recovered in any action pursuant to subsection (1) shall be paid to the credit of the Crown Bank Account.
+(4) All money recovered in any action pursuant to subsection (1) shall be paid to the credit of a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(4): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM197106"></a>
 
@@ -1653,7 +1665,7 @@ may bring an action against the Crown for recovery of damages.
 
 #### 68 Procedure on appeals
 
-On the hearing of an appeal under [section 67](#DLM197110), the Court may confirm, reverse, or modify the decision appealed against, or may give any decision that the Registrar could have given in respect of the matter.
+On the hearing of an appeal under [section 67](#DLM197110), the court may confirm, reverse, or modify the decision appealed against, or may give any decision that the Registrar could have given in respect of the matter.
 
 <a id="DLM197112"></a>
 
@@ -1661,12 +1673,12 @@ On the hearing of an appeal under [section 67](#DLM197110), the Court may confir
 
 (1) Notwithstanding anything in [section 68](#DLM197111), the High Court may, in any case, instead of determining any appeal under that section, direct the Registrar to reconsider, either generally or in respect of any specified matters, the whole or any part of the matter to which the appeal relates.
 
-(2) In giving any direction under this section, the Court shall—
+(2) In giving any direction under this section, the court shall—
 
 - (a) advise the Registrar of its reasons for doing so; and
 - (b) give to the Registrar such directions as it thinks just concerning the reconsideration or otherwise of the whole or any part of the matter that is referred back for reconsideration.
 
-(3) In reconsidering the matter so referred back, the Registrar shall have regard to the Court's reasons for giving a direction under subsection (1), and to the Court's directions under subsection (2).
+(3) In reconsidering the matter so referred back, the Registrar shall have regard to the court's reasons for giving a direction under subsection (1), and to the court's directions under subsection (2).
 
 ### Offences
 
@@ -1685,9 +1697,9 @@ On the hearing of an appeal under [section 67](#DLM197110), the Court may confir
 
 <a id="DLM197116"></a>
 
-#### 71 Registrar not bound to attend Court or produce Register without Court order
+#### 71 Registrar not bound to attend court or produce register without court order
 
-The Registrar shall not be required to produce in any Court of law or elsewhere than in the office of the Registrar any record of management rights or other document in the Registrar's custody as Registrar, or to attend before any Court or elsewhere to give evidence, except by order of the High Court, which order shall not be made unless the Court is satisfied that the Registrar's attendance or the production of the record of management rights or document is necessary, and that the required evidence cannot be given by certified copy of the record of management rights or document.
+The Registrar shall not be required to produce in any court of law or elsewhere than in the office of the Registrar any record of management rights or other document in the Registrar's custody as Registrar, or to attend before any court or elsewhere to give evidence, except by order of the High Court, which order shall not be made unless the court is satisfied that the Registrar's attendance or the production of the record of management rights or document is necessary, and that the required evidence cannot be given by certified copy of the record of management rights or document.
 
 <a id="DLM197117"></a>
 
@@ -1841,9 +1853,9 @@ Without limiting the covenants, conditions, and powers that may, by agreement be
 
 #### 81 Court may permit mortgagee to exercise power before period expired
 
-(1) Where any notice under [section 79(1)](#DLM197133) relates to a power to exercise the rights of a rightholder under a spectrum licence, the High Court may, on the application of the mortgagee made *ex parte* or otherwise as the Court thinks fit, grant leave to the mortgagee to exercise the power at any time before the date specified in the notice.
+(1) Where any notice under [section 79(1)](#DLM197133) relates to a power to exercise the rights of a rightholder under a spectrum licence, the High Court may, on the application of the mortgagee made *ex parte* or otherwise as the court thinks fit, grant leave to the mortgagee to exercise the power at any time before the date specified in the notice.
 
-(2) Leave may be granted under subsection (1) either unconditionally or upon or subject to such conditions as the Court thinks fit.
+(2) Leave may be granted under subsection (1) either unconditionally or upon or subject to such conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -1978,7 +1990,7 @@ Every notice relating to a caveat and any proceedings in respect of a caveat, if
 
 #### 91 Effect of caveat
 
-(1) Subject to subsections (2) to (4), so long as a caveat remains in force, the Registrar shall not make any entry on the Register having the effect of—
+(1) Subject to subsections (2) to (4), so long as a caveat remains in force, the Registrar shall not make any entry on the register having the effect of—
 
 - (a) charging or transferring the management rights to which the caveat relates, or creating or modifying any spectrum licence under those management rights; or
 - (b) charging or transferring or modifying the spectrum licence to which the caveat relates.
@@ -1994,18 +2006,19 @@ Every notice relating to a caveat and any proceedings in respect of a caveat, if
 - (b) the caveat was lodged after the registration of the empowering mortgage; and
 - (c) the interest claimed by the caveator arises under an unregistered mortgage or an agreement to mortgage, dated later than the date of registration of the empowering mortgage and relating to the same interest to which the empowering mortgage relates; and
 - (d) the Registrar is not satisfied from the particulars stated in the caveat that, on the assumption that the caveator is able to prove the caveator's claim, the caveator would be entitled to—
-  - (i) an order of the Court that the registration of the empowering mortgage be cancelled; or
+  - (i) an order of the court that the registration of the empowering mortgage be cancelled; or
   - (ii) the registration of any instrument that would have the effect of making the mortgagee's interest under the empowering mortgage subject to the interest claimed by the caveator.
 
-(4) In any case to which subsection (3) applies, the caveat shall, upon the registration of the transfer, be deemed to have lapsed and the interest of the mortgagor expressed in that transfer to be transferred shall pass to and vest in the purchaser freed and discharged of the interest claimed by the caveator; and the Registrar may make on the Register any entry necessary to show that the caveat has lapsed.
+(4) In any case to which subsection (3) applies, the caveat shall, upon the registration of the transfer, be deemed to have lapsed and the interest of the mortgagor expressed in that transfer to be transferred shall pass to and vest in the purchaser freed and discharged of the interest claimed by the caveator; and the Registrar may make on the register any entry necessary to show that the caveat has lapsed.
 
 <details><summary>Amendment history</summary>
 
 - Section 91(1)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 91(1)(a): amended, on 31 August 1990, by section 7 of the Radiocommunications Amendment Act 1990 (1990 No 104).
+- Section 91(1)(a): amended, on 28 August 1990, by section 7(a) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 - Section 91(1)(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 91(1)(b): amended, on 31 August 1990, by section 7 of the Radiocommunications Amendment Act 1990 (1990 No 104).
+- Section 91(1)(b): amended, on 28 August 1990, by section 7(b) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 - Section 91(3): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 91(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -2030,7 +2043,7 @@ Upon the receipt of any caveat that complies with [section 89](#DLM197154), and 
 
 (1) Any manager or rightholder against whose management rights or spectrum licence a caveat has been lodged, or any other person having any registered interest in any management rights or spectrum licence against which a caveat has been lodged, may apply to the High Court for an order that the caveat be removed.
 
-(2) The Court, upon proof that notice of the application has been served on the caveator or the person on whose behalf the caveat has been lodged, may make such order, either *ex parte* or otherwise, as the Court thinks fit.
+(2) The court, upon proof that notice of the application has been served on the caveator or the person on whose behalf the caveat has been lodged, may make such order, either *ex parte* or otherwise, as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -2228,7 +2241,7 @@ For the purposes of any action in tort, it is declared that where a receiver is 
 
 <a id="DLM197197"></a>
 
-#### 106 Definitions for sections 108–109C
+#### 106 Definitions for sections 108 to 109C
 
 (1) For the purposes of [sections 108 to 109C](#DLM197309),—
 
@@ -2253,21 +2266,13 @@ For the purposes of any action in tort, it is declared that where a receiver is 
 
 <a id="DLM197305"></a>
 
-#### 107 Sections 106–109C apply where transmissions not commenced
+#### 107 Sections 106 to 109C apply where transmissions not commenced
 
 Where a radio licence or a spectrum licence has been granted and registered but lawful transmissions have not commenced, and a rightholder or holder of a radio licence believes that lawful transmissions made in accordance with that licence are very likely to cause harmful interference in the protection area of that licence, the provisions of [sections 106 to 109C](#DLM197197) apply as though the lawful transmissions had commenced.
 
 <details><summary>Amendment history</summary>
 
 - Section 107: substituted, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-
-</details>
-
-### Interference from lawful transmission and reception involving holder of radio apparatus licence
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -2298,7 +2303,7 @@ Where a radio licence or a spectrum licence has been granted and registered but 
 - (a) the nature of the harmful interference experienced; and
 - (b) the alleged cause of the harmful interference and the manner in which the respondent is believed to have caused or contributed to the harmful interference; and
 - (c) what action the claimant desires to be taken by the respondent to remedy the harmful interference; and
-- (d) that the respondent has 10 working days following the receipt of the notice within which to take 1 of the actions referred to in subsection (5) and that, if the action the claimant wishes to be taken to remedy the harmful interference is not taken within 10 working days following the receipt of the notice, the matter may be referred to arbitration under this section.
+- (d) that the respondent has 10 working days following the receipt of the notice within which to take one of the actions referred to in subsection (5) and that, if the action the claimant wishes to be taken to remedy the harmful interference is not taken within 10 working days following the receipt of the notice, the matter may be referred to arbitration under this section.
 
 (5) Every respondent who receives a notice properly given under subsection (1) must, within 10 working days of receiving that notice,—
 
@@ -2313,7 +2318,7 @@ Where a radio licence or a spectrum licence has been granted and registered but 
 - (b) the claimant continues to believe that the respondent's transmissions have caused or contributed to, or are causing or contributing to, harmful interference in the protection area of the claimant, and that the action which is specified in the notice is justified; and
 - (c) the claimant and the respondent have not agreed on a method of reaching an agreement to deal with the harmful interference or to refer the matter to arbitration,—
 
-the claimant may, following the expiry of that 10-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under [section 109](#DLM197314).
+the claimant may, following the expiry of that 10-working-day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under [section 109](#DLM197314).
 
 (7) Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under [section 109](#DLM197314).
 
@@ -2362,7 +2367,7 @@ the Secretary may refer the matter to arbitration and, except as provided in [se
   - (i) the nature and characteristics of the rights described in the licences concerned; and
   - (ii) the International Radio Regulations; and
   - (iii) the ITU-R reports and recommendations; and
-  - (iv) Annex 10 to the Convention on International Civil Aviation; and
+  - (iv) Annex 10 of the Convention on International Civil Aviation; and
   - (v) the International Convention for the Safety of Life at Sea; and
   - (vi) the nature of the service operated or proposed to be operated under any licences concerned; and
   - (vii) any relevant reference standards issued by the Secretary; and
@@ -2377,9 +2382,9 @@ the Secretary may refer the matter to arbitration and, except as provided in [se
 
 <details><summary>Amendment history</summary>
 
-- Section 109A: added, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109A: inserted, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 109A(1): substituted, on 31 October 2006, by [section 27](../2006/54-radiocommunications-amendment-act-2006.md#DLM385285) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 109A(1A): added, on 31 October 2006, by [section 27](../2006/54-radiocommunications-amendment-act-2006.md#DLM385285) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A(1A): inserted, on 31 October 2006, by [section 27](../2006/54-radiocommunications-amendment-act-2006.md#DLM385285) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 
 </details>
 
@@ -2405,7 +2410,7 @@ Every person who contravenes a direction given by the Secretary under [section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 109C: added, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109C: inserted, on 12 October 2001, by [section 35](../2000/8-radiocommunications-amendment-act-2000.md#DLM54190) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -2428,7 +2433,7 @@ Every person who contravenes a direction given by the Secretary under [section 1
 (2) Where a record of management rights is registered and commenced under [Part 2](#DLM196511) in respect of that radio frequency, this Part continues to apply to emissions on any frequency—
 
 - (a) below the power floor specified for that record of management rights; or
-- (b) if no power floor is specified in the record of management rights, below -50dbw.
+- (b) if no power floor is specified in the record of management rights, below –50dBW.
 
 (3) This Part does not apply to—
 
@@ -2554,7 +2559,7 @@ Every person commits an offence under this Act who transmits radio waves, otherw
 - (f) providing for the making of applications for, and the granting of, radio licences, providing for the protection from harmful interference from co-channel emissions; and providing for the terms and conditions subject to which radio licences may be granted, amended, transferred, suspended, or revoked (including the amending of those terms and conditions):
 - (g) prescribing offences in respect of contraventions of any regulations made under this section.
 
-(2) Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+(2) Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
 
 <details><summary>Amendment history</summary>
 
@@ -2563,6 +2568,7 @@ Every person commits an offence under this Act who transmits radio waves, otherw
 - Section 116(1)(b): substituted, on 31 October 2006, by [section 28(1)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385286) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 116(1)(e): substituted, on 31 October 2006, by [section 28(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385286) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 116(1)(f): substituted, on 31 October 2006, by [section 28(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385286) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 
 </details>
 
@@ -2603,9 +2609,9 @@ Every person commits an offence under this Act who transmits radio waves, otherw
 (3) Where an application is made to the High Court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the High Court may,—
 
 - (a) if it is satisfied that the person has engaged in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
-- (b) if in the opinion of the Court it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind,—
+- (b) if in the opinion of the court it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind,—
 
-whether or not it appears to the Court that the person intends to engage again, or to continue to engage, in conduct of that kind.
+whether or not it appears to the court that the person intends to engage again, or to continue to engage, in conduct of that kind.
 
 <a id="DLM197355"></a>
 
@@ -2625,17 +2631,19 @@ whether or not it appears to the Court that the person intends to engage again, 
 
 #### 120 Powers to obtain evidence
 
-(1) Subject to this section, any employee of the Ministry of Commerce authorised in writing by the Secretary for the purpose, or a constable, may, where there are reasonable grounds for believing that any person has committed or is committing an offence against this Act or against any regulations made under [section 134(1)(g)](#DLM197395) of this Act, at any time in the day or night, enter upon and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place and—
+(1) Subject to this section, any employee of the Ministry of Economic Development authorised in writing by the Secretary for the purpose, or a constable, may, where there are reasonable grounds for believing that any person has committed or is committing an offence against this Act or against any regulations made under [section 134(1)(g)](#DLM197395), at any time in the day or night, enter upon and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place and—
 
 - (a) inspect and remove any documents in the possession of, or under the control of, any person, and take copies of or extracts from any such documents; and
 - (b) inspect and remove any radio apparatus or interfering equipment in the possession of, or under the control of, any person.
 
 (2) No person shall exercise the powers conferred by subsection (1) unless the person obtains a warrant authorising that person to exercise those powers in accordance with subsection (3).
 
-(3) Where any District Court Judge, Justice, or Community Magistrate, or any Court Registrar (not being a constable), is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that any person has committed or is committing an offence against this Act, or against any regulations made under [section 134(1)(g)](#DLM197395), that District Court Judge, Justice, Community Magistrate, or Court Registrar may, by warrant, authorise an employee of the Ministry of Commerce authorised for the purpose, or a constable, to exercise the powers conferred by subsection (1) in relation to any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place specified in the warrant.
+(3) Where any District Court Judge, Justice, or Community Magistrate, or any court Registrar (not being a constable), is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that any person has committed or is committing an offence against this Act, or against any regulations made under [section 134(1)(g)](#DLM197395), that District Court Judge, Justice, Community Magistrate, or court Registrar may, by warrant, authorise an employee of the Ministry of Economic Development authorised for the purpose, or a constable, to exercise the powers conferred by subsection (1) in relation to any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place specified in the warrant.
 
 <details><summary>Amendment history</summary>
 
+- Section 120(1): amended, on 7 September 2000, pursuant to [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 120(3): amended, on 7 September 2000, pursuant to [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 120(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
@@ -2655,7 +2663,7 @@ whether or not it appears to the Court that the person intends to engage again, 
 
 (4) Every warrant issued under [section 120](#DLM197358) to search any box or receptacle shall authorise any person named in the warrant or any constable to break open the box or receptacle, by force if necessary.
 
-(5) The power to enter and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place pursuant to a warrant issued under [section 120](#DLM197358) may be exercised on one occasion only.
+(5) The power to enter and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place pursuant to a warrant issued under [section 120](#DLM197358) may be exercised on 1 occasion only.
 
 <a id="DLM197361"></a>
 
@@ -2783,9 +2791,9 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 129 Forfeiture
 
-(1) Where, in any proceedings under [section 128](#DLM197368), the Court finds that a person has committed an offence against this Act, or against any regulations made under this Act, the Court may order any radio apparatus or interfering equipment (being the property of a person convicted under that section) in relation to which the offence has been committed to be forfeited.
+(1) Where, in any proceedings under [section 128](#DLM197368), the court finds that a person has committed an offence against this Act, or against any regulations made under this Act, the court may order any radio apparatus or interfering equipment (being the property of a person convicted under that section) in relation to which the offence has been committed to be forfeited.
 
-(2) Subject to subsection (3) and to any directions of the Court that orders the forfeiture, any such radio apparatus or interfering equipment that is forfeited under subsection (1) may be sold, destroyed, or otherwise disposed of as the Secretary may direct.
+(2) Subject to subsection (3) and to any directions of the court that orders the forfeiture, any such radio apparatus or interfering equipment that is forfeited under subsection (1) may be sold, destroyed, or otherwise disposed of as the Secretary may direct.
 
 (3) Where any radio apparatus or interfering equipment that is forfeited under subsection (1) is sold, the proceeds of the sale shall be applied as if the proceeds were a fine incurred under [section 128](#DLM197368).
 
@@ -2799,7 +2807,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 130 Approval of radio engineers
 
-(1) The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57(d)](#DLM196963).
+(1) The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57D](#DLM196963).
 
 (2) The Secretary shall not approve a person under subsection (1) unless the person is, by reason of his or her qualifications and experience in radio engineering, a suitable person to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57D](#DLM196972).
 
@@ -2818,17 +2826,34 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 131 Licensing of supply of radio apparatus
 
-(1) The Secretary may, in accordance with regulations made under [section 134](#DLM197395), grant licences for the supply of radio apparatus.
+(1) The Secretary may, in accordance with regulations made under [section 134](#DLM197395), grant licences for the supply and importation for supply of radio apparatus.
 
 (2) Subject to any such regulations, every such licence shall be in such form and for such period, and shall contain such terms, conditions, and restrictions, as the Secretary thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 7 July 2010, by [section 4](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043705) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+
+</details>
 
 <a id="DLM197383"></a>
 
 #### 132 Offence
 
-(1) In this section, the term **restricted radio apparatus** means radio apparatus of any class or classes of radio apparatus the supply of which is, pursuant to regulations made under [section 134](#DLM197395), prohibited except pursuant to a licence or licences granted under this Part.
+(1) In this section, the term **restricted radio apparatus** means radio apparatus of any class or classes of radio apparatus the supply and importation for supply of which is, pursuant to regulations made under [section 134](#DLM197395), prohibited except pursuant to a licence or licences granted under this Part.
 
-(2) Every person commits an offence who, not being the holder of a licence issued under [section 131](#DLM197382) authorising that person to do so, supplies, offers to supply, or possesses for supply any restricted radio apparatus.
+(2) Every person commits an offence who, not being the holder of a licence issued under [section 131](#DLM197382) authorising that person to do so, does any of the following:
+
+- (a) supplies or imports for supply any restricted radio apparatus:
+- (b) offers to supply or to import for supply any restricted radio apparatus:
+- (c) possesses for supply any restricted radio apparatus.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(1): amended, on 7 July 2010, by [section 5(1)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043706) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 132(2): substituted, on 7 July 2010, by [section 5(2)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043706) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+
+</details>
 
 ### Reference standards
 
@@ -2859,13 +2884,13 @@ Where any person is alleged to have committed an infringement offence, that pers
 (2) Subsection (1) does not apply to any radiocommunications intercepted—
 
 - (a) by the Secretary for the purpose of ensuring compliance with this Act; or
-- (b) by a member of the police, a Customs officer, or any other class of law enforcement official listed in regulations made under this Act for the purpose of avoiding prejudice to the maintenance of the law, including the detection, prevention, investigation, prosecution, and punishment of offences; or
+- (b) by a constable, a Customs officer, or any other class of law enforcement official listed in regulations made under this Act for the purpose of avoiding prejudice to the maintenance of the law, including the detection, prevention, investigation, prosecution, and punishment of offences; or
 - (c) by an officer or employee of—
   - (i) the New Zealand Security Intelligence Service, for the purpose of obtaining intelligence relevant to security; or
   - (ii) the Government Communications Security Bureau, for the purpose of obtaining foreign intelligence; or
 - (d) by a member of the New Zealand Defence Force, in connection with any of the purposes specified in [section 5(a) to (d)](../1990/28-defence-act-1990.md#DLM205882) of the Defence Act 1990; or
 - (e) by a person acting under, and in accordance with, any authority conferred on him or her by or under—
-  - (i) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications Act 1987; or
+  - (i) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications (Residual Provisions) Act 1987; or
   - (ii) the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); or
   - (iia) the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md); or
   - (iii) the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069); or
@@ -2881,6 +2906,8 @@ Where any person is alleged to have committed an infringement offence, that pers
 <details><summary>Amendment history</summary>
 
 - Section 133A: inserted, on 12 October 2001, by [section 46](../2000/8-radiocommunications-amendment-act-2000.md#DLM54322) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 133A(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 133A(2)(e)(i): amended, on 20 December 2001, pursuant to [section 159(3)](../2001/103-telecommunications-act-2001.md#DLM127741) of the Telecommunications Act 2001 (2001 No 103).
 - Section 133A(2)(e)(iia): inserted, on 2 April 2003, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 133A(3): substituted, on 2 April 2003, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 133A(4): amended, on 2 April 2003, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
@@ -2895,9 +2922,9 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prohibiting the supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under [section 131](#DLM197382):
-- (b) providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
-- (c) providing for the granting of licences for the supply of radio apparatus to which regulations made under paragraph (a) apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
+- (a) prohibiting the supply and importation for supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under [section 131](#DLM197382):
+- (b) providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply and importation for supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply and importation for supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
+- (c) providing for the granting of licences for the supply and importation for supply of radio apparatus to which regulations made under paragraph (a) apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
 - (d) *\[Repealed\]*
 - (e) providing for examinations to determine the competence of persons wishing to operate radio apparatus and prescribing fees in respect of those examinations; and providing for the issue, revocation, or suspension of certificates of competency in respect of any operations, and for the authorisation by the Secretary of—
   - (i) persons to conduct the examinations; and
@@ -2905,9 +2932,9 @@ Where any person is alleged to have committed an infringement offence, that pers
   - (iii) the content of the examinations; and
   - (iv) the conduct of the examinations:
 - (f) prohibiting the operation of radio apparatus of any class or classes except pursuant to a certificate of competency issued under this Act:
-- (g) providing for the prohibition or control of the installation, use, sale, distribution, or manufacture of interfering equipment or susceptible equipment, and for the compulsory recall by a supplier of such equipment or any equipment that does not comply with regulations made under this Act:
-- (ga) prescribing search references for access to the Register:
-- (gb) prescribing the persons or class of persons to whom information on the Register may be disclosed and the purposes for which the information may be disclosed:
+- (g) providing for the prohibition or control of the installation, use, sale, distribution, manufacture, or importation of interfering equipment or susceptible equipment, and for the compulsory recall by a supplier of such equipment or any equipment that does not comply with regulations made under this Act:
+- (ga) prescribing search references for access to the register:
+- (gb) prescribing the persons or class of persons to whom information on the register may be disclosed and the purposes for which the information may be disclosed:
 - (gc) prescribing the matters to which an arbitral tribunal must have regard under [section 109A](#DLM197317):
 - (gd) prescribing the classes of persons who may intercept radiocommunications under [section 133A](#DLM197387):
 - (h) prescribing forms for the purposes of this Act:
@@ -2927,7 +2954,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (1D) The power to regulate in relation to interfering equipment, susceptible equipment, or other equipment under subsection (1)(g) includes the power to regulate in relation to such equipment that is, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement.
 
-(2) Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+(2) Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
 
 (3) The Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement may be incorporated by reference in regulations made in reliance on subsection (1D).
 
@@ -2937,9 +2964,13 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 <details><summary>Amendment history</summary>
 
+- Section 134(1)(a): amended, on 7 July 2010, by [section 6(1)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043707) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)(b): amended, on 7 July 2010, by [section 6(2)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043707) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)(c): amended, on 7 July 2010, by [section 6(3)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043707) of the Radiocommunications Amendment Act 2010 (2010 No 80).
 - Section 134(1)(d): repealed, on 12 October 2001, by [section 47(1)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 134(1)(e): substituted, on 31 October 2006, by [section 30(1)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385288) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1)(g): substituted, on 12 October 2001, by [section 47(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)(g): amended, on 7 July 2010, by [section 6(4)](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043707) of the Radiocommunications Amendment Act 2010 (2010 No 80).
 - Section 134(1)(ga): inserted, on 12 October 2001, by [section 47(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 134(1)(gb): inserted, on 12 October 2001, by [section 47(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 134(1)(gc): inserted, on 12 October 2001, by [section 47(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) of the Radiocommunications Amendment Act 2000 (2000 No 8).
@@ -2951,6 +2982,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 - Section 134(1B): inserted, on 31 October 2006, by [section 30(3)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385288) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1C): inserted, on 31 October 2006, by [section 30(3)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385288) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1D): inserted, on 29 July 2008, by [section 5(1)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 - Section 134(3): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(4): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(5): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
@@ -2987,7 +3019,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (3) Regulations made under subsection (1) may prescribe fines, not exceeding $20,000 in any case, for any breach of the regulations and provide for the detention of any ship or installation on which a breach of the regulations is alleged to have occurred or has occurred, pending the institution and determination of proceedings in respect of the breach and pending the recovery of any fine imposed in respect of the breach.
 
-(4) Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person charged with having committed an offence against regulations made under subsection (1) shall not be instituted in any Court except with the consent of the Attorney-General and on the Attorney-General's certificate that it is expedient that the proceedings should be instituted.
+(4) Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person charged with having committed an offence against regulations made under subsection (1) shall not be instituted in any court except with the consent of the Attorney-General and on the Attorney-General's certificate that it is expedient that the proceedings should be instituted.
 
 (5) A person alleged to have committed an offence against regulations made under subsection (1) may be arrested or a warrant for the person's arrest may be issued and executed, and the person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of proceedings for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 
@@ -2998,6 +3030,8 @@ Where any person is alleged to have committed an infringement offence, that pers
 **New Zealand ship** has the same meaning as it has in the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)
 
 **ship** has the same meaning as it has in the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
+
+United Nations Convention on the Law of the Sea, art 109
 
 <details><summary>Amendment history</summary>
 
@@ -3017,7 +3051,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 - Section 135(1): amended, on 19 December 2002, by [section 7](../2002/74-radiocommunications-amendment-act-2002.md#DLM169252) of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 135(1): amended, on 12 October 2001, by [section 48](../2000/8-radiocommunications-amendment-act-2000.md#DLM54335) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 135(1): amended, on 31 August 1990, by section 8(2) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 135(1): amended, on 28 August 1990, by section 8(2) of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 
 </details>
 
@@ -3027,7 +3061,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 136 Recovery of fees
 
-(1) Any fee that is not paid in accordance with regulations made under this Act, until paid in full, constitutes a debt to the Crown, and may be recovered from the person liable at the suit of the Secretary or the Registrar in any Court of competent jurisdiction.
+(1) Any fee that is not paid in accordance with regulations made under this Act, until paid in full, constitutes a debt to the Crown, and may be recovered from the person liable at the suit of the Secretary or the Registrar in any court of competent jurisdiction.
 
 (2) The Secretary or the Registrar may from time to time enter into agreements or arrangements, on such terms and conditions as the Secretary or the Registrar thinks fit, with any person to collect or assist in collecting any fees payable in accordance with regulations made under this Act.
 
@@ -3092,11 +3126,11 @@ Nothing in this Act shall prohibit any person in distress from using any means a
 
 #### 139 Repeals and consequential amendments
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications Act 1987, and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of that Act, are hereby repealed.
+(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md).*
 
-(2) The Telecommunications Amendment Act 1988 is hereby consequentially amended by repealing sections 19 to 24.
+(2) *Amendment(s) incorporated in the Act(s)*.
 
-(3) The enactments specified in [Schedule 2](#DLM198276) are hereby amended in the manner indicated in that [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md).
+(3) The enactments specified in [Schedule 2](#DLM198276) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM197931"></a>
 
@@ -3156,22 +3190,21 @@ Without limiting [sections 140](#DLM197932) and [141](#DLM197934), any document 
 
 **incumbent** means a person who, pursuant to [section 146](#DLM197955), is the incumbent in relation to a frequency to which [section 145](#DLM197950) applies.
 
-(2) For the purposes of the definition of the term **gross income** in subsection (1), and without limiting its generality, the amount of any discount or commission paid or allowed or agreed to be paid or allowed by an incumbent to any person in respect of the provision or disposal of programmes, advertisements, or other matter broadcast or intended to be broadcast, or in respect of the provision of any other services that involve the exercise of the rights conferred by any radio licence held by the incumbent or by any spectrum licence of which the incumbent is the rightholder, shall be treated as part of the gross earnings received by the incumbent.
+(2) For the purposes of the definition of the term gross income in subsection (1), and without limiting its generality, the amount of any discount or commission paid or allowed or agreed to be paid or allowed by an incumbent to any person in respect of the provision or disposal of programmes, advertisements, or other matter broadcast or intended to be broadcast, or in respect of the provision of any other services that involve the exercise of the rights conferred by any radio licence held by the incumbent or by any spectrum licence of which the incumbent is the rightholder, shall be treated as part of the gross earnings received by the incumbent.
 
 (3) Where—
 
 - (a) an amount, or part of an amount, earned during any financial year by any person, other than an incumbent, by reason of any contract, agreement, or arrangement between an incumbent and that other person relating to the provision or disposal of programmes or advertisements or other matter broadcast or intended to be broadcast, or relating to the provision of any other services that involve the exercise of the rights conferred by any radio licence or any spectrum licence, would, for the purposes of this Part, if the incumbent and that other person were the same person, form part of the gross income of the incumbent in respect of that financial year; and
-- (b) A relationship exists between the incumbent and the other person (whether by reason of any shareholding or of any contract, agreement, or arrangement, or for any other reason) of such a kind that the amount or the part of the amount, as the case may be, should, in the opinion of the Secretary, be treated for the purposes of this Part as part of the gross income of the incumbent in respect of that financial year,—
+- (b) a relationship exists between the incumbent and the other person (whether by reason of any shareholding or of any contract, agreement, or arrangement, or for any other reason) of such a kind that the amount or the part of the amount, as the case may be, should, in the opinion of the Secretary, be treated for the purposes of this Part as part of the gross income of the incumbent in respect of that financial year,—
 
 the amount or the part of the amount, as the case may be, shall be so treated.
 
 <details><summary>Amendment history</summary>
 
-- Section 144(1) **gross income** paragraph (a): substituted, on 31 August 1990, by section 9 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 144(1) **gross income** paragraph (a): substituted, on 28 August 1990, by section 9 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 - Section 144(1) **gross income** paragraph (a)(i): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 144(1) **gross income** paragraph (a)(ii): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 144(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 144(3): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 144(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
@@ -3191,13 +3224,14 @@ the amount or the part of the amount, as the case may be, shall be so treated.
   - (ii) where the incumbent did not hold such a radio licence, but was entitled, immediately before that record of management rights was so recorded, to be granted a radio licence in relation to that frequency pursuant to [section 95(2)](25-broadcasting-act-1989.md#DLM158940) of the Broadcasting Act 1989, a right to transmit that is identical to the right that would have been conferred had that radio licence been granted; and
 - (b) shall have an expiry date that is the expiry date of that record of management rights.
 
-(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 145(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 145(3): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)(a)(i): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)(a)(ii): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 145(4): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
@@ -3246,11 +3280,11 @@ the amount or the part of the amount, as the case may be, shall be so treated.
 - (a) shall become the incumbent in relation to the frequency; and
 - (b) shall, while the transferee is the incumbent,—
   - (i) be entitled to transfer, in accordance with subsections (1) and (2), the transferee's rights as the incumbent in relation to the frequency; and
-  - (ii) perform the obligations imposed on the incumbent by this Part of this Act.
+  - (ii) perform the obligations imposed on the incumbent by this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 146A: inserted, on 31 August 1990, by section 10 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
+- Section 146A: inserted, on 28 August 1990, by section 10 of the Radiocommunications Amendment Act (No 2) 1990 (1990 No 104).
 
 </details>
 
@@ -3268,7 +3302,7 @@ the amount or the part of the amount, as the case may be, shall be so treated.
 - (a) at the close of 30 June 1989, held a sound-radio warrant under the Broadcasting Act 1976 in relation to a frequency to which [section 145](#DLM197950) applies; or
 - (b) is or was entitled, pursuant to [section 95(2)](25-broadcasting-act-1989.md#DLM158940) of the Broadcasting Act 1989, to be granted a radio licence in relation to any such frequency.
 
-(3) Notwithstanding the repeals and revocations effected by the [Broadcasting Act 1989](25-broadcasting-act-1989.md#DLM155364), and without limiting [section 93](25-broadcasting-act-1989.md#DLM158937) of that Act, the Broadcasting Tribunal shall remain in office until the close of 31 of March 1990 for the purpose of carrying out the function conferred on it by subsection (2).
+(3) Notwithstanding the repeals and revocations effected by the [Broadcasting Act 1989](25-broadcasting-act-1989.md#DLM155364), and without limiting [section 93](25-broadcasting-act-1989.md#DLM158937) of that Act, the Broadcasting Tribunal shall remain in office until the close of 31 March 1990 for the purpose of carrying out the function conferred on it by subsection (2).
 
 <details><summary>Amendment history</summary>
 
@@ -3314,14 +3348,14 @@ and that election shall not be capable of revocation or variation.
 
 (3) The payment required by subsection (1)(b) shall be payable,—
 
-- (a) in the case of any spectrum licence issued in relation to a frequency to which [section 146(1)(b)](#DLM197955) of this Act applies, on 30 June 1992:
+- (a) in the case of any spectrum licence issued in relation to a frequency to which [section 146(1)(b)](#DLM197955) applies, on 30 June 1992:
 - (b) in the case of any spectrum licence issued in relation to a frequency to which [section 146(1)(a)](#DLM197955) applies, on 30 September 1995.
 
 <details><summary>Amendment history</summary>
 
 - Section 149(1): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 149(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 149(3): substituted, on 30 June 1995, by section 3 of the Radiocommunications Amendment Act 1995 (1995 No 38).
+- Section 149(3): substituted, on 30 June 1995, by section 4 of the Radiocommunications Amendment Act 1995 (1995 No 38).
 - Section 149(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 149(3)(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
@@ -3334,7 +3368,7 @@ and that election shall not be capable of revocation or variation.
 (1) The annual levy payable pursuant to [section 149(1)(a)](#DLM197965) by an incumbent in respect of each spectrum licence granted to that person pursuant to [section 145](#DLM197950)—
 
 - (a) shall be payable in respect of each financial year during which that person holds that spectrum licence; and
-- (b) shall be an amount equal to 1.5 percent of the gross income of that person in the financial year in respect of which the levy is payable; and
+- (b) shall be an amount equal to 1.5% of the gross income of that person in the financial year in respect of which the levy is payable; and
 - (c) shall be paid not later than 6 months after the end of the financial year to which it relates.
 
 (2) Where, during any financial year, an incumbent holds such a spectrum licence for a period that is less than the whole of that financial year, the annual levy payable by the incumbent shall be reduced in proportion to that period.
@@ -3364,8 +3398,9 @@ a × b
 
 where—
 
-- (a) is 1.5 percent of the gross income of the incumbent for the year ending on the 31st day of December 1991; and
-- (b) is 4.87.
+*a* is 1.5% of the gross income of the incumbent for the year ending on 31 December 1991; and
+
+*b* is 4.87.
 
 (2) Notwithstanding anything in subsection (1), but subject to subsection (5), where a spectrum licence is granted to any person pursuant to [section 145](#DLM197950) by virtue of that person being an incumbent under [section 146(1)(b)](#DLM197955), the amount payable pursuant to [section 149(1)(b)](#DLM197965) by that incumbent in respect of that spectrum licence shall be—
 
@@ -3374,9 +3409,9 @@ where—
 
 whichever is the smaller.
 
-(3) The amount referred to in subsection (2)(b) is the amount that is 50 percent of the average amount payable to the Secretary by way of consideration for all other comparable spectrum licences—
+(3) The amount referred to in subsection (2)(b) is the amount that is 50% of the average amount payable to the Secretary by way of consideration for all other comparable spectrum licences—
 
-- (a) that have applying to them a receive coverage area that in the case of each spectrum licence covers not less than 90 percent of the receive coverage area applying to the spectrum licence granted to the incumbent; and
+- (a) that have applying to them a receive coverage area that in the case of each spectrum licence covers not less than 90% of the receive coverage area applying to the spectrum licence granted to the incumbent; and
 - (b) that are disposed of by the Crown before 1 January 1992 by way of competitive tender.
 
 (4) For the purposes of subsection (3), a comparable spectrum licence is—
@@ -3390,6 +3425,7 @@ whichever is the smaller.
 
 - Section 151(1): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 151(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 151(3): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 151(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 151(4): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 151(4)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
@@ -3421,14 +3457,12 @@ whichever is the smaller.
 
 - Section 153(1): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 153(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 153(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 153(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 153(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 153(2): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 153(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
-### Transitional rights in relation to AMPS B band
+### Transitional rights in relation to AMPS B Band
 
 <a id="DLM197979"></a>
 
@@ -3456,7 +3490,7 @@ In [sections 155 to 161](#DLM197981), unless the context otherwise requires, the
 
 (2) Where, pursuant to [section 10(2)](#DLM196513), a record of management rights is recorded in relation to any frequency to which this section applies, the incumbent in relation to that frequency shall have the right to be registered as manager in respect of that frequency.
 
-(3) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which the incumbent is entitled to be registered as manager is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+(3) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which the incumbent is entitled to be registered as manager is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 <a id="DLM197982"></a>
 
@@ -3466,7 +3500,7 @@ In [sections 155 to 161](#DLM197981), unless the context otherwise requires, the
 
 (2) The incumbent shall also specify in that notice whether the incumbent elects to pay, in respect of that person's registration as manager,—
 
-- (a) an annual levy in accordance with paragraph (a) of subsection (1) of [section 157](#DLM197983) of this Act; or
+- (a) an annual levy in accordance with paragraph (a) of subsection (1) of [section 157](#DLM197983); or
 - (b) the amount referred to in paragraph (b) of that subsection,—
 
 and that election shall not be capable of revocation or variation.
@@ -3495,7 +3529,7 @@ and that election shall not be capable of revocation or variation.
 (1) The annual levy payable pursuant to [section 157(1)(a)](#DLM197983) by the incumbent in respect of that person's registration, pursuant to [section 155](#DLM197981), as manager in respect of any frequency to which section 155 applies—
 
 - (a) shall be payable in respect of each financial year during which that person is registered, pursuant to [section 155](#DLM197981), as manager in respect of any such frequency; and
-- (b) shall be an amount equal to 1.5 percent of the gross income of the incumbent in the financial year in respect of which the levy is payable, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any such frequency; and
+- (b) shall be an amount equal to 1.5% of the gross income of the incumbent in the financial year in respect of which the levy is payable, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any such frequency; and
 - (c) shall be paid not later than 6 months after the end of the financial year to which it relates.
 
 (2) Where, during any financial year, an incumbent is registered as manager for a period that is less than the whole of that financial year, the annual levy payable by the incumbent shall be reduced in proportion to that period.
@@ -3509,7 +3543,7 @@ and that election shall not be capable of revocation or variation.
 
 <details><summary>Amendment history</summary>
 
-- Section 158(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 158(1)(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
 
@@ -3523,8 +3557,9 @@ a × b
 
 where—
 
-- (a) is 1.5 percent of the gross income of the incumbent for the year ending on 31 December 1991, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any frequency to which [section 155](#DLM197981) applies; and
-- (b) is 4.87.
+*a* is 1.5% of the gross income of the incumbent for the year ending on 31 December 1991, being gross income in respect of the provision of any services that involve the exercise of the rights conferred by any spectrum licence granted pursuant to the incumbent's management rights in relation to any frequency to which [section 155](#DLM197981) applies; and
+
+*b* is 4.87.
 
 (2) Notwithstanding anything in subsection (1), where the management rights in relation to the frequencies of the AMPS A Band are disposed of by the Crown by way of competitive tender before 1 January 1992, the amount payable pursuant to [section 157(1)(b)](#DLM197983) by an incumbent in respect of the incumbent's registration, pursuant to [section 155](#DLM197981), in respect of any frequency to which section 155 applies shall be—
 
@@ -3533,7 +3568,7 @@ where—
 
 whichever is the smaller.
 
-(3) The amount referred to in subsection (2)(b) is the amount that is 50 percent of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
+(3) The amount referred to in subsection (2)(b) is the amount that is 50% of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
 
 (4) For the purposes of subsections (2) and (3), the frequencies of the AMPS A Band are as follows:
 
@@ -3568,9 +3603,7 @@ whichever is the smaller.
 <details><summary>Amendment history</summary>
 
 - Section 161(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 161(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 161(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 161(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 161(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3582,7 +3615,7 @@ whichever is the smaller.
 
 (1) This section applies to any frequency that is within any of the ranges of frequencies specified in [Schedule 6](#DLM198287).
 
-(1A) For the purposes of this section and [section 168](#DLM198209), channel means a pair of frequencies that are designated to be used together for the purposes of a service of the type known as Land Mobile.
+(1A) For the purposes of this section and [section 168](#DLM198209), **channel** means a pair of frequencies that are designated to be used together for the purposes of a service of the type known as land mobile.
 
 (2) Subject to [section 169](#DLM198210), where,—
 
@@ -3605,7 +3638,7 @@ each person who, immediately before the date on which that record of management 
 
 that person shall have the right to be registered as manager of the frequencies of which that channel is comprised.
 
-(5) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) or, as the case may be, any person is registered as manager pursuant to subsection (4) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+(5) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) or, as the case may be, any person is registered as manager pursuant to subsection (4) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -3624,11 +3657,11 @@ that person shall have the right to be registered as manager of the frequencies 
 
 #### 163 Incumbent to give notice of intention to exercise transitional right
 
-(1) Where, in relation to any frequency to which [section 162](#DLM197994) applies, any person wishes to be granted the spectrum licence to which that person is entitled by virtue of subsection (2) or, as the case may be, to be registered as manager by virtue of subsection (4), that person shall give written notification of that fact to the Secretary not later than 10 working days after the date on which a record of management rights is recorded in relation to that frequency pursuant to [section 10(2)](#DLM196513).
+(1) Where, in relation to any frequency to which [section 162](#DLM197994) applies, any person wishes to be granted the spectrum licence to which that person is entitled by virtue of subsection (2) of that section or, as the case may be, to be registered as manager by virtue of subsection (4) of that section, that person shall give written notification of that fact to the Secretary not later than 10 working days after the date on which a record of management rights is recorded in relation to that frequency pursuant to [section 10(2)](#DLM196513).
 
 (2) That person shall also specify in that notice whether that person elects to pay, in respect of the spectrum licence or, as the case may be, the registration as manager,—
 
-- (a) an annual fee in accordance with paragraph (a) of [section 164](#DLM198201); or
+- (a) an annual fee in accordance with paragraph (a) of subsection (1) of [section 164](#DLM198201); or
 - (b) the amount referred to in paragraph (b) of that subsection,—
 
 and that election shall not be capable of revocation or variation.
@@ -3693,7 +3726,7 @@ and that election shall not be capable of revocation or variation.
 
 whichever is the smaller.
 
-(2) The amount referred to in subsection (1)(b) is the amount that is 50 percent of the average amount payable to the Secretary by way of consideration for all comparable licences that are disposed of by the Crown before 1 January 1992 by way of competitive tender.
+(2) The amount referred to in subsection (1)(b) is the amount that is 50% of the average amount payable to the Secretary by way of consideration for all comparable licences that are disposed of by the Crown before 1 January 1992 by way of competitive tender.
 
 (3) For the purposes of subsection (2), a comparable spectrum licence, in relation to the spectrum licence granted to the incumbent pursuant to [section 162](#DLM197994), is a spectrum licence—
 
@@ -3753,8 +3786,8 @@ Where, pursuant to [section 162(4)](#DLM197994), any person is registered as man
 
 <details><summary>Amendment history</summary>
 
-- Section 169: amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 169(1) **qualifying radio licence**: amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 169(1) **qualifying radio apparatus licence**: repealed, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 169(1) **qualifying radio licence**: inserted, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 169(1) **user**: amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 169(2)(b)(i): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
@@ -3766,7 +3799,7 @@ Where, pursuant to [section 162(4)](#DLM197994), any person is registered as man
 
 #### 170 Bodies specified in Schedule 7 entitled to licence
 
-(1) Notwithstanding anything in any of [sections 144 to 153](#DLM197939), where a record of management rights is recorded under [section 10(2)](#DLM196513) in relation to any frequency specified in [Schedule 7](#DLM198288), the body or organisation specified in that Schedule as the operator on that frequency shall have the right to be granted, without payment, a spectrum licence pursuant to [section 48](#DLM196937) entitling that body or organisation to transmit radio waves on that frequency from the location specified, in relation to that body or organisation, in that Schedule.
+(1) Notwithstanding anything in any of [sections 144 to 153](#DLM197939), where a record of management rights is recorded under [section 10(2)](#DLM196513) in relation to any frequency specified in [Schedule 7](#DLM198288), the body or organisation specified in that schedule as the operator on that frequency shall have the right to be granted, without payment, a spectrum licence pursuant to [section 48](#DLM196937) entitling that body or organisation to transmit radio waves on that frequency from the location specified, in relation to that body or organisation, in that schedule.
 
 (2) Nothing in subsection (1) exempts any body or organisation from liability for any fee payable, pursuant to any regulations made under [section 135](#DLM197912), in respect of any spectrum licence granted pursuant to that subsection.
 
@@ -3791,7 +3824,6 @@ Where, pursuant to [section 162(4)](#DLM197994), any person is registered as man
 - Section 170(3): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3): amended, on 12 October 2001, by [section 63](../2000/8-radiocommunications-amendment-act-2000.md#DLM54351) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3)(a): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 170(3)(b): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(3)(b)(ii): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(4): amended, on 12 October 2001, by [section 52](../2000/8-radiocommunications-amendment-act-2000.md#DLM54340) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 170(4): amended, on 12 October 2001, by [section 54](../2000/8-radiocommunications-amendment-act-2000.md#DLM54342) of the Radiocommunications Amendment Act 2000 (2000 No 8).
@@ -3805,7 +3837,7 @@ Where, pursuant to [section 162(4)](#DLM197994), any person is registered as man
 
 #### 171 Continuation of advertising restrictions, etc
 
-Where any body or organisation is specified in [Schedule 7](#DLM198288) as the operator on a frequency specified in that Schedule, there shall be deemed to be incorporated into every radio licence that is held by that body or organisation in relation to that frequency—
+Where any body or organisation is specified in [Schedule 7](#DLM198288) as the operator on a frequency specified in that schedule, there shall be deemed to be incorporated into every radio licence that is held by that body or organisation in relation to that frequency—
 
 - (a) the restrictions that applied in relation to—
   - (i) the broadcasting, by that body or organisation, on that frequency, of advertising programmes pursuant to the warrant or authorisation under the Broadcasting Act 1976 that was held by that body or organisation at the close of 30 June 1989; and
@@ -3852,7 +3884,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 
 (3) Nothing in this section exempts any person from liability for any fee payable, pursuant to any regulations made under [section 135](#DLM197912), in respect of any spectrum licence granted, in accordance with subsection (1), under [section 48(b)](#DLM196937).
 
-(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (1) is earlier than the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (1) is earlier than the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 5 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 (5) Nothing in this section applies in respect of any radio frequency that is within any of the ranges of frequencies specified in [Schedule 4](#DLM198283) or [Schedule 5](#DLM198286) or [Schedule 6](#DLM198287).
 
@@ -3883,7 +3915,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 
 (3) Every spectrum licence to which Radio New Zealand is entitled pursuant to subsection (2) in relation to any frequency shall have an expiry date that is the expiry date of the record of management rights to which the spectrum licence relates.
 
-(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the Register accordingly.
+(4) Where, but for this subsection, the expiry date of any record of management rights relating to any frequency in relation to which a spectrum licence is granted pursuant to subsection (2) is earlier than the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under [section 10(2)](#DLM196513), the expiry date of that record of management rights shall be deemed to be the date of the expiry of the period of 20 years commencing on the date on which that record of management rights was recorded under that section, and the Registrar shall amend the register accordingly.
 
 (5) Nothing in subsection (2) exempts Radio New Zealand from liability for any fee payable, pursuant to any regulations made under [section 135](#DLM197912), in respect of any spectrum licence granted pursuant to that subsection.
 
@@ -3914,7 +3946,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 
   as each such service is for the time being required to be operated in accordance with the conditions on which funds are made available for that purpose by the Broadcasting Commission under [section 36](25-broadcasting-act-1989.md#DLM158014) of the Broadcasting Act 1989:
 
-- (b) That no advertising programme shall be broadcast on the frequency to which the licence relates when that frequency is used for the purposes of any service referred to in paragraph (a) or paragraph (b) of [section 174(1)](#DLM198235).
+- (b) that no advertising programme shall be broadcast on the frequency to which the licence relates when that frequency is used for the purposes of any service referred to in paragraph (a) or paragraph (b) of [section 174(1)](#DLM198235).
 
 (3) Nothing in subsection (2)(b) prevents the inclusion in any programme of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 
@@ -3933,7 +3965,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 (1) If public funds cease to be made available for the purpose of the service known as the FM Concert Programme or the service known as National Radio, then as from the specified date,—
 
 - (a) the conditions deemed by [section 175](#DLM198237) to be incorporated in every radio licence or spectrum licence that relates to any frequency used for the purpose of the operation of the service shall lapse; and
-- (b) there shall be payable to the Secretary, in respect of each such licence (being a licence granted pursuant to [section 174](#DLM198235)), by the holder of the licence, the annual levy referred to in section 149(1)(a) , and the provisions of [sections 149](#DLM197965), [150](#DLM197968), and [153](#DLM197974) shall apply, as if the licence had been granted to the rightholder pursuant to [section 145](#DLM197950).
+- (b) there shall be payable to the Secretary, in respect of each such licence (being a licence granted pursuant to [section 174](#DLM198235)), by the holder of the licence, the annual levy referred to in section 149(1)(a), and the provisions of [sections 149](#DLM197965), [150](#DLM197968), and [153](#DLM197974) shall apply, as if the licence had been granted to the rightholder pursuant to [section 145](#DLM197950).
 
 (2) For the purposes of subsection (1), the specified date shall be either—
 
@@ -3963,7 +3995,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 (3) The annual levy payable pursuant to subsection (2)(c) by the rightholder—
 
 - (a) shall be payable in respect of each financial year during which the rightholder holds any spectrum licence to which this section applies; and
-- (b) shall be an amount equal to 1.5 percent of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
+- (b) shall be an amount equal to 1.5% of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
 - (c) shall be paid not later than 6 months after the end of the financial year to which it relates.
 
 (4) Subsections (2) to (4) of [section 150](#DLM197968) shall, with all necessary modifications, apply in respect of the levy payable pursuant to subsection (2)(c) as if the levy were payable pursuant to [section 149(1)(a)](#DLM197965).
@@ -3999,7 +4031,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 (3) The annual levy payable pursuant to subsection (2)(c) by the rightholder—
 
 - (a) shall be payable in respect of each financial year during which the rightholder holds any spectrum licence to which this section applies; and
-- (b) shall be an amount equal to 1.5 percent of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
+- (b) shall be an amount equal to 1.5% of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2)); and
 - (c) shall be paid not later than 6 months after the end of the financial year to which it relates.
 
 (4) Subsections (2) to (4) of [section 150](#DLM197968) shall, with all necessary modifications, apply in respect of the levy payable pursuant to subsection (2)(c) as if the levy were payable pursuant to [section 149(1)(a)](#DLM197965).
@@ -4035,7 +4067,7 @@ Notwithstanding anything in [sections 145 to 178](#DLM197950), nothing in this P
 
 (1) This section applies to the following licences in any case where the licence was or is granted for the purposes of the television service known as TV3:
 
-- (a) a radio licence granted under the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) that is deemed, on the commencement of this Act, to be a licence granted under [Part 13](#DLM197325) of this Act:
+- (a) a radio licence granted under the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) that is deemed, on the commencement of this Act, to be a licence granted under [Part 13](#DLM197325):
 - (b) a radio licence granted after the commencement of this Act:
 - (c) a spectrum licence granted under [section 48(b)](#DLM196937).
 
@@ -4044,9 +4076,9 @@ Notwithstanding anything in [sections 145 to 178](#DLM197950), nothing in this P
 - (a) that the interests and concerns of Maori shall be a prominent element in TV3's programming and presentation:
 - (b) that in the third year after it commences broadcasting, TV3 shall broadcast a total of not less than 52 hours of programmes that are specifically designed to be of interest to Maori:
 - (c) that TV3 shall ensure that not less than the following percentages of its total programming (excluding advertising and other promotional programmes) in any year consists of programmes that reflect and develop a New Zealand identity and culture or are specifically targeted at a New Zealand audience:
-  - (i) in its first year of broadcasting, 26.5 percent:
-  - (ii) in its second year of broadcasting, 36.5 percent:
-  - (iii) in its third year of broadcasting, 37.9 percent.
+  - (i) in its first year of broadcasting, 26.5%:
+  - (ii) in its second year of broadcasting, 36.5%:
+  - (iii) in its third year of broadcasting, 37.9%.
 
 (3) The conditions deemed by subsection (2) to be incorporated in every licence to which this section applies shall lapse at the close of 31 December 1992.
 
@@ -4069,7 +4101,7 @@ Notwithstanding anything in [sections 145 to 178](#DLM197950), nothing in this P
 (1) For the purposes of [section 107](#DLM197305), every licence granted to any person pursuant to any provision of this Part shall,—
 
 - (a) in relation to any other licence that is granted pursuant to any provision of this Part, be deemed to have been granted at the same time as that other licence:
-- (b) in relation to any licence granted other than pursuant to any provision of this Part of this Act, be deemed to have been granted before that other licence.
+- (b) in relation to any licence granted other than pursuant to any provision of this Part, be deemed to have been granted before that other licence.
 
 (2) Where,—
 
@@ -4088,11 +4120,11 @@ The amount of any payment required to be made by [section 149](#DLM197965) or [s
 
 #### 183 Recovery of payments
 
-(1) Any payment required by [section 149](#DLM197965) or [section 157](#DLM197983) or [section 164](#DLM198201) or [section 177(2)(c)](#DLM198244) or [section 178(2)(c)](#DLM198250) that is not paid in accordance with this Act may be recovered from the person liable at the suit of the Secretary in any Court of competent jurisdiction.
+(1) Any payment required by [section 149](#DLM197965) or [section 157](#DLM197983) or [section 164](#DLM198201) or [section 177(2)(c)](#DLM198244) or [section 178(2)(c)](#DLM198250) that is not paid in accordance with this Act may be recovered from the person liable at the suit of the Secretary in any court of competent jurisdiction.
 
 (2) Where any person fails wholly or in part to make any payment required by [section 149](#DLM197965) or [section 157](#DLM197983) or [section 164](#DLM198201) or [section 177(2)(c)](#DLM198244) or [section 178(2)(c)](#DLM198250) to be made to the Secretary by that person, an amount equal to the total for the time being unpaid to the Secretary in respect of that payment, and in respect of any judgment obtained for that payment (including any costs, fees, or expenses included in the judgment or otherwise payable by that person to the Secretary in respect of the judgment) shall be a charge on all the real and personal property of that person.
 
-(3) The provisions of [section 169](../1994/166-tax-administration-act-1994.md#DLM357493) of the Tax Administration Act 1994 (other than subsections (1) and (10)) shall, with all necessary modifications, apply in respect of any charge created by subsection (2) of this section as if that charge were a charge created by that section and as if every reference in those provisions to the Commissioner were a reference to the Secretary.
+(3) The provisions of [section 169](../1994/166-tax-administration-act-1994.md#DLM357493) of the Tax Administration Act 1994 (other than subsections (1) and (10)) shall, with all necessary modifications, apply in respect of any charge created by subsection (2) as if that charge were a charge created by that section and as if every reference in those provisions to the Commissioner were a reference to the Secretary.
 
 (4) *\[Repealed\]*
 
@@ -4103,7 +4135,7 @@ The amount of any payment required to be made by [section 149](#DLM197965) or [s
 <details><summary>Amendment history</summary>
 
 - Section 183(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 183(3): amended, on 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164).
+- Section 183(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 183(4): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 183(5): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 183(6): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
@@ -4155,12 +4187,17 @@ No person may transmit radio waves under a radio licence, a spectrum licence, or
 
 *Amendment(s) incorporated in the [Act(s)](25-broadcasting-act-1989.md#DLM155364).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM3717754"></a>
 
-- Schedule 2: amended, on 1 May 2002, by [section 192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) of the Personal Property Securities Act 1999 (1999 No 126).
-- Schedule 2: amended, on 1 July 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
+#### Companies Act 1955 (1955 No 63) (RS Vol 15, p 89)
 
-</details>
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3717753"></a>
+
+#### Industrial and Provident Societies Amendment Act 1952 (1952 No 45) (RS Vol 7, p 445)
+
+*Amendment(s) incorporated in the [Act(s)](25-broadcasting-act-1989.md#DLM155364).*
 
 <a id="DLM198281"></a>
 
@@ -4217,7 +4254,7 @@ No person may transmit radio waves under a radio licence, a spectrum licence, or
 
 <a id="DLM198286"></a>
 
-## Schedule 5 AMPS B band
+## Schedule 5 AMPS B Band
 
 [s 155](#DLM197981)
 
@@ -4253,7 +4290,7 @@ No person may transmit radio waves under a radio licence, a spectrum licence, or
 
 |  |  |  |
 | --- | --- | --- |
-| Frequency | Operator | Location |
+| **Frequency** | **Operator** | **Location** |
 | 540 kHz | Radio Rhema Incorporated | Papamoa |
 | 585 kHz | Radio Ngati Porou Charitable Trust | Ruatoria |
 | 594 kHz | Radio Rhema Incorporated | Timaru |
@@ -4262,7 +4299,7 @@ No person may transmit radio waves under a radio licence, a spectrum licence, or
 | 648 kHz | Radio Rhema Incorporated | Mahia |
 | 801 kHz | Radio Rhema Incorporated | Nelson |
 | 855 kHz | Radio Rhema Incorporated | Hamilton |
-| 1161 kHz | Nga Kaiwhakapumua I Te Reo | Wellington |
+| 1161 kHz | Nga Kaiwhakapumau I Te Reo | Wellington |
 | 1251 kHz | Radio Rhema Incorporated | Auckland |
 | 1305 kHz | Otago Radio Association Inc | Dunedin |
 | 1350 kHz | Trustees of the Te Arawa Lakes Trust | Rotorua |
@@ -4371,7 +4408,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in regulations to be laid before the House of Representatives.
 
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subclause (1) of this clause, applies to regulations that incorporate material by reference.
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subclause (1), applies to regulations that incorporate material by reference.
 
 <a id="DLM1460715"></a>
 
@@ -4379,19 +4416,123 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [Clauses 1 to 7](#DLM1460706) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
 
+**Radiocommunications Amendment Act 2000**
+
+2000-04-07
+
+see section 2
+
+<a id="DLM3717709"></a>
+
+#### 1 Title
+
+(1) This Act is the [Radiocommunications Amendment Act 2000](../2000/8-radiocommunications-amendment-act-2000.md#DLM53931).
+
+(2) In this Act, the Radiocommunications Act 1989 is called “the principal Act”.
+
+<a id="DLM3717710"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be fixed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Radiocommunications Amendment Act 2000 brought into force, on 12 October 2001, by the [Radiocommunications Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71504) (SR 2001/239).
+
+</details>
+
+<a id="DLM3717712"></a>
+
+#### 57 Interference caused by lawful exercise of rights
+
+If, before the commencement of this Act, a rightholder has given notice in accordance with section 107 or section 109 of the principal Act (as in force before the coming into force of this Act), those sections continue to apply as if they had not been repealed.
+
+<a id="DLM3717713"></a>
+
+#### 58 Transitional provisions relating to power floors
+
+(1) Where a record of management rights registered in accordance with the principal Act was in force immediately before the commencement of this Act, the power floor applying to each frequency in that record of management rights is, unless modified in accordance with section 34B of the principal Act (as inserted by section 17), –50dBW.
+
+(2) Every reference in the principal Act (as amended by this Act) to a power floor for those records of management rights to which subsection (1) applies must, unless modified in accordance with section 34B of the principal Act (as inserted by section 17), be read as a reference to –50dBW.
+
+(3) Every application for a management right made before the commencement of this Act is deemed to include a power floor of –50dBW.
+
+<a id="DLM3717714"></a>
+
+#### 59 Spectrum licences registered in accordance with Part 3 of principal Act
+
+(1) Where any licence was registered in accordance with Part 3 of the principal Act and was in force immediately before the commencement of this Act, that licence is deemed to be a spectrum licence granted in accordance with Part 3 of the principal Act as amended by this Act.
+
+(2) Nothing in this Act authorises any manager to create any further spectrum licence in relation to any frequency within a record of management rights if the spectrum licence would contravene provisions relating to maximum permitted interfering signals or receive coverage location in a licence granted in accordance with Part 3 of the principal Act in force immediately before the commencement of this Act.
+
+(3) Where a licence granted in accordance with Part 3 of the principal Act and in force immediately before the commencement of this Act refers to a maximum bandwidth, that maximum bandwidth, together with the frequency, must be read as a reference to a frequency band.
+
+(4) A licence to which subsection (1) applies may be modified or cancelled only in accordance with section 57B or section 57C of the principal Act (as substituted by section 25) as if the licence provided that it could be modified or cancelled only by the rightholder and manager together.
+
+(5) If maximum permitted interfering signals specified in a licence granted in accordance with Part 3 of the principal Act and in force immediately before the commencement of this Act are exceeded by any emissions, those emissions are deemed to cause harmful interference for the purpose of sections 106 to 109A of the principal Act.
+
+<a id="DLM3717715"></a>
+
+#### 60 Licences granted under Part 13 of principal Act
+
+(1) Where any licence has been granted for the installation, operation, or use of radio apparatus in accordance with Part 13 of the principal Act before the commencement of this Act, or was deemed to be a licence granted under that Part by section 140 of the principal Act, and was in force immediately before the commencement of this Act, that licence is deemed to be a radio licence and the following modifications apply to the licence:
+
+- (a) the licence is deemed to include a requirement that persons transmitting in accordance with the licence comply with Schedule 1 of the principal Act (as substituted by section 55):
+- (b) the frequencies in the licence used to describe the radio apparatus are the frequencies on which the transmission of radio waves are authorised by the licence.
+
+(2) If a licence to which subsection (1) applies does not describe the radio apparatus by referring to radio frequencies, the holder of the licence must return the licence to the Secretary who must amend the licence to include the frequencies upon which transmissions can be made in accordance with the licence.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Radiocommunications Act 1989. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Radiocommunications Amendment Act 2010](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043700) (2010 No 80)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Radiocommunications Amendment Act (No 2) 2008](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447804) (2008 No 51)
 
@@ -4402,3 +4543,45 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 [Radiocommunications Amendment Act 2007](../2007/75-radiocommunications-amendment-act-2007.md#DLM968482) (2007 No 75)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+[Radiocommunications Amendment Act 2006](../2006/54-radiocommunications-amendment-act-2006.md#DLM385234) (2006 No 54)
+
+Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 99(2)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382169)
+
+[Radiocommunications Amendment Act (No 2) 2005](../2005/111-radiocommunications-amendment-act-no-2-2005.md#DLM362262) (2005 No 111)
+
+[Radiocommunications Amendment Act 2005](../2005/67-radiocommunications-amendment-act-2005.md#DLM348948) (2005 No 67)
+
+Government Communications Security Bureau Act 2003 (2003 No 9): [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
+
+Radiocommunications Amendment Act 2002 (2002 No 74)
+
+Telecommunications Act 2001 (2001 No 103): [section 159(3)](../2001/103-telecommunications-act-2001.md#DLM127741)
+
+[Radiocommunications Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71504) (SR 2001/239)
+
+Ministry of Economic Development Act 2000 (2000 No 28): [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
+
+[Radiocommunications Amendment Act 2000](../2000/8-radiocommunications-amendment-act-2000.md#DLM53931) (2000 No 8)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Radiocommunications Amendment Act 1996 (1996 No 76)
+
+Radio New Zealand Act 1995 (1995 No 52): [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655)
+
+Radiocommunications Amendment Act 1995 (1995 No 38)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Radiocommunications Amendment Act 1994 (1994 No 57)
+
+Radiocommunications Amendment Act (No 2) 1990 (1990 No 104)
+
+Commerce Amendment Act 1990 (1990 No 41): [section 47](../1990/41-commerce-amendment-act-1990.md#DLM210495)
+
+Radiocommunications Amendment Act 1990 (1990 No 22)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
