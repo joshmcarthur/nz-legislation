@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 3 June 2005
 
@@ -1139,7 +1139,13 @@ Subject to [sections 28 to 44](#DLM351457), [46](#DLM351477), [59](#DLM351497), 
 
 (4) The arrangement in subsection (3)(a) is the only permitted and required investment of the money in the account.
 
-(5) The account must be audited by a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996) at the times and in the manner (if any) prescribed by regulations made under [section 57](#DLM351494).
+(5) The account must be audited by a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) at the times and in the manner (if any) prescribed by regulations made under [section 57](#DLM351494).
+
+<details><summary>Amendment history</summary>
+
+- Section 54(5): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM351492"></a>
 
@@ -1377,7 +1383,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1417,6 +1423,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) (2010 No 44)
 
