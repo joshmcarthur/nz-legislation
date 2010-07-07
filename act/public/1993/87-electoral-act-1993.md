@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 17 August 1993
 
@@ -2841,33 +2841,32 @@ A registered elector who has changed his or her place of residence within an ele
 
 <a id="DLM308891"></a>
 
-#### 93 Notification of marriages
+#### 93 Notification of marriages and civil unions
 
-(1) This section applies if a person to whom a notice of intended marriage under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or a notice of intended civil union under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) relates—
+(1) In this section, **Registrar-General** means the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-- (a) is registered as an elector of any district; or
-- (b) is a person of or over the age of 17 years who has made an application under [section 82(2)](#DLM308853) for registration as an elector of any district.
+(2) As soon as is reasonably practicable after the registration of a marriage under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, or the registration of a civil union under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act, the Registrar-General must provide to the Chief Registrar the following information in respect of each of the parties to the marriage or civil union:
 
-(2) The person referred to in subsection (1), or the other party to the intended marriage or civil union, must provide to the Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) the information requested by the Chief Registrar for the purposes of this section.
+- (a) full name:
+- (b) date of birth:
+- (c) usual residential address:
+- (d) date of marriage or civil union.
 
-(3) The Chief Registrar may approve a form for the purposes of subsection (2).
+(3) Subsection (4) applies if a party to the marriage or civil union is—
 
-(4) The Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) must transmit the information provided under subsection (2) to the Registrar for the district of which the person is registered as an elector.
+- (a) registered as an elector of any district; or
+- (b) a person who has applied under [section 82(2)](#DLM308853) for registration as an elector.
 
-(5) The Registrar who receives the information provided under subsection (2) must, after the date of the intended marriage or civil union, send by post to each of the parties to the intended marriage or civil union a notice inquiring whether, as a result of the marriage or civil union, any change is required in the name, address, and occupation under which he or she is or is to be registered on the roll.
+(4) The Chief Registrar must—
 
-(6) If a person to whom a notice is sent under subsection (5) states that a change is required, the Registrar of Electors must amend the roll in accordance with the particulars supplied.
+- (a) send to the party to the marriage or civil union a notice asking for details of any changes resulting from the marriage or civil union that may be required to the name, address, and occupation under which he or she is registered on the roll; and
+- (b) if a change is required, amend the roll in accordance with the details supplied.
 
-(7) If an amendment to the roll is necessary under subsection (6) and the amendment does not appear on the main or supplementary roll printed for any election, the person is, if otherwise qualified, entitled to vote at the election under his or her former name as it appears on the roll.
+(5) If an amendment to the roll is required under subsection (4) and the amendment does not appear on the main or supplementary roll printed for any election, the person is, if otherwise qualified, entitled to vote at the election under his or her former name as it appears on the roll.
 
 <details><summary>Amendment history</summary>
 
-- Section 93: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 93(1): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
-- Section 93(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 93(2): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
-- Section 93(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 93(5): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 93: substituted, on 7 July 2010, by [section 4](../2010/63-electoral-amendment-act-2010.md#DLM3041905) of the Electoral Amendment Act 2010 (2010 No 63).
 
 </details>
 
@@ -11225,7 +11224,7 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 22 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11265,6 +11264,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electoral Amendment Act 2010](../2010/63-electoral-amendment-act-2010.md#DLM3041900) (2010 No 63)
 
 [Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700) (2010 No 26)
 
