@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2009-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 21 December 2004
 
@@ -513,8 +513,22 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 (3) The notice must—
 
 - (a) state the date on which the appointment takes effect which must not be earlier than the date on which the notice is received; and
-- (b) state the term of the appointment; and
-- (c) be published by the responsible Minister in the *Gazette* as soon as practicable after being given.
+- (b) state the term of the appointment.
+- (c) *\[Repealed\]*
+
+(4) The responsible Minister must ensure that the following are notified in the *Gazette* as soon as is reasonably practicable after an appointment is made:
+
+- (a) the name of the appointee and the statutory entity; and
+- (b) the date on which the appointment takes effect; and
+- (c) the term of the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3)(b): amended, on 7 July 2010, by [section 4(1)](../2010/60-crown-entities-amendment-act-2010.md#DLM3041605) of the Crown Entities Amendment Act 2010 (2010 No 60).
+- Section 28(3)(c): repealed, on 7 July 2010, by [section 4(1)](../2010/60-crown-entities-amendment-act-2010.md#DLM3041605) of the Crown Entities Amendment Act 2010 (2010 No 60).
+- Section 28(4): added, on 7 July 2010, by [section 4(2)](../2010/60-crown-entities-amendment-act-2010.md#DLM3041605) of the Crown Entities Amendment Act 2010 (2010 No 60).
+
+</details>
 
 <a id="DLM329955"></a>
 
@@ -3022,7 +3036,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM331133"></a>
 
-#### Appointment
+#### 1 Appointment
 
 (1) The responsible Minister may appoint 1 of the members as the chairperson, and another member as the deputy chairperson, of the board of a Crown agent or an autonomous Crown entity by written notice to the member (with a copy to the board).
 
@@ -3032,7 +3046,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM331134"></a>
 
-#### Term of appointment
+#### 2 Term of appointment
 
 The chairperson and the deputy chairperson each hold that office until—
 
@@ -3043,7 +3057,7 @@ The chairperson and the deputy chairperson each hold that office until—
 
 <a id="DLM331135"></a>
 
-#### Resignation
+#### 3 Resignation
 
 (1) A chairperson or deputy chairperson may, without resigning as a member, resign from that office by written notice to the responsible Minister (with a copy to the board).
 
@@ -3051,7 +3065,7 @@ The chairperson and the deputy chairperson each hold that office until—
 
 <a id="DLM331136"></a>
 
-#### Removal
+#### 4 Removal
 
 (1) The responsible Minister may, after consultation with the person concerned, remove a chairperson or deputy chairperson of the board of a Crown agent or an autonomous Crown entity from that office by written notice to the person (with a copy to the board).
 
@@ -3061,7 +3075,7 @@ The chairperson and the deputy chairperson each hold that office until—
 
 <a id="DLM331137"></a>
 
-#### Exercise of chairperson's functions and powers during vacancy
+#### 5 Exercise of chairperson's functions and powers during vacancy
 
 (1) The deputy chairperson of a statutory entity has and may exercise all of the functions and powers of the chairperson in relation to a matter if—
 
@@ -3078,13 +3092,13 @@ The chairperson and the deputy chairperson each hold that office until—
 
 <a id="DLM331139"></a>
 
-#### Procedure generally
+#### 6 Procedure generally
 
 Except as otherwise provided under this or another Act, the members may regulate their own procedure.
 
 <a id="DLM331140"></a>
 
-#### Notice of meetings
+#### 7 Notice of meetings
 
 (1) The board or the chairperson must appoint the times and places of ordinary meetings of the board, and give notice of those meetings to each member not present when the appointment is made.
 
@@ -3105,7 +3119,7 @@ Except as otherwise provided under this or another Act, the members may regulate
 
 <a id="DLM331141"></a>
 
-#### Methods of holding meetings
+#### 8 Methods of holding meetings
 
 A meeting of the board may be held—
 
@@ -3116,7 +3130,7 @@ A meeting of the board may be held—
 
 <a id="DLM331142"></a>
 
-#### Quorum
+#### 9 Quorum
 
 (1) A quorum for a meeting of the board is the number that is—
 
@@ -3129,7 +3143,7 @@ A meeting of the board may be held—
 
 <a id="DLM331143"></a>
 
-#### Special provisions for boards with only 1 member available to act
+#### 10 Special provisions for boards with only 1 member available to act
 
 (1) This section applies while a board has only 1 member who is available (for example, because of a vacancy or because [section 66](#DLM330300), but not [section 68](#DLM330302), applies to 1 or more members).
 
@@ -3144,7 +3158,7 @@ A meeting of the board may be held—
 
 <a id="DLM331144"></a>
 
-#### Presiding at meetings
+#### 11 Presiding at meetings
 
 (1) At a meeting of the board, the following person presides:
 
@@ -3156,7 +3170,7 @@ A meeting of the board may be held—
 
 <a id="DLM331145"></a>
 
-#### Voting at meetings
+#### 12 Voting at meetings
 
 (1) Each member has 1 vote.
 
@@ -3168,7 +3182,7 @@ A meeting of the board may be held—
 
 <a id="DLM331146"></a>
 
-#### Unanimous written resolutions
+#### 13 Unanimous written resolutions
 
 (1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
 
@@ -3176,7 +3190,7 @@ A meeting of the board may be held—
 
 <a id="DLM331147"></a>
 
-#### Board may appoint committees
+#### 14 Board may appoint committees
 
 (1) The board may, by resolution, appoint committees—
 
@@ -3187,7 +3201,7 @@ A meeting of the board may be held—
 
 <a id="DLM331148"></a>
 
-#### Provisions relating to committee members
+#### 15 Provisions relating to committee members
 
 (1) [Sections 43](#DLM329970), [47](#DLM329975), [48](#DLM329976), [57](#DLM329987), [77](#DLM330313), [118](#DLM330368), [120 to 126](#DLM330372), [135](#DLM330503), [152(1)(e), (f), and (2)](#DLM330554), [189](#DLM330599), and [190](#DLM331100) apply to each member of a committee who is not a member of the board with necessary modifications.
 
@@ -3641,9 +3655,9 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 24 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3653,7 +3667,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3681,6 +3695,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Entities Amendment Act 2010](../2010/60-crown-entities-amendment-act-2010.md#DLM3041600) (2010 No 60)
 
 [Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540004) (SR 2009/353)
 
