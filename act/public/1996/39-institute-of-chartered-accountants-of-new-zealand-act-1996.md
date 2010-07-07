@@ -1,5 +1,5 @@
 ---
-title: "Institute of Chartered Accountants of New Zealand Act 1996"
+title: "New Zealand Institute of Chartered Accountants Act 1996"
 work: "act/public/1996/39"
 number: "1996 No 39"
 assent: "1996-06-24"
@@ -7,11 +7,13 @@ assent: "1996-06-24"
 
 <a id="DLM391363"></a>
 
-# Institute of Chartered Accountants of New Zealand Act 1996
+# New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 7 July 2010
+
+**Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
 **Assent:** 24 June 1996
 
@@ -21,21 +23,33 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Treasury.
+This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Act name: substituted, on 7 July 2010, by [section 5(1)(a)](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 An Act to—
 
-- (a) continue the New Zealand Society of Accountants under the name Institute of Chartered Accountants of New Zealand; and
+- (a) continue the New Zealand Society of Accountants under the name New Zealand Institute of Chartered Accountants; and
 - (b) require the Institute to have rules governing membership, discipline, and other matters and a code of ethics governing the professional conduct of its members; and
 - (c) prohibit the use of terms implying membership of the Institute by persons who are not members; and
 - (d) provide for related matters; and
 - (e) repeal the New Zealand Society of Accountants Act 1958
 
+<details><summary>Amendment history</summary>
+
+- Title paragraph (a): amended, on 7 July 2010, by [section 4](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043105) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
+
 <a id="DLM391368"></a>
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Institute of Chartered Accountants of New Zealand Act 1996.
+(1) This Act may be cited as the New Zealand Institute of Chartered Accountants Act 1996.
 
 (2) Except as provided in subsection (3), this Act shall come into force on 1 October 1996.
 
@@ -44,6 +58,7 @@ An Act to—
 <details><summary>Amendment history</summary>
 
 - Section 1(3): section 21(3) and (4) brought into force, on 5 April 2002, by the [Institute of Chartered Accountants of New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114745) (SR 2002/51).
+- Section 1(1): amended, on 7 July 2010, by [section 5(2)](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
 </details>
 
@@ -69,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **document** includes any book or paper
 
-**Institute** means the Institute of Chartered Accountants of New Zealand constituted under this Act
+**Institute** means the New Zealand Institute of Chartered Accountants constituted under this Act
 
 **member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
 
@@ -83,19 +98,31 @@ In this Act, unless the context otherwise requires,—
 
 **Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
 
+<details><summary>Amendment history</summary>
+
+- Section 2 **Institute**: amended, on 7 July 2010, by [section 6](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043107) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
+
 <a id="DLM391401"></a>
 
 #### 3 Act to bind the Crown
 
 This Act binds the Crown.
 
-### Institute of Chartered Accountants of New Zealand
+### New Zealand Institute of Chartered Accountants
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 7 July 2010, by [section 7](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043109) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM391403"></a>
 
 #### 4 Continuation of Society as Institute
 
-(1) The body corporate existing under the name of the New Zealand Society of Accountants immediately before the day on which this section comes into force continues on and after that day under the name Institute of Chartered Accountants of New Zealand.
+(1) The body corporate existing under the name of the New Zealand Society of Accountants immediately before the day on which this section comes into force continues on and after that day under the name New Zealand Institute of Chartered Accountants.
 
 (2) The Institute is a body corporate with perpetual succession and a common seal, and has and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
 
@@ -103,6 +130,12 @@ This Act binds the Crown.
 
 - (a) impose on the members any liability in respect of any contract, debt, or other obligation made or incurred by the Institute; or
 - (b) confer on the members any right, title, or interest in the property of the Institute.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 7 July 2010, by [section 8](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043110) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM391404"></a>
 
@@ -311,6 +344,18 @@ has the same privileges as witnesses have in a court.
 #### 18 References to Society
 
 Every reference to the Society in any enactment or document shall, unless the context otherwise requires, be read as a reference to the Institute.
+
+<a id="DLM3106812"></a>
+
+#### 18A References to Institute of Chartered Accountants of New Zealand
+
+A reference in an enactment or in a document to the Institute of Chartered Accountants of New Zealand must, unless the context otherwise requires, be read as a reference to the New Zealand Institute of Chartered Accountants.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 7 July 2010, by [section 9](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043111) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM391422"></a>
 
@@ -773,7 +818,7 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 ### 1 General
 
-This is a reprint of the Institute of Chartered Accountants of New Zealand Act 1996. It incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996. It incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -813,6 +858,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Institute of Chartered Accountants Amendment Act 2010](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043100) (2010 No 74)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
