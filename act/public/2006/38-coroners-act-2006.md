@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 29 August 2006
 
@@ -2334,10 +2334,16 @@ Every person commits an offence against this section, and is liable on summary c
 
 The Governor-General may, by Order in Council, make regulations for either or both of the following purposes:
 
-- (a) prescribing fees, allowances, and travelling allowances and expenses, for specialist advisers, witnesses, doctors, analysts, and pathologists, who perform any function under this Act or give evidence for the purposes of an inquiry conducted, or at an inquest held, under this Act:
+- (a) prescribing salaries, fees, allowances, and travelling allowances and expenses, for specialist advisers, witnesses, doctors, analysts, and pathologists, who perform any function under this Act or give evidence for the purposes of an inquiry conducted, or at an inquest held, under this Act:
 - (b) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1988 No 111 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 140(a): amended, on 7 July 2010, by [section 4](../2010/56-coroners-amendment-act-2010.md#DLM3041005) of the Coroners Amendment Act 2010 (2010 No 56).
+
+</details>
 
 <a id="DLM377898"></a>
 
@@ -2814,9 +2820,9 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 23 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2826,7 +2832,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2855,7 +2861,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2008 No 5): [section 15(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216635)
+[Coroners Amendment Act 2010](../2010/56-coroners-amendment-act-2010.md#DLM3041000) (2010 No 56)
+
+Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): [section 15(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216635)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
