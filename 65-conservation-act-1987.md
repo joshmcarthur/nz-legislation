@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 31 March 1987
 
@@ -116,8 +116,6 @@ under [Part 3B](#DLM104633) of this Act
 
 **Director-General** means the Director-General of Conservation
 
-**District Anglers Notice**
-
 **effect** has the same meaning as it has in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Fish and Game Council** means a Fish and Game Council established under [section 26P](#DLM105723) of this Act
@@ -194,8 +192,6 @@ and **lessee** has a corresponding meaning
   and **licensee** has a corresponding meaning
 
 **livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council
-
-**Management plan**
 
 **manawhenua** means customary authority exercised by an iwi or hapu or individual in an identified area
 
@@ -332,9 +328,9 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **aircraft**: the “Civil Aviation Act 1990” was substituted, on 1 September 1990, for the repealed “Civil Aviation Act 1964” pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **activity**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **amend**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **anglers notice**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **Anglers Notice**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **aquatic life**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **bed**:  inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **bed**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **certified aerodrome**:  inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **companion dog**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **concession**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -345,10 +341,10 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **contaminant**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **controlled dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) **day**: inserted,on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) **day**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **Director**: inserted, on 25 November 1994, by [section 2(1)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **District Anglers Notice**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **District Anglers Notice**: omitted,on 13 March 1996, by [section 2(1)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **District Anglers Notice**: omitted, on 13 March 1996, by [section 2(1)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **effect**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **Fish and Game Council**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **fish and game ranger**: inserted, on 25 November 1994, by [section 2(2)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
@@ -358,7 +354,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **foreshore**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **freshwater**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **freshwater fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **freshwater fisheries management plan**: inserted,on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **freshwater fisheries management plan**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **game**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **game bird habitat stamp**: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) **game hunting guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -384,7 +380,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **owner**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2(1) **permit**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) **private land**: “Te Ture Whenua Maori Act 1993” substituted, on1 July 1993, for the repealed “Maori Affairs Act 1993”.
+- Section 2(1) **private land**: “Te Ture Whenua Maori Act 1993” substituted, on 1 July 1993, for the repealed “Maori Affairs Act 1993”.
 - Section 2(1) **protected wildlife**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **protected wildlife vulnerable to dogs**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **review**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -393,7 +389,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **ship**: substituted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2(1) **sports fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **sports fish and game management plan**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **sports fishing guide**:  inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **sports fishing guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **taking**: substituted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Taupo** **fishing**:  inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -1106,12 +1102,6 @@ and during the closure no person not authorised to do so by the Director-General
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(b): amended, on 10 April 1990, by [section 8(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 14(1)(c): substituted, on 10 April 1990, by [section 8(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 14(1)(d): amended, on 10 April 1990, by [section 8(3)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 14(4): inserted, on 10 April 1990, by [section 8(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 14(5): inserted, on 10 April 1990, by [section 8(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 14(6): inserted, on 10 April 1990, by [section 8(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208321) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 14: repealed, on 1 July 1996, by [section 7(5)(a)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -1124,9 +1114,6 @@ and during the closure no person not authorised to do so by the Director-General
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1A): inserted, on 10 April 1990, by [section 9(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208323) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 15(1B): inserted, on 10 April 1990, by [section 9(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208323) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 15(3A): inserted, on 10 April 1990, by [section 9(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208323) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 15: repealed, on 1 July 1996, by [section 7(5)(a)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -1201,10 +1188,6 @@ may, subject to the conservation management strategy or conservation management 
 
 <details><summary>Amendment history</summary>
 
-- Section 17: inserted, on 30 July 1988, by section 2(1) of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 17(2): amended, on 10 April 1990, by [section 12(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208328) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17(2): amended, on 10 April 1990, by [section 12(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208328) of the Conservation Law Reform Act 1990 (1990 No 31)
-- Section 17(8): amended, on 10 April 1990, by [section 12(c)](../1990/31-conservation-law-reform-act-1990.md#DLM208328) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17: substituted, on 1 July 1996, by [section 3(1)](../1996/1-conservation-amendment-act-1996.md#DLM372891) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -1683,7 +1666,7 @@ The following provisions shall apply to the preparation and approval of draft co
 
 <details><summary>Amendment history</summary>
 
-- Section 17O: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895)of the of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17O: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895)of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17O(7): added, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
 
 </details>
@@ -1919,7 +1902,7 @@ In granting any concession, the Minister may impose such conditions as he or she
 
 - (a) the activity itself, the carrying out of the activity, and the places where it may be carried out:
 - (b) the name and full address of every person or body to whom the concession is granted and who may carry out the activity:
-- (c) The payment of rent, fees, and royalties as provided in [section 17Y](#DLM104656) of this Act:
+- (c) the payment of rent, fees, and royalties as provided in [section 17Y](#DLM104656) of this Act:
 - (d) the payment of compensation for any adverse effects of the activity on the Crown's or public interest in the land concerned, unless such compensation has been provided for in the setting of rent:
 - (e) the provision by the concessionaire of bonds—
   - (i) to cover any costs incurred by the Minister in carrying out work that the concessionaire has failed to carry out and that was required by the concession document to be carried out; or
@@ -2319,7 +2302,7 @@ Every amenity area shall be so managed—
 
 <details><summary>Amendment history</summary>
 
-- Section 23A : inserted, on 13 March 1996, by [section 8](../1996/1-conservation-amendment-act-1996.md#DLM372896) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 23A: inserted, on 13 March 1996, by [section 8](../1996/1-conservation-amendment-act-1996.md#DLM372896) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -2425,7 +2408,7 @@ the Minister may, at any time before the disposition by the Crown of the land, a
 
 <details><summary>Amendment history</summary>
 
-- Section 24A: inserted, on 10 April 1990, by section [15](../1990/31-conservation-law-reform-act-1990.md#DLM208347) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24A: inserted, on 10 April 1990, by [section 15](../1990/31-conservation-law-reform-act-1990.md#DLM208347) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 24A(1): amended, on 13 March 1996, by [section 10(1)](../1996/1-conservation-amendment-act-1996.md#DLM372898) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24A(2): inserted, on 13 March 1996, by [section 10(2)](../1996/1-conservation-amendment-act-1996.md#DLM372898) of the Conservation Amendment Act 1996 (1996 No 1).
 
@@ -2708,7 +2691,6 @@ Notwithstanding any other enactment or rule of law, where the Crown owns part of
 
 <details><summary>Amendment history</summary>
 
-- Section 24I: inserted, on 10 April 1990, by [section 15](../1990/31-conservation-law-reform-act-1990.md#DLM208347) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 24I: repealed, on 1 July 1996, by [section 15(1)](../1996/1-conservation-amendment-act-1996.md#DLM373303) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -2939,7 +2921,7 @@ unless satisfied that its retention and continued management as a stewardship ar
 
 - Section 26C: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26C(1)(ca) and Section 26C(1)(ea): inserted, on 13 March 1996, by [section 16(1)](../1996/1-conservation-amendment-act-1996.md#DLM373304) and [(2)](../1996/1-conservation-amendment-act-1996.md#DLM373304) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26C(1)(ja) and Section 26C(1)(jb): inserted, on 17 May 1993, by section 6 of 1993 No 39.
+- Section 26C(1)(ja) and Section 26C(1)(jb): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment (1993 No 39).
 
 </details>
 
@@ -3006,7 +2988,6 @@ No member of the New Zealand Fish and Game Council shall be personally liable fo
 
 - Section 26F: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26F(2)(d): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26F(4) and Section 26F(5): inserted, on 25 November 1994, by [section 10](../1994/108-conservation-amendment-act-1994.md#DLM341444) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26F(4) and Section 26F(5): repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -3041,7 +3022,7 @@ No member of the New Zealand Fish and Game Council shall be personally liable fo
 <details><summary>Amendment history</summary>
 
 - Section 26FA: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26FA: inserted, on 25 November 1994, by [section 11(1)](../1994/108-conservation-amendment-act-1994.md#DLM341445) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 26FA: substituted, on 25 November 1994, by [section 11(1)](../1994/108-conservation-amendment-act-1994.md#DLM341445) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
 
@@ -3054,7 +3035,7 @@ Subject to this Act and the terms of the warrant of appointment of any fish and 
 <details><summary>Amendment history</summary>
 
 - Section 26FB: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Sections 26FB: inserted, on 25 November 1994, by [section 11(1)](../1994/108-conservation-amendment-act-1994.md#DLM341445) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 26FB: substituted, on 25 November 1994, by [section 11(1)](../1994/108-conservation-amendment-act-1994.md#DLM341445) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
 
@@ -3393,7 +3374,6 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 <details><summary>Amendment history</summary>
 
 - Section 26S: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26S(9) and (10): inserted, on 25 November 1994, by [section 14](../1994/108-conservation-amendment-act-1994.md#DLM341448) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26S(9) and (10): repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -3589,13 +3569,14 @@ No member of a Fish and Game Council shall be personally liable for any default 
 
 (6) The powers of a Fish and Game Council shall not be affected by any vacancy in its membership, nor shall the proceedings of the Council be invalidated merely because of the subsequent discovery that some defect existed in the appointment of any member.
 
-(7) As soon as practicable after the end of its financial year and not later than 3 months thereafter, in every year of its operation, each Fish and Game Council shall call a public annual general meeting at which the Council shall present its annual report and financial statement for the period of 12 months that ended on that day.
+(7) As soon as practicable after the end of its financial year and not later than 4 months thereafter, in every year of its operation, each Fish and Game Council shall call a public annual general meeting at which the Council shall present its annual report and financial statement for the period of 12 months that ended on that day.
 
 (8) Subject to the provisions of this Act, a Fish and Game Council may regulate its procedure in such manner as it thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZD: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZD(7): amended, on 7 July 2010, by [section 4](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040705) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 - Section 26ZD(7): amended, on 25 November 1994, by [section 16](../1994/108-conservation-amendment-act-1994.md#DLM341450) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
@@ -3622,7 +3603,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZF: inserted, on 10 April 1990, by section [17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZF: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZF(2): inserted, on 13 March 1996, by [section 22](../1996/1-conservation-amendment-act-1996.md#DLM373310) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -3653,7 +3634,6 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - Section 26ZG(2): amended, on 13 March 1996, by [section 23(1)](../1996/1-conservation-amendment-act-1996.md#DLM373311) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZG(2): amended, on 1 January 2005, by [section 3(1)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(2)(a): amended, on 13 March 1996, by [section 23(2)](../1996/1-conservation-amendment-act-1996.md#DLM373311) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZG(2)(c): amended, on 13 March 1996, by [section 23(1)](../1996/1-conservation-amendment-act-1996.md#DLM373311) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZG(2)(c): substituted, on 1 January 2005, by s[ection 3(2)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(3): inserted, on 1 January 2005, by [section 3(3)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 
@@ -3687,7 +3667,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - (a) takes sports fish from any freshwater at any time, unless that person is the holder of a licence issued under this Act authorising him or her to take such fish from such waters at such time; or
 - (b) has in his or her possession any sports fish taken from any freshwater, unless the fish have been taken lawfully.
 
-(2) nothing in subsection (1) of this section shall apply to the taking of sports fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority.
+(2) Nothing in subsection (1) of this section shall apply to the taking of sports fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority.
 
 (3) Every person commits an offence and is liable to a fine not exceeding $5,000 who establishes, manages, or operates any fish hatchery for sports fish except pursuant to regulations made under this Act; but nothing in this subsection shall apply in relation to any hatchery for sports fish that is established or is being established at the commencement of this Part of this Act.
 
@@ -3768,7 +3748,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 - Section 26ZL: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZL(1): amended, on 3 June 1998, by [section 3(1)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(2): amended, on 15 November 2000, by [section 3](../2000/56-conservation-amendment-act-2000.md#DLM75778) of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 26ZL(2A): inserted, on 3 June 1998, by [section 3(2)](../1998/33-conservation-amendment-act-1998.md#DLM426406)of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(2A): inserted, on 3 June 1998, by [section 3(2)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by [section 25](../1996/1-conservation-amendment-act-1996.md#DLM373315) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -3807,8 +3787,8 @@ No competition involving the taking of sports fish shall be held unless it confo
 
 - Section 26ZM: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZM(4)(b): amended, on 17 May 2005, by [section 3](../2005/47-conservation-amendment-act-2005.md#DLM347636) of the Conservation Amendment Act 2005 (2005 No 47).
-- Section 26ZM(5): substituted, on 13 March 1996, by [section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZM(5A): inserted, on 13 March 1996, by[section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(5): substituted, on 13 March 1996, by [section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(5A): inserted, on 13 March 1996, by[section 26(1)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26ZM(7): inserted, on 13 March 1996, by [section 26(2)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -3828,7 +3808,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 <details><summary>Amendment history</summary>
 
 - Section 26ZN: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZN: substituted, on 13 March 1996, by[section 27](../1996/1-conservation-amendment-act-1996.md#DLM373317)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZN: substituted, on 13 March 1996, by[section 27](../1996/1-conservation-amendment-act-1996.md#DLM373317) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -3869,7 +3849,7 @@ No competition involving the taking of sports fish shall be held unless it confo
 <details><summary>Amendment history</summary>
 
 - Section 26ZP: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZP(1): amended, on 3 June 1998, by [section 3(1)](../1998/33-conservation-amendment-act-1998.md#DLM426406)of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZP(1): amended, on 3 June 1998, by [section 3(1)](../1998/33-conservation-amendment-act-1998.md#DLM426406) of the Conservation Amendment Act 1998 (1998 No 33).
 
 </details>
 
@@ -3889,7 +3869,7 @@ Provided that nothing in this subsection applies to sports fish taken legally pu
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZQ: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZQ: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZQ(1A): inserted, on 13 March 1996, by [section 29](../1996/1-conservation-amendment-act-1996.md#DLM373319) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -3926,7 +3906,7 @@ Provided that nothing in this subsection applies to sports fish taken legally pu
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZQA: inserted, on 15 November 2000, by [section 4](../2000/56-conservation-amendment-act-2000.md#DLM75779)of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 26ZQA: inserted, on 15 November 2000, by [section 4](../2000/56-conservation-amendment-act-2000.md#DLM75779) of the Conservation Amendment Act 2000 (2000 No 56).
 
 </details>
 
@@ -3936,17 +3916,18 @@ Provided that nothing in this subsection applies to sports fish taken legally pu
 
 (1) Every person commits an offence who, for the purpose of taking or destroying any freshwater fish, uses in any water any hazardous substance, narcotic substance, or any electric fishing device.
 
-(2) Subsection (1) of this section shall not apply to actions taken by a warranted officer or any person authorised in writing by the Director-General.
+(2) Subsection (1) does not apply to actions taken by—
+
+- (a) a warranted officer or a fish and game ranger; or
+- (b) any person authorised in writing for the purpose by the Director-General, the Director, or the appropriate Fish and Game Council.
 
 (3) In this section, the term **hazardous substance** has the same meaning as in section 2 of the Hazardous Substances and New Organisms Act 1996.
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZR: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZR(1): amended, on 13 March 1996, by [section 30(1)](../1996/1-conservation-amendment-act-1996.md#DLM373320)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZR(2): substituted, on 25 November 1994, by [section 18](../1994/108-conservation-amendment-act-1994.md#DLM341452)of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 26ZR(2): amended, on 13 March 1996, by [section 30(2)](../1996/1-conservation-amendment-act-1996.md#DLM373320) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZR: substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30)..
+- Section 26ZR: substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 26ZR(1): amended, on 13 March 1996, by [section 30(1)](../1996/1-conservation-amendment-act-1996.md#DLM373320) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZR(2): substituted, on 7 July 2010, by [section 5](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040706) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 
 </details>
 
@@ -4377,7 +4358,7 @@ that warranted officer or other person may seize that dog.
 
 (3) Where a dog which is not registered under the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) but which ought to be so registered is held by the Department under subsection (1)(b) of this section, no offence is committed against [section 42](../1996/13-dog-control-act-1996.md#DLM375173) of that Act by the person holding the dog under subsection (1)(b) of this section.
 
-(4) Except as provided in subsection (1)(c) of this section, nothing in s[ection 69](../1996/13-dog-control-act-1996.md#DLM375442) of the Dog Control Act 1996 affects or limits the provisions of this section.
+(4) Except as provided in subsection (1)(c) of this section, nothing in [section 69](../1996/13-dog-control-act-1996.md#DLM375442) of the Dog Control Act 1996 affects or limits the provisions of this section.
 
 <details><summary>Amendment history</summary>
 
@@ -4447,16 +4428,18 @@ Every person commits an offence against this Act and is liable on summary convic
 
 #### 26ZZQ Dogs causing serious injury to protected wildlife
 
-The owner of any dog that, in any controlled dog area or open dog area, attacks any protected wildlife and causes—
+(1) A person commits an offence if the person is the owner, or a person in charge, of a dog that attacks protected wildlife in a controlled dog area or an open dog area and causes—
 
-- (a) the death of any protected wildlife; or
-- (b) such injury to any protected wildlife that it becomes necessary to destroy the animal to terminate its suffering,—
+- (a) the death of protected wildlife; or
+- (b) injury to protected wildlife so that it becomes necessary to destroy the wildlife to end its suffering.
 
-commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000, or both, and the Court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
+(2) The person is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000, or both.
+
+(3) The court must, on convicting the person, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
 
 <details><summary>Amendment history</summary>
 
-- Section 26ZZQ: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZQ: substituted, on 7 July 2010, by [section 6](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040707) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 
 </details>
 
@@ -4613,7 +4596,7 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 - (aa) in accordance with an access arrangement under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); or
 - (b) in accordance with a lease or licence granted before the commencement of this Act; or
 - (c) *\[Repealed\]*
-- (ca) Pursuant to subsection (5) or subsection (6) of [section 24H](#DLM104939) of this Act; or
+- (ca) pursuant to subsection (5) or subsection (6) of [section 24H](#DLM104939) of this Act; or
 - (d) *\[Repealed\]*
 
 (2) The Director-General may authorise any person to take on or from a conservation area any plant intended to be used for traditional Maori purposes.
@@ -4631,12 +4614,11 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1)(a): substituted, and subsection (1)(aa)inserted, on 1 July 1996, by [section 32(1)](../1996/1-conservation-amendment-act-1996.md#DLM373322)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(1)(c): substituted, on 10 April 1990, and Section 30(ca): inserted, on 10 April 1990, by [section 19(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208721)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)(c): repealed, on 1 July 1996, by [section 32(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373322)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(1)(d): repealed, on 1 July 1996, by [section 32(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373322)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 30(4): amended, on 10 April 1990, by [section 19(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208721)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(5)(a): substituted, on 10 April 1990, by [section 19(3)](../1990/31-conservation-law-reform-act-1990.md#DLM208721) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): substituted, and subsection (1)(aa)inserted, on 1 July 1996, by [section 32(1)](../1996/1-conservation-amendment-act-1996.md#DLM373322) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(c): substituted, on 10 April 1990, and Section 30(ca): inserted, on 10 April 1990, by [section 19(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208721) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(c): repealed, on 1 July 1996, by [section 32(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373322) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(1)(d): repealed, on 1 July 1996, by [section 32(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373322) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 30(4): amended, on 10 April 1990, by [section 19(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208721) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(5): repealed, on 1 July 1996, by [section 32(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373322) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 30(6): inserted, on 10 April 1990, by [section 19(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208721) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -4648,8 +4630,6 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 
 <details><summary>Amendment history</summary>
 
-- Section 31(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393)of the Resource Management Act 1991 (1991 No 69).
-- Section 31(3): inserted, on 10 April 1990, by[section 20](../1990/31-conservation-law-reform-act-1990.md#DLM208723)of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 31: repealed, on 1 July 1996, by [section 15(1)](../1996/1-conservation-amendment-act-1996.md#DLM373303) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -4662,7 +4642,7 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 
 <details><summary>Amendment history</summary>
 
-- Sections 32: repealed, on 1 July 1996, by [section 15(1)](../1996/1-conservation-amendment-act-1996.md#DLM373303) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 32: repealed, on 1 July 1996, by [section 15(1)](../1996/1-conservation-amendment-act-1996.md#DLM373303) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -4680,8 +4660,8 @@ The Minister may enter into any agreement, contract, or arrangement of any kind 
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)of the Public Finance Act 1989 (1989 No 44).
-- Section 33(3): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)of the Public Finance Act 1989 (1989 No 44).
+- Section 33(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 33(3): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -4735,7 +4715,7 @@ A local authority may make contributions out of its general fund or account for 
 
 <details><summary>Amendment history</summary>
 
-- Section 37: amended, on 1 July 1996, by [section 33](../1996/1-conservation-amendment-act-1996.md#DLM373323)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 37: amended, on 1 July 1996, by [section 33](../1996/1-conservation-amendment-act-1996.md#DLM373323) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -4813,21 +4793,21 @@ issue permits for hunting in the area or any specified part of it.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(1): amended, on 1 July 1996, by [section 34(1)](../1996/1-conservation-amendment-act-1996.md#DLM373324)of the Conservation Amendment act 1996 (1996 No 1).
-- Section 39(1)(b): amended, on 13 March 1996, by [section 34(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373324)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1): amended, on 1 July 1996, by [section 34(1)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment act 1996 (1996 No 1).
+- Section 39(1)(b): amended, on 13 March 1996, by [section 34(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ba): inserted, on 1 July 1996, by [section 34(3)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ca): inserted, on 1 July 1996, by [section 34(4)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ga): inserted, on 30 July 1988, by section 2(2) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 39(1)(ga): substituted on 13 March 1996, by [section 34(5)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(h) : amended, on 13 March 1996, by [section 34(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(3): amended, on 13 March 1996, by [section 34(6)](../1996/1-conservation-amendment-act-1996.md#DLM373324)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(3): amended, on 13 March 1996, by [section 34(6)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(4): inserted, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(4): amended, on 13 March 1996, by [section 34(7)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): inserted, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726)of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(5): substituted, on 13 March 1996, by [section 34(8)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): inserted, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 39(6): amended, on 13 March 1996, by [section 34(9)](../1996/1-conservation-amendment-act-1996.md#DLM373324)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393)of the Resource Management Act 1991 (1991 No 69).
+- Section 39(6): amended, on 13 March 1996, by [section 34(9)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(6): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 39(7): inserted, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -4864,9 +4844,9 @@ issue permits for hunting in the area or any specified part of it.
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1)(a): amended, on 10 April 1990, by [section 23(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208728)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(a): amended, on 10 April 1990, by [section 23(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(b): amended, on 10 April 1990, by [section 23(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(c): amended, on 10 April 1990, by [section 23(1)(c)](../1990/31-conservation-law-reform-act-1990.md#DLM208728)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(c): amended, on 10 April 1990, by [section 23(1)(c)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(4A): inserted, on 10 April 1990, by [section 23(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(4B): inserted, on 10 April 1990, by [section 23(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(5): amended, on 10 April 1990, by [section 23(3)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -4887,10 +4867,10 @@ Every person commits an offence who—
 
 <details><summary>Amendment history</summary>
 
-- Section 41: Title: amended, on 25 November 1994, by [section 19](../1994/108-conservation-amendment-act-1994.md#DLM341453)of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 41: Title: amended, on 25 November 1994, by [section 19](../1994/108-conservation-amendment-act-1994.md#DLM341453) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 41: amended, on 25 November 1994, by [section 19(a)](../1994/108-conservation-amendment-act-1994.md#DLM341453) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 41(a): amended, on 25 November 1994, by [section 19(b)](../1994/108-conservation-amendment-act-1994.md#DLM341453) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 41(d): amended, on 25 November 1994, by [section 19(d)](../1994/108-conservation-amendment-act-1994.md#DLM341453)of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 41(d): amended, on 25 November 1994, by [section 19(d)](../1994/108-conservation-amendment-act-1994.md#DLM341453) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
 
@@ -5018,11 +4998,11 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 46(5)(a): amended, on 10 April 1990, by [section 26(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208733)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(5)(b): amended, on 10 April 1990, by [section 26(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208733)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(6): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(6)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(7A): inserted, on 10 April 1990, by [section 26(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208733)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)(a): amended, on 10 April 1990, by [section 26(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)(b): amended, on 10 April 1990, by [section 26(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(6): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(6)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(7A): inserted, on 10 April 1990, by [section 26(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(7A)(b): amended, on 13 March 1996, by [section 35](../1996/1-conservation-amendment-act-1996.md#DLM373325) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -5072,7 +5052,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 - Section 48: substituted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 48(1)(m): amended, on 15 November 2000, by [section 5](../2000/56-conservation-amendment-act-2000.md#DLM75782) of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 48(2): amended, on 25 November 1994, by [section 22](../1994/108-conservation-amendment-act-1994.md#DLM341456)of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48(2): amended, on 25 November 1994, by [section 22](../1994/108-conservation-amendment-act-1994.md#DLM341456) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
 
@@ -5127,17 +5107,17 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 48A: inserted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 48A(1)(c): amended, on 13 March 1996, by [section 36(1)](../1996/1-conservation-amendment-act-1996.md#DLM373326)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(d): amended, on 13 March 1996, by [section 26(1)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(e): amended, on 13 March 1996, by [section 26(1)(c)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(f): amended, on 13 March 1996, by [section 26(1)(d)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A: inserted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48A(1)(c): amended, on 13 March 1996, by [section 36(1)](../1996/1-conservation-amendment-act-1996.md#DLM373326) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(d): amended, on 13 March 1996, by [section 26(1)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(e): amended, on 13 March 1996, by [section 26(1)(c)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)(f): amended, on 13 March 1996, by [section 26(1)(d)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)(i): amended, on 13 March 1996, by [section 26(1)(e)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(l): substituted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)of the Electricity Act 1992 (1992 No 122).
-- Section 48A(1)(l)(iv): substituted, on 25 November 1994, by [section 23](../1994/108-conservation-amendment-act-1994.md#DLM341457)of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 48A(1)(q): substituted, on 13 March 1996, by [section 26(2)](../1996/1-conservation-amendment-act-1996.md#DLM373316)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(2A) : inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
-- Section 48A(2B) : inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
+- Section 48A(1)(l): substituted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Section 48A(1)(l)(iv): substituted, on 25 November 1994, by [section 23](../1994/108-conservation-amendment-act-1994.md#DLM341457) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48A(1)(q): substituted, on 13 March 1996, by [section 26(2)](../1996/1-conservation-amendment-act-1996.md#DLM373316) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
+- Section 48A(2B): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
 
 </details>
 
@@ -5162,7 +5142,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 48B: inserted, on 1 October 1998, by [section 305(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430218)of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97)..
+- Section 48B: inserted, on 1 October 1998, by [section 305(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430218) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
 
 </details>
 
@@ -5212,7 +5192,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 50A: inserted, on 10 April 1990, by [section 28](../1990/31-conservation-law-reform-act-1990.md#DLM208738)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 50A: inserted, on 10 April 1990, by [section 28](../1990/31-conservation-law-reform-act-1990.md#DLM208738) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -5230,7 +5210,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 51: substituted, on 1 July 1996, by [section 37](../1996/1-conservation-amendment-act-1996.md#DLM373327)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 51: substituted, on 1 July 1996, by [section 37](../1996/1-conservation-amendment-act-1996.md#DLM373327) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -5293,10 +5273,10 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 - Section 53(2): amended, on 15 November 2000, by section 6 of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 53(2)(e): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117) .
-- Section 53(2)(j): repealed, on 13 March 1996, by [section 38(1)](../1996/1-conservation-amendment-act-1996.md#DLM373328)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 53(3): inserted, on 10 April 1990, by [section 29](../1990/31-conservation-law-reform-act-1990.md#DLM208740)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 53(3)(a): amended, on 13 March 1996, by [section 38(2)](../1996/1-conservation-amendment-act-1996.md#DLM373328)of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 53(3)(ea): inserted, on 13 March 1996, by [section 38(3)](../1996/1-conservation-amendment-act-1996.md#DLM373328)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(2)(j): repealed, on 13 March 1996, by [section 38(1)](../1996/1-conservation-amendment-act-1996.md#DLM373328) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(3): inserted, on 10 April 1990, by [section 29](../1990/31-conservation-law-reform-act-1990.md#DLM208740) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 53(3)(a): amended, on 13 March 1996, by [section 38(2)](../1996/1-conservation-amendment-act-1996.md#DLM373328) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 53(3)(ea): inserted, on 13 March 1996, by [section 38(3)](../1996/1-conservation-amendment-act-1996.md#DLM373328) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 53(3)(g): substituted, on 26 August 1993, by section 2 of the Conservation Amendment Act (No 2) 1993 (1993 No 97).
 - Section 53(4): inserted, on 10 April 1990, by [section 29](../1990/31-conservation-law-reform-act-1990.md#DLM208740) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 53(4): substituted, on 13 March 1996, by [section 38(4)](../1996/1-conservation-amendment-act-1996.md#DLM373328) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -5379,8 +5359,8 @@ the Director-General, the Authority, or the Board, as the case may be, may exerc
 
 <details><summary>Amendment history</summary>
 
-- Section 57(1): substituted, and Section 57(1A): inserted, on 1 April 1987, by [section 30(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208741)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 57(2): amended, on 1 April 1987, by [section 30(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208741)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(1): substituted, and Section 57(1A): inserted, on 1 April 1987, by [section 30(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208741) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(2): amended, on 1 April 1987, by [section 30(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208741) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(3)(c): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).
 
 </details>
@@ -5457,9 +5437,9 @@ every person to whom any powers are delegated under subsection (1) of this secti
 <details><summary>Amendment history</summary>
 
 - Section 59(1) and Section 59(3)(c): amended, on 1 April 1988, by section 90(a) of the State Sector Act 1988 (1988 No 22).
-- Section 59(3A): inserted, on 10 April 1990, by[section 31(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208742)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 59(7): amended, on 1 April 1988, by [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)of the State Sector Act 1988 (1988 No 22).
-- Section 59(9): amended, on 10 April 1990, by [section 31(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208742)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 59(3A): inserted, on 10 April 1990, by[section 31(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 59(7): amended, on 1 April 1988, by [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 22).
+- Section 59(9): amended, on 10 April 1990, by [section 31(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -5595,7 +5575,7 @@ the grantor may refuse to take or undertake the action (or, as the case requires
 
 - Section 60D: inserted, on 30 July 1988, by section 3 of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 60D(1)(a): amended, on 1 July 1996, by [section 41(a)](../1996/1-conservation-amendment-act-1996.md#DLM373331) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 60D(1)(a)(i): amended, on 25 November 1994, by [section 24](../1994/108-conservation-amendment-act-1994.md#DLM341458)of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 60D(1)(a)(i): amended, on 25 November 1994, by [section 24](../1994/108-conservation-amendment-act-1994.md#DLM341458) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 60D(1)(b)(i): amended, on 1 July 1996, by [section 41(b)](../1996/1-conservation-amendment-act-1996.md#DLM373331) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -5714,7 +5694,7 @@ all land that is deemed by this section to be a conservation park, a wilderness 
 - Section 61(4)(d): substituted, on 30 July 1988, by section 2(4) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 61(6): amended, on 30 July 1988, by section 2(5) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 616(d): substituted, on 30 July 1988, by section 2(5) of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 61(6A) and Section 61(6B): inserted, on 25 October 1989, by [section 44(3)](../1989/99-crown-forest-assets-act-1989.md#DLM192380)of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 61(6A) and Section 61(6B): inserted, on 25 October 1989, by [section 44(3)](../1989/99-crown-forest-assets-act-1989.md#DLM192380) of the Crown Forest Assets Act 1989 (1989 No 99).
 - Section 61(9) and Section 61(10): inserted, on 30 July 1988, by section 2(6) of the Conservation Amendment Act 1988 (1988 No 131).
 - Section 61(10): amended, on 1 July 1996, by [section 42](../1996/1-conservation-amendment-act-1996.md#DLM373332) of the Conservation Amendment Act 1996 (1996 No 1).
 
@@ -5811,12 +5791,12 @@ is held for the purpose of an ecological area under [section 21](#DLM104688) or 
 
 <details><summary>Amendment history</summary>
 
-- Section 64(4): substituted and Section 64A was inserted, on 10 April 1990, by [section 33](../1990/31-conservation-law-reform-act-1990.md#DLM208744)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 64(4): substituted and Section 64A was inserted, on 10 April 1990, by [section 33](../1990/31-conservation-law-reform-act-1990.md#DLM208744) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 64(4)(b): amended, on 13 March 1996, by [section 45(1)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1) .
-- Section 64(4A): amended, on 13 March 1996, by [section 45(1)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373335)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(4A): amended, on 13 March 1996, by [section 45(1)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): further amended, on 13 March 1996, by [section 45(2)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
-- Section 64(5): inserted, on 13 March 1996, by [section 45(2)](../1996/1-conservation-amendment-act-1996.md#DLM373335)of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(5): inserted, on 13 March 1996, by [section 45(2)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
 
@@ -5924,7 +5904,7 @@ to the Minister of, Secretary for, or Department of Internal Affairs shall be re
 
 - (a) the Minister; or
 - (b) the Minister and the Minister of Transport jointly; or
-- (c) The Minister of Transport on the recommendation of the Minister; or
+- (c) the Minister of Transport on the recommendation of the Minister; or
 - (d) the Minister of Transport after consultation with the Minister; or
 - (e) the Minister after consultation with the Minister of Transport,—
 
@@ -5938,7 +5918,7 @@ Provided that any change in requirements as to any consent, renewal, amendment, 
 
 - Section 65(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 65(5): substituted, on 10 April 1990, by [section 35(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208747) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 65(12): substituted, on 10 April 1990, by[section 35(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208747)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 65(12): substituted, on 10 April 1990, by[section 35(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208747) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 65(14): inserted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 
 </details>
@@ -5950,7 +5930,6 @@ Provided that any change in requirements as to any consent, renewal, amendment, 
 [s 6](#DLM104081)
 
 - [Canterbury Provincial Buildings Vesting Act 1928](../1928/38-canterbury-provincial-buildings-vesting-act-1928.md#DLM205653)
-- [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md): [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 - [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777)
 - [Kapiti Island Public Reserve Act 1897](../1897/28-kapiti-island-public-reserve-act-1897.md#DLM134246)
 - [Lake Wanaka Preservation Act 1973](../1973/107-lake-wanaka-preservation-act-1973.md#DLM411130)
@@ -5975,21 +5954,22 @@ Provided that any change in requirements as to any consent, renewal, amendment, 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 7 July 2010, by [section 7](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040709) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 - Foreshore and Seabed Endowment Revesting Act 1991: inserted, on 3 October 1991, by section 12 of the Foreshore and Seabed Endowment Revesting Act 1991 (1991 No 103).
-- Foreshore and Seabed Endowment Revesting Act 1991: omitted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Foreshore and Seabed Endowment Revesting Act 1991: omitted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Harbour Boards Dry Land Endowment Revesting Act 1991: inserted, on 3 October 1991, by [section 14](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM249317) of the Harbour Boards Dry Land Endowment Revesting Act 1991 (1991 No 104).
-- Hauraki Gulf Maritime Park Act 1967: omitted, on 19 July 1990, by [section 38](../1990/31-conservation-law-reform-act-1990.md#DLM208751)of the Conservation Law Reform Act 1990 (1990 No 31).
-- Historic Places Act 1993: substituted for the Historic Places Act 1980, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)of the Historic Places Act 1993 (1993 No 38).
+- Hauraki Gulf Maritime Park Act 1967: omitted, on 19 July 1990, by [section 38](../1990/31-conservation-law-reform-act-1990.md#DLM208751) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Historic Places Act 1993: substituted for the Historic Places Act 1980, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Historic Places Act 1993: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Nature Conservation Council Act 1962: omitted, on 19 July 1990, by [section 38](../1990/31-conservation-law-reform-act-1990.md#DLM208751)of the Conservation Law Reform Act 1990 (1990 No 31).
+- Nature Conservation Council Act 1962: omitted, on 19 July 1990, by [section 38](../1990/31-conservation-law-reform-act-1990.md#DLM208751) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 New Zealand Walkways Act 1990: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - New Zealand Walkways Act 1990: substituted, on 10 April 1990, for the New Zealand Walkways Act 1975 by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) of the New Zealand Walkways Act 1990 (1990 No 32).
-- Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998: inserted, on 1 June 1998, by [section 15](../1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425391)of the Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998 (1998 No 16).
-- Sand Drift Act 1908: repealed, on 22 October 2003, by [section 4](../2003/65-conservation-amendment-act-2003.md#DLM216552)of the Conservation Amendment Act 2003 (2003 No 65).
+- Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998: inserted, on 1 June 1998, by [section 15](../1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425391) of the Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998 (1998 No 16).
+- Sand Drift Act 1908: repealed, on 22 October 2003, by [section 4](../2003/65-conservation-amendment-act-2003.md#DLM216552) of the Conservation Amendment Act 2003 (2003 No 65).
 - Sugar Loaf Islands Marine Protected Area Act 1991: inserted, on 21 March 1991, by [section 12](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228919) of the Sugar Loaf Islands Marine Protected Area Act 1991 (1991 No 8).
 - Trade in Endangered Species Act 1989: inserted, on 1 June 1989, by [section 55](../1989/18-trade-in-endangered-species-act-1989.md#DLM147046) of the Trade in Endangered Species Act 1989 (1989 No 18).
-- Tutae-Ka-Wetoweto Forest Act 2001: inserted, on 9 October 2001, by [section 14](../2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99452)of the Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48).
-- Waitutu Block Settlement Act 1997: inserted, on 21 December 1997, by [section 18](../1997/84-waitutu-block-settlement-act-1997.md#DLM413966)of the Waitutu Block Settlement Act 1997 (1997 No 84).
+- Tutae-Ka-Wetoweto Forest Act 2001: inserted, on 9 October 2001, by [section 14](../2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99452) of the Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48).
+- Waitutu Block Settlement Act 1997: inserted, on 21 December 1997, by [section 18](../1997/84-waitutu-block-settlement-act-1997.md#DLM413966) of the Waitutu Block Settlement Act 1997 (1997 No 84).
 
 </details>
 
@@ -6301,9 +6281,9 @@ Provided that any change in requirements as to any consent, renewal, amendment, 
 
 <details><summary>Amendment history</summary>
 
-- Maori Affairs Act 1953: omittedon 1 July 1993by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
-- Reserves and Other Lands Disposal Act 1954 : omittedon 19 July 1990by [section 41(g)](../1990/31-conservation-law-reform-act-1990.md#DLM208757)of the Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
-- Mining Act 1971: omitted, on 1 April 1993, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Maori Affairs Act 1953: omittedon 1 July 1993 by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+- Reserves and Other Lands Disposal Act 1954: omittedon 19 July 1990 by [section 41(g)](../1990/31-conservation-law-reform-act-1990.md#DLM208757) of the Reserves and Other Lands Disposal Amendment Act 1990 (1990 No 31).
+- Mining Act 1971: omitted, on 1 April 1993, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
 - Schedule 2: amended, on 1 February 1990, by section 8(c) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
@@ -6312,45 +6292,197 @@ Provided that any change in requirements as to any consent, renewal, amendment, 
 
 ## Schedule 3 Consequential amendments to regulations
 
-Section [65](#DLM106995)
+[s 65](#DLM106995)
 
-| Regulation Amended | Amendment |
-| --- | --- |
-| The [Land Act Regulations 1949](../../../secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md#DLM4007) (SR 1949/37) | By omitting the word “Commissioner”, wherever it appears, and substituting, in each case, the words “Director-General of Conservation”. |
-| The [Wildlife Regulations 1955](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md#DLM8734) (SR 1962/199) | By omitting the word “Secretary”, wherever it appears, and substituting, in each case, the word “Director-General”. |
-| The [Little Shag Notice 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md) (SR 1955/181) | By omitting from clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md) the words “Secretary for Internal Affairs”, and substituting the words “Director-General of Conservation”.<br>By omitting from clause [7(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md) the words “Secretary for Internal Affairs” and substituting, respectively, the words “Director- General of Conservation” and “Director-General”. |
-| The Council of North Island Acclimatisation Societies Regulations 1959 (SR 1959/73) | By omitting from regulations 5(e), 9(2), and 10(1) the words “Secretary for Internal Affairs”, and substituting in each case, the words “Director-General of Conservation”. |
-| The [Wildlife Sanctuary/Sulphur Point, Lake Rotorua Order 1964](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20712) (SR 1964/201) | By omitting from the definition in clause [2](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20718) of the term **Department** the words “Internal Affairs”, and substituting the word “Conservation”.<br>By inserting in clause [2](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20718), after the definition of the term **Department**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20718) of the term **Secretary**.<br>By omitting the word “Secretary”, wherever it appears, and substituting, in each case, the expression “Director-General”.<br>By omitting the words “the Wildlife Branch of”, wherever they appear.<br>By omitting from clause [4(a)](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20733) the words “Conservator of Wildlife at Rotorua”, and substituting the expression “Director-General”. |
-| The [Wildlife Sanctuary (Aldermen Islands) Order 1965](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22334) (SR 1965/81) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22339), after the definition of the term **The Act**,the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22339) of the term **Secretary**.<br>By omitting from clauses [4(e)](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22351) and [5](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22354) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The [Wildlife Sanctuary (Karewa Island) Order 1965](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22361) (SR 1965/182) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22366), after the definition of the term **The Act** the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22366) of the term **Secretary**.<br>By omitting from clauses [4(c)](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22378) and [5](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22380) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The [Wildlife Sanctuary (Mokohinau Islands) Order 1965](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22387) (SR 1963/183) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22392), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22392) of the term **Secretary**.<br>By omitting from clauses [4(d)](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22804) and [5](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22807) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The [Wildlife Sanctuary (Otamatou Rocks) Order 1965](../../../secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md#DLM22814) (SR 1965/184) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md#DLM22819), after the definition of the term **Closed period**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md#DLM22819) of the term **Secretary**.<br>By omitting the word “Secretary” wherever it appears, and substituting, in each case, the expression “Director-General”. |
-| The [Wildlife Sanctuary (Trio Islands) Order 1965](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22844) (SR 1963/1985) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22849), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22849) of the term **Secretary**.<br>By omitting from clauses [4(d)](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22861) and [5](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22863) the word **Secretary**, and substituting, in each case, the expression “Director-General”. |
-| The Wildlife Sanctuary (Stephens Island) Order 1966 (SR 1966/63) |  |
-| The [Wildlife Sanctuary (White Rocks, Duffers Reef, and Sentinel Rock) Order 1966](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24415) (SR 1966/131) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24421), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24421) of the term **Secretary**.<br>By omitting from clauses [4(c)](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24431) and [5](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24433) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The Lake Rotorua (Motutara) Wildlife Refuge Order 1967 (SR 1967/53) | By omitting from clause 3 the words “Secretary for Internal Affairs”, and substituting the words “Director-General of Conservation”. |
-| The [Lake Rotomahana Wildlife Refuge Order 1967](../../../secondary-legislation/pco-drafted/1967/198-lake-rotomahana-wildlife-refuge-order-1967.md#DLM26912) (SR 1967/198) | By omitting from clause 3 the words “Secretary for Internal Affairs”, and substituting the words “Director-General of Conservation”. |
-| The [Lake Grasmere Wildlife Refuge Order 1968](../../../secondary-legislation/pco-drafted/1968/145-lake-grasmere-wildlife-refuge-order-1968.md#DLM29205) (SR 1968/145) | By omitting from clause [3](../../../secondary-legislation/pco-drafted/1968/145-lake-grasmere-wildlife-refuge-order-1968.md#DLM29211) the words “Secretary for Internal Affairs”, and substituting the words “Director-General of Conservation”. |
-| The [Wildlife Sanctuary (Motunau Island) Order 1969](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31319) (SR 1969/165) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31325), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31325) of the term **Secretary**.<br>By omitting from clauses [4(e)](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31336) and [5](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31339) the word “Secretary”, and substituting, in each case, the expression “Director-General”.<br>By omitting from the proviso to clause [5(a)](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31339) the words “Internal Affairs”, and substituting the word “Conservation”. |
-| The [Wildlife Sanctuary (the Brothers Islands) Order 1970](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32152) (SR 1970/87) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32157), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32157) of the term **Secretary**.<br>By omitting from clauses [4(e)](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32171) and [5](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32173) the word “Secretary” and substituting, in each case, the expression “Director-General”. |
-| The [Buller River Mouth Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md#DLM41187) (SR 1973/272) | By omitting from clause [3](../../../secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md#DLM41193) the words: “Secretary for Internal Affairs” and “Secretary”, and substituting, respectively, the words “Director- General of Conservation” and “Director- General”. |
-| The [Hart's Creek Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/273-harts-creek-wildlife-refuge-order-1973.md#DLM41501) (SR 1973/273) | By omitting from clause [3](../../../secondary-legislation/pco-drafted/1973/273-harts-creek-wildlife-refuge-order-1973.md#DLM41507) the words “Secretary for Internal Affairs” and “Secretary” and substituting, respectively, the words “Director-General of Conservation” and “Director- General”. |
-| The [Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274) | By omitting from clause [3](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41520) the words “Secretary for Internal Affairs” and “Secretary”, and substituting, respectively, the words “Director-General of Conservation” and “Director- General”. |
-| The [Hawksbury Lagoon Wildlife Refuge Order 1974](../../../secondary-legislation/pco-drafted/1974/28-hawksbury-lagoon-wildlife-refuge-order-1974.md#DLM42013) (SR 1974/28) | By omitting from clause [3](../../../secondary-legislation/pco-drafted/1974/28-hawksbury-lagoon-wildlife-refuge-order-1974.md#DLM42019) the words “Secretary for Internal Affairs” and “Secretary”, and substituting, respectively, the words “Director-General of Conservation” and “Director- General”. |
-| The [Wildlife Sanctuary (Whangamata Islands) Order 1976](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53806) (SR 1976/301) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53811), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53811) of the term **Secretary**.<br>By omitting from clauses [4(e)](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53823) and [5](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53826) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The [Chatham Islands (Wildlife) Notice 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/106-chatham-islands-wildlife-notice-1977.md) (SR 1977/106) | By omitting from clause [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/106-chatham-islands-wildlife-notice-1977.md) the word “Secretary”, in each place that it occurs, and substituting, in each case, the expression “Director- General”. |
-| The [Titi (Muttonbird) Island Regulations 1978](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61920) (SR 1978/59) | By repealing the definition in regulation [2](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61925) of the term **Commissioner**.<br>By inserting in regulation [2](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61925), after the definition of the term **Crown island**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By omitting the word “Commissioner”, wherever it appears, and substituting, in each case, the words “Director- General”. |
-| The Council of South Island Acclimatisation Societies Regulations 1978 (SR 1978/281) | By omitting the words “Department of Internal Affairs” and “Secretary for Internal Affairs”, wherever they appear, and substituting, respectively, the words “Department of Conservation” and “Director- General of Conservation”. |
-| The [Wildlife Sanctuary (Taiaroa Head Foreshore) Order 1979](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66659) (SR 1979/146) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66664), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66664) of the term **Secretary**.<br>By omitting from clauses [4(c)](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66674) and [5](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66676) the word “Secretary”, and substituting, in each case, the expression “Director-General”. |
-| The Central North Island Wildlife Conservancy Council Regulations 1980 (SR 1980/48) | By omitting from the definition in regulation 2 of the term **Department** the words “Internal Affairs”, and substituting the word “Conservation”.<br>By omitting from subclauses (4) and (5) of regulation 3 the words “Secretary for Internal Affairs”, in each place that they occur, and substituting, in each case, the words “Director-General of Conservation”.<br>By revoking regulation 5(b), and substituting the following paragraph:<br>- (b) Two officers of the Department designated by the Director-General of Conservation<br>.<br>By revoking regulation 9(1), and substituting the following subclause:<br>(1) In the absence from any meeting of the Council of either of the officers of the Department designated by the Director- General of Conservation, the designated officer may, subject to any general or specific direction given by the Director-General, authorise another officer of the Department to attend in his place.<br>.<br>By omitting from regulation 10(10) the words “Secretary for Internal Affairs”, and substituting the expression “Director-General of Conservation”.<br>By omitting from paragraphs (b) and (c) of regulation 11(1) the words “Internal Affairs”, and substituting the word “Conservation”.<br>By omitting from regulations 12(4), 14(2), 15(1)(g), 16(4), and 17(3), and the proviso to regulation 14(2), the words “Secretary for Internal Affairs”, in each place where they appear, and substituting, in each case, the words “Director-General of Conservation”.<br>By omitting from subclauses (2) and (4) of regulation 17 the words “Internal Affairs”, in each place where they appear, and substituting, in each case, the word “Conservation”. |
-| The [Wildlife Sanctuary (Gannet Island) Order 1980](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69238) (SR 1980/90) | By inserting in clause [2](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69243), after the definition of the term **The Act**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in clause [2](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69243) of the term **Secretary**.<br>By omitting from clauses [4(e)](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69253) and [5](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69256) the word “Secretary”, and substituting, in each case, the expression “Director-General”.<br>By omitting from the proviso to clause [5(a)](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69256) the words “Internal Affairs”, and substituting the word “Conservation”. |
-| The [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM92491) (SR 1983/277) | By omitting from the proviso to regulation [16](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93220) and from regulation [18(1)](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93225) the words “Internal Affairs”, and substituting the word “Conservation”. |
-| The [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755) (SR 1983/278) | By omitting from paragraph (a) of the definition in regulation [2](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93760) of the term **fish farm** the words “Internal Affairs”, and substituting the word “Conservation”. |
-| The Taupo Fishing Regulations 1984 (SR 1984/347) | By inserting in regulation 2(1), after the definition of the term **Day**, the following definition:<br>**Director-General** means the Director-General of Conservation<br>.<br>By revoking the definition in regulation 2(1) of the term **Secretary**.<br>By omitting the words “Secretary” and “Conservator”, wherever they appear, and substituting, in each case the expression “Director- General”. |
+<a id="DLM2943542"></a>
+
+#### Buller River Mouth Wildlife Refuge Order 1973 (SR 1973/272)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md#DLM41187)*
+
+<a id="DLM2943543"></a>
+
+#### Central North Island Wildlife Conservancy Council Regulations 1980 (SR 1980/48)
+
+*Amendments incorporated in the regulation*
+
+<a id="DLM2943544"></a>
+
+#### Chatham Islands (Wildlife) Notice 1977 (SR 1977/106)
+
+*Amendments incorporated in the [notice](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/106-chatham-islands-wildlife-notice-1977.md)*
+
+<a id="DLM2943545"></a>
+
+#### Council of North Island Acclimatisation Societies Regulations 1959 (SR 1959/73)
+
+*Amendments incorporated in the regulation*
+
+<a id="DLM2943546"></a>
+
+#### Council of South Island Acclimatisation Societies Regulations 1978 (SR 1978/281)
+
+*Amendment incorporated in the regulation*
+
+<a id="DLM2943547"></a>
+
+#### Freshwater Fish Farming Regulations 1983 (SR 1983/278)
+
+*Amendment incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)*
+
+<a id="DLM2943548"></a>
+
+#### Freshwater Fisheries Regulations 1983 (SR 1983/277)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM92491)*
+
+<a id="DLM2943549"></a>
+
+#### Hart's Creek Wildlife Refuge Order 1973 (SR 1973/273)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1973/273-harts-creek-wildlife-refuge-order-1973.md#DLM41501)*
+
+<a id="DLM2943550"></a>
+
+#### Hawksbury Lagoon Wildlife Refuge Order 1974 (SR 1974/28)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1974/28-hawksbury-lagoon-wildlife-refuge-order-1974.md#DLM42013)*
+
+<a id="DLM2943551"></a>
+
+#### Lake Grasmere Wildlife Refuge Order 1968 (SR 1968/145)
+
+*Amendment incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1968/145-lake-grasmere-wildlife-refuge-order-1968.md#DLM29205)*
+
+<a id="DLM2943552"></a>
+
+#### Lake Rotomahana Wildlife Refuge Order 1967 (SR 1967/198)
+
+*Amendment incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1967/198-lake-rotomahana-wildlife-refuge-order-1967.md#DLM26912)*
+
+<a id="DLM2943553"></a>
+
+#### Lake Rotorua (Motutara) Wildlife Refuge Order 1967 (SR 1967/53)
+
+*Amendment incorporated in the regulation*
+
+<a id="DLM2943554"></a>
+
+#### Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514)*
+
+<a id="DLM2943555"></a>
+
+#### Land Act Regulations 1949 (SR 1949/37)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md#DLM4007)*
+
+<a id="DLM2943556"></a>
+
+#### Little Shag Notice 1955 (SR 1955/181)
+
+*Amendments incorporated in the [regulation](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md)*
+
+<a id="DLM2943557"></a>
+
+#### Taupo Fishing Regulations 1984 (SR 1984/347)
+
+*Amendments incorporated in the regulation*
+
+<a id="DLM2943558"></a>
+
+#### Titi (Muttonbird) Island Regulations 1978 (SR 1978/59)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61920)*
+
+<a id="DLM2943559"></a>
+
+#### Wildlife Regulations 1955 (SR 1962/199)
+
+*Amendments incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md#DLM8734)*
+
+<a id="DLM2943560"></a>
+
+#### Wildlife Sanctuary (Aldermen Islands) Order 1965 (SR 1965/81)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22334)*
+
+<a id="DLM2943561"></a>
+
+#### Wildlife Sanctuary (the Brothers Islands) Order 1970 (SR 1970/87)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md#DLM32152)*
+
+<a id="DLM2943562"></a>
+
+#### Wildlife Sanctuary (Gannet Island) Order 1980 (SR 1980/90)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md#DLM69238)*
+
+<a id="DLM2943563"></a>
+
+#### Wildlife Sanctuary (Karewa Island) Order 1965 (SR 1965/182)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md#DLM22361)*
+
+<a id="DLM2943564"></a>
+
+#### Wildlife Sanctuary (Mokohinau Islands) Order 1965 (SR 1965/183)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md#DLM22387)*
+
+<a id="DLM2943565"></a>
+
+#### Wildlife Sanctuary (Motunau Island) Order 1969 (SR 1969/165)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md#DLM31319)*
+
+<a id="DLM2943566"></a>
+
+#### Wildlife Sanctuary (Otamatou Rocks) Order 1965 (SR 1965/184)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md#DLM22814)*
+
+<a id="DLM2943567"></a>
+
+#### Wildlife Sanctuary (Stephens Island) Order 1966 (SR 1966/63)
+
+*Amendments incorporated in the regulation*
+
+<a id="DLM2943568"></a>
+
+#### Wildlife Sanctuary/Sulphur Point, Lake Rotorua Order 1964 (SR 1964/201)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md#DLM20712)*
+
+<a id="DLM2943569"></a>
+
+#### Wildlife Sanctuary (Taiaroa Head Foreshore) Order 1979 (SR 1979/146)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md#DLM66659)*
+
+<a id="DLM2943570"></a>
+
+#### Wildlife Sanctuary (Trio Islands) Order 1965 (SR 1965/185)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md#DLM22844)*
+
+<a id="DLM2943571"></a>
+
+#### Wildlife Sanctuary (Whangamata Islands) Order 1976 (SR 1976/301)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md#DLM53806)*
+
+<a id="DLM2943572"></a>
+
+#### Wildlife Sanctuary (White Rocks, Duffers Reef, and Sentinel Rock) Order 1966 (SR 1966/131)
+
+*Amendments incorporated in the [regulation](../../../secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md#DLM24415)*
 
 <details><summary>Amendment history</summary>
 
-- An item relating to the Wildlife Sanctuary (Stephens Island) Order 1966 was omitted, on 16 January 1997, by clause [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/385-wildlife-sanctuary-stephens-island-revocation-order-1996.md) of the Wildlife Sanctuary (Stephens Island) Revocation Order 1996 (SR 1996/385).
+- An item relating to the Wildlife Sanctuary (Stephens Island) Order 1966: omitted, on 16 January 1997, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/385-wildlife-sanctuary-stephens-island-revocation-order-1996.md) of the Wildlife Sanctuary (Stephens Island) Revocation Order 1996 (SR 1996/385).
 
 </details>
 
@@ -6358,21 +6490,14 @@ Section [65](#DLM106995)
 
 ## Schedule 4 Land that may be protected area
 
-Section [46](#DLM106681)
+[s 46](#DLM106681)
 
-<details><summary>Amendment history</summary>
-
-- Schedule 4 was inserted, on 13 March 1996, by section [46](../1996/1-conservation-amendment-act-1996.md#DLM373336) of the Conservation Amendment Act 1996 (1996 No 1).
-- The heading to Schedule 4 was amended, on 21 October 2000, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45) by substituting the words “Land that may be protected area” for the words “Land subject to the West Coast accord”.
-
-</details>
-
-| Land | Category A or B | Proposed Purpose | Boundary documents |
+| **Land** | **Category A or B** | **Proposed purpose** | **Boundary documents** |
 | --- | --- | --- | --- |
 | Ngakawau Ecological Area and two extensions | Ngakawau Ecological Area: Category A Two extensions: Category B | Ecological Area | S.O. Plan 15258, Nelson Land District |
 | Rahui Ecological Area | Category A | Ecological Area |  |
 | Upper Orikaka Ecological Area | Category A | Ecological Area |  |
-| Mid Orikaka Ecological Area | Category B | Ecological Area | S.O. Plan 14749, Nelson Land District or S.O. Plan 15014, Nelson Land District, where any difference in the boundaries exists between those plans, and additional areas referred to in the Final Report of the West Coast Forests Working Party |
+| Mid Orikaka Ecological Area | Category B | Ecological Area | S.O. Plan 14749, Nelson Land District or S.O. Plan 15014, Nelson Land District, where any difference in the boundaries exists between those plans, and additional areas referred to in the Final Report of the West Coast Forests Working Party<br> |
 | Radcliffe Ecological Area | Category A | Ecological Area |  |
 | Atbara-Nile Ecological Area | Category A | Ecological Area |  |
 | Deep Creek Extension Ecological Area | Category A | Ecological Area |  |
@@ -6436,11 +6561,18 @@ Section [46](#DLM106681)
 | Pye Creek Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 | Wanganui River Flat Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 13 March 1996, by [section 46](../1996/1-conservation-amendment-act-1996.md#DLM373336) of the Conservation Amendment Act 1996 (1996 No 1).
+- The heading to Schedule 4: amended, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45) .
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Conservation Act 1987. The eprint incorporates all the amendments to the Act as at 20 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Conservation Act 1987. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6450,10 +6582,106 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Conservation Amendment Act (No 2) 2010](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040700) (2010 No 54)
+
 [Conservation Amendment Act 2010](../2010/14-conservation-amendment-act-2010.md#DLM2853102) (2010 No 14)
 
-Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
+Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
+
+Protected Objects Amendment Act 2006 (2006 No 37): [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)
+
+[Conservation Amendment Act 2005](../2005/47-conservation-amendment-act-2005.md#DLM347630) (2005 No 47)
+
+Foreshore and Seabed Act 2004 (2004 No 93): [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
+
+[Conservation Amendment Act 2004](../2004/105-conservation-amendment-act-2004.md#DLM324329) (2004 No 105)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
+
+[Conservation Amendment Act 2003](../2003/65-conservation-amendment-act-2003.md#DLM216545) (2003 No 65)
+
+Royal New Zealand Foundation of the Blind Act (2002 No 3(P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+[Conservation Amendment Act 2001](../2001/59-conservation-amendment-act-2001.md#DLM110997) (2001 No 59)
+
+Hauraki Gulf Marine Park Act 2000 (2000 No 1): [section 49](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53193)
+
+Forests (West Coast Accord) Act 2000 (2000 No 45): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
+
+[Conservation Amendment Act 2000](../2000/56-conservation-amendment-act-2000.md#DLM75772) (2000 No 56)
+
+[Conservation Amendment Act 1999](../1999/30-conservation-amendment-act-1999.md#DLM23934) (1999 No 30)
+
+Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
+
+[Conservation Amendment Act 1998](../1998/33-conservation-amendment-act-1998.md#DLM426299) (1998 No 33)
+
+Electricity Industry Reform Act 1998 (1998 No 88): [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Ngai Tahu Claims Settlement Act 1998 (1998 No 97): [sections 272(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430142), [273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143), [274(1), (2),](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430144) [305(1), (2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430218)
+
+[Conservation Amendment Act 1996](../1996/1-conservation-amendment-act-1996.md#DLM372884) (1996 No 1)
+
+Conservation Amendment Act (No 2) 1996 (1996 No 14)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160)
+
+Survey Amendment Act 1996 (1996 No 55): section 5
+
+Conservation Amendment Act (No 3) 1996 (1996 No 116)
+
+Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): [section 25(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581)
+
+Conservation Amendment Act 1994 (1994 No 108)
+
+Conservation Amendment Act 1993 (1993 No 9)
+
+Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+Wildlife Amendment Act 1993 (1993 No 39): section 6
+
+Conservation Amendment Act (No 2) 1993 (1993 No 97)
+
+Crown Research Institutes Act 1992 (1992 No 47): [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666)
+
+Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): [section 45](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281829)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Conservation Law Reform Act 1990 (1990 No 31): sections 3(1), (2), 4, 5, 6(1), (2), 7(1), (2), 10, , 11, 13(1), (2), 14, 15, 16, 17, 18, 19(1), (2), (4), 21, 22, 23(1)(a), (1)(b), (1)(c), (2), (3), (4), 24, 25, 26(1)(a), (1)(b), (2), 27, 28, 29, 30(1), (2), 31(1), (2), 32, 33, 34, 35(1), (2)
+
+Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+Conservation Amendment Act 1990 (1990 No 106)
+
+Conservation Act Commencement Order (No 2) 1990 (SR 1990/169)
+
+Public Finance Act 1989 (1989 No 44): [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Crown Forest Assets Act 1989 (1989 No 99): [section 44(1), (2), (3)](../1989/99-crown-forest-assets-act-1989.md#DLM192380)
+
+State Sector Act 1988 (1988 No 22): section 90(a)
+
+Conservation Amendment Act 1988 (1988 No 131)
+
+Conservation Amendment Act (No 2) 1988 (1988 No 237)
+
+State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
