@@ -9,11 +9,19 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 July 2010
 
 **Assent:** 7 September 1990
 
-This Act is administered in the Ministry of Agriculture and Forestry
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Agriculture and Forestry.
 
 An Act to enable the making of Orders in Council imposing on certain commodities levies payable to bodies corporate representing the views and interests of the persons primarily responsible for paying those levies
 
@@ -82,9 +90,9 @@ distributed or made available for the purpose by or on behalf of that organisati
 
 **potential levy payer**, in relation to a support referendum, means a person who, when the referendum is held, would be one of the persons primarily responsible for paying the proposed levy to which the referendum relates if there were then in force a levy order imposing that levy
 
-**supporter**, in relation to a support referendum, means a participant who returned a valid ballot paper supporting the imposition of the levy concerned
-
 **support referendum** means a referendum on whether to approve a proposal that a levy, payable to an organisation, should be imposed on a commodity
+
+**supporter**, in relation to a support referendum, means a participant who returned a valid ballot paper supporting the imposition of the levy concerned
 
 **thing** includes any place, premises, or site, (for example an apiary)
 
@@ -109,8 +117,8 @@ in farms, forests, gardens, orchards, waters, or the wild.
 - Section 2(1) **hold**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **participant**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **potential levy payer**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 2(1) **supporter**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **support referendum**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 2(1) **supporter**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **thing**: inserted, on 15 December 1995, by [section 2](../1995/85-commodity-levies-amendment-act-1995.md#DLM371918) of the Commodity Levies Amendment Act 1995 (1995 No 85).
 
 </details>
@@ -149,7 +157,7 @@ Subject to [section 5](#DLM227327), the Governor-General may from time to time, 
   the organisation has held a support referendum in relation to a proposal that the levy, payable to the organisation, should be imposed on the commodity; and
 
 - (ab) that the support referendum was competently devised; and
-- (ac) that the ballot paper described the proposal clearly, specifying in relation to it all the matters required by [section 6(1)](#DLM227329) to be specified in a levy order, and (in particular) indicated that the imposition of the levy was proposed to be on the basis of 1 of the following:
+- (ac) that the ballot paper described the proposal clearly, specifying in relation to it all the matters required by [section 6(1)](#DLM227329) to be specified in a levy order, and (in particular) indicated that the imposition of the levy was proposed to be on the basis of one of the following:
   - (i) production of the commodity:
   - (ii) the value of the commodity produced:
   - (iii) the area of land devoted to the production of the commodity:
@@ -159,7 +167,7 @@ Subject to [section 5](#DLM227327), the Governor-General may from time to time, 
     - (C) the capacity of plant or buildings; and
 - (ad) that the support referendum was so publicised that potential levy payers had a reasonable opportunity to be adequately informed about its holding, nature, and possible consequences; and
 - (ae) that the support referendum was so held that potential levy payers were given a reasonable opportunity to participate in it; and
-- (af) that the voting in the support referendum was conducted on the basis of 1 of the matters specified in subparagraphs (i) to (iv) of paragraph (ac) (but not necessarily the matter that the ballot paper indicated was the proposed basis of the levy's imposition); and
+- (af) that the voting in the support referendum was conducted on the basis of one of the matters specified in subparagraphs (i) to (iv) of paragraph (ac) (but not necessarily the matter that the ballot paper indicated was the proposed basis of the levy's imposition); and
 - (ag) that more than half of the participants in the support referendum were supporters; and
 - (ah) where voting in the support referendum was conducted on the basis of production of the commodity, that during the 12 months before the support referendum was held the total amount of the commodity produced by supporters was more than half of the total amount of the commodity produced of all participants; and
 - (ai) where voting in the support referendum was conducted on the basis of the value of the commodity, that during the 12 months before the support referendum was held the value of the total amount of the commodity produced by supporters was more than half of the value of the total amount of the commodity produced of all participants; and
@@ -294,7 +302,7 @@ Where a levy order has been made imposing on any commodity a levy payable to any
 - (a) every person responsible for paying the levy to the organisation shall do so:
 - (b) the organisation may recover the levy from any person responsible for paying it to the organisation—
   - (i) by deducting it from any amount the organisation owes the person; or
-  - (ii) as a debt due in any Court of competent jurisdiction:
+  - (ii) as a debt due in any court of competent jurisdiction:
 - (c) where a person responsible for paying the levy to the organisation—
   - (i) is not primarily responsible for paying any amount of the levy; but
   - (ii) is required to deduct that amount from any amount the person owes the person primarily responsible, and pay it to the organisation,—
@@ -310,7 +318,7 @@ Where a levy order has been made imposing on any commodity a levy payable to any
 
 - (e) where a person who has paid the levy to the organisation is not the person primarily responsible for paying it, the former may recover the amount paid from the latter—
   - (i) by deducting it from any amount the former owes the latter; or
-  - (ii) as a debt due in any Court of competent jurisdiction.
+  - (ii) as a debt due in any court of competent jurisdiction.
 
 <a id="DLM227333"></a>
 
@@ -350,7 +358,7 @@ Where a levy order has imposed a levy payable to an industry organisation,—
   - (viii) day to day administration of the organisation's activities (not being the administration, direct or indirect, of any commercial or trading activity undertaken by the organisation or on its behalf):
   - (ix) any other purpose the Minister thinks fit.
 
-(3) Subsection (2)(b) does not limit the generality of [section 6(2)(a)](#DLM227329).
+(3) Subsection (2)(b) of this section does not limit the generality of [section 6(2)(a)](#DLM227329).
 
 (4) An industry organisation may, with the written approval of a Minister, and subject to the conditions (if any) subject to which the approval was given, spend any amount of a levy it has imposed pursuant to a levy order for a purpose prohibited by subsection (1) or by the order.
 
@@ -362,8 +370,8 @@ Where a levy order has imposed a levy payable to an industry organisation,—
 
 (6) Nothing in subsection (1) prevents an industry organisation from—
 
-- (a) using any part of a levy for buying limited quantities of the commodity or commodities concerned, or of any product made from it or them, if those quantities are bought for one or more of the following purposes: promotion, research, education, product development, and market development; or
-- (b) reselling (with or without modification or processing) all or any part of any limited quantity of the commodity or commodities bought for one or more of those purposes.
+- (a) using any part of a levy for buying limited quantities of the commodity or commodities concerned, or of any product made from it or them, if those quantities are bought for 1 or more of the following purposes: promotion, research, education, product development, and market development; or
+- (b) reselling (with or without modification or processing) all or any part of any limited quantity of the commodity or commodities bought for 1 or more of those purposes.
 
 (7) Nothing in subsection (1) prevents an industry organisation from—
 
@@ -398,18 +406,6 @@ Every levy order shall provide for—
 
 it shall be deemed to have been revoked with the close of 30 June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-2011-07-01
-
-[Commodity Levies (Meat) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/27-commodity-levies-meat-order-2010.md)
-
-Order deemed expired on close of 30 June 2011 unless confirmed prior to that date.
-
-2012-01-01
-
-[Commodity Levies (Winegrapes) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/191-commodity-levies-winegrapes-order-2010.md)
-
-Order deemed revoked on close of 31 December 2011 unless confirmed prior to that date.
-
 (2) Where in any year a levy order has been made after 30 June and on or before 31 December, and—
 
 - (a) has not been revoked with effect on or before 1 January in the year after the next year; and
@@ -425,20 +421,56 @@ it shall be deemed to have been revoked with the close of 31 December in the yea
 
 the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the day with the close of which the order may (under subsection (1) or subsection (2)) be deemed to have been revoked, indicate the Minister's intentions with regard to its continuing in force.
 
+2013-07-01
+
+[Commodity Levies (Kiwifruit) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/24-commodity-levies-kiwifruit-order-2012.md)
+
+This Order deemed revoked on close of 30 June 2013 unless confirmed prior to that date.
+
+2014-01-01
+
+[Commodity Levies (Arable Crops) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/161-commodity-levies-arable-crops-order-2012.md)
+
+This Order deemed revoked on close of 31 December 2013 unless confirmed prior to that date.
+
+2014-01-01
+
+[Commodity Levies (Cereal Silage) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/162-commodity-levies-cereal-silage-order-2012.md)
+
+This Order deemed revoked on close of 31 December 2013 unless confirmed prior to that date.
+
+2014-01-01
+
+[Commodity Levies (Maize) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/163-commodity-levies-maize-order-2012.md)
+
+This Order deemed revoked on close of 31 December 2013 unless confirmed prior to that date.
+
+2014-01-01
+
+[Commodity Levies (Asparagus) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/186-commodity-levies-asparagus-order-2012.md)
+
+This Order deemed revoked on close of 31 December 2013 unless confirmed prior to that date.
+
+2014-01-01
+
+[Commodity Levies (Paeonies) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/273-commodity-levies-paeonies-order-2012.md)
+
+This Order deemed revoked on close of 31 December 2013 unless confirmed prior to that date.
+
 <a id="DLM227338"></a>
 
 #### 13 Levy orders to expire after 6 years
 
-(1) Subject to subsection (2), a levy order shall be deemed to have been revoked with the close of the 6th anniversary of the day before the day on which it was made, unless—
+(1) Subject to subsection (2), a levy order shall be deemed to have been revoked with the close of the sixth anniversary of the day before the day on which it was made, unless—
 
-- (a) it has been revoked (or has been deemed to have been revoked) with effect on or before the 6th anniversary of the day on which it was made; or
-- (b) it has ceased to have effect on or before the 6th anniversary of the day on which it was made, by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+- (a) it has been revoked (or has been deemed to have been revoked) with effect on or before the sixth anniversary of the day on which it was made; or
+- (b) it has ceased to have effect on or before the sixth anniversary of the day on which it was made, by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 (2) Subject to subsection (3), the Governor-General may, by Order in Council made at least 12 months before the day on which the order concerned would otherwise be deemed under subsection (1) to have been revoked, extend for a specified period (of not more than 5 years) the currency of a levy order that is then in force; and in that case (subject to subsection (3)), the order shall not be deemed under subsection (1) to have been revoked until the extended period has expired.
 
 (3) Where the currency of a levy order has been extended under subsection (2), it may from time to time be further extended under that subsection.
 
-(4) [Section 12](#DLM227337) and, except for subsection (1)(b), [section 5](#DLM227327) apply to the making of an order under subsection (2).
+(4) [Section 12](#DLM227337) and, except for subsection (1)(b), [section 5](#DLM227327) apply to the making of an order under subsection (2) of this section.
 
 <a id="DLM227339"></a>
 
@@ -457,26 +489,27 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 
 #### 15 Compliance audits
 
-(1) While a levy order is in force, the Minister who recommended its making may, at the request of the industry organisation, appoint one or more Auditors to conduct an audit of the affairs of all or any of the following:
+(1) While a levy order is in force, the Minister who recommended its making may, at the request of the industry organisation, appoint 1 or more auditors to conduct an audit of the affairs of all or any of the following:
 
 - (a) some or all of the persons collecting the levy:
 - (b) some or all of the persons who are or may be liable to pay the levy (whether or not as persons primarily responsible for paying it):
 - (c) both.
 
-(2) While a levy order is in force, the Minister who recommended its making may, if a mediator has been appointed to resolve a dispute, appoint an Auditor to conduct an audit of the affairs of all or any of the persons involved in the dispute.
+(2) While a levy order is in force, the Minister who recommended its making may, if a mediator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of the affairs of all or any of the persons involved in the dispute.
 
-(3) No person is qualified for appointment as an Auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996), or a member fellow or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) by notice published in the *Gazette*.
+(3) No person is qualified for appointment as an auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996), or a member fellow or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) by notice published in the *Gazette*.
 
-(4) No officer or employee of any of the following persons or organisations shall be appointed an Auditor:
+(4) No officer or employee of any of the following persons or organisations shall be appointed an auditor:
 
 - (a) any industry organisation:
 - (b) any person engaged in the collection of levies under the levy order concerned:
 - (c) any person who is or may be liable to pay a levy under the levy order concerned.
 
-(5) Every person appointed as an Auditor shall be entitled to remuneration (paid by the industry organisation concerned) as provided in the relevant levy order.
+(5) Every person appointed as an auditor shall be entitled to remuneration (paid by the industry organisation concerned) as provided in the relevant levy order.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(3): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 15(3): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 15(3): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -486,7 +519,7 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 
 #### 16 Purpose of compliance audits
 
-(1) The purpose of an audit conducted by an Auditor appointed under [section 15(1)](#DLM227341) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister on, as many of the following matters as are relevant to those affairs:
+(1) The purpose of an audit conducted by an auditor appointed under [section 15(1)](#DLM227341) is (so far as is practicable) to ascertain in respect of the affairs of the persons whose affairs are to be audited, and report to the Minister on, as many of the following matters as are relevant to those affairs:
 
 - (a) the extent to which persons required to pay the levy concerned are doing and have done so:
 - (b) the extent to which appropriate amounts of the levy concerned are being and have been paid:
@@ -495,21 +528,21 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 - (e) the extent to which accounts and records are being and have been kept:
 - (f) the extent to which accounts and records that are being and have been kept are being and have been properly kept.
 
-(2) The purpose of an audit conducted by an Auditor appointed under [section 15(2)](#DLM227341) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the mediator concerned, the Minister, and those parties, on matters of fact that are in dispute.
+(2) The purpose of an audit conducted by an auditor appointed under [section 15(2)](#DLM227341) is (so far as is practicable) to ascertain in respect of the affairs of the parties to the dispute, and report to the mediator concerned, the Minister, and those parties, on matters of fact that are in dispute.
 
 <a id="DLM227345"></a>
 
-#### 17 Power of Auditors to require production of records
+#### 17 Power of auditors to require production of records
 
-(1) For the purposes of conducting an audit, any Auditor specifically or generally authorised in writing in that behalf by a Minister may from time to time require any person (being an industry organisation, a person collecting levies, a person who is or may be liable to pay levies, or any employee or officer of an industry organisation or any such person) to produce for inspection within a reasonable period specified by the Auditor any records or accounts in the possession or under the control of that person (being records or accounts that are required to be kept under this Act or by a levy order), and may take copies of or extracts from any such document.
+(1) For the purposes of conducting an audit, any auditor specifically or generally authorised in writing in that behalf by a Minister may from time to time require any person (being an industry organisation, a person collecting levies, a person who is or may be liable to pay levies, or any employee or officer of an industry organisation or any such person) to produce for inspection within a reasonable period specified by the auditor any records or accounts in the possession or under the control of that person (being records or accounts that are required to be kept under this Act or by a levy order), and may take copies of or extracts from any such document.
 
 (2) Every authorisation under subsection (1) shall contain—
 
 - (a) a reference to this section; and
-- (b) the full name of the Auditor; and
-- (c) a statement of the powers conferred on the Auditor by subsection (1).
+- (b) the full name of the auditor; and
+- (c) a statement of the powers conferred on the auditor by subsection (1).
 
-(3) Subject to [section 16(2)](#DLM227344), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no Auditor who exercises powers under this section shall disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the Auditor as a result of the exercise of the power.
+(3) Subject to [section 16(2)](#DLM227344), except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no auditor who exercises powers under this section shall disclose to any other person (other than a Minister or a person authorised in that behalf by a Minister) any information obtained by the auditor as a result of the exercise of the power.
 
 (4) Notwithstanding subsection (3), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in respect of any information held by a Minister that was obtained pursuant to this section.
 
@@ -530,7 +563,7 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 
 the Minister may appoint any person to conduct an assessment of, and report to the Minister on, that performance.
 
-(3) For the purpose of conducting an assessment, a person appointed under subsection (2) has, and may exercise and perform, all the powers of an Auditor under [section 17](#DLM227345); and [sections 15(5)](#DLM227341) and [24](#DLM227354) shall apply accordingly.
+(3) For the purpose of conducting an assessment, a person appointed under subsection (2) has, and may exercise and perform, all the powers of an auditor under [section 17](#DLM227345); and [sections 15(5)](#DLM227341) and [24](#DLM227354) shall apply accordingly.
 
 (4) Within 28 days of receiving a report under subsection (2), the Minister shall give a copy to the industry organisation concerned.
 
@@ -538,14 +571,14 @@ the Minister may appoint any person to conduct an assessment of, and report to t
 
 #### 19 Power of search
 
-(1) A District Court Judge, a Justice, a Community Magistrate, or a Court Registrar (not being a constable) who, on an application in writing made on oath by a member of the Police or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant in the form set out in the Schedule to this Act authorise the member or person to search the place.
+(1) A District Court Judge, a Justice, a Community Magistrate, or a court Registrar (not being a constable) who, on an application in writing made on oath by a constable or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant in the form set out in the [Schedule](#DLM227360) authorise the constable or person to search the place.
 
 (2) A person who applies for a warrant shall, having made reasonable inquiries, disclose—
 
 - (a) details of every previous application for a warrant to search the place that the person knows has been made within the preceding 28 days; and
 - (b) the result of each application.
 
-(3) In this section a designated person means a person (being an Auditor or a person employed in the public service) who is for the time being—
+(3) In this section a **designated person** means a person (being an auditor or a person employed in the Public Service) who is for the time being—
 
 - (a) designated by a Minister as a person who may exercise powers of search under this Act; or
 - (b) a member of a class of person designated by the Minister as persons who may exercise powers of search under this Act.
@@ -554,6 +587,7 @@ the Minister may appoint any person to conduct an assessment of, and report to t
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 19(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
@@ -564,7 +598,7 @@ the Minister may appoint any person to conduct an assessment of, and report to t
 
 (1) A warrant issued under [section 19](#DLM227348) authorises the person named in it—
 
-- (a) to enter and search the place specified in the warrant on one occasion within 30 days of the date of issue of the warrant at a time that is reasonable in the circumstances; and
+- (a) to enter and search the place specified in the warrant on 1 occasion within 30 days of the date of issue of the warrant at a time that is reasonable in the circumstances; and
 - (b) to use any assistance that is reasonable in the circumstances; and
 - (c) to use any force for gaining entry or for breaking open any article or thing that is reasonable in the circumstances; and
 - (d) to search for and remove documents, articles, or things, that the person believes on reasonable grounds are evidence of any offence against this Act; and
@@ -725,18 +759,79 @@ the organisation shall, to the extent that the enactment and subsection (3) impo
 
 [Section 19(1)](#DLM227348), Commodity Levies Act 1990
 
-- (To) every constable
+**To** every constable
 
-  (*Or* To \[*Full name*\], constable: *and/or* To \[*Full name*\], designated person)
+(*or* **To** \[*full name*\], constable
 
-Being satisfied on an application in writing made on oath that there is reasonable ground for believing that there is (are) in \[*here describe building, box, receptacle, premises, or place*\] the following thing(s) \[*here insert description of the things to be searched for*\] that there is reasonable ground to believe is (are) evidence of the commission of an offence against the Commodity Levies Act 1990, I hereby authorise you on one occasion within 30 days from the date of this warrant to enter and search the said  \_\_\_\_ with such assistance as may be necessary, and if necessary to use force for making entry, whether by breaking open doors or otherwise, and also to break open the box (receptacle) (or any box or receptacle therein or thereon) by force if necessary; and also to seize anything which there is reasonable ground to believe will be evidence as to the commission of the offence.
+*and/or* **To** \[*full name*\], designated person)
 
-Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
+Being satisfied on an application in writing made on oath that there is reasonable ground for believing that there is (are) in \[*here describe building, box, receptacle, premises, or place*\] the following thing(s) \[*here insert description of the things to be searched for*\] that there is reasonable ground to believe is (are) evidence of the commission of an offence against the Commodity Levies Act 1990, I hereby authorise you on 1 occasion within 30 days from the date of this warrant to enter and search the said \[*specify*\] with such assistance as may be necessary, and if necessary to use force for making entry, whether by breaking open doors or otherwise, and also to break open the box (receptacle) (*or* any box or receptacle therein or thereon) by force if necessary; and also to seize anything which there is reasonable ground to believe will be evidence as to the commission of the offence.
 
-\_\_\_\_ <br>District Court Judge (*or*<br>Justice of the Peace or Community Magistrate *or*<br>Registrar (not being a constable))
+Dated at: \[*place, date*\]
+
+\[*Signature*\]<br>District Court Judge<br> (*or* Justice of the Peace<br> *or* Community Magistrate<br> *or* Registrar (not being a constable))
 
 <details><summary>Amendment history</summary>
 
 - Schedule form: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Commodity Levies Act 1990. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
+
+[Commodity Levies Amendment Act 1995](../1995/85-commodity-levies-amendment-act-1995.md#DLM371911) (1995 No 85)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Commodity Levies Amendment Act 1993 (1993 No 151)
