@@ -9,9 +9,9 @@ assent: "2007-11-13"
 
 # Court Martial Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 13 November 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Court Martial Act 2007 is administered by the New Zealand Defence Force.
+This Act is administered by the New Zealand Defence Force.
 
 <a id="DLM1001893"></a>
 
@@ -1465,7 +1465,7 @@ OIC SR 2008/233 2009-07-01
 | 11 | [Section 41(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM402717) (striking another person subject to this Act who is of inferior rank). | Section 41(b) (ill-treating such a person otherwise than by striking him or her). |
 | 12 | [Section 44(2)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM402721) (striking a member of the Armed Forces ordering offender into arrest). | - (a) Section 44(2)(b) (using violence to a member of the Armed Forces ordering offender into arrest otherwise than by striking); or<br>- (b) Section 44(2)(c) (offering violence to any such member of the Armed Forces). |
 | 13 | [Section 44(2)(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM402721) (using violence to a member of the Armed Forces who has ordered offender into arrest). | Section 44(2)(c) (offering violence to any such member of the Armed Forces). |
-| 14 | [Section 44(3)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM402721) (striking person who is apprehending an offender or who is holding him or her in custody). | - (a) [Section 22(3)(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM402376) (using violence to any such person otherwise than by striking); or<br>- (b) Section 44(3)(c) (offering violence to any such person). |
+| 14 | [Section 44(3)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM402721) (striking person who is apprehending an offender or who is holding him or her in custody). | - (a) Section 44(3)(b) (using violence to any such person otherwise than by striking); or<br>- (b) Section 44(3)(c) (offering violence to any such person). |
 | 15 | [Section 44(3)(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM402721) (using violence to any person who is apprehending an offender or who is holding him or her in custody). | Section 44(3)(c) (offering violence to any such person). |
 | 16 | [Section 46(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM402724) (permitting the escape of prisoners and other persons in custody wilfully and without authority). | Section 46(2) (doing certain specified acts with intent to facilitate escape). |
 | 17 | [Section 47](../1971/53-armed-forces-discipline-act-1971.md#DLM402727) (desertion). | [Section 48](../1971/53-armed-forces-discipline-act-1971.md#DLM402729) (absence without leave). |
@@ -1475,6 +1475,12 @@ OIC SR 2008/233 2009-07-01
 | 21 | [Section 61(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM402756) (wilful destruction of or damage to property). | Section 61(2) (negligent destruction of or damage to property). |
 | 22 | [Section 64(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM402761) (losing or hazarding a ship, aircraft, or armoured fighting vehicle wilfully and without authority). | Section 64(2) (losing or hazarding a ship, aircraft, or armoured fighting vehicle negligently). |
 | 23 | [Section 67(1)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM402764) (reckless or dangerous driving). | Section 67(2) (careless or inconsiderate driving). |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 14: amended, on 7 July 2010, by [section 4](../2010/57-court-martial-amendment-act-2010.md#DLM3041305) of the Court Martial Amendment Act 2010 (2010 No 57).
+
+</details>
 
 <a id="DLM1002059"></a>
 
@@ -1679,9 +1685,9 @@ Definition of **New Zealand court** in [section 4](https://github.com/joshmcarth
 
 ### 1 General
 
-This is a reprint of the Court Martial Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court Martial Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1691,7 +1697,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1719,5 +1725,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court Martial Amendment Act 2010](../2010/57-court-martial-amendment-act-2010.md#DLM3041300) (2010 No 57)
 
 [Court Martial Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/233-court-martial-act-commencement-order-2008.md#DLM1474500) (SR 2008/233)
