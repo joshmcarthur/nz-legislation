@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Trust Account) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/183/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/183/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 July 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 115](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -44,7 +52,7 @@ These regulations come into force on 1 August 2008.
 
 **Act** means the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
-**chartered accountant** has the same meaning as in [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the Institute of Chartered Accountants of New Zealand Act 1996
+**chartered accountant** has the same meaning as in [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996
 
 **client**, in relation to a practice, includes any person on whose behalf money is, or securities are, held by the practice
 
@@ -94,6 +102,12 @@ These regulations come into force on 1 August 2008.
 
 - (a) is a reference to a review of the controls and procedures established and implemented by the practice for the purpose of ensuring that the provisions of the Act relating to trust accounts, these regulations, and any applicable rules are complied with; and
 - (b) includes the review of any of the practice’s trust account records, and the records and information referred to in [regulation 11](#DLM1387213), for the purpose of reviewing those controls and procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **chartered accountant**: amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM1387242"></a>
 
@@ -436,8 +450,14 @@ All money paid to a practice in respect of professional services for which an in
 
 (2) For the purposes of this regulation, **qualified auditor** means—
 
-- (a) a chartered accountant who holds a certificate of public practice (within the meaning of [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the Institute of Chartered Accountants of New Zealand Act 1996) and who is not disqualified under [regulation 22](#DLM1387237) or [23](#DLM1387239); or
+- (a) a chartered accountant who holds a certificate of public practice (within the meaning of [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996) and who is not disqualified under [regulation 22](#DLM1387237) or [23](#DLM1387239); or
 - (b) a partnership more than half of whose partners are persons described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2)(a): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM1387237"></a>
 
@@ -619,8 +639,14 @@ Every bank and every banker must, on the inspectorate’s written request, and w
 (3) The relevant society may give,—
 
 - (a) to any person, any information contained in any report of the inspectorate that relates to money or securities in which the person has a legal or beneficial interest; and
-- (b) to the Institute of Chartered Accountants of New Zealand, any information that the institute may require for the purpose of investigations involving its members; and
+- (b) to the New Zealand Institute of Chartered Accountants, any information that the institute may require for the purpose of investigations involving its members; and
 - (c) to the other society, any information contained in any report of the inspectorate that concerns a sole practitioner, partner, or incorporated firm and is relevant to the functions of that other society's inspectorate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(3)(b): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM1387244"></a>
 
@@ -884,16 +910,53 @@ The relevant society will make every effort to keep confidential the names of th
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1387386"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, replace the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and apply in respect of both lawyers and conveyancing practitioners.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Trust Account) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
