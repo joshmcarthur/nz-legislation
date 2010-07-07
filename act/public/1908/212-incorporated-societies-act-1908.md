@@ -9,9 +9,9 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 15 September 1908
 
@@ -507,16 +507,34 @@ A society may be put into liquidation by the appointment by the High Court as li
 
 #### 28 Dissolution by Registrar
 
-(1) If at any time the Registrar is satisfied that a society is no longer carrying on its operations or has been registered by reason of a mistake of fact or law, he may make under his seal a declaration that the society is dissolved as from the date of the declaration, and shall thereupon publish the declaration in the *Gazette*, and make in the register an entry of the dissolution of the society.
+(1) The Registrar may make a declaration (a **declaration of dissolution**) that a society is dissolved, if the Registrar is satisfied that the society—
 
-(2) On the making of that entry the society shall be dissolved as from the date of the declaration.
+- (a) is no longer carrying on its operations; or
+- (b) has been registered because of a mistake of fact or law.
 
-(3) At any time thereafter the Registrar, on being satisfied that the declaration was made in error and ought to be revoked, may revoke the same by a declaration published in the *Gazette*, and shall thereupon make an entry of that revocation in the register, and the society shall thereupon be revived from the date of the dissolution thereof as if no such dissolution had taken place.
+(2) The Registrar must ensure that, as soon as practicable after it is made, the declaration of dissolution is—
+
+- (a) recorded in the register; and
+- (b) published—
+  - (i) in the *Gazette*; and
+  - (ii) on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+(3) A society is dissolved at the time the declaration of dissolution is recorded in the register, with effect from the date of the declaration.
+
+(4) If the Registrar is satisfied that a declaration of dissolution was made in error and should be revoked, the Registrar may make a declaration (a **declaration of revocation**) that the declaration of dissolution is revoked.
+
+(5) The Registrar must ensure that, as soon as practicable after it is made, the declaration of revocation is—
+
+- (a) recorded in the register; and
+- (b) published—
+  - (i) in the *Gazette*; and
+  - (ii) on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+(6) At the time the declaration of revocation is recorded in the register the society is revived, as if no dissolution had taken place, with effect from the time that the society was dissolved.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) Incorporated Societies Amendment Act 1922 by inserting the words “or has been registered by reason of a mistake of fact or law”.
-- Subsection (1) was amended by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) Incorporated Societies Amendment Act 1922 by omitting the words “and has no assets”.
+- Section 28: substituted, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
 
 </details>
 
@@ -563,6 +581,11 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 (1) The Registrar shall keep a register in which there shall be recorded all matters required by this Act or by any regulations to be recorded by the Registrar.
 
+(1A) The register may be kept in any manner that the Registrar thinks fit, including, either wholly or partly, by means of a device or facility—
+
+- (a) that records or stores information electronically or by other means; and
+- (b) that permits the information so recorded or stored to be readily inspected or reproduced in a usable form.
+
 (2) The Registrar shall keep a seal for the authentication of any documents required for the purposes of this Act.
 
 (2A) The Registrar may from time to time, in his discretion, direct the transfer of any register that is kept in the office of an Assistant Registrar under or by virtue of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) of the [Incorporated Societies Amendment Act 1922](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) from that office to any other such office, and may also direct that any documents so kept, and relating to any society, be so transferred. Forthwith after any such transfer the Registrar shall give notice in the *Gazette* of the transfer.
@@ -575,6 +598,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1A): inserted, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
 - Subsection (2A) was inserted, as from 5 November 1971, by section 7 Incorporated Societies Amendment Act 1971.
 - Subsection (3) was substituted by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) Incorporated Societies Amendment Act 1953.
 - In subsection (4) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms “Public Account” and “Consolidated Account” were abolished by section [83](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and are both deemed to be part of the “Crown Bank Account”.
@@ -611,6 +635,8 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 - (c) Inspect and make records of any such registers, records, accounts, books, or papers; and
 - (d) For the purposes of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
+(1A) To avoid doubt, in subsection (1) **registers, records, accounts, books, or papers** includes any of those things in an electronic form.
+
 (2) Nothing in subsection [(1)](#DLM176172) of this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
 (3) *\[Repealed\]*
@@ -644,6 +670,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 - Sections 34A and 34B were inserted, as from 14 October 1981, by section 5 Incorporated Societies Amendment Act 1981 (1981 No 41).
 - Section 34A was substituted, as from 6 December 1983, by section 2 Incorporated Societies Amendment Act 1983 (1983 No 54).
+- Section 34(1A): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
 - Subsection (3) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
 - Subsection (5)(a) and (b) were substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -730,14 +757,16 @@ Section [7(1)(b)](#DLM175794)
 
 ### 1 General
 
-This is an eprint of the Incorporated Societies Act 1908. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Incorporated Societies Act 1908. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Incorporated Societies Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) (2010 No 68)
 
 Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 164](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286150)
