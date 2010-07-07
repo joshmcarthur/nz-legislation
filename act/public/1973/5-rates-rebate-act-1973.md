@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 13 June 1973
 
@@ -67,7 +67,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 **income**, in relation to any ratepayer and to any preceding tax year,—
 
 - (a) includes all money received by the ratepayer from any source for the use or advantage of the ratepayer; and
-- (b) includes all money received by the spouse of the ratepayer from any source (being a spouse who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse of the ratepayer; and
+- (b) includes all money received by the spouse or partner of the ratepayer from any source (being a spouse or partner who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse or partner of the ratepayer; and
 - (c) includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) if the only income for that year of the ratepayer was derived in carrying on that business; but
 - (d) does not include—
   - (i) any capital money received from any source:
@@ -186,9 +186,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 <details><summary>Amendment history</summary>
 
-- Income: paragraph (h) of this definition was inserted, as from 1 April 1974, by section 2(1) Rates Rebate Amendment Act 1974 (1974 No 29).
 - Income: this definition was substituted, as from 1 July 1994, by section [2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) Rates Rebate Amendment Act 1994 (1994 No 58).
-- Income: paragraph (c) of this definition was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
+- Section 2(1) **income** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043805) of the Rates Rebate Amendment Act 2010 (2010 No 81).
 - Income: paragraph (c) of this definition was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Income: paragraph (d)(iii) of this definition was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96) by substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” for the words “Director-General of Social Welfare”.
@@ -510,7 +509,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 ### 1 General
 
-This is an eprint of the Rates Rebate Act 1973. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Rates Rebate Act 1973. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -519,6 +518,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Rates Rebate Amendment Act 2010](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043800) (2010 No 81)
 
 Rates Rebate (Specified Amounts) Order 2010 (SR 2010/82): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md)
 
