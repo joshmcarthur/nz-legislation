@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2008-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 4 May 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Immigration Advisers Licensing Act 2007 is administered by the Department of Labour.
+This Act is administered by the Department of Labour.
 
 <a id="DLM406948"></a>
 
@@ -146,13 +146,24 @@ No person may provide immigration advice unless that person—
 
 #### 7 What constitutes immigration advice
 
-In this Act, **immigration advice**—
+(1) In this Act, **immigration advice**—
 
 - (a) means using, or purporting to use, knowledge of or experience in immigration to advise, direct, assist, or represent another person in regard to an immigration matter relating to New Zealand, whether directly or indirectly and whether or not for gain or reward; but
 - (b) does not include—
   - (i) providing information that is publicly available, or that is prepared or made available by the Department; or
   - (ii) directing a person to the Minister or the Department, or to an immigration officer, a visa officer, or a refugee status officer (within the meaning of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)), or to a list of licensed immigration advisers; or
   - (iii) carrying out clerical work, translation or interpreting services, or settlement services.
+
+(2) To avoid doubt, a person is not considered to be providing immigration advice within the meaning of this Act if the person provides the advice in the course of acting under or pursuant to—
+
+- (a) the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983); or
+- (b) any other enactment by which functions are conferred on Ombudsmen holding office under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): added, on 7 July 2010, by [section 4](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042305) of the Immigration Advisers Licensing Amendment Act 2010 (2010 No 67).
+
+</details>
 
 <a id="DLM407309"></a>
 
@@ -400,6 +411,17 @@ The Registrar may satisfy himself or herself of an applicant's competence by all
 (2) The holder of a provisional licence may at any time apply to the Registrar for the grant of a full licence or a limited licence.
 
 (3) [Sections 18 to 22](#DLM407320) apply, with any necessary modifications, in relation to any such application as if it were an application for a licence under [section 18](#DLM407320).
+
+(4) If an application for an upgrade of a licence has been made but not determined before the date on which the licence would otherwise expire, the licence continues in force until the application is determined.
+
+(5) The grant of an upgrade of a licence takes effect from the date of expiry of the previous licence (as determined before the application of subsection (4)) or the date on which it is granted, whichever occurs first.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(4): added, on 7 July 2010, by [section 5](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042306) of the Immigration Advisers Licensing Amendment Act 2010 (2010 No 67).
+- Section 23(5): added, on 7 July 2010, by [section 5](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042306) of the Immigration Advisers Licensing Amendment Act 2010 (2010 No 67).
+
+</details>
 
 <a id="DLM407326"></a>
 
@@ -1606,9 +1628,9 @@ The Tribunal must have a seal, which must be judicially noticed in all courts an
 
 ### 1 General
 
-This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Immigration Advisers Licensing Act 2007 as at 29 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1618,7 +1640,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1646,3 +1668,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Advisers Licensing Amendment Act 2010](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042300) (2010 No 67)
