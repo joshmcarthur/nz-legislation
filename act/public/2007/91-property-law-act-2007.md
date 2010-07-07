@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 4 October 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Property Law Act 2007 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM968965"></a>
 
@@ -2506,9 +2506,23 @@ A term has no effect if it—
 
 - (a) the date on which the mortgagee enters into, or takes, physical possession of the land or goods; or
 - (b) the date on which the mortgagee first receives any income from the land or goods as mortgagee in possession; or
-- (c) the date of an application to the court for an order for possession of the land or goods by the mortgagee if the court makes the order.
+- (c) the date of the mortgagee's application to the court for the order if—
+  - (i) the mortgagee applies to the court for an order for possession of the land or goods; and
+  - (ii) the court, in response to the mortgagee's application, makes the order.
 
 (2) A reference to the date or time of entry into possession of land or goods by a mortgagee in possession has a corresponding meaning.
+
+(3) Despite subsections (1) and (2), [sections 156](#DLM969332), [162](#DLM969339), and [163](#DLM969340) apply to a mortgagee who becomes a mortgagee in possession under subsection (1)(c) of this section—
+
+- (a) as if the references in [sections 156(1)](#DLM969332) and [162(1)](#DLM969339) to the mortgagee's entering into possession were references to the making of the order for possession of the land or goods by the mortgagee; and
+- (b) as if the references in [sections 156(1)(b) and (c)](#DLM969332) and [163(1)(a)](#DLM969340) to the date of entry into possession were references to the date of the making of that order.
+
+<details><summary>Amendment history</summary>
+
+- Section 139(1)(c): substituted, on 7 July 2010, by [section 4(1)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
+- Section 139(3): added, on 7 July 2010, by [section 4(2)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
+
+</details>
 
 <a id="DLM969313"></a>
 
@@ -8438,9 +8452,9 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Property Law Act 2007 as at 25 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -8450,7 +8464,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8478,5 +8492,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Property Law Amendment Act 2010](../2010/76-property-law-amendment-act-2010.md#DLM3043300) (2010 No 76)
 
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958)
