@@ -9,9 +9,15 @@ assent: "1969-09-11"
 
 # Building Research Levy Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 July 2010
 
 **Assent:** 11 September 1969
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Industrial and Scientific Research.
 
@@ -297,7 +303,7 @@ he commits an offence and is liable on summary conviction to imprisonment for a 
 
 #### 12 Auditors and auditing of accounts
 
-(1) The association shall, at its annual general meeting, appoint a chartered accountant or chartered accountants (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) to hold office until its next annual general meeting as its auditor or auditors for the purpose of auditing its accounts:
+(1) The association shall, at its annual general meeting, appoint a chartered accountant or chartered accountants (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) to hold office until its next annual general meeting as its auditor or auditors for the purpose of auditing its accounts:
 
 Provided that no person who is an officer, member, or servant of the association shall be capable of being appointed as an auditor under this subsection.
 
@@ -313,6 +319,7 @@ Provided that no person who is an officer, member, or servant of the association
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Subsection (1) was amended, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)” for the words “member of members of the New Zealand Society of Accountants”.
 - The words statement of financial position were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
 - The words “statement of financial performance” were substituted, as from 1 October 1997, for the words “profit and loss account” pursuant to section [6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17). (Also substituted for words “profit and loss Account”.)
@@ -363,3 +370,19 @@ The provisions of sections [11 to 14](#DLM391292) of this Act shall apply to the
 - (b) Wilfully does any act in contravention of the provisions of this Act, or, in any case where the association contravenes any such provision, connives at the contravention.
 
 (2) For the purposes of this section, the term **officer** means any member of the board of the association and any paid secretary thereof.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Building Research Levy Act 1969. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
