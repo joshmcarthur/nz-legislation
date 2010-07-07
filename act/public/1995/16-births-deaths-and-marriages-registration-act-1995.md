@@ -9,17 +9,29 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 7 July 2010
+
+**Former title:** Births, Deaths, and Marriages Registration Act 1995
 
 **Assent:** 31 March 1995
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Internal Affairs.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Act name: substituted, on 24 January 2009, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -27,15 +39,13 @@ This Act is administered in the Department of Internal Affairs.
 
 </details>
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
-
 <a id="DLM359376"></a>
 
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-(2) This Act shall come into force on the 1st day of September 1995.
+(2) This Act shall come into force on 1 September 1995.
 
 <details><summary>Amendment history</summary>
 
@@ -71,155 +81,104 @@ The purposes of this Act are—
 
 In this Act, unless the context otherwise requires,—
 
-**Adopted person** means a person information (not being information derived from an adoption order that has been discharged) relating to whom has been recorded under section [24](#DLM364143) or section [25](#DLM364145) of this Act, or under a corresponding provision of a former Act or a former Adoption Act
+**adopted person** means a person information (not being information derived from an adoption order that has been discharged) relating to whom has been recorded under [section 24](#DLM364143) or [section 25](#DLM364145), or under a corresponding provision of a former Act or a former Adoption Act
 
-**Adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
+**adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
 
-**Birth** includes a still-birth; but does not include a miscarriage
+**birth** includes a still-birth; but does not include a miscarriage
 
-**Birth certificate** means a document—
+**birth certificate** means a document—
 
-- (a) Issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
-- (b) Containing registered birth information;—
+- (a) issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
+- (b) containing registered birth information;—
 
 and, in relation to any person, means a birth certificate containing registered birth information relating to the person's birth
 
-**Birth information** means information relating to a birth; and, in relation to any birth, means information relating to that birth
+**birth information** means information relating to a birth; and, in relation to any birth, means information relating to that birth
 
-**Body** means a dead person; but does not include a dead foetus
+**body** means a dead person; but does not include a dead foetus
 
 **celebrant** means, as the case requires,—
 
 - (a) in relation to a marriage, a person who is a marriage celebrant under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027); and, in relation to a marriage solemnised by a celebrant, means the celebrant who solemnised it; and
-- (b) in relation to a civil union, a person who is a civil union celebrant under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); and, in relation to a civil union solemnised by a celebrant, means the celebrant who solemnised it.
-
-<details><summary>Amendment history</summary>
-
-- Celebrant: this definition was substituted, as from 26 April 2005, by section [38(1)](../2004/102-civil-union-act-2004.md#DLM323459) Civil Union Act 2004 (2004 No 102).
-
-</details>
+- (b) in relation to a civil union, a person who is a civil union celebrant under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); and, in relation to a civil union solemnised by a celebrant, means the celebrant who solemnised it
 
 **Chief Archivist** means the person holding that office under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528)
 
-<details><summary>Amendment history</summary>
-
-- Chief Archivist: this definition was amended, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40) by substituting “Public Records Act 2005” for “Archives Act 1957”.
-
-</details>
-
-**Child** includes a still-born child
+**child** includes a still-born child
 
 **civil union certificate** means—
 
 - (a) a document that is issued by, and signed or sealed by or stamped with the seal of, a Registrar, and that contains registered civil union information; and
 - (b) in relation to any civil union, means a civil union certificate containing registered civil union information relating to that civil union
 
-<details><summary>Amendment history</summary>
-
-- civil union certificate: this definition was inserted, as from 26 April 2005, by section [38(2)](../2004/102-civil-union-act-2004.md#DLM323459) Civil Union Act 2004 (2004 No 102).
-
-</details>
-
 **civil union information** means information relating to a civil union; and, in relation to any civil union, means information relating to that civil union
 
-<details><summary>Amendment history</summary>
+**computer system** means any system of computers, or computers and terminals,—
 
-- civil union information: this definition was inserted, as from 26 April 2005, by section [38(2)](../2004/102-civil-union-act-2004.md#DLM323459) Civil Union Act 2004 (2004 No 102).
-
-</details>
-
-**Computer system** means any system of computers, or computers and terminals,—
-
-- (a) Used for storing information recorded under this Act or a former Act; and
-- (b) Accessible by the Registrar-General or a Registrar; and
-- (c) Under the control of—
-  - (i) The Registrar-General or a Registrar; or
-  - (ii) A person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act:
+- (a) used for storing information recorded under this Act or a former Act; and
+- (b) accessible by the Registrar-General or a Registrar; and
+- (c) under the control of—
+  - (i) the Registrar-General or a Registrar; or
+  - (ii) a person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act
 
 **coroner's authorisation**, in relation to a body, means an authorisation by a coroner under [section 42](../2006/38-coroners-act-2006.md#DLM377576) of the Coroners Act 2006 for the release of the body
 
-**Dead foetus** means a foetus that, whether or not the umbilical cord had been severed or the placenta had detached, at no time after issuing completely from its mother breathed or showed any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles)
+**dead foetus** means a foetus that, whether or not the umbilical cord had been severed or the placenta had detached, at no time after issuing completely from its mother breathed or showed any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles)
 
-**Death** does not include a miscarriage or a still-birth
+**death** does not include a miscarriage or a still-birth
 
-**Death certificate** means a document—
+**death certificate** means a document—
 
-- (a) Issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
-- (b) Containing registered death information;—
+- (a) issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
+- (b) containing registered death information;—
 
 and, in relation to any person, means a death certificate containing registered death information relating to the person's death
 
-**Death information** means information relating to a death; and, in relation to any death, means information relating to that death
+**death information** means information relating to a death; and, in relation to any death, means information relating to that death
 
-**Delivery** means a birth or a still-birth
-
-**Deputy Registrar-General** means a Deputy Registrar-General appointed under section [80(1)](#DLM364758) of this Act
+**Deputy Registrar-General** means a Deputy Registrar-General appointed under [section 80(1)](#DLM364758)
 
 **Director of Security** means the Director of Security holding office under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
 
-**Disposal**, includes burial and cremation; and **to dispose of** has a corresponding meaning
+**disposal**, includes burial and cremation; and **to dispose of** has a corresponding meaning
 
-**doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine
-
-<details><summary>Amendment history</summary>
-
-- Doctor: the reference to the “Medical Practitioners Act 1995” was substituted, as from 1 July 1996, for a reference to the “Medical Practitioners Act 1968” pursuant to section 143(2) Medical Practitioners Act 1995 (1995 No 95).
-- doctor: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in [sections 46B](../1964/75-burial-and-cremation-act-1964.md#DLM1806631) and [46C](../1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
 
-**Document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
+**document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
 
-**Family Court** means the division of a District Court known, in accordance with section [4](../1980/161-family-courts-act-1980.md#DLM42268) of the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253), as a Family Court
+**Family Court** means the division of a District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980, as a Family Court
 
 **foreign registration authority** means an authority constituted in a State outside New Zealand that has the function of recording information relating to name changes or deaths within that State
 
-**Former Act** means the Births and Deaths Registration Act 1951 or the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or any Act relating to the registration of births and deaths or marriages that was repealed before the 1st day of September 1995
+**former Act** means the Births and Deaths Registration Act 1951 or the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or any Act relating to the registration of births and deaths or marriages that was repealed before 1 September 1995
 
-**Former Adoption Act** means the Infants Act 1908 or the Maori Land Act 1931 or the Maori Affairs Act 1953 or any Act relating to the adoption of children that was repealed before the 1st day of September 1995
+**former Adoption Act** means the Infants Act 1908 or the Maori Land Act 1931 or the Maori Affairs Act 1953 or any Act relating to the adoption of children that was repealed before 1 September 1995
 
-**Hospital** means a hospital care institution within the meaning of section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
+**hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
-<details><summary>Amendment history</summary>
+**index** includes part of an index
 
-- Hospital: this definition was substituted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
+**marriage** means a marriage solemnised under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or a former Act; and includes a service marriage
 
-</details>
+**marriage certificate** means a document—
 
-**Index** includes part of an index
-
-<details><summary>Amendment history</summary>
-
-- Index: this definition was substituted, as from 28 July 1997, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
-
-</details>
-
-**Marriage** means a marriage solemnised under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or a former Act; and includes a service marriage
-
-**Marriage certificate** means a document—
-
-- (a) Issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
-- (b) Containing registered marriage information;—
+- (a) issued by, and signed or sealed by or stamped with the seal of, a Registrar; and
+- (b) containing registered marriage information;—
 
 and, in relation to any marriage, means a marriage certificate containing registered marriage information relating to that marriage
 
-**Marriage information** means information relating to a marriage; and, in relation to any marriage, means information relating to that marriage
+**marriage information** means information relating to a marriage; and, in relation to any marriage, means information relating to that marriage
 
-**Medical** includes psychological and surgical
+**medical** includes psychological and surgical
 
-**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by section [114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of midwifery.
-
-<details><summary>Amendment history</summary>
-
-- midwife: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**Miscarriage** means the issue from its mother, before the 21st week of pregnancy, of a dead foetus weighing less than 400g
+**miscarriage** means the issue from its mother, before the 21st week of pregnancy, of a dead foetus weighing less than 400 g
 
 **name change certificate** means—
 
@@ -232,9 +191,9 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **New Zealand** includes the Ross Dependency
 
-**Occupier**, in relation to any premises, means the person for the time being in charge of them
+**occupier**, in relation to any premises, means the person for the time being in charge of them
 
-**Prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
+**prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
 
 **Privacy Commissioner** means the Privacy Commissioner holding that office under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
@@ -242,11 +201,11 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **register** means that a Registrar records (in a manner authorised by the Registrar-General) information under this Act, a former Act, or a former Adoption Act
 
-**Registrar** means a person for the time being holding office under section [81(1)](#DLM364760) of this Act; and includes the Registrar-General and every Deputy Registrar-General
+**Registrar** means a person for the time being holding office under [section 81(1)](#DLM364760); and includes the Registrar-General and every Deputy Registrar-General
 
-**Registrar-General** means the Registrar-General appointed under section [79(1)](#DLM364757) of this Act and includes every Deputy Registrar-General
+**Registrar-General** means the Registrar-General appointed under [section 79(1)](#DLM364757) and includes every Deputy Registrar-General
 
-**Service marriage** has the meaning given to it by section [2](../1955/92-marriage-act-1955.md#DLM292034) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027)
+**service marriage** has the meaning given to it by [section 2](../1955/92-marriage-act-1955.md#DLM292034) of the Marriage Act 1955
 
 **source document** means a document (other than a register) that—
 
@@ -259,30 +218,37 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **standard form** means the relevant form issued by the Registrar-General under [section 87B](#DLM1806489)
 
-**Still-birth** means the issue from its mother of a still-born child
+**still-birth** means the issue from its mother of a still-born child
 
-**Still-born child** means a dead foetus that—
+**still-born child** means a dead foetus that—
 
-- (a) Weighed 400g or more when it issued from its mother; or
-- (b) Issued from its mother after the 20th week of pregnancy:
+- (a) weighed 400 g or more when it issued from its mother; or
+- (b) issued from its mother after the 20th week of pregnancy
 
-**Unavailable** means dead, unknown, missing, of unsound mind, or unable to act by virtue of a medical condition
+**unavailable** means dead, unknown, missing, of unsound mind, or unable to act by virtue of a medical condition
 
-**Working day**, in relation to the office of the Registrar-General or a Registrar, means any day of the week on which the office is open for business; but does not include a Saturday.
+**working day**, in relation to the office of the Registrar-General or a Registrar, means any day of the week on which the office is open for business; but does not include a Saturday.
 
 1951 No 22 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **celebrant**: substituted, on 26 April 2005, by [section 38(1)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
+- Section 2 **Chief Archivist**: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 2 **civil union certificate**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
+- Section 2 **civil union information**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **coroner's authorisation**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **coroner’s order**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 2 **Coroner's order**: amended , on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-- Section 2 **Coroner's order**: amended , on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 2 **delivery**: repealed, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 - Section 2 **Director of Security**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **doctor's certificate**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **foreign registration authority**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **funeral director**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **give a doctor’s certificate**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2 **index**: substituted, on 28 July 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 2 **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **name change certificate**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **name change information**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **Privacy Commissioner**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -322,7 +288,7 @@ This Act binds the Crown.
 
 #### 5 Births in New Zealand to be notified and registered
 
-Every birth in New Zealand shall be notified and registered in accordance with this Part of this Act.
+Every birth in New Zealand shall be notified and registered in accordance with this Part.
 
 1951 No 22 s 6(1)
 
@@ -354,7 +320,7 @@ Every birth in New Zealand shall be notified and registered in accordance with t
 
 #### 6 Births outside New Zealand
 
-Except as provided in sections [7(2)](#DLM364099) and [8](#DLM364100) and Part [4](#DLM364141) of this Act, no birth outside New Zealand shall be registered.
+Except as provided in [sections 7(2)](#DLM364099) and [8](#DLM364100) and [Part 4](#DLM364141), no birth outside New Zealand shall be registered.
 
 <a id="DLM364099"></a>
 
@@ -362,12 +328,12 @@ Except as provided in sections [7(2)](#DLM364099) and [8](#DLM364100) and Part [
 
 (1) A person who—
 
-- (a) Believes that a child in the person's charge is recently born and was found abandoned in New Zealand; and
-- (b) Is not satisfied that a Registrar has been notified of the child's birth—
+- (a) believes that a child in the person's charge is recently born and was found abandoned in New Zealand; and
+- (b) is not satisfied that a Registrar has been notified of the child's birth—
 
 shall as soon as is practicable tell a Police employee, who shall notify the Registrar-General.
 
-(2) As far as it is practicable to do so, the Registrar-General shall register the birth of all children of whose finding the Registrar-General is notified under subsection [(1)](#DLM364099) of this section.
+(2) As far as it is practicable to do so, the Registrar-General shall register the birth of all children of whose finding the Registrar-General is notified under subsection (1).
 
 1951 No 22 s 16
 
@@ -381,9 +347,15 @@ shall as soon as is practicable tell a Police employee, who shall notify the Reg
 
 #### 8 Births on New Zealand aircraft or ships
 
-Any person may notify to the Registrar-General, and the Registrar-General may cause to be registered, as if it had occurred in New Zealand, any birth that occurred outside New Zealand on an aircraft registered in New Zealand under the Civil Aviation Regulations 1953 or a New Zealand ship (within the meaning of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)) or an aircraft or ship of the armed forces (within the meaning of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)).
+Any person may notify to the Registrar-General, and the Registrar-General may cause to be registered, as if it had occurred in New Zealand, any birth that occurred outside New Zealand on an aircraft registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or a New Zealand ship (within the meaning of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)) or an aircraft or ship of the armed forces (within the meaning of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)).
 
 1951 No 22 s 15A
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+
+</details>
 
 <a id="DLM364101"></a>
 
@@ -398,6 +370,9 @@ Any person may notify to the Registrar-General, and the Registrar-General may ca
 
 - (a) the child has only 1 parent at law; or
 - (b) the other parent is unavailable; or
+- (ba) it is not reasonably practicable to obtain the other parent's signature because—
+  - (i) he or she is overseas; and
+  - (ii) he or she cannot be contacted within a period of time that is reasonable in the circumstances; or
 - (c) requiring the other parent to sign the form would cause unwarranted distress to either of the parents.
 
 (3) A person who is not a child's parent must not notify a Registrar of the child's birth and is not capable of doing so except as provided in [sections 7](#DLM364099), [8](#DLM364100), and [10](#DLM364103).
@@ -410,7 +385,7 @@ Any person may notify to the Registrar-General, and the Registrar-General may ca
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 24 January 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsections (1) and (2) were substituted, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43).
+- Section 9(2)(ba): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 
 </details>
 
@@ -433,16 +408,16 @@ A guardian of a child other than a parent, or a person authorised by the Registr
 
 #### 11 Manner of notification of birth
 
-(1) Subject to subsection [(3)](#DLM364104) of this section, a person notifying a Registrar of a birth shall do so by completing and signing the standard form and giving, sending, or posting it to the Registrar.
+(1) Subject to subsection (3), a person notifying a Registrar of a birth shall do so by completing and signing the standard form and giving, sending, or posting it to the Registrar.
 
-(2) Subject to subsection [(3)](#DLM364104) of this section, a person who completes and signs the standard form and posts it to the Registrar shall be deemed to do so at the time the form would be received by the Registrar in the normal course of post.
+(2) Subject to subsection (3), a person who completes and signs the standard form and posts it to the Registrar shall be deemed to do so at the time the form would be received by the Registrar in the normal course of post.
 
 (3) Where—
 
-- (a) Any person has notified a Registrar of a birth by completing and signing the standard form and sending or posting it to a Registrar; but
-- (b) It has not arrived or has been lost or destroyed,—
+- (a) any person has notified a Registrar of a birth by completing and signing the standard form and sending or posting it to a Registrar; but
+- (b) it has not arrived or has been lost or destroyed,—
 
-a Registrar may authorise the person, or any other person required by section [9(1)](#DLM364101) of this Act or authorised by section [10](#DLM364103) of this Act to notify a Registrar of the birth, to do so as if the form had never been sent or posted; and in that case the person concerned may do so.
+a Registrar may authorise the person, or any other person required by [section 9(1)](#DLM364101) or authorised by [section 10](#DLM364103) to notify a Registrar of the birth, to do so as if the form had never been sent or posted; and in that case the person concerned may do so.
 
 1951 No 22 s 11
 
@@ -458,25 +433,25 @@ a Registrar may authorise the person, or any other person required by section [9
 
 #### 12 Registration of births
 
-(1) Unless authorised by the Registrar-General to register births, a Registrar who is notified of a birth in New Zealand shall, to the extent that the information given is information required by the standard form (and subject to section [12A](#DLM364108)), send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
+(1) Unless authorised by the Registrar-General to register births, a Registrar who is notified of a birth in New Zealand shall, to the extent that the information given is information required by the standard form (and subject to [section 12A](#DLM364108)), send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
 
-(2) Subject to sections [12A](#DLM364108), [14 to 16](#DLM364111) and [82](#DLM364762) of this Act,—
+(2) Subject to [sections 12A](#DLM364108) [14 to 16](#DLM364111) and [82](#DLM364762),—
 
-- (a) A Registrar (being a Registrar authorised by the Registrar-General to register births) who—
-  - (i) Is notified of a birth in New Zealand; or
-  - (ii) Has been sent birth information under subsection [(1)](#DLM364105) of this section—
+- (a) a Registrar (being a Registrar authorised by the Registrar-General to register births) who—
+  - (i) is notified of a birth in New Zealand; or
+  - (ii) has been sent birth information under subsection (1)—
 
   shall, to the extent that the information given is information required by the standard form, register it; and
 
-- (b) If sent birth information under subsection [(1)](#DLM364105) of this section, the Registrar-General shall, to the extent that it is information required by the standard form, register it.
+- (b) if sent birth information under subsection (1), the Registrar-General shall, to the extent that it is information required by the standard form, register it.
 
 (3) Every still-birth shall so be registered that the fact that the birth is a still-birth can clearly be ascertained.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1) was amended, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43) by inserting the words “(and subject to section 12A)” after the words “prescribed form”.
-- Subsection (2) was amended, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43) by inserting the expression “12A” after the words “subject to sections”.
+- Section 12(1): amended, on 21 April 2005, by [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 12(2): amended, on 21 April 2005, by [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 12(2)(a): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 12(2)(b): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -486,20 +461,23 @@ a Registrar may authorise the person, or any other person required by section [9
 
 #### 12A Record of citizenship
 
-(1) If a Registrar is satisfied that a person born on or after 1 January 2006 is a New Zealand citizen by birth in terms of section [6](../1977/61-citizenship-act-1977.md#DLM443841) of the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683), the Registrar must record the person's citizenship status on the birth record.
+(1) If a Registrar is satisfied that a person born on or after 1 January 2006 is a New Zealand citizen by birth in terms of [section 6](../1977/61-citizenship-act-1977.md#DLM443841) of the Citizenship Act 1977, the Registrar must record the person's citizenship status as part of the child's birth information.
 
-(2) If the chief executive or other appropriate officer of the Department for the time being responsible for the administration of the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) informs a Registrar that a person born on or after 1 January 2006 is a New Zealand citizen by birth, the Registrar must record that citizenship status on the birth record.
+(2) If the chief executive or other appropriate officer of the department for the time being responsible for the administration of the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) informs a Registrar that a person born on or after 1 January 2006 is a New Zealand citizen by birth, the Registrar must record that citizenship status as part of the child's birth information.
 
-(3) In deciding for the purposes of subsection [(1)](#DLM364108) whether or not a person is a New Zealand citizen by birth, a Registrar must have regard to the following information, if available:
+(3) In deciding for the purposes of subsection (1) whether or not a person is a New Zealand citizen by birth, a Registrar must have regard to the following information, if available:
 
 - (a) information provided by any guardian or parent of the person:
-- (b) any birth register information about the parents or parent of the person:
+- (b) any birth information registered under this Act or a former Act about the parents or parent of the person:
 - (c) information about the citizenship status or immigration status of the person or the parents or parent of the person:
 - (d) whether or not the parents or parent have immunity from jurisdiction under the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) or the [Consular Privileges and Immunities Act 1971](../1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288), or are enemy aliens.
 
 <details><summary>Amendment history</summary>
 
-- Section 12A was inserted, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43).
+- Section 12A: inserted, on 21 April 2005, by [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 12A(1): amended, on 7 July 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 12A(2): amended, on 7 July 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 12A(3)(b): substituted, on 7 July 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 
 </details>
 
@@ -507,19 +485,25 @@ a Registrar may authorise the person, or any other person required by section [9
 
 #### 13 Registration of certain still-births
 
-(1) This section applies to every still-birth that occurred after the 24th day of July 1991 and before the commencement of this Act.
+(1) This section applies to every still-birth that occurred after 24 July 1991 and before the commencement of this Act.
 
-(2) Subject to subsection [(3)](#DLM364110) of this section, a still-birth to which this section applies is registrable to the same extent, and in the same manner, as if it had occurred after the commencement of this Act.
+(2) Subject to subsection (3), a still-birth to which this section applies is registrable to the same extent, and in the same manner, as if it had occurred after the commencement of this Act.
 
-(3) Nothing in subsection [(2)](#DLM364110) of this section requires any person to notify a registrar of a still-birth to which this section applies.
+(3) Nothing in subsection (2) requires any person to notify a Registrar of a still-birth to which this section applies.
 
 1951 No 22 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 7 July 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+
+</details>
 
 <a id="DLM364111"></a>
 
 #### 14 Maori custom marriages
 
-(1) No Registrar shall include in the registered birth information any information relating to a Maori custom marriage entered into after the 31st day of March 1952.
+(1) No Registrar shall include in the registered birth information any information relating to a Maori custom marriage entered into after 31 March 1952.
 
 (2) All registered information relating to a Maori custom marriage shall so be recorded that the fact that the marriage is a Maori custom marriage can clearly be ascertained.
 
@@ -534,7 +518,7 @@ a Registrar may authorise the person, or any other person required by section [9
 
 (2) The Registrar-General must register or direct a Registrar who is authorised by the Registrar-General to register births to register, as part of the birth information of a child, information about the identity of a parent of the child if—
 
-- (a) the form is accepted under [section 9(2)(b)](#DLM364101) or (c), the information relates to a person who has not signed the form, and the Registrar-General is satisfied that the person is a parent of the child; or
+- (a) the form is accepted under [section 9(2)(b) or (c)](#DLM364101), the information relates to a person who has not signed the form, and the Registrar-General is satisfied that the person is a parent of the child; or
 - (b) the information relates to the child's father, and—
   - (i) a Family Court or the High Court has declared the man to be the child's father; or
   - (ii) a Family Court has made a paternity order declaring the man to be the child's father; or
@@ -548,15 +532,6 @@ a Registrar may authorise the person, or any other person required by section [9
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 24 January 2009, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- The heading to section 15 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or in civil union with,” after the words “married to”.
-- The heading to section 15 was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by inserting the words “or de facto relationship” after the words “in civil union”.
-- Subsection (1) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or in a civil union with,” after the words “married to”.
-- Subsection (1) was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by inserting the words “or de facto relationship” after the words “civil union”.
-- Subsection (1A) was inserted, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90).
-- Subsection (3)(b)(iv) was amended, as from 1 July 2005, by section [15(1)](../2004/91-status-of-children-amendment-act-2004.md#DLM319233) Status of Children Amendment Act 2004 (2004 No 91) by inserting the words “a Family Court or” before the words “the High Court”.
-- Subsection (3)(b)(vi) was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the words “section 19 or section 20 of the Care of Children Act 2004” for the words “section 6(3) or section 6A of the Guardianship Act 1968”.
-- Subsection (6) was amended, as from 1 July 2005, by section [15(2)](../2004/91-status-of-children-amendment-act-2004.md#DLM319233) Status of Children Amendment Act 2004 (2004 No 91) by inserting the words “a Family Court or by” after the words “declaration made by”.
-- Subsection (8) was incorrectly numbered as (7) in the original act. This was corrected, as from 28 July 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 
 </details>
 
@@ -573,10 +548,10 @@ a Registrar may authorise the person, or any other person required by section [9
 
 (3) The Family Court must, when considering an appeal,—
 
-- (a) give every person the Court thinks has an interest in the matter an opportunity to be heard; and
-- (b) receive any evidence the Court thinks fit.
+- (a) give every person the court thinks has an interest in the matter an opportunity to be heard; and
+- (b) receive any evidence the court thinks fit.
 
-(4) The Court must then—
+(4) The court must then—
 
 - (a) either confirm the Registrar-General's decision or make a decision that it thinks fit; and
 - (b) where necessary, direct the Registrar-General to include or delete the information concerned in or from the information recorded under this Act or a former Act.
@@ -603,17 +578,17 @@ No Registrar other than the Registrar-General shall register a birth notified mo
 
 (1) If satisfied that—
 
-- (a) The parents of any person married, or entered into a civil union with, each other after the person's birth; and
-- (b) Either—
-  - (i) The parents have jointly requested the Registrar-General to record information relating to their marriage or civil union as part of the information relating to the person's birth recorded under this Act or a former Act; or
-  - (ii) One parent is unavailable and the other has so requested,—
+- (a) the parents of any person married, or entered into a civil union with, each other after the person's birth; and
+- (b) either—
+  - (i) the parents have jointly requested the Registrar-General to record information relating to their marriage or civil union as part of the information relating to the person's birth recorded under this Act or a former Act; or
+  - (ii) one parent is unavailable and the other has so requested,—
 
 the Registrar-General shall do so.
 
 (2) Any person affected by a decision of the Registrar-General to decline to record information relating to a marriage or civil union between the parents of a person that took place after the person's birth as part of the information relating to the birth recorded under this Act or a former Act may, within 28 days after receiving written notice that the Registrar-General has so decided, appeal against the decision to the Family Court nearest the Registrar-General's office; and the Family Court shall, after—
 
-- (a) Giving every person the Court thinks has an interest in the matter an opportunity to be heard; and
-- (b) Receiving any evidence the Court thinks fit,—
+- (a) giving every person the court thinks has an interest in the matter an opportunity to be heard; and
+- (b) receiving any evidence the court thinks fit,—
 
 either confirm the Registrar-General's decision or make such decision as the Family Court thinks fit and, where necessary, direct the Registrar-General to cause to be included in the information recorded under this Act or a former Act in respect of the birth concerned the information in dispute.
 
@@ -623,10 +598,10 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 17 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or enter into civil union” after the word “marry”.
-- The heading to section 17 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage”.
-- Subsection (1)(a) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or entered into a civil union with,” after the word “married”.
-- Subsections (1)(b)(i) and (2) were amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage”.
+- Section 17 heading: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 17(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 17(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 17(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -640,16 +615,16 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 
 (1) A Registrar shall not include any name or names in the information recorded under this Act or a former Act relating to a person's birth, or omit or amend any name or names so included, unless—
 
-- (a) The effect is that there are so included—
-  - (i) One name designated to be treated as the person's surname; and
-  - (ii) One or more other names; or
-- (b) The religious or philosophical beliefs, or cultural traditions, of—
-  - (i) The person, if the person has attained the age of 18 years or earlier married or entered into a civil union; or
-  - (ii) A parent (living or dead) or living guardian of the person, if the person has not attained the age of 18 years or earlier married or entered into a civil union—
+- (a) the effect is that there are so included—
+  - (i) 1 name designated to be treated as the person's surname; and
+  - (ii) 1 or more other names; or
+- (b) the religious or philosophical beliefs, or cultural traditions, of—
+  - (i) the person, if the person has attained the age of 18 years or earlier married or entered into a civil union; or
+  - (ii) a parent (living or dead) or living guardian of the person, if the person has not attained the age of 18 years or earlier married or entered into a civil union—
 
-  require the person to bear only one name; and the effect is that there is so included only one name.
+  require the person to bear only 1 name; and the effect is that there is so included only 1 name.
 
-(2) Subject to subsections [(1)](#DLM364129) and [(3)](#DLM364129) of this section, a Registrar shall include in the information recorded under this Act or a former Act relating to a person's birth any name or combination of names specified unless, in the Registrar's opinion, it may be undesirable in the public interest for the person to bear it.
+(2) Subject to subsections (1) and (3), a Registrar shall include in the information recorded under this Act or a former Act relating to a person's birth any name or combination of names specified unless, in the Registrar's opinion, it may be undesirable in the public interest for the person to bear it.
 
 (3) If, in the opinion of a Registrar (other than the Registrar-General) who would otherwise include any name or combination of names in the information recorded under this Act or a former Act relating to a person's birth, it may be undesirable in the public interest for the person to bear it, the Registrar shall notify the Registrar-General of the name or combination of names concerned, and shall not include it unless directed by the Registrar-General to do so.
 
@@ -657,22 +632,23 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 
 (5) Any person affected by a decision of the Registrar-General to decline to include any name or combination of names in the information recorded under this Act or a former Act relating to a birth, or to decline to direct a Registrar to do so, may, within 28 days of receiving written notice that the Registrar-General has so declined, appeal against the decision to the Family Court nearest the Registrar-General's office.
 
-(6) On an appeal under subsection [(5)](#DLM364129) of this section, the Family Court shall, unless satisfied that it is undesirable in the public interest for the person concerned to bear the name or combination of names concerned, direct the Registrar concerned to include the name or combination of names in the information recorded under this Act or a former Act in respect of the person's birth.
+(6) On an appeal under subsection (5), the Family Court shall, unless satisfied that it is undesirable in the public interest for the person concerned to bear the name or combination of names concerned, direct the Registrar concerned to include the name or combination of names in the information recorded under this Act or a former Act in respect of the person's birth.
 
-(7) In determining an appeal under subsection [(5)](#DLM364129) of this section, the Family Court—
+(7) In determining an appeal under subsection (5), the Family Court—
 
-- (a) Shall give every person the Court thinks has an interest in the matter an opportunity to be heard; and
-- (b) May receive any evidence the Court thinks fit.
+- (a) shall give every person the court thinks has an interest in the matter an opportunity to be heard; and
+- (b) may receive any evidence the court thinks fit.
 
 (8) For the purposes of this section, it is undesirable in the public interest for a person to bear a name or combination of names if, and only if,—
 
-- (a) It might cause offence to a reasonable person; or
-- (b) It is unreasonably long; or
-- (c) Without adequate justification, it is, includes, or resembles, an official title or rank.
+- (a) it might cause offence to a reasonable person; or
+- (b) it is unreasonably long; or
+- (c) without adequate justification, it is, includes, or resembles, an official title or rank.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or entered into a civil union” after the word “married” in both places where it appears.
+- Section 18(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -685,14 +661,14 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 - (a) 1 name designated to be treated as the child's surname and 1 or more other names; or
 - (b) if the religious or philosophical beliefs, or cultural traditions, of a parent (whether living or dead) or living guardian of the child require the child to bear only 1 name, 1 name.
 
-(2) Nothing in subsection [(1)](#DLM364131) of this section requires any name other than a name designated to be treated as the child's surname to be specified in the notification of a still-birth.
+(2) Nothing in subsection (1) requires any name other than a name designated to be treated as the child's surname to be specified in the notification of a still-birth.
 
 (3) Where—
 
-- (a) Either—
-  - (i) The Registrar-General has declined to include any name or names in the information recorded under this Act relating to a birth; or
-  - (ii) A Registrar has declined to include any name or names in the information recorded under this Act relating to a birth, and the Registrar-General has declined to direct the Registrar to do so; and
-- (b) A Family Court has not determined that the name or names whose inclusion has been declined should be included,—
+- (a) either—
+  - (i) the Registrar-General has declined to include any name or names in the information recorded under this Act relating to a birth; or
+  - (ii) a Registrar has declined to include any name or names in the information recorded under this Act relating to a birth, and the Registrar-General has declined to direct the Registrar to do so; and
+- (b) a Family Court has not determined that the name or names whose inclusion has been declined should be included,—
 
 the question of whether or not subsection (1) has been complied with must be determined as if the name or names whose inclusion has been declined had not been specified.
 
@@ -707,18 +683,18 @@ the question of whether or not subsection (1) has been complied with must be det
 
 #### 20 Guardians may change child's names within 2 years of birth
 
-(1) Subject to subsection [(2)](#DLM364132) of this section, within 2 years of a child's birth—
+(1) Subject to subsection (2), within 2 years of a child's birth—
 
-- (a) The child's guardians jointly; or
-- (b) If any guardians are unavailable, the other or others of them; or
-- (c) If, on the application of one guardian, the Family Court has consented to a change in the child's name, that guardian,—
+- (a) the child's guardians jointly; or
+- (b) if any guardians are unavailable, the other or others of them; or
+- (c) if, on the application of one guardian, the Family Court has consented to a change in the child's name, that guardian,—
 
-may, by notice in writing to a Registrar, request the Registrar to omit, amend, or replace any name specified for the child under section [19](#DLM364131) of this Act or under a former Act, or specify for the child a further name or names; and in that case, subject to subsection [(2)](#DLM364132) of this section and section [18](#DLM364129) of this Act, the Registrar shall, on payment of the prescribed fee, include the child's new names in the information relating to the birth recorded under the Act concerned.
+may, by notice in writing to a Registrar, request the Registrar to omit, amend, or replace any name specified for the child under [section 19](#DLM364131) or under a former Act, or specify for the child a further name or names; and in that case, subject to subsection (2) of this section and [section 18](#DLM364129), the Registrar shall, on payment of the prescribed fee, include the child's new names in the information relating to the birth recorded under the Act concerned.
 
-(2) A Registrar shall not, under subsection [(1)](#DLM364132) of this section, include any new names in the registration of a child's birth—
+(2) A Registrar shall not, under subsection (1), include any new names in the registration of a child's birth—
 
-- (a) If the request concerned was made pursuant to an order of the Family Court, and is not in accordance with any conditions subject to which the order was made; or
-- (b) More than once in respect of the same child, unless satisfied that there are special reasons making it appropriate to do so.
+- (a) if the request concerned was made pursuant to an order of the Family Court, and is not in accordance with any conditions subject to which the order was made; or
+- (b) more than once in respect of the same child, unless satisfied that there are special reasons making it appropriate to do so.
 
 <a id="DLM364133"></a>
 
@@ -758,7 +734,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 
 - (a) a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person on a form provided by the Registrar-General for the purpose (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
 - (b) a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
-- (c) a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the Court in which it was filed.
+- (c) a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
 (3) The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(a),—
 
@@ -802,14 +778,14 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 
 <a id="DLM364138"></a>
 
-#### 22 Registrar-General to give effect to decisions under [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232)
+#### 22 Registrar-General to give effect to decisions under Care of Children Act 2004
 
-Subject to section [18](#DLM364129) of this Act, but notwithstanding any other provision of this Part of this Act, an order under section [44(3)](../2004/90-care-of-children-act-2004.md#DLM317490) or section [46(1)](../2004/90-care-of-children-act-2004.md#DLM317497) of the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) requiring the Registrar-General to include any names in the information recorded under this Act or a former Act relating to a child's birth shall have effect according to its tenor.
+Subject to [section 18](#DLM364129), but notwithstanding any other provision of this Part, an order under [section 44(3)](../2004/90-care-of-children-act-2004.md#DLM317490) or [section 46(1)](../2004/90-care-of-children-act-2004.md#DLM317497) of the Care of Children Act 2004 requiring the Registrar-General to include any names in the information recorded under this Act or a former Act relating to a child's birth shall have effect according to its tenor.
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 22 was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the words “Care of Children Act 2004” for the words “Guardianship Act 1968”.
-- Section 22 was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the words “section 44(3) or section 46(1) of the Care of Children Act 2004” for the words “section 13(1) or section 14(1) of the Guardianship Act 1968”.
+- Section 22 heading: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 22: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
 
@@ -821,16 +797,16 @@ Subject to section [18](#DLM364129) of this Act, but notwithstanding any other p
 
 #### 23 Registrar-General to be notified of New Zealand adoptions
 
-Forthwith after the making of an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the Court concerned or its Registrar shall give the Registrar-General notice of the following matters (so far as they are known to the Court):
+Forthwith after the making of an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the court concerned or its Registrar shall give the Registrar-General notice of the following matters (so far as they are known to the court):
 
-- (a) The names (if any) of the adopted person immediately before the making of the order:
-- (b) The names conferred on the person by the order:
-- (c) The names of the persons who were the person's parents immediately before the making of the order:
-- (d) Whether or not the adoptive parent or parents want the words “adoptive parent” or “adoptive parents” to appear on the face of birth certificates relating to the person:
-- (e) The date of the order:
-- (f) The name of the Court:
-- (g) Those matters required by the standard form for the purposes of section [11](#DLM364104) of this Act (which relates to the notification of births) that would have been appropriate if the adopted person had been born to the adoptive parent or parents:
-- (h) Any other matters prescribed.
+- (a) the names (if any) of the adopted person immediately before the making of the order:
+- (b) the names conferred on the person by the order:
+- (c) the names of the persons who were the person's parents immediately before the making of the order:
+- (d) whether or not the adoptive parent or parents want the words “adoptive parent” or “adoptive parents” to appear on the face of birth certificates relating to the person:
+- (e) the date of the order:
+- (f) the name of the court:
+- (g) those matters required by the standard form for the purposes of [section 11](#DLM364104) (which relates to the notification of births) that would have been appropriate if the adopted person had been born to the adoptive parent or parents:
+- (h) any other matters prescribed.
 
 1951 No 22 s 21(1)
 
@@ -846,15 +822,15 @@ Forthwith after the making of an adoption order under the [Adoption Act 1955](..
 
 (1) On receiving—
 
-- (a) Notice under section [23](#DLM364142) of this Act or section 21 of the Births and Deaths Registration Act 1951 relating to the adoption of; or
-- (b) Notice of the adoption under a former Adoption Act of—
+- (a) notice under [section 23](#DLM364142) of this Act or section 21 of the Births and Deaths Registration Act 1951 relating to the adoption of; or
+- (b) notice of the adoption under a former Adoption Act of—
 
 a person whose birth has been registered, the Registrar-General shall forthwith cause the information it contains to be included in the registration.
 
 (2) On receiving—
 
-- (a) Notice under section [23](#DLM364142) of this Act or section 21 of the Births and Deaths Registration Act 1951 relating to the adoption of; or
-- (b) Notice of the adoption under a former Adoption Act of—
+- (a) notice under [section 23](#DLM364142) of this Act or section 21 of the Births and Deaths Registration Act 1951 relating to the adoption of; or
+- (b) notice of the adoption under a former Adoption Act of—
 
 a person whose birth has not been registered, the Registrar-General shall, if satisfied of the correctness or likely correctness of the information relating to the date and place of the person's birth, forthwith record the information it contains as if the person's birth is registered and the information is included in the registration.
 
@@ -872,7 +848,7 @@ a person whose birth has not been registered, the Registrar-General shall, if sa
 
 (5) The additional information is—
 
-- (a) notice of whether the words ‘adoptive parent’ or ‘adoptive parents' should appear on birth certificates relating to the adopted person; and
+- (a) notice of whether the words “adoptive parent” or “adoptive parents” should appear on birth certificates relating to the adopted person; and
 - (b) other information relating to the birth, subject to [section 83](#DLM364764).
 
 1951 No 22 ss 21, 24
@@ -880,7 +856,6 @@ a person whose birth has not been registered, the Registrar-General shall, if sa
 <details><summary>Amendment history</summary>
 
 - Section 24(3): substituted, on 24 January 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (3) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or entered into a civil union” after the word “married” in both places where it appears.
 - Section 24(4): added, on 24 January 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 24(5): added, on 24 January 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -892,16 +867,16 @@ a person whose birth has not been registered, the Registrar-General shall, if sa
 
 If the Registrar-General—
 
-- (a) Is satisfied that section [17(1)](../1955/93-adoption-act-1955.md#DLM293196) of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or section [11](../1997/109-adoption-intercountry-act-1997.md#DLM423030) of the [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493) applies to the adoption outside New Zealand of a person whose birth is registered; and
-- (b) Has received any particulars the Registrar-General requires for the purpose, and is satisfied that they are or are likely to be correct,—
+- (a) is satisfied that [section 17(1)](../1955/93-adoption-act-1955.md#DLM293196) of the Adoption Act 1955 or [section 11](../1997/109-adoption-intercountry-act-1997.md#DLM423030) of the Adoption (Intercountry) Act 1997 applies to the adoption outside New Zealand of a person whose birth is registered; and
+- (b) has received any particulars the Registrar-General requires for the purpose, and is satisfied that they are or are likely to be correct,—
 
-the Registrar-General may direct that section [24](#DLM364143) of this Act should apply to the adoption; and in that case that section and section [27](#DLM364148) of this Act, with any necessary modifications, shall apply as if the adoption had been effected by an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660).
+the Registrar-General may direct that [section 24](#DLM364143) of this Act should apply to the adoption; and in that case that section and [section 27](#DLM364148) of this Act, with any necessary modifications, shall apply as if the adoption had been effected by an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660).
 
-1951 No 22 s 2
+1951 No 22 s 21A
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 January 1999, by section [28](../1997/109-adoption-intercountry-act-1997.md#DLM423063) Adoption (Intercountry) Act 1997 (1997 No 109) by inserting the words “or section 11 of the Adoption (Intercountry) Act 1997”. *See* clause 2 Adoption (Intercountry) Act 1997 (SR 1997/427).
+- Section 25(a): amended, on 1 January 1999, by [section 30](../1997/109-adoption-intercountry-act-1997.md#DLM423068) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 
 </details>
 
@@ -911,9 +886,9 @@ the Registrar-General may direct that section [24](#DLM364143) of this Act shoul
 
 If satisfied that—
 
-- (a) An authority constituted in a state outside New Zealand has the function of recording information relating to births within the state; and
-- (b) A person who has been adopted in New Zealand was born in the state; and
-- (c) The authority has so requested,—
+- (a) an authority constituted in a State outside New Zealand has the function of recording information relating to births within the State; and
+- (b) a person who has been adopted in New Zealand was born in the State; and
+- (c) the authority has so requested,—
 
 the Registrar-General may supply to the authority any information relating to the adoption.
 
@@ -921,9 +896,9 @@ the Registrar-General may supply to the authority any information relating to th
 
 #### 27 Variation or discharge of adoption order
 
-(1) Subject to subsection [(2)](#DLM364148) of this section, forthwith after the variation or discharge of an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the Registrar of the Court concerned shall send a copy of the order to the Registrar-General, who shall cause to be included in the registration of the birth of the person to whom the adoption order related particulars of the variation or discharge including (where appropriate) a name or names for the person.
+(1) Subject to subsection (2), forthwith after the variation or discharge of an adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the Registrar of the court concerned shall send a copy of the order to the Registrar-General, who shall cause to be included in the registration of the birth of the person to whom the adoption order related particulars of the variation or discharge including (where appropriate) a name or names for the person.
 
-(2) The Registrar-General may, if it seems expedient to do so, treat any order varying any adoption order as if it is a further adoption order; and in that case section [24](#DLM364143) of this Act shall apply accordingly.
+(2) The Registrar-General may, if it seems expedient to do so, treat any order varying any adoption order as if it is a further adoption order; and in that case [section 24](#DLM364143) shall apply accordingly.
 
 1951 No 22 s 23
 
@@ -967,28 +942,28 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 #### 28 Declarations of Family Court as to sex to be shown on birth certificates issued for adults
 
-(1) Subject to subsection [(3)](#DLM364150) of this section, a Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection [(3)](#DLM364150) of this section referred to as the nominated sex).
+(1) Subject to subsection (3), a Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**).
 
-(2) The Court must cause a copy of the application to be served on—
+(2) The court must cause a copy of the application to be served on—
 
 - (a) the Registrar-General, if the applicant's birth is registered or is registrable under this Act but is not yet registered; and
-- (b) any other person who, in the Court's opinion, is interested in it or might be affected by the granting of the declaration.
+- (b) any other person who, in the court's opinion, is interested in it or might be affected by the granting of the declaration.
 
-(3) The Court shall issue the declaration if, and only if,—
+(3) The court shall issue the declaration if, and only if,—
 
-- (a) It is satisfied either that the applicant's birth is registrable under this Act but is not yet registered, or that there is included in the record of the applicant's birth—
-  - (i) Information that the applicant is a person of the sex opposite to the nominated sex; or
-  - (ii) Information that the applicant is a person of indeterminate sex; or
-  - (iii) No information at all as to the applicant's sex; and
-- (b) It is satisfied that the applicant is not a person of the nominated sex, but—
-  - (i) Has assumed and intends to maintain, or has always had and intends to maintain, the gender identity of a person of the nominated sex; and
-  - (ii) Wishes the nominated sex to appear on birth certificates issued in respect of the applicant; and
-- (c) Either—
-  - (i) It is satisfied, on the basis of expert medical evidence, that the applicant—
-    - (A) Has assumed (or has always had) the gender identity of a person of the nominated sex; and
-    - (B) Has undergone such medical treatment as is usually regarded by medical experts as desirable to enable persons of the genetic and physical conformation of the applicant at birth to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
-    - (C) Will, as a result of the medical treatment undertaken, maintain a gender identity of a person of the nominated sex; or
-  - (ii) It is satisfied that the applicant's sexual assignment or reassignment as a person of the nominated sex has been recorded or recognised in accordance with the laws of a state for the time being recognised for the purposes of this section by the Minister by notice in the *Gazette*.
+- (a) it is satisfied either that the applicant's birth is registrable under this Act but is not yet registered, or that there is included in the record of the applicant's birth—
+  - (i) information that the applicant is a person of the sex opposite to the nominated sex; or
+  - (ii) information that the applicant is a person of indeterminate sex; or
+  - (iii) no information at all as to the applicant's sex; and
+- (b) it is satisfied that the applicant is not a person of the nominated sex, but—
+  - (i) has assumed and intends to maintain, or has always had and intends to maintain, the gender identity of a person of the nominated sex; and
+  - (ii) wishes the nominated sex to appear on birth certificates issued in respect of the applicant; and
+- (c) either—
+  - (i) it is satisfied, on the basis of expert medical evidence, that the applicant—
+    - (A) has assumed (or has always had) the gender identity of a person of the nominated sex; and
+    - (B) has undergone such medical treatment as is usually regarded by medical experts as desirable to enable persons of the genetic and physical conformation of the applicant at birth to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
+    - (C) will, as a result of the medical treatment undertaken, maintain a gender identity of a person of the nominated sex; or
+  - (ii) it is satisfied that the applicant's sexual assignment or reassignment as a person of the nominated sex has been recorded or recognised in accordance with the laws of a State for the time being recognised for the purposes of this section by the Minister by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
@@ -1002,39 +977,38 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 #### 29 Declarations of Family Court as to appropriate gender identity for children
 
-(1) Subject to subsections [(3)](#DLM364151) and [(4)](#DLM364151) of this section, a Family Court may, on the application of the guardian of an eligible child (the **child**), declare—
+(1) Subject to subsections (3) and (4), a Family Court may, on the application of the guardian of an eligible child (the **child**), declare—
 
-- (a) That it is in the child's best interests to be brought up as a person of a sex specified in the application (in subsection [(3)](#DLM364151) of this section referred to as the nominated sex); and
-- (b) That any birth certificate issued in respect of the child should contain the information that the child is a person of the sex specified in the application.
+- (a) that it is in the child's best interests to be brought up as a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**); and
+- (b) that any birth certificate issued in respect of the child should contain the information that the child is a person of the sex specified in the application.
 
-(2) The Court must cause a copy of the application to be served on—
+(2) The court must cause a copy of the application to be served on—
 
 - (a) the Registrar-General, if the child's birth is registered or is registrable under this Act but is not yet registered; and
-- (b) any other person who, in the Court's opinion, is interested in it or might be affected by the granting of the declaration.
+- (b) any other person who, in the court's opinion, is interested in it or might be affected by the granting of the declaration.
 
-(3) The Court shall issue the declaration if, and only if,—
+(3) The court shall issue the declaration if, and only if,—
 
-- (a) It is satisfied either that the child's birth is registrable under this Act but is not yet registered, or that there is included in the record of the child's birth—
-  - (i) Information that the child is a person of the sex opposite to the nominated sex; or
-  - (ii) Information that the child is a person of indeterminate sex; or
-  - (iii) No information at all as to the child's sex; and
-- (b) It is satisfied that the child is not a person of the nominated sex, but—
-  - (i) The guardian intends to bring the child up as a person of the nominated sex; and
-  - (ii) Wishes the nominated sex to appear on birth certificates issued in respect of the applicant; and
-- (c) It is satisfied, on the basis of expert medical evidence, that the child—
-  - (i) Has already undergone; or
-  - (ii) If the Court grants the declaration will undergo,—
+- (a) it is satisfied either that the child's birth is registrable under this Act but is not yet registered, or that there is included in the record of the child's birth—
+  - (i) information that the child is a person of the sex opposite to the nominated sex; or
+  - (ii) information that the child is a person of indeterminate sex; or
+  - (iii) no information at all as to the child's sex; and
+- (b) it is satisfied that the child is not a person of the nominated sex, but—
+  - (i) the guardian intends to bring the child up as a person of the nominated sex; and
+  - (ii) wishes the nominated sex to appear on birth certificates issued in respect of the applicant; and
+- (c) it is satisfied, on the basis of expert medical evidence, that the child—
+  - (i) has already undergone; or
+  - (ii) if the court grants the declaration will undergo,—
 
   medical treatment reasonably necessary to enable the child to assume and maintain the gender identity of a person of the nominated sex; and
 
-- (d) It is satisfied, on the basis of expert medical evidence, that the child's physical conformation and gonadal and genital development are such that it is more likely that the child will be able (after undergoing any of the medical treatment not yet undergone) to assume the gender identity of a person of the nominated sex than it is that the child will be able to assume the gender identity of a person of the opposite sex (with or without medical intervention).
+- (d) it is satisfied, on the basis of expert medical evidence, that the child's physical conformation and gonadal and genital development are such that it is more likely that the child will be able (after undergoing any of the medical treatment not yet undergone) to assume the gender identity of a person of the nominated sex than it is that the child will be able to assume the gender identity of a person of the opposite sex (with or without medical intervention).
 
-(4) The declaration shall specify (with as much particularity as is possible in all the circumstances) all medical treatment (if any) that the child has not yet undergone that in the Court's opinion (reached in the light of the expert medical evidence) is reasonably necessary to enable the child's successful assumption and maintenance of the gender identity of a person of the nominated sex.
+(4) The declaration shall specify (with as much particularity as is possible in all the circumstances) all medical treatment (if any) that the child has not yet undergone that in the court's opinion (reached in the light of the expert medical evidence) is reasonably necessary to enable the child's successful assumption and maintenance of the gender identity of a person of the nominated sex.
 
 <details><summary>Amendment history</summary>
 
 - Section 29(1): amended, on 24 January 2009, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or entered into a civil union” after the word “married”.
 - Section 29(2): substituted, on 24 January 2009, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 29(3)(a): amended, on 24 January 2009, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -1044,9 +1018,9 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 #### 30 Registrar-General may add information to registration of birth
 
-(1) Subject to subsection [(2)](#DLM364153) of this section, where there is deposited with the Registrar-General a declaration issued under section [28](#DLM364150) or section [29](#DLM364151) of this Act that relates to a person whose birth has been registered or is later registered, the Registrar-General shall, on payment of the prescribed fee (if any), include in the information relating to the birth recorded under this Act or a former Act information that the person is a person of the nominated sex.
+(1) Subject to subsection (2), where there is deposited with the Registrar-General a declaration issued under [section 28](#DLM364150) or [section 29](#DLM364151) that relates to a person whose birth has been registered or is later registered, the Registrar-General shall, on payment of the prescribed fee (if any), include in the information relating to the birth recorded under this Act or a former Act information that the person is a person of the nominated sex.
 
-(2) The Registrar-General shall not at any time act under subsection [(1)](#DLM364153) of this section if the person concerned is then lawfully married to a person of the nominated sex.
+(2) The Registrar-General shall not at any time act under subsection (1) if the person concerned is then lawfully married to a person of the nominated sex.
 
 <a id="DLM364154"></a>
 
@@ -1054,10 +1028,10 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 If satisfied that—
 
-- (a) Information that a person is a person of a particular sex has under section [30](#DLM364153) of this Act been included in the information relating to the person's birth recorded under this Act or a former Act; and
-- (b) The information was included after the deposit with the Registrar-General of a declaration issued under section [29](#DLM364151) of this Act; and
-- (c) The declaration of the Family Court included with the documents specified medical treatment that was, in the Court's opinion, reasonably necessary to enable the person's successful assumption and maintenance of the gender identity of a person of that sex; and
-- (d) There has been produced to the Registrar-General expert medical evidence to the effect that the person has not undergone that medical treatment, or other medical treatment having the same effect,—
+- (a) information that a person is a person of a particular sex has under [section 30](#DLM364153) been included in the information relating to the person's birth recorded under this Act or a former Act; and
+- (b) the information was included after the deposit with the Registrar-General of a declaration issued under [section 29](#DLM364151); and
+- (c) the declaration of the Family Court included with the documents specified medical treatment that was, in the court's opinion, reasonably necessary to enable the person's successful assumption and maintenance of the gender identity of a person of that sex; and
+- (d) there has been produced to the Registrar-General expert medical evidence to the effect that the person has not undergone that medical treatment, or other medical treatment having the same effect,—
 
 the Registrar-General may delete from the information recorded the information that was included.
 
@@ -1065,21 +1039,21 @@ the Registrar-General may delete from the information recorded the information t
 
 #### 32 Other powers not affected
 
-Nothing in sections [28 to 31](#DLM364150) of this Act limits or affects—
+Nothing in [sections 28 to 31](#DLM364150) limits or affects—
 
-- (a) The power of the Registrar-General under section [84(2)](#DLM364765) of this Act to substitute for—
-  - (i) Incorrect information relating to a person's sex; or
-  - (ii) Information that a person is of indeterminate sex,—
+- (a) the power of the Registrar-General under [section 84(2)](#DLM364765) to substitute for—
+  - (i) incorrect information relating to a person's sex; or
+  - (ii) information that a person is of indeterminate sex,—
 
   correct information relating to the person's sex; or
 
-- (b) The power of the Registrar-General under section [84(3)](#DLM364765) of this Act to cause correct information relating to a person's sex to be recorded where previously no information at all as to the person's sex was recorded.
+- (b) the power of the Registrar-General under [section 84(3)](#DLM364765) to cause correct information relating to a person's sex to be recorded where previously no information at all as to the person's sex was recorded.
 
 <a id="DLM364156"></a>
 
 #### 33 New information not to affect general law
 
-Notwithstanding this Part of this Act, the sex of every person shall continue to be determined by reference to the general law of New Zealand.
+Notwithstanding this Part, the sex of every person shall continue to be determined by reference to the general law of New Zealand.
 
 <a id="DLM364157"></a>
 
@@ -1091,11 +1065,11 @@ Notwithstanding this Part of this Act, the sex of every person shall continue to
 
 (1) Every death in New Zealand must be notified and registered in accordance with this Part.
 
-(2) Subsection [(1)](#DLM364158) does not apply to a death to which section [19(1)](../2004/59-visiting-forces-act-2004.md#DLM302835) of the [Visiting Forces Act 2004](../2004/59-visiting-forces-act-2004.md#DLM302479) applies.
+(2) Subsection (1) does not apply to a death to which [section 19(1)](../2004/59-visiting-forces-act-2004.md#DLM302835) of the Visiting Forces Act 2004 applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was substituted, as from 1 July 2004, by section [26](../2004/59-visiting-forces-act-2004.md#DLM302851) Visiting Forces Act 2004 (2004 No 59).
+- Section 34: substituted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 
 </details>
 
@@ -1103,15 +1077,21 @@ Notwithstanding this Part of this Act, the sex of every person shall continue to
 
 #### 35 Deaths outside New Zealand
 
-Except as provided in sections [36](#DLM364161), [48(3)](#DLM364182), and [50](#DLM364185) of this Act, no death outside New Zealand shall be registered under this Act.
+Except as provided in [sections 36](#DLM364161), [48(3)](#DLM364182), and [50](#DLM364185), no death outside New Zealand shall be registered under this Act.
 
 <a id="DLM364161"></a>
 
 #### 36 Deaths on New Zealand aircraft or ships
 
-Any person may notify the Registrar-General and the Registrar-General may cause to be registered, as if it had occurred in New Zealand, any death that occurred outside New Zealand on an aircraft registered in New Zealand under the Civil Aviation Regulations 1953 or a New Zealand ship (within the meaning of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)) or an aircraft or ship of the armed forces (within the meaning of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)).
+Any person may notify the Registrar-General and the Registrar-General may cause to be registered, as if it had occurred in New Zealand, any death that occurred outside New Zealand on an aircraft registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or a New Zealand ship (within the meaning of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)) or an aircraft or ship of the armed forces (within the meaning of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)).
 
 1951 No 22 s 33A
+
+<details><summary>Amendment history</summary>
+
+- Section 36: amended, on 7 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+
+</details>
 
 <a id="DLM364162"></a>
 
@@ -1177,12 +1157,12 @@ Any person may notify the Registrar-General and the Registrar-General may cause 
 
 #### 42 Registrar to be notified when body disposed of or removed
 
-(1) A person who disposes of a body (not being the body of a person whose death has already been notified under subsection [(2)](#DLM364176) of this section) shall forthwith notify a Registrar of the death of the person concerned.
+(1) A person who disposes of a body (not being the body of a person whose death has already been notified under subsection (2)) shall forthwith notify a Registrar of the death of the person concerned.
 
 (2) Before removing a body—
 
-- (a) From New Zealand for disposal outside New Zealand; or
-- (b) For anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
+- (a) from New Zealand for disposal outside New Zealand; or
+- (b) for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
 
 the person proposing to remove it shall notify a Registrar of the death of the person concerned.
 
@@ -1196,13 +1176,13 @@ the person proposing to remove it shall notify a Registrar of the death of the p
 
 <a id="DLM364177"></a>
 
-#### 43 Notification of death where Court gives leave to swear to death
+#### 43 Notification of death where court gives leave to swear to death
 
 Where, in any proceedings under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), the High Court gives leave to swear to the death of any person,—
 
-- (a) The Registrar of the Court shall forthwith notify the Registrar-General; and
-- (b) The Registrar-General may authorise a Registrar to register the person's death; and
-- (c) In that case, so far as this Act may be complied with in the circumstances, the Registrar shall do so.
+- (a) the Registrar of the court shall forthwith notify the Registrar-General; and
+- (b) the Registrar-General may authorise a Registrar to register the person's death; and
+- (c) in that case, so far as this Act may be complied with in the circumstances, the Registrar shall do so.
 
 1951 No 22 s 33B
 
@@ -1212,8 +1192,8 @@ Where, in any proceedings under the [Administration Act 1969](../1969/52-adminis
 
 A coroner who has established—
 
-- (a) That a person (being a person whose body is destroyed, impossible or impracticable to recover, or lost) has died; and
-- (b) The person's identity,—
+- (a) that a person (being a person whose body is destroyed, impossible or impracticable to recover, or lost) has died; and
+- (b) the person's identity,—
 
 shall notify a Registrar of the person's death.
 
@@ -1225,10 +1205,10 @@ shall notify a Registrar of the person's death.
 
 (1) The coroner to whom a death has been reported (or any coroner acting in that coroner's place) shall give a Registrar written notice of all particulars known to the coroner relating to the date, place, cause of the death, and identity of the person concerned,—
 
-- (a) Forthwith after issuing a coroner's authorisation in relation to the person's body, in the case of particulars then known to the coroner:
-- (b) Forthwith after acquiring them, in the case of particulars learned of later.
+- (a) forthwith after issuing a coroner's authorisation in relation to the person's body, in the case of particulars then known to the coroner:
+- (b) forthwith after acquiring them, in the case of particulars learned of later.
 
-(2) A coroner shall not include in any particulars given under subsection [(1)](#DLM364179) of this section any matter that tends to incriminate any person of any offence.
+(2) A coroner shall not include in any particulars given under subsection (1) any matter that tends to incriminate any person of any offence.
 
 1951 No 22 s 31
 
@@ -1244,14 +1224,14 @@ shall notify a Registrar of the person's death.
 
 (1) Where—
 
-- (a) A person required by any of sections [42 to 45](#DLM364176) of this Act to notify a death has signed and given to some other person written authority to notify it; or
-- (b) Every person required by any of sections [42 to 45](#DLM364176) of this Act to notify a death has failed or refused to do so, and the Registrar-General has authorised some other person to notify it,—
+- (a) a person required by any of [sections 42 to 45](#DLM364176) to notify a death has signed and given to some other person written authority to notify it; or
+- (b) every person required by any of [sections 42 to 45](#DLM364176) to notify a death has failed or refused to do so, and the Registrar-General has authorised some other person to notify it,—
 
 the other person may do so.
 
-(2) Except as provided in subsection [(1)](#DLM364180) of this section, a person not required by any of sections [42 to 45](#DLM364176) of this Act to notify a death shall not notify it, and is not capable of notifying it.
+(2) Except as provided in subsection (1), a person not required by any of [sections 42 to 45](#DLM364176) to notify a death shall not notify it, and is not capable of notifying it.
 
-(3) Notwithstanding subsection [(1)](#DLM364180) of this section, where any person required by any of sections [42 to 45](#DLM364176) of this Act to notify a death authorises any other person to notify it, the requirement is not discharged until the other person duly notifies it.
+(3) Notwithstanding subsection (1), where any person required by any of [sections 42 to 45](#DLM364176) to notify a death authorises any other person to notify it, the requirement is not discharged until the other person duly notifies it.
 
 1951 No 22 s 33
 
@@ -1261,17 +1241,17 @@ the other person may do so.
 
 (1) A person notifying a Registrar of a death shall do so—
 
-- (a) By completing and signing the standard form and giving, sending, or posting it to the Registrar; or
-- (b) By sending the prescribed information relating to the death to the Registrar by an electronic means approved by the Registrar-General.
+- (a) by completing and signing the standard form and giving, sending, or posting it to the Registrar; or
+- (b) by sending the prescribed information relating to the death to the Registrar by an electronic means approved by the Registrar-General.
 
-(2) Subject to subsection [(3)](#DLM364181) of this section, a person who completes and signs the standard form and posts it to the Registrar shall be deemed to do so at the time the form would be received by the Registrar in the normal course of post.
+(2) Subject to subsection (3), a person who completes and signs the standard form and posts it to the Registrar shall be deemed to do so at the time the form would be received by the Registrar in the normal course of post.
 
 (3) Where—
 
-- (a) Any person has notified a Registrar of a death by completing and signing the standard form and sending or posting it to a Registrar; but
-- (b) It has not arrived or has been lost or destroyed,—
+- (a) any person has notified a Registrar of a death by completing and signing the standard form and sending or posting it to a Registrar; but
+- (b) it has not arrived or has been lost or destroyed,—
 
-a Registrar may authorise the person, or any other person required by any of sections [42 to 45](#DLM364176) of this Act to notify a Registrar of the death, to do so as if the form had never been sent or posted; and in that case the person concerned may do so.
+a Registrar may authorise the person, or any other person required by any of [sections 42 to 45](#DLM364176) to notify a Registrar of the death, to do so as if the form had never been sent or posted; and in that case the person concerned may do so.
 
 <details><summary>Amendment history</summary>
 
@@ -1285,18 +1265,18 @@ a Registrar may authorise the person, or any other person required by any of sec
 
 #### 48 Time within which death to be notified
 
-(1) A person required by section [42(1)](#DLM364176) of this Act to notify a death shall do so within 3 working days after the disposal of the body concerned.
+(1) A person required by [section 42(1)](#DLM364176) to notify a death shall do so within 3 working days after the disposal of the body concerned.
 
-(2) A coroner required by section [44](#DLM364178) of this Act to notify a death shall do so within 3 working days of the completion of the inquiry concerned.
+(2) A coroner required by [section 44](#DLM364178) to notify a death shall do so within 3 working days of the completion of the inquiry concerned.
 
 (3) If the Registrar-General is satisfied that—
 
-- (a) Any death in New Zealand has not previously been registered; or
-- (b) The death of a person ordinarily resident in New Zealand occurred in a place outside New Zealand where—
-  - (i) There was no system for recording information relating to deaths; or
-  - (ii) The system for recording information relating to deaths did not apply to the person,—
+- (a) any death in New Zealand has not previously been registered; or
+- (b) the death of a person ordinarily resident in New Zealand occurred in a place outside New Zealand where—
+  - (i) there was no system for recording information relating to deaths; or
+  - (ii) the system for recording information relating to deaths did not apply to the person,—
 
-the death may be notified at any time; but (without limiting the generality of section [82](#DLM364762) of this Act) the Registrar-General may decline to allow information relating to it to be recorded if not satisfied that its registration is appropriate.
+the death may be notified at any time; but (without limiting the generality of [section 82](#DLM364762)) the Registrar-General may decline to allow information relating to it to be recorded if not satisfied that its registration is appropriate.
 
 <details><summary>Amendment history</summary>
 
@@ -1310,20 +1290,20 @@ the death may be notified at any time; but (without limiting the generality of s
 
 (1) Unless authorised by the Registrar-General to register deaths, a Registrar who is notified of a death under this Act shall, to the extent that the information given is information required by the standard form, send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
 
-(2) Subject to sections [48](#DLM364182) and [82](#DLM364762) of this Act,—
+(2) Subject to [sections 48](#DLM364182) and [82](#DLM364762),—
 
-- (a) A Registrar (being a Registrar authorised by the Registrar-General to register deaths) who—
-  - (i) Is notified of a death under this Act; or
-  - (ii) Has been sent death information under subsection [(1)](#DLM364184) of this section,—
+- (a) a Registrar (being a Registrar authorised by the Registrar-General to register deaths) who—
+  - (i) is notified of a death under this Act; or
+  - (ii) has been sent death information under subsection (1),—
 
   shall, to the extent that the information given is information required by the standard form, register it; and
 
-- (b) If sent death information under subsection [(1)](#DLM364184) of this section, the Registrar-General shall, to the extent that it is information required by the standard form, register it.
+- (b) if sent death information under subsection (1), the Registrar-General shall, to the extent that it is information required by the standard form, register it.
 
-(3) A Registrar who records information relating to a person's death (whether under subsection [(1)](#DLM364184) of this section or under section [50](#DLM364185) of this Act) at a time when the Registrar has access to a computer system on which information relating to births is recorded shall—
+(3) A Registrar who records information relating to a person's death (whether under subsection (1) of this section or under [section 50](#DLM364185)) at a time when the Registrar has access to a computer system on which information relating to births is recorded shall—
 
-- (a) Take all reasonable steps to find out if information relating to the person's birth is recorded on the system; and
-- (b) If so, ensure that there is recorded, with but not as part of that information, the fact that the person is dead.
+- (a) take all reasonable steps to find out if information relating to the person's birth is recorded on the system; and
+- (b) if so, ensure that there is recorded, with but not as part of that information, the fact that the person is dead.
 
 1951 No 22 s 7
 
@@ -1331,7 +1311,7 @@ the death may be notified at any time; but (without limiting the generality of s
 
 - Section 49(1): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 49(2)(a): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 47(2)(b): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 49(2)(b): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -1341,35 +1321,35 @@ the death may be notified at any time; but (without limiting the generality of s
 
 (1) The Registrar-General shall take all reasonable steps to ensure that there is and continues to be recorded in respect of each person who, in the Registrar-General's opinion, died outside New Zealand while a member of, and on service with,—
 
-- (a) A naval, military, or air force raised in New Zealand, or in—
-  - (i) Any other state that was a Commonwealth country when the force was raised; or
-  - (ii) Any state for whose international relations New Zealand or another state that was a Commonwealth country when the force was raised was then responsible; or
-- (b) A United Nations activity within the meaning of [sections 91 to 95](../2008/72-policing-act-2008.md#DLM1102322) of the Policing Act 2008,—
+- (a) a naval, military, or air force raised in New Zealand, or in—
+  - (i) any other State that was a Commonwealth country when the force was raised; or
+  - (ii) any State for whose international relations New Zealand or another State that was a Commonwealth country when the force was raised was then responsible; or
+- (b) a United Nations activity within the meaning of [sections 91 to 95](../2008/72-policing-act-2008.md#DLM1102322) of the Policing Act 2008,—
 
-all the information (so far as it is known) described in subsection [(2)](#DLM364185) of this section.
+all the information (so far as it is known) described in subsection (2).
 
 (2) The information to be recorded is:
 
-- (a) Name and sex:
-- (b) Force or unit served in, and rank or level of position, at the time of death, and official number:
-- (c) Last occupation and usual place of abode before departure from New Zealand:
-- (d) Birthplace and parentage:
-- (e) Date of birth, or age at date of death:
+- (a) name and sex:
+- (b) force or unit served in, and rank or level of position, at the time of death, and official number:
+- (c) last occupation and usual place of abode before departure from New Zealand:
+- (d) birthplace and parentage:
+- (e) date of birth, or age at date of death:
 - (f) relationship status at time of death:
-- (g) Date and place of death:
-- (h) Cause of death:
-- (i) Place of disposal:
-- (j) The source of information from which the particulars were obtained.
+- (g) date and place of death:
+- (h) cause of death:
+- (i) place of disposal:
+- (j) the source of information from which the particulars were obtained.
 
 (3) For the purpose of recording information under this section, the Registrar-General may accept—
 
-- (a) In proof of the death of any person—
-  - (i) The fact that the High Court has granted probate or administration of the estate of the person; or
-  - (ii) The fact that the High Court has granted leave to swear to the death; or
-  - (iii) A certificate signed by an officer of the force concerned; or
-  - (iv) A certificate signed by an officer of a force (being a force of another country or of the United Nations) acting in co-operation with the force concerned; or
-  - (v) A certificate signed by any person approved for the purpose by the Minister of Defence or, as the case requires, the Minister of Police:
-- (b) In proof of the death of any person, or of any other information required by subsection [(2)](#DLM364185) of this section to be recorded, any evidence the Registrar-General thinks sufficient.
+- (a) in proof of the death of any person—
+  - (i) the fact that the High Court has granted probate or administration of the estate of the person; or
+  - (ii) the fact that the High Court has granted leave to swear to the death; or
+  - (iii) a certificate signed by an officer of the force concerned; or
+  - (iv) a certificate signed by an officer of a force (being a force of another country or of the United Nations) acting in co-operation with the force concerned; or
+  - (v) a certificate signed by any person approved for the purpose by the Minister of Defence or, as the case requires, the Minister of Police:
+- (b) in proof of the death of any person, or of any other information required by subsection (2) to be recorded, any evidence the Registrar-General thinks sufficient.
 
 1951 No 22 s 36
 
@@ -1377,7 +1357,7 @@ all the information (so far as it is known) described in subsection [(2)](#DLM36
 
 - Section 50(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 50(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Subsection (2)(f) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 50(2)(f): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1389,16 +1369,16 @@ all the information (so far as it is known) described in subsection [(2)](#DLM36
 
 (2) A person who removes—
 
-- (a) From New Zealand for disposal outside New Zealand; or
-- (b) For anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
+- (a) from New Zealand for disposal outside New Zealand; or
+- (b) for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
 
 a body that has been disinterred shall notify a Registrar of the removal.
 
-(3) Subject to section [82](#DLM364762) of this Act, a Registrar who is notified under this section shall record as information relating to the death of the person whose body has been disposed of or removed—
+(3) Subject to [section 82](#DLM364762), a Registrar who is notified under this section shall record as information relating to the death of the person whose body has been disposed of or removed—
 
-- (a) Where the body has been disposed of; or
-- (b) That the body has been removed from New Zealand for disposal outside New Zealand; or
-- (c) That the body has been removed for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935).
+- (a) where the body has been disposed of; or
+- (b) that the body has been removed from New Zealand for disposal outside New Zealand; or
+- (c) that the body has been removed for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935).
 
 <details><summary>Amendment history</summary>
 
@@ -1413,26 +1393,26 @@ a body that has been disinterred shall notify a Registrar of the removal.
 
 (1) Subject to this section, any person may, on payment of the prescribed fee and in the manner prescribed by regulations made under this Act, deposit with the Registrar-General a death certificate issued outside New Zealand in respect of the death outside New Zealand, whether before or after the commencement of this Act, of a New Zealand citizen or of a person ordinarily resident in New Zealand.
 
-(2) Where any person delivers to the Registrar-General, for deposit under subsection [(1)](#DLM364188) of this section, a document that purports to be a death certificate to which that subsection applies, the Registrar-General shall, if satisfied that the document appears to be such a certificate, accept it for deposit and record the information contained in it.
+(2) Where any person delivers to the Registrar-General, for deposit under subsection (1), a document that purports to be a death certificate to which that subsection applies, the Registrar-General shall, if satisfied that the document appears to be such a certificate, accept it for deposit and record the information contained in it.
 
-(3) Where a death certificate to which subsection [(1)](#DLM364188) of this section applies is not in the English language, the Registrar-General shall not accept it for deposit unless it is accompanied by a translation of that death certificate into the English language.
+(3) Where a death certificate to which subsection (1) applies is not in the English language, the Registrar-General shall not accept it for deposit unless it is accompanied by a translation of that death certificate into the English language.
 
 (4) The Registrar-General shall not be responsible for the authenticity of any death certificate deposited under this section nor for the truth of any information contained in any such death certificate.
 
 (5) Where a death certificate is deposited under this section, the Registrar-General may, on payment of the prescribed fee, issue a written statement—
 
-- (a) Stating that that death certificate is, under this section, deposited with the Registrar-General; and
-- (b) Giving the information contained in that death certificate; but
-- (c) Stating that the Registrar-General is not responsible for the authenticity of that death certificate nor for the truth of any information contained in that death certificate.
+- (a) stating that that death certificate is, under this section, deposited with the Registrar-General; and
+- (b) giving the information contained in that death certificate; but
+- (c) stating that the Registrar-General is not responsible for the authenticity of that death certificate nor for the truth of any information contained in that death certificate.
 
 (6) Where a death certificate is deposited under this section with the Registrar-General at a time when the Registrar-General has access to a computer system on which information relating to births is recorded, the Registrar-General shall—
 
-- (a) Take all reasonable steps to find out if information relating to the person's birth is recorded on the system; and
-- (b) If so, ensure that there is recorded, with but not as part of that information, the fact that a death certificate issued outside New Zealand has been deposited but the recording of that fact shall note that the death certificate has not been authenticated.
+- (a) take all reasonable steps to find out if information relating to the person's birth is recorded on the system; and
+- (b) if so, ensure that there is recorded, with but not as part of that information, the fact that a death certificate issued outside New Zealand has been deposited but the recording of that fact shall note that the death certificate has not been authenticated.
 
 (6A) [Sections 74](#DLM364734) and [75](#DLM364740) apply to information provided by the Registrar under subsection (5).
 
-(7) Nothing in this section limits or affects the provisions of sections [48(3)(b)](#DLM364182) and [50](#DLM364185) of this Act.
+(7) Nothing in this section limits or affects the provisions of [sections 48(3)(b)](#DLM364182) and [50](#DLM364185).
 
 <details><summary>Amendment history</summary>
 
@@ -1448,13 +1428,19 @@ a body that has been disinterred shall notify a Registrar of the removal.
 
 #### 53 Marriages in New Zealand to be registered
 
-Every marriage solemnised in New Zealand shall be registered in accordance with this Part of this Act.
+Every marriage solemnised in New Zealand shall be registered in accordance with this Part.
 
 <a id="DLM364191"></a>
 
 #### 54 Marriages outside New Zealand
 
-Except as provided in sections [56](#DLM364194) and [58](#DLM364196) of this Act, no marriage solemnised outside New Zealand shall be registered.
+Except as provided in [sections 56](#DLM364194), [57](#DLM364195), and [58](#DLM364196), no marriage solemnised outside New Zealand shall be registered.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: amended, on 7 July 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+
+</details>
 
 <a id="DLM364192"></a>
 
@@ -1462,37 +1448,38 @@ Except as provided in sections [56](#DLM364194) and [58](#DLM364196) of this Act
 
 (1) A celebrant shall,—
 
-- (a) Forthwith after solemnising a marriage,—
-  - (i) Enter on both forms provided under section [24](../1955/92-marriage-act-1955.md#DLM292310) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) with the licence for the marriage the prescribed information relating to the marriage; and
-  - (ii) Ensure that both forms are signed by the husband, the wife, the celebrant, and 2 witnesses to the solemnisation; and
-  - (iii) Give one form to the parties; and
-- (b) Within 10 days of solemnising the marriage, give, send, or post the other form to a Registrar.
+- (a) forthwith after solemnising a marriage,—
+  - (i) enter on both forms provided under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955 with the licence for the marriage the prescribed information relating to the marriage; and
+  - (ii) ensure that both forms are signed by the husband, the wife, the celebrant, and 2 witnesses to the solemnisation; and
+  - (iii) give one form to the parties; and
+- (b) within 10 days of solemnising the marriage, give, send, or post the other form to a Registrar.
 
 (2) If a marriage has been solemnised in accordance with the marriage regulations of the religious Society of Friends (commonly called Quakers) or, as the case may require, in accordance with the rules and procedures of an exempt religious body,—
 
 - (a) the husband and wife must, immediately after the solemnisation,—
-  - (i) enter on both forms provided under section [24](../1955/92-marriage-act-1955.md#DLM292310) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) with the licence for the marriage the prescribed information relating to the marriage; and
+  - (i) enter on both forms provided under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955 with the licence for the marriage the prescribed information relating to the marriage; and
   - (ii) ensure that both forms are signed by the husband, the wife, and 2 witnesses to the solemnisation; and
   - (iii) ensure that 1 form is given, sent, or posted to the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body; and
-- (b) as soon as is practicable after receiving a form under paragraph [(a)(iii)](#DLM364192) or subsection [(4)](#DLM364192), the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body must give, send, or post it to a Registrar.
+- (b) as soon as is practicable after receiving a form under paragraph (a)(iii) or subsection (4), the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body must give, send, or post it to a Registrar.
 
-(2A) In subsection [(2)](#DLM364192), **exempt religious body** has the same meaning as in section [32A(5)](../1955/92-marriage-act-1955.md#DLM292337) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027).
+(2A) In subsection (2), **exempt religious body** has the same meaning as in [section 32A(5)](../1955/92-marriage-act-1955.md#DLM292337) of the Marriage Act 1955.
 
 (3) A person who solemnises a service marriage (other than a service marriage solemnised in a Commonwealth country, particulars of which have been recorded in that country in accordance with its laws) shall,—
 
-- (a) Forthwith after the solemnisation,—
-  - (i) Make and keep a record of information relating to the marriage on the form for the time being supplied with licences under section [24](../1955/92-marriage-act-1955.md#DLM292310) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), or in a form as nearly as possible in accordance with that form; and
-  - (ii) Ensure that the record and 2 copies of it are signed by the husband, the wife, the person, and 2 witnesses to the solemnisation; and
-  - (iii) Give one copy to the parties; and
-- (b) As soon as is practicable after the solemnisation, send or post the other copy to the Registrar-General.
+- (a) forthwith after the solemnisation,—
+  - (i) make and keep a record of information relating to the marriage on the form for the time being supplied with licences under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955, or in a form as nearly as possible in accordance with that form; and
+  - (ii) ensure that the record and 2 copies of it are signed by the husband, the wife, the person, and 2 witnesses to the solemnisation; and
+  - (iii) give one copy to the parties; and
+- (b) as soon as is practicable after the solemnisation, send or post the other copy to the Registrar-General.
 
 (4) Where a form or copy record prepared under this section (or a document prepared under an equivalent provision of a former Act) has been lost or mislaid, the Registrar-General may direct the person or persons who prepared it to prepare and give, send, or post another; and in that case the person or persons shall do so.
 
-[1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) ss [11(2)](../1955/92-marriage-act-1955.md#DLM292082), [32](../1955/92-marriage-act-1955.md#DLM292333), [36](../1955/92-marriage-act-1955.md#DLM292361)
+1955 No 92 [ss 11(2)](../1955/92-marriage-act-1955.md#DLM292082), [32](../1955/92-marriage-act-1955.md#DLM292333), [36](../1955/92-marriage-act-1955.md#DLM292361)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted and subsection (2A) was inserted, as from 1 January 2002, by section [46](../2001/96-human-rights-amendment-act-2001.md#DLM122523) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(2): substituted, on 1 January 2002, by [section 46](../2001/96-human-rights-amendment-act-2001.md#DLM122523) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(2A): inserted, on 1 January 2002, by [section 46](../2001/96-human-rights-amendment-act-2001.md#DLM122523) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
 
@@ -1502,16 +1489,16 @@ Except as provided in sections [56](#DLM364194) and [58](#DLM364196) of this Act
 
 (1) Unless authorised by the Registrar-General to register marriages,—
 
-- (a) A Registrar who receives a form given, sent, or posted under section [55](#DLM364192) of this Act shall, to the extent that the information given is information required by the standard form, send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs):
-- (b) A Registrar who solemnises a marriage shall send the prescribed information relating to it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
+- (a) a Registrar who receives a form given, sent, or posted under [section 55](#DLM364192) shall, to the extent that the information given is information required by the standard form, send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs):
+- (b) a Registrar who solemnises a marriage shall send the prescribed information relating to it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
 
-(2) Subject to section [82](#DLM364762) of this Act,—
+(2) Subject to [section 82](#DLM364762),—
 
-- (a) A Registrar (being a Registrar authorised by the Registrar-General to register marriages) who receives a form given, sent, or posted under section [55](#DLM364192) of this Act shall, to the extent that the information given is information required by the standard form, register it:
-- (b) A Registrar (being a Registrar authorised by the Registrar-General to register marriages) who solemnises a marriage shall register the prescribed information relating to it:
-- (c) If sent marriage information under subsection [(1)](#DLM364194) of this section, the Registrar-General shall, to the extent that it is information required by the standard form, register it.
+- (a) a Registrar (being a Registrar authorised by the Registrar-General to register marriages) who receives a form given, sent, or posted under [section 55](#DLM364192) shall, to the extent that the information given is information required by the standard form, register it:
+- (b) a Registrar (being a Registrar authorised by the Registrar-General to register marriages) who solemnises a marriage shall register the prescribed information relating to it:
+- (c) if sent marriage information under subsection (1), the Registrar-General shall, to the extent that it is information required by the standard form, register it.
 
-1955 No 92 s 36
+1955 No 92 [s 36](../1955/92-marriage-act-1955.md#DLM292361)
 
 <details><summary>Amendment history</summary>
 
@@ -1525,31 +1512,31 @@ Except as provided in sections [56](#DLM364194) and [58](#DLM364196) of this Act
 
 #### 57 Registrar-General may register certain marriages
 
-(1) Subject to section [82](#DLM364762) of this Act, the Registrar-General may record any of the prescribed information relating to a marriage that has not been recorded under this Act or a former Act—
+(1) Subject to [section 82](#DLM364762), the Registrar-General may record any of the prescribed information relating to a marriage that has not been recorded under this Act or a former Act—
 
-- (a) Whether or not a form has been prepared in respect of the marriage under section [55](#DLM364192) of this Act (or a part of the register, certificate, or copy of particulars has been prepared in respect of the marriage under section [11(2)](../1955/92-marriage-act-1955.md#DLM292082), section [32](../1955/92-marriage-act-1955.md#DLM292333), or section [36](../1955/92-marriage-act-1955.md#DLM292361) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), or a corresponding provision of a former Act); and
-- (b) Whether or not information to the same effect, or conflicting information, was contained in any such form, part, certificate, or copy.
+- (a) whether or not a form has been prepared in respect of the marriage under [section 55](#DLM364192) (or a part of the register, certificate, or copy of particulars has been prepared in respect of the marriage under [section 11(2)](../1955/92-marriage-act-1955.md#DLM292082), [section 32](../1955/92-marriage-act-1955.md#DLM292333), or [section 36](../1955/92-marriage-act-1955.md#DLM292361) of the Marriage Act 1955, or a corresponding provision of a former Act); and
+- (b) whether or not information to the same effect, or conflicting information, was contained in any such form, part, certificate, or copy.
 
-(2) Subject to section [82](#DLM364762) of this Act, where the Registrar-General—
+(2) Subject to [section 82](#DLM364762), where the Registrar-General—
 
-- (a) Has received from a party to a service marriage, or a descendant of the parties to a service marriage, or some other person on behalf of such a party or descendant,—
-  - (i) An original record of information relating to the marriage recorded under section [55(3)(a)](#DLM364192) of this Act, purporting to be signed by the person who solemnised it; or
-  - (ii) An original certificate of its solemnisation under section [45(1)](../1955/92-marriage-act-1955.md#DLM292379) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) (or a corresponding provision of a former Act), containing information relating to it and purporting to be signed by the person who solemnised it; or
-  - (iii) Some other information relating to the marriage; and
-- (b) Is satisfied that the record, certificate, or information is authentic; and
-- (c) Is satisfied that it is impracticable to produce a copy record or copy certificate (as the case requires),—
+- (a) has received from a party to a service marriage, or a descendant of the parties to a service marriage, or some other person on behalf of such a party or descendant,—
+  - (i) an original record of information relating to the marriage recorded under [section 55(3)(a)](#DLM364192), purporting to be signed by the person who solemnised it; or
+  - (ii) an original certificate of its solemnisation under [section 45(1)](../1955/92-marriage-act-1955.md#DLM292379) of the Marriage Act 1955 (or a corresponding provision of a former Act), containing information relating to it and purporting to be signed by the person who solemnised it; or
+  - (iii) some other information relating to the marriage; and
+- (b) is satisfied that the record, certificate, or information is authentic; and
+- (c) is satisfied that it is impracticable to produce a copy record or copy certificate (as the case requires),—
 
 the Registrar-General may record the information or any of it.
 
-[1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) ss [38(2)](../1955/92-marriage-act-1955.md#DLM292367), [46(2)](../1955/92-marriage-act-1955.md#DLM292381)
+1955 No 92 [ss 38(2)](../1955/92-marriage-act-1955.md#DLM292367), [46(2)](../1955/92-marriage-act-1955.md#DLM292381)
 
 <a id="DLM364196"></a>
 
 #### 58 Overseas ceremony where New Zealand representative attends
 
-The Registrar-General shall record all information contained in a duplicate copy of a certificate forwarded to the Registrar-General under section [43(1)](../1955/92-marriage-act-1955.md#DLM292375) of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027).
+The Registrar-General shall record all information contained in a duplicate copy of a certificate forwarded to the Registrar-General under [section 43(1)](../1955/92-marriage-act-1955.md#DLM292375) of the Marriage Act 1955.
 
-[1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) s [43(2)](../1955/92-marriage-act-1955.md#DLM292375)
+1955 No 92 [s 43(2)](../1955/92-marriage-act-1955.md#DLM292375)
 
 <a id="DLM364197"></a>
 
@@ -1557,18 +1544,18 @@ The Registrar-General shall record all information contained in a duplicate copy
 
 (1) Upon the making of—
 
-- (a) An order dissolving a marriage; or
-- (b) An order declaring that a party to a marriage is presumed to be dead and that the marriage is dissolved; or
-- (c) An order declaring a marriage to be void *ab initio*,—
+- (a) an order dissolving a marriage; or
+- (b) an order declaring that a party to a marriage is presumed to be dead and that the marriage is dissolved; or
+- (c) an order declaring a marriage to be void *ab initio*,—
 
 under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the Registrar of the Family Court concerned shall forthwith send to the Registrar-General a certificate of the order; and the Registrar-General shall record the information it contains as part of the information recorded under this Act or a former Act relating to the marriage.
 
 (2) The Registrar-General may record, as part of the information recorded under this Act or a former Act relating to a marriage, any information contained in—
 
-- (a) Any order described in subsection [(1)](#DLM364197) of this section; or
-- (b) Any equivalent order or decree made under a former divorce enactment (that is to say an Act repealed by the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or by a former divorce enactment).
+- (a) any order described in subsection (1); or
+- (b) any equivalent order or decree made under a former divorce enactment (that is to say an Act repealed by the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or by a former divorce enactment).
 
-[1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) ss [53](../1955/92-marriage-act-1955.md#DLM292606), [55](../1955/92-marriage-act-1955.md#DLM292610)
+1955 No 92 [ss 53](../1955/92-marriage-act-1955.md#DLM292606), [55](../1955/92-marriage-act-1955.md#DLM292610)
 
 <details><summary>Amendment history</summary>
 
@@ -1580,15 +1567,21 @@ under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.m
 
 #### 60 Convictions for bigamy to be recorded
 
-Upon the conviction of any person for bigamy, the Registrar of the Court concerned shall forthwith send to the Registrar-General a certificate of the conviction specifying in respect of each bigamous marriage the parties to the marriage, the date and place of the marriage, and the date of the conviction; and the Registrar-General shall, if information relating to the bigamous marriage has been recorded under this Act or a former Act, record as part of that information the information sent to the Registrar-General.
+Upon the conviction of any person for bigamy, the Registrar of the court concerned shall forthwith send to the Registrar-General a certificate of the conviction specifying in respect of each bigamous marriage the parties to the marriage, the date and place of the marriage, and the date of the conviction; and the Registrar-General shall, if information relating to the bigamous marriage has been recorded under this Act or a former Act, record as part of that information the information sent to the Registrar-General.
 
-[1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) ss [54](../1955/92-marriage-act-1955.md#DLM292608), [55](../1955/92-marriage-act-1955.md#DLM292610)
+1955 No 92 [ss 54](../1955/92-marriage-act-1955.md#DLM292608), [55](../1955/92-marriage-act-1955.md#DLM292610)
 
 <a id="DLM364199"></a>
 
 #### 61 Celebrants and Registrars to be notified
 
-The Registrar-General shall give the living celebrant or Registrar who solemnised a marriage in respect of which the Registrar has received a certificate under section [59](#DLM364197) or section [60](#DLM364198) of this Act (or, where appropriate, a successor of the celebrant or Registrar) a copy of the certificate; and a celebrant, Registrar, or successor who has custody of a register book in which information relating to the marriage is recorded shall note on the entry concerned that the marriage has been dissolved or (as the case may be) was bigamous.
+<details><summary>Amendment history</summary>
+
+- Section 61: repealed, on 7 July 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM364700"></a>
 
@@ -1614,13 +1607,13 @@ The Registrar-General shall give the living celebrant or Registrar who solemnise
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Part 7A: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
 <a id="DLM364703"></a>
 
-#### 62A Civil unions under [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) to be registered
+#### 62A Civil unions under Civil Union Act 2004 to be registered
 
 (1) Every civil union entered into under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) must be registered in accordance with this Part.
 
@@ -1628,7 +1621,7 @@ The Registrar-General shall give the living celebrant or Registrar who solemnise
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62A: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1639,14 +1632,14 @@ The Registrar-General shall give the living celebrant or Registrar who solemnise
 A celebrant who solemnises a civil union must,—
 
 - (a) immediately after solemnising the civil union,—
-  - (i) enter on both information return forms provided under section [12](../2004/102-civil-union-act-2004.md#DLM323422) of the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) the prescribed information relating to the civil union; and
+  - (i) enter on both information return forms provided under [section 12](../2004/102-civil-union-act-2004.md#DLM323422) of the Civil Union Act 2004 the prescribed information relating to the civil union; and
   - (ii) ensure that both forms are signed by the parties to the civil union, the celebrant, and 2 witnesses to the solemnisation; and
   - (iii) give one form to the parties; and
 - (b) within 10 days of solemnising the civil union, forward the other form to a Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62B: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1656,19 +1649,19 @@ A celebrant who solemnises a civil union must,—
 
 (1) A Registrar who is authorised by the Registrar-General to register civil unions must,—
 
-- (a) if he or she receives a form under section [62B](#DLM364705), register the information, but only to the extent that the information given is information required by the standard form; and
+- (a) if he or she receives a form under [section 62B](#DLM364705), register the information, but only to the extent that the information given is information required by the standard form; and
 - (b) if he or she solemnises a civil union, register the prescribed information relating to it.
 
 (2) A Registrar who is not authorised by the Registrar-General to register civil unions must send to the Registrar-General, or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs),—
 
-- (a) any information contained on a form forwarded to the Registrar under section [62B](#DLM364705), but only to the extent that the information is information required by the standard form; and
+- (a) any information contained on a form forwarded to the Registrar under [section 62B](#DLM364705), but only to the extent that the information is information required by the standard form; and
 - (b) if the Registrar solemnises a civil union, the prescribed information relating to that civil union.
 
-(3) Subsections [(1)](#DLM364707) and [(2)](#DLM364707) may be overridden by section [82](#DLM364762).
+(3) Subsections (1) and (2) may be overridden by [section 82](#DLM364762).
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62C: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 - Section 62C(1)(a): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 62C(2)(a): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -1678,7 +1671,7 @@ A celebrant who solemnises a civil union must,—
 
 #### 62D Change to form of relationship to be recorded
 
-If the Registrar-General or a Registrar receives information that the parties to a marriage or civil union have, under section [18](../2004/102-civil-union-act-2004.md#DLM323429) of the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384), changed the form of their relationship, the Registrar-General or Registrar must—
+If the Registrar-General or a Registrar receives information that the parties to a marriage or civil union have, under [section 18](../2004/102-civil-union-act-2004.md#DLM323429) of the Civil Union Act 2004, changed the form of their relationship, the Registrar-General or Registrar must—
 
 - (a) note on any information relating to the earlier marriage or civil union that is registered under this Act that the marriage or civil union has been changed, and note when and where the change was effected; and
 - (b) note on the information relating to the later marriage or civil union that, on the date and at the place in which the solemnisation of the later marriage or civil union took place, the parties changed their earlier marriage or civil union into a marriage or civil union; and
@@ -1686,7 +1679,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62D: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1694,17 +1687,17 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 62E Dissolutions to be recorded
 
-(1) The Registrar of a Family Court must immediately send to the Registrar-General a certificate of any of the following orders made in that Court under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
+(1) The Registrar of a Family Court must immediately send to the Registrar-General a certificate of any of the following orders made in that court under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
 
 - (a) an order dissolving a civil union:
 - (b) an order declaring that a party to a civil union is presumed dead and the civil union is dissolved:
 - (c) an order declaring that a civil union is void *ab initio*.
 
-(2) The Registrar-General must record the information contained in a certificate received under subsection [(1)](#DLM364711) as part of the information recorded under this Act relating to the civil union.
+(2) The Registrar-General must record the information contained in a certificate received under subsection (1) as part of the information recorded under this Act relating to the civil union.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62E: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1712,17 +1705,17 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 62F Convictions for bigamy to be recorded
 
-(1) When a person who is a party to a civil union is convicted of bigamy, the Registrar of the Court concerned must immediately send to the Registrar-General a certificate of the conviction specifying—
+(1) When a person who is a party to a civil union is convicted of bigamy, the Registrar of the court concerned must immediately send to the Registrar-General a certificate of the conviction specifying—
 
 - (a) the names of the parties to the bigamous marriage or civil union; and
 - (b) the date and place of the bigamous marriage or civil union; and
 - (c) the date of the conviction.
 
-(2) If the information relating to a bigamous marriage or civil union is recorded under this Act, the Registrar-General must record the information received under subsection [(1)](#DLM364713) as part of that information.
+(2) If the information relating to a bigamous marriage or civil union is recorded under this Act, the Registrar-General must record the information received under subsection (1) as part of that information.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
+- Section 62F: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1741,7 +1734,6 @@ If the Registrar-General or a Registrar receives information that the parties to
 <details><summary>Amendment history</summary>
 
 - Section 62G: substituted, on 24 January 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Part 7A (comprising sections 62A to 62G) was inserted, as from 26 April 2005, by section [38(3)](../2004/102-civil-union-act-2004.md#DLM323466) Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1753,16 +1745,16 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 63 Birth certificates for adopted persons
 
-(1) Except as provided in section [11(4)(a)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512), no birth certificate shall be provided in respect of an adopted person unless it has been requested—
+(1) Except as provided in [section 11(4)(a)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the Adult Adoption Information Act 1985, no birth certificate shall be provided in respect of an adopted person unless it has been requested—
 
-- (a) By reference to the names most recently included in the registration of the person's birth under section [24](#DLM364143) or section [25](#DLM364145) of this Act, or under a corresponding provision of a former Act (not being names derived from an adoption that has been discharged); or
+- (a) by reference to the names most recently included in the registration of the person's birth under [section 24](#DLM364143) or [section 25](#DLM364145) of this Act, or under a corresponding provision of a former Act (not being names derived from an adoption that has been discharged); or
 - (b) by reference to a name or names later recorded for the person under [section 21B](#DLM1805769), or an earlier corresponding provision.
 
-(2) Except as provided in the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512), a birth certificate provided in respect of a person in respect of whom information (not being information derived from an adoption order that has been discharged) has been recorded under section [24](#DLM364143) or section [25](#DLM364145) of this Act,—
+(2) Except as provided in the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512), a birth certificate provided in respect of a person in respect of whom information (not being information derived from an adoption order that has been discharged) has been recorded under [section 24](#DLM364143) or [section 25](#DLM364145) of this Act,—
 
-- (a) Subject to paragraph [(b)](#DLM364718) of this subsection, shall contain the information that such a certificate would contain if the adoptive parents by whom the person was most recently adopted (otherwise than under an adoption order that has been discharged) were the person's biological mother and father, and the name or names recorded under that section had been recorded as information relating to the person's birth; and
-- (b) Shall state that those adoptive parents are or are not adoptive parents according to the information in that behalf most recently recorded under section [24](#DLM364143) of this Act or a corresponding provision of a former Act; and
-- (c) Shall contain no other information.
+- (a) subject to paragraph (b), shall contain the information that such a certificate would contain if the adoptive parents by whom the person was most recently adopted (otherwise than under an adoption order that has been discharged) were the person's biological mother and father, and the name or names recorded under that section had been recorded as information relating to the person's birth; and
+- (b) shall state that those adoptive parents are or are not adoptive parents according to the information in that behalf most recently recorded under [section 24](#DLM364143) of this Act or a corresponding provision of a former Act; and
+- (c) shall contain no other information.
 
 1951 No 22 s 21(7)
 
@@ -1776,21 +1768,21 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 64 Birth certificates after sexual assignment or reassignment
 
-(1) A birth certificate provided in respect of a person in respect of whom it is for the time being recorded under section [30](#DLM364153) of this Act that the person is a person of a particular sex—
+(1) A birth certificate provided in respect of a person in respect of whom it is for the time being recorded under [section 30](#DLM364153) that the person is a person of a particular sex—
 
-- (a) Shall, where new names have been included in the registration of the person's birth since it was recorded that the person was a person of that sex, contain the information that such a certificate would contain if the names first so included had been the person's names since birth; and
-- (b) Subject to paragraph [(a)](#DLM364719) of this subsection, shall contain the information that such a certificate would contain if the person had always been a person of that sex; and
-- (c) Shall contain no other information.
+- (a) shall, where new names have been included in the registration of the person's birth since it was recorded that the person was a person of that sex, contain the information that such a certificate would contain if the names first so included had been the person's names since birth; and
+- (b) subject to paragraph (a), shall contain the information that such a certificate would contain if the person had always been a person of that sex; and
+- (c) shall contain no other information.
 
-(2) Where the Registrar-General records under section [30](#DLM364153) of this Act information that a person is a person of a particular sex and that person, before that information is recorded, has had a new name or names included in the information recorded under this Act or a former Act in respect of that person's birth, being a name or names that accord with the sex subsequently recorded by the Registrar-General under section [30](#DLM364153) of this Act, that person may nominate one name or combination of names (including the name or names already so included in the information recorded under this Act or the former Act in respect of that person's birth), which names shall appear on all future birth certificates issued in respect of that person.
+(2) Where the Registrar-General records under [section 30](#DLM364153) information that a person is a person of a particular sex and that person, before that information is recorded, has had a new name or names included in the information recorded under this Act or a former Act in respect of that person's birth, being a name or names that accord with the sex subsequently recorded by the Registrar-General under section 30, that person may nominate 1 name or combination of names (including the name or names already so included in the information recorded under this Act or the former Act in respect of that person's birth), which names shall appear on all future birth certificates issued in respect of that person.
 
-(3) Any birth certificate issued in accordance with subsection [(2)](#DLM364719) of this section—
+(3) Any birth certificate issued in accordance with subsection (2)—
 
-- (a) Shall contain the information that such a certificate would contain if the nominated names had been the person's names since birth; and
-- (b) Shall, subject to that subsection, contain the information that such a certificate would contain if that person had always been a person of that sex; and
-- (c) Shall contain no other information.
+- (a) shall contain the information that such a certificate would contain if the nominated names had been the person's names since birth; and
+- (b) shall, subject to that subsection, contain the information that such a certificate would contain if that person had always been a person of that sex; and
+- (c) shall contain no other information.
 
-(4) Notwithstanding subsections [(1) to (3)](#DLM364719) of this section, a birth certificate provided in respect of a person at any time while, under section [30](#DLM364153) of this Act, there is included in the information relating to the person's birth recorded under this Act or a former Act information that the person is a person of a particular sex may, by virtue of the serial number it bears, be capable of indicating that the information has been recorded.
+(4) Notwithstanding subsections (1) to (3), a birth certificate provided in respect of a person at any time while, under [section 30](#DLM364153), there is included in the information relating to the person's birth recorded under this Act or a former Act information that the person is a person of a particular sex may, by virtue of the serial number it bears, be capable of indicating that the information has been recorded.
 
 <a id="DLM364720"></a>
 
@@ -1801,7 +1793,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 - (a) the Minister of Police, for the purpose of protecting a person who—
   - (i) is, has been, or will be—
     - (A) a witness in any proceeding; or
-    - (B) an undercover police officer:
+    - (B) an undercover Police officer:
   - (ii) needs protection because of his or her relationship to a person who is, has been, or will be a witness in any proceeding:
 - (b) the Minister in charge of the New Zealand Security Intelligence Service, for the purpose of protecting a person who is, has been, or will be—
   - (i) an officer or employee of the New Zealand Security Intelligence Service; or
@@ -1826,7 +1818,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 **employee** and **officer** have the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969
 
-**undercover police officer** means a person who is a member of the police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
+**undercover Police officer**  means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
 
 <details><summary>Amendment history</summary>
 
@@ -1838,19 +1830,19 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 66 Birth certificates where error in birth registration corrected
 
-(1) Subject to subsection [(2)](#DLM364721) of this section, where an error in the registration of a person's birth has been corrected under this Act or a former Act, a birth certificate later provided in respect of the person—
+(1) Subject to subsection (2), where an error in the registration of a person's birth has been corrected under this Act or a former Act, a birth certificate later provided in respect of the person—
 
-- (a) Shall contain the information that such a certificate would contain if the error had not been made; and
-- (b) Shall contain no other information.
+- (a) shall contain the information that such a certificate would contain if the error had not been made; and
+- (b) shall contain no other information.
 
 (2) Where—
 
-- (a) Under this Act or a former Act an error as to a person's sex has been corrected in the registration of the person's birth; and
-- (b) Since the error was corrected new names have been included in the registration,—
+- (a) under this Act or a former Act an error as to a person's sex has been corrected in the registration of the person's birth; and
+- (b) since the error was corrected new names have been included in the registration,—
 
 a birth certificate later provided in respect of the person shall show the names first included after the error was corrected as if they were the names recorded when the person's birth was registered.
 
-(3) Notwithstanding subsection [(1)](#DLM364721) of this section, where under this Act or a former Act an error in respect of the registration of a person's birth has been corrected, there may be provided in respect of that person a birth certificate that, by virtue of the serial number it bears, is capable of indicating that such an error has been corrected.
+(3) Notwithstanding subsection (1), where under this Act or a former Act an error in respect of the registration of a person's birth has been corrected, there may be provided in respect of that person a birth certificate that, by virtue of the serial number it bears, is capable of indicating that such an error has been corrected.
 
 <a id="DLM364722"></a>
 
@@ -1858,9 +1850,9 @@ a birth certificate later provided in respect of the person shall show the names
 
 (1) Every birth certificate shall contain as much information (being information relating to the birth to which the certificate relates recorded under this Act or a former Act at the time the certificate is issued) as is then prescribed.
 
-(2) Subsection [(1)](#DLM364722) of this section is subject to sections [63 to 66](#DLM364718) of this Act.
+(2) Subsection (1) is subject to [sections 63 to 66](#DLM364718).
 
-(3) Notwithstanding sections [63(2)(c)](#DLM364718), [64(1)(c)](#DLM364719), [65(3)](#DLM364720), and [66(1)(b)](#DLM364721) of this Act, if satisfied that the person to whom a birth certificate relates was still-born or is dead, the Registrar issuing it shall cause it to bear the expression **STILL-BORN** or, as the case requires, **DECEASED**.
+(3) Notwithstanding [sections 63(2)(c)](#DLM364718), [64(1)(c)](#DLM364719), [65(3)](#DLM364720), and [66(1)(b)](#DLM364721), if satisfied that the person to whom a birth certificate relates was still-born or is dead, the Registrar issuing it shall cause it to bear the expression “still-born” or, as the case requires, “deceased”.
 
 (4) *\[Repealed\]*
 
@@ -1881,10 +1873,10 @@ a birth certificate later provided in respect of the person shall show the names
 
 #### 68 Surnames on certain birth certificates
 
-In relation to births registered under a former Act before the 1st day of January 1972, section [67](#DLM364722) of this Act shall have effect,—
+In relation to births registered under a former Act before 1 January 1972, [section 67](#DLM364722) shall have effect,—
 
-- (a) In the case of a birth in respect of which there was recorded the information that the parents of the person concerned were married to each other, as if there had been recorded the information that the person had the surname of the person's father; and
-- (b) In every other case, as if there had been recorded the information that the person had the surname of the person's mother.
+- (a) in the case of a birth in respect of which there was recorded the information that the parents of the person concerned were married to each other, as if there had been recorded the information that the person had the surname of the person's father; and
+- (b) in every other case, as if there had been recorded the information that the person had the surname of the person's mother.
 
 <a id="DLM364724"></a>
 
@@ -1906,7 +1898,7 @@ Every civil union certificate must contain as much information (being informatio
 
 <details><summary>Amendment history</summary>
 
-- Section 70A was inserted, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
+- Section 70A: inserted, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1928,14 +1920,14 @@ Every civil union certificate must contain as much information (being informatio
 
 #### 71 Certificates to be prima facie evidence
 
-A birth, death, marriage certificate, civil union, or name change certificate certificate shall in any proceedings be received as prima facie evidence of the truth of the information it contains.
+A birth, death, marriage certificate, civil union, or name change certificate shall in any proceedings be received as prima facie evidence of the truth of the information it contains.
 
 1951 No 22 s 42
 
 <details><summary>Amendment history</summary>
 
 - Section 71: amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 71 was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage certificate, or civil union certificate” for the words “or marriage certificate”.
+- Section 71: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -1948,7 +1940,7 @@ No birth certificate, death certificate, marriage, civil union, or name change c
 <details><summary>Amendment history</summary>
 
 - Section 72: amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 72 was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage, or civil union” for the words “or marriage”.
+- Section 72: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -2009,11 +2001,6 @@ In [sections 74 to 75G](#DLM364734),—
 <details><summary>Amendment history</summary>
 
 - Section 74: substituted, on 24 January 2009, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1A) was inserted, as from 28 July 1997, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35). *See* section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of that Act as to the effects of subsections [(1A)](#DLM364734) and [(1B)](#DLM364734) in regard to the Registrar-General's indexes.
-- Subsection (1A) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the words “civil unions,” after the expression “marriages,”.
-- Subsection (1A)(a) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the words “civil union,” after the expression “marriage,”.
-- Subsection (1A)(a)(ii) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the words “the names of the people who entered into a civil union,” after the expression “married,”.
-- Subsection (1B) was inserted, as from 28 July 1997, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35). *See* section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of that Act as to the effects of subsections [(1A)](#DLM364734) and [(1B)](#DLM364734) in regard to the Registrar-General's indexes.
 
 </details>
 
@@ -2032,7 +2019,6 @@ In [sections 74 to 75G](#DLM364734),—
 <details><summary>Amendment history</summary>
 
 - Section 75: substituted, on 24 January 2009, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1)(c) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage, or civil union” for the words “or marriage”.
 
 </details>
 
@@ -2092,7 +2078,7 @@ In [sections 74 to 75G](#DLM364734),—
 - (a) to withdraw the direction; or
 - (b) on 1 or more prescribed grounds, to reinstate the direction after it has been withdrawn or after the prescribed period referred to in subsection (3)(a) has expired.
 
-(5) [Section 75A(3)](#DLM1806039) to (5) applies with any necessary modifications to a request under subsection (4).
+(5) [Section 75A(3) to (5)](#DLM1806039) applies with any necessary modifications to a request under subsection (4).
 
 (6) Subsection (2) is subject to [sections 75F](#DLM1806044) and [75G](#DLM1806045).
 
@@ -2155,7 +2141,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 (2) The Registrar-General must comply with a request under subsection (1) as soon as practicable after it is made.
 
-(3) To avoid doubt, [section 75A(3)](#DLM1806039) and (4) do not apply to a request under subsection (1).
+(3) To avoid doubt, [section 75A(3) and (4)](#DLM1806039) do not apply to a request under subsection (1).
 
 <details><summary>Amendment history</summary>
 
@@ -2180,7 +2166,7 @@ In [sections 74 to 75G](#DLM364734),—
 - (a) a public sector agency that requires the information to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences):
 - (b) a public sector agency to whom disclosure of the information is contemplated or authorised by any other enactment:
 - (c) the New Zealand Security Intelligence Service if it requires the information for the exercise of its security-related functions:
-- (d) the police so they can notify next of kin of a person’s death.
+- (d) the Police so they can notify next of kin of a person’s death.
 
 <details><summary>Amendment history</summary>
 
@@ -2231,35 +2217,36 @@ In [sections 74 to 75G](#DLM364734),—
 
 (1) This section applies to information if—
 
-- (a) It relates to an adopted person; and
-- (b) It was recorded under section [24](#DLM364143) or section [25](#DLM364145) of this Act, or a corresponding provision of a former Act.
+- (a) it relates to an adopted person; and
+- (b) it was recorded under [section 24](#DLM364143) or [section 25](#DLM364145), or a corresponding provision of a former Act.
 
 (2) No person other than the Registrar-General shall permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information.
 
 (3) The Registrar-General may permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, if satisfied—
 
-- (a) That—
-  - (i) The person wishes to inspect the document or have the print-out or copy for a purpose in connection with the administration of an estate or trust; and
-  - (ii) The person is executor, administrator, or trustee of the estate or trust; and
-  - (iii) The information is material for the purpose; or
-- (b) That—
-  - (i) The person wishes to inspect the document or have the print-out or copy for the purpose of investigating forbidden degrees of relationship under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); and
-  - (ii) The person is a Registrar or celebrant; or
-- (c) That section [11(4)(b)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512) so authorises (but in that case shall permit it to the extent only that the said section [11(4)(b)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) so authorises); or
-- (d) That the adopted person concerned, the adoptive parents, and such of the adopted person's natural parents as had information relating to them recorded under this Act or a former Act as part of the information relating to the adopted person's birth, are all dead; or
-- (e) That 120 years has passed since the birth of the adopted person concerned.
+- (a) that—
+  - (i) the person wishes to inspect the document or have the print-out or copy for a purpose in connection with the administration of an estate or trust; and
+  - (ii) the person is executor, administrator, or trustee of the estate or trust; and
+  - (iii) the information is material for the purpose; or
+- (b) that—
+  - (i) the person wishes to inspect the document or have the print-out or copy for the purpose of investigating forbidden degrees of relationship under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); and
+  - (ii) the person is a Registrar or celebrant; or
+- (c) that [section 11(4)(a)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the Adult Adoption Information Act 1985 so authorises (but in that case shall permit it to the extent only that the said section 11(4)(a) so authorises); or
+- (d) that the adopted person concerned, the adoptive parents, and such of the adopted person's natural parents as had information relating to them recorded under this Act or a former Act as part of the information relating to the adopted person's birth, are all dead; or
+- (e) that 120 years has passed since the birth of the adopted person concerned.
 
-(4) Except as provided in subsection [(3)](#DLM364742) of this section, the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+(4) Except as provided in subsection (3), the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
 
-- (a) For the purposes of a prosecution for making a false statement; or
-- (b) In the event of any question of the validity or effect of any interim order or adoption order; or
-- (c) On any other special ground.
+- (a) for the purposes of a prosecution for making a false statement; or
+- (b) in the event of any question of the validity or effect of any interim order or adoption order; or
+- (c) on any other special ground.
 
 1951 No 22 s 21(8), (9)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b)(i) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the words “or the Civil Union Act 2004” after the words “the Marriage Act 1955”.
+- Section 76(3)(b)(i): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 76(3)(c): amended, on 7 July 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 
 </details>
 
@@ -2271,62 +2258,63 @@ In [sections 74 to 75G](#DLM364734),—
 
 (2) This subsection applies to information if—
 
-- (a) It is birth information relating to a person's sex; and it has later been corrected under section [84](#DLM364765) of this Act or a corresponding provision of a former Act; or
-- (b) It is information relating to the correction under section [84](#DLM364765) of this Act or a corresponding provision of a former Act of birth information relating to a person's sex.
+- (a) it is birth information relating to a person's sex; and it has later been corrected under [section 84](#DLM364765) or a corresponding provision of a former Act; or
+- (b) it is information relating to the correction under [section 84](#DLM364765) or a corresponding provision of a former Act of birth information relating to a person's sex.
 
 (3) This subsection applies to information if—
 
-- (a) It is birth information specifying names for a person; and—
-  - (i) After it was recorded the birth information relating to the person's sex has been corrected under section [84](#DLM364765) of this Act or a corresponding provision of a former Act; and
-  - (ii) After the correction was made, new names adopted by the person have been recorded as birth information; or
-- (b) It is information relating to the recording, after the correction under section [84](#DLM364765) of this Act of birth information relating to a person's sex, of new names adopted by the person.
+- (a) it is birth information specifying names for a person; and—
+  - (i) after it was recorded the birth information relating to the person's sex has been corrected under [section 84](#DLM364765) or a corresponding provision of a former Act; and
+  - (ii) after the correction was made, new names adopted by the person have been recorded as birth information; or
+- (b) it is information relating to the recording, after the correction under [section 84](#DLM364765) of birth information relating to a person's sex, of new names adopted by the person.
 
 (4) This subsection applies to information if—
 
-- (a) It is birth information that a person is a person of indeterminate sex; and after it was recorded there has been recorded under Part [5](#DLM364149) of this Act birth information that the person is a person of a particular sex; or
-- (b) It is information to the effect that a person's birth information at one time did not include any information relating to the person's sex; and there has since been recorded under Part [5](#DLM364149) of this Act information that the person is a person of a particular sex; or
-- (c) It is birth information that a person is a person of a particular sex; and after it was recorded there has been recorded under Part [5](#DLM364149) of this Act information that the person is a person of the opposite sex; or
-- (d) It is information relating to the recording under Part [5](#DLM364149) of this Act of information that a person is a person of a particular sex, or the sex opposite to that recorded when birth information relating to the person was first recorded; or
-- (e) It is birth information specifying names for a person; and—
-  - (i) After it was recorded there has been recorded under Part [5](#DLM364149) of this Act information that the person is a person of a particular sex or the sex opposite to that recorded when the names were recorded; and
-  - (ii) After the sex information was recorded, names other than those specified in the birth information have, in accordance with this Act, been recorded as birth information; or
-- (f) It is information relating to the recording, for the first time after the recording under Part [5](#DLM364149) of this Act of information that a person is a person of a particular sex or the sex opposite to that recorded when birth information relating to the person was first recorded, of new names adopted by the person.
+- (a) it is birth information that a person is a person of indeterminate sex; and after it was recorded there has been recorded under [Part 5](#DLM364149) birth information that the person is a person of a particular sex; or
+- (b) it is information to the effect that a person's birth information at one time did not include any information relating to the person's sex; and there has since been recorded under [Part 5](#DLM364149) information that the person is a person of a particular sex; or
+- (c) it is birth information that a person is a person of a particular sex; and after it was recorded there has been recorded under [Part 5](#DLM364149) information that the person is a person of the opposite sex; or
+- (d) it is information relating to the recording under [Part 5](#DLM364149) of information that a person is a person of a particular sex, or the sex opposite to that recorded when birth information relating to the person was first recorded; or
+- (e) it is birth information specifying names for a person; and—
+  - (i) after it was recorded there has been recorded under [Part 5](#DLM364149) information that the person is a person of a particular sex or the sex opposite to that recorded when the names were recorded; and
+  - (ii) after the sex information was recorded, names other than those specified in the birth information have, in accordance with this Act, been recorded as birth information; or
+- (f) it is information relating to the recording, for the first time after the recording under [Part 5](#DLM364149) of information that a person is a person of a particular sex or the sex opposite to that recorded when birth information relating to the person was first recorded, of new names adopted by the person.
 
-(5) No person other than the Registrar-General shall permit a person to inspect any document containing information to which subsection [(2)](#DLM364744) or subsection [(3)](#DLM364744) or subsection [(4)](#DLM364744) of this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information.
+(5) No person other than the Registrar-General shall permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information.
 
-(6) The Registrar-General may permit a person to inspect any document containing information to which subsection [(4)](#DLM364744) of this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, if satisfied—
+(6) The Registrar-General may permit a person to inspect any document containing information to which subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, if satisfied—
 
-- (a) That the person is the person to whom the information relates; or
-- (b) That—
-  - (i) The person wishes to inspect the document or have the print-out or copy for a purpose in connection with the administration of an estate or trust; and
-  - (ii) The person is executor, administrator, or trustee of the estate or trust; and
-  - (iii) The information is material for the purpose; or
-- (c) That—
-  - (i) The person wishes to inspect the document or have the print-out or copy for the purpose of investigating whether or not the parties to a proposed marriage are a man and a woman; and
-  - (ii) The person is a celebrant or Registrar; and
-  - (iii) The information is material for the purpose.
+- (a) that the person is the person to whom the information relates; or
+- (b) that—
+  - (i) the person wishes to inspect the document or have the print-out or copy for a purpose in connection with the administration of an estate or trust; and
+  - (ii) the person is executor, administrator, or trustee of the estate or trust; and
+  - (iii) the information is material for the purpose; or
+- (c) that—
+  - (i) the person wishes to inspect the document or have the print-out or copy for the purpose of investigating whether or not the parties to a proposed marriage are a man and a woman; and
+  - (ii) the person is a celebrant or Registrar; and
+  - (iii) the information is material for the purpose.
 
-(7) The Registrar-General may permit a person to inspect any document containing information to which subsection [(3)](#DLM364744) or subsection [(4)](#DLM364744) of this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, if satisfied that—
+(7) The Registrar-General may permit a person to inspect any document containing information to which subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, if satisfied that—
 
-- (a) The person who wishes to inspect the document or have the print-out or copy is the person to whom the information relates; or
-- (b) One hundred and twenty years has passed since the birth of the person to whom the information relates.
+- (a) the person who wishes to inspect the document or have the print-out or copy is the person to whom the information relates; or
+- (b) 120 years has passed since the birth of the person to whom the information relates.
 
-(8) Except as provided in subsections [(6)](#DLM364744) and [(7)](#DLM364744) of this section, the Registrar-General shall not permit a person to inspect any document containing information to which subsection [(2)](#DLM364744) or subsection [(3)](#DLM364744) or subsection [(4)](#DLM364744) of this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+(8) Except as provided in subsections (6) and (7), the Registrar-General shall not permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
 
-- (a) For the purposes of a prosecution for making a false statement; or
-- (b) In the event of any question as to the validity of a marriage; or
-- (c) In the event of any question as to the validity of any information recorded under section [30(1)](#DLM364153) of this Act; or
-- (d) On any other special ground.
+- (a) for the purposes of a prosecution for making a false statement; or
+- (b) in the event of any question as to the validity of a marriage; or
+- (c) in the event of any question as to the validity of any information recorded under [section 30(1)](#DLM364153); or
+- (d) on any other special ground.
 
-(9) Notwithstanding anything in this Act, the Registrar-General may notify any Government agency that has an interest in ensuring that people should not have more than one identity of—
+(9) Notwithstanding anything in this Act, the Registrar-General may notify any government agency that has an interest in ensuring that people should not have more than 1 identity of—
 
-- (a) The fact that any person has had the person's sexual assignment or reassignment registered under section [30(1)](#DLM364153) of this Act, or has had birth information relating to the person's sex corrected under section [84](#DLM364765) of this Act:
-- (b) The person's names at the time:
-- (c) Any new names later adopted by the person.
+- (a) the fact that any person has had the person's sexual assignment or reassignment registered under [section 30(1)](#DLM364153), or has had birth information relating to the person's sex corrected under [section 84](#DLM364765):
+- (b) the person's names at the time:
+- (c) any new names later adopted by the person.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (8)(c) and (9)(a) were amended, as from 28 July 1997, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35) by substituting the expression “30(1)” for the expression “28”.
+- Section 77(8)(c): amended, on 28 July 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 77(9)(a): amended, on 28 July 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 
 </details>
 
@@ -2334,20 +2322,20 @@ In [sections 74 to 75G](#DLM364734),—
 
 #### 78 Restrictions on searches relating to new names of certain witnesses, etc
 
-(1) While section [65](#DLM364720) of this Act applies to a person, no person other than the Registrar-General shall permit any person to inspect, or obtain a copy or print-out of any information contained in, any document relating to the acquisition of the new identity the Registrar-General has been directed to protect.
+(1) While [section 65](#DLM364720) applies to a person, no person other than the Registrar-General shall permit any person to inspect, or obtain a copy or print-out of any information contained in, any document relating to the acquisition of the new identity the Registrar-General has been directed to protect.
 
-(2) The Registrar-General may permit a person (in this subsection referred to as the applicant) to inspect, or obtain a copy of or print-out of any information contained in, the document if satisfied that the person to whom it relates—
+(2) The Registrar-General may permit a person (in this subsection referred to as the **applicant**) to inspect, or obtain a copy of or print-out of any information contained in, the document if satisfied that the person to whom it relates—
 
-- (a) Is the applicant; or
-- (b) Has given the Registrar-General written consent to the applicant's inspecting it; or
-- (c) Is dead; or
-- (d) Was born more than 120 years ago.
+- (a) is the applicant; or
+- (b) has given the Registrar-General written consent to the applicant's inspecting it; or
+- (c) is dead; or
+- (d) was born more than 120 years ago.
 
-(3) Except as provided in subsection [(2)](#DLM364747) of this section, the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of a Family Court, a District Court, or the High Court, made—
+(3) Except as provided in subsection (2), the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of a Family Court, a District Court, or the High Court, made—
 
-- (a) For the purposes of a prosecution for making a false statement; or
-- (b) In the event of any question as to the validity of a marriage or civil union; or
-- (c) On any other special ground.
+- (a) for the purposes of a prosecution for making a false statement; or
+- (b) in the event of any question as to the validity of a marriage or civil union; or
+- (c) on any other special ground.
 
 (4) The Registrar-General may notify a government agency that has an interest in ensuring that people do not have more than 1 identity of the fact that [section 65](#DLM364720) applies to a person and provide details about the person, such as the person's date of birth, former name, and new name, to the agency.
 
@@ -2374,9 +2362,8 @@ In [sections 74 to 75G](#DLM364734),—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the words “or civil union” after the word “marriage”.
+- Section 78(3)(b): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78(4): substituted, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (4)(a) was substituted, as from 28 July 1997, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 78(5): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(6): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(7): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2390,27 +2377,27 @@ In [sections 74 to 75G](#DLM364734),—
 
 (1) The purpose of this section is to authorise the disclosure of birth information, death information, marriage information, civil union information, and name change information to certain specified agencies for certain purposes.
 
-(2) The Registrar-General and the chief executive of a specified agency listed in the first column of Schedule [1A](#DLM364792) may enter into an agreement for the disclosure by the Registrar-General to the chief executive of any information described in the second column of that schedule in relation to the specified agency only for the purpose described in the third column of that schedule in relation to the information.
+(2) The Registrar-General and the chief executive of a specified agency listed in the first column of [Schedule 1A](#DLM364792) may enter into an agreement for the disclosure by the Registrar-General to the chief executive of any information described in the second column of that schedule in relation to the specified agency only for the purpose described in the third column of that schedule in relation to the information.
 
-(3) An agreement entered into under subsection [(2)](#DLM364750) may be varied by the Registrar-General and the chief executive.
+(3) An agreement entered into under subsection (2) may be varied by the Registrar-General and the chief executive.
 
-(4) The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive only in accordance with Schedule [1A](#DLM364792) and an agreement entered into under subsection [(2)](#DLM364750).
+(4) The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive only in accordance with [Schedule 1A](#DLM364792) and an agreement entered into under subsection (2).
 
 (4A) [Sections 74](#DLM364734), [75A(2)(b)](#DLM1806039), [75B(2)](#DLM1806040), and [75D(2)](#DLM1806042) do not apply if this section applies.
 
-(5) In this section, **specified agency** has the meaning given to it by section [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(5) In this section, **specified agency** has the meaning given to it by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
-(6) In this section, a reference to the chief executive of a specified agency means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
+(6) In this section, a reference to the **chief executive of a specified agency** means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
 
 <details><summary>Amendment history</summary>
 
-- Section 78A was inserted, as from 27 September 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
+- Section 78A: inserted, on 27 September 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) of the Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
 - Section 78A heading: amended, on 24 January 2009, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- The heading to section 78A was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage information, and civil union information” for the words “and marriage information”.
+- Section 78A heading: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(1): amended, on 24 January 2009, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage information, and civil union information” for the words “and marriage information”.
+- Section 78A(1): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(4): amended, on 24 January 2009, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (4) was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage information, and civil union information” for the words “and marriage information”.
+- Section 78A(4): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(4A): inserted, on 24 January 2009, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(6): added, on 24 January 2009, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -2436,7 +2423,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 <details><summary>Amendment history</summary>
 
-- Section 78B: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78B: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2448,7 +2435,7 @@ The Registrar-General may publish or otherwise disclose statistical information 
 
 <details><summary>Amendment history</summary>
 
-- Section 78C: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78C: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2469,7 +2456,7 @@ The Registrar-General may publish or otherwise disclose statistical information 
 
 <details><summary>Amendment history</summary>
 
-- Section 78D: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78D: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2495,7 +2482,7 @@ The Registrar-General may publish or otherwise disclose statistical information 
 
 <details><summary>Amendment history</summary>
 
-- Section 78E: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78E: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2529,11 +2516,11 @@ The Registrar-General may publish or otherwise disclose statistical information 
 - (b) place the information on the Internet or otherwise make it available for public search:
 - (c) use or disclose the information for a purpose other than the purpose specified in the agreement.
 
-(8) Subsection 7(b) does not prevent the other party that obtains information under this section from placing the information on an Internet site that is not generally available to members of the public if the Registrar-General so agrees.
+(8) Subsection (7)(b) does not prevent the other party that obtains information under this section from placing the information on an Internet site that is not generally available to members of the public if the Registrar-General so agrees.
 
 <details><summary>Amendment history</summary>
 
-- Section 78F: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78F: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2551,7 +2538,7 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 <details><summary>Amendment history</summary>
 
-- Section 78G: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78G: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2599,11 +2586,11 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 (4) Subsection (3) is subject to [sections 75A(2)(b)](#DLM1806039) and [75B(2)](#DLM1806040).
 
-(5) If this section applies, [sections 74(2)(e)](#DLM364734) and (3) and [75D(2)](#DLM1806042) do not apply.
+(5) If this section applies, [sections 74(2)(e) and (3)](#DLM364734) and [75D(2)](#DLM1806042) do not apply.
 
 <details><summary>Amendment history</summary>
 
-- Section 78H: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78H: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2627,15 +2614,13 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 (5) In this section,—
 
-**index information** means information obtained under section 74(2) before the commencement of this section, or section 39B(2) of the Births and Deaths Registration Act 1951, or part of the information obtained
-
-s 74 not linked to, as it was substituted at the commencement of this section; Births and Deaths Registration Act 1951 not linked to as it is repealed and not in database (SH)
+**index information** means information obtained under [section 74(2)](#DLM364734) before the commencement of this section, or section 39B(2) of the Births and Deaths Registration Act 1951, or part of the information obtained
 
 **Internet site** includes part of an Internet site that is not generally accessible to members of the public.
 
 <details><summary>Amendment history</summary>
 
-- Section 78I: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78I: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2653,7 +2638,7 @@ s 74 not linked to, as it was substituted at the commencement of this section; B
 
 <details><summary>Amendment history</summary>
 
-- Section 78J: added, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78J: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2677,24 +2662,24 @@ s 74 not linked to, as it was substituted at the commencement of this section; B
 
 #### 80 Deputy Registrar-General
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) one or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
+(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) 1 or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
 
 (2) Subject to the control of the Registrar-General, a Deputy Registrar-General has and may exercise and perform any of the powers, functions, and duties of the Registrar-General.
 
 (3) On the occurrence from any cause of a vacancy in the office of Registrar-General (whether by reason of death or resignation or otherwise) or in the absence (from whatever cause arising) of the Registrar-General, and for so long as the vacancy or absence continues,—
 
-- (a) The Deputy Registrar-General if there is only one; or
-- (b) A Deputy Registrar-General authorised in writing in that behalf by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (before, on, or after the occurrence of the vacancy or absence) in every other case,—
+- (a) the Deputy Registrar-General if there is only 1; or
+- (b) a Deputy Registrar-General authorised in writing in that behalf by the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (before, on, or after the occurrence of the vacancy or absence) in every other case,—
 
 has and may exercise and perform all the powers, functions, and duties of the Registrar-General.
 
-(4) The fact that a Deputy Registrar-General exercises or performs any power, function, or duty of the Registrar-General is conclusive evidence of the Deputy Registrar-General's authority to do so; and no authority given under subsection [(3)(b)](#DLM364758) of this section, and no act done by a Deputy Registrar-General under any such authority or under subsection [(2)](#DLM364758) or subsection [(3)](#DLM364758) of this section, shall in any proceedings be questioned on the ground that the occasion for the giving of the authority had not arisen or had ceased, or that the act was contrary to a direction of the Registrar-General.
+(4) The fact that a Deputy Registrar-General exercises or performs any power, function, or duty of the Registrar-General is conclusive evidence of the Deputy Registrar-General's authority to do so; and no authority given under subsection (3)(b), and no act done by a Deputy Registrar-General under any such authority or under subsection (2) or subsection (3), shall in any proceedings be questioned on the ground that the occasion for the giving of the authority had not arisen or had ceased, or that the act was contrary to a direction of the Registrar-General.
 
 1951 No 22 s 3
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Secretary for Justice”.
+- Section 80(3)(b): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -2704,13 +2689,13 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 (1) There shall from time to time be appointed such number of persons to be Registrars as is necessary for the purposes of this Act or any other Act under which Registrars exercise functions.
 
-(2) Appointments under subsection [(1)](#DLM364760) of this section shall,—
+(2) Appointments under subsection (1) shall,—
 
-- (a) In the case of persons who on their appointment will become employed in the Public Service, be in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
-- (b) In every other case, be in writing under the hand of the Registrar-General, specifying either—
-  - (i) The name of the person appointed; or
-  - (ii) An office whose holder for the time being is to hold the appointment; and
-- (c) Specify whether the person appointed, or the office holder, is to exercise and perform all or some of the powers, functions, and duties of a Registrar under this Act or any other Act under which Registrars exercise functions and, if some only, which of those powers, functions, and duties.
+- (a) in the case of persons who on their appointment will become employed in the Public Service, be in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (b) in every other case, be in writing under the hand of the Registrar-General, specifying either—
+  - (i) the name of the person appointed; or
+  - (ii) an office whose holder for the time being is to hold the appointment; and
+- (c) specify whether the person appointed, or the office holder, is to exercise and perform all or some of the powers, functions, and duties of a Registrar under this Act or any other Act under which Registrars exercise functions and, if some only, which of those powers, functions, and duties.
 
 1951 No 22 s 4(1), (2); 1982 No 61 s 2(1)
 
@@ -2750,7 +2735,6 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 <details><summary>Amendment history</summary>
 
 - Section 82: substituted, on 24 January 2009, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 82 was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “marriage, or civil union” for the words “or marriage,”.
 
 </details>
 
@@ -2760,7 +2744,7 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 (1) If a Registrar is satisfied (on reasonable grounds) after making any inquiries under [section 82](#DLM364762) that seem appropriate, that information in respect of a birth, death, marriage, civil union, or name change is or is likely to be incorrect, he or she must decline to record the information.
 
-(2) This section overrides anything in this Act to the contrary and is in addition to the powers of the Registrar-General under [sections 24(2)](#DLM364143), 24(3)(b), [25(b)](#DLM364145), [30(2)](#DLM364153), and [31](#DLM364154).
+(2) This section overrides anything in this Act to the contrary and is in addition to the powers of the Registrar-General under [sections 24(2), 24(3)(b)](#DLM364143), [25(b)](#DLM364145), [30(2)](#DLM364153), and [31](#DLM364154).
 
 <details><summary>Amendment history</summary>
 
@@ -2808,14 +2792,14 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 #### 85 Family Court may consider proposed corrections in cases of difficulty or dispute
 
-(1) The Registrar-General, if uncertain as to any matter in respect of which the Registrar-General is required to be satisfied for the purposes of section [84](#DLM364765) or [84A](#DLM1806460) of this Act, may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
+(1) The Registrar-General, if uncertain as to any matter in respect of which the Registrar-General is required to be satisfied for the purposes of [section 84](#DLM364765) or [84A](#DLM1806460), may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
 
-(2) Any person who wishes the Registrar-General to act under section [84](#DLM364765) or [84A](#DLM1806460) of this Act in respect of any matter may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
+(2) Any person who wishes the Registrar-General to act under [section 84](#DLM364765) or [84A](#DLM1806460) in respect of any matter may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
 
-(3) A Family Court to which application is made under this section shall, notwithstanding section [84](#DLM364765) or [84A](#DLM1806460) of this Act, after—
+(3) A Family Court to which application is made under this section shall, notwithstanding [section 84](#DLM364765) or [84A](#DLM1806460), after—
 
-- (a) Giving every person whom the Court considers to have an interest in the matter an opportunity to be heard; and
-- (b) Receiving any evidence the Court thinks fit,—
+- (a) giving every person whom the court considers to have an interest in the matter an opportunity to be heard; and
+- (b) receiving any evidence the court thinks fit,—
 
 determine whether or not the Registrar-General should act under that section.
 
@@ -2872,7 +2856,7 @@ determine whether or not the Registrar-General should act under that section.
 
 <details><summary>Amendment history</summary>
 
-- Part 11A heading: inserted, on 24 January 2009, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Part 11A heading: added, on 24 January 2009, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2888,13 +2872,13 @@ All entries in any register made pursuant to section 25 of the Births and Deaths
 
 #### 87 Statutory declarations
 
-The Registrar-General and every Registrar shall, in respect of any statutory declaration made for the purposes of this Act, the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), or the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384), be deemed to be persons duly authorised to take and receive a statutory declaration under section [9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+The Registrar-General and every Registrar shall, in respect of any statutory declaration made for the purposes of this Act, the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), or the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384), be deemed to be persons duly authorised to take and receive a statutory declaration under [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957.
 
 1951 No 22 s 44
 
 <details><summary>Amendment history</summary>
 
-- Section 87 was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting the words “, the Marriage Act 1955, or the Civil Union Act 2004” for the words “or the Marriage Act 1955”.
+- Section 87: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -2930,13 +2914,13 @@ This Act does not limit the provision of information under the [Statistics Act 1
 
 (1) The Governor-General may, by Order in Council, make regulations—
 
-- (a) Prescribing fees to be paid for the purposes of this Act:
+- (a) prescribing fees to be paid for the purposes of this Act:
 - (ab) specifying the grounds on which a request for a non-disclosure direction may be made to the Registrar-General under [section 75A(2)(b)](#DLM1806039):
 - (ac) specifying the grounds on which a request for the reinstatement of a non-disclosure direction may be made to the Registrar-General under [section 75B(4)(b)](#DLM1806040):
 - (ad) prescribing the period referred to in [section 75B(3)(a)](#DLM1806040) for which a non-disclosure direction under [section 75A(2)(b)](#DLM1806039) remains in force, including the conditions subject to which any such direction ceases to be in force:
-- (b) Providing for any other matters contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (b) providing for any other matters contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(2) Regulations made under subsection [(1)](#DLM364770) of this section may require the giving and collection of information for the purpose of statistics, including matters to be notified, matters to be registered, or both.
+(2) Regulations made under subsection (1) may require the giving and collection of information for the purpose of statistics, including matters to be notified, matters to be registered, or both.
 
 1951 No 22 s 45
 
@@ -2954,35 +2938,33 @@ This Act does not limit the provision of information under the [Statistics Act 1
 
 (1) Every person commits an offence who—
 
-- (a) Makes or causes to be made, for the purpose of the recording of any information under this Act, any statement that is, and is known by that person to be, false in relation to any particular matter required to be notified or recorded under this Act:
-- (b) Being a person (other than a Registrar) with control of or access to a device on which registered information is stored electronically, knowingly and without the consent of a Registrar—
-  - (i) Deletes or alters any information stored on the device; or
-  - (ii) Allows any information stored on the device to be deleted or altered; or
-  - (iii) Stores any information (whether correct or incorrect) on the device; or
-  - (iv) Allows any information (whether correct or incorrect) to be stored on the device,—
+- (a) makes or causes to be made, for the purpose of the recording of any information under this Act, any statement that is, and is known by that person to be, false in relation to any particular matter required to be notified or recorded under this Act:
+- (b) being a person (other than a Registrar) with control of or access to a device on which registered information is stored electronically, knowingly and without the consent of a Registrar—
+  - (i) deletes or alters any information stored on the device; or
+  - (ii) allows any information stored on the device to be deleted or altered; or
+  - (iii) stores any information (whether correct or incorrect) on the device; or
+  - (iv) allows any information (whether correct or incorrect) to be stored on the device,—
 
   (whether directly or by alteration of or damage to the device, its programming, any other device, the programming of any other device, or any electronic storage medium):
 
-- (c) Being a Registrar, knowingly—
-  - (i) Deletes or alters any registered information stored electronically on any device; or
-  - (ii) Allows any registered information stored electronically on any device to be deleted or altered; or
-  - (iii) Stores any information (whether correct or incorrect) on a device on which registered information is stored electronically by or on behalf of the Registrar-General; or
-  - (iv) Allows any information (whether correct or incorrect) to be stored on a device on which registered information is stored electronically by or on behalf of the Registrar-General,—
+- (c) being a Registrar, knowingly—
+  - (i) deletes or alters any registered information stored electronically on any device; or
+  - (ii) allows any registered information stored electronically on any device to be deleted or altered; or
+  - (iii) stores any information (whether correct or incorrect) on a device on which registered information is stored electronically by or on behalf of the Registrar-General; or
+  - (iv) allows any information (whether correct or incorrect) to be stored on a device on which registered information is stored electronically by or on behalf of the Registrar-General,—
 
   otherwise than in accordance with this Act (whether directly or by alteration of or damage to the device, its programming, any other device, the programming of any other device, or any electronic storage medium):
 
-- (d) Acts in contravention of or fails to comply with any provision of this Act (not being a provision requiring the person to give any notice or information):
-- (e) Having had the relevant provision of this Act drawn to the person's attention, fails or refuses to give any information required by this Act to be given:
-- (f) Being a Registrar,—
-  - (i) Negligently loses or damages a document containing information recorded under this Act or a former Act, or any part of such a document; or
-  - (ii) Negligently allows it to be damaged; or
-  - (iii) Negligently does any act referred to in paragraph [(c)](#DLM364771) of this subsection.
+- (d) acts in contravention of or fails to comply with any provision of this Act (not being a provision requiring the person to give any notice or information):
+- (e) having had the relevant provision of this Act drawn to the person's attention, fails or refuses to give any information required by this Act to be given:
+- (f) being a Registrar,—
+  - (i) negligently loses or damages a document containing information recorded under this Act or a former Act, or any part of such a document; or
+  - (ii) negligently allows it to be damaged; or
+  - (iii) negligently does any act referred to in paragraph (c):
 - (g) makes a written or oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
 - (h) for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
-(2) Every person who commits an offence against subsection [(1)(a)](#DLM364771) or subsection [(1)(b)](#DLM364771) or subsection [(1)(c)](#DLM364771) of this section shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
-
-The amendment to subsection (2) should have omitted “on conviction” as well for this to make sense. Added to QD (SH)
+(2) Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
 
 (2A) A person who commits an offence against subsection (1)(g) or (h) is liable, on summary conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
 
@@ -2994,7 +2976,7 @@ The amendment to subsection (2) should have omitted “on conviction” as well 
   - (i) a contravention of or failure to comply with a provision of this Act other than [section 42](#DLM364176), [78F(7)](#DLM1806409), or [78I](#DLM1806414); or
   - (ii) an offence against any of subsection (1)(d) to (f).
 
-(4) Nothing in this section derogates from section [150](../1961/43-crimes-act-1961.md#DLM329287) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(4) Nothing in this section derogates from [section 150](../1961/43-crimes-act-1961.md#DLM329287) of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
@@ -3038,8 +3020,8 @@ No prosecution for an offence against this Act shall be commenced without the au
 
 (2) Notwithstanding anything in this Act, the Registrar-General (or to the extent that a Registrar is authorised by the Registrar-General to do so, the Registrar) may—
 
-- (a) Dispense with the payment of all or any part of any fee payable under this Act; or
-- (b) Refund all or any part of any fee paid under this Act.
+- (a) dispense with the payment of all or any part of any fee payable under this Act; or
+- (b) refund all or any part of any fee paid under this Act.
 
 (3) Despite anything in this Act, a fee is not payable, within 10 years after the death of a person, for any of the following in respect of information about that person recorded under [section 50](#DLM364185):
 
@@ -3085,55 +3067,19 @@ No civil or criminal proceedings may be brought against the Crown, a Registrar, 
 
 #### 92 Interpretation
 
-The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) is hereby amended by repealing section [2](../1955/92-marriage-act-1955.md#DLM292034) (as amended by section [2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the [Marriage Amendment Act 1976](../1976/8-marriage-amendment-act-1976.md#DLM437919) and section [2(2)](../1982/81-marriage-amendment-act-1982.md#DLM59717) of the [Marriage Amendment Act 1982](../1982/81-marriage-amendment-act-1982.md#DLM59711)), and substituting the following section:
-
-> #### 2
->
-> (1) In this section, unless the context otherwise requires,—
->
-> **Commonwealth country** includes a territory for whose international relations the Government of a Commonwealth country is responsible
->
-> **Marriage celebrant** means a person authorised to act as a marriage celebrant under this Act
->
-> **New Zealand representative** means a person who is for the time being a head of mission or head of post (within the meaning of section 2 of the Foreign Affairs Act 1988) or a person assigned or reassigned to service overseas under section 6 of that Act
->
-> **Service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least one party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
->
-> - (a) Is both a chaplain and a marriage celebrant; or
-> - (b) In the case only of a marriage solemnised before the commencement of the Births, Deaths, and Marriages Registration Act 1995, is a person duly authorised to solemnise it.
->
-> (2) In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section 2 of the Births, Deaths, and Marriages Registration Act 1995.
+*Amendment(s) incorporated in the [Act(s)](../1955/92-marriage-act-1955.md#DLM292034)*.
 
 <a id="DLM364785"></a>
 
 #### 93 Issue of marriage licence and information return
 
-The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) is hereby further amended by repealing section [24](../1955/92-marriage-act-1955.md#DLM292310) (as amended by section [5(1)](../1976/8-marriage-amendment-act-1976.md#DLM437929) of the [Marriage Amendment Act 1976](../1976/8-marriage-amendment-act-1976.md#DLM437919)), and substituting the following section:
-
-> #### 24
->
-> (1) Subject to the provisions of this Act, if a marriage is to be solemnised by a marriage celebrant or under section 32 of this Act, and notice has been given to a Registrar in accordance with section 23 of this Act, the Registrar shall, not earlier than the 3rd day after the day the notice was given, issue to the person who gave the notice—
->
-> - (a) A marriage licence in the prescribed form, authorising the marriage of the persons named in it at the place, or either of 2 places (being a place or places situated in New Zealand), specified in it; and
-> - (b) Two copies of a form provided by the Registrar-General for the purpose of returning information relating to marriages solemnised by marriage celebrants or under section 32 of this Act.
->
-> (2) Notwithstanding subsection (1) of this section, if satisfied that—
->
-> - (a) A proposed marriage is not prohibited by this Act; and
-> - (b) The requirements of this Act have been complied with; and
-> - (c) The parties to the proposed marriage would otherwise be inconvenienced,—
->
-> a Registrar may issue a marriage licence and marriage return forms before the 3rd day after the day the notice concerned was given.
+*Amendment(s) incorporated in the [Act(s)](../1955/92-marriage-act-1955.md#DLM292310)*.
 
 <a id="DLM364787"></a>
 
 #### 94 Validity of service marriages
 
-The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) is hereby further amended by repealing section [44](../1955/92-marriage-act-1955.md#DLM292377), and substituting the following section:
-
-> #### 44
->
-> A service marriage shall be deemed to have been and to be as valid as if it had been solemnised in New Zealand in accordance with the provisions of this Act.
+*Amendment(s) incorporated in the [Act(s)](../1955/92-marriage-act-1955.md#DLM292377)*.
 
 ### Consequential amendments and repeals
 
@@ -3141,39 +3087,23 @@ The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) is hereby fur
 
 #### 95 Consequential amendments
 
-The enactments specified in Schedule [1](#DLM365008) to this Act are hereby consequentially amended in the manner specified in that Schedule.
+The enactments specified in [Schedule 1](#DLM365008) are hereby consequentially amended in the manner specified in that schedule.
 
 <a id="DLM364791"></a>
 
 #### 96 Repeals
 
-The enactments specified in the [Second](#DLM365014) Schedule to this Act are hereby repealed.
+The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <a id="DLM364792"></a>
 
 ## Schedule 1A Disclosure of information to specified agencies
 
-s [78A](#DLM364750)
+[s 78A](#DLM364750)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A: substituted, on 24 January 2009, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 1A was inserted, as from 27 September 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
-- The item relating to the Accident Compensation Corporation was inserted, as from 22 October 2003, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/61-births-deaths-and-marriages-registration-amendment-act-2003.md) Births, Deaths, and Marriages Registration Amendment Act 2003 (2003 No 61).
-- An item relating to the Ministry of Justice was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column of the entry relating to the Department of Internal Affairs, the words “civil union information” after the words “marriage information”. This amendment appears to be in error and the amendment has been editorially made to the item relating to the Department for Courts.
-- The item relating to the Department for Courts (Maori Land Court Unit) was inserted, as from 19 December 2002, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
-- The item relating to the Department of Internal Affairs was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column, the words “civil union information” after the words “marriage information”.
-- The item relating to the Department of Inland Revenue was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by substituting, in the second column, the words “, marriage information, and civil union information” for the words “and marriage information”.
-- The item relating to the Department of Labour was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column, the item “Civil union information” after the item “Marriage information” and opposite that new item, in the third column, inserting the words “To verify the civil union of a person to a New Zealand citizen”.
-- The item relating to the Department for Work and Income was substituted, as from 19 December 2002, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
-- The item relating to the Department of Work and Income was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column of the entry relating to the Department of Work and Income, the words “civil union information,” after the words “marriage information,”.
-- The item relating to the Department of Work and Income was amended, as from 22 May 2007, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17) by substituting “Ministry of Social Development” for “Department of Work and Income”.
-- The item relating to the Department of Work and Income paragraph (b) was amended, as from 22 May 2007, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17) by adding “or a card the availability of which is based principally on the age and residence of a person, or of his or her spouse or civil union partner, or former spouse or civil union partner”.
-- The item relating to Land Transport New Zealand was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “Land Transport Safety Authority of New Zealand”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- The item relating to the Land Transport Safety Authority of New Zealand was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column, the words “and civil union information”.
-- The item relating to the Ministry of Education was inserted, as from 19 December 2002, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
-- Schedule 1A Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 1A New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3190,83 +3120,288 @@ s [78A](#DLM364750)
 | Government Superannuation Fund Authority | Birth information, marriage information, civil union information, name change information, and death information | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Inland Revenue Department | Birth information, marriage information, civil union information, and name change information | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support |
 |  | Death information | To identify deceased taxpayers and verify their details |
-| Land Transport New Zealand | Birth information and name change information | To verify details supplied by an applicant for a driver licence |
-|  | Marriage information and civil union information | To verify the name change of the holder of a driver licence |
-|  | Death information | To identify deceased holders of driver licences |
 | Ministry of Education | Birth information, name change information, and death information | To verify and update student information on the National Student Index |
 | Ministry of Health | Birth information, name change information, and death information | To verify and update health information on the National Health Index |
 |  | Birth information and death information | To compile mortality statistics |
 | Ministry of Justice | Marriage information and civil union information | To verify a fine defaulter's name change |
 |  | Death information | To—<br>- (a) remove the names of deceased persons from jury lists:<br>- (b) remit or enforce payment of fines owed by deceased persons |
 | Ministry of Justice (Maori Land Court Unit) | Death information | To identify deceased Maori landowners |
-| Ministry of Social Development | Birth information, marriage information, civil union information, name change information, and death information | To—<br>- (a) verify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:<br>- (b) verify a person's eligibility or continuing eligibility for a community services card or a card the availability of which is based principally on the age and residence of a person, or of his or her spouse or civil union partner, or former spouse or civil union partner:<br>- (c) identify debtors, including any person no longer in receipt of a benefit, war pension, grant, loan, or allowance. |
+| Ministry of Social Development | Birth information, marriage information, civil union information, name change information, and death information | To—<br>- (a) verify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:<br>- (b) verify a person's eligibility or continuing eligibility for a community services card or a card the availability of which is based principally on the age and residence of a person, or of his or her spouse or civil union partner, or former spouse or civil union partner:<br>- (c) identify debtors, including any person no longer in receipt of a benefit, war pension, grant, loan, or allowance |
+| New Zealand Transport Agency | Birth information and name change information | To verify details supplied by an applicant for a driver licence |
+|  | Marriage information and civil union information | To verify the name change of the holder of a driver licence |
+|  | Death information | To identify deceased holders of driver licences |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, pursuant to 24 January 2009, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM365008"></a>
 
 ## Schedule 1 Consequential amendments
 
-Section [95](#DLM364790)
+[s 95](#DLM364790)
 
-|  |  |  |
-| --- | --- | --- |
-| Enactment Amended | Amendment |  |
-| 1955, No 93—The [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) (RS Vol 1, p 35) | By repealing section [16(1)](../1955/93-adoption-act-1955.md#DLM293189), and substituting the following subsections:<br>(1) Every adoption order shall confer on the adopted child a surname, and one or more given names.<br>(1A) The names conferred on an adopted child by an adoption order shall be those specified by the applicant for the order, unless the Court is satisfied it is not in the public interest for the child to bear those names.<br>(1B) Notwithstanding subsection (1) of this section, if the Court is satisfied that it is contrary to the religious beliefs or cultural traditions of the applicant for an adoption order for the adopted child to bear a given name, the order may confer on the child a surname only. |  |
-| 1964, No 75— [The Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) (RS Vol 16, p 1) | By inserting, after section [46](../1964/75-burial-and-cremation-act-1964.md#DLM355842), the following section:<br>#### 46A Still-born children<br>No person shall bury, cremate, or otherwise dispose of any still-born child unless there has been delivered to the person—<br>- (a) A written certificate that the child was born dead, signed—<br>- (i) By a person registered as a medical practitioner under the Medical Practitioners Act 1968 (hereafter in this section referred to as a doctor) who was present at the birth or examined the child after birth; or<br>- (ii) If no doctor was present at the birth or examined the child after birth, by a person present at the birth whose name appears in that part of the Register of Nurses kept under section 16 of the Nurses Act 1977 relating to registered midwives (hereafter in this section referred to as a midwife); or<br>- (b) A statutory declaration, made by the person required by the Births, Deaths, and Marriages Registration Act 1995 to notify the birth, to the effect that the child was born dead, and that—<br>- (i) No doctor or midwife was present at the birth; or<br>- (ii) It is impossible to obtain a certificate under paragraph (a) of this section from any doctor or midwife present at the birth; or<br>- (c) An order by a coroner for the disposal of the child. |  |
-| 1969, No 18—The [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653) (RS Vol 4, p 893) | By repealing paragraph [(a)](../1969/18-status-of-children-act-1969.md#DLM391005) of section 8(1) as enacted by section 2 of the Status of Children Amendment Act 1990), and substituting the following paragraph:<br>- (a) Any provision of the Births, Deaths, and Marriages Registration Act 1995 or the corresponding provision of any former Act (within the meaning of that Act); or<br>.<br>By repealing subsection [(4)](../1969/18-status-of-children-act-1969.md#DLM391012) of section 9, and substituting the following subsection:<br>(4) For the purposes of this section, **Registrar-General** has the same meaning as in section 2 of the Births, Deaths, and Marriages Registration Act 1995. |  |
-| 1985, No 127—The [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512) | By repealing the definition in section [2](../1985/127-adult-adoption-information-act-1985.md#DLM80518) of the term **original birth certificate**, and substituting the following definition:<br>**Original birth certificate**, in relation to any person, means a birth certificate (within the meaning of the Births, Deaths, and Marriages Registration Act 1995) containing information recorded under that Act or a former Act (within the meaning of that Act) relating to the person's birth bearing on its face the words “ISSUED FOR THE PURPOSES OF THE ADULT ADOPTION INFORMATION ACT 1985”; and includes any such certificate from which there have been omitted, in accordance with this Act, any details relating to either or both of the person's birth parents<br>.<br>By omitting from section [5(1)](../1985/127-adult-adoption-information-act-1985.md#DLM80557) the words “all details relating to the applicant's birth parents have been omitted”, and substituting the words “there have been removed all details relating to the applicant's birth parents, and every reference to any surname registered for the applicant”.<br>By adding to section [5](../1985/127-adult-adoption-information-act-1985.md#DLM80557) the following subsection:<br>(4) There shall be omitted from every original birth certificate sent under subsection (2) of this section every reference to any surname registered for the applicant if—<br>- (a) There is on the original entry of the applicant's birth an unexpired endorsement under section 3(2) of this Act relating to a parent who has that surname; and<br>- (b) The Registrar-General is not satisfied that that parent is dead.<br>By omitting from section [11(4)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) the words “section 21(7) of the Births and Deaths Registration Act 1951”, and substituting the words “section 63 of the Births, Deaths, and Marriages Registration Act 1995”. |  |
-| 1993, No 28—The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) | By omitting from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the item relating to the Births and Deaths Registration Act 1951, and substituting the following item: |  |
-|  | “Births, Deaths, Marriages and Registration Act 1995 | Sections [5](#DLM364097), [7(2)](#DLM364099), [8](#DLM364100), [24](#DLM364143), [25](#DLM364145), [34](#DLM364158), [36](#DLM364161), [48(3)](#DLM364182), [50](#DLM364185), [53](#DLM364190), [56](#DLM364194), [58](#DLM364196)”. |
-|  | By omitting from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the item relating to the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), and substituting the following item: |  |
-|  | “[Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) | Section [7](../1955/92-marriage-act-1955.md#DLM292064)”. |
+<a id="DLM2223800"></a>
+
+#### Adoption Act 1955 (1955 No 93) (RS Vol 1, p 35)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM293189)*.
+
+<a id="DLM2223801"></a>
+
+#### Adult Adoption Information Act 1985 (1985 No 127)
+
+*Amendment(s) incorporated in the [Act(s)](../1985/127-adult-adoption-information-act-1985.md#DLM80518)*.
+
+<a id="DLM2223802"></a>
+
+#### Burial and Cremation Act 1964 (1964 No 75) (RS Vol 16, p 1)
+
+*Amendment(s) incorporated in the [Act(s)](../1964/75-burial-and-cremation-act-1964.md#DLM355842)*.
+
+<a id="DLM2223803"></a>
+
+#### Privacy Act 1993 (1993 No 28)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
+
+<a id="DLM2223806"></a>
+
+#### Status of Children Act 1969 (1969 No 18) (RS Vol 4, p 893)
+
+*Amendment(s) incorporated in the [Act(s)](../1969/18-status-of-children-act-1969.md#DLM391005)*.
 
 <a id="DLM365014"></a>
 
 ## Schedule 2 Enactments repealed
 
-Section [96](#DLM364791)
+[s 96](#DLM364791)
 
-- 1951, No 22—The Births and Deaths Registration Act 1951. (RS Vol 1, p 333.)
-- 1953, No 81—The Births and Deaths Registration Amendment Act 1953. (RS Vol 1, p 369.)
-- 1955, No 30—The Births and Deaths Registration Amendment Act 1955. (RS Vol 1, p 369.)
-- 1955, No 92—The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027): Sections [5](../1955/92-marriage-act-1955.md#DLM292059), [6](../1955/92-marriage-act-1955.md#DLM292061), [11(2)](../1955/92-marriage-act-1955.md#DLM292082), [32(3)](../1955/92-marriage-act-1955.md#DLM292333), [32(4)](../1955/92-marriage-act-1955.md#DLM292333), [35(1)](../1955/92-marriage-act-1955.md#DLM292359), [36](../1955/92-marriage-act-1955.md#DLM292361), [37](../1955/92-marriage-act-1955.md#DLM292363), [37A](../1955/92-marriage-act-1955.md#DLM292365), [38](../1955/92-marriage-act-1955.md#DLM292367), [43(2)](../1955/92-marriage-act-1955.md#DLM292375), [45 to 55A](../1955/92-marriage-act-1955.md#DLM292379). (RS Vol 10, p 39.)
-- 1959, No 11—The Marriage Amendment Act 1959: Sections 4 to 6.
-- 1959, No 25—The Births and Deaths Registration Amendment Act 1959. (RS Vol 1, p 370.)
-- 1961, No 23—The Births and Deaths Registration Amendment Act 1961. (RS Vol 1, p 370.)
-- 1963, No 76—The Births and Deaths Registration Amendment Act 1963. (RS Vol 1, p 372.)
-- 1964, No 79—The Births and Deaths Registration Amendment Act 1964. (RS Vol 1, p 373.)
-- 1966, No 70—The Marriage Amendment Act 1966.
-- 1969, No 18—The [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653): So much of the Schedule as relates to the Births and Deaths Registration Act 1951.
-- 1969, No 68—The Births and Deaths Registration Amendment Act 1969. (RS Vol 1, p 373.)
-- 1970, No 48—The Births and Deaths Registration Amendment Act 1970. (RS Vol 1, p 374.)
-- 1970, No 137—The [Age of Majority Act 1970](../1970/137-age-of-majority-act-1970.md#DLM396478): So much of Schedule [1](../1970/137-age-of-majority-act-1970.md#DLM396810) as relates to the Births and Deaths Registration Act 1951.
-- 1972, No 49—The Births and Deaths Registration Amendment Act 1972. (RS Vol 1, p 374.)
-- 1976, No 8—The [Marriage Amendment Act 1976](../1976/8-marriage-amendment-act-1976.md#DLM437919): Section [2](../1976/8-marriage-amendment-act-1976.md#DLM437925).
-- 1976, No 76—The Births and Deaths Registration Amendment Act 1976. (RS Vol 1, p 374.)
-- 1977, No 61—The [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683): Section [28(j)](../1977/61-citizenship-act-1977.md#DLM444029). (RS Vol 31, p 45.)
-- 1980, No 94—The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722): So much of Schedule [1](../1980/94-family-proceedings-act-1980.md#DLM42220) as relates to the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027).
-- 1982, No 61—The Births and Deaths Registration Amendment Act 1982.
-- 1982, No 81—The [Marriage Amendment Act 1982](../1982/81-marriage-amendment-act-1982.md#DLM59711): Sections [2(2)](../1982/81-marriage-amendment-act-1982.md#DLM59717) and [2(3)](../1982/81-marriage-amendment-act-1982.md#DLM59717).
-- 1991, No 127—The Births and Deaths Registration Amendment Act 1991.
-- 1991, No 129—The Marriage Amendment Act 1991.
-- 1993, No 29—The Births and Deaths Registration Amendment Act 1993.
-- 1993, No 31—The Marriage Amendment Act 1993.
+<a id="DLM2223807"></a>
+
+#### Age of Majority Act 1970 (1970 No 137)
+
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810)*.
+
+<a id="DLM2223808"></a>
+
+#### Births and Deaths Registration Act 1951 (1951 No 22) (RS Vol 1, p 333)
+
+<a id="DLM2223809"></a>
+
+#### Births and Deaths Registration Amendment Act 1953 (1953 No 81) (RS Vol 1, p 369)
+
+<a id="DLM2223810"></a>
+
+#### Births and Deaths Registration Amendment Act 1955 (1955 No 30) (RS Vol 1, p 369)
+
+<a id="DLM2223811"></a>
+
+#### Births and Deaths Registration Amendment Act 1959 (1959 No 25) (RS Vol 1, p 370)
+
+<a id="DLM2223812"></a>
+
+#### Births and Deaths Registration Amendment Act 1961 (1961 No 23) (RS Vol 1, p 370)
+
+<a id="DLM2223813"></a>
+
+#### Births and Deaths Registration Amendment Act 1963 (1963 No 76) (RS Vol 1, p 372)
+
+<a id="DLM2223814"></a>
+
+#### Births and Deaths Registration Amendment Act 1964 (1964 No 79) (RS Vol 1, p 373)
+
+<a id="DLM2223815"></a>
+
+#### Births and Deaths Registration Amendment Act 1969 (1969 No 68) (RS Vol 1, p 373)
+
+<a id="DLM2223816"></a>
+
+#### Births and Deaths Registration Amendment Act 1970 (1970 No 48) (RS Vol 1, p 374)
+
+<a id="DLM2223817"></a>
+
+#### Births and Deaths Registration Amendment Act 1972 (1972 No 49) (RS Vol 1, p 374)
+
+<a id="DLM2223818"></a>
+
+#### Births and Deaths Registration Amendment Act 1976 (1976 No 76) (RS Vol 1, p 374)
+
+<a id="DLM2223819"></a>
+
+#### Births and Deaths Registration Amendment Act 1982 (1982 No 61)
+
+<a id="DLM2223820"></a>
+
+#### Births and Deaths Registration Amendment Act 1991 (1991 No 127)
+
+<a id="DLM2223821"></a>
+
+#### Births and Deaths Registration Amendment Act 1993 (1993 No 29)
+
+<a id="DLM2223822"></a>
+
+#### Citizenship Act 1977 (1977 No 61) (RS Vol 31, p 45)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/61-citizenship-act-1977.md#DLM444029)*.
+
+<a id="DLM2223823"></a>
+
+#### Family Proceedings Act 1980 (1980 No 94)
+
+*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM42220)*.
+
+<a id="DLM2223824"></a>
+
+#### Marriage Act 1955 (1955 No 92) (RS Vol 10, p 39)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/92-marriage-act-1955.md#DLM292059)*.
+
+<a id="DLM2223825"></a>
+
+#### Marriage Amendment Act 1959 (1959 No 11)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2223826"></a>
+
+#### Marriage Amendment Act 1966 (1966 No 70)
+
+<a id="DLM2223827"></a>
+
+#### Marriage Amendment Act 1976 (1976 No 8)
+
+*Amendment(s) incorporated in the [Act(s)](../1976/8-marriage-amendment-act-1976.md#DLM437925)*.
+
+<a id="DLM2223828"></a>
+
+#### Marriage Amendment Act 1982 (1982 No 81)
+
+*Amendment(s) incorporated in the [Act(s)](../1982/81-marriage-amendment-act-1982.md#DLM59717)*.
+
+<a id="DLM2223829"></a>
+
+#### Marriage Amendment Act 1991 (1991 No 129)
+
+<a id="DLM2223830"></a>
+
+#### Marriage Amendment Act 1993 (1993 No 31)
+
+<a id="DLM2223831"></a>
+
+#### Status of Children Act 1969 (1969 No 18)
+
+*Amendment(s) incorporated in the [Act(s)](../1969/18-status-of-children-act-1969.md#DLM390653)*.
+
+**Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008**
+
+2008-07-24
+
+see section 2
+
+<a id="DLM3176500"></a>
+
+#### 1 Title
+
+This Act is the [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md).
+
+<a id="DLM3176501"></a>
+
+#### 2 Commencement
+
+This Act comes into force 6 months after the date on which it receives the Royal assent.
+
+<a id="DLM3176503"></a>
+
+## Part 1 Amendments to principal Act
+
+<a id="DLM3176653"></a>
+
+#### 43 Transitional provision relating to applications under principal Act
+
+Applications under the Births, Deaths, and Marriages Registration Act 1995 made before the commencement of this Act are to be continued and completed in accordance with the Births, Deaths, and Marriages Registration Act 1995 as if this Act had not been enacted.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) (2010 No 49)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) (2008 No 48)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
+
+Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
+
+Citizenship Amendment Act 2005 (2005 No 43): [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765)
+
+Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Civil Union Act 2004 (2004 No 102): [sections 38](../2004/102-civil-union-act-2004.md#DLM323459), [39](../2004/102-civil-union-act-2004.md#DLM323466), [46](../2004/102-civil-union-act-2004.md#DLM323483)
+
+Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
+
+Visiting Forces Act 2004 (2004 No 59): [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 46](../2001/96-human-rights-amendment-act-2001.md#DLM122523)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
+
+[Births, Deaths, and Marriages Registration Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) (2001 No 56)
+
+Adoption (Intercountry) Act 1997 (1997 No 109): [section 30](../1997/109-adoption-intercountry-act-1997.md#DLM423068)
+
+[Births, Deaths, and Marriages Registration Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) (1997 No 35)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
