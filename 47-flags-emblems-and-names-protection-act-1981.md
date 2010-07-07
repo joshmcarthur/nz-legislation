@@ -9,9 +9,9 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 15 October 1981
 
@@ -457,7 +457,9 @@ without the authority of the Girl Guides Association or (as the case may require
 - (n) the name “Agricultural Research Centre”:
 - (o) the name “Management Consultancy Services”:
 - (p) the word “MAF”:
-- (q) the name “New Zealand Communicable Disease Centre”.
+- (q) the name “New Zealand Communicable Disease Centre”:
+- (r) the name “New Zealand Food Safety Authority”:
+- (s) the word “NZFSA”.
 
 (4) Subsections (1) and (2) do not apply to the use of any word or name where that use is expressly authorised by or under any other Act or by the Governor-General by Order in Council.
 
@@ -473,6 +475,8 @@ and, in the context in which it is used or is intended to be used, is not likely
 <details><summary>Amendment history</summary>
 
 - Section 20: substituted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 20(3)(r): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
+- Section 20(3)(s): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 
 </details>
 
@@ -790,9 +794,9 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 ### 1 General
 
-This is a reprint of the Flags, Emblems, and Names Protection Act 1981. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Flags, Emblems, and Names Protection Act 1981. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -802,7 +806,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -830,6 +834,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Flags, Emblems, and Names Protection Amendment Act 2010](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042200) (2010 No 66)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
