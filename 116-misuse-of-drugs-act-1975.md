@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 10 October 1975
 
@@ -1418,13 +1418,13 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 - (a) any person who is designated by the Minister by notice in the *Gazette* as the analyst in charge of an approved laboratory; or
 - (b) any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case.
 
-(2) Subject to subsections (3) and (4), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst, and certifying that, on a date stated in the certificate, the substance, preparation, mixture, or article to which the certificate relates was received by the signatory personally in any case or (where the substance, preparation, mixture, or article was delivered in a sealed package or by registered post) by any other person (being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it), from the member of the Police or employee of the Police Department or officer of Customs named in the certificate, and that upon analysis that substance, preparation, mixture, or article was found to be or to contain a particular controlled drug or precursor substance (whether of a specified or an unspecified weight) or a particular prohibited plant, or a particular part of a particular prohibited plant, or a seed or fruit of a particular prohibited plant, specified or described in the certificate, shall until the contrary is proved be sufficient evidence—
+(2) Subject to subsections (3) and (4), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst, and certifying that, on a date stated in the certificate, the substance, preparation, mixture, or article to which the certificate relates was received by the signatory personally in any case or (where the substance, preparation, mixture, or article was delivered in a sealed package using a traceable system) by any other person (being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it), from the member of the Police or employee of the Police Department or officer of Customs named in the certificate, and that upon analysis that substance, preparation, mixture, or article was found to be or to contain a particular controlled drug or precursor substance (whether of a specified or an unspecified weight) or a particular prohibited plant, or a particular part of a particular prohibited plant, or a seed or fruit of a particular prohibited plant, specified or described in the certificate, shall until the contrary is proved be sufficient evidence—
 
 - (a) of the qualifications and authority of the person by whom the analysis was carried out; and
 - (b) of the authority of the person who signed the certificate to sign that certificate; and
 - (c) of the facts stated in the certificate.
 
-(2A) Where the substance, preparation, mixture, or article was delivered in a sealed package or by registered post and received by any person (not being the person who signed the certificate but being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it) from any person referred to in subsection (2),—
+(2A) Where the substance, preparation, mixture, or article was delivered in a sealed package using a traceable system and received by any person (not being the person who signed the certificate but being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it) from any person referred to in subsection (2),—
 
 - (a) the person who made the analysis may give evidence of receipt by that other person of the substance, preparation, mixture, or article that is the subject of the analysis; and
 - (b) such evidence shall, in the absence of evidence to the contrary, be admissible as sufficient proof of the proper receipt of the substance, preparation, mixture, or article by the person who made the analysis.
@@ -1453,9 +1453,11 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 
 - Section 31(1): substituted, on 1 July 1992, by [section 5(1)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2): substituted, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 31(2): amended, on 7 July 2010, by [section 4(1)](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042905) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by [section 8](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425324) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 31(2): amended, on 1 July 1992, by [section 5(2)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2A): substituted, on 1 July 1992, by [section 5(3)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2A): amended, on 7 July 2010, by [section 4(2)](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042905) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(5): added, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
 - Section 31(5) **member of the Police**: substituted, on 22 October 2003, by [section 5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 31(5) **member of the Police** paragraph (c): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
@@ -5501,9 +5503,9 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5513,7 +5515,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5541,6 +5543,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Misuse of Drugs Amendment Act 2010](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042900) (2010 No 72)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
