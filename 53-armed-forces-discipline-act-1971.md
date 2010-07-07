@@ -9,9 +9,9 @@ assent: "1971-11-12"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 12 November 1971
 
@@ -120,6 +120,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **competent service authority**—
 
 - (a) means every superior commander; and
+- (ab) includes every Judge; and
 - (b) includes any officer, not below the rank of lieutenant commander in the Navy, major in the Army, or squadron leader in the Air Force, appointed as a competent service authority by a superior commander; but
 - (c) does not include any chaplain
 
@@ -335,6 +336,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **commanding officer**: substituted, on 1 July 2009, by [section 4(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **competent service authority**: substituted, on 1 July 2009, by [section 4(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **competent service authority** paragraph (ab): inserted, on 7 July 2010, by [section 4](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039905) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 2(1) **constable**: repealed, on 27 May 1988, by section 2(1) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 - Section 2(1) **controlled drug**: inserted, on 1 January 1986, by section 2(4) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 2(1) **convening officer**: repealed, on 1 July 2009, by [section 4(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -2446,11 +2448,12 @@ Naval Discipline Act 1957 s 95 (UK)
 
 (3) The authorities of the other State into whose custody a person is delivered under this section may detain the person and may remove the person from New Zealand, but nothing in this subsection limits any other powers that the authority may have in relation to the person.
 
-(4) The provisions of subsections (3) to (7) of [section 101](#DLM403080) do not apply to any person to whom subsection (2) applies.
+(4) [Section 101(3) to (5)](#DLM403080) does not apply to any person to whom subsection (2) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 92A: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
+- Section 92A(4): amended, on 7 July 2010, by [section 5](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039907) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -3225,13 +3228,15 @@ If there is no person who is empowered to act as a disciplinary officer in relat
 
 <a id="DLM403414"></a>
 
-#### 112 Charge must be certified if disciplinary officer may impose certain punishments
+#### 112 Charge must be certified if disciplinary officer may impose certain punishments or make certain compensation orders
 
-(1) A disciplinary officer must, after a charge is referred to him or her under [section 109](#DLM403406) or [110](#DLM403408) but before the accused is brought before him or her, consider whether he or she may, if the accused were found guilty, impose a punishment consisting of or including 1 or more of the following:
+(1) A disciplinary officer must, after a charge is referred to him or her under [section 109](#DLM403406) or [110](#DLM403408) but before the accused is brought before him or her, consider whether he or she may, if the accused were found guilty,—
 
-- (a) detention:
-- (b) reduction in rank:
-- (c) a fine.
+- (a) impose a punishment consisting of or including 1 or more of the following:
+  - (i) detention:
+  - (ii) reduction in rank:
+  - (iii) a fine of an amount that exceeds the accused's basic pay for a period of 7 days; or
+- (b) order the accused to pay an amount by way of compensation that exceeds the accused's basic pay for a period of 7 days.
 
 (2) In considering the matter under subsection (1), the disciplinary officer—
 
@@ -3240,7 +3245,9 @@ If there is no person who is empowered to act as a disciplinary officer in relat
 
 (3) The disciplinary officer must stay the proceedings until a specified certificate is received if—
 
-- (a) he or she considers that, if the accused were found guilty, a punishment consisting of or including 1 or more of the punishments referred to in subsection (1) may be imposed; and
+- (a) he or she considers that, if the accused were found guilty,—
+  - (i) a punishment consisting of or including 1 or more of the punishments referred to in subsection (1)(a) may be imposed; or
+  - (ii) an order for compensation referred to in subsection (1)(b) may be made; and
 - (b) he or she has not yet received a specified certificate.
 
 (4) The accused must be brought before the disciplinary officer and the disciplinary officer must proceed in relation to the charge in accordance with this subpart if—
@@ -3257,6 +3264,9 @@ If there is no person who is empowered to act as a disciplinary officer in relat
 <details><summary>Amendment history</summary>
 
 - Section 112: substituted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 112 heading: amended, on 7 July 2010, by [section 6(1)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039908) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 112(1): substituted, on 7 July 2010, by [section 6(2)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039908) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 112(3)(a): substituted, on 7 July 2010, by [section 6(3)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039908) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -3868,13 +3878,14 @@ After the disciplinary officer has received all the evidence under [subpart 2](#
 
 - (a) detention:
 - (b) reduction in rank:
-- (c) a fine.
+- (c) a fine of an amount that exceeds the offender's basic pay for a period of 7 days.
 
 (4) In this section, **victim** has the same meaning as in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 117R: inserted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 117R(3)(c): amended, on 7 July 2010, by [section 7](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039909) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -4075,9 +4086,12 @@ If a person tried summarily, or otherwise dealt with, under this Part in respect
 - (a) if the offender was given the right to elect trial by the Court Martial under [section 117D](#DLM2096750) or [117M](#DLM2096763), he or she may not be ordered under this section to pay an amount by way of compensation exceeding his or her basic pay for a period of 28 days:
 - (b) if the offender was not given the right to elect trial by the Court Martial wider [section 117D](#DLM2096750) or [117M](#DLM2096763), he or she may not be ordered to pay an amount by way of compensation exceeding his or her basic pay for a period of 14 days.
 
+(3) The disciplinary officer must ensure that he or she has received a specified certificate if he or she intends to order the offender to pay an amount by way of compensation that exceeds the offender's basic pay for a period of 7 days.
+
 <details><summary>Amendment history</summary>
 
 - Section 117ZA: inserted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 117ZA(3): added, on 7 July 2010, by [section 8](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039910) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -5290,7 +5304,7 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 - (h) authorising the Chief of Defence Force to prescribe the information, documents, and forms referred to in paragraph (g):
 - (i) providing for the recording of proceedings before disciplinary officers (including providing for the authentication, storage, and control of, and access to, those records):
 - (j) providing for adequate disclosure to be made to an accused or an appellant in connection with a proceeding before a military tribunal:
-- (k) providing for the expenses of members of the Court Martial and of witnesses giving evidence before the Court Martial and other proceedings under this Act:
+- (k) providing for the payment of fees, allowances, and expenses of witnesses and interpreters giving evidence before a military tribunal or a court of inquiry and prescribing the amount of the fees, allowances, and expenses payable or the method by which they are to be calculated:
 - (l) providing for the procedure to be observed in proceedings before the Summary Appeal Court:
 - (m) providing for the procedure to be observed in trials by the Court Martial:
 - (n) providing for the recording of pleas in relation to charges before the Court Martial (including the recording of a plea of guilty before a Judge sitting alone) and the circumstances in which a plea may be accepted:
@@ -5298,12 +5312,14 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 - (p) empowering the Director of Military Prosecutions, with the leave of a Judge, in such cases and to such extent as the rules specify, to amend a charge before the Court Martial:
 - (q) specifying any matter referred to in [section 87A(1)](#DLM403026) in relation to the suspension of orders for compensation; and providing for the retention of deductions from pay made pursuant to any order for compensation while the order is suspended:
 - (r) specifying any matter referred to in [section 87A(1)](#DLM403026) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
-- (s) providing for the remuneration and expenses of members and witnesses attending a court of inquiry:
+- (s) *\[Repealed\]*
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect, in relation to the investigation, trial, and punishment of offences against this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 150: substituted, on 1 July 2009, by [section 43](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034254) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 150(k): substituted, on 7 July 2010, by [section 9(1)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(s): repealed, on 7 July 2010, by [section 9(2)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -5563,11 +5579,12 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 
 (1) The Authority must consider every petition it receives under [section 153](#DLM403676) in accordance with this Part.
 
-(2) However, if the Authority remits a punishment or part of a punishment or commutes a punishment, it must not make a decision that has the effect of imposing a punishment more severe than the punishment that had effect before that remission or commutation.
+(2) However, if the Authority remits a punishment or part of a punishment, it must not make a decision that has the effect of imposing a punishment more severe than the punishment that had effect before that remission.
 
 <details><summary>Amendment history</summary>
 
 - Section 154: substituted, on 1 July 2009, by [section 44](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034268) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 154(2): substituted, on 7 July 2010, by [section 10](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039912) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
 
@@ -7443,12 +7460,6 @@ Naval Discipline Act 1957 s 131 (UK)
 
 ### Regulations and Defence Council Orders
 
-<details><summary>Amendment history</summary>
-
--
-
-</details>
-
 <a id="DLM404217"></a>
 
 #### 205 Regulations
@@ -8092,9 +8103,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -8104,7 +8115,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8132,6 +8143,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Armed Forces Discipline Amendment Act 2010](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039900) (2010 No 48)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349)
 
