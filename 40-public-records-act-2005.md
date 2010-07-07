@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 7 July 2010
 
 **Assent:** 20 April 2005
 
@@ -946,7 +946,7 @@ Despite [section 66(b)](#DLM346104) (which repeals [Part 17](../1974/66-local-go
 - (a) there are good reasons to restrict public access to the local authority record, having regard to any relevant standard or advice issued by the Chief Archivist; or
 - (b) another enactment requires the local authority record to be withheld from public access.
 
-(2) If there are no good reasons to restrict public access under subsection (1)(a), or if no enactment requires a local authority record to be withheld from public access, the administrative head of the controlling public office must classify the record as an open access record.
+(2) If there are no good reasons to restrict public access under subsection (1)(a), or if no enactment requires a local authority record to be withheld from public access, the administrative head of the controlling local authority must classify the record as an open access record.
 
 (3) However, if there are good reasons to restrict public access under subsection (1)(a), or if another enactment requires a local authority record to be withheld from public access, the administrative head of the controlling local authority must, having regard to any relevant standard or advice issued by the Chief Archivist,—
 
@@ -960,6 +960,12 @@ Despite [section 66(b)](#DLM346104) (which repeals [Part 17](../1974/66-local-go
 (5) At any time, the administrative head of the controlling local authority, having regard to any relevant standard or advice issued by the Chief Archivist, may vary or withdraw a condition imposed under subsection (3)(b).
 
 (6) A local authority record subject to a restriction under subsection (3)(a)(i) becomes an open access record on the withdrawal of the restriction.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 7 July 2010, by [section 4](../2010/79-public-records-amendment-act-2010.md#DLM3043605) of the Public Records Amendment Act 2010 (2010 No 79).
+
+</details>
 
 ### Open access records
 
@@ -1210,7 +1216,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 (2) The agreements and other matters to which subsection (1) applies are—
 
 - (a) an agreement made under section 8(2)(a) or (b) of the Archives Act 1957, for the term of the agreement, as if it were made under [section 22(1)(b)](#DLM345739) of this Act:
-- (b) an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under [section 42(2)(a)(iii)](#DLM345768) of this Act:
+- (b) an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under [section 42(3)(c)](#DLM345768) of this Act:
 - (c) an agreement made under section 13 of the Archives Act 1957, as if it were made under [section 24](#DLM345741) of this Act:
 - (d) a certificate of authority given under section 16(6) of the Archives Act 1957—
   - (i) as if it authorised the disposal of public records; and
@@ -1226,6 +1232,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) section 8(3) of the Archives Act 1957 on public archives that have been in existence for 25 years or more:
 - (b) section 10(2) of the Archives Act 1957 on public archives that have been in existence for less than 25 years:
 - (c) section 16(7) of the Archives Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2)(b): amended, on 7 July 2010, by [section 5](../2010/79-public-records-amendment-act-2010.md#DLM3043606) of the Public Records Amendment Act 2010 (2010 No 79).
+
+</details>
 
 ### Repeals and amendments
 
@@ -1430,9 +1442,9 @@ The following enactments are repealed:
 
 ### 1 General
 
-This is a reprint of the Public Records Act 2005. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Records Act 2005. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1442,7 +1454,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1470,3 +1482,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Records Amendment Act 2010](../2010/79-public-records-amendment-act-2010.md#DLM3043600) (2010 No 79)
