@@ -9,13 +9,19 @@ assent: "1988-10-26"
 
 # Hamilton City Council (Gas) Empowering Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/local/1988/6/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/local/1988/6/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 July 2010
 
 **Assent:** 26 October 1988
 
-An Act to empower the Hamilton City Council to sell its interest in a gas undertaking and to hold shares in and lend money to Natural Gas Waikato Limited and to empower the Huntly Borough Council to sell its interest in a gas undertaking
+**Commencement:** 26 October 1988
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to empower the Hamilton City Council to sell its interest in a gas undertaking and to hold shares in and lend money to Natural Gas Waikato Limited and to empower the Huntly Borough Council to sell its interest in a gas undertaking
 
 <a id="DLM78777"></a>
 
@@ -29,7 +35,7 @@ This Act may be cited as the Hamilton City Council (Gas) Empowering Act 1988.
 
 In this Act, unless the context otherwise requires,—
 
-**Company** means Natural Gas Waikato Limited
+**company** means Natural Gas Waikato Limited
 
 **Council** means the Hamilton City Council.
 
@@ -39,12 +45,12 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Council may from time to time, either alone or jointly with any other person or persons,—
 
-- (a) Subscribe for, purchase, or otherwise acquire, hold, and sell or dispose of, shares, stocks, or interests, and otherwise participate, in the company:
-- (b) Exercise all of the rights and powers of the Council as the holder of any shares, stocks, and interests in the company, including any right or power incidental to or necessary for the exercise of any such right or power.
+- (a) subscribe for, purchase, or otherwise acquire, hold, and sell or dispose of, shares, stocks, or interests, and otherwise participate, in the company:
+- (b) exercise all of the rights and powers of the Council as the holder of any shares, stocks, and interests in the company, including any right or power incidental to or necessary for the exercise of any such right or power.
 
 (2) The Council may sell its gas undertaking to the company, whether or not it holds shares, stock, or interests in the company.
 
-(3) In subsection [(2)](#DLM78783) of this section, the term **gas undertaking** includes all assets of the Council's gas undertaking, the underground gas reticulation system, all regulating stations and in-service metering pipes, valves, meters for the distribution of gas, and all stock in trade (including spares), appliances, vehicles, trailers, plant, fittings (other than fixtures) and office equipment, all assets used in or ancillary to its gas undertaking, its franchise held under the Gas Act 1982 and the interest of the Council under the joint venture agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981; but does not include the electricity undertaking of the Council which was amalgamated with the gas undertaking of the Council by the Hamilton City Gasworks and Electricity Empowering Act 1952.
+(3) In subsection (2), the term **gas undertaking** includes all assets of the Council's gas undertaking, the underground gas reticulation system, all regulating stations and in-service metering pipes, valves, meters for the distribution of gas, and all stock in trade (including spares), appliances, vehicles, trailers, plant, fittings (other than fixtures) and office equipment, all assets used in or ancillary to its gas undertaking, its franchise held under the Gas Act 1982 and the interest of the Council under the joint venture agreement between the Council and the Huntly Borough Council dated 14 July 1981; but does not include the electricity undertaking of the Council which was amalgamated with the gas undertaking of the Council by the Hamilton City Gasworks and Electricity Empowering Act 1952.
 
 <a id="DLM78785"></a>
 
@@ -72,39 +78,99 @@ The powers conferred on the Council by this Act are in addition to any other pow
 
 (2) The Council shall ensure that, in respect of every contract or arrangement entered into under this Act, annual financial statements are prepared as soon as practicable after the company's annual balance date while the contract or arrangement remains in force.
 
-(3) The financial statements prepared pursuant to subsection [(1)](#DLM78788) of this section—
+(3) The financial statements prepared pursuant to subsection (1)—
 
-- (a) Shall be audited by the Audit Office if the company is controlled directly or indirectly by the Council by means of the Council having the right to exercise 50 percent or more of the voting rights attached to its issued share capital or having the right to control 50 percent or more of the votes on the appointment of its directors; and
-- (b) In any other case, shall be audited by either the Audit Office or a member of the New Zealand Society of Accountants, as the members of the company determine.
+- (a) shall be audited by the Auditor-General if the company is controlled directly or indirectly by the Council by means of the Council having the right to exercise 50% or more of the voting rights attached to its issued share capital or having the right to control 50% or more of the votes on the appointment of its directors; and
+- (b) in any other case, shall be audited by either the Auditor-General or a member of the New Zealand Institute of Chartered Accountants, as the members of the company determine.
 
-(4) The financial statements prepared pursuant to subsection [(2)](#DLM78788) of this section in respect of any contract or arrangement entered into by the Council—
+(4) The financial statements prepared pursuant to subsection (2) in respect of any contract or arrangement entered into by the Council—
 
-- (a) Shall be audited by the Audit Office if the terms of the contract or arrangement provide that—
-  - (i) The combined value of the financial contributions to the company of parties that are local authorities, public bodies, Government departments, or the Crown is 50 percent or more of the total financial contributions of all the parties; or
-  - (ii) The combined value of the share of net costs, surpluses, profits, or losses to be taken or borne by the parties that are local authorities, public bodies, Government departments, or the Crown is 50 percent or more of the total net costs, surpluses, profits, or losses, as the case may be; and
-- (b) In any other case, shall be audited by either the Audit Office or a member of the New Zealand Society of Accountants as the parties to the contract or arrangement determine.
+- (a) shall be audited by the Auditor-General if the terms of the contract or arrangement provide that—
+  - (i) the combined value of the financial contributions to the company of parties that are local authorities, public bodies, government departments, or the Crown is 50% or more of the total financial contributions of all the parties; or
+  - (ii) the combined value of the share of net costs, surpluses, profits, or losses to be taken or borne by the parties that are local authorities, public bodies, government departments, or the Crown is 50% or more of the total net costs, surpluses, profits, or losses, as the case may be; and
+- (b) in any other case, shall be audited by either the Auditor-General or a member of the New Zealand Institute of Chartered Accountants as the parties to the contract or arrangement determine.
 
 (5) The financial statements prepared pursuant to this section shall consist of—
 
-- (a) A balance sheet; and
-- (b) A statement of profit and loss; and
-- (c) Such other statements as may be necessary to fairly reflect the financial position of the company and the financial results of its operations during its financial year.
+- (a) a balance sheet; and
+- (b) a statement of profit and loss; and
+- (c) such other statements as may be necessary to fairly reflect the financial position of the company and the financial results of its operations during its financial year.
 
 (6) The financial statements, together with any report received from the auditors thereof, shall be produced at a meeting of the Council held not later than 6 months following the close of the financial year to which the statements relate.
 
 (7) Nothing in this Act shall be construed as requiring the inclusion in any financial statements of any information that could reasonably be expected—
 
-- (a) To prejudice significantly the competitive commercial activities of the company; or
-- (b) To interfere significantly with contractual or other negotiations related to the competitive commercial activities of the company.
+- (a) to prejudice significantly the competitive commercial activities of the company; or
+- (b) to interfere significantly with contractual or other negotiations related to the competitive commercial activities of the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3)(a): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 7(3)(b): amended, on 7 July 2010, pursuant to [section 5(1)(b)](../../public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 7(3)(b): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 7(4)(a): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 7(4)(b): amended, on 7 July 2010, pursuant to [section 5(1)(b)](../../public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 7(4)(b): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM78789"></a>
 
 #### 8 Huntly Borough Council may sell interest in gas undertaking
 
-The Huntly Borough Council is hereby empowered to sell, on such terms as it thinks fit, its one-half interest in the joint venture gas undertaking held under an agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981 for the supply of natural gas to consumers in the district of the Huntly Borough Council, including all the underground gas reticulation system, together with all regulating stations and in-service metering, and all the gas general stock in store, and the franchise held in respect of that undertaking under Part 2 of the Gas Act 1982.
+The Huntly Borough Council is hereby empowered to sell, on such terms as it thinks fit, its one-half interest in the joint venture gas undertaking held under an agreement between the Council and the Huntly Borough Council dated 14 July 1981 for the supply of natural gas to consumers in the district of the Huntly Borough Council, including all the underground gas reticulation system, together with all regulating stations and in-service metering, and all the gas general stock in store, and the franchise held in respect of that undertaking under Part 2 of the Gas Act 1982.
 
 <a id="DLM78790"></a>
 
 #### 9 Repeal
 
 The Hamilton City Gasworks and Electricity Empowering Act 1952 is hereby repealed.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Hamilton City Council (Gas) Empowering Act 1988. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 5(1)(b)](../../public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106)
+
+Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956)
