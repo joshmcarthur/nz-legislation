@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Superannuation Schemes Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 7 July 2010
 
 **Assent:** 22 March 1989
 
@@ -43,7 +43,7 @@ An Act to provide for the registration of superannuation schemes, and to provide
 
 **administration manager**, in relation to any superannuation scheme, means the person (if any) to whom the trustees have contracted some or all of the administration of the scheme
 
-**auditor** means a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996)
+**auditor** means a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996)
 
 **beneficiary**, in relation to any superannuation scheme, means—
 
@@ -89,6 +89,7 @@ An Act to provide for the registration of superannuation schemes, and to provide
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **auditor**: substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 2(1) **auditor**: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 2(1) **beneficiary**: substituted, on 1 August 1990, by section 2(1) and (2) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
 - Section 2(1) **complying fund rules**: inserted, on 18 December 2006, by [section 235](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401692) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **KiwiSaver scheme**: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -1736,13 +1737,17 @@ Abridged accounts included in the annual report must—
 
 ### 1 General
 
-This is an eprint of the Superannuation Schemes Act 1989. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Superannuation Schemes Act 1989. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 105 to 111](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347)
 
