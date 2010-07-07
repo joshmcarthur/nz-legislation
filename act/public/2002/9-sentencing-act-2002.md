@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 5 May 2002
 
@@ -125,7 +125,8 @@ The purposes of this Act are—
 **instrument of crime**—
 
 - (a) means property used (wholly or in part) to commit, or to facilitate the commission of, a qualifying instrument forfeiture offence; and
-- (b) includes, in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1) or (2A)](34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, funds (as defined in [section 4(1)](34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purpose of committing that offence
+- (b) includes, in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1) or (2A)](34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, funds (as defined in [section 4(1)](34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purpose of committing that offence; and
+- (c) in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the Criminal Proceeds (Recovery) Act 2009, excluding any severable interest or granting relief
 
 **minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86D(4)](#DLM3023017), [86E(4)(a)](#DLM3023018), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
@@ -208,6 +209,8 @@ The purposes of this Act are—
 - Section 4(1) **incapable** paragraph (b): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(1) **instrument forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **instrument of crime** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
+- Section 4(1) **instrument of crime** paragraph (c): added, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
 - Section 4(1) **minimum period of imprisonment**: amended, on 1 June 2010, by [section 5](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836303) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -7291,7 +7294,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7331,6 +7334,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing Amendment Act (No 2) 2010](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044204) (2010 No 84)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [Part 1](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845320)
 
