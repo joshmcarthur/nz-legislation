@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 7 July 2010
 
 **Assent:** 24 August 2004
 
@@ -4191,34 +4191,38 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 #### 177 Application for determination
 
-A party may apply to the chief executive for a determination in relation to 1 or more of the following matters:
+(1) A party may apply to the chief executive for a determination in relation to either or both of the following:
 
 - (a) whether particular matters comply with the building code:
-- (b) a building consent authority's decision to—
-  - (i) issue, or refuse to issue, a building consent, code compliance certificate, or compliance schedule; or
-  - (ii) refuse to allow, under [section 52(b)](#DLM306388), an extension of the period during which building work must be commenced before a building consent lapses; or
-  - (iii) issue a notice to fix; or
-  - (iv) refuse to allow, under [section 93(2)(b)(ii)](#DLM306850), an extension of the period during which the building consent authority must decide whether or not to issue a code compliance certificate; or
-  - (v) amend a building consent, notice to fix, or code compliance certificate; or
-  - (vi) impose a condition on a notice to fix or compliance schedule or to amend that condition:
-- (c) a territorial authority's decision to—
-  - (i) grant or refuse a waiver or modification of the building code under [section 67](#DLM306812); or
-  - (ii) issue, or refuse to issue, a certificate of acceptance under [section 96](#DLM306854); or
-  - (iia) grant or refuse an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM309339); or
-  - (iii) amend a compliance schedule under [section 106](#DLM306867) or [section 107](#DLM306868); or
-  - (iiia) issue or refuse to issue a certificate for public use under [section 363A](#DLM309001); or
-  - (iv) issue, amend, or impose a condition on a notice to fix:
-- (d) the exercise by a territorial authority of its powers under [sections 112](#DLM306875) and [115 to 116](#DLM306880) (which relate to alterations to, or changes in the use of, a building) and the issue by a territorial authority of a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991:
-- (e) the exercise by a territorial authority of its powers under [section 124](#DLM307300) or [section 129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings) or the failure to exercise those powers:
-- (f) the exercise by a regional authority of its powers in relation to a dam or the failure to exercise those powers.
+- (b) the exercise, failure or refusal to exercise, or proposed or purported exercise by an authority in subsection (2), (3), or (4) of a power of decision to which this paragraph applies by virtue of that subsection.
 
-1991 No 150 s 17(1)
+(2) Subsection (1)(b) applies to any power of decision of a building consent authority in respect of all or any of the following:
+
+- (a) a building consent:
+- (b) an extension under [section 52(b)](#DLM306388) of the period during which building work must be commenced before a building consent lapses:
+- (c) an extension under [section 93(2)(b)(ii)](#DLM306850) of the period during which the authority must decide whether to issue a code compliance certificate:
+- (d) a code compliance certificate:
+- (e) a compliance schedule:
+- (f) a notice to fix.
+
+(3) Subsection (1)(b) applies to any power of decision of a territorial authority in respect of, or under, all or any of the following:
+
+- (a) any waiver or modification of the building code under [section 67](#DLM306812):
+- (b) a certificate of acceptance under [section 96](#DLM306854):
+- (c) an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM309339):
+- (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
+- (e) a notice to fix:
+- (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings):
+- (g) a certificate for public use under [section 363A](#DLM309001):
+- (h) a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991.
+
+(4) Subsection (1)(b) applies to any power of decision under this Act of a regional authority in respect of a dam.
+
+(5) Nothing in this section limits or affects [section 70(4)](#DLM306816) or [446(1)(c)](#DLM309332).
 
 <details><summary>Amendment history</summary>
 
-- Section 177(c)(iia): inserted, on 15 March 2008, by [section 36(1)](../2008/4-building-amendment-act-2008.md#DLM1149803) of the Building Amendment Act 2008 (2008 No 4).
-- Section 177(c)(iiia): inserted, on 14 April 2005, by [section 22(2)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
-- Section 177(f): amended, on 15 March 2008, by [section 36(2)](../2008/4-building-amendment-act-2008.md#DLM1149803) of the Building Amendment Act 2008 (2008 No 4).
+- Section 177: substituted, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
 
 </details>
 
@@ -4806,6 +4810,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 (1) The persons referred to in subsection (2) may appeal to a District Court against—
 
 - (a) a determination by the chief executive under [section 188](#DLM307386); or
+- (aa) a written direction given by the chief executive under [section 190](#DLM307388) to the applicant or another party, and requiring that person to meet some or all of the other party's costs in respect of, or in respect of an application for, a determination against which all or any of the persons referred to in subsection (2) have made an appeal under paragraph (a) (whether or not that appeal has been determined); or
 - (b) the chief executive's decision to—
   - (i) decline to register the person as a building consent authority; or
   - (ii) take any action referred to in [section 203](#DLM307830); or
@@ -4813,7 +4818,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 (2) The persons are,—
 
-- (a) in the case of an appeal under subsection (1)(a),—
+- (a) in the case of an appeal under subsection (1)(a) or (aa),—
   - (i) the applicant for the determination; or
   - (ii) any other party; or
 - (b) in the case of an appeal under subsection (1)(b)(i), the applicant for registration; or
@@ -4822,9 +4827,11 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 <details><summary>Amendment history</summary>
 
+- Section 208(1)(aa): inserted, on 7 July 2010, by [section 5(1)](../2010/50-building-amendment-act-2010.md#DLM3040007) of the Building Amendment Act 2010 (2010 No 50).
 - Section 208(1)(b)(i): amended, on 15 March 2008, by [section 39(1)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
 - Section 208(1)(b)(ii): amended, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(1)(b)(iii): added, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
+- Section 208(2)(a): amended, on 7 July 2010, by [section 5(2)](../2010/50-building-amendment-act-2010.md#DLM3040007) of the Building Amendment Act 2010 (2010 No 50).
 - Section 208(2)(c): amended, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(2)(c): amended, on 15 March 2008, by [section 39(2)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
 - Section 208(2)(d): added, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
@@ -4839,10 +4846,17 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 - (a) by the appellant filing a notice of appeal with the Registrar of the District Court within 15 working days after,—
   - (i) in the case of an appeal under [section 208(1)(a)](#DLM307847), the date of the determination or the date on which the chief executive amends the determination by way of clarification under [section 189](#DLM307387); or
+  - (ia) in the case of an appeal under [section 208(1)(aa)](#DLM307847), the date of the written direction given by the chief executive under [section 190](#DLM307388); or
   - (ii) in the case of an appeal under [section 208(1)(b)](#DLM307847), the date of the relevant decision of the chief executive; and
 - (b) otherwise in accordance with the District Courts Rules (except to any extent that those rules are inconsistent with this section).
 
 (2) The Registrar of the District Court may extend the time for making an appeal under [section 208(1)(a)](#DLM307847) if the chief executive amends the determination by way of clarification under [section 189](#DLM307387).
+
+<details><summary>Amendment history</summary>
+
+- Section 209(1)(a)(ia): inserted, on 7 July 2010, by [section 6](../2010/50-building-amendment-act-2010.md#DLM3040008) of the Building Amendment Act 2010 (2010 No 50).
+
+</details>
 
 <a id="DLM307849"></a>
 
@@ -4851,7 +4865,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 (1) Either before or immediately after an appeal under [section 208](#DLM307847) is made, the appellant must serve a copy of the notice of appeal on—
 
 - (a) the chief executive; and
-- (b) in the case of an appeal under [section 208(1)(a)](#DLM307847), any other party.
+- (b) in the case of an appeal under [section 208(1)(a)](#DLM307847) or (aa), any other party.
 
 (2) A person served with the notice under subsection (1) who wishes to appear on the appeal must give notice of the person's intention to appear to—
 
@@ -4861,21 +4875,36 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 (3) The notice to appear under subsection (2) must be served within 10 working days after the party was served with the notice of appeal.
 
+<details><summary>Amendment history</summary>
+
+- Section 210(1)(b): amended, on 7 July 2010, by [section 7](../2010/50-building-amendment-act-2010.md#DLM3040009) of the Building Amendment Act 2010 (2010 No 50).
+
+</details>
+
 <a id="DLM307850"></a>
 
 #### 211 Powers of District Court on appeal
 
 (1) On the hearing of an appeal under [section 208](#DLM307847), a District Court may—
 
-- (a) confirm, reverse, or modify the determination or decision of the chief executive; or
+- (a) confirm, reverse, or modify the determination, direction, or decision of the chief executive; or
 - (b) refer the matter back to the chief executive in accordance with the rules of court; or
-- (c) make any determination or decision that the chief executive could have made in respect of the matter.
+- (c) make or give any determination, direction, or decision that the chief executive could have made or given in respect of the matter.
 
-(2) This section does not give the District Court power to review any part of the chief executive's determination or decision other than the part against which the appellant has appealed.
+(2) This section does not give the District Court power to review any part of the chief executive's determination, direction, or decision other than the part against which the appellant has appealed.
 
-(3) Subject to any order of the District Court, every determination and decision of the chief executive against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
+(3) Subject to any order of the District Court, every determination, direction, and decision of the chief executive against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
 
 (4) The decision of the District Court on an appeal is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(1)(a): amended, on 7 July 2010, by [section 8(1)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
+- Section 211(1)(c): amended, on 7 July 2010, by [section 8(2)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
+- Section 211(2): amended, on 7 July 2010, by [section 8(3)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
+- Section 211(3): amended, on 7 July 2010, by [section 8(4)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
+
+</details>
 
 <a id="DLM307851"></a>
 
@@ -5949,7 +5978,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 (2) A product certification body that, or chief executive who, suspends a product certificate must—
 
 - (a) give the proprietor of the building method or product a reasonable period to rectify the matter that led to the suspension of the product certificate; and
-- (b) lift the suspension if it or he or she is satisfied that the product certification body has rectified the matter within that period.
+- (b) lift the suspension if it or he or she is satisfied that the proprietor of the building method or product has rectified the matter within that period.
 
 (3) A product certification body or the chief executive may revoke the product certificate at the expiry of the period given in subsection (2) if, within that period, the proprietor of the building method or product has not rectified the matter that led to the suspension of the product certificate.
 
@@ -5963,6 +5992,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 <details><summary>Amendment history</summary>
 
 - Section 271: substituted, on 15 March 2008, by [section 52](../2008/4-building-amendment-act-2008.md#DLM1149826) of the Building Amendment Act 2008 (2008 No 4).
+- Section 271(2)(b): amended, on 7 July 2010, by [section 9](../2010/50-building-amendment-act-2010.md#DLM3040011) of the Building Amendment Act 2010 (2010 No 50).
 
 </details>
 
@@ -8460,7 +8490,13 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in an instrument made or issued under this Act to be laid before the House of Representatives.
 
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection (1), applies to an instrument made or issued under this Act that incorporates material by reference.
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection (1), applies to an instrument made or issued under this Act (other than a compliance document) that incorporates material by reference.
+
+<details><summary>Amendment history</summary>
+
+- Section 412(2): amended, on 7 July 2010, by [section 10](../2010/50-building-amendment-act-2010.md#DLM3040012) of the Building Amendment Act 2010 (2010 No 50).
+
+</details>
 
 <a id="DLM309088"></a>
 
@@ -9001,7 +9037,9 @@ A building consent is not required for the following building work:
   - (i) complete or substantial replacement of a specified system; or
   - (ii) complete or substantial replacement of any component or assembly contributing to the building’s structural behaviour or fire-safety properties; or
   - (iii) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
-  - (iv) repair or replacement of any water storage heater connected to a solid-fuel heater or other supplementary heat exchanger, except for the repair, or replacement with a comparable heater, of any open-vented water storage heater using the same pipework:
+  - (iv) repair or replacement of a water storage heater connected to a solid-fuel heater or other supplementary heat exchanger (other than—
+    - (A) repair of an open-vented water storage heater using the same pipework; or
+    - (B) replacement of an open-vented water storage heater with a comparable heater using the same pipework):
 - (ab) the opening and reinstatement of any purpose-made access point within a drainage system that—
   - (i) is not a NUO system or part of a NUO system; and
   - (ii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
@@ -9009,7 +9047,7 @@ A building consent is not required for the following building work:
   - (i) is of a minor nature (for example, shifting a gully trap); and
   - (ii) does not include making any new connection to a service provided by a network utility operator; and
   - (iii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
-- (ad) the alteration to existing sanitary plumbing (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
+- (ad) the alteration to existing sanitary plumbing (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) and that is not repair or replacement to which paragraph (a)(iv) (other than subsubparagraph (A) or (B)) applies:
 - (ae) the installation, replacement, or removal in any existing building of a window (including a roof window) or an exterior doorway if—
   - (i) compliance with the provisions of the building code relating to structural stability is not reduced; and
   - (ii) in the case of replacement, the window or doorway being replaced satisfied the provisions of the building code for durability:
@@ -9059,11 +9097,13 @@ A building consent is not required for the following building work:
 
 - Schedule 1 paragraph (a): substituted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
 - Schedule 1 paragraph (a): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Schedule 1 paragraph (a)(iv): substituted, on 7 July 2010, by [section 11(1)](../2010/50-building-amendment-act-2010.md#DLM3040013) of the Building Amendment Act 2010 (2010 No 50).
 - Schedule 1 paragraph (ab): inserted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
 - Schedule 1 paragraph (ab)(ii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ac): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 paragraph (ac)(iii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ad): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
+- Schedule 1 paragraph (ad): amended, on 7 July 2010, by [section 11(2)](../2010/50-building-amendment-act-2010.md#DLM3040013) of the Building Amendment Act 2010 (2010 No 50).
 - Schedule 1 paragraph (ad): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ae): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 paragraph (af): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
@@ -9860,9 +9900,9 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -9872,7 +9912,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -9900,6 +9940,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building Amendment Act 2010](../2010/50-building-amendment-act-2010.md#DLM3040000) (2010 No 50)
 
 [Building Amendment Act 2009](../2009/25-building-amendment-act-2009.md#DLM1524700) (2009 No 25)
 
