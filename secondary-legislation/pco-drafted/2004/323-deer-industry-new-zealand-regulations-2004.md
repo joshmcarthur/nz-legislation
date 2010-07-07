@@ -10,9 +10,9 @@ gazetted: "2004-09-20"
 
 # Deer Industry New Zealand Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/323/en/2004-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/323/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2004
+**Version as at:** 7 July 2010
 
 Silvia Cartwright, Governor-General
 
@@ -573,12 +573,18 @@ The following persons are primarily responsible for paying the levy to DINZ:
 - (a) whether or not any person is required to pay the levy; or
 - (b) the amount of levy payable, including a dispute about a demand for an estimated amount under [regulation 23](#DLM289652).
 
-(2) Any party to the dispute may ask the President of the Institute of Chartered Accountants of New Zealand to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
+(2) Any party to the dispute may ask the President of the New Zealand Institute of Chartered Accountants to appoint a person to resolve the dispute by mediation; and, in that case, the President (or a person authorised by the President to do so) may appoint a person to resolve the dispute by mediation.
 
 (3) The mediator's appointment ends if—
 
 - (a) the parties to the dispute resolve it by agreement; or
 - (b) the mediator resolves the dispute under [regulation 38](#DLM289669).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM289663"></a>
 
@@ -586,12 +592,18 @@ The following persons are primarily responsible for paying the levy to DINZ:
 
 (1) A mediator must be paid the remuneration (by way of fees and allowances) agreed to by the parties to the dispute.
 
-(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the Institute of Chartered Accountants of New Zealand (or a person authorised by the President to do so) must—
+(2) If the parties to a dispute cannot agree on a mediator's remuneration, the President of the New Zealand Institute of Chartered Accountants (or a person authorised by the President to do so) must—
 
 - (a) fix an amount or several amounts to be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party is to pay.
 
 (3) Each party must pay to the mediator the amount fixed by the President (or authorised person) and specified as an amount to be paid by that party.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+
+</details>
 
 <a id="DLM289664"></a>
 
@@ -1131,24 +1143,6 @@ No levy is payable on velvet unless the value of the velvet grade (as defined in
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM290019"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, revoke and replace the Game Industry Board Regulations 1985.
-
-The Game Industry Board established under the previous regulations is continued but now called Deer Industry New Zealand. The membership of Deer Industry New Zealand comprises 8 directors: 4 directors appointed by the New Zealand Deer Farmers Association; 3 directors elected by venison marketers and venison processors; and 1 director elected by deer products marketers, deer products processors, velvet marketers, velvet pool operators, and velvet processors.
-
-The regulations provide for the farmed deer industry to pay a levy on venison derived from deer slaughtered at a deer slaughterhouse, and on velvet derived from deer that is—
-
-- sold by an operator of a velvet pool on behalf of a deer farmer:
-- purchased by a person for an operator of a velvet packing house:
-- received at a velvet packing house.
-
-The new regulations do not apply to game deer.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
 Date of notification in *Gazette*: 23 September 2004.
@@ -1157,9 +1151,9 @@ Date of notification in *Gazette*: 23 September 2004.
 
 ### 1 General
 
-This is a reprint of the Deer Industry New Zealand Regulations 2004. The reprint incorporates all the amendments to the regulations as at 24 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deer Industry New Zealand Regulations 2004. The reprint incorporates all the amendments to the regulations as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1169,7 +1163,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1197,3 +1191,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
