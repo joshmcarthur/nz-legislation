@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 19 September 1975
 
@@ -1341,7 +1341,7 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
 - (a) the gathering together, for any purpose, of 100 or more persons:
 - (b) providing employment facilities for 10 or more persons:
 - (c) providing accommodation for more than 5 persons (other than in 3 or fewer household units):
-- (d) storing or processing hazardous substances in quantities exceeding the prescribed minimum amounts:
+- (d) a place where hazardous substances are present in quantities exceeding the prescribed minimum amounts, whatever the purpose for which the building is used:
 - (e) providing early childhood facilities (other than in a household unit):
 - (f) providing nursing, medical, or geriatric care (other than in a household unit):
 - (g) providing specialised care for persons with disabilities (other than in a household unit):
@@ -1355,6 +1355,7 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
 <details><summary>Amendment history</summary>
 
 - Section 21A: substituted, on 1 October 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21A(1)(d): substituted, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/65-fire-service-amendment-act-2010.md) of the Fire Service Amendment Act 2010 (2010 No 65).
 - Section 21A(1)(h): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -3906,7 +3907,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: inserted, on 1 July 1986, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) of the Fire Service Amendment Act 1986 (1986 No 18).
+- Schedule 3: added, on 1 July 1986, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) of the Fire Service Amendment Act 1986 (1986 No 18).
 
 </details>
 
@@ -3942,9 +3943,9 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3954,7 +3955,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3982,6 +3983,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fire Service Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/65-fire-service-amendment-act-2010.md) (2010 No 65)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (v)](../2008/72-policing-act-2008.md#DLM1102349)
 
