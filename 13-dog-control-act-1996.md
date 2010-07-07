@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 7 July 2010
 
 **Assent:** 2 May 1996
 
@@ -989,11 +989,11 @@ Every classification as a probationary owner and every disqualification under th
 
 #### 31 Territorial authority to classify dangerous dogs
 
-(1) The territorial authority shall classify as a dangerous dog—
+(1) A territorial authority must classify a dog as a dangerous dog if—
 
-- (a) any dog in respect of which the owner has been convicted of an offence under [section 57A(2)](#DLM375413); and
-- (b) any dog which the territorial authority has, on the basis of sworn evidence attesting to aggressive behaviour by the dog on 1 or more occasions, reasonable grounds to believe constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife; and
-- (c) any dog that the owner admits in writing constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife.
+- (a) the owner of the dog has been convicted of an offence in relation to the dog under [section 57A(2)](#DLM375413); or
+- (b) the territorial authority has, on the basis of sworn evidence attesting to aggressive behaviour by the dog on 1 or more occasions, reasonable grounds to believe that the dog constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife; or
+- (c) the owner of the dog admits in writing that the dog constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife.
 
 (2) Where any dog is classified as a dangerous dog under subsection (1), the territorial authority shall immediately give notice in the prescribed form of that classification to the owner.
 
@@ -1012,7 +1012,7 @@ and may uphold or rescind the classification.
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1)(a): amended, on 1 December 2003, by [section 18](../2003/119-dog-control-amendment-act-2003.md#DLM229363) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 31(1): substituted, on 7 July 2010, by [section 4](../2010/62-dog-control-amendment-act-2010.md#DLM3041805) of the Dog Control Amendment Act 2010 (2010 No 62).
 
 </details>
 
@@ -3014,7 +3014,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3054,6 +3054,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dog Control Amendment Act 2010](../2010/62-dog-control-amendment-act-2010.md#DLM3041800) (2010 No 62)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
