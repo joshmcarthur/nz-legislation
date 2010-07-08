@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2010-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 8 July 2010
 
 **Assent:** 31 October 1953
 
@@ -2874,7 +2874,7 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 <a id="DLM278196"></a>
 
-#### 68 Offences to be tried summarily to offences in respect of marine wildlife
+#### 68 Offences to be tried summarily
 
 (1) Every offence against this Act or against any regulations under this Act shall be punishable on summary conviction before a District Court Judge alone.
 
@@ -2888,7 +2888,6 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 <details><summary>Amendment history</summary>
 
-- The heading of section 68 was amended, as from 15 October 2000, by section [8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43) by adding the words “to offences in respect of marine wildlife”.
 - Subsection (1) was amended by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 by substituting the words “District Court Judge” for the word “Magistrate”.
 - Subsection (2) was amended, as from 25 November 1994, by section 6 Wildlife Amendment Act 1994 (1994 No 109) by inserting the words “and any fish and game ranger,”.
 
@@ -2943,7 +2942,7 @@ Notwithstanding anything to the contrary in section [14](../1957/87-summary-proc
 
 <a id="DLM278504"></a>
 
-#### 68B Defences
+#### 68B Defences to offences in respect of marine wildlife
 
 (1) Where any person (not being a New Zealand citizen) is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters.
 
@@ -2959,7 +2958,7 @@ Notwithstanding anything to the contrary in section [14](../1957/87-summary-proc
 <details><summary>Amendment history</summary>
 
 - Sections 68A and 68B were inserted, as from 1 October 1996, by section [316(1)](../1996/88-fisheries-act-1996.md#DLM399975) Fisheries Act 1996 (1996 No 88). *See* clause 2 Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
-- The heading to section 68B was amended, as from 15 October 2000, by section [8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43) by adding the words “to offences in respect of marine wildlife”.
+- Section 68B heading: amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 
 </details>
 
@@ -3158,24 +3157,27 @@ Provided that all warrants under section 3 or section 4 of the Animals Protectio
 Section [4](#DLM277092)
 
 - Black swan (*Cygnus atratus*) (except on Chatham Islands).
-- Canada goose (*Branta canadensis*).
-- Chukar (*Alectoris graeca chukar*).
+- Canada goose (*Branta canadensis*): except on Chatham Islands
+- Chukar (*Alectoris chukar*): except on Chatham Islands
 - Duck—
+  - Australasian shoveler (*Anas rhynchotis*)
   - Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands).
   - Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands).
-  - Paradise duck (*Casarca variegata*).
-  - Spoonbill duck (New Zealand shoveler) (*Anas rhynchotis*).
-- Partridge (*Perdix perdix*).
-- Red-legged partridge (*Alectoris rufa rufa*).
-- Pheasant (any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant).
+  - Paradise shelduck (*Tadorna variegata*)
+- Partridge—
+  - Grey partridge (*Perdix perdix*): except on Chatham Islands
+  - Red-legged partridge (*Alectoris rufa rufa*): except on Chatham Islands
+- Pheasant—
+  - any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: except on Chatham Islands
 - Pukeko (*Porphyrio melanotus*) (except on Chatham Islands).
 - Quail—
-  - Australian quail (brown quail) (*Synoicus*).
-  - Californian quail (*Lophortyx californica*).
-  - Virginian quail (*Colinus virginianus*).
+  - Bobwhite quail (*Colinus virginianus*): except on Chatham Islands
+  - Brown quail (*Coturnix ypsilophora*): except on Chatham Islands
+  - California quail (*Callipepla californica*): except on Chatham Islands
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - SCHEDULE 1: R 3 of Regulations 1986/7. This Schedule has been amended by adding a new item relating to red-legged partridge (Alectoris rufa rufa).
 - Canada goose: the words “in that portion of the North Canterbury Acclimatisation District that lies to the eastward of the South Island Main Trunk Railway line” have been omitted pursuant to regulation 2 of SR 1973/2, which deleted this bird from Schedule 3 below, and included it in this Schedule for all parts of New Zealand except as formerly specified here, to the intent that the bird be game throughout New Zealand.
 - Guinea fowl (Numida): An entry for this bird was omitted from this Schedule by regulation [3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933) of SR 1970/208 and included in Schedule 5. *See* regulation 2 of these regulations
@@ -3190,18 +3192,14 @@ Section [4](#DLM277092)
 
 Section [5](#DLM277093)
 
-- Gull—
-  - Sea hawk (*Catharacta lonnbergi*).
-- Hawk—
-  - Harrier hawk (*Circus approximans*)
+- Brown skua (*Catharacta antarctica lonnbergi*): on Chatham Islands only
 - Little owl (*Athene noctua*).
-- Shag—
-  - Black shag (*Phalacrocorax carbo*)
-- White eye (*Zosterops*).
+- Silvereye (*Zosterops lateralis*)
 
 <details><summary>Amendment history</summary>
 
-- SCHEDULE 2 REFER: to the enactments listed for the following amendments:—
+- Schedule 2: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
+- Schedule 2—
 - Insert:
 - Black shag (Phalacrocorax carbo): R [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) of 1986/7.
 - Harrier hawk (Circus approximans): R [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) of Regulations 1986/7.
@@ -3220,24 +3218,37 @@ Section [5](#DLM277093)
 
 Section [6](#DLM277094)
 
+- Australasian harrier (harrier hawk) (*Circus approximans*)
 - Black swan (*Cygnus atratus*) (on Chatham Islands only).
+- Chukar (*Alectoris chukar*): on Chatham Islands only
 - Duck—
   - Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only).
+  - Grey teal (*Anas gracilis*)
   - Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only).
-- Mutton bird (*Puffinus griseus*).
-- Peafowl (*Pavo cristatus*).
-- Petrel—
-  - Grey-faced petrel (*Pterodroma macroptera*).
+- Grey-faced petrel (northern mutton bird) (*Pterodroma macroptera*)
+- Mute swan (*Cygnus olor*)
+- Partridge—
+  - Grey partridge (*Perdix perdix*): on Chatham Islands only
+  - Red-legged partridge (*Alectoris rufa rufa*): on Chatham Islands only
+- Pheasant—
+  - any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: on Chatham Islands only
 - Pukeko (*Porphyrio melanotus*) (on Chatham Islands only).
+- Quail—
+  - Bobwhite quail (*Colinus virginianus*): on Chatham Islands only
+  - Brown quail (*Coturnix ypsilophora*): on Chatham Islands only
+  - California quail (*Callipepla californica*): on Chatham Islands only
 - Shag—
-  - Little shag (*Phalacrocorax brevirostris*).
-  - Pied shag (*Phalacrocorax varius*).
+  - Black shag (*Phalacrocorax carbo novaehollandiae* )
+  - Little shag (*Phalacrocorax melanoleucos brevirostris*)
+  - Pied shag (*Phalacrocorax varius varius*)
+- Sooty shearwater (mutton bird) (*Puffinus griseus*)
 - Weka—
   - South Island weka (*Gallirallus*) (on Chatham Islands only).
   - Stewart Island weka (*Gallirallus*) (on islets off Stewart Island and in Foveaux Strait only).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - Canada goose (Branta canadensis): This bird was included in this Schedule for all areas in New Zealand, except that originally described in Schedule 1, by regulations 2 and 3 of SR 1959/43, and omitted from this Schedule and transferred to Schedule 1 by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) of SR 1973/2.
 - Peafowl (Pavo cristatus): This bird was omitted from Schedule 5 and included in this Schedule by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) of SR 1960/199. *See* regulation 3 of SR 1960/199.
 
@@ -3282,52 +3293,64 @@ Section [7(3)](#DLM277096)
   - Bunting—
     - Cirl bunting (*Emberiza cirlus*).
   - Cape Barren goose (*Cereopsis novaehollandiae*).
+  - Chicken (junglefowl)—
+    - any bird of the genus *Gallus*
   - Dove—
-    - Indian (or Malayan) dove (*Streptopelia*).
-  - Feral goose (*Anser*).
+    - all species of the genus *Streptopelia*
   - Finch—
     - Chaffinch (*Fringilla coelebs*).
     - Goldfinch (*Carduelis carduelis*).
-    - Greenfinch (*Chloris chloris*).
-  - Guinea fowl (*Numida*).
+    - Greenfinch (*Carduelis chloris*)
+    - Lesser redpoll (*Carduelis cabaret*)
+  - Goose—
+    - any bird of the genus *Anser*
+    - Canada goose (*Branta canadensis*): on Chatham Islands only
+  - Guineafowl (*Numida meleagris*)
   - Gull—
     - Black-backed gull (*Larus dominicanus*).
   - Hawk—
-  - Kookaburra (*Dacelo*).
+  - Kookaburra—
+    - any bird of the genus *Dacelo*
   - Magpie (Australian)—
     - Black backed magpie (*Gymnorhina tibecen*).
     - White backed magpie (*Gymnorhina leuconota*).
+  - Muscovy duck (*Cairina moschata*)
   - Mynah (*Acridotheres tristis*).
   - Parrot—
     - Budgerigar (*Melopsittacus undulatus*).
-    - Galah (*Kakatoë roseicapilla*).
-    - Rosella (*Platycercus eximius*).
-    - White (or sulphur crested) cockatoo (*Kakatoë galerita*).
+    - Crimson rosella (*Platycercus elegans*)
+    - Eastern rosella (*Platycercus eximius*)
+    - Galah (*Eolophus roseicapilla*)
+    - Rainbow lorikeet (*Trichoglossus haematodus*)
+    - Ring-necked parakeet (*Psittacula krameri*)
+    - White (or sulphur-crested) cockatoo (*Cacatua galerita*)
+  - Peafowl (*Pavo cristatus*)
   - Pigeon—
     - Rock pigeon (*Columba livia*).
-    - Rainbow lorikeet (*Trichoglossus haematodus*).
-  - Redpoll—
-    - Lesser redpoll (*Carduelis flammea*).
   - Rook (*Corvus frugilegus*).
-  - Shag—
   - Skylark (*Alauda arvensis*).
+  - Song thrush (*Turdus philomelos*)
   - Sparrow—
     - Hedge sparrow (*Prunella modularis*).
     - House sparrow (*Passer domesticus*).
+  - Spur-winged plover (*Vanellus miles*)
   - Starling (*Sturnus vulgaris*).
-  - Thrush—
-    - Song thrush (*Turdus ericetorum*).
-  - Turkey (*Meleagris*).
-  - Yellow hammer (*Emberiza citrinella*).
+  - Turkey—
+    - any bird of the genus *Meleagris*
+  - Yellowhammer (*Emberiza citrinella*)
 - Amphibians—
-  - Green frog (*Hyla*).
-  - Whistling frog (*Hyla*).
+  - Green and golden bell frog (*Litoria aurea*)
+  - Southern bell frog (*Litoria raniformis*)
+  - Whistling frog (*Litoria ewingii*)
 - Reptiles—
   - Lizards—
+    - Rainbow skink (*Lampropholis delicata*)
+  - Red-eared slider turtle (*Trachemys scripta elegans*)
 
 <details><summary>Amendment history</summary>
 
-- SCHEDULE 5 REFER: to the enactments listed for the following amendments:—
+- Schedule 5: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
+- Schedule 2—
 - Add (in item relating to Birds):
 - Feral goose (Anser): R 3 of Regulations 1986/7.
 - Omit (from item relating to Mammals):
@@ -3365,24 +3388,25 @@ Section [7A](#DLM277098)
 - Mammals—
   - Deer—
     - Axis deer (*Axis axis*).
+    - Chamois (*Rupicapra rupicapra*).
     - Fallow deer (*Dama dama*).
     - Japanese deer (*Sika nippon*).
     - Javan rusa deer (*Cervus timoriensis*).
-  - Moose (*Alces americana*).
-  - Red deer (*Cervus elaphus*).
-  - Sambar deer (*Cervus unicolor*).
-  - Virginian deer (*Odocoileus virginianus*).
-  - Wapiti (*Cervus canadensis*).
-  - Any other member of the family Cervidae.
-  - Chamois (*Rupicapra rupicapra*).
+    - Moose (*Alces americana*).
+    - Red deer (*Cervus elaphus*).
+    - Sambar deer (*Cervus unicolor*).
+    - Virginian deer (*Odocoileus virginianus*).
+    - Wapiti (*Cervus canadensis*).
+    - Any other member of the family Cervidae.
   - Goat (*Capra*).
-  - Opossum (family Phalangeridae).
+  - Himalayan tahr (*Hemitragus jemlahicus*)
   - Pig (*Sus*).
-  - Thar (*Hemitragus jemlaicus*).
+  - Possum (family Phalangeridae)
   - Wallaby (family Macropodidae).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - The Noxious Animals Act 1956 was repealed and replaced by the Wild Animal Control Act 1977 which does not contain any reference to noxious animals. *See* however, the definition of wild animal in section [2](../1977/111-wild-animal-control-act-1977.md#DLM16628) of that Act.
 
 </details>
@@ -3393,64 +3417,75 @@ Section [7A](#DLM277098)
 
 Sections [2](#DLM276819), [7B](#DLM277200)
 
-<details><summary>Amendment history</summary>
+<a id="DLM3109625"></a>
 
-- This Schedule was inserted by section 3(3) Wildlife Amendment Act 1980.
+### ARTHROPODA
 
-</details>
-
-- ARTHROPODA
 - INSECTA (INSECTS)
   - Orthoptera:
-    - Stenopelmatidae (Bush and Ground Wetas)—
-      - *Deinacrida carinata* Salmon
-      - *Deinacrida fallai* Salmon commonly known as the Poor Knights weta
-      - *Deinacrida heteracantha* White commonly known as wetapunga
-      - *Deinacrida rugosa* Buller commonly known as the Stephens Island weta
-      - *Deinacrida parva* Buller
-      - *Deinacrida tibiospina* Salmon
-      - *Hemideina ricta* Hutton
-    - Acrididae (Grasshoppers)—
-      - *Brachaspis robustus* Bigelow
+    - Acrididae (grasshoppers)—
+      - *Brachaspis robustus* Bigelow 1967 (robust grasshopper)
+      - *Sigaus childi* Jamieson 1999
+    - Anostostomatidae (giant, ground, tree, and tusked weta)—
+      - *Deinacrida* (giant weta)—
+        - all species
+      - *Hemideina ricta* (Hutton 1897) (Banks Peninsula tree weta)
+      - *Motuweta isolata* Johns 1997 (Mercury Islands tusked weta)
   - Coleoptera:
-    - Carabidae (Ground or Carab Beetles)—
-  - *Megadromus sp.*—Picton and Port Underwood Saddle area, Arapawa Island only
-    - Lucanidae (Stag Beetles)—
-      - *Dorcus auriculatus* (Broun)
-      - *Dorcus ithaginus* (Broun)
-    - Scarabaeidae (Scarab Beetles)—
-      - *Prodontria lewisi* Broun commonly known as the Cromwell chafer
-    - Elateridae (Click Beetles)—
-      - *Amychus granulatus* Broun
-      - *Amychus candezei* Pascoe
-    - Cerambycidae (Longhorn Beetles)—
-      - *Xylotoles costulatus* Pascoe
-    - Curculionidae (Weevils)—
-      - *Anagotus turbotti* Spiller
-      - *Anagotus fairburni* Brookes
-      - *Hadramphus spinipennis* Broun
-      - *Hadramphus stilbocarpae* Kuschel
-      - *Hadramphus tuberculatus* Pascoe
-      - *Heterexis seticostatus* Brookes
-      - *Megacolabus sculpturatus* Broun
-      - *Nothaldonis peacei* Broun
-      - *Oclandius laeviusculus* Broun
-      - *Lyperobius huttoni* Pascoe commonly known as the speargrass weevil
+    - Carabidae (ground or carab beetles)—
+      - *Mecodema laeviceps* Broun 1904 (Ida Valley carabid beetle)
+      - *Megadromus speciosis* Johns 2007 (Eastern Sounds ground beetle)
+    - Cerambycidae (longhorn beetles)—
+      - *Xylotoles costatus* Pascoe 1875 (Pitt Island longhorn beetle)
+    - Curculionidae (weevils)—
+      - *Anagotus fairburni* Brookes 1932 (flax weevil)
+      - *Anagotus stephenensis* Kuschel 1982 (Stephens Island weevil)
+      - *Anagotus turbotti* (Spiller 1942) (Turbott's weevil)
+      - *Hadramphus spinipennis* Broun 1911 (coxella weevil)
+      - *Hadramphus stilbocarpae* Kuschel 1971 (knobbled weevil)
+      - *Hadramphus tuberculatus* (Pascoe 1877) (Canterbury knobbled weevil)
+      - *Heterexis seticostatus* Brookes 1951 (Campbell Island ribbed weevil)
+      - *Lyperobius huttoni* Pascoe 1876 (speargrass weevil)
+      - *Lyperobius nesidiotes*  Kuschel 1987 (Broughton Island weevil)
+      - *Megacolabus sculpturatus* Broun 1893 (Akaroa weevil)
+      - *Nothaldonis peacei* Broun 1880 (Peace's weevil)
+      - *Oclandius laeviusculus* Broun 1902
+    - Elateridae (click beetles)—
+      - *Amychus candezei* Pascoe 1876 (Chatham Islands click beetle)
+      - *Amychus granulatus* Broun 1886 (Cook Strait click beetle)
+    - Lucanidae (stag beetles)—
+      - *Geodorcus*—
+        - all species
+    - Scarabaeidae (scarab beetles)—
+      - *Prodontria bicolorata* Given 1964 (Alexandra chafer beetle)
+      - *Prodontria lewisii* Broun 1904 (Cromwell chafer beetle)
 - ARACHNIDA
-  - Araneae (Spiders):
-    - Gradungulidae—Nelson Cave Spiders only
-- MOLLUSCA
-  - Gastropoda (Snails)—
-    - *Placostylus*—All New Zealand species commonly known as flax snails
-    - *Paryphanta busbyi busbyi* (commonly known as the Kauri snail).
-    - *Paryphanta busbyi watti* Powell
-    - *Powelliphanta*—All species
-    - *Cytora hirsutissima* Powell
-    - *Cytora tepakiensis* Gardner
+  - Araneae (spiders)—
+    - Gradungulidae—
+      - *Spelungula cavernicola* Forster 1987 (Nelson cave spider)
+    - Theridiidae—
+      - *Latrodectus atritus* Urquhart 1890 (black katipo spider)
+      - *Latrodectus katipo* Powell 1871 (red katipo spider)
+
+<a id="DLM3109626"></a>
+
+### MOLLUSCA
+
+- Gastropoda (snails)—
+  - *Cytora hirsutissima* (Powell 1951)
+  - *Cytora tepakiensis* Gardner 1967
+  - *Paryphanta* (kauri snails)—
+    - all species
+  - *Placostylus* (flax snails)—
+    - all native New Zealand species
+  - *Powelliphanta* (large land snails)—
+    - all species
+  - *Rhytidarex buddlei* (Powell 1948)
 
 <details><summary>Amendment history</summary>
 
-- SCHEDULE 7 MOLLUSCA REFER: R 6 of Regulations 1986/7. This part of this Schedule has been amended by adding a new item Paryphanta busbyi busbyi (commonly known as the Kauri snail).
+- Schedule 7: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
+- Schedule 7 MOLLUSCA REFER: R 6 of Regulations 1986/7. This part of this Schedule has been amended by adding a new item Paryphanta busbyi busbyi (commonly known as the Kauri snail).
 
 </details>
 
@@ -3464,14 +3499,48 @@ Sections [2](#DLM276819), [7B](#DLM277200)
 
 </details>
 
-- Black coral: all species in the Order Antipatharia.
-- Red coral: all species
-- Spotted black grouper (*Epinephelus daemelii*)
-- White pointer shark (*Carcharodon carcharias*)
+<a id="DLM3109609"></a>
+
+### CNIDARIA
+
+Anthozoa (corals and sea anemones)—
+
+- Black corals—
+  - all species in the order Antipatharia
+- Gorgonian corals—
+  - all species in the order Gorgonacea
+- Stony corals—
+  - all species in the order Scleractinia
+
+Hydrozoa (hydra-like animals)—
+
+- Hydrocorals—
+  - all species in the family Stylasteridae
+
+<a id="DLM3109610"></a>
+
+### CHORDATA
+
+Chondrichthyes (cartilaginous fishes)—
+
+- Lamniformes (mackerel sharks)—
+  - Deepwater nurse shark (*Odontaspis ferox*)
+  - White pointer shark (*Carcharodon carcharias*)
+- Orectolobiformes (carpet sharks)—
+  - Whale shark (*Rhincodon typus*)
+- Rajiformes (skates and rays)—
+  - Manta ray (*Manta birostris*)
+  - Spinetail devil ray (spinetail mobula) (*Mobula japanica*)
+
+Osteichthyes (bony fishes)—
+
+- Perciformes (perch-like fishes)—
+  - Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*)
+  - Spotted black grouper (*Epinephelus daemelii*)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7A was amended, as from 1 April 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/42-wildlife-white-pointer-shark-order-2007.md#DLM427804) Wildlife (White Pointer Shark) Order 2007 (SR 2007/42) by adding “White pointer shark (*Carcharodon carcharias*)”.
+- Schedule 7A: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 
 </details>
 
@@ -3565,12 +3634,16 @@ Section [73](#DLM278542)
 
 ### 1 General
 
-This is an eprint of the Wildlife Act 1953. It incorporates all the amendments to the Wildlife Act 1953 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Wildlife Act 1953. The eprint incorporates all the amendments to the Act as at 8 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wildlife Order 2010 (SR 2010/159): [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
