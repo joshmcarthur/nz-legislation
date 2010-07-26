@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2010-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2010-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2010
+**Version as at:** 26 July 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -34,7 +34,7 @@ Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM291953"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
 (1) These regulations may be cited as the Immigration Regulations 1999.
 
@@ -704,7 +704,8 @@ The classes of persons specified in [Part 2](#DLM292701) of Schedule 1 are exemp
 (2) A person to whom this regulation applies may undertake a course of study or training specified in—
 
 - (a) [Part 3](#DLM292702) or [4](#DLM2242502) of Schedule 1, if the person is the holder of a work permit granted under a working holiday scheme; or
-- (b) [Part 5](#DLM2242503) of Schedule 1, if the person is the holder of a temporary permit other than a work permit referred to in paragraph (a).
+- (b) [Part 5](#DLM2242503) of Schedule 1, if the person is the holder of a temporary permit granted for a period of 24 months or more; or
+- (c) [Part 6](#DLM3124308) of Schedule 1, if the person is the holder of a temporary permit other than a temporary permit referred to in paragraph (a) or (b).
 
 (3) A person to whom this regulation applies is not required by reason only of undertaking that course of study or training to—
 
@@ -716,6 +717,7 @@ The classes of persons specified in [Part 2](#DLM292701) of Schedule 1 are exemp
 <details><summary>Amendment history</summary>
 
 - Regulation 26: substituted, on 27 July 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Regulation 26(2): substituted, on 26 July 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) of the Immigration Amendment Regulations (No 2) 2010 (SR 2010/158).
 
 </details>
 
@@ -1283,7 +1285,7 @@ Citizens of the Commonwealth of Australia.
 
 ### Part 3 Courses of study or training for holders of temporary permit under specified working holiday schemes
 
-[r 26(3)(a)](#DLM292418)
+[r 26(2)(a)](#DLM292418)
 
 <details><summary>Amendment history</summary>
 
@@ -1299,11 +1301,17 @@ One or more courses of study or training undertaken by participants of the follo
 - (d) Taiwan:
 - (e) United Kingdom.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 heading: amended, on 26 July 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) of the Immigration Amendment Regulations (No 2) 2010 (SR 2010/158).
+
+</details>
+
 <a id="DLM2242502"></a>
 
 ### Part 4 Courses of study or training for holders of temporary permit under working holiday schemes generally
 
-[r 26(3)(a)](#DLM292418)
+[r 26(2)(a)](#DLM292418)
 
 <details><summary>Amendment history</summary>
 
@@ -1313,29 +1321,44 @@ One or more courses of study or training undertaken by participants of the follo
 
 One or more courses of study or training in New Zealand, the total duration of those courses not being more than 3 calendar months.
 
-<a id="DLM2242503"></a>
-
-### Part 5 Courses of study or training for holders of other temporary permits
-
-[r 26(3)(b)](#DLM292418)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 5: added, on 27 July 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 1 Part 4 heading: amended, on 26 July 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) of the Immigration Amendment Regulations (No 2) 2010 (SR 2010/158).
 
 </details>
 
-<a id="DLM2242504"></a>
+<a id="DLM2242503"></a>
 
-#### 1
+### Part 5 Courses of study or training for holders of temporary permit granted for 24 months or more
 
-Any training (other than an apprenticeship or a cadetship) provided by an employer as part of the normal conditions of employment offered to the holder of a work permit.
+[r 26(2)(b)](#DLM292418)
 
-<a id="DLM2242505"></a>
+<details><summary>Amendment history</summary>
 
-#### 2
+- Schedule 1 Part 5: substituted, on 26 July 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) of the Immigration Amendment Regulations (No 2) 2010 (SR 2010/158).
 
-One single course of study or training of not more than 3 calendar months' duration.
+</details>
+
+- (1) Any training (other than an apprenticeship or a cadetship) provided by an employer as part of the normal conditions of employment offered to the holder of a work permit.
+- (2) One or more courses of study or training, the total duration of those courses not being more than 3 calendar months for each 12-month period of the temporary permit.
+
+<a id="DLM3124308"></a>
+
+### Part 6 Courses of study or training for holders of other temporary permits
+
+r 26(2)(c)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: added, on 26 July 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) of the Immigration Amendment Regulations (No 2) 2010 (SR 2010/158).
+
+</details>
+
+- (1) Any training (other than an apprenticeship or a cadetship) provided by an employer as part of the normal conditions of employment offered to the holder of a work permit.
+- (2) One or more courses of study or training, the total duration of those courses not being more than 3 calendar months.
+- (3) One single period of study by the holder of a visitor's permit in any of years 1 to 13 in a primary, intermediate, secondary, or composite school, the total duration of the study not being more than 3 calendar months in each calendar year. The period of study—
+  - (a) is to be started and completed within a calendar year; and
+  - (b) must not be in term 1 if the person held a visitor's permit and undertook a period of study in term 4 of the immediately preceding year.
 
 <a id="DLM292705"></a>
 
@@ -1939,9 +1962,9 @@ Date of notification in the *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is a reprint of the Immigration Regulations 1999. The reprint incorporates all the amendments to the regulations as at 25 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Regulations 1999. The reprint incorporates all the amendments to the regulations as at 26 July 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1951,7 +1974,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1979,6 +2002,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) (SR 2010/158)
 
 [Immigration Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) (SR 2010/30)
 
