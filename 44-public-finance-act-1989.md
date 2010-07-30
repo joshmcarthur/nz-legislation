@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2010-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 30 July 2010
 
 **Assent:** 26 July 1989
 
@@ -5099,7 +5099,7 @@ Provided that nothing in this subsection shall deem the money of the Housing New
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: inserted, on 21 December 1992, by [section 41](../1992/142-public-finance-amendment-act-1992.md#DLM289848) of the Public Finance Amendment Act 1992 (1992 No 142).
+- Schedule 4: substituted, on 25 January 2005, by [section 30](../2004/113-public-finance-amendment-act-2004.md#DLM328858) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5111,6 +5111,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | Asia New Zealand Foundation |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Auckland Transition Agency |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Crown Fibre Holdings Limited | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
+| Health Benefits Limited | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Leadership Development Centre Trust |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Learning State Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
@@ -5130,7 +5131,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: substituted, on 25 January 2005, by [section 30](../2004/113-public-finance-amendment-act-2004.md#DLM328858) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 4: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109702) of the Public Finance (Health Benefits Limited) Order 2010 (SR 2010/212).
 - Schedule 4: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967302) of the Public Finance (Learning State Limited) Order 2010 (SR 2010/133).
 - Schedule 4: amended, on 14 January 2010, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615817) of the Public Finance (Crown Fibre Holdings Limited) Order 2009 (SR 2009/400).
 - Schedule 4: amended, on 14 January 2010, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615817) of the Public Finance (Crown Fibre Holdings Limited) Order 2009 (SR 2009/400).
@@ -5268,7 +5269,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Public Finance Act 1989. The eprint incorporates all the amendments to the Act as at 30 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5277,6 +5278,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Public Finance (Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109710) (SR 2010/212)
 
 [Public Finance Amendment Act 2010](../2010/78-public-finance-amendment-act-2010.md#DLM3043500) (2010 No 78)
 
