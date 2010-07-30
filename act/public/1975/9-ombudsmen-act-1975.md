@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 30 July 2010
 
 **Assent:** 26 June 1975
 
@@ -625,7 +625,7 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 (5) The Ombudsman shall attach to every report sent or made under subsection (4) of this section a copy of any comments made by or on behalf of the Department or organisation affected.
 
-(6) Subsections (4) and [(5)](#DLM431166) of this section shall not apply in the case of an investigation relating to an organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act.
+(6) Subsections (4) and (5) of this section shall not apply in the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act.
 
 (7) Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this Act, make any comment that is adverse to any person unless the person has been given an opportunity to be heard.
 
@@ -633,8 +633,8 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the word “chairperson” for the words “Chairman”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (4) was amended, as from 1 November 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
+- Subsection (3) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the word “chairperson” for the words “Chairman”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (4) was amended, as from 1 November 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
 
 </details>
 
@@ -642,9 +642,9 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 #### 23 Ombudsman may require publication of summary of report
 
-(1) Where an Ombudsman has prepared a report under subsection [(3)](#DLM431166) of section 22 of this Act relating to any organisation named or specified in Part [3](#DLM431685) of Schedule 1 to this Act, he may prepare and send to the chief executive of that organisation a written summary of the contents of his report and require that chief executive to make copies of that summary available during ordinary business hours for inspection by members of the public without charge. Any member of the public may make a copy of the whole or any part of the summary.
+(1) Where an Ombudsman has prepared a report under subsection (3) of section 22 of this Act relating to any organisation named or specified in [Part 3](#DLM431685) of Schedule 1 to this Act, he may prepare and send to the chief executive of that organisation a written summary of the contents of his report and require that chief executive to make copies of that summary available during ordinary business hours for inspection by members of the public without charge. Any member of the public may make a copy of the whole or any part of the summary.
 
-(2) Before forwarding any such written summary to the appropriate chief executive under subsection [(1)](#DLM431169) of this section, the Ombudsman shall send a copy of it in draft form to the organisation to which it relates for perusal, and shall, as far as practicable, incorporate in the summary any comments made to him by the organisation.
+(2) Before forwarding any such written summary to the appropriate chief executive under subsection (1) of this section, the Ombudsman shall send a copy of it in draft form to the organisation to which it relates for perusal, and shall, as far as practicable, incorporate in the summary any comments made to him by the organisation.
 
 (3) Within one week after the report is received by the organisation, the chief executive of that organisation shall, at the expense of the organisation, give public notice in such form and in such newspapers as the Ombudsman shall require of the availability of the report for inspection and of the places where it may be inspected.
 
@@ -652,8 +652,8 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “that chief executive” for the words “that officer”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsections (1) to (3) were amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “that chief executive” for the words “that officer”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsections (1) to (3) were amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -661,7 +661,7 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 #### 24 Complainant to be informed of result of investigation
 
-(1) Where, on any investigation following a complaint, an Ombudsman makes a recommendation under subsection [(3)](#DLM431166) of section 22 of this Act, and no action which seems to the Ombudsman to be adequate and appropriate is taken thereon within a reasonable time, the Ombudsman shall inform the complainant of his recommendation, and may make such comments on the matter as he thinks fit.
+(1) Where, on any investigation following a complaint, an Ombudsman makes a recommendation under subsection (3) of [section 22](#DLM431166) of this Act, and no action which seems to the Ombudsman to be adequate and appropriate is taken thereon within a reasonable time, the Ombudsman shall inform the complainant of his recommendation, and may make such comments on the matter as he thinks fit.
 
 (2) The Ombudsman shall in any case inform the complainant, in such manner and at such time as he thinks proper, of the result of the investigation.
 
@@ -679,30 +679,30 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 26 Proceedings privileged
 
-(1) Subject to subsection [(2)](#DLM431174) of this section,—
+(1) Subject to subsection (2) of this section,—
 
-- (a) No proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), unless it is shown that he acted in bad faith:
-- (b) No Ombudsman, and no such person as aforesaid, shall be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
+- (a) no proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), unless it is shown that he acted in bad faith:
+- (b) no Ombudsman, and no such person as aforesaid, shall be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
 
-(2) Nothing in subsection [(1)](#DLM431174) of this section applies in respect of proceedings for—
+(2) Nothing in subsection (1) of this section applies in respect of proceedings for—
 
-- (a) An offence against section [78](../1961/43-crimes-act-1961.md#DLM328526) or section [78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or section [105](../1961/43-crimes-act-1961.md#DLM328753) or section [105A](../1961/43-crimes-act-1961.md#DLM328755) or section [105B](../1961/43-crimes-act-1961.md#DLM328758) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-- (b) The offence of conspiring to commit an offence against section [78](../1961/43-crimes-act-1961.md#DLM328526) or section [78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or section [105](../1961/43-crimes-act-1961.md#DLM328753) or section [105A](../1961/43-crimes-act-1961.md#DLM328755) or section [105B](../1961/43-crimes-act-1961.md#DLM328758) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-- (c) The offence of attempting to commit an offence against section [78](../1961/43-crimes-act-1961.md#DLM328526) or section [78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or section [105](../1961/43-crimes-act-1961.md#DLM328753) or section [105A](../1961/43-crimes-act-1961.md#DLM328755) or section [105B](../1961/43-crimes-act-1961.md#DLM328758) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
 (3) Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a Court.
 
-(4) For the purposes of clause [3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 to the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686), any report made by an Ombudsman under this Act, or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+(4) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 to the Defamation Act 1992, any report made by an Ombudsman under this Act, or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 26 was substituted, as from 1 July 1982, by section 5 Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
-- Section 26 was amended, as from 1 March 1988, by section [57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987” wherever they occur.
-- Subsection (1)(a) and (b) was amended, as from 22 October 2003, by section [5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
+- Section 26 was amended, as from 1 March 1988, by [section 57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987” wherever they occur.
+- Subsection (1)(a) and (b) was amended, as from 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
 - Subsection (2) was amended, as from 1 July 1993, by section 4 Ombudsmen Amendment Act 1993 (1993 No 34) by inserting the expression “or section 105B”.
-- Subsection (3) was amended, as from 22 October 2003, by section [5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
-- Subsection (4) was substituted, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105).
-- Subsection (4) and (b) was amended, as from 22 October 2003, by section [5(2)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or under the Protected Disclosures Act 2000,” after the words “the Local Government Official Information and Meetings Act 1987,”.
+- Subsection (3) was amended, as from 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or the Protected Disclosures Act 2000” after the words “the Local Government Official Information and Meetings Act 1987”.
+- Subsection (4) was substituted, as from 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105).
+- Subsection (4) and (b) was amended, as from 22 October 2003, by [section 5(2)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) Ombudsmen Amendment Act 2003 (2003 No 91) by inserting the words “or under the Protected Disclosures Act 2000,” after the words “the Local Government Official Information and Meetings Act 1987,”.
 
 </details>
 
@@ -714,17 +714,17 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 27 Power of entry on premises
 
-(1) For the purposes of this Act, but subject to the provisions of this section, an Ombudsman may at any time enter upon any premises occupied by any of the Departments or organisations named or specified in Schedule [1](#DLM431204) to this Act and inspect the premises and, subject to the provisions of sections [19](#DLM431148) and [20](#DLM431156) of this Act, carry out therein any investigation that is within his jurisdiction.
+(1) For the purposes of this Act, but subject to the provisions of this section, an Ombudsman may at any time enter upon any premises occupied by any of the Departments or organisations named or specified in [Schedule 1](#DLM431204) to this Act and inspect the premises and, subject to the provisions of [sections 19](#DLM431148) and [20](#DLM431156) of this Act, carry out therein any investigation that is within his jurisdiction.
 
 (2) Before entering upon any such premises an Ombudsman shall notify the Permanent Head of the Department or, as the case may require, the chief executive of the organisation by which the premises are occupied.
 
-(3) The Attorney-General may from time to time by notice to the Chief Ombudsman exclude the application of subsection [(1)](#DLM431183) of this section to any specified premises or class of premises, if he is satisfied that the exercise of the power conferred by this section might prejudice the security, defence, or international relations of New Zealand, including New Zealand's relations with the Government of any other country or with any international organisation.
+(3) The Attorney-General may from time to time by notice to the Chief Ombudsman exclude the application of subsection (1) of this section to any specified premises or class of premises, if he is satisfied that the exercise of the power conferred by this section might prejudice the security, defence, or international relations of New Zealand, including New Zealand's relations with the Government of any other country or with any international organisation.
 
 1962 No 10 s 23
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (2) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “chief executive” for the words “principal administrative officer”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -758,7 +758,7 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 (1) No person, other than an Ombudsman appointed under this Act, may use the name **Ombudsman** in connection with any business, trade, or occupation or the provision of any service, whether for payment or otherwise, or hold himself, herself, or itself out to be an Ombudsman except pursuant to an Act or with the prior written consent of the Chief Ombudsman.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection [(1)](#DLM431187) of this section.
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1) of this section.
 
 <details><summary>Amendment history</summary>
 
@@ -770,16 +770,16 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 29 Annual report
 
-Without limiting the right of an Ombudsman to report at any other time, but subject to the provisions of subsection [(7)](#DLM431166) of section 22 of this Act and to any rules for the guidance of the Ombudsmen made by the House of Representatives and for the time being in force, the Ombudsmen shall in each year make a report to the House of Representatives on the exercise of their functions under this Act and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
+Without limiting the right of an Ombudsman to report at any other time, but subject to the provisions of subsection (7) of section 22 of this Act and to any rules for the guidance of the Ombudsmen made by the House of Representatives and for the time being in force, the Ombudsmen shall in each year make a report to the House of Representatives on the exercise of their functions under this Act and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
 
 1962 No 10 s 25
 
 <details><summary>Amendment history</summary>
 
 - Section 29 was amended, as from 1 July 1983, by section 6 Ombudsmen Amendment Act (No 2) 1982 (1982 No 164) by inserting the words “and the Official Information Act 1982”.
-- Section 29 was amended, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
-- Section 29 was amended, as from 1 March 1988, by section [57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987”.
-- Section 29 was amended, as from 22 October 2003, by section [6](../2003/91-ombudsmen-amendment-act-2003.md#DLM218161) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “and the Local Government Official Information and Meetings Act 1987 and the Protected Disclosures Act 2000” for the words “or the Local Government Official Information and Meetings Act 1987”.
+- Section 29 was amended, as from 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
+- Section 29 was amended, as from 1 March 1988, by [section 57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174) by inserting the words “or the Local Government Official Information and Meetings Act 1987”.
+- Section 29 was amended, as from 22 October 2003, by [section 6](../2003/91-ombudsmen-amendment-act-2003.md#DLM218161) Ombudsmen Amendment Act 2003 (2003 No 91) by substituting the words “and the Local Government Official Information and Meetings Act 1987 and the Protected Disclosures Act 2000” for the words “or the Local Government Official Information and Meetings Act 1987”.
 
 </details>
 
@@ -789,10 +789,10 @@ Without limiting the right of an Ombudsman to report at any other time, but subj
 
 Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200 who—
 
-- (a) Without lawful justification or excuse, wilfully obstructs, hinders, or resists an Ombudsman or any other person in the exercise of his powers under this Act:
-- (b) Without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of an Ombudsman or any other person under this Act:
-- (c) Wilfully makes any false statement to or misleads or attempts to mislead an Ombudsman or any other person in the exercise of his powers under this Act:
-- (d) Represents directly or indirectly that he holds any authority under this Act when he does not hold that authority.
+- (a) without lawful justification or excuse, wilfully obstructs, hinders, or resists an Ombudsman or any other person in the exercise of his powers under this Act:
+- (b) without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of an Ombudsman or any other person under this Act:
+- (c) wilfully makes any false statement to or misleads or attempts to mislead an Ombudsman or any other person in the exercise of his powers under this Act:
+- (d) represents directly or indirectly that he holds any authority under this Act when he does not hold that authority.
 
 1962 No 10 s 26
 
@@ -817,32 +817,32 @@ Except as otherwise provided in this Act, all salaries and allowances and other 
 <details><summary>Amendment history</summary>
 
 - Section 31A was inserted, as from 1 October 1988, by section 67(1) Parliamentary Service Act 1985 (1985 No 128).
-- Section 31A was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Section 31A was substituted, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
 
 </details>
 
 <a id="DLM431199"></a>
 
-#### 32 Power to amend Schedule [1](#DLM431204) by Order in Council
+#### 32 Power to amend Schedule 1 by Order in Council
 
-(1) Where any Department or organisation named or specified in Schedule [1](#DLM431204) to this Act is abolished, or its name is altered, or where any new Department of State is created, the Governor-General may, by Order in Council, make such amendments to the said Schedule as may be necessary to give effect to the abolition or alteration, or to include the name of the new Department therein.
+(1) Where any Department or organisation named or specified in [Schedule 1](#DLM431204) to this Act is abolished, or its name is altered, or where any new Department of State is created, the Governor-General may, by Order in Council, make such amendments to the said Schedule as may be necessary to give effect to the abolition or alteration, or to include the name of the new Department therein.
 
-(2) The Governor-General may from time to time, by Order in Council, amend Part [2](#DLM431296) or Part [3](#DLM431685) of Schedule 1 to this Act by—
+(2) The Governor-General may from time to time, by Order in Council, amend [Part 2](#DLM431296) or [Part 3](#DLM431685) of Schedule 1 to this Act by—
 
-- (a) Including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
-- (b) Omitting from the said Part [2](#DLM431296) or Part [3](#DLM431685) the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
+- (a) including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
+- (b) omitting from the said [Part 2](#DLM431296) or [Part 3](#DLM431685) the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
 
 1962 No 10 s 28
 
 <a id="DLM431200"></a>
 
-#### 32A [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) not limited
+#### 32A Crimes of Torture Act 1989 not limited
 
-Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-torture-act-1989.md#DLM192866) of the [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817).
+Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-torture-act-1989.md#DLM192866) of the Crimes of Torture Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Section 32A was inserted, as from 5 December 2006, by section [13](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393156) Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 32A was inserted, as from 5 December 2006, by [section 13](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393156) Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 </details>
 
@@ -850,7 +850,7 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 
 #### 33 Repeals, amendment, and savings
 
-(1) Subject to subsection [(5)](#DLM431202) of this section, the enactments specified in Schedule [2](#DLM431744) to this Act are hereby repealed.
+(1) Subject to subsection (5) of this section, the enactments specified in [Schedule 2](#DLM431744) to this Act are hereby repealed.
 
 (2) Section 63 of the Mental Health Act 1969 is hereby amended by omitting from subsection (1) the words “the Ombudsman”, and substituting the words “an Ombudsman”.
 
@@ -858,11 +858,11 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 
 (4) Notwithstanding the repeal of subsection (1) of section 4 of the Parliamentary Commissioner (Ombudsman) Act 1962, any appointment made pursuant to a recommendation under that subsection shall continue in full force and effect until the dissolution or expiration of the Parliament that is in existence at the commencement of this Act.
 
-(5) The enactments specified in Schedule [2](#DLM431744) to this Act shall continue in force in relation to the organisations specified in Part 3 of the Schedule to the Parliamentary Commissioner (Ombudsman) Act 1962, as added by section 2(6) of the Parliamentary Commissioner (Ombudsman) Amendment Act 1968, until Part [3](#DLM431685) of Schedule 1 to this Act comes into force.
+(5) The enactments specified in [Schedule 2](#DLM431744) to this Act shall continue in force in relation to the organisations specified in Part 3 of the Schedule to the Parliamentary Commissioner (Ombudsman) Act 1962, as added by section 2(6) of the Parliamentary Commissioner (Ombudsman) Amendment Act 1968, until [Part 3](#DLM431685) of Schedule 1 to this Act comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2): The Mental Health Act 1969 was repealed, as from 1 November 1992, by section [137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Subsection (2): The Mental Health Act 1969 was repealed, as from 1 November 1992, by [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 
 </details>
 
@@ -870,144 +870,181 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 
 ## Schedule 1 Departments and organisations to which this Act applies
 
-Section [13](#DLM431123)
+[s 13](#DLM431123)
 
 <a id="DLM431205"></a>
 
 ### Part 1 Government departments
 
-- Archives New Zealand
-- Archives New Zealand (Te Rua Mahara o te Kawanatanga)
-- The Crown Law Office.
-- The Department of Building and Housing
-- The Department of Conservation.
-- The Department of Corrections.
-- The Department of Internal Affairs.
-- The Department of Labour.
-- The Department of the Prime Minister and Cabinet.
-- The Education Review Office.
-- The Inland Revenue Department.
-- Land Information New Zealand.
-- The Maori Trust Office.
-- The Ministry of Agriculture and Forestry.
-- The Ministry for Culture and Heritage
-- The Ministry of Defence.
-- The Ministry of Economic Development
-- The Ministry of Education.
-- The Ministry for the Environment.
-- The Ministry of Fisheries.
-- The Ministry of Foreign Affairs and Trade.
-- The Ministry of Health.
-- Ministry of Justice.
-- The Ministry of Maori Development.
-- The Ministry of Pacific Island Affairs.
-- The Ministry of Research, Science, and Technology.
-- The Ministry of Transport.
-- The Ministry of Women's Affairs.
-- The National Library Department.
-- The National Provident Fund Department.
-- The New Zealand Customs Service
-- The New Zealand Defence Force.
-- The Office of the State Services Commission.
-- The Parliamentary Counsel Office.
-- The Serious Fraud Office.
-- The Ministry of Social Development.
-- Statistics New Zealand.
-- The Treasury.
+Archives New Zealand
+
+Archives New Zealand (Te Rua Mahara o te Kawanatanga)
+
+The Crown Law Office.
+
+The Department of Building and Housing
+
+The Department of Conservation.
+
+The Department of Corrections.
+
+The Department of Internal Affairs.
+
+The Department of Labour.
+
+The Department of the Prime Minister and Cabinet.
+
+The Education Review Office.
+
+The Inland Revenue Department.
+
+Land Information New Zealand.
+
+The Maori Trust Office.
+
+The Ministry of Agriculture and Forestry.
+
+The Ministry for Culture and Heritage
+
+The Ministry of Defence.
+
+The Ministry of Economic Development
+
+The Ministry of Education.
+
+The Ministry for the Environment.
+
+The Ministry of Fisheries.
+
+The Ministry of Foreign Affairs and Trade.
+
+The Ministry of Health.
+
+Ministry of Justice.
+
+The Ministry of Maori Development.
+
+The Ministry of Pacific Island Affairs.
+
+The Ministry of Research, Science, and Technology.
+
+The Ministry of Transport.
+
+The Ministry of Women's Affairs.
+
+The National Library Department.
+
+The National Provident Fund Department.
+
+The New Zealand Customs Service
+
+The New Zealand Defence Force.
+
+The Office of the State Services Commission.
+
+The Parliamentary Counsel Office.
+
+The Serious Fraud Office.
+
+The Ministry of Social Development.
+
+Statistics New Zealand.
+
+The Treasury.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894891) of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
-- The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by section [5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- The Ministry of Agriculture: this item was omitted, as from 1 March 1998, by section [4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- The Ministry of Agriculture and Fisheries: this item was omitted, as from 1 July 1995, by section [5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- The Ministry of Agriculture and Forestry: this item was inserted, as from 1 March 1998, by section [4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Archives New Zealand: this item was inserted, as from 11 April 2005, by clause [3](../../../secondary-legislation/pco-drafted/2005/47-ombudsmen-act-schedule-1-order-2005.md#DLM314955) Ombudsmen Act (Schedule 1) Order 2005 (SR 2005/47).
-- Archives New Zealand (Te Rua Mahara o te Kawanatanga): this item was inserted, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
-- The Audit Department: this item was omitted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
-- The Department of Building and Housing: this item was inserted, as from 1 November 2004, by clause [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
-- The Department of Child, Youth and Family Services: this item was inserted, as from 1 October 1999, by section [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- The Department of Child, Youth and Family Services: this item was omitted, as from 1 July 2006, by clause [3](../../../secondary-legislation/pco-drafted/2006/129-ombudsmen-act-schedule-1-order-no-2-2006.md#DLM382473) Ombudsmen Act (Schedule 1) Order (No 2) 2006 (SR 2006/129).
-- The Ministry of Civil Defence: this item was omitted, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
-- The Ministry of Commerce: this item was inserted, as from 1 December 1988, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) Trade and Industry Repeal Act 1988 (1988 No 156).
-- The Ministry of Commerce: this item was omitted, as from 7 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28).
+- The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- The Ministry of Agriculture: this item was omitted, as from 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- The Ministry of Agriculture and Fisheries: this item was omitted, as from 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- The Ministry of Agriculture and Forestry: this item was inserted, as from 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Archives New Zealand: this item was inserted, as from 11 April 2005, by [clause 3](../../../secondary-legislation/pco-drafted/2005/47-ombudsmen-act-schedule-1-order-2005.md#DLM314955) Ombudsmen Act (Schedule 1) Order 2005 (SR 2005/47).
+- Archives New Zealand (Te Rua Mahara o te Kawanatanga): this item was inserted, as from 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+- The Audit Department: this item was omitted, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- The Department of Building and Housing: this item was inserted, as from 1 November 2004, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
+- The Department of Child, Youth and Family Services: this item was inserted, as from 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- The Department of Child, Youth and Family Services: this item was omitted, as from 1 July 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/129-ombudsmen-act-schedule-1-order-no-2-2006.md#DLM382473) Ombudsmen Act (Schedule 1) Order (No 2) 2006 (SR 2006/129).
+- The Ministry of Civil Defence: this item was omitted, as from 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* [sections 118 to 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
+- The Ministry of Commerce: this item was inserted, as from 1 December 1988, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) Trade and Industry Repeal Act 1988 (1988 No 156).
+- The Ministry of Commerce: this item was omitted, as from 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28).
 - The Department of Conservation: this item was inserted, as from 17 December 1985, by section 7(1) State Services Amendment Act (No 2) 1985 (1985 No 197).
-- The Department of Corrections: this item was inserted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- The Department for Courts: this item was inserted, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- The Department for Courts: this item was omitted, as from 1 October 2003, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
-- The Ministry for Culture and Heritage: this item was substituted by the item: The Ministry of Cultural Affairs, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- The Department of Corrections: this item was inserted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- The Department for Courts: this item was inserted, as from 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- The Department for Courts: this item was omitted, as from 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
+- The Ministry for Culture and Heritage: this item was substituted by the item: The Ministry of Cultural Affairs, as from 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - The Ministry of Cultural Affairs: this item was inserted, as from 1 January 1991, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) Ombudsmen Act First Schedule Order 1990 (SR 1990/260).
-- The Ministry of Cultural Affairs: this item was substituted by the item: The Ministry for Culture and Heritage, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- The Customs Department: this item was omitted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) and replaced by The New Zealand Customs Service.
-- The New Zealand Customs Service: this item was inserted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) in substitution for The Customs Department.
+- The Ministry of Cultural Affairs: this item was substituted by the item: The Ministry for Culture and Heritage, as from 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- The Customs Department: this item was omitted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) and replaced by The New Zealand Customs Service.
+- The New Zealand Customs Service: this item was inserted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) in substitution for The Customs Department.
 - New Zealand Defence Force: this item was inserted, as from 1 July 1993, by section 5(1) Ombudsmen Amendment Act 1993 (1993 No 34).
 - The Ministry of Economic Development: this item was inserted, as from 7 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28).
-- The Ministry of Education: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Department of Education and Education Review and Audit Agency were repealed, and Ministry of Education and Education Review Office were inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- The Ministry of Education: this item was inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Department of Education and Education Review and Audit Agency were repealed, and Ministry of Education and Education Review Office were inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
 - New Zealand Electricity Department: this item was omitted, as from 1 April 1978, by section 26 Ministry of Energy Act 1977 (1977 No 33).
 - The Ministry of Energy: this item was substituted, as from 1 April 1978, for the Ministry of Energy Resources by section 26 Ministry of Energy Act 1977 (1977 No 33).
-- The Ministry of Energy: this item was repealed, as from 31 December 1990, by section [3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- The Ministry of Energy: this item was repealed, as from 31 December 1990, by [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
 - The Ministry for the Environment: this item was inserted, as from 17 December 1985, by section 7(3) State Services Amendment Act (No 2) 1985 (1985 No 197).
-- New Zealand Food Safety Authority: this item was inserted, as from 1 July 2007, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) Ombudsmen Act (Schedule 1) Order 2007 (SR 2007/164).
+- New Zealand Food Safety Authority: this item was inserted, as from 1 July 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) Ombudsmen Act (Schedule 1) Order 2007 (SR 2007/164).
 - The Export Guarantee General Manager: this item was inserted, as from 1 July 1982, by section 7(1) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
-- The Export Guarantee General Manager: this item was omitted, as from 1 January 2003, by clause [3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Export Guarantee Office: this item was omitted, as from 1 January 2003, by clause [3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Ministry of Fisheries: this item was inserted, as from 1 July 1995, by section [5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- The Ministry of Foreign Affairs: this item was omitted, as from 1 December 1988, and Ministry of External Relations and Trade was inserted, by section [14(1)](../1988/159-external-relations-act-1988.md#DLM138741) External Relations Act 1988 (1988 No 159). which was itself repealed and Ministry of Foreign Affairs and Trade was inserted, as from 1 July 1993, by section [6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) Foreign Affairs Amendment Act 1993 (1993 No 48).
-- The Ministry of Forestry: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- The Ministry of Forestry: this item was omitted, as from 1 March 1998, by section [4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- The Export Guarantee General Manager: this item was omitted, as from 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Export Guarantee Office: this item was omitted, as from 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Ministry of Fisheries: this item was inserted, as from 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- The Ministry of Foreign Affairs: this item was omitted, as from 1 December 1988, and Ministry of External Relations and Trade was inserted, by [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741) External Relations Act 1988 (1988 No 159). which was itself repealed and Ministry of Foreign Affairs and Trade was inserted, as from 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) Foreign Affairs Amendment Act 1993 (1993 No 48).
+- The Ministry of Forestry: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- The Ministry of Forestry: this item was omitted, as from 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Government Life Insurance Corporation: this item was inserted, as from 1 July 1983, as the Government Insurance Commissioner, by section 7(1) Ombudsmen Amendment Act (No 2) 1982, and was subsequently amended, as from 1 April 1987, by section 34(2) of the Government Life Insurance Corporation Act 1987 (1987 No 70).
 - Government Life Insurance Corporation: this item was amended, as from 1 April 1987, by section 34(2) of the Government Life Insurance Corporation Act 1987 (1987 No 70).
-- Government Life Insurance Corporation: this item was repealed, as from 20 August 1990, by section [31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (Private). *See* section [31(4)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of that Act for the transitional provisions.
+- Government Life Insurance Corporation: this item was repealed, as from 20 August 1990, by [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (Private). *See* [section 31(4)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of that Act for the transitional provisions.
 - Government Life Insurance Office: this item was omitted, as from 1 October 1983, by section 32(4)(a) Government Life Insurance Corporation Act 1983 (1983 No 15). *See* section 34(2) of the Government Life Insurance Corporation Act 1987, which keeps this omission in force.
-- Government Printing Office: this item was omitted, as from 31 December 1990, by section [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142).
+- Government Printing Office: this item was omitted, as from 31 December 1990, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142).
 - The Government Superannuation Fund Department: this item was inserted, as from 21 December 1989, by clause 2 Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- The Government Superannuation Fund Department: this item was omitted, as from 7 May 1999, by section [2(a)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
-- Department of Health: this item was omitted, as from 1 July 1993, by section [30(2)(a)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- The Ministry of Health: this item was inserted, as from 1 July 1993, by section [30(2)(b)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- The Ministry of Housing: this item was inserted, as from 1 July 1992, by clause [2](../../../secondary-legislation/pco-drafted/1992/148-ombudsmen-act-first-schedule-order-1992.md#DLM162557) Ombudsmen Act First Schedule Order 1992 (SR 1992/148).
-- The Ministry of Housing: this item was omitted, as from 1 November 2004, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
-- The Housing Corporation of New Zealand: this item was omitted, as from 1 July 2001, by section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Department of Justice: this item was omitted, as from 1 December 2004, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) [Department of Justice (Restructuring) Act Commencement Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) (SR 2004/350).
-- Ministry of Justice: this item was inserted, as from 1 October 1995, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- The Government Superannuation Fund Department: this item was omitted, as from 7 May 1999, by [section 2(a)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
+- Department of Health: this item was omitted, as from 1 July 1993, by [section 30(2)(a)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- The Ministry of Health: this item was inserted, as from 1 July 1993, by [section 30(2)(b)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- The Ministry of Housing: this item was inserted, as from 1 July 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/148-ombudsmen-act-first-schedule-order-1992.md#DLM162557) Ombudsmen Act First Schedule Order 1992 (SR 1992/148).
+- The Ministry of Housing: this item was omitted, as from 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
+- The Housing Corporation of New Zealand: this item was omitted, as from 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Department of Justice: this item was omitted, as from 1 December 2004, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) [Department of Justice (Restructuring) Act Commencement Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) (SR 2004/350).
+- Ministry of Justice: this item was inserted, as from 1 October 1995, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Department of Lands and Survey: this item was omitted, as from 1 February 1990, by section 6 Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Land Information New Zealand: this item was inserted, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55).
 - The Legislative Department: this item was omitted, as from 1 October 1985, by section 67(2) Parliamentary Service Act 1985 (1985 No 128).
-- Maori and Island Affairs Department omitted, as from 1 October 1989, by section [10](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170435) Maori Affairs Restructuring Act 1989 (1989 No 68).
-- The Ministry of Maori Affairs: this item was omitted, as from 1 January 1992, by section [9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145).
-- The Ministry of Maori Development: this item was inserted, as from 1 January 1992, by section [9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145).
+- Maori and Island Affairs Department omitted, as from 1 October 1989, by [section 10](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170435) Maori Affairs Restructuring Act 1989 (1989 No 68).
+- The Ministry of Maori Affairs: this item was omitted, as from 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145).
+- The Ministry of Maori Development: this item was inserted, as from 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145).
 - The Maritime Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 20 Maritime Transport Act 1993 (1993 No 89).
-- National Library Department: this item was inserted, as from 21 December 1989, by clause [2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- National Provident Fund Department: this item was inserted, as from 21 December 1989, by clause [2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- The Ministry of Pacific Island Affairs: this item was inserted, as from 28 September 1990, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) Ombudsmen Act First Schedule Order 1990 (SR 1990/260)
+- National Library Department: this item was inserted, as from 21 December 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- National Provident Fund Department: this item was inserted, as from 21 December 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- The Ministry of Pacific Island Affairs: this item was inserted, as from 28 September 1990, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) Ombudsmen Act First Schedule Order 1990 (SR 1990/260)
 - Police Department: this item was omitted, as from 19 December 1989, by section 18 Police Amendment Act 1989 (1989 No 138).
-- Post Office: this item was omitted, as from 21 December 1989, by clause [2(7)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- Department of the Prime Minister and Cabinet: this item was inserted as from 21 December 1989, by clause [2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- The Prime Minister's Department: this item was omitted, as from 1 January 2003, by clause [3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Public Trust Office: this item was omitted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- The Ministry of Recreation and Sport: this item was omitted, as from 1 January 2003, by clause [3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Ministry of Research, Science, and Technology: this item was inserted, as from 21 December 1989, by clause [2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- Rural Banking and Finance Corporation of New Zealand: this item was omitted, as from 31 October 1989, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
-- Department of Scientific and Industrial Research: this item was omitted, as from 10 April 1998, by section [48(2)](../1992/47-crown-research-institutes-act-1992.md#DLM265669) Crown Research Institutes Act 1992 (1992 No 47). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245472) [Crown Research Institutes Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245467) (SR 1998/40).
-- The Serious Fraud Office: this item was inserted, as from 21 December 1989, by clause [2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- State Insurance Office: this item was omitted, as from 28 June 1990, by section [21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) State Insurance Act 1990 (1990 No 36).
-- The Department of Statistics: this item was omitted, as from 15 December 1994, by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) Statistics Amendment Act 1994 (1994 No 159).
-- Statistics New Zealand: this item was inserted, as from 15 December 1994, by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) Statistics Amendment Act 1994 (1994 No 159).
-- The Department of Social Welfare: this item was omitted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
-- The Ministry of Social Development: this item was inserted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
+- Post Office: this item was omitted, as from 21 December 1989, by [clause 2(7)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- Department of the Prime Minister and Cabinet: this item was inserted as from 21 December 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- The Prime Minister's Department: this item was omitted, as from 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Public Trust Office: this item was omitted, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- The Ministry of Recreation and Sport: this item was omitted, as from 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Ministry of Research, Science, and Technology: this item was inserted, as from 21 December 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- Rural Banking and Finance Corporation of New Zealand: this item was omitted, as from 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Department of Scientific and Industrial Research: this item was omitted, as from 10 April 1998, by [section 48(2)](../1992/47-crown-research-institutes-act-1992.md#DLM265669) Crown Research Institutes Act 1992 (1992 No 47). *See* [clause 2](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245472) [Crown Research Institutes Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245467) (SR 1998/40).
+- The Serious Fraud Office: this item was inserted, as from 21 December 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- State Insurance Office: this item was omitted, as from 28 June 1990, by [section 21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) State Insurance Act 1990 (1990 No 36).
+- The Department of Statistics: this item was omitted, as from 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) Statistics Amendment Act 1994 (1994 No 159).
+- Statistics New Zealand: this item was inserted, as from 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) Statistics Amendment Act 1994 (1994 No 159).
+- The Department of Social Welfare: this item was omitted, as from 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
+- The Ministry of Social Development: this item was inserted, as from 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
 - The Department of Survey and Land Information: this item was inserted, as from 17 December 1985, by section 7(2) State Services Amendment Act (No 2) 1985 (1985 No 197).
 - The Department of Survey and Land Information: this item was omitted, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55).
-- Tourist and Publicity Department: this item was omitted, as from 1 November 1991, by section [18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) New Zealand Tourism Board Act 1991 (1991 No 110).
-- Department of Trade and Industry: this item was omitted, as from 1 December 1988, and Ministry of Commerce was inserted, as from 1 December 1988, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) Trade and Industry Repeal Act 1988 (1988 No 156).
-- Department of Work and Income: this item was inserted, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
-- Department of Work and Income: this item was omitted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
-- The Ministry of Women's Affairs: this item was inserted, as from 29 March 1985, by section [4](../1985/60-local-government-amendment-act-1985.md#DLM75608) State Services Amendment Act 1985 (1985 No 64).
+- Tourist and Publicity Department: this item was omitted, as from 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) New Zealand Tourism Board Act 1991 (1991 No 110).
+- Department of Trade and Industry: this item was omitted, as from 1 December 1988, and Ministry of Commerce was inserted, as from 1 December 1988, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) Trade and Industry Repeal Act 1988 (1988 No 156).
+- Department of Work and Income: this item was inserted, as from 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Department of Work and Income: this item was omitted, as from 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
+- The Ministry of Women's Affairs: this item was inserted, as from 29 March 1985, by [section 4](../1985/60-local-government-amendment-act-1985.md#DLM75608) State Services Amendment Act 1985 (1985 No 64).
 - The Ministry of Works and Development: this item was omitted, as from 1 April 1988, by section 2(a) Ombudsmen Amendment Act 1988 (1988 No 77).
 - Office of Youth Affairs: this item was inserted, as from 21 December 1989, by clause 2 Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- The Office of Youth Affairs: this item was omitted, as from 7 May 1999, by section [2(b)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
-- The Ministry of Youth Affairs: this item was inserted, as from 7 May 1999, by section [2(b)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
-- The Ministry of Youth Affairs: this item was omitted, as from 1 November 2004, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
-- The Valuation Department: this item was omitted, as from 1 July 1998, by section [14(1)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) Valuation Department (Restructuring) Act 1998 (1998 No 70).
+- The Office of Youth Affairs: this item was omitted, as from 7 May 1999, by [section 2(b)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
+- The Ministry of Youth Affairs: this item was inserted, as from 7 May 1999, by [section 2(b)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) Ombudsmen Amendment Act 1999 (1999 No 44).
+- The Ministry of Youth Affairs: this item was omitted, as from 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
+- The Valuation Department: this item was omitted, as from 1 July 1998, by [section 14(1)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
 </details>
 
@@ -1015,143 +1052,279 @@ Section [13](#DLM431123)
 
 ### Part 2 Organisations other than local organisations
 
-- The Accident Compensation Corporation.
-- Accounting Standards Review Board
-- The Agricultural Pests Destruction Council.
-- Airways Corporation of New Zealand Limited.
-- Alcohol Advisory Council of New Zealand
-- Animal Control Products Limited
-- The Animal Remedies Board.
-- The Arts Board.
-- The Arts Council of New Zealand Toi Aotearoa.
-- AsureQuality Limited
-- Aviation Security Service
-- Boards of Trustees constituted under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-- Board of Trustees of the National Provident Fund
-- The Broadcasting Commission
-- Broadcasting Standards Authority
-- Building Practitioners Board
-- Career Services
-- Charities Commission.
-- Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
-- The Civil Aviation Authority of New Zealand
-- The Children's Commissioner
-- Commerce Commission
-- Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
-- Crown entities within the meaning of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (other than the Independent Police Conduct Authority)
-- Crown Fibre Holdings Limited
-- Crown Health Financing Agency
-- Crown Research Institutes
-- District Health Boards
-- District Health Boards New Zealand Incorporated
-- Drinking-water assessors appointed under [section 69ZK](../1956/65-health-act-1956.md#DLM1410296) of the Health Act 1956
-- Drug Free Sport New Zealand
-- The Earthquake Commission
-- The Electoral Commission
-- Electricity Commission and every subsidiary of the Electricity Commission
-- The Electricity Corporation of New Zealand
-- Energy Efficiency and Conservation Authority
-- The Environmental Risk Management Authority
-- Families Commission
-- The Foundation for Research, Science, and Technology
-- The Gambling Commission
-- Genesis Power Limited.
-- The Government Superannuation Appeals Board
-- Government Superannuation Fund Authority and any subsidiary of that Authority
-- The Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation
-- The Health and Disability Commissioner
-- Health Research Council of New Zealand
-- The Health Sponsorship Council
-- Housing New Zealand Corporation
-- Housing New Zealand Limited
-- The Human Rights Commission
-- Institutions established under Part [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-- Kordia Group Limited
-- Landcorp Farming Limited
-- Law Commission
-- Learning Media Limited
-- Learning State Limited
-- The Legal Services Agency
-- The Maori Heritage Council
-- The Maori Purposes Fund Board
-- Maori Television Service and every subsidiary of the Maori Television Service (if any)
-- The Māori Trustee
-- Maritime New Zealand
-- The Medicines Classification Committee
-- The Medicines Review Committee
-- Mental Health Commission
-- Meridian Energy Limited
-- Meteorological Service of New Zealand Limited
-- Mighty River Power Limited
-- Mortality review committees
-- The Museum of New Zealand Te Papa Tongarewa Board
-- The National Animal Ethics Advisory Committee
-- The National Animal Welfare Advisory Committee
-- National Pacific Radio Trust
-- New Zealand Antarctic Institute
-- The New Zealand Artificial Limb Board
-- New Zealand Blood Service
-- The New Zealand Conservation Authority
-- New Zealand Defence Force
-- New Zealand Film Commission
-- The New Zealand Fire Service Commission
-- The New Zealand Fish and Game Council
-- The New Zealand Game Bird Habitat Trust Board
-- New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
-- The New Zealand Historic Places Trust (Pouhere Taonga)
-- New Zealand Horticulture Export Authority
-- New Zealand Lotteries Commission
-- The New Zealand Maori Arts and Crafts Institute
-- New Zealand Post Limited
-- New Zealand Qualifications Authority
-- The New Zealand Railways Corporation
-- New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board
-- New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
-- New Zealand Teachers Council
-- New Zealand Tourism Board
-- New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
-- New Zealand Transport Agency
-- New Zealand Venture Investment Fund Limited
-- New Zealand Walking Access Commission
-- The Office of Film and Literature Classification
-- The Pacific Islands Polynesian Education Foundation Board
-- The Parliamentary Service
-- Pharmaceutical Management Agency
-- Plumbers, Gasfitters, and Drainlayers Board
-- The Police
-- Privacy Commissioner
-- Public Trust
-- Quotable Value Limited
-- Radio New Zealand Limited
-- Related companies of Crown Research Institutes (within the meaning of section [2(3)](#DLM430989) of this Act
-- Related companies of district health boards (within the meaning of section [2(4)](#DLM430989))
-- Related companies of district health boards (within the meaning of section [2(4)](#DLM430989))
-- Related companies of State enterprises (within the meaning of section [2(2)](#DLM430989) of this Act)
-- Te Reo Whakapuaki Irirangi (Maori Broadcasting Funding Agency)
-- Research and Education Advanced Network New Zealand Limited
-- The Retirement Commissioner
-- Securities Commission
-- The Social Workers Registration Board
-- Solid Energy New Zealand Limited
-- The South Pacific Arts Committee
-- Sport and Recreation New Zealand
-- The Standards Council
-- The State Services Commission
-- Takeovers Panel
-- Te Taura Whiri I Te Reo Maori (Maori Language Commission)
-- Television New Zealand Limited
-- Tertiary Education Commission
-- Testing Laboratory Registration Council
-- Timberlands West Coast Limited
-- The Transitional New Zealand Fish and Game Council
-- The Transport Accident Investigation Commission
-- Transpower New Zealand Limited
-- Veterans' Affairs New Zealand
-- The Vice-Chancellors Committee.
-- Te Waka Toi
+The Accident Compensation Corporation.
+
+Accounting Standards Review Board
+
+The Agricultural Pests Destruction Council.
+
+Airways Corporation of New Zealand Limited.
+
+Alcohol Advisory Council of New Zealand
+
+Animal Control Products Limited
+
+The Animal Remedies Board.
+
+The Arts Board.
+
+The Arts Council of New Zealand Toi Aotearoa.
+
+AsureQuality Limited
+
+Aviation Security Service
+
+Boards of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+Board of Trustees of the National Provident Fund
+
+The Broadcasting Commission
+
+Broadcasting Standards Authority
+
+Building Practitioners Board
+
+Career Services
+
+Charities Commission.
+
+Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
+
+The Civil Aviation Authority of New Zealand
+
+The Children's Commissioner
+
+Commerce Commission
+
+Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
+
+Crown entities within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
+
+Crown Fibre Holdings Limited
+
+Crown Health Financing Agency
+
+Crown Research Institutes
+
+District Health Boards
+
+District Health Boards New Zealand Incorporated
+
+Drinking-water assessors appointed under [section 69ZK](../1956/65-health-act-1956.md#DLM1410296) of the Health Act 1956
+
+Drug Free Sport New Zealand
+
+The Earthquake Commission
+
+The Electoral Commission
+
+Electricity Commission and every subsidiary of the Electricity Commission
+
+The Electricity Corporation of New Zealand
+
+Energy Efficiency and Conservation Authority
+
+The Environmental Risk Management Authority
+
+Families Commission
+
+The Foundation for Research, Science, and Technology
+
+The Gambling Commission
+
+Genesis Power Limited.
+
+The Government Superannuation Appeals Board
+
+Government Superannuation Fund Authority and any subsidiary of that Authority
+
+The Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation
+
+The Health and Disability Commissioner
+
+Health Benefits Limited
+
+Health Research Council of New Zealand
+
+The Health Sponsorship Council
+
+Housing New Zealand Corporation
+
+Housing New Zealand Limited
+
+The Human Rights Commission
+
+Institutions established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+Kordia Group Limited
+
+Landcorp Farming Limited
+
+Law Commission
+
+Learning Media Limited
+
+Learning State Limited
+
+The Legal Services Agency
+
+The Maori Heritage Council
+
+The Maori Purposes Fund Board
+
+Maori Television Service and every subsidiary of the Maori Television Service (if any)
+
+The Māori Trustee
+
+Maritime New Zealand
+
+The Medicines Classification Committee
+
+The Medicines Review Committee
+
+Mental Health Commission
+
+Meridian Energy Limited
+
+Meteorological Service of New Zealand Limited
+
+Mighty River Power Limited
+
+Mortality review committees
+
+The Museum of New Zealand Te Papa Tongarewa Board
+
+The National Animal Ethics Advisory Committee
+
+The National Animal Welfare Advisory Committee
+
+National Pacific Radio Trust
+
+New Zealand Antarctic Institute
+
+The New Zealand Artificial Limb Board
+
+New Zealand Blood Service
+
+The New Zealand Conservation Authority
+
+New Zealand Defence Force
+
+New Zealand Film Commission
+
+The New Zealand Fire Service Commission
+
+The New Zealand Fish and Game Council
+
+The New Zealand Game Bird Habitat Trust Board
+
+New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
+
+The New Zealand Historic Places Trust (Pouhere Taonga)
+
+New Zealand Horticulture Export Authority
+
+New Zealand Lotteries Commission
+
+The New Zealand Maori Arts and Crafts Institute
+
+New Zealand Post Limited
+
+New Zealand Qualifications Authority
+
+The New Zealand Railways Corporation
+
+New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board
+
+New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
+
+New Zealand Teachers Council
+
+New Zealand Tourism Board
+
+New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
+
+New Zealand Transport Agency
+
+New Zealand Venture Investment Fund Limited
+
+New Zealand Walking Access Commission
+
+The Office of Film and Literature Classification
+
+The Pacific Islands Polynesian Education Foundation Board
+
+The Parliamentary Service
+
+Pharmaceutical Management Agency
+
+Plumbers, Gasfitters, and Drainlayers Board
+
+The Police
+
+Privacy Commissioner
+
+Public Trust
+
+Quotable Value Limited
+
+Radio New Zealand Limited
+
+Related companies of Crown Research Institutes (within the meaning of [section 2(3)](#DLM430989) of this Act
+
+Related companies of district health boards (within the meaning of [section 2(4)](#DLM430989))
+
+Related companies of district health boards (within the meaning of [section 2(4)](#DLM430989))
+
+Related companies of State enterprises (within the meaning of section [2(2)](#DLM430989) of this Act)
+
+Te Reo Whakapuaki Irirangi (Maori Broadcasting Funding Agency)
+
+Research and Education Advanced Network New Zealand Limited
+
+The Retirement Commissioner
+
+Securities Commission
+
+The Social Workers Registration Board
+
+Solid Energy New Zealand Limited
+
+The South Pacific Arts Committee
+
+Sport and Recreation New Zealand
+
+The Standards Council
+
+The State Services Commission
+
+Takeovers Panel
+
+Te Taura Whiri I Te Reo Maori (Maori Language Commission)
+
+Television New Zealand Limited
+
+Tertiary Education Commission
+
+Testing Laboratory Registration Council
+
+Timberlands West Coast Limited
+
+The Transitional New Zealand Fish and Game Council
+
+The Transport Accident Investigation Commission
+
+Transpower New Zealand Limited
+
+Veterans' Affairs New Zealand
+
+The Vice-Chancellors Committee.
+
+Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109812) of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
 - Schedule 1 Part 2: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967011) of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
 - Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 Part 2: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616212) of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
@@ -1159,304 +1332,304 @@ Section [13](#DLM431123)
 - Accident Compensation Corporation: this item was omitted and Accident Rehabilitation and Compensation Insurance Corporation was inserted, as from 1 July 1992, by section 170 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - Accident Compensation Corporation: this item was inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Accident Rehabilitation and Compensation Insurance Corporation: this item was omitted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- Accounting Standards Review Board: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Agricultural Chemical Board: this item was omitted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Accounting Standards Review Board: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Agricultural Chemical Board: this item was omitted, as from 1 April 1987, by [section 24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
 - Agricultural Pests Destruction Council: substituted for an item relating to the Pests Destruction Council, as from 1 July 1983, by section 7(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 - Schedule 1 Part 2 AgriQuality Limited: repealed, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
-- AgriQuality Limited: this item was inserted, as from 6 May 2004, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
-- Agriquality New Zealand Limited: this item was inserted, as from 1 November 1998, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
-- Agriquality New Zealand Limited: this item was omitted, as from 6 May 2004, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
-- Airways Corporation of New Zealand: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- Alcohol Advisory Council of New Zealand: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Animal Control Products Limited: this item was inserted, as from 25 January 2005, by section [5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
-- The Arts Council of New Zealand Toi Aotearoa and The Arts Board: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- AgriQuality Limited: this item was inserted, as from 6 May 2004, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
+- Agriquality New Zealand Limited: this item was inserted, as from 1 November 1998, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
+- Agriquality New Zealand Limited: this item was omitted, as from 6 May 2004, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
+- Airways Corporation of New Zealand: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- Alcohol Advisory Council of New Zealand: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Animal Control Products Limited: this item was inserted, as from 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- The Arts Council of New Zealand Toi Aotearoa and The Arts Board: this item was inserted, as from 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Schedule 1 Part 2 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
-- Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
+- Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 - Schedule 1 Part 2 AsureQuality Limited: inserted, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 3 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
-- At Work Insurance Limited: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Authority for Advanced Vocational Awards: this item was inserted, as from 1 April 1987, by section [24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8). It was omitted, as from 23 July 1990, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Aviation Security Service: this item was inserted, as from 1 December 2006, by clause [3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- Board of Maori Affairs: this item was omitted, as from 1 October 1989, by section [11(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170437) Maori Affairs Restructuring Act 1989 (1989 No 68).
-- The blood transfusion trust established under section 92J of the Health Act 1956: this item was inserted, as from 1 July 1993, by section [27(4)](../1993/24-health-amendment-act-1993.md#DLM296625) Health Amendment Act 1993 (1993 No 24).
-- The blood transfusion trust established under section 92J of the Health Act 1956: this item was omitted, as from 4 July 1998, by section [10](../1998/86-health-amendment-act-1998.md#DLM428199) Health Amendment Act 1998 (1998 No 86).
-- Board of Trustees constituted under Part 9 of the Education Act 1989: this item was inserted, as from 19 January 1994, by clause [2](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184891) Ombudsmen Act First Schedule Order 1993 (SR 1993/421).
-- Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial: this item was omitted and Museum of New Zealand Te Papa Tongarewa Board was inserted, as from 1 July 1992, by section [36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Board of Trustees of the National Provident Fund: this item was inserted, as from 1 January 2003, by clause [4(3)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Broadcasting Commission: this item was inserted, as from 1 July 1989, by section [88](../1989/25-broadcasting-act-1989.md#DLM158930) Broadcasting Act 1989 (1989 No 25).
-- Broadcasting Standards Authority: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- At Work Insurance Limited: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Authority for Advanced Vocational Awards: this item was inserted, as from 1 April 1987, by [section 24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8). It was omitted, as from 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Aviation Security Service: this item was inserted, as from 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
+- Board of Maori Affairs: this item was omitted, as from 1 October 1989, by [section 11(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170437) Maori Affairs Restructuring Act 1989 (1989 No 68).
+- The blood transfusion trust established under section 92J of the Health Act 1956: this item was inserted, as from 1 July 1993, by [section 27(4)](../1993/24-health-amendment-act-1993.md#DLM296625) Health Amendment Act 1993 (1993 No 24).
+- The blood transfusion trust established under section 92J of the Health Act 1956: this item was omitted, as from 4 July 1998, by [section 10](../1998/86-health-amendment-act-1998.md#DLM428199) Health Amendment Act 1998 (1998 No 86).
+- Board of Trustees constituted under Part 9 of the Education Act 1989: this item was inserted, as from 19 January 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184891) Ombudsmen Act First Schedule Order 1993 (SR 1993/421).
+- Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial: this item was omitted and Museum of New Zealand Te Papa Tongarewa Board was inserted, as from 1 July 1992, by [section 36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+- Board of Trustees of the National Provident Fund: this item was inserted, as from 1 January 2003, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Broadcasting Commission: this item was inserted, as from 1 July 1989, by [section 88](../1989/25-broadcasting-act-1989.md#DLM158930) Broadcasting Act 1989 (1989 No 25).
+- Broadcasting Standards Authority: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Building Industry Authority: this item was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Building Industry Authority: this item was omitted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
-- The Building Performance Guarantee Corporation: substituted, as from 1 April 1987, for an item The Building Performance Guarantee Corporation Act 1977 (as inserted by section 44 Building Performance Guarantee Corporation Act 1977) by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) and [(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8). It was omitted, as from 1 January 1988, by section [2(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200).
-- Building Practitioners Board: this item was inserted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Building Industry Authority: this item was omitted, as from 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* [subpart 4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- The Building Performance Guarantee Corporation: substituted, as from 1 April 1987, for an item The Building Performance Guarantee Corporation Act 1977 (as inserted by section 44 Building Performance Guarantee Corporation Act 1977) by [section 24(3) and (4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8). It was omitted, as from 1 January 1988, by[section 2(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200).
+- Building Practitioners Board: this item was inserted, as from 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* [subpart 4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Business Development Boards established pursuant to the Business Development Boards Act 1991: this item was inserted, as from 22 October 1991, by section 15 Business Development Boards Act 1991 (1991 No 108).
-- Business Development Boards established pursuant to the Business Development Boards Act 1991: this item was omitted, as from 22 October 2003, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/64-business-development-boards-act-repeal-act-2003.md) Business Development Boards Act Repeal Act 2003 (2003 No 64).
-- Canteen Fund Board: this item was omitted, as from 1 October 1987, by section [5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
-- Career Development and Transition Education Service: this item was inserted, as from 23 July 1990, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60). It was omitted and Careers Service was inserted, as from 25 June 1993, by section [21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
-- Career Services: this item was substituted for Careers Service, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Business Development Boards established pursuant to the Business Development Boards Act 1991: this item was omitted, as from 22 October 2003, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/64-business-development-boards-act-repeal-act-2003.md) Business Development Boards Act Repeal Act 2003 (2003 No 64).
+- Canteen Fund Board: this item was omitted, as from 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Career Development and Transition Education Service: this item was inserted, as from 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60). It was omitted and Careers Service was inserted, as from 25 June 1993, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
+- Career Services: this item was substituted for Careers Service, as from 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Casino Control Authority: this item was inserted, as from 2 August 1990, by section 117 Casino Control Act 1990 (1990 No 62).
-- Casino Control Authority: this item was omitted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
-- Charities Commission: this item was inserted, as from 1 July 2005, by section [76](../2005/39-charities-act-2005.md#DLM345521) Charities Act 2005 (2005 No 39).
-- Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: this item was inserted, as from 1 July 2002, by section [69(1)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Children's Commissioner: this item was inserted, as from 26 November 2003, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) Children's Commissioner Act 2003 (2003 No 121).
-- Children's Health Camps Board: this item was omitted, as from 1 April 2000, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
-- Civil Aviation Authority of New Zealand: this item was inserted, as from 10 August 1992, by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75).
-- Coal Corporation of New Zealand Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- Coal Corporation of New Zealand Limited: this item was omitted, as from 24 October 1997, by clause [3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
-- Commerce Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Commissioner for Children: this item was inserted, as from 1 November 1989, by section [449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Commissioner for Children: this item was omitted, as from 26 November 2003, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)Children's Commissioner Act 2003 (2003 No 121).
-- Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Casino Control Authority: this item was omitted, as from 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* [sections 376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See [clause 2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- Charities Commission: this item was inserted, as from 1 July 2005, by [section 76](../2005/39-charities-act-2005.md#DLM345521) Charities Act 2005 (2005 No 39).
+- Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: this item was inserted, as from 1 July 2002, by [section 69(1)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Children's Commissioner: this item was inserted, as from 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) Children's Commissioner Act 2003 (2003 No 121).
+- Children's Health Camps Board: this item was omitted, as from 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Civil Aviation Authority of New Zealand: this item was inserted, as from 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75).
+- Coal Corporation of New Zealand Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- Coal Corporation of New Zealand Limited: this item was omitted, as from 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Commerce Commission: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Commissioner for Children: this item was inserted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Commissioner for Children: this item was omitted, as from 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)Children's Commissioner Act 2003 (2003 No 121).
+- Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa: this item was inserted, as from 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Contact Energy Limited: this item was inserted, as from 18 November 1995, by clause 4 State-Owned Enterprises Order 1995 (SR 1995/250).
-- Contact Energy Limited: this item was omitted, as from 18 June 1999, by section [3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) State-owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99). *See* section [3(2)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of that Act as to the savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287829) [State-Owned Enterprises (Contact Energy Limited) Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287824) (SR 1999/184).
+- Contact Energy Limited: this item was omitted, as from 18 June 1999, by [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) State-owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99). *See* [section 3(2)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of that Act as to the savings provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287829) [State-Owned Enterprises (Contact Energy Limited) Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287824) (SR 1999/184).
 - Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority): this item was inserted, as from 25 January 2005, by section [131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Crown Forestry Management Limited: this item was inserted, as from 31 May 1996, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
-- Crown Forestry Management Limited: this item was omitted, as from 1 January 2003, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
-- Crown health enterprises: this item was inserted, as from 11 May 1993, by section [30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority): this item was inserted, as from 25 January 2005, by [section 131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Crown Forestry Management Limited: this item was inserted, as from 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Crown Forestry Management Limited: this item was omitted, as from 1 January 2003, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
+- Crown health enterprises: this item was inserted, as from 11 May 1993, by [section 30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Crown health enterprises: this item was omitted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Crown Health Financing Agency: this item was inserted, as from 17 May 2005, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Crown Research Institutes: this item was inserted, as from 15 June 1992, by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) by Crown Research Institutes Act 1992 (1992 No 47).
-- The Decimal Currency Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Crown Health Financing Agency: this item was inserted, as from 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Crown Research Institutes: this item was inserted, as from 15 June 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) by Crown Research Institutes Act 1992 (1992 No 47).
+- The Decimal Currency Board: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - District health boards: this item was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- District Health Boards New Zealand Incorporated: this item was inserted, as from 3 September 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
+- District Health Boards New Zealand Incorporated: this item was inserted, as from 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
 - District Legal Services Committees: this item was inserted, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71).
-- District Legal Services Committees: this item was omitted, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- District Legal Services Committees: this item was omitted, as from 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
 - Schedule 1 Part 2 Drinking-water assessors: inserted, on 1 July 2008, by [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (SR 2007/92).
-- Drug Free Sport New Zealand: this item was inserted, as from 1 July 2007, by section [61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
-- Early Childhood Development Unit Board, Parent Advocacy Council, Special Education Service Board, and Teacher Registration Board: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Early Childhood Development Board: this item was substituted for Early Childhood Development Unit Board, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
-- Early Childhood Development Board: this item was omitted, as from 6 April 2004, by section [7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-- Earthquake Commission: this item was inserted and The Earthquake and War Damage Commission was omitted, as from 1 January 1994, by section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) Earthquake Commission Act 1993 (1993 No 84).
-- Education and Training Support Agency: this item was inserted, as from 23 July 1990, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Electoral Commission: this item was inserted, as from 1 July 1994, by section [282](../1993/87-electoral-act-1993.md#DLM310826) Electoral Act 1993 (1993 No 87) and section 32 Electoral Amendment Act 1993 (1993 No 98).
-- Electricity Commission and every subsidiary of the Electricity Commission: this item was inserted, as from 18 October 2004, by section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
-- Electricity Corporation of New Zealand: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- Energy Efficiency and Conservation Authority: this item was inserted, as from 1 July 2000, by section [40](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55733) Energy Efficiency and Conservation Act 2000 (2000 No 14).
-- Environmental Risk Management Authority: this item was inserted, as from 8 August 1996, by section [145](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385148) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217344) [Hazardous Substances and New Organisms Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217339) (SR 1996/217).
-- Families Commission: this item was inserted, as from 1 July 2004, by section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) Families Commission Act 2003 (2003 No 128).
-- Fire Service Commission: this item was omitted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- Forestry Corporation of New Zealand Limited: this item was inserted, as from 13 December 1991, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93) and omitted, as from 1 October 1996, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) [Finance Act Commencement Order (No 2) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) (SR 1996/290).
-- The Foundation for Research, Science, and Technology: this item was inserted, as from 2 August 1990, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
-- The Gambling Commission: this item was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
-- Genesis Power Limited: this item was inserted, as from 22 December 1998, by clause [3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
-- Government Computing Services Limited: this item was inserted, as from 1 April 1988, by section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200). An item the Government Computing Service had previously been inserted, as from 17 December 1985, by section 7(4) State Services Amendment Act (No 2) 1985 (1985 No 197). This item was omitted, as from 8 August 1991, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93).
-- GCS Limited: this item was inserted, as from 8 August 1991, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93) and omitted, as from 29 December 1994, by section [6(1)](../1994/73-finance-act-1994.md#DLM332898) Finance Act 1994 (1994 No 73). *See* clause [2](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197233) [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266).
-- Government Life Insurance Corporation: this item was inserted, as from 1 October 1983, by section 34(2) Government Life Insurance Corporation Act 1983 (1983 No 15). And was omitted, as from 20 August 1990, by section [31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2 (P)). *See* also section [31(4)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of that Act for the transitional provisions.
-- Government Property Services Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- Government Property Services Limited: this item was omitted, as from 1 January 2003, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
-- Government Stores Board: Substituted for the item Government Supply Brokerage Corporation (NZ) Limited, as from 1 December 1988, by section [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). And was omitted, as from 17 March 1992, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93).
-- Government Superannuation Board: this item was omitted, as from 1 October 1995, by section [31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Government Superannuation Appeals Board: this item was inserted, as from 1 October 1995, by section [31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Government Superannuation Fund Authority and any subsidiary of that Authority: this item was inserted, as from 2 October 2001, by section [36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* sections [2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001; and section [28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) for transitional agreements.
-- Government Supply Brokerage Corporation (NZ) Limited: this item was omitted, as from 17 March 1992, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) [Finance Act Commencement Order (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) (SR 1992/20).
-- The Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: this item was inserted, as from 12 October 2001, by section [74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) New Zealand Superannuation Act 2001 (2001 No 84).
-- Hazards Control Commission: this item was inserted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Hazards Control Commission: this item was omitted, as from 2 July 2001, by section [149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts [11 to 16](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385162) of that Act (comprising sections [151 to 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385164)) as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (SR 2001/171).
-- Health and Disability Commissioner: this item was inserted, as from 21 October 1994, by section [76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88).
+- Drug Free Sport New Zealand: this item was inserted, as from 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
+- Early Childhood Development Unit Board, Parent Advocacy Council, Special Education Service Board, and Teacher Registration Board: this item was inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Early Childhood Development Board: this item was substituted for Early Childhood Development Unit Board, as from 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Early Childhood Development Board: this item was omitted, as from 6 April 2004, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+- Earthquake Commission: this item was inserted and The Earthquake and War Damage Commission was omitted, as from 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) Earthquake Commission Act 1993 (1993 No 84).
+- Education and Training Support Agency: this item was inserted, as from 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Electoral Commission: this item was inserted, as from 1 July 1994, by [section 282](../1993/87-electoral-act-1993.md#DLM310826) Electoral Act 1993 (1993 No 87) and section 32 Electoral Amendment Act 1993 (1993 No 98).
+- Electricity Commission and every subsidiary of the Electricity Commission: this item was inserted, as from 18 October 2004, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
+- Electricity Corporation of New Zealand: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- Energy Efficiency and Conservation Authority: this item was inserted, as from 1 July 2000, by [section 40](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55733) Energy Efficiency and Conservation Act 2000 (2000 No 14).
+- Environmental Risk Management Authority: this item was inserted, as from 8 August 1996, by [section 145](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385148) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217344) [Hazardous Substances and New Organisms Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217339) (SR 1996/217).
+- Families Commission: this item was inserted, as from 1 July 2004, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) Families Commission Act 2003 (2003 No 128).
+- Fire Service Commission: this item was omitted, as from 1 April 1987, by [section 24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Forestry Corporation of New Zealand Limited: this item was inserted, as from 13 December 1991, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93) and omitted, as from 1 October 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) [Finance Act Commencement Order (No 2) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) (SR 1996/290).
+- The Foundation for Research, Science, and Technology: this item was inserted, as from 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- The Gambling Commission: this item was inserted, as from 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* [sections 376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See [clause 2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- Genesis Power Limited: this item was inserted, as from 22 December 1998, by [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
+- Government Computing Services Limited: this item was inserted, as from 1 April 1988, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200). An item the Government Computing Service had previously been inserted, as from 17 December 1985, by section 7(4) State Services Amendment Act (No 2) 1985 (1985 No 197). This item was omitted, as from 8 August 1991, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93).
+- GCS Limited: this item was inserted, as from 8 August 1991, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93) and omitted, as from 29 December 1994, by [section 6(1)](../1994/73-finance-act-1994.md#DLM332898) Finance Act 1994 (1994 No 73). *See* [clause 2](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197233) [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266).
+- Government Life Insurance Corporation: this item was inserted, as from 1 October 1983, by section 34(2) Government Life Insurance Corporation Act 1983 (1983 No 15). And was omitted, as from 20 August 1990, by [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2 (P)). *See* also [section 31(4)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of that Act for the transitional provisions.
+- Government Property Services Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- Government Property Services Limited: this item was omitted, as from 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
+- Government Stores Board: Substituted for the item Government Supply Brokerage Corporation (NZ) Limited, as from 1 December 1988, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). And was omitted, as from 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93).
+- Government Superannuation Board: this item was omitted, as from 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Government Superannuation Appeals Board: this item was inserted, as from 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Government Superannuation Fund Authority and any subsidiary of that Authority: this item was inserted, as from 2 October 2001, by [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* [sections 2(3) and 2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001; and [section 28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) for transitional agreements.
+- Government Supply Brokerage Corporation (NZ) Limited: this item was omitted, as from 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) [Finance Act Commencement Order (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) (SR 1992/20).
+- The Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: this item was inserted, as from 12 October 2001, by [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) New Zealand Superannuation Act 2001 (2001 No 84).
+- Hazards Control Commission: this item was inserted, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Hazards Control Commission: this item was omitted, as from 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* [Parts 11 to 16](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385162) of that Act (comprising [sections 151 to 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385164)) as to the transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (SR 2001/171).
+- Health and Disability Commissioner: this item was inserted, as from 21 October 1994, by [section 76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) Health and Disability Commissioner Act 1994 (1994 No 88).
 - Health Funding Authority: this item was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Health Funding Authority: this item was omitted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Health Research Council of New Zealand: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Health Funding Authority: this item was omitted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Health Research Council of New Zealand: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Health Service Personnel Commission: this item was inserted, as from 1 April 1984, by section 65(1) Health Service Personnel Act 1983 (1983 No 135).
-- Health Service Personnel Commission: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Health Sponsorship Council: this item was inserted, as from 29 August 1990, by section [64](../1990/108-smoke-free-environments-act-1990.md#DLM224787) Smoke-free Environments Act 1990 (1990 No 108).
-- Hillary Commission for Recreation and Sport: this item was inserted, as from 1 April 1987, by section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) Recreation and Sport Act 1987 (1987 No 13).
-- Hillary Commission for Recreation and Sport: this item was omitted, as from 1 January 2003, by section [62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) Sport and Recreation New Zealand Act 2002 (2002 No 38). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170185) [Sport and Recreation New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170180) (SR 2002/376).
+- Health Service Personnel Commission: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Health Sponsorship Council: this item was inserted, as from 29 August 1990, by [section 64](../1990/108-smoke-free-environments-act-1990.md#DLM224787) Smoke-free Environments Act 1990 (1990 No 108).
+- Hillary Commission for Recreation and Sport: this item was inserted, as from 1 April 1987, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) Recreation and Sport Act 1987 (1987 No 13).
+- Hillary Commission for Recreation and Sport: this item was omitted, as from 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) Sport and Recreation New Zealand Act 2002 (2002 No 38). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170185) [Sport and Recreation New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170180) (SR 2002/376).
 - Hospital and health services: this item was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Hospital and health services: this item was omitted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Housing New Zealand Corporation: this item was inserted, as from 1 July 2001, by section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Housing New Zealand Limited: this item was inserted, subject to section YB2 Income Tax Act 1994, as from 4 June 1999 by section [41](../1992/76-housing-restructuring-act-1992.md#DLM269655) Housing Restructuring Act 1992 (1992 No 76). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286191) [Housing Restructuring Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286186) (SR 1999/161).
-- Human Rights Commission: this item was inserted, as from 1 February 1994, by section [145](../1993/82-human-rights-act-1993.md#DLM305710) Human Rights Act 1993 (1993 No 82).
-- Hydro Energy Limited: this item was inserted, as from 22 December 1998, by clause [3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
-- Hydro Energy Limited: was omitted, as from 16 April 1999, by clause [3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Hospital and health services: this item was omitted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Housing New Zealand Corporation: this item was inserted, as from 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Housing New Zealand Limited: this item was inserted, subject to section YB2 Income Tax Act 1994, as from 4 June 1999 by [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655) Housing Restructuring Act 1992 (1992 No 76). *See* [clause 2](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286191) [Housing Restructuring Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286186) (SR 1999/161).
+- Human Rights Commission: this item was inserted, as from 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) Human Rights Act 1993 (1993 No 82).
+- Hydro Energy Limited: this item was inserted, as from 22 December 1998, by [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
+- Hydro Energy Limited: was omitted, as from 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Industry New Zealand: this item was inserted, as from 6 October 2000, by section 47 Industry New Zealand Act 2000 (2000 No 27).
-- Industry New Zealand: this item was omitted, as from 1 July 2003, by section [84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- Institutions established under Part 14 of the Education Act 1989: this item was inserted, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Te Komihana Mo Te Reo Maori: this item was inserted, as from 1 August 1987, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) Maori Language Act 1987 (1987 No 176). And was omitted, as from 20 June 1991, by section 2(6)(a) Maori Language Amendment Act 1991 (1991 No 40).
-- Kordia Group Limited: this item was inserted, as from 22 March 2007, by clause [4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
-- Land Corporation Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- Land Corporation Limited: this item was replaced by the item Landcorp Farming Limited, as from 12 April 2001, by clause [4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
+- Industry New Zealand: this item was omitted, as from 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Institutions established under Part 14 of the Education Act 1989: this item was inserted, as from 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Te Komihana Mo Te Reo Maori: this item was inserted, as from 1 August 1987, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) Maori Language Act 1987 (1987 No 176). And was omitted, as from 20 June 1991, by section 2(6)(a) Maori Language Amendment Act 1991 (1991 No 40).
+- Kordia Group Limited: this item was inserted, as from 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
+- Land Corporation Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- Land Corporation Limited: this item was replaced by the item Landcorp Farming Limited, as from 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Land Settlement Board: this item was omitted, as from 1 February 1990, by section 6 Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Schedule 1 Part 2 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Land Transport New Zealand: this item was inserted, as from 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* [sections 20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Land Transport Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Land Transport Safety Authority of New Zealand: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- Law Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Learning Media Limited: this item was inserted, as from 25 June 1993, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
-- Legal Services Agency: this item was inserted, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- Land Transport Safety Authority of New Zealand: this item was omitted, as from 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* [sections 20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Law Commission: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Learning Media Limited: this item was inserted, as from 25 June 1993, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
+- Legal Services Agency: this item was inserted, as from 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
 - Legal Services Board: this item was inserted, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71).
-- Legal Services Board: this item was omitted, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
-- Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Maori Education Foundation: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Maori Heritage Council: this item was inserted, as from 1 July 1993, by section [118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) Historic Places Act 1993 (1993 No 38).
+- Legal Services Board: this item was omitted, as from 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Maori Education Foundation: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Maori Heritage Council: this item was inserted, as from 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) Historic Places Act 1993 (1993 No 38).
 - Maori Television Service and every subsidiary of the Maori Television Service (if any): this item was inserted, as from 8 May 2003, by section 57 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21).
 - Schedule 1 Part 2 The Maori Trustee: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 1 Part 2 The Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Marginal Lands Boards: this item was omitted, as from 1 April 1987, by section [24(3)(d)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- Maritime New Zealand: this item was inserted, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections [11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
+- Marginal Lands Boards: this item was omitted, as from 1 April 1987, by [section 24(3)(d)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Maritime New Zealand: this item was inserted, as from 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98). *See* [sections 11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
 - Maritime Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 20(1) Maritime Transport Act 1993 (1993 No 89).
-- Maritime Safety Authority of New Zealand: this item was omitted, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections [11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
-- MCS Limited: this item was inserted, as from a date to appointed by Order in Council, by section [1(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261063) and [15](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261083) State-Owned Enterprises Amendment Act (1992 No 27). This item is also omitted, as from a date to be appointed by Order in Council, by sections [1(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261063) and [(4)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261063) of the same Act.
-- Medicines Classification Committee, Medicines Review Committee: this item was inserted, as from 1 August 1984, by section [113(a)](../1981/118-medicines-act-1981.md#DLM56594) Medicines Act 1981 (1981 No 118).
-- Mental Health Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Meridian Energy Limited: was inserted, as from 16 April 1999, by clause [3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
-- Meteorological Service of New Zealand Limited: this item was inserted, as from 30 June 1992, by clause [3](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165477) State-Owned Enterprises Order 1992 (SR 1992/181).
-- Mighty River Power Limited: was inserted, as from 16 April 1999, by clause [3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
-- Mortality review committees: this item was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Museum of New Zealand Te Papa Tongarewa Board: this item was inserted, as from 1 July 1992, by section [36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- The National Animal Ethics Advisory Committee and The National Animal Welfare Advisory Committee: these items were inserted, as from 1 January 2000, by section [195](../1999/142-animal-welfare-act-1999.md#DLM51966) Animal Welfare Act 1999 (1999 No 142).
-- National Civil Defence Committee: this item was omitted, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
-- National Hydatids Council: this item was omitted, as from 1 October 1993, by section [168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) Biosecurity Act 1993 (1993 No 95).
-- National Pacific Radio Trust: this item was inserted, as from 1 December 2006, by clause [3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- National Parks and Reserves Authority: this item was substituted for an item “the National Parks Authority”, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66).
-- National Parks and Reserves Authority: this item was omitted and the New Zealand Fish and Game Council, the New Zealand Conservation Authority, and the Transitional New Zealand Fish and Game Council were inserted, as from 10 April 1990 by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- National Provident Fund Board: this item was omitted, as from 1 January 2003, by clause [4(2)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- National Provident Management Company Limited: this item was inserted, as from 10 December 1991, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93), and omitted, as from 17 April 1992, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of that Act.
-- National Roads Board: this item was omitted, and Transit New Zealand inserted, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
+- Maritime Safety Authority of New Zealand: this item was omitted, as from 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98). *See* [sections 11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
+- MCS Limited: this item was inserted, as from a date to appointed by Order in Council, by [section 1(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261063) and [15](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261083) State-Owned Enterprises Amendment Act (1992 No 27). This item is also omitted, as from a date to be appointed by Order in Council, by [sections 1(3) and (4)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261063) of the same Act.
+- Medicines Classification Committee, Medicines Review Committee: this item was inserted, as from 1 August 1984, by [section 113(a)](../1981/118-medicines-act-1981.md#DLM56594) Medicines Act 1981 (1981 No 118).
+- Mental Health Commission: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Meridian Energy Limited: was inserted, as from 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Meteorological Service of New Zealand Limited: this item was inserted, as from 30 June 1992, by [clause 3](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165477) State-Owned Enterprises Order 1992 (SR 1992/181).
+- Mighty River Power Limited: was inserted, as from 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+- Mortality review committees: this item was inserted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Museum of New Zealand Te Papa Tongarewa Board: this item was inserted, as from 1 July 1992, by [section 36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+- The National Animal Ethics Advisory Committee and The National Animal Welfare Advisory Committee: these items were inserted, as from 1 January 2000, by [section 195](../1999/142-animal-welfare-act-1999.md#DLM51966) Animal Welfare Act 1999 (1999 No 142).
+- National Civil Defence Committee: this item was omitted, as from 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* [sections 118 to 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
+- National Hydatids Council: this item was omitted, as from 1 October 1993, by [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) Biosecurity Act 1993 (1993 No 95).
+- National Pacific Radio Trust: this item was inserted, as from 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
+- National Parks and Reserves Authority: this item was substituted for an item “the National Parks Authority”, as from 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66).
+- National Parks and Reserves Authority: this item was omitted and the New Zealand Fish and Game Council, the New Zealand Conservation Authority, and the Transitional New Zealand Fish and Game Council were inserted, as from 10 April 1990 by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- National Provident Fund Board: this item was omitted, as from 1 January 2003, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- National Provident Management Company Limited: this item was inserted, as from 10 December 1991, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93), and omitted, as from 17 April 1992, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of that Act.
+- National Roads Board: this item was omitted, and Transit New Zealand inserted, as from 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
 - National Water and Soil Conservation Authority: this item was omitted, as from 1 April 1988, by section 2(b) Ombudsmen Amendment Act 1988 (1988 No 77).
 - New Zealand 1990 Commission: this item was inserted, as from 10 December 1988, by section 15 New Zealand 1990 Commission Act 1988 (1988 No 168). *See* section 16 of that Act as to its expiry as from 31 December 1991.
-- New Zealand Antarctic Institute: this item was inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
-- New Zealand Artificial Limb Board and Social Welfare Commission: this item was inserted, as from 1 April 1990, by section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- New Zealand Blood Service: this item was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- New Zealand Conservation Authority: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- New Zealand Council for Recreation and Sport: this item was omitted, as from 1 April 1987, by section [40(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) Recreation and Sport Act 1987 (1987 No 13).
+- New Zealand Antarctic Institute: this item was inserted, as from 1 July 1996, by [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
+- New Zealand Artificial Limb Board and Social Welfare Commission: this item was inserted, as from 1 April 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- New Zealand Blood Service: this item was inserted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- New Zealand Conservation Authority: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- New Zealand Council for Recreation and Sport: this item was omitted, as from 1 April 1987, by [section 40(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) Recreation and Sport Act 1987 (1987 No 13).
 - New Zealand Army, New Zealand Defence Council, New Zealand Naval Board, New Zealand Naval Forces, and Royal New Zealand Air Force: these items were omitted, as from 1 July 1993, by section 5(2) Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Fast Forward Limited: inserted, on 1 September 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md#DLM1493206) of the Ombudsmen Act (Schedule 1) Order 2008 (SR 2008/264).
-- New Zealand Film Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- New Zealand Fire Service Commission: this item was inserted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- New Zealand Fish and Game: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- New Zealand Food Safety Authority: this item was inserted, as from 1 December 2006, by clause [3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- New Zealand Food Safety Authority: this item was omitted, as from 1 July 2007, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) Ombudsmen Act (Schedule 1) Order 2007 (SR 2007/164).
-- New Zealand Forestry Corporation Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 114), and omitted, as from 31 May 1996, by section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) and section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) [State-Owned Enterprises (Crown Forestry Management Limited) Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) (SR 1996/122).
-- New Zealand Forestry Council: this item was inserted, as from 16 December 1983, by section 34(1) New Zealand Forestry Council Act 1983 (1983 No 137) and repealed, as from 1 April 1987, by section [33](../1986/124-state-owned-enterprises-act-1986.md#DLM98443) State-Owned Enterprises Act 1986 (1986 No 114).
+- New Zealand Film Commission: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- New Zealand Fire Service Commission: this item was inserted, as from 1 April 1987, by [section 24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- New Zealand Fish and Game: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- New Zealand Food Safety Authority: this item was inserted, as from 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
+- New Zealand Food Safety Authority: this item was omitted, as from 1 July 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) Ombudsmen Act (Schedule 1) Order 2007 (SR 2007/164).
+- New Zealand Forestry Corporation Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 114), and omitted, as from 31 May 1996, by [section 6(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) and [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) [State-Owned Enterprises (Crown Forestry Management Limited) Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) (SR 1996/122).
+- New Zealand Forestry Council: this item was inserted, as from 16 December 1983, by section 34(1) New Zealand Forestry Council Act 1983 (1983 No 137) and repealed, as from 1 April 1987, by [section 33](../1986/124-state-owned-enterprises-act-1986.md#DLM98443) State-Owned Enterprises Act 1986 (1986 No 114).
 - New Zealand Game Bird Habitat Trust Board: this item was inserted, as from 17 May 1993, by section 6 Wildlife Amendment Act 1993 (1993 No 39).
 - Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- New Zealand Historic Places Trust (Pouhere Taonga): this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115). This replaced the existing item “New Zealand Historic Places Trust”.
-- New Zealand Horticulture Export Authority: this item was inserted, as from 16 July 1987, by section [64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
-- New Zealand Liquid Fuels Investment Limited: this item was inserted, as from 19 December 1989, by section 4 State-Owned Enterprises Amendment Act (No 3) 1989, and omitted, as from 20 July 1990, by section [4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
+- New Zealand Historic Places Trust (Pouhere Taonga): this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115). This replaced the existing item “New Zealand Historic Places Trust”.
+- New Zealand Horticulture Export Authority: this item was inserted, as from 16 July 1987, by [section 64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
+- New Zealand Liquid Fuels Investment Limited: this item was inserted, as from 19 December 1989, by section 4 State-Owned Enterprises Amendment Act (No 3) 1989, and omitted, as from 20 July 1990, by [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 - New Zealand Lotteries Commission: this item was inserted, as from 21 April 1987, by section 12 Gaming and Lotteries Amendment Act 1987 (1987 No 76).
-- New Zealand Patriotic Fund Board: this item was omitted, as from 1 October 1987, by section [5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
-- New Zealand Post Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
-- New Zealand Qualifications Act: this item was inserted, as from 23 July 1990, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- New Zealand Railways Corporation: this item was inserted, as from 1 April 1982, by section [120(3)(b)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) New Zealand Railways Corporation Act 1981 (1981 No 119).
-- New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board: this item was inserted, as from 1 July 2005, by section [82(1)](../2005/38-registered-architects-act-2005.md#DLM344094) Registered Architects Act 2005 (2005 No 38).
-- New Zealand Sports Drug Agency: this item was inserted, as from 5 January 1995, by section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) New Zealand Sports Drug Agency Act 1994 (1994 No 75). *See* clause 2 New Zealand Sports Drug Agency Act Commencement Order 1994 (SR 1994/285).
-- New Zealand Sports Drug Agency: this item was omitted, as from 1 July 2007, by section [61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
+- New Zealand Patriotic Fund Board: this item was omitted, as from 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- New Zealand Post Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
+- New Zealand Qualifications Act: this item was inserted, as from 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- New Zealand Railways Corporation: this item was inserted, as from 1 April 1982, by [section 120(3)(b)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) New Zealand Railways Corporation Act 1981 (1981 No 119).
+- New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board: this item was inserted, as from 1 July 2005, by [section 82(1)](../2005/38-registered-architects-act-2005.md#DLM344094) Registered Architects Act 2005 (2005 No 38).
+- New Zealand Sports Drug Agency: this item was inserted, as from 5 January 1995, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) New Zealand Sports Drug Agency Act 1994 (1994 No 75). *See* clause 2 New Zealand Sports Drug Agency Act Commencement Order 1994 (SR 1994/285).
+- New Zealand Sports Drug Agency: this item was omitted, as from 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
 - New Zealand Symphony Orchestra Limited: this item was inserted, as from 29 November 1988, by section 11 New Zealand Symphony Orchestra Act 1988 (1988 No 163).
-- New Zealand Symphony Orchestra Limited: this item was omitted, as from 6 April 2004, by section [36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) New Zealand Symphony Orchestra Act 2004 (2004 No 20).
-- New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: this item was inserted, as from 6 April 2004, by section [36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) New Zealand Symphony Orchestra Act 2004 (2004 No 20).
-- New Zealand Teachers Council: this item was substituted for the item The Teacher Registration Board, as from 1 February 2002, by section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
-- New Zealand Tourism Board: this item was inserted, as from 1 November 1991, by section [18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) New Zealand Trade and Enterpriseourism Board Act 1991 (1991 No 110).
-- New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise: this item was inserted, as from 1 July 2003, by section [84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- New Zealand Symphony Orchestra Limited: this item was omitted, as from 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+- New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: this item was inserted, as from 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+- New Zealand Teachers Council: this item was substituted for the item The Teacher Registration Board, as from 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
+- New Zealand Tourism Board: this item was inserted, as from 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) New Zealand Trade and Enterpriseourism Board Act 1991 (1991 No 110).
+- New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise: this item was inserted, as from 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - The New Zealand Trade Development Board: this item was inserted, as from 1 December 1988, by section 12(2) New Zealand Trade Development Board Act 1988 (1988 No 160).
-- The New Zealand Trade Development Board: this item was omitted, as from 1 July 2003, by section [84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- The New Zealand Trades Certification Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The New Zealand Trade Development Board: this item was omitted, as from 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- The New Zealand Trades Certification Board: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by clause [4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Office of Film and Literature Classification: this item was inserted, as from 1 October 1994, by section [150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 Act (1993 No 94).
-- Parent Advocacy Council: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Office of Film and Literature Classification: this item was inserted, as from 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 Act (1993 No 94).
+- Parent Advocacy Council: this item was inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
 - Parliamentary Service Commission: this item was inserted, as from 1 October 1985, by section 67(3) Parliamentary Service Act 1985 (1985 No 128).
-- Parliamentary Service Commission: this item was omitted, and Parliamentary Service inserted, as from 1 July 2000, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) Parliamentary Service Act 2000 (2000 No 17).
+- Parliamentary Service Commission: this item was omitted, and Parliamentary Service inserted, as from 1 July 2000, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) Parliamentary Service Act 2000 (2000 No 17).
 - Passenger Complaints Board: this item was omitted, as from 10 April 1992, by section 2(3) Transport Services Licensing Amendment Act 1992 (1992 No 28).
-- The Parent Advocacy Council: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Patriotic and Canteen Funds Board: this item was inserted, as from , by section [5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
-- Patriotic and Canteen Funds Board: this item was omitted, as from 17 May 2005, by section [21](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348933) Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- The Parent Advocacy Council: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Patriotic and Canteen Funds Board: this item was inserted, as from , by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Patriotic and Canteen Funds Board: this item was omitted, as from 17 May 2005, by [section 21](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348933) Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Pest Destruction Council: see the note relating to the item Agricultural Pests Destruction Council.
-- Pesticides Board: this item was inserted, as from 1 April 1987, by section [24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- Pesticides Board: this item was omitted, as from 2 July 2001, by section [149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts [11 to 16](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385162) of that Act (comprising sections [151 to 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385164)) as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (SR 2001/171).
-- Pharmaceutical Management Agency: this item was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Poisons Committee: this item was omitted, as from 1 August 1984, by section [113(b)](../1981/118-medicines-act-1981.md#DLM56594) Medicines Act 1981 (1981 No ).
+- Pesticides Board: this item was inserted, as from 1 April 1987, by [section 24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Pesticides Board: this item was omitted, as from 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* [Parts 11 to 16](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385162) of that Act (comprising sections [151 to 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385164)) as to the transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (SR 2001/171).
+- Pharmaceutical Management Agency: this item was inserted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Poisons Committee: this item was omitted, as from 1 August 1984, by [section 113(b)](../1981/118-medicines-act-1981.md#DLM56594) Medicines Act 1981 (1981 No ).
 - Post Office Bank Limited: this item was omitted, as from 17 March 1989, by Post Office Bank Amendment Act 1988 (1988 No 173).
-- Power Company Limited: this item was inserted, as from 30 June 1994, by section [36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147).
-- Power Company Limited: this item was omitted, as from 20 March 1998, by section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/47-southland-electricity-act-commencement-order-1998.md) [Southland Electricity Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/47-southland-electricity-act-commencement-order-1998.md) (SR 1998/47).
-- Privacy Commissioner: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Public Health Commission: this item was inserted, as from 11 May 1993, by section [30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Public Health Commission: this item was omitted, as from 22 January 1996, by section [3(2)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Public Trust: this item was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Queen Elizabeth the Second Arts Council: this item was omitted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Quotable Value Limited: this item was inserted, as from 25 January 2005, by section [5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
-- Quotable Value New Zealand Limited: this item was inserted, as from 1 January 2003, by clause [4(6)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Quotable Value New Zealand Limited: this item was omitted, as from 25 January 2005, by section [5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
-- The Radio Company Limited: this item was inserted, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). *See* clause [2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
-- The Radio Company Limited: this item was omitted, as from 5 July 1996, by section [2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) Radio New Zealand Act (No 2) 1995 (1995 No 53). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216623) [Radio New Zealand Act (No 2) Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216618) (SR 1996/182).
+- Power Company Limited: this item was inserted, as from 30 June 1994, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147).
+- Power Company Limited: this item was omitted, as from 20 March 1998, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147). *See* [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/47-southland-electricity-act-commencement-order-1998.md) [Southland Electricity Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/47-southland-electricity-act-commencement-order-1998.md) (SR 1998/47).
+- Privacy Commissioner: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Public Health Commission: this item was inserted, as from 11 May 1993, by [section 30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Public Health Commission: this item was omitted, as from 22 January 1996, by [section 3(2)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Public Trust: this item was inserted, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Queen Elizabeth the Second Arts Council: this item was omitted, as from 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Quotable Value Limited: this item was inserted, as from 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Quotable Value New Zealand Limited: this item was inserted, as from 1 January 2003, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Quotable Value New Zealand Limited: this item was omitted, as from 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- The Radio Company Limited: this item was inserted, as from 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). *See* [clause 2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
+- The Radio Company Limited: this item was omitted, as from 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) Radio New Zealand Act (No 2) 1995 (1995 No 53). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216623) [Radio New Zealand Act (No 2) Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216618) (SR 1996/182).
 - Radio New Zealand Limited: this item was inserted, as from 29 November 1988, by section 9 State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
-- Radio New Zealand Limited: omitted, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). *See* clause [2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
+- Radio New Zealand Limited: omitted, as from 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). *See* [clause 2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
 - Regional Employment and Access Councils: this item was inserted, as from 1 July 1988, by section 29 Access Training Scheme Act 1988 (1988 No 108).
-- Regional Employment and Access Councils: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Regional health authorities: this item was inserted, as from 11 May 1993, by section [30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Regional Employment and Access Councils: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Regional health authorities: this item was inserted, as from 11 May 1993, by [section 30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Regional health authorities: this item was omitted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- The Rehabilitation Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Related companies of Crown health enterprises (within the meaning of section 2(4) of this Act): this item was inserted, as from 11 May 1993, by section [30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- The Rehabilitation Board: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Related companies of Crown health enterprises (within the meaning of section 2(4) of this Act): this item was inserted, as from 11 May 1993, by [section 30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Related companies of Crown health enterprises (within the meaning of section 2(4) of this Act): this item was omitted, as from 30 June 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Related companies of Crown Research Institutes (within the meaning of section 2(3) of this Act): this item was inserted, as from 1 July 1992, by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
-- Related companies of district health boards (within the meaning of section 2(4)): this item was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Related companies of Crown Research Institutes (within the meaning of section 2(3) of this Act): this item was inserted, as from 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
+- Related companies of district health boards (within the meaning of section 2(4)): this item was inserted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Related companies of hospital and health services (within the meaning of section 2(4)): this item was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Related companies of hospital and health services (within the meaning of section 2(4)): this item was omitted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Related companies of hospital and health services (within the meaning of section 2(4)): this item was omitted, as from 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Related companies of State enterprises (within the meaning of section 2(2) of this Act): this item was inserted, as from 10 April 1992, by section 3 Ombudsmen Amendment Act 1992 (1992 No 25).
-- Te Reo Whakapuaki Irirangi: this item was inserted, as from 1 July 1993, by section [23](../1993/69-broadcasting-amendment-act-1993.md#DLM304208) Broadcasting Amendment Act 1993 (1993 No 69).
-- Research and Education Advanced Network New Zealand Limited: this item was inserted, as from 11 May 2006, by clause [3](../../../secondary-legislation/pco-drafted/2006/95-ombudsmen-act-schedule-1-order-2006.md#DLM378022) Ombudsmen Act (Schedule 1) Order 2006 (SR 2006/95).
-- Residual Health Management Unit: this item was inserted, as from 11 May 1993, by section [30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Residual Health Management Unit: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Residual Health Management Unit: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Residual Health Management Unit: this item was omitted, as from 17 May 2005, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Te Reo Whakapuaki Irirangi: this item was inserted, as from 1 July 1993, by [section 23](../1993/69-broadcasting-amendment-act-1993.md#DLM304208) Broadcasting Amendment Act 1993 (1993 No 69).
+- Research and Education Advanced Network New Zealand Limited: this item was inserted, as from 11 May 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/95-ombudsmen-act-schedule-1-order-2006.md#DLM378022) Ombudsmen Act (Schedule 1) Order 2006 (SR 2006/95).
+- Residual Health Management Unit: this item was inserted, as from 11 May 1993, by [section 30(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Residual Health Management Unit: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Residual Health Management Unit: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Residual Health Management Unit: this item was omitted, as from 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Retirement Commissioner: this item was inserted, as from 1 April 1994, by section 20 Retirement Income Act 1993 (1993 No 148).
-- Road Traffic Safety Research Council: this item was inserted, as from 1 September 1990, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/101-ministry-of-transport-act-repeal-act-1990.md) Ministry of Transport Act Repeal Act 1990 (1990 No 101).
-- The Road Traffic Safety Research Council: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Road Traffic Safety Research Council: this item was inserted, as from 1 September 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/101-ministry-of-transport-act-repeal-act-1990.md) Ministry of Transport Act Repeal Act 1990 (1990 No 101).
+- The Road Traffic Safety Research Council: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Royal New Zealand Air Force: this item was omitted, as from 1 July 1993, by section 5(2) Ombudsmen Amendment Act 1993 (1993 No 34).
-- Securities Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
-- Skill New Zealand: this item was substituted for Education and Training Support Agency, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
-- Skill New Zealand: this item was omitted, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Social Security Commission: this item was omitted, as from 21 December 1989, and New Zealand Artificial Limb Board and Social Welfare Commission were inserted by section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- The Social Welfare Commission: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- The Social Workers Registration Board: this item was inserted, as from 1 November 2003, by section [149](../2003/17-social-workers-registration-act-2003.md#DLM190655) Social Workers Registration Act 2003 (2003 No 17). *See* clause [3(1)](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211963) [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
+- Securities Commission: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Skill New Zealand: this item was substituted for Education and Training Support Agency, as from 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Skill New Zealand: this item was omitted, as from 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Social Security Commission: this item was omitted, as from 21 December 1989, and New Zealand Artificial Limb Board and Social Welfare Commission were inserted by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- The Social Welfare Commission: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- The Social Workers Registration Board: this item was inserted, as from 1 November 2003, by [section 149](../2003/17-social-workers-registration-act-2003.md#DLM190655) Social Workers Registration Act 2003 (2003 No 17). *See* [clause 3(1)](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211963) [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
 - Soil Conservation and Rivers Control Council: this item was omitted, as from 1 April 1988, by section 2(3) Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
-- Solid Energy New Zealand Limited: this item was inserted, as from 24 October 1997, by clause [3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
-- The South Pacific Arts Committee: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Special Education Service Board: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Specialist Education Services Board: this item was substituted for the Special Education Service Board, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
-- Specialist Education Services Board: this item was omitted, as from the effective date (being 28 February 2002), by section [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
-- Sport and Recreation New Zealand: this item was inserted, as from 1 January 2003, by section [62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) Sport and Recreation New Zealand Act 2002 (2002 No 38). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170185) [Sport and Recreation New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170180) (SR 2002/376).
-- State Insurance Investment Board: this item was omitted, as from 28 June 1990, by section [21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) State Insurance Act 1990 (1990 No 36).
-- Takeovers Panel: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
+- Solid Energy New Zealand Limited: this item was inserted, as from 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- The South Pacific Arts Committee: this item was inserted, as from 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Special Education Service Board: this item was inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Specialist Education Services Board: this item was substituted for the Special Education Service Board, as from 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Specialist Education Services Board: this item was omitted, as from the effective date (being 28 February 2002), by [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
+- Sport and Recreation New Zealand: this item was inserted, as from 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) Sport and Recreation New Zealand Act 2002 (2002 No 38). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170185) [Sport and Recreation New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md#DLM170180) (SR 2002/376).
+- State Insurance Investment Board: this item was omitted, as from 28 June 1990, by [section 21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) State Insurance Act 1990 (1990 No 36).
+- Takeovers Panel: this item was inserted, as from 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Te Taura Whiri I Te Reo Maori was inserted and Te Komihana Mo Te Reo Maori: this item was omitted, as from 20 June 1991, by section 2(6)(a) and (b) Maori Language Amendment Act 1991 (1991 No 40).
-- Te Waka Toi: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Teacher Registration Board: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Teacher Registration Board: this item was substituted by the item New Zealand Teachers Council, as from 1 February 2002, by section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* clause [2(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
-- Technicians Certification Authority of New Zealand: this item was omitted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
-- Telecom Corporation of New Zealand Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 114). And was omitted, as from 12 September 1990, by section [6](../1990/20-finance-act-1990.md#DLM203569) Finance Act 1990 (1990 No 20).
+- Te Waka Toi: this item was inserted, as from 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Teacher Registration Board: this item was inserted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Teacher Registration Board: this item was substituted by the item New Zealand Teachers Council, as from 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* [clause 2(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Technicians Certification Authority of New Zealand: this item was omitted, as from 1 April 1987, by [section 24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
+- Telecom Corporation of New Zealand Limited: this item was inserted, as from 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 114). And was omitted, as from 12 September 1990, by [section 6](../1990/20-finance-act-1990.md#DLM203569) Finance Act 1990 (1990 No 20).
 - Television New Zealand Limited: this item was inserted, as from 29 November 1988, by section 9 State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
-- Terralink NZ Limited: this item was inserted, as from 1 July 1996, by clause [3](../../../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md#DLM214440) State-Owned Enterprises Order 1996 (SR 1996/165).
+- Terralink NZ Limited: this item was inserted, as from 1 July 1996, by [clause 3](../../../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md#DLM214440) State-Owned Enterprises Order 1996 (SR 1996/165).
 - Terralink NZ Limited: this item was omitted, as from 1 December 2006, by clause [3(1)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- Tertiary Education Commission: this item was inserted, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Tertiary Research Board: this item was inserted, as from 23 July 1990, by section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Tertiary Research Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
-- Tertiary Research Board: this item was also omitted, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Timberlands West Coast Limited: this item was inserted, as from 13 December 1991, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). This item is to be omitted, as from a date appointed by Order in Council, by section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of that Act.
-- Trade Union Education Authority: this item was inserted, as from 1 August 1986, by section 73(4) Union Representatives Education Leave Act 1986 (1986 No 35). And was omitted, as from 4 December 1992, by section [12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) Union Representatives Education Leave Repeal Act 1992 (1992 No 102).
-- Transfund New Zealand: this item was inserted, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Transfund New Zealand: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Tertiary Education Commission: this item was inserted, as from 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Tertiary Research Board: this item was inserted, as from 23 July 1990, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Tertiary Research Board: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Tertiary Research Board: this item was also omitted, as from 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Timberlands West Coast Limited: this item was inserted, as from 13 December 1991, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) Finance Act 1991 (1991 No 93). This item is to be omitted, as from a date appointed by Order in Council, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of that Act.
+- Trade Union Education Authority: this item was inserted, as from 1 August 1986, by section 73(4) Union Representatives Education Leave Act 1986 (1986 No 35). And was omitted, as from 4 December 1992, by [section 12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) Union Representatives Education Leave Repeal Act 1992 (1992 No 102).
+- Transfund New Zealand: this item was inserted, as from 1 July 1996, by [section 29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Transfund New Zealand: this item was omitted, as from 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* [sections 20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Schedule 1 Part 2 Transit New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Transit New Zealand: this item was inserted, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
-- Transitional New Zealand Fish and Game Council: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- Transmission Holdings Limited: this item was inserted, as from 31 December 2003, by clause [6](../../../secondary-legislation/pco-drafted/2003/323-television-new-zealand-separation-of-transmission-business-order-2003.md#DLM224216) Television New Zealand (Separation of Transmission Business) Order 2003 (SR 2003/323).
-- Transmission Holdings Limited: this item was omitted, as from 22 March 2007, by clause [4(2)(a)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
-- Transport Accident Investigation Commission: this item was inserted, as from 1 September 1990, by section [16](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221899) Transport Accident Investigation Commission Act 1990 (1990 No 99).
-- Transpower New Zealand Limited: this item was inserted, as from 2 July 1994, by clause [4](../../../secondary-legislation/pco-drafted/1994/87-state-owned-enterprises-order-1994.md#DLM190106) State-Owned Enterprises Order 1994 (SR 1994/87) as Trans Power New Zealand Limited, and substituted by a new item Transpower New Zealand Limited, as from 21 November 1997, by clause [2](../../../secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md#DLM242248) State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
-- Urban Transport Council: substituted for an item relating to the Urban Public Passenger Transport Council, as from 1 April 1991, by section 52(7) Urban Transport Act 1980 (1980 No 156). And was omitted, as from 1 October 1989, by section [116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
-- Valuation New Zealand Limited: this item was inserted, as from 1 July 1998, by section [14(2)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) Valuation Department (Restructuring) Act 1998 (1998 No 70).
-- Valuation New Zealand Limited: this item was omitted, as from 1 January 2003, by clause [4(5)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Transit New Zealand: this item was inserted, as from 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
+- Transitional New Zealand Fish and Game Council: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- Transmission Holdings Limited: this item was inserted, as from 31 December 2003, by [clause 6](../../../secondary-legislation/pco-drafted/2003/323-television-new-zealand-separation-of-transmission-business-order-2003.md#DLM224216) Television New Zealand (Separation of Transmission Business) Order 2003 (SR 2003/323).
+- Transmission Holdings Limited: this item was omitted, as from 22 March 2007, by [clause 4(2)(a)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
+- Transport Accident Investigation Commission: this item was inserted, as from 1 September 1990, by [section 16](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221899) Transport Accident Investigation Commission Act 1990 (1990 No 99).
+- Transpower New Zealand Limited: this item was inserted, as from 2 July 1994, by [clause 4](../../../secondary-legislation/pco-drafted/1994/87-state-owned-enterprises-order-1994.md#DLM190106) State-Owned Enterprises Order 1994 (SR 1994/87) as Trans Power New Zealand Limited, and substituted by a new item Transpower New Zealand Limited, as from 21 November 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md#DLM242248) State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
+- Urban Transport Council: substituted for an item relating to the Urban Public Passenger Transport Council, as from 1 April 1991, by section 52(7) Urban Transport Act 1980 (1980 No 156). And was omitted, as from 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
+- Valuation New Zealand Limited: this item was inserted, as from 1 July 1998, by [section 14(2)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) Valuation Department (Restructuring) Act 1998 (1998 No 70).
+- Valuation New Zealand Limited: this item was omitted, as from 1 January 2003, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Vehicle Testing New Zealand Limited: this item was inserted, as from 1 January 1994, by clause 3 State-Owned Enterprises Order 1993 (SR 1993/414).
-- Vehicle Testing New Zealand Limited: this item was omitted, as from 6 October 1999, by section [4(7)](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30524) State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295932) [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295927) (SR 1999/329).
-- Veterans' Affairs New Zealand: this item was inserted, as from 1 December 2006, by clause [3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- Vice Chancellors Committee: this item was inserted, as from 23 July 1990, by section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Vocational Training Council: this item was omitted, as from 23 July 1990, by section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Waikato SOE Limited: this item was inserted, as from 22 December 1998, by clause [3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
-- Waikato SOE Limited: was omitted, as from 16 April 1999, by clause [3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+- Vehicle Testing New Zealand Limited: this item was omitted, as from 6 October 1999, by [section 4(7)](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30524) State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65). *See* [clause 2](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295932) [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295927) (SR 1999/329).
+- Veterans' Affairs New Zealand: this item was inserted, as from 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
+- Vice Chancellors Committee: this item was inserted, as from 23 July 1990, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Vocational Training Council: this item was omitted, as from 23 July 1990, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Waikato SOE Limited: this item was inserted, as from 22 December 1998, by [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455).
+- Waikato SOE Limited: was omitted, as from 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
 - Water Resources Council: this item was omitted, as from 1 April 1984, by section 2(4) Water and Soil Conservation Amendment Act 1983 (1983 No 151).
-- Waterfront Industry Restructuring Authority: this item was omitted, as from 30 September 1992, by section [51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) Waterfront Industry Restructuring Act 1989 (1989 No 66).
+- Waterfront Industry Restructuring Authority: this item was omitted, as from 30 September 1992, by [section 51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) Waterfront Industry Restructuring Act 1989 (1989 No 66).
 - Works and Development Services Corporation (NZ) Limited: this item was inserted, as from 1 April 1988, by section 4 State-Owned Enterprises Amendment Act 1988 (1988 No 1).
-- Works and Development Services Corporation (NZ) Limited: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Works and Development Services Corporation (NZ) Limited: this item was omitted, as from 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 
 </details>
 
@@ -1464,115 +1637,162 @@ Section [13](#DLM431123)
 
 ### Part 3 Local organisations
 
-- Airport Authorities.
-- Area Welfare Executive Committees established under section [7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-- Catchment Boards.
-- Chatham Islands Council.
-- City Councils.
-- Civil Defence Emergency Management Groups established under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
-- Community Boards.
-- Conservation Boards.
-- Council-controlled organisations within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
-- Council of the Auckland Institute and Museum.
-- District Councils.
-- District Executive Committees established under section [7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-- Domain Boards.
-- Fire Boards.
-- Fish and Game Councils.
-- Harbour Boards.
-- Institution management committees established under section [7M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-- Irrigation Boards.
-- Lake District Waterways Authority.
-- Licensing Trusts.
-- Museum of Transport and Technology Board.
-- Nassella Tussock Boards.
-- Provincial Patriotic Councils.
-- Public reserves special Boards, Trusts, or Trust Boards.
-- Regional Councils.
-- Regional Planning Authorities.
-- Scenic Boards.
-- Transitional Fish and Game Councils.
-- The Aotea Centre Board of Management.
-- The Auckland Regional Authority.
-- The Canterbury Museum Trust Board.
-- The Christchurch Drainage Board.
-- The Christchurch Transport Board.
-- The Dunedin Drainage and Sewerage Board.
-- The Greytown Trust Lands Trustees.
-- The Hauraki Gulf Maritime Park Board.
-- The Hawke's Bay Crematorium Board.
-- The Hutt Valley Drainage Board.
-- The Masterton Trust Lands Trust.
-- The North Shore Drainage Board.
-- The Ohai Railway Board.
-- The Otago Museum Trust Board.
-- The Rangitaiki Drainage Board.
-- The Riccarton Bush Trustees.
-- The South Canterbury Wallaby Board.
-- The Waimakariri-Ashley Water Supply Board.
-- The Wairarapa Cadet Training Farm Trust Board.
-- The Wellington Regional Water Board.
+Airport Authorities.
+
+Area Welfare Executive Committees established under [section 7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+Catchment Boards.
+
+Chatham Islands Council.
+
+City Councils.
+
+Civil Defence Emergency Management Groups established under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+
+Community Boards.
+
+Conservation Boards.
+
+Council-controlled organisations within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+
+Council of the Auckland Institute and Museum.
+
+District Councils.
+
+District Executive Committees established under [section 7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+Domain Boards.
+
+Fire Boards.
+
+Fish and Game Councils.
+
+Harbour Boards.
+
+Institution management committees established under [section 7M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+Irrigation Boards.
+
+Lake District Waterways Authority.
+
+Licensing Trusts.
+
+Museum of Transport and Technology Board.
+
+Nassella Tussock Boards.
+
+Provincial Patriotic Councils.
+
+Public reserves special Boards, Trusts, or Trust Boards.
+
+Regional Councils.
+
+Regional Planning Authorities.
+
+Scenic Boards.
+
+Transitional Fish and Game Councils.
+
+The Aotea Centre Board of Management.
+
+The Auckland Regional Authority.
+
+The Canterbury Museum Trust Board.
+
+The Christchurch Drainage Board.
+
+The Christchurch Transport Board.
+
+The Dunedin Drainage and Sewerage Board.
+
+The Greytown Trust Lands Trustees.
+
+The Hauraki Gulf Maritime Park Board.
+
+The Hawke's Bay Crematorium Board.
+
+The Hutt Valley Drainage Board.
+
+The Masterton Trust Lands Trust.
+
+The North Shore Drainage Board.
+
+The Ohai Railway Board.
+
+The Otago Museum Trust Board.
+
+The Rangitaiki Drainage Board.
+
+The Riccarton Bush Trustees.
+
+The South Canterbury Wallaby Board.
+
+The Waimakariri-Ashley Water Supply Board.
+
+The Wairarapa Cadet Training Farm Trust Board.
+
+The Wellington Regional Water Board.
 
 <details><summary>Amendment history</summary>
 
-- America's Cup Planning Authority: this item was omitted, as from 1 August 1990, by section [2(2)](../1990/76-americas-cup-planning-act-repeal-act-1990.md#DLM214603) America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
+- America's Cup Planning Authority: this item was omitted, as from 1 August 1990, by [section 2(2)](../1990/76-americas-cup-planning-act-repeal-act-1990.md#DLM214603) America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
 - Approved organisations under the Dog Control and Hydatids Act 1982: amended, as from 1 March 1983, by substituting the Dog Control and Hydatids Act 1982 for the repealed Hydatids Act 1968.
-- Approved organisations under the Dog Control and Hydatids Act 1982: this item was omitted, as from 1 July 1996, by section [79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
-- Area Health Boards: this item was omitted, as from 1 July 1993, by section [30(4)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Area Welfare Executive Committees established under section 7K of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by clause [4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- Auckland Harbour Bridge Authority: this item was omitted, as from 1 April 1983, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
+- Approved organisations under the Dog Control and Hydatids Act 1982: this item was omitted, as from 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
+- Area Health Boards: this item was omitted, as from 1 July 1993, by [section 30(4)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Area Welfare Executive Committees established under section 7K of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by [clause 4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- Auckland Harbour Bridge Authority: this item was omitted, as from 1 April 1983, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 - Auckland Institute and Museum Trust Board: this item was omitted, as from 16 December 1988, by section 2 Ombudsmen Amendment Act 1988 (1988 No 205).
-- Auckland Regional Services Trust: this item was inserted, as from 20 May 1992, by section [79(1)](../1992/42-local-government-amendment-act-1992.md#DLM261860) Local Government Amendment Act 1992 (1992 No 42).
-- Auckland Regional Service Trust: this item was omitted as from 1 October 1998, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
-- Boards of Trustees under the School Trustees Act 1989: this item was omitted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Boards of Trustees constituted under Part 9 of the Education Act 1989: this item was omitted, as from 19 January 1994, by clause [3](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184892) Ombudsmen Act First Schedule Order 1993 (SR 1993/421).
-- Borough Councils: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Camp Committees under the Children's Health Camps Act 1972: this item was omitted, as from 1 April 2000, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Auckland Regional Services Trust: this item was inserted, as from 20 May 1992, by [section 79(1)](../1992/42-local-government-amendment-act-1992.md#DLM261860) Local Government Amendment Act 1992 (1992 No 42).
+- Auckland Regional Service Trust: this item was omitted as from 1 October 1998, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
+- Boards of Trustees under the School Trustees Act 1989: this item was omitted, as from 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Boards of Trustees constituted under Part 9 of the Education Act 1989: this item was omitted, as from 19 January 1994, by [clause 3](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184892) Ombudsmen Act First Schedule Order 1993 (SR 1993/421).
+- Borough Councils: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Camp Committees under the Children's Health Camps Act 1972: this item was omitted, as from 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Catchment Commission: this item was omitted, as from 1 April 1988, by section 2(c) Ombudsmen Amendment Act 1988 (1988 No 77).
-- Chatham Islands County Council: this item was inserted, as from 1 July 1991, by section [25(3)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Chatham Islands Council: this item was inserted, as from 1 November 1995, by section [32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) Chatham Islands Council Act 1995 (1995 No 41).
-- Chatham Islands County Council: this item was omitted, as from 1 November 1995, by section [32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) Chatham Islands Council Act 1995 (1995 No 41).
-- Christchurch-Lyttelton Road/Tunnel Authority: this item was omitted, as from 1 April 1984, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
-- Civil Defence Emergency Management Groups established under the Civil Defence Emergency Management Act 2002: this item was inserted, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
+- Chatham Islands County Council: this item was inserted, as from 1 July 1991, by [section 25(3)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Chatham Islands Council: this item was inserted, as from 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) Chatham Islands Council Act 1995 (1995 No 41).
+- Chatham Islands County Council: this item was omitted, as from 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) Chatham Islands Council Act 1995 (1995 No 41).
+- Christchurch-Lyttelton Road/Tunnel Authority: this item was omitted, as from 1 April 1984, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
+- Civil Defence Emergency Management Groups established under the Civil Defence Emergency Management Act 2002: this item was inserted, as from 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* [sections 118 to 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
 - Committees of Management of Secondary Schools: this item was omitted, as from 18 May 1989, by section 24(3)(a) School Trustees Act 1989 (1989 No 3).
-- Community Boards: this item was inserted, as from 1 July 1991, by section [25(2)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Conservation Boards: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- Council-controlled organisations within the meaning of the Local Government Act 2002: this item was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Community Boards: this item was inserted, as from 1 July 1991, by [section 25(2)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Conservation Boards: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- Council-controlled organisations within the meaning of the Local Government Act 2002: this item was inserted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Council of the Auckland Institute and Museum: this item was inserted, as from 16 December 1988, by section 2 Ombudsmen Amendment Act 1988 (1988 No 205).
-- County Councils: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- District Executive Committees established under section 7K of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by clause [4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- District Roads Councils: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Drainage Boards: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Education Boards: this item was omitted, as from 1 October 1989, by section [143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Electric Power Boards and Rotorua Area Electricity Authority: this item was omitted by section [96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56), but see section 1(4) of that Act as to that provision coming into force by Order in Council.
-- Electric Power Boards: this item was omitted, as from 7 October 1994, by section [96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56).
-- Fish and Game Councils: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- Governing Bodies of Community Colleges, Governing Bodies of Teachers' Colleges, and Governing Bodies of Technical Institutes: this item was omitted, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- County Councils: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- District Executive Committees established under section 7K of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by [clause 4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- District Roads Councils: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Drainage Boards: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Education Boards: this item was omitted, as from 1 October 1989, by [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Electric Power Boards and Rotorua Area Electricity Authority: this item was omitted by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56), but see section 1(4) of that Act as to that provision coming into force by Order in Council.
+- Electric Power Boards: this item was omitted, as from 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56).
+- Fish and Game Councils: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- Governing Bodies of Community Colleges, Governing Bodies of Teachers' Colleges, and Governing Bodies of Technical Institutes: this item was omitted, as from 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Governing Bodies of Secondary Schools: this item was omitted, as from 18 May 1989, by section 24(3)(a) School Trustees Act 1989 (1989 No 3).
 - Greytown Trust Lands Trustees: this item was inserted, as from 22 August 1979, by section 38 Greytown Trust Lands Act 1979 (1979 No 4 (L)).
-- Hospital Boards: this item was omitted, as from 1 December 2006, by clause [4](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413374) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
-- Infrastructure Auckland: this item was inserted, as from 1 October 1998, by section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
-- Infrastructure Auckland: this item was omitted, as from 1 July 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Institution Management Committees established under section 7M of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by clause [4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
-- Lake District Waterways Authority: this item was inserted, as from 1 July 1991, by section [25(4)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Local authority trading enterprises under Part 34A of The Local Government Act 1974: this item was inserted, as from 15 December 2001, by section [9](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98863) Local Government (Elected Member Remuneration And Trading Enterprises) Amendment Act 2001 (2001 No 98).
-- Local authority trading enterprises under Part 34A of The Local Government Act 1974: this item was omitted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Hospital Boards: this item was omitted, as from 1 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413374) Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
+- Infrastructure Auckland: this item was inserted, as from 1 October 1998, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
+- Infrastructure Auckland: this item was omitted, as from 1 July 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Institution Management Committees established under section 7M of the Social Security Act 1964: this item was inserted, as from 21 December 1989, by [clause 4](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM135400) Ombudsmen Act First Schedule Order 1989 (SR 1989/406).
+- Lake District Waterways Authority: this item was inserted, as from 1 July 1991, by [section 25(4)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Local authority trading enterprises under Part 34A of The Local Government Act 1974: this item was inserted, as from 15 December 2001, by [section 9](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98863) Local Government (Elected Member Remuneration And Trading Enterprises) Amendment Act 2001 (2001 No 98).
+- Local authority trading enterprises under Part 34A of The Local Government Act 1974: this item was omitted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Marlborough Forestry Corporation: this item was omitted, as from 1 July 1996, by section 11(2) Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
-- Museum of Transport and Technology Board: this item was inserted, as from 1 April 2000, by section [28(1)](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119840) Museum of Transport and Technology Act 2000 (2000 No 1(P)).
-- National Parks and Reserves Boards: this item was inserted, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66). omitted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- Pest Destruction Boards: this item was omitted, as from 1 July 1991, by section [25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Regional Civil Defence Committees: this item was omitted, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
-- Regional Water Boards, River Boards: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Rotorua Area Electricity Authority: this item was omitted, as from 7 October 1994, by section [96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56).
-- Secondary Schools Councils: this item was omitted, as from 1 October 1989, by section [143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Selwyn Plantation Board: this item was omitted, as from 8 October 1998, by section [20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) Selwyn Plantation Board Empowering Act 1992 (1992 No 4(L)). *See* the [Selwyn Plantation Board Empowering Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/261-selwyn-plantation-board-empowering-act-commencement-order-1998.md#DLM258912) (SR 1998/261).
-- Town Councils: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Transitional Fish and Game Councils: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
-- The Aotea Centre Board of Management: this item was inserted, as from 17 December 1985, by section [19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
-- United Councils: this item was omitted, as from 1 July 1991, by section [25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
-- Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: this item was inserted, as from 1 April 1989, by section 5(6) Waikato Electricity Authority Act 1988 (1988 No 7 (L)). And was omitted, as from 26 October 1993, by section [79(2)](../1992/56-energy-companies-act-1992.md#DLM268363) Energy Companies Act 1992 (1992 No 56).
+- Museum of Transport and Technology Board: this item was inserted, as from 1 April 2000, by [section 28(1)](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119840) Museum of Transport and Technology Act 2000 (2000 No 1(P)).
+- National Parks and Reserves Boards: this item was inserted, as from 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66). omitted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- Pest Destruction Boards: this item was omitted, as from 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Regional Civil Defence Committees: this item was omitted, as from 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* [sections 118 to 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
+- Regional Water Boards, River Boards: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Rotorua Area Electricity Authority: this item was omitted, as from 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) Energy Companies Act 1992 (1992 No 56).
+- Secondary Schools Councils: this item was omitted, as from 1 October 1989, by [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Selwyn Plantation Board: this item was omitted, as from 8 October 1998, by [section 20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) Selwyn Plantation Board Empowering Act 1992 (1992 No 4(L)). *See* the [Selwyn Plantation Board Empowering Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/261-selwyn-plantation-board-empowering-act-commencement-order-1998.md#DLM258912) (SR 1998/261).
+- Town Councils: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Transitional Fish and Game Councils: this item was inserted, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
+- The Aotea Centre Board of Management: this item was inserted, as from 17 December 1985, by [section 19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
+- United Councils: this item was omitted, as from 1 July 1991, by [section 25](../1991/49-local-government-amendment-act-1991.md#DLM229888) Local Government Amendment Act 1991 (1991 No 49).
+- Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: this item was inserted, as from 1 April 1989, by section 5(6) Waikato Electricity Authority Act 1988 (1988 No 7 (L)). And was omitted, as from 26 October 1993, by [section 79(2)](../1992/56-energy-companies-act-1992.md#DLM268363) Energy Companies Act 1992 (1992 No 56).
 - Waikato Valley Authority: this item was omitted, as from 1 April 1988, by section 2(c) Ombudsmen Amendment Act 1988 (1988 No 77).
-- Wairarapa Cadet Training Farm Trust Board: This Board is now the Taratahi Agricultural Training Centre (Wairarapa) Trust Board. *See* section [2](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394068) of the [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056).
+- Wairarapa Cadet Training Farm Trust Board: This Board is now the Taratahi Agricultural Training Centre (Wairarapa) Trust Board. *See* [section 2](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394068) of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969.
 
 </details>
 
@@ -1580,34 +1800,121 @@ Section [13](#DLM431123)
 
 ## Schedule 2 Enactments repealed
 
-Section [33(1)](#DLM431202)
+[s 33(1)](#DLM431202)
 
-- 1962, No 10—The Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1964, No 50—The [Export Guarantee Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md): Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md).
-- 1965, No 47—The [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md): So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1965, No 124—The Decimal Currency Amendment Act 1965: Section 10.
-- 1967, No 135—The Water and Soil Conservation Act 1967: Section 39.
-- 1967, No 159—The [Finance Act (No 2) 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/159-finance-act-no-2-1967.md): Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/159-finance-act-no-2-1967.md).
-- 1968, No 14—The Maori and Island Affairs Department Act 1968: So much of the Schedule as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1968, No 39—The Ministry of Transport Act 1968: So much of Schedule 2 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1968, No 138—The Parliamentary Commissioner (Ombudsman) Amendment Act 1968.
-- 1969, No 121—The Parliamentary Commissioner (Ombudsman) Amendment Act 1969.
-- 1970, No 96—The Parliamentary Commissioner (Ombudsman) Amendment Act 1970.
-- 1971, No 52—The Defence Act 1971: So much of the Schedule 2 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1971, No 60—The [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md): Section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).
-- 1971, No 154—The Water and Soil Conservation Amendment Act (No 2) 1971: Section 23(1).
-- 1972, No 3—The Ministry of Agriculture and Fisheries Amendment Act 1972: Section 3(5).
-- 1972, No 4—The Ministry of Transport Amendment Act 1972: So much of Schedule 1 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1972, No 12—The Ministry of Energy Resources Act 1972: So much of Schedule 2 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1972, No 43—The Accident Compensation Act 1972: So much of Schedule 3 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1974, No 3—The Rural Banking and Finance Corporation Act 1974: So much of the Schedule as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- 1974, No 19—The [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md): So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
+<a id="DLM3135417"></a>
+
+#### Accident Compensation Act 1972 (1972 No 43)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135418"></a>
+
+#### Decimal Currency Amendment Act 1965 (1965 No 124)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135419"></a>
+
+#### Defence Act 1971 (1971 No 52)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135420"></a>
+
+#### Department of Social Welfare Act 1971 (1971 No 60)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).*
+
+<a id="DLM3135421"></a>
+
+#### Export Guarantee Act 1964 (1964 No 50)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md).*
+
+<a id="DLM3135422"></a>
+
+#### Finance Act (No 2) 1967 (1967 No 159)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/159-finance-act-no-2-1967.md).*
+
+<a id="DLM3135423"></a>
+
+#### Housing Corporation Act 1974 (1974 No 19)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md).*
+
+<a id="DLM3135424"></a>
+
+#### Maori and Island Affairs Department Act 1968 (1968 No 14)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135425"></a>
+
+#### Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135426"></a>
+
+#### Ministry of Energy Resources Act 1972 (1972 No 12)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135427"></a>
+
+#### Ministry of Transport Act 1968 (1968 No 39)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135428"></a>
+
+#### Ministry of Transport Amendment Act 1972 (1972 No 4)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135429"></a>
+
+#### Parliamentary Commissioner (Ombudsman) Act 1962 (1962 No 10)
+
+<a id="DLM3135430"></a>
+
+#### Parliamentary Commissioner (Ombudsman) Amendment Act 1968 (1968 No 138)
+
+<a id="DLM3135431"></a>
+
+#### Parliamentary Commissioner (Ombudsman) Amendment Act 1970 (1970 No 96)
+
+<a id="DLM3135432"></a>
+
+#### Rural Banking and Finance Corporation Act 1974 (1974 No 3)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135433"></a>
+
+#### State Advances Corporation Act 1965 (1965 No 47)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)*.
+
+<a id="DLM3135434"></a>
+
+#### Water and Soil Conservation Act 1967 (1967 No 135)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3135435"></a>
+
+#### Water and Soil Conservation Amendment Act (No 2) 1971 (1971 No 154)
+
+*Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 30 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1616,6 +1923,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109806) (SR 2010/211)
 
 [Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967005) (SR 2010/132)
 
