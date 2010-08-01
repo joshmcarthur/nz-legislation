@@ -10,9 +10,9 @@ gazetted: "2003-05-02"
 
 # Civil Defence Emergency Management Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 August 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -56,6 +56,17 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 (1) The form and specifications of the civil defence logo are set out in [Schedule 1](#DLM189393).
 
+(1A) Despite subclause (1), if the civil defence logo is used on medallions that the Minister issues to recognise outstanding, important, or long-service contributions to civil defence emergency management, the civil defence logo—
+
+- (a) may be—
+  - (i) blue and yellow, as specified in [clause 1(a)](#DLM189395) of Schedule 1; or
+  - (ii) black and white, as specified in [clause 1(b)](#DLM189395) of Schedule 1; or
+  - (iii) wholly gold; or
+  - (iv) wholly silver:
+- (b) may—
+  - (i) exclude the words CIVIL DEFENCE; or
+  - (ii) reposition the words CIVIL DEFENCE outside the circle.
+
 (2) The civil defence logo may only be used for the purposes of the Act by—
 
 - (a) the responsible department; or
@@ -70,6 +81,12 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 (4) A person who commits an offence under subclause (3) is liable on summary conviction to a fine not exceeding $500.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1A): inserted, on 1 August 2010, by [regulation 4](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014719) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
 <a id="DLM189391"></a>
 
 #### 5 Form of search warrant
@@ -78,15 +95,38 @@ A search warrant issued under [section 78](https://github.com/joshmcarthur/nz-le
 
 <a id="DLM189392"></a>
 
-#### 6 Form of declarations of emergency
+#### 6 Form of declarations of state of emergency
 
-(1) A declaration of a state of national emergency must be in [form 2](#DLM189702) of Schedule 2.
+(1) If the Minister makes a declaration—
 
-(2) A declaration of a state of local emergency must be in [form 3](#DLM189704) of Schedule 2.
+- (a) of a state of national emergency under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 2](#DLM189702) of Schedule 2:
+- (b) extending a state of national emergency under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 3](#DLM189704) of Schedule 2:
+- (c) terminating a state of national emergency under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 4](#DLM189706) of Schedule 2:
+- (d) of a state of local emergency under [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 5](#DLM189708) of Schedule 2:
+- (e) extending a state of local emergency under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 6](#DLM3140530) of Schedule 2:
+- (f) terminating a state of local emergency under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 7](#DLM3140531) of Schedule 2.
 
-(3) A declaration extending a state of emergency must be in [form 4](#DLM189706) of Schedule 2.
+(2) Despite subclause (1), the Minister may, when making a declaration,—
 
-(4) A declaration terminating a state of emergency must be in [form 5](#DLM189708) of Schedule 2.
+- (a) use a form of similar effect to a form specified in subclause (1):
+- (b) include additional information in any form.
+
+(3) If a person, other than the Minister and who is authorised to declare a state of local emergency, makes a declaration—
+
+- (a) of a state of local emergency under [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 8](#DLM3140533) of Schedule 2:
+- (b) extending a state of local emergency under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 9](#DLM3140534) of Schedule 2:
+- (c) terminating a state of local emergency under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the declaration must be in [form 10](#DLM3140535) of Schedule 2.
+
+(4) Despite subclause (3), the person may, when making a declaration,—
+
+- (a) use a form of similar effect to a form specified in subclause (3):
+- (b) include additional information in any form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 1 August 2010, by [regulation 5](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014720) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
 
 <a id="DLM189393"></a>
 
@@ -185,63 +225,373 @@ Issued at \[*place*\], \[*date*\].
 
 </details>
 
+<a id="DLM3140518"></a>
+
+###### Ministerial forms for state of national emergency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
 <a id="DLM189702"></a>
 
-### 2 Declaration of state of national emergency
+### 2 Declaration by Minister of state of national emergency
 
-Pursuant to [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, I, \[*full name*\], declare that a state of national emergency exists over the whole of New Zealand (*or* a state of national emergency exists over \[*names of areas or districts*\]).
+[Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
 
-This state of national emergency comes into force on the date of this declaration (*or* comes into force on \[*specify later date*\]).
+I, \[*full name*\], declare that a state of national emergency exists over the whole of New Zealand/exists in \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-This state of national emergency expires on \[*date*\] or with the commencement of the seventh day after the date on which this declaration was declared, whichever is the earliest.
+The state of national emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
 
-Declared by:
+The state of national emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
 
-Designation:
+Declared by: \[*signature*\]
+
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| \*Select one. |
 
 Time and date of declaration:
+
+###### Notes
+
+- (1) The Minister must advise the House of Representatives as soon as practicable of the making of this declaration.
+- (2) This declaration must also be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (3) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
 
 <a id="DLM189704"></a>
 
-### 3 Declaration of state of local emergency
+### 3 Declaration by Minister extending state of national emergency
 
-Pursuant to [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, I, \[*full name*\], declare that a state of local emergency exists in \[*name of the Civil Defence Emergency Management Group area, district, or ward*\].
+[Section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
 
-This state of local emergency comes into force on the date of this declaration (*or* comes into force on \[*specify later date*\]).
+I, \[*full name*\], extend the state of national emergency declared at \[*specify time and date*\]<sup>†</sup> over the whole of New Zealand/for \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-This state of local emergency expires on \[*date*\] or with the commencement of the seventh day after the date on which this declaration was declared, whichever is the earliest.
+The state of national emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
 
-Declared by:
+Declared by: \[*signature*\]
 
-Designation:
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any previous extensions. |
+| \*Select one. |
 
 Time and date of declaration:
+
+###### Notes
+
+- (1) The Minister must advise the House of Representatives as soon as practicable of the making of this declaration.
+- (2) This declaration must also be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (3) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (4) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 3: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
 
 <a id="DLM189706"></a>
 
-### 4 Declaration extending state of emergency
+### 4 Declaration by Minister terminating state of national emergency
 
-Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, I, \[*full name*\], extend the state of national (*or* local) emergency declared in respect of \[*state “New Zealand” or the areas or districts over which the state of emergency exists*\] on \[*date*\] until \[*specify the time and date, which must not be later than the commencement of the seventh day after the date of this declaration*\].
+[Section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
 
-Declared by:
+I, \[*full name*\], terminate the state of national emergency declared at \[*specify time and date*\]<sup>†</sup> over the whole of New Zealand/for \[*specify names of Civil Defence Emergency Management Group areas or districts*\]\* owing to \[*describe emergency*\].
 
-Designation:
+The termination of the state of national emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of national emergency was declared or last extended*\]\*.
+
+Declared by: \[*signature*\]
+
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any extensions. |
+| \*Select one. |
 
 Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which the state of national emergency was declared”: If the declaration was made at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
+- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 4: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140526"></a>
+
+###### Ministerial forms for state of local emergency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
 
 <a id="DLM189708"></a>
 
-### 5 Declaration terminating state of emergency
+### 5 Declaration by Minister of state of local emergency
 
-Pursuant to [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, I, \[*full name*\], terminate the state of national (*or* local) emergency declared in respect of \[*state “New Zealand” or the areas, districts, or wards over which the state of emergency existed*\] on \[*date*\].
+[Section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
 
-The termination of the state of national (*or* local) emergency takes effect from \[*date*\].
+I, \[*full name*\], declare that a state of local emergency exists in \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
 
-Declared by:
+The state of local emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
+
+The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+
+Declared by: \[*signature*\]
+
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: substituted, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140530"></a>
+
+### 6 Declaration by Minister extending state of local emergency
+
+[Section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
+
+I, \[*full name*\], extend the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
+
+The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+
+Declared by: \[*signature*\]
+
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any previous extensions. |
+| \*Select one. |
+
+Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 6: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140531"></a>
+
+### 7 Declaration by Minister terminating state of local emergency
+
+[Section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
+
+I, \[*full name*\], terminate the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
+
+The termination of the state of local emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of local emergency was declared or last extended*\]\*.
+
+Declared by: \[*signature*\]
+
+Designation: Minister of Civil Defence/\[*specify other Minister of the Crown*\]\*
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any extensions. |
+| \*Select one. |
+
+Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which the state of local emergency was declared”: If the declaration was declared at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
+- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140532"></a>
+
+###### Non-ministerial forms for state of local emergency
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140533"></a>
+
+### 8 Declaration of state of local emergency
+
+[Section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
+
+I, \[*full name*\], declare that a state of local emergency exists in \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
+
+The state of local emergency comes into force immediately on the making of this declaration/into force at \[*specify later time and date*\]\*.
+
+The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+Declared by: \[*signature*\]
 
 Designation:
 
+*Select the applicable designation.*
+
+- Person appointed and authorised by the Civil Defence Emergency Management Group to declare a state of local emergency for its area.
+- Representative of a member of the Civil Defence Emergency Management Group \[*select this designation where no appointed person is or is likely to be able to exercise the power to declare a state of local emergency*\].
+- Mayor of the district for which the state of local emergency is declared.
+- Elected member of the district for which the state of local emergency is declared (designated to act on behalf of the mayor when the mayor is absent).
+
 Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 8: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140534"></a>
+
+### 9 Declaration extending state of local emergency
+
+[Section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
+
+I, \[*full name*\], extend the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
+
+The state of local emergency expires with the commencement of the seventh day after the date on which this declaration is made/expires at \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which this declaration is made*\]\*.
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any previous extensions. |
+| \*Select one. |
+
+Declared by: \[*signature*\]
+
+Declaration:
+
+*Select applicable designation.*
+
+- Person appointed and authorised by the Civil Defence Emergency Management Group to declare a state of local emergency for its area.
+- Representative of a member of the Civil Defence Emergency Management Group \[*select this designation where no appointed person is or is likely to be able to exercise the power to declare a state of local emergency*\].
+- Mayor of the district for which the state of local emergency is declared.
+- Elected member of the district for which the state of local emergency is declared (designated to act on behalf of the mayor when the mayor is absent).
+
+Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended that publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which this declaration is made”: If the declaration is made at any time on 1 January, it will expire at the beginning of 8 January. If the declaration is made at any time on a Friday, it will expire at the beginning of the following Friday.
+- (3) If this is a second or subsequent extension of a state of emergency, specify the time and date each previous extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 9: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
+
+<a id="DLM3140535"></a>
+
+### 10 Declaration terminating state of local emergency
+
+[Section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Civil Defence Emergency Management Act 2002
+
+I, \[*full name*\], terminate the state of local emergency declared at \[*specify time and date*\]<sup>†</sup> for \[*specify names of Civil Defence Emergency Management Group area, districts, or wards*\] owing to \[*describe emergency*\].
+
+The termination of the state of local emergency takes effect from the time and date of this declaration/from \[*specify time and date, which must not be later than the commencement of the seventh day after the date on which the state of local emergency was declared or last extended*\]\*.
+
+|  |
+| --- |
+| <sup>†</sup>Include times and dates of any extensions. |
+| \*Select one. |
+
+Declared by: \[*signature*\]
+
+Designation:
+
+*Select applicable designation.*
+
+- Person appointed and authorised by the Civil Defence Emergency Management Group to declare a state of local emergency for its area.
+- Representative of a member of the Civil Defence Emergency Management Group \[*select this designation where no appointed person is or is likely to be able to exercise the power to declare a state of local emergency*\].
+- Mayor of the district for which the state of local emergency is declared.
+- Elected member of the district for which the state of local emergency is declared (designated to act on behalf of the mayor when the mayor is absent).
+
+Time and date of declaration:
+
+###### Notes
+
+- (1) This declaration must be—
+  - (a) notified to the public immediately by any means of communication that are reasonably practicable in the circumstances; and
+  - (b) published in the *Gazette* as soon as practicable. It is recommended publication in the *Gazette* occur within 20 working days after the state of emergency is terminated.
+- (2) Calculating “the commencement of the seventh day after the date on which the state of local emergency was declared”: If the declaration was declared at any time on 1 January, it would expire at the beginning of 8 January. If the declaration was made at any time on a Friday, it would expire at the beginning of the following Friday.
+- (3) If any extension of the state of emergency was made, specify the time and date each extension was made, as well as the time and date the state of emergency was first declared.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 10: added, on 1 August 2010, by [regulation 6](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014708) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+
+</details>
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
@@ -253,9 +603,9 @@ Date of notification in *Gazette*: 2 May 2003.
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 August 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -265,7 +615,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -293,5 +643,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Defence Emergency Management Amendment Regulations 2010](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014712) (SR 2010/176)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
