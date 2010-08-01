@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 August 2010
 
 Michael Hardie Boys, Governor General
 
@@ -22,11 +22,11 @@ At Wellington this 19th day of August 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered in the New Zealand Customs.
+These regulations are administered by the New Zealand Customs.
 
 Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -38,7 +38,7 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 (1) These regulations may be cited as the Customs and Excise Regulations 1996.
 
-(2) These regulations shall come into force on the 1st day of October 1996.
+(2) These regulations shall come into force on the 1 October 1996.
 
 <a id="DLM220035"></a>
 
@@ -54,7 +54,13 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 (2) Expressions not defined in these regulations but defined in the Act have, in these regulations, the meanings so defined.
 
-(3) A reference in these regulations to a numbered form is a reference to a form so numbered in [Schedule 2](#DLM221607) to these regulations.
+(3) A reference in these regulations to a numbered form is a reference to a form so numbered in [Schedule 2](#DLM221607).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1) exclusive economic zone: amended, on 1 August 2006, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+
+</details>
 
 <a id="DLM220042"></a>
 
@@ -64,16 +70,16 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 #### 3 Working hours of Customs
 
-For the purposes of [regulation 4](#DLM220044) of these regulations,—
+For the purposes of [regulation 4](#DLM220044),—
 
-- (a) except as provided in paragraph (b) of this regulation, the working hours of the Customs shall be from 8.00 am to 5.00 pm on Monday to Friday, inclusive:
-- (b) the working hours of the Customs at a Customs airport shall be those determined from time to time in respect of that airport by the Chief Executive.
+- (a) except as provided in paragraph (b), the working hours of the Customs shall be from 8 am to 5 pm on Monday to Friday, inclusive:
+- (b) the working hours of the Customs at a Customs airport shall be those determined from time to time in respect of that airport by the chief executive.
 
 <a id="DLM220044"></a>
 
 #### 4 Charges for attendance of Customs officers outside working hours of Customs
 
-(1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the Chief Executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
+(1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
 
 - (a) for attendance on any day that is—
   - (i) a working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
@@ -83,7 +89,7 @@ For the purposes of [regulation 4](#DLM220044) of these regulations,—
 
 - (b) for attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $81.80 per hour or portion of an hour.
 
-(2) The Chief Executive may exempt any person or class of persons from the requirement to pay a charge under subclause (1) of this regulation.
+(2) The chief executive may exempt any person or class of persons from the requirement to pay a charge under subclause (1).
 
 (3) A minimum charge of $245.40 shall be payable for the attendance of any officer on any day that is—
 
@@ -97,7 +103,7 @@ For the purposes of [regulation 4](#DLM220044) of these regulations,—
 
 #### 5 Expenses of officers
 
-Where, in respect of any attendance for the purposes of the Act, any reasonable expenses are incurred or will be incurred by any Customs officer, the Chief Executive may require those expenses to be met by—
+Where, in respect of any attendance for the purposes of the Act, any reasonable expenses are incurred or will be incurred by any Customs officer, the chief executive may require those expenses to be met by—
 
 - (a) the person in charge of or owner of any craft, or an agent of such a person; or
 - (b) the importer; or
@@ -105,7 +111,7 @@ Where, in respect of any attendance for the purposes of the Act, any reasonable 
 - (d) the licensee of a Customs controlled area; or
 - (e) any other person concerned,—
 
-in respect of whom or in respect of whose business such attendance is, in the opinion of the Chief Executive, necessary.
+in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary.
 
 <a id="DLM220046"></a>
 
@@ -126,8 +132,7 @@ Areas used for the following purposes are required pursuant to [section 10(f)](h
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a): substituted, on 1 January 2004, by [section 127(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) of the Wine Act 2003 (2003 No 114).
-- Paragraph (a): substituted, on 20 May 2004, by [regulation 3](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254831) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
+- Regulation 6(a): substituted, on 20 May 2004, by [regulation 3](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254831) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
 
 </details>
 
@@ -161,13 +166,13 @@ Every Customs controlled area licence granted under the Act shall be in form 2.
 
 #### 10 Annual licence fees
 
-(1) The annual licence fee payable in respect of a Customs controlled area specified in [Schedule 1](#DLM221604) to these regulations shall be the amount specified in relation to that Customs controlled area in that Schedule.
+(1) The annual licence fee payable in respect of a Customs controlled area specified in [Schedule 1](#DLM221604) shall be the amount specified in relation to that Customs controlled area in that schedule.
 
-(2) Subject to subclause (3) of this regulation, the annual licence fee shall be payable on the 1st day of July in any year.
+(2) Subject to subclause (3), the annual licence fee shall be payable on 1 July in any year.
 
 (3) Where a licence is granted subject to the payment by the licensee of the prescribed annual licence fee, the prescribed annual licence fee, apportioned on a monthly basis for periods of less than 12 months, shall be paid within 5 working days after the date on which notice is given of the decision to grant the licence.
 
-(4) In any circumstance where a licence for a Customs controlled area is revoked or surrendered under the Act, the whole or part of the annual licence fee may be refunded, remitted, or waived by the Chief Executive.
+(4) In any circumstance where a licence for a Customs controlled area is revoked or surrendered under the Act, the whole or part of the annual licence fee may be refunded, remitted, or waived by the chief executive.
 
 (5) Where alternative amounts are shown in [Schedule 1](#DLM221604) for a fee payable in respect of any Customs controlled area, the fee is the lower amount if the total gross revenues obtained by the licensee, in the most recently completed fiscal year, from the sale of dutiable goods held in the Customs controlled area or areas did not exceed $200,000; in all other cases the fee is the higher amount.
 
@@ -189,7 +194,7 @@ No charges shall be made by the licensee of a Customs controlled area for the re
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 2A: inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -204,7 +209,7 @@ Every application for an area to be licensed as a CASE—
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 11A: inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -216,7 +221,7 @@ Every CASE licence granted under the Act must be in form 2B.
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 11B (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -240,8 +245,6 @@ Every CASE licence granted under the Act must be in form 2B.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c) and (d): substituted, on 19 December 2002, by [regulation 3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
-- Subclause (1)(e): inserted, on 19 December 2002, by [regulation 3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 - Regulation 12: substituted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
@@ -259,7 +262,7 @@ The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthu
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12A: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -276,7 +279,7 @@ The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthu
 - (e) a description of the cargo's attributes; and
 - (f) the place at which the cargo was first loaded for export, and if it was transhipped, the place or places at which it was transhipped; and
 - (g) the place at which the cargo is to be discharged, and if it is to be delivered elsewhere, the place of delivery; and
-- (h) the names and addresses of the consignors and consignees of the cargo, and any contact parties; and—
+- (h) the names and addresses of the consignors and consignees of the cargo, and any contact parties; and
 - (i) details of any packaging in which the cargo is packed; and
 - (j) the number of inward cargo reports intended to be given, and the names of the persons who will be giving them.
 
@@ -287,7 +290,7 @@ The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthu
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12B: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -308,13 +311,13 @@ The advance notice required under [section 21(1)(a)](https://github.com/joshmcar
   - (i) the person's full name, date of birth, gender, and nationality; and
   - (ii) an indication of whether the person's travel document is a passport or certificate of identity, the number and expiry date of the passport or certificate of identity, the state or organisation that issued it, and the city in which it was issued; and
   - (iii) the airport at which the person embarked on the aircraft; and
-  - (iv) whether the person is disembarking at the Customs place and, if not, the airport at which the person is expected to disembark; and—
+  - (iv) whether the person is disembarking at the Customs place and, if not, the airport at which the person is expected to disembark; and
 - (i) the crew ranking or rating of every crew member on the aircraft; and
 - (j) the Customs place or other place at which the aircraft is intended to depart from New Zealand, the aircraft's expected time of departure, and its intended place of overseas destination.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12C: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -331,7 +334,7 @@ The advance notice required under [section 21(1)(a)](https://github.com/joshmcar
 - (e) the ship or boat's originating port; and
 - (f) the next overseas port for which the ship or boat is destined; and
 - (g) the respective numbers of passengers and crew members on board the ship or boat; and
-- (h) the date and port at which the ship or boat's crew members signed on; and—
+- (h) the date and port at which the ship or boat's crew members signed on; and
 - (i) in respect of every passenger and crew member—
   - (i) the person's full name, date of birth, gender, and nationality, and status; and
   - (ii) the number of the person's passport or certificate of identity, the state or organisation that issued it, and the city in which it was issued; and
@@ -343,7 +346,7 @@ The advance notice required under [section 21(1)(a)](https://github.com/joshmcar
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -363,7 +366,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 (1) The following persons must pay an inward cargo transaction fee:
 
 - (a) every person who gives the Customs advance notice of the matters in [section 21(1)(a)(v) and (vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (which relate to cargo for discharge within New Zealand (whether commercial or non-commercial) and commercial cargo not intended for discharge within New Zealand):
-- (b) every person who lodges a document that the Chief Executive requires under [regulation 26(2)](#DLM220504) when—
+- (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
   - (ii) in relation to any 1 importer's goods, no duty is payable or the total duty payable is less than $50.
 
@@ -430,7 +433,7 @@ is exempt from the requirements of [sections 33(2)](https://github.com/joshmcart
 
 #### 17 Exemption from requirement to depart from Customs place and present outgoing baggage
 
-Any person who is on, or about to embark onto, a craft described in [regulation 16](#DLM220081) of these regulations is exempt from the requirements of [sections 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Any person who is on, or about to embark onto, a craft described in [regulation 16](#DLM220081) is exempt from the requirements of [sections 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM220083"></a>
 
@@ -459,12 +462,12 @@ All classes of goods for use or for consumption on board a craft, whether brough
 
 The conditions under which stores may be shipped free of duty, or under drawback of duty, are as follows:
 
-- (a) the stores shall be, in the opinion of the Chief Executive, appropriate in amount for the service of the craft, or for the use or consumption of passengers and crew on that craft; and
-- (b) the permission of the Chief Executive to ship such stores shall first be obtained by the person in charge of or the owner of the craft, or the agent thereof, and
+- (a) the stores shall be, in the opinion of the chief executive, appropriate in amount for the service of the craft, or for the use or consumption of passengers and crew on that craft; and
+- (b) the permission of the chief executive to ship such stores shall first be obtained by the person in charge of or the owner of the craft, or the agent thereof, and
 - (c) the stores shall be entered for export; and
 - (d) a receipt for all stores for craft received on board a craft shall be given by or on behalf of the person in charge of the craft, who shall, on demand, satisfy the Customs that specified stores have actually been shipped, or fitted into the craft; and
 - (e) the stores shall be shipped—
-  - (i) on craft about to depart (directly or otherwise) for any country outside New Zealand, or subject to the approval of the Chief Executive in each case, for any of the following places:
+  - (i) on craft about to depart (directly or otherwise) for any country outside New Zealand, or subject to the approval of the chief executive in each case, for any of the following places:
     - (A) the Antipodes Islands:
     - (B) the Auckland Islands:
     - (C) the Bounty Islands:
@@ -473,8 +476,8 @@ The conditions under which stores may be shipped free of duty, or under drawback
     - (F) Antarctica; or
   - (ii) on the following craft, or classes of craft, departing from and returning to any port in New Zealand without going to any country outside New Zealand, namely—
     - (A) warships:
-    - (B) seagoing vessels, not being warships, engaged solely under naval control in operations as may be approved by the Chief Executive:
-    - (C) fishing vessels, as may be approved by the Chief Executive.
+    - (B) seagoing vessels, not being warships, engaged solely under naval control in operations as may be approved by the chief executive:
+    - (C) fishing vessels, as may be approved by the chief executive.
 
 <a id="DLM220087"></a>
 
@@ -482,10 +485,10 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 (1) The conditions under which stores are subject to duty are as follows:
 
-- (a) where goods are entered as stores in accordance with [regulation 19](#DLM220086) of these regulations, but are not shipped on the designated craft or where no evidence of such shipment is produced to the satisfaction of the Chief Executive; or
-- (b) where stores, whether imported or shipped in New Zealand, are used or consumed in excess of the quantity approved by the Chief Executive for use on the craft while in New Zealand.
+- (a) where goods are entered as stores in accordance with [regulation 19](#DLM220086), but are not shipped on the designated craft or where no evidence of such shipment is produced to the satisfaction of the chief executive; or
+- (b) where stores, whether imported or shipped in New Zealand, are used or consumed in excess of the quantity approved by the chief executive for use on the craft while in New Zealand.
 
-(2) Stores described in subclause (1) of this regulation shall be entered for home consumption and duty paid accordingly.
+(2) Stores described in subclause (1) shall be entered for home consumption and duty paid accordingly.
 
 <a id="DLM220088"></a>
 
@@ -493,7 +496,7 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 3A : inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -503,14 +506,14 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 A person who is required to give the Customs access to information under [section 38D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must provide the Customs with electronic access to the required information in a way that—
 
-- (a) enables the Customs to access the information from within New Zealand without the need to make an inter-national connection; and
+- (a) enables the Customs to access the information from within New Zealand without the need to make an international connection; and
 - (b) allows for a physical connection—
   - (i) with any Customs electronic system used for the purpose of viewing the required information; and
   - (ii) that enables the Customs to view the information directly from a location designated by the Customs for that purpose.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 20A: inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -527,7 +530,7 @@ A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 20B : inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -543,8 +546,8 @@ The time within which entry of goods to which section [39(1)](https://github.com
 
 - (a) in the case of goods imported by sea, not more than 5 days before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
 - (b) in the case of goods imported by air, not more than 1 day before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
-- (c) in the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047) of these regulations, within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
-- (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the Chief Executive in rules made under [section 288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
+- (c) in the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047), within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
+- (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the chief executive in rules made under [section 288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
 
 <a id="DLM220096"></a>
 
@@ -568,12 +571,12 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been passed in accordance with the Act,—
 
 - (a) in the case of an entry for home consumption, when the Customs computerised entry processing system debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
-- (b) in the case of an entry of goods deemed to have been made in accordance with regulation [26](#DLM220504) of these regulations, when entry is deemed to have been made according to that regulation; and
+- (b) in the case of an entry of goods deemed to have been made in accordance with regulation [26](#DLM220504), when entry is deemed to have been made according to that regulation; and
 - (c) in any other case, when a delivery order message is generated by the Customs.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c): substituted, on 1 December 2004, by [regulation 7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 24(c): substituted, on 1 December 2004, by [regulation 7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -585,8 +588,8 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 - (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 - (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
-- (c) lodges a document required by the Chief Executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
-- (d) gives security for goods that the Chief Executive is satisfied have been temporarily imported in accordance with [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+- (c) lodges a document required by the chief executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
+- (d) gives security for goods that the chief executive is satisfied have been temporarily imported in accordance with [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -640,10 +643,10 @@ The following goods or classes of goods are exempt from the requirements of [sec
 - (d) a military craft forming part of the armed services of any foreign country:
 - (e) any New Zealand owned or registered craft, not being imported as cargo, that has previously been entered for home consumption:
 - (f) any craft built in New Zealand, not being imported as cargo, that has not previously been entered for export:
-- (g) any stores to which [regulation 18](#DLM220085) of these regulations applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the Chief Executive:
-- (h) the following goods subject to the condition that the importer enters into and complies with such convenants as may be required by the Chief Executive:
+- (g) any stores to which [regulation 18](#DLM220085) applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the chief executive:
+- (h) the following goods subject to the condition that the importer enters into and complies with such convenants as may be required by the chief executive:
   - (i) any bulk cargo containers and accessories therefor, including clip-on refrigerator units:
-  - (ii) any pallet that has a value of less than $100 and is imported laden; provided that the Chief Executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
+  - (ii) any pallet that has a value of less than $100 and is imported laden; provided that the chief executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
   - (iii) any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under [section 47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been granted:
   - (iv) any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
   - (v) any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
@@ -651,7 +654,7 @@ The following goods or classes of goods are exempt from the requirements of [sec
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
-  - (iii) the importer complies with any requirement of the Chief Executive for the lodgement of any document (not being an entry) in respect of those goods.
+  - (iii) the importer complies with any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods.
 
 <a id="DLM220504"></a>
 
@@ -665,12 +668,14 @@ The following goods or classes of goods are exempt from the requirements of [sec
   - (ii) the goods are lawfully removed from a Customs controlled area:
 - (c) goods the total value of which is less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
 
-(2) Notwithstanding paragraph (c) of subclause (1) of this regulation, where the Chief Executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the Chief Executive.
+(2) Notwithstanding paragraph (c) of subclause (1), where the chief executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b): amended, on 1 August 1999, by [regulation 2](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 .
-- Subclause (1)(b): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Regulation 26(1)(b): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Regulation 26(1)(b): amended, on 1 August 1999, by [regulation 2](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
+- Regulation 26(1)(b)(i): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Regulation 26(1)(b)(i): amended, on 1 August 1999, by [regulation 2(b)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
 
 </details>
 
@@ -747,7 +752,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 - (a) bona fide gifts to persons resident outside New Zealand:
 - (b) trade samples supplied without charge to persons resident outside New Zealand:
 - (c) passenger's baggage and effects except—
-  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047) of these regulations; or
+  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047); or
   - (ii) goods subject to a claim for a drawback of duty:
 - (d) goods exported by diplomatic missions:
 - (e) film and video tape exported for use overseas and return to New Zealand:
@@ -756,14 +761,14 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 - (h) goods sent by parcel post for repair and return:
 - (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
 - (j) any goods having an FOB value not exceeding $1,000 and not being—
-  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047) of these regulations; or
+  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047); or
   - (ii) goods subject to a claim for a drawback of duty.
 
-(2) Any goods to which subclause (1) of this regulation applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
+(2) Any goods to which subclause (1) applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -776,7 +781,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 (2) The document is—
 
 - (a) a document that—
-  - (i) the Chief Executive requires to support an out-ward report under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
+  - (i) the chief executive requires to support an out-ward report under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
   - (ii) relates to cargo on the craft in respect of which the outward report is made; or
 - (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
@@ -818,7 +823,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 #### 30 Notification of rates of exchange
 
-The determinations of the fair rates of exchange of foreign currency made by the Chief Executive pursuant to [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be notified in a New Zealand Customs Service publication.
+The determinations of the fair rates of exchange of foreign currency made by the chief executive pursuant to [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be notified in a New Zealand Customs Service publication.
 
 <a id="DLM220521"></a>
 
@@ -913,6 +918,8 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 **factory cost** means the sum of the total expenditure on originating and non-originating materials, the allowable expenditure on labour and factory overheads, and the cost of inner containers
 
+- is determined in accordance with [regulation 34](#DLM220585)
+
 **fungible goods or fungible materials** means goods or materials that are interchangeable for commercial purposes and whose properties are essentially identical and between which it is impractical to differentiate by mere visual examination
 
 **generally accepted accounting principles** means principles with respect to the recording of revenues, expenses, costs, assets, and liabilities, the disclosure of information, and the preparation of financial statements, being principles that reflect the recognised consensus, or that have substantial authoritative support, in Australia and that may encompass broad guidelines of general application as well as detailed standards, practices, and procedures
@@ -971,6 +978,8 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 **production** means growing, farming, breeding, capturing, gathering, collecting, extracting, raising, mining, harvesting, fishing for, trapping, hunting, manufacturing, processing, assembling, or disassembling goods
 
+**qualifying area content** means
+
 **qualifying expenditure** means—
 
 - (a) total expenditure on originating materials; and
@@ -990,6 +999,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 32 **adjusted value**: substituted, on 13 December 2007, by [regulation 4(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vi)(G): revoked, on 22 October 2009, by [regulation 4(1)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
@@ -1009,14 +1019,6 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xxi): inserted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- **factory or works**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **factory or works cost**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **factory or works cost**: inserted, on 15 January 2004, by [regulation 3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **manufacturer**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **materials**: amended, on 15 January 2004, by [regulation 3(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **principal manufacturer**: inserted, on 15 January 2004, by [regulation 3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- **qalifying area content**: amended, on 15 January 2004, by [regulation 3(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1034,7 +1036,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - (d) goods that are wholly manufactured in the territory of either or both parties from 1 or more of the following:
   - (i) unmanufactured raw products:
   - (ii) materials wholly manufactured in the territory of either or both parties:
-  - (iii) materials that have been imported (from a place outside the territories of the parties), and that the Chief Executive has determined, for the purposes of Article 3(1)(c)(ii)(III) of ANZCERTA, to be manufactured raw materials:
+  - (iii) materials that have been imported (from a place outside the territories of the parties), and that the chief executive has determined, for the purposes of Article 3(1)(c)(ii)(III) of ANZCERTA, to be manufactured raw materials:
 - (e) goods imported from Australia before 1 January 2012 that meet the following conditions:
   - (i) the last process in the manufacture of the goods was performed in Australia; and
   - (ii) the regional value content of the goods is not less than 50% based on the factory cost method:
@@ -1044,12 +1046,8 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(i)(C): amended, on 15 January 2004, by [regulation 4(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b)(ii) and (c)(ii): amended, on 15 January 2004, by [regulation 4(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c)(ii)(A): substituted, on 15 January 2004, by [regulation 4(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulation 33: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 33(2): substituted, on 13 December 2007, by [regulation 5](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034942) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Subclause (2)(a): revoked, on 15 January 2004, by [regulation 4(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1068,22 +1066,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1): amended, on 15 January 2004, by [regulation 5(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(a): substituted, on 15 January 2004, by [regulation 5(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b): amended, on 15 January 2004, by [regulation 5(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b)(i): amended, on 15 January 2004, by [regulation 5(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b)(ii): amended, on 15 January 2004, by [regulation 5(5)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b)(ii)(H): amended, on 15 January 2004, by [regulation 5(6)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c): amended, on 15 January 2004, by [regulation 5(7)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c)(ix): amended, on 15 January 2004, by [regulation 5(8)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c)(xii): amended, on 15 January 2004, by [regulation 5(9)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c)(xii): amended, on 15 January 2004, by [regulation 5(9)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(c)(xv): amended, on 15 January 2004, by [regulation 5(10)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(d): amended, on 15 January 2004, by [regulation 5(11)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (2)(h): amended, on 15 January 2004, by [regulation 5(12)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (2)(i): revoked, on 15 January 2004, by [regulation 5(13)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclauses (3) and (4): amended, on 15 January 2004, by [regulation 5(14)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 34: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1098,7 +1081,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 35: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 35 heading: amended, on 22 October 2009, by [regulation 5(1)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 35: amended, on 22 October 2009, by [regulation 5(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 35(a): amended, on 1 January 2010, by [regulation 4](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552307) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
@@ -1118,12 +1101,13 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 | RVC = | AV − VNM | × 100 |
 | AV |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content, expressed as a percentage |
-| AV | is the adjusted value |
-| VNM | is the value of non-originating materials (not including materials that are self-produced) that are acquired and used or consumed by the producer in the production of the goods. |
+where—
+
+*RVC* is the regional value content, expressed as a percentage
+
+*AV* is the adjusted value
+
+*VNM* is the value of non-originating materials (not including materials that are self-produced) that are acquired and used or consumed by the producer in the production of the goods.
 
 (2) In any case where [Schedule 7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-up method, the value of that content is calculated as follows:
 
@@ -1132,12 +1116,13 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 | RVC = | VOM | × 100 |
 | AV |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content, expressed as a percentage |
-| AV | is the adjusted value |
-| VOM | is the value of originating materials that are acquired or self-produced, and used or consumed by the producer in the production of the goods. |
+where—
+
+*RVC* is the regional value content, expressed as a percentage
+
+*AV* is the adjusted value
+
+*VNM* is the value of originating materials that are acquired or self-produced, and used or consumed by the producer in the production of the goods.
 
 (3) In any case where Schedule [7](#DLM221977) requires the regional value content of specified goods to be calculated by the factory cost method or for the purposes of calculating the regional value content of goods by that method under [regulation 33(2)(c)](#DLM220579) or (e)(ii), the value of that content is calculated as follows:
 
@@ -1146,16 +1131,17 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 | RVC = | QE | × 100 |
 | FC |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content, expressed as a percentage |
-| QE | is the qualifying expenditure on the goods |
-| FC | is the factory cost of producing the goods. |
+where—
+
+*RVC* is the regional value content, expressed as a percentage
+
+*QE* is the qualifying expenditure on the goods
+
+*FC* is the factory cost of producing the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 36: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 36(1): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 36(2): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 36(3): amended, on 22 October 2009, by [regulation 6](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337531) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
@@ -1168,18 +1154,18 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 (1) This regulation applies in cases where these regulations require a regional value content of at least 50% based on the factory cost method.
 
-(2) The Chief Executive may state in writing that the Chief Executive is satisfied that the following circumstances exist:
+(2) The chief executive may state in writing that the chief executive is satisfied that the following circumstances exist:
 
 - (a) the regional value content of particular goods from Australia is 48% or more, but less than 50%; and
 - (b) the regional value content of those goods would be at least 50% if an unforeseen circumstance had not occurred; and
 - (c) the situation caused by the unforeseen circumstance is unlikely to continue.
 
-(3) When the Chief Executive makes a statement under subclause (2), the following goods are deemed to have a regional value content of at least 50%:
+(3) When the chief executive makes a statement under subclause (2), the following goods are deemed to have a regional value content of at least 50%:
 
 - (a) the goods in respect of which the statement was made:
 - (b) any similar goods in a subsequent shipment that are also affected by the unforeseen circumstance described under subclause (2)(b).
 
-(4) The Chief Executive may at any time amend or revoke any statement made under subclause (2) to reflect changed circumstances.
+(4) The chief executive may at any time amend or revoke any statement made under subclause (2) to reflect changed circumstances.
 
 (5) For the purposes of subclause (3), **similar goods**, in relation to goods in a particular shipment, means goods that—
 
@@ -1188,7 +1174,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 37: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1220,13 +1206,8 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1): substituted, on 15 January 2004, by [regulation 7(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulation 38: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 38(1)(a): substituted, on 13 December 2007, by [regulation 7](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034948) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Subclause (2): amended, on 15 January 2004, by [regulation 7(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (3): substituted, on 15 January 2004, by [regulation 7(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (4): amended, on 15 January 2004, by [regulation 7(4)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (4): amended, on 15 January 2004, by [regulation 7(4)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1244,7 +1225,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1261,7 +1242,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39A : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1277,7 +1258,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39B : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39B(1): amended, on 13 December 2007, by [regulation 8](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034949) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1292,7 +1273,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39C : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39C(2): amended, on 22 October 2009, by [regulation 7](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337533) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
@@ -1303,13 +1284,13 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 (1) An importer may claim preferential treatment for goods from Australia on the basis of a declaration of the exporter of the goods.
 
-(2) The Chief Executive may require an importer to submit a declaration, or to arrange for the exporter to submit a declaration, that gives the reasons why the goods qualify as originating goods, including any relevant information about costs and production.
+(2) The chief executive may require an importer to submit a declaration, or to arrange for the exporter to submit a declaration, that gives the reasons why the goods qualify as originating goods, including any relevant information about costs and production.
 
 (3) The declaration may be provided in electronic form.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39D : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39D(2): amended, on 13 December 2007, by [regulation 9](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034950) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1330,7 +1311,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39E : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39E(2): amended, on 13 December 2007, by [regulation 10](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034951) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1339,7 +1320,7 @@ Goods wholly or partly produced from non-originating materials are taken to be o
 
 #### 39F Verification of origin
 
-To determine whether goods imported into New Zealand from Australia qualify as originating goods, the Chief Executive may verify any claims made for tariff preference by taking any 1 or more of the following actions:
+To determine whether goods imported into New Zealand from Australia qualify as originating goods, the chief executive may verify any claims made for tariff preference by taking any 1 or more of the following actions:
 
 - (a) requesting relevant information from any or all of the following:
   - (i) the importer:
@@ -1350,7 +1331,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39F : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39F: amended, on 13 December 2007, by [regulation 11(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 39F(a)(ii): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 39F(b): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
@@ -1361,7 +1342,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 #### 39G Decision on origin
 
-(1) If the Chief Executive is satisfied, under [regulation 39D](#DLM220731) or [39F](#DLM220735), that goods are originating goods, the Chief Executive must grant the claim for preferential treatment for the goods.
+(1) If the chief executive is satisfied, under [regulation 39D](#DLM220731) or [39F](#DLM220735), that goods are originating goods, the chief executive must grant the claim for preferential treatment for the goods.
 
 (2) Preferential treatment may be denied if the importer fails to comply with a requirement imposed by or under these regulations.
 
@@ -1370,7 +1351,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 <details><summary>Amendment history</summary>
 
 - Regulation 39G: substituted, on 13 December 2007, by [regulation 12](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034953) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39G : inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1392,11 +1373,11 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-  Provided that with respect to specific goods, the Chief Executive may determine that the expenditure shall be less than half of the factory or works cost of the goods in their finished state.
+provided that with respect to specific goods, the chief executive may determine that the expenditure shall be less than half of the factory or works cost of the goods in their finished state.
 
-(2) Subclause (1) of this regulation applies only in respect of goods exported directly from Canada to New Zealand, without entering the commerce of another country after shipment from Canada and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+(2) Subclause (1) applies only in respect of goods exported directly from Canada to New Zealand, without entering the commerce of another country after shipment from Canada and before importation into New Zealand unless the chief executive otherwise permits and subject to such conditions as the chief executive in any case approves.
 
-(3) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
+(3) For the purposes, the factory or works cost of any article shall be the sum of the following items:
 
 - (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
 - (b) manufacturing wages:
@@ -1422,69 +1403,46 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <a id="DLM220742"></a>
 
-#### 41 Malaysia
+#### 41 Originating goods
 
-(1) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of Malaysia, namely—
+Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Malaysia if the goods meet all applicable requirements set out in the following provisions of the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009:
 
-- (a) goods wholly the produce of Malaysia:
-- (b) goods wholly manufactured in Malaysia from unmanufactured raw matenals:
-- (c) goods partly manufactured in Malaysia, subject to the following conditions:
-  - (i) that the process last performed in the manufacture of the goods was performed in Malaysia; and
-  - (ii) that in respect of the goods, the expenditure—
-    - (A) in material that is of Malaysian origin; or
-    - (B) in other items of factory or works cost (as defined in this regulation) incurred in Malaysia, or
-    - (C) partly in such material and partly in such other items as aforesaid,—
+- (a) Chapter 3; and
+- (b) Annex 2; and
+- (c) the headnote to Annex 2; and
+- (d) the appendix to the headnote to Annex 2; and
+- (e) Annex 3.
 
-    is not less than half of the factory or works cost of the goods in their finished state.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) of this regulation applies only in respect of goods exported directly from Malaysia to New Zealand, without entering the commerce of another country after shipment from Malaysia and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+- Regulation 41: substituted, on 1 August 2010, by [regulation 4](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055314) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010 (SR 2010/192).
 
-(3) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
-
-- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) manufacturing wages:
-- (c) factory overhead expenses, namely—
-  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) cost of containers other than the outside package.
-
-(4) In calculating the factory or works cost in subclause (3) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
-
-- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) royalties payable in respect of the finished goods:
-- (c) the cost of outside packages or any cost of packing the goods into them:
-- (d) administrative and general office expenses:
-- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) any other charges incurred after the completion of the manufacture of the goods.
+</details>
 
 ### Provisions relating to the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands
 
 <a id="DLM220744"></a>
 
-#### 42 United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands (Group I)
+#### 42 United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands (Group 1)
 
-(1) For the purposes of this regulation, the expression **Group I** means the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands.
+(1) For the purposes, the expression **Group 1** means the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands.
 
-(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or the manufacture of the countries included in Group I namely—
+(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or the manufacture of the countries included in Group 1 namely—
 
-- (a) goods wholly the produce of one or more of the countries included in Group I:
-- (b) goods wholly manufactured in one or more of the countries included in Group I from unmanufactured raw materials:
-- (c) goods partly manufactured in one or more of the countries included in Group I subject to the following conditions:
-  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group I; and
+- (a) goods wholly the produce of one or more of the countries included in Group 1:
+- (b) goods wholly manufactured in one or more of the countries included in Group 1 from unmanufactured raw materials:
+- (c) goods partly manufactured in one or more of the countries included in Group 1 subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group 1; and
   - (ii) that in respect of the goods, the expenditure—
-    - (A) in material that is the origin of one or more countries included in Group I; or
-    - (B) in other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group I; or
+    - (A) in material that is the origin of 1 or more countries included in Group 1; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group 1; or
     - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-(3) Subclause (1) of this regulation applies only in respect of goods exported directly from a country in Group I to New Zealand, without entering the commerce of another country (other than a country also listed in Group I) after shipment from that country and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+(3) Subclause (1) applies only in respect of goods exported directly from a country in Group 1 to New Zealand, without entering the commerce of another country (other than a country also listed in Group 1) after shipment from that country and before importation into New Zealand unless the chief executive otherwise permits and subject to such conditions as the chief executive in any case approves.
 
-(4) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
+(4) For the purposes, the factory or works cost of any article shall be the sum of the following items:
 
 - (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
 - (b) manufacturing wages:
@@ -1497,7 +1455,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
 - (d) cost of containers other than the outside package.
 
-(5) In calculating the factory or works cost in subclause (4) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(5) In calculating the factory or works cost in subclause (4), and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
 - (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
 - (b) royalties payable in respect of the finished goods:
@@ -1510,41 +1468,41 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <details><summary>Amendment history</summary>
 
-- This heading: substituted, on 1 July 2001, by [regulation 3](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29990) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110). It previously read: “Provisions relating to less and least developed countries”.
+- Heading: substituted, on 1 July 2001, by [regulation 3](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29990) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
 
 </details>
 
 <a id="DLM220748"></a>
 
-#### 43 Less developed countries (Group II)
+#### 43 Less developed countries (Group 2)
 
-(1) For the purposes of this regulation, **Group II** means the group of countries consisting of the countries declared to be less developed countries for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
+(1) For the purposes, **Group 2** means the group of countries consisting of the countries declared to be less developed countries for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
 
-(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of the countries included in Group II, namely—
+(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of the countries included in Group 2, namely—
 
-- (a) the following goods wholly obtained in any of the countries included in Group II:
-  - (i) mineral products extracted from its soil or from its sea bed:
+- (a) the following goods wholly obtained in any of the countries included in Group 2:
+  - (i) mineral products extracted from its soil or from its seabed:
   - (ii) vegetable products harvested there:
   - (iii) live animals born and raised there:
   - (iv) products obtained there from live animals:
   - (v) products obtained by hunting or fishing conducted there:
   - (vi) products of sea fishing and other products taken from the sea by its vessels:
-  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi) of this paragraph:
+  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi):
   - (viii) used articles collected there fit only for the recovery of raw materials:
   - (ix) waste and scrap resulting from manufacturing operations conducted there:
-  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix) of this paragraph:
-- (b) goods partly manufactured in the countries included in Group II subject to the following conditions:
-  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group II; and
+  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix):
+- (b) goods partly manufactured in the countries included in Group 2 subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group 2; and
   - (ii) that in respect of the goods, the expenditure—
-    - (A) in material that is the origin of one or more countries included in Group II or of New Zealand; or
-    - (B) in other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group II or in New Zealand; or
+    - (A) in material that is the origin of 1 or more countries included in Group 2 or of New Zealand; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group 2 or in New Zealand; or
     - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-(3) Subclause (2) of this regulation applies only in respect of goods exported directly from a country in Group II to New Zealand, without entering the commerce of another country (other than a country also listed in Group II) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to such conditions as he or she in any case approves.
+(3) Subclause (2) applies only in respect of goods exported directly from a country in Group 2 to New Zealand, without entering the commerce of another country (other than a country also listed in Group 2) after shipment from that country and before importation into New Zealand, unless the chief executive otherwise permits and subject to such conditions as he or she in any case approves.
 
-(4) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
+(4) For the purposes, the factory or works cost of any article shall be the sum of the following items:
 
 - (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
 - (b) manufacturing wages:
@@ -1557,7 +1515,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
 - (d) cost of containers other than the outside package.
 
-(5) In calculating the factory or works cost in subclause (4) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(5) In calculating the factory or works cost in subclause (4), and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
 - (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
 - (b) royalties payable in respect of the finished goods:
@@ -1568,23 +1526,29 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <details><summary>Amendment history</summary>
 
-- The heading: amended, on 1 July 2001, by [regulation 4(1)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
-- Subclause (1): substituted, on 1 July 2001, by [regulation 4(2)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- Regulation 43 heading: amended, on 1 July 2001, by [regulation 4(1)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- Regulation 43(1): substituted, on 1 July 2001, by [regulation 4(2)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
 
 </details>
 
 ### Provisions relating to least developed countries
 
+<details><summary>Amendment history</summary>
+
+- Heading : inserted, on 1 July 2001, by [regulation 5](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29994) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+
+</details>
+
 <a id="DLM220753"></a>
 
-#### 43A Least developed countries (Group III)
+#### 43A Least developed countries (Group 2)
 
-(1) For the purposes of this regulation, **Group III** means the group of countries consisting of the countries declared to be least developed countries for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
+(1) For the purposes, **Group 2** means the group of countries consisting of the countries declared to be least developed countries for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
 
-(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of the countries included in Group III:
+(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of the countries included in Group 2I:
 
-- (a) the following goods wholly obtained in any of the countries included in Group III:
-  - (i) mineral products extracted from its soil or from its sea bed:
+- (a) the following goods wholly obtained in any of the countries included in Group 2I:
+  - (i) mineral products extracted from its soil or from its seabed:
   - (ii) vegetable products harvested there:
   - (iii) live animals born and raised there:
   - (iv) products obtained there from live animals:
@@ -1594,16 +1558,16 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (viii) used articles collected there that are fit only for the recovery of raw materials:
   - (ix) waste and scrap resulting from manufacturing operations conducted there:
   - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix):
-- (b) goods partly manufactured in the countries included in Group III, subject to the following conditions:
-  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group III; and
+- (b) goods partly manufactured in the countries included in Group 2I, subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group 2I; and
   - (ii) that, in respect of the goods, the expenditure for the following is not less than half of the factory or works cost of the goods in their finished state:
-    - (A) expenditure in material that is the origin of 1 or more countries included in Group III or of New Zealand; or
-    - (B) expenditure in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group III or in New Zealand; or
+    - (A) expenditure in material that is the origin of 1 or more countries included in Group 2I or of New Zealand; or
+    - (B) expenditure in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group 2I or in New Zealand; or
     - (C) expenditure partly in any material referred to in subsubparagraph (A) and partly in any other items referred to in subsubparagraph (B).
 
-(3) Subclause (2) applies only to goods exported directly from a country in Group III to New Zealand without entering the commerce of another country (other than a country also included in Group III) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to any conditions that he or she in any case approves.
+(3) Subclause (2) applies only to goods exported directly from a country in Group 2I to New Zealand without entering the commerce of another country (other than a country also included in Group 2I) after shipment from that country and before importation into New Zealand, unless the chief executive otherwise permits and subject to any conditions that he or she in any case approves.
 
-(4) For the purposes of this regulation, the factory or works cost of any article must be the sum of the following items:
+(4) For the purposes, the factory or works cost of any article must be the sum of the following items:
 
 - (a) the cost of materials as received into the factory, excluding customs duty or excise duty or other duties paid or payable for those materials:
 - (b) manufacturing wages:
@@ -1627,17 +1591,17 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A and the preceding heading: inserted, on 1 July 2001, by [clause 5](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29994) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- Regulation 43A : inserted, on 1 July 2001, by [regulation 5](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29994) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
 
 </details>
 
-### Provisions relating to Forum Island countries
+### Provisions relating to Forum Island Countries
 
 <a id="DLM220757"></a>
 
 #### 44 Interpretation
 
-In [regulations 45 to 51](#DLM220776) of these regulations, unless the context otherwise requires,—
+In [regulations 45 to 51](#DLM220776), unless the context otherwise requires,—
 
 **factory or works** means the place in a Forum Island Country where the last process in the manufacture of the goods was performed
 
@@ -1646,19 +1610,9 @@ In [regulations 45 to 51](#DLM220776) of these regulations, unless the context o
 - (a) that either—
   - (i) is incurred directly by the manufacturer in the production of the goods; or
   - (ii) can reasonably be allocated to the production of the goods; and
-- (b) is determined in accordance with [regulation 46](#DLM220777) of these regulations:
+- (b) is determined in accordance with [regulation 46](#DLM220777):
 
-**forum Island Country** means any of—
-
-- (a) the Cook Islands:
-- (b) Fiji:
-- (c) Kiribati:
-- (d) Niue:
-- (e) Papua New Guinea:
-- (f) the Solomon Islands:
-- (g) Tonga:
-- (h) Tuvalu:
-- (i) Western Samoa:
+**Forum Island Country** means a country (other than New Zealand or Australia) for which the South Pacific Regional Trade and Economic Co-operation Agreement is for the time being in force
 
 **inner containers**—
 
@@ -1670,11 +1624,11 @@ In [regulations 45 to 51](#DLM220776) of these regulations, unless the context o
 **materials**—
 
 - (a) means all inputs into the manufacturing process (other than materials treated as overheads) used or consumed in the production of the finished goods, in the form in which they are received at the factory or works; and
-- (b) includes unmanufactured raw products:
+- (b) includes unmanufactured raw products
 
 **other duties** includes sales tax, goods and services tax, anti-dumping duty and countervailing duty
 
-**qualifying area content**, in relation to any goods, means the expenditure by the manufacturer on the items specified in [regulation 45(1)(b)(ii)](#DLM220776) of these regulations
+**qualifying area content**, in relation to any goods, means the expenditure by the manufacturer on the items specified in [regulation 45(1)(b)(ii)](#DLM220776)
 
 **unmanufactured raw product**—
 
@@ -1682,13 +1636,19 @@ In [regulations 45 to 51](#DLM220776) of these regulations, unless the context o
   - (i) a product of any farm, mine, forest, fishery, or similar activity; and
   - (ii) a product that is in its natural form or has undergone such basic processing as is customarily required to prepare the product for marketing in substantial volume in international trade; and
 - (b) without limiting the generality of paragraph (a) of this definition, includes—
-  - (i) animals
+  - (i) animals:
   - (ii) bones, hides, skins, and any other part of any animal:
   - (iii) greasy wool and scoured wool:
   - (iv) plants and parts of plants, including (without limitation) raw cotton, fruit, nuts, vegetables, grains, seeds (cleaned and graded), and green coffee beans:
   - (v) logs of timber with branches removed but otherwise unworked:
   - (vi) minerals in their natural form and ores:
   - (vii) crude petroleum.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44 **Forum Island Country**: substituted, on 21 October 1999, by [regulation 2](../1999/309-customs-and-excise-amendment-regulations-no-2-1999.md#DLM293945) of the Customs and Excise Amendment Regulations (No 2) 1999 (SR 1999/309).
+
+</details>
 
 <a id="DLM220776"></a>
 
@@ -1703,23 +1663,23 @@ In [regulations 45 to 51](#DLM220776) of these regulations, unless the context o
   - (iv) products obtained there from live animals:
   - (v) products obtained by hunting or fishing conducted there:
   - (vi) products of sea fishing and other products taken from the sea by its vessels:
-  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi) of this paragraph:
+  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi) :
   - (viii) used articles collected there fit only for the recovery of raw materials:
   - (ix) waste and scrap resulting from manufacturing operations conducted there:
-  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix) of this paragraph:
+  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix):
 - (b) goods partly manufactured in any Forum Island Country, subject to the following conditions:
   - (i) that the last process in the manufacture of the goods was performed in a Forum Island Country; and
-  - (ii) that, in respect of the goods, and subject to [regulations 47 to 50](#DLM220778) of these regulations, the expenditure by the manufacturer—
-    - (A) on labour and factory overheads (as defined in [regulation 46](#DLM220777) of these regulations) incurred in a Forum island Country, or in New Zealand, or in a Forum Island Country and New Zealand; or
-    - (B) on qualifying materials (as defined in [regulation 47](#DLM220778) of these regulations), or
-    - (C) on qualifying inner containers (as defined in [regulation 48](#DLM220779) of these regulations); or
+  - (ii) that, in respect of the goods, and subject to [regulations 47 to 50](#DLM220778), the expenditure by the manufacturer—
+    - (A) on labour and factory overheads (as defined in [regulation 46](#DLM220777)) incurred in a Forum island Country, or in New Zealand, or in a Forum Island Country and New Zealand; or
+    - (B) on qualifying materials (as defined in [regulation 47](#DLM220778)); or
+    - (C) on qualifying inner containers (as defined in [regulation 48](#DLM220779)); or
     - (D) partly on such materials and partly on such other items of factory or works cost (including inner containers) as aforesaid,—
 
-    is not less than 50 percent of the factory or works cost of the goods in their finished state.
+    is not less than 50% of the factory or works cost of the goods in their finished state.
 
-(2) Notwithstanding paragraph (b) of subclause (1) of this regulation,—
+(2) Notwithstanding paragraph (b) of subclause (1),—
 
-- (a) with respect to any specific goods (being goods referred to in paragraph (b) of subclause (1)), the Chief Executive may determine that the expenditure referred to in that paragraph shall be less than 50 percent of the factory or works cost of the goods in their finished state:
+- (a) with respect to any specific goods (being goods referred to in paragraph (b) of subclause (1)), the chief executive may determine that the expenditure referred to in that paragraph shall be less than 50% of the factory or works cost of the goods in their finished state:
 - (b) with respect to any goods (being goods referred to in that paragraph (b)) that are classified in the Tariff under the following Tariff headings, Tariff sub-headings, or Tariff items, namely,—
   - (i) 3926.20.22, 3926.20.31, 3926.20.41, 3926.20.61:
   - (ii) 4015.90,00:
@@ -1727,32 +1687,32 @@ In [regulations 45 to 51](#DLM220776) of these regulations, unless the context o
   - (iv) 61.01, 61.02, 61.03, 61.04, 61.05, 61.06, 61.07, 61.08, 61.09, 61.10, 61.11, 61.12, 61.13, 61.14, 61.15:
   - (v) 62.01, 62.02, 62.03, 62.04, 62.05, 62.06, 62.07, 62.08, 62.09, 62.10, 62.11, 62.12,—
 
-  the reference in that provision to 50 percent shall be read as a reference to 45 percent.
+  the reference in that provision to 50% shall be read as a reference to 45%.
 
 (3) Where—
 
-- (a) a qualifying material is an unmanufactured raw product of Australia (within the meaning of [regulation 32](#DLM220524) of these regulations); or
-- (b) a qualifying material is wholly manufactured in Australia from unmanufactured raw products of Australia or New Zealand (within the meaning of regulation [35](#DLM220702) of these regulations); or
-- (c) the last process in the manufacture of a qualifying material occurred in Australia and [regulation 35(c)(i)](#DLM220702) of these regulations applies to that material,—
+- (a) a qualifying material is an unmanufactured raw product of Australia (within the meaning of [regulation 32](#DLM220524)); or
+- (b) a qualifying material is wholly manufactured in Australia from unmanufactured raw products of Australia or New Zealand (within the meaning of [regulation 35](#DLM220702)); or
+- (c) the last process in the manufacture of a qualifying material occurred in Australia and [regulation 35(c)(i)](#DLM220702) applies to that material,—
 
-then, unless the Chief Executive in any particular case permits otherwise, in addition to the requirements of subclauses (1)(b)(ii) and (2)(b) of this regulation, not less than 25 percent of the factory and works cost of the goods in their finished state shall comprise—
+then, unless the chief executive in any particular case permits otherwise, in addition to the requirements of subclauses (1)(b)(ii) and (2)(b), not less than 25% of the factory and works cost of the goods in their finished state shall comprise—
 
 - (d) labour and factory overheads incurred in a Forum Island Country; or
-- (e) qualifying materials referred to in subparagraph (iii) or (vi) of regulation 47(a) of these regulations; or
-- (f) qualifying inner containers referred to in [regulation 48](#DLM220779) of these regulations where the last process of manufacture occurs in a Forum Island Country; or
-- (g) partly such materials and partly such other items of factory or works cost (including inner containers) specified in paragraph (d), (e), or (f) of this subclause.
+- (e) qualifying materials referred to in subparagraph (iii) or (vi) of regulation 47(a); or
+- (f) qualifying inner containers referred to in [regulation 48](#DLM220779) where the last process of manufacture occurs in a Forum Island Country; or
+- (g) partly such materials and partly such other items of factory or works cost (including inner containers) specified in paragraph (d), (e), or (f).
 
-(4) Subclause (1) of this regulation applies to goods exported from a Forum Island Country, whether directly or indirectly, and whether or not the goods have entered the commerce of another country after shipment from a Forum Island Country and before importation into New Zealand.
+(4) Subclause (1) applies to goods exported from a Forum Island Country, whether directly or indirectly, and whether or not the goods have entered the commerce of another country after shipment from a Forum Island Country and before importation into New Zealand.
 
-(5) Where any goods referred to in subclause (1)(a) of this regulation are wholly obtained from a particular Forum Island Country, any inner containers in which the goods are packed shall be regarded as having the same origin as the goods they contain.
+(5) Where any goods referred to in subclause (1)(a) are wholly obtained from a particular Forum Island Country, any inner containers in which the goods are packed shall be regarded as having the same origin as the goods they contain.
 
 <a id="DLM220777"></a>
 
 #### 46 Calculation of factory or works cost
 
-(1) For the purposes of [regulation 45](#DLM220776) of these regulations, the factory or works cost of any goods shall be the sum of the following items:
+(1) For the purposes of [regulation 45](#DLM220776), the factory or works cost of any goods shall be the sum of the following items:
 
-- (a) subject to [regulation 50](#DLM220781) of these regulations, the cost to the manufacturer of bringing materials into the factory or works, including any freight and similar costs, but excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (a) subject to [regulation 50](#DLM220781), the cost to the manufacturer of bringing materials into the factory or works, including any freight and similar costs, but excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
 - (b) labour costs, namely—
   - (i) manufacturing wages and benefits; and
   - (ii) other factory or works labour costs incurred in connection with any of the following:
@@ -1782,7 +1742,7 @@ then, unless the Chief Executive in any particular case permits otherwise, in ad
   - (xv) employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph (b) of this subclause:
 - (d) the costs of inner containers.
 
-(2) In calculating the factory or works cost under subclause (1) of this regulation and in calculating the expenditure on any item of factory or works cost, none of the following items shall be included or considered, except to the extent that they are specified in subclause (1) of this regulation:
+(2) In calculating the factory or works cost under subclause (1) and in calculating the expenditure on any item of factory or works cost, none of the following items shall be included or considered, except to the extent that they are specified in subclause (1):
 
 - (a) costs relating to the general expense of doing business, including (without limitation) the cost of providing executive, financial, sales, advertising, marketing, accounting and legal services, or insurance:
 - (b) costs for telephone, mail, and other means of communication:
@@ -1794,7 +1754,7 @@ then, unless the Chief Executive in any particular case permits otherwise, in ad
 - (h) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the goods after their manufacture:
 - (i) any other costs and expenses incurred after the completion of the manufacture of the goods.
 
-(3) In calculating any item of cost included in subclause (1) of this regulation, a cost incurred by the manufacturer of the goods shall be included once only in the calculation of the factory or works cost.
+(3) In calculating any item of cost included in subclause (1), a cost incurred by the manufacturer of the goods shall be included once only in the calculation of the factory or works cost.
 
 (4) Depreciation of plant, equipment, and buildings shall be calculated in accordance with generally accepted accounting principles, as applied by the manufacturer.
 
@@ -1802,39 +1762,39 @@ then, unless the Chief Executive in any particular case permits otherwise, in ad
 
 #### 47 Qualifying materials
 
-For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
+For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776),—
 
-- (a) a material is a qualifying material if—
+- (a) a material is a **qualifying material** if—
   - (i) it is an unmanufactured raw product of Australia or New Zealand; or
   - (ii) it is wholly manufactured in Australia or New Zealand, or in Australia and New Zealand, from unmanufactured raw products of Australia or New Zealand; or
-  - (iii) it is wholly obtained in a Forum Island Country and is a material referred to in [regulation 45(1)(a)](#DLM220776) of these regulations; or
-  - (iv) it is a qualifying material as defined in [regulation 35](#DLM220702) of these regulations and meets the 50 percent threshold requirement specified in [regulation 33(1)(c)](#DLM220579) of these regulations; or
-  - (v) it is a qualifying material as defined in [regulation 35](#DLM220702) of these regulations and the last process in the manufacture of the material occurred in New Zealand, but the material does not meet the 50 percent threshold requirement specified in [regulation 33(1)(c)](#DLM220579) of these regulations; or
+  - (iii) it is wholly obtained in a Forum Island Country and is a material referred to in [regulation 45(1)(a)](#DLM220776); or
+  - (iv) it is a qualifying material as defined in [regulation 35](#DLM220702) and meets the 50% threshold requirement specified in [regulation 33(1)(c)](#DLM220579); or
+  - (v) it is a qualifying material as defined in [regulation 35](#DLM220702) and the last process in the manufacture of the material occurred in New Zealand, but the material does not meet the 50% threshold requirement specified in [regulation 33(1)(c)](#DLM220579); or
   - (vi) the last process in the manufacture of the material occurred in a Forum Island Country:
-- (b) the total expenditure by the manufacturer on the materials referred to in any of subparagraphs (i), (ii), (iii), or (iv) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials:
-- (c) the total expenditure by the manufacturer on the materials referred to in subparagraph (v) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials under [regulation 35(c)(ii)](#DLM220702) of these regulations.
-- (d) the total expenditure by the manufacturer on the materials referred to in subparagraph (vi) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials in the following manner:
-  - (i) where the material would qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then 100 percent of the expenditure on that material shall be treated as expenditure on qualifying materials:
-  - (ii) where the material would not qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then the percentage of the expenditure on that material that may be treated as expenditure on qualifying materials shall be equal to the percentage of qualifying area content in the factory or works cost of that material.
+- (b) the total expenditure by the manufacturer on the materials referred to in any of subparagraphs (i), (ii), (iii), or (iv) of paragraph (a) shall be treated as expenditure on qualifying materials:
+- (c) the total expenditure by the manufacturer on the materials referred to in subparagraph (v) of paragraph (a) shall be treated as expenditure on qualifying materials under [regulation 35(c)(ii)](#DLM220702).
+- (d) the total expenditure by the manufacturer on the materials referred to in subparagraph (vi) of paragraph (a) shall be treated as expenditure on qualifying materials in the following manner:
+  - (i) where the material would qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) if it were to be imported into New Zealand from a Forum Island Country, then 100% of the expenditure on that material shall be treated as expenditure on qualifying materials:
+  - (ii) where the material would not qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) if it were to be imported into New Zealand from a Forum Island Country, then the percentage of the expenditure on that material that may be treated as expenditure on qualifying materials shall be equal to the percentage of qualifying area content in the factory or works cost of that material.
 
 <a id="DLM220779"></a>
 
 #### 48 Qualifying inner containers
 
-For the purposes of [regulation 45(1)(b)(ii)(C)](#DLM220776) of these regulations, a container is a qualifying inner container if—
+For the purposes of [regulation 45(1)(b)(ii)(C)](#DLM220776), a container is a **qualifying inner container** if—
 
 - (a) the last process in the manufacture of the container occurred in a Forum Island Country or New Zealand; and
-- (b) it contains not less than 50 percent qualifying area content.
+- (b) it contains not less than 50% qualifying area content.
 
 <a id="DLM220780"></a>
 
 #### 49 Waste, scrap, and recycled materials
 
-For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
+For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776),—
 
 - (a) expenditure on waste and scrap resulting from manufacturing or processing operations conducted in a Forum Island Country or Australia or New Zealand; and
 - (b) expenditure on used articles collected in a Forum Island Country or Australia or New Zealand, and fit only for the recovery of raw materials; and
-- (c) expenditure on raw materials recovered from the waste, scrap, or used articles specified in paragraph (a) or paragraph (b) of this regulation,—
+- (c) expenditure on raw materials recovered from the waste, scrap, or used articles specified in paragraph (a) or paragraph (b),—
 
 shall be treated as if it were expenditure on materials wholly obtained in a Forum Island Country.
 
@@ -1842,43 +1802,43 @@ shall be treated as if it were expenditure on materials wholly obtained in a For
 
 #### 50 Special provisions for allocation of expenditure
 
-(1) For the purposes of [regulation 46](#DLM220777) of these regulations, where any material has been supplied free of charge or at a reduced cost, the amount to be determined as expenditure on that material shall be determined—
+(1) For the purposes of [regulation 46](#DLM220777), where any material has been supplied free of charge or at a reduced cost, the amount to be determined as expenditure on that material shall be determined—
 
-- (a) in accordance with clause [3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 to the Act; and
+- (a) in accordance with clause [3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act; and
 - (b) by adding thereto the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer.
 
-(2) For the purposes of subclause (1) of this regulation, where the person supplying the material is not the buyer of the goods in their finished state,—
+(2) For the purposes of subclause (1), where the person supplying the material is not the buyer of the goods in their finished state,—
 
 - (a) the supply shall be treated as if it were a supply by such a buyer; and
-- (b) the provisions of subclause (1) of this regulation shall apply to that supply accordingly; and
-- (c) where the Chief Executive is satisfied that the circumstances of any particular case so require, the Chief Executive may apply those provisions to any earlier supply of any material on a free of charge or reduced cost basis.
+- (b) the provisions of subclause (1) shall apply to that supply accordingly; and
+- (c) where the chief executive is satisfied that the circumstances of any particular case so require, the chief executive may apply those provisions to any earlier supply of any material on a free of charge or reduced cost basis.
 
-(3) Where the Chief Executive is satisfied that materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods, the Chief Executive may exclude expenditure on those materials from the calculation of factory or works cost under [regulation 46](#DLM220777) of these regulations.
+(3) Where the chief executive is satisfied that materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods, the chief executive may exclude expenditure on those materials from the calculation of factory or works cost under [regulation 46](#DLM220777).
 
-(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under [regulation 46](#DLM220777) of these regulations the amount determined by the Chief Executive to be the excess.
+(4) If the chief executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the chief executive may exclude from the calculation of the factory or works cost under [regulation 46](#DLM220777) the amount determined by the chief executive to be the excess.
 
 <a id="DLM220782"></a>
 
-#### 51 Application of regulation 45(1)(b) where expenditure not less than 48 percent of factory or works cost
+#### 51 Application of regulation 45(1)(b) where expenditure not less than 48% of factory or works cost
 
-(1) If the Chief Executive is satisfied, in relation to any goods, that—
+(1) If the chief executive is satisfied, in relation to any goods, that—
 
-- (a) the qualifying area content of goods in a shipment of such goods that are claimed to originate in a Forum Island Country is 48 percent or more but less than 50 percent of the total factory or works cost of those goods; and
-- (b) the qualifying area content of those goods would be at least 50 percent of the total factory or works cost of those goods if an unforeseen circumstance had not occurred; and
+- (a) the qualifying area content of goods in a shipment of such goods that are claimed to originate in a Forum Island Country is 48% or more but less than 50% of the total factory or works cost of those goods; and
+- (b) the qualifying area content of those goods would be at least 50% of the total factory or works cost of those goods if an unforeseen circumstance had not occurred; and
 - (c) the situation caused by the unforeseen circumstance is unlikely to continue,—
 
-the Chief Executive may make a determination in writing to that effect and specify the period in respect of which the determination shall apply.
+the chief executive may make a determination in writing to that effect and specify the period in respect of which the determination shall apply.
 
-(2) Where the Chief Executive makes a determination under subclause (1) of this regulation, [regulation 45(1)(b)](#DLM220776) of these regulations shall apply to all goods in respect of which that determination has been made,—
+(2) Where the chief executive makes a determination under subclause (1), [regulation 45(1)(b)](#DLM220776) shall apply to all goods in respect of which that determination has been made,—
 
 - (a) for the purpose of the shipment of goods that is affected by the unforeseen circumstance; and
-- (b) for the purpose of any subsequent shipment of similar goods that is so affected during the period determined for the purpose by the Chief Executive,—
+- (b) for the purpose of any subsequent shipment of similar goods that is so affected during the period determined for the purpose by the chief executive,—
 
-as if the reference in [regulation 45(1)(b)](#DLM220776) of these regulations to 50 percent were a reference to 48 percent.
+as if the reference in [regulation 45(1)(b)](#DLM220776) to 50% were a reference to 48%.
 
-(3) The Chief Executive may at any time amend or revoke any determination made under subclause (1) of this regulation to reflect changed circumstances.
+(3) The chief executive may at any time amend or revoke any determination made under subclause (1) to reflect changed circumstances.
 
-(4) For the purposes of subclause (2) of this regulation, the term **similar goods**, in relation to goods in a particular shipment, means goods that—
+(4) For the purposes of subclause (2), the term **similar goods**, in relation to goods in a particular shipment, means goods that—
 
 - (a) are contained in another shipment that is imported by the same importer from the same manufacturer; and
 - (b) contain the same materials and undergo the same process or processes of manufacture as the goods in the first-mentioned shipment.
@@ -1887,7 +1847,7 @@ as if the reference in [regulation 45(1)(b)](#DLM220776) of these regulations to
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Heading : inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -1937,7 +1897,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 **qualifying area content**, in relation to goods, means the items of expenditure specified in [regulation 51B(2)(a)](#DLM221109)
 
-**specified product** means any of the following products wholly produced or obtained in Singapore or New Zealand, as the case may be
+**specified product** means any of the following products wholly produced or obtained in Singapore or New Zealand, as the case may be:
 
 - (a) mineral products extracted from its soil, waters, or seabed, or from beneath the seabed:
 - (b) vegetable products harvested or gathered there:
@@ -1955,13 +1915,8 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- **process of manufacture**: paragraph (aa) of this definition: inserted, on 1 January 2007, by [regulation 4](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414439) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51A : inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51A **process of manufacture** paragraph (aa): inserted, on 1 January 2007, by [regulation 4](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414439) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -1993,7 +1948,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51B : inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2055,7 +2010,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51C: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2063,7 +2018,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51D Qualifying materials
 
-(1) For the purposes of [regulation 51B(2)(a)](#DLM221109), a material is a qualifying material if—
+(1) For the purposes of [regulation 51B(2)(a)](#DLM221109), a material is a **qualifying material** if—
 
 - (a) it is wholly produced or obtained in Singapore or New Zealand and is a specified product; or
 - (b) it contains both—
@@ -2085,7 +2040,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51D : inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2100,15 +2055,15 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
   - (ii) by adding to the amount referred to in subparagraph (i) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer:
 - (b) the materials must be treated as if they had been purchased by the manufacturer.
 
-(2) If the Chief Executive is satisfied that the circumstances of a particular case so require, the Chief Executive may treat an earlier supply of material free of charge or at a reduced cost as if the materials had been purchased by the manufacturer.
+(2) If the chief executive is satisfied that the circumstances of a particular case so require, the chief executive may treat an earlier supply of material free of charge or at a reduced cost as if the materials had been purchased by the manufacturer.
 
-(3) The Chief Executive may exclude expenditure on any materials from the calculation of factory or works cost under [regulation 51C](#DLM221111) if the Chief Executive is satisfied that the materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods.
+(3) The chief executive may exclude expenditure on any materials from the calculation of factory or works cost under [regulation 51C](#DLM221111) if the chief executive is satisfied that the materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods.
 
-(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under [regulation 51C](#DLM221111) the amount determined by the Chief Executive to be the excess.
+(4) If the chief executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the chief executive may exclude from the calculation of the factory or works cost under [regulation 51C](#DLM221111) the amount determined by the chief executive to be the excess.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51E : inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2132,7 +2087,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 **fungible goods or materials** means goods or materials that are interchangeable for commercial purposes, whose properties are essentially identical, and between which it is impractical to differentiate by visual examination
 
-**generally accepted accounting principles** means the recognised consensus or substantial authoritative support in Thailand with respect to the following (which may encompass broad guidelines of general application or detailed practices, procedures, and standards)
+**generally accepted accounting principles** means the recognised consensus or substantial authoritative support in Thailand with respect to the following (which may encompass broad guidelines of general application or detailed practices, procedures, and standards):
 
 - (a) the recording of assets, costs, expenses, liabilities, and revenues:
 - (b) the disclosure of information:
@@ -2168,9 +2123,9 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
   - (vii) diluting in water or in any other aqueous solution:
   - (viii) the simple assembly or configuring of parts of products making up completed goods
 
-**non-originating goods or non-originating materials** means goods or materials that do not qualify as originating under these regulations
+**non-originating goods** or **non-originating materials** means goods or materials that do not qualify as originating under these regulations
 
-**originating goods or materials** means goods or materials that qualify as originating under these regulations
+**originating goods**or **materials** means goods or materials that qualify as originating under these regulations
 
 **packaging materials and containers for shipment** means items used to protect goods during their transport, other than a container or packaging used for retail sale of the goods
 
@@ -2189,7 +2144,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 - (e) goods obtained directly by capturing, farming, fishing, gathering, hunting, or trapping in New Zealand or Thailand:
 - (f) goods (including fish, plants, shellfish, and other marine life)—
   - (i) taken from—
-    - (A) within the territorial sea or the relevant maritime zone of Thailand seaward of the territorial sea under Thailand's applicable laws in accordance with the United Nations Convention opt the Law of the Sea 1982; or
+    - (A) within the territorial sea or the relevant maritime zone of Thailand seaward of the territorial sea under Thailand's applicable laws in accordance with the United Nations Convention on the Law of the Sea 1982; or
     - (B) within the territorial sea or the relevant maritime zone of New Zealand:
   - (ii) taken from the high seas by a vessel flying, or entitled to fly, the flag of New Zealand or Thailand:
 - (g) goods obtained or produced, from goods referred to in paragraph (f), on factory ships flying, or entitled to fly, the flag of New Zealand or Thailand:
@@ -2201,7 +2156,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51F : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2214,21 +2169,21 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 - (a) are goods wholly obtained in New Zealand or Thailand; or
 - (b) are goods that—
   - (i) satisfy the requirements of [Schedule 3](#DLM221676) as a result of processes performed entirely in New Zealand or Thailand, or both; and
-  - (ii) did not enter the commerce of another country after export from Thailand and before import into New Zealand, unless the Chief Executive otherwise permits subject to conditions approved by the Chief Executive either generally or in a particular case.
+  - (ii) did not enter the commerce of another country after export from Thailand and before import into New Zealand, unless the chief executive otherwise permits subject to conditions approved by the chief executive either generally or in a particular case.
 
 (2) Originating materials of New Zealand, used in the production of particular goods in Thailand, are deemed to originate in Thailand.
 
 (3) Particular goods that do not satisfy a change in tariff classification required in accordance with [Schedule 3](#DLM221676) are originating goods if—
 
 - (a) the value of non-originating materials used in their production and that do not satisfy a change in tariff classification required in accordance with [Schedule 3](#DLM221676) does not exceed 10% of the FOB value of the goods; and
-- (b) the goods meet all other applicable criteria of these regulations.
+- (b) the goods meet all other applicable criteria.
 
 (4) Except where goods are subject to a regional value content as required by [Schedule 3](#DLM221676), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirements specified in that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
-- Subclause (1)(b)(ii): substituted, on 18 January 2007, by [regulation 4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
+- Regulation 51G : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51G(1)(b)(ii): substituted, on 18 January 2007, by [regulation 4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
 - Regulation 51G(3)(a): amended, on 22 October 2009, by [regulation 8](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337520) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
@@ -2247,7 +2202,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51H : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2264,7 +2219,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131)of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51I : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131)of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2280,7 +2235,7 @@ In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51J : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 - Regulation 51J(3): amended, on 1 January 2010, by [regulation 5](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552308) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 
 </details>
@@ -2293,7 +2248,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131)of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51K : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2308,12 +2263,13 @@ An indirect material is deemed an originating material without regard to where i
 | RVC = | FOB − VNM | × 100 |
 | FOB |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content expressed as a percentage |
-| FOB | is the FOB value of the goods |
-| VNM | (value of non-originating materials) is the CIF value of non-originating materials |
+where—
+
+*RVC* is the regional value content, expressed as a percentage
+
+*FOB* is the FOB value of the goods
+
+*VNM* (value of non-originating materials) is the CIF value of non-originating materials.
 
 (2) If the FOB or CIF values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with the subsequent clauses to that schedule.
 
@@ -2321,7 +2277,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51L : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2342,7 +2298,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51M : inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2367,7 +2323,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 **CIF** means the value (determined in accordance with [Schedule 2](#DLM221607) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into the country of importation
 
-**FOB** means the free on board value (determined in accordance with [Schedule 2](#DLM221607) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad.
+**FOB** means the free on board value (determined in accordance with [Schedule 2](#DLM221607) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad
 
 **indirect material** means goods used—
 
@@ -2398,7 +2354,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 **packaging materials and containers for shipment** means items used to protect goods during their transport, other than a container or packaging used for retail sale of the goods
 
-**party** or **parties** means any 1 or more of the following State signatories to the Trans-Pacific Strategic Economic Partnership Agreement
+**party** or **parties** means any 1 or more of the following State signatories to the Trans-Pacific Strategic Economic Partnership Agreement:
 
 - (a) Brunei Darussalam, if Brunei Darussalam is, under the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), declared to be a specified TPA party:
 - (b) Chile, if Chile is, under the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), declared to be a specified TPA party:
@@ -2473,7 +2429,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51N : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2486,21 +2442,21 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 - (a) are wholly obtained in the territory of a party; or
 - (b) are produced solely in the territory of 1 or more parties exclusively from materials that originate, or are by these regulations deemed to originate, from 1 or more of the parties; or
 - (c) are produced in the territory of 1 or more parties using non-originating materials if—
-  - (i) the non-originating materials satisfy the requirements of [Schedule 5](#DLM221682) or any other requirement of these regulations; and
-  - (ii) the goods meet all other applicable provisions of these regulations.
+  - (i) the non-originating materials satisfy the requirements of [Schedule 5](#DLM221682) or any other requirement; and
+  - (ii) the goods meet all other applicable provisions.
 
 (2) Materials that originate from the territory of any of the parties and are used in the production of particular goods in the territory of any other party are deemed to originate in the territory of the other party.
 
 (3) Particular goods that do not satisfy a change in tariff classification required by [Schedule 5](#DLM221682) are originating goods if—
 
 - (a) the value of non-originating materials used in their production and that do not satisfy a change in tariff classification required by [Schedule 5](#DLM221682) does not exceed 10% of the transaction value of the goods calculated in accordance with [regulation 51P](#DLM221212); and
-- (b) the goods meet all other applicable criteria of these regulations.
+- (b) the goods meet all other applicable criteria.
 
 (4) Except where goods are subject to a regional value content as required by [Schedule 5](#DLM221682), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirement specified in that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51O : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 - Regulation 51O(3)(a): amended, on 22 October 2009, by [regulation 9](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337522) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
@@ -2516,12 +2472,13 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 | RVC = | TV − VNM | × 100 |
 | TV |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content expressed as a percentage |
-| TV | is the transaction value of the goods adjusted on an FOB basis, except as provided in subclause (3) |
-| VNM | (**value of non-originating materials**) is the transaction value of non-originating materials when they were first acquired or supplied to the producer of the goods, adjusted on a CIF basis, except as provided in subclause (4). |
+where—
+
+*RVC* is the regional value content expressed as a percentage
+
+*TV* is the transaction value of the goods adjusted on an FOB basis, except as provided in subclause (3)
+
+*VNM* (value of non-originating materials) is the transaction value of non-originating materials when they were first acquired or supplied to the producer of the goods, adjusted on a CIF basis, except as provided in subclause (4).
 
 (2) If the TV or VNM values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with [clauses 3 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that schedule.
 
@@ -2536,7 +2493,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51P : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2554,7 +2511,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51Q : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2570,7 +2527,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51R : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2582,7 +2539,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulationn51S : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2594,7 +2551,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51T: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2628,7 +2585,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51U : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2644,7 +2601,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51V : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2658,7 +2615,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51W: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2683,7 +2640,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51X: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2695,7 +2652,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 (2) Preferential tariff treatment may be denied if—
 
-- (a) the goods do not, or did not, meet the requirements of these regulations:
+- (a) the goods do not, or did not, meet the requirements:
 - (b) the exporter or producer fails to respond fully to requests made by the Customs within the period specified under [regulation 51X(3)](#DLM221236) or [(4)](#DLM221236):
 - (c) the requested customs administration is for any reason unable to comply with a request from the Customs to verify the origin of goods and advises the Customs of its inability or fails to respond to a request within 90 days:
 - (d) the exporter or producer does not agree to a visit by the Customs within 30 days of receiving the request.
@@ -2706,7 +2663,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51Y : inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 - Regulation 51Y(4): amended, on 1 January 2010, by [regulation 6](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552309) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 
 </details>
@@ -2787,7 +2744,7 @@ For the purposes of [regulation 51ZA](#DLM1657831), the following goods must be 
 - (b) live animals born and raised in New Zealand or China:
 - (c) goods obtained from live animals raised in New Zealand or China:
 - (d) goods obtained from hunting, trapping, fishing, farming, gathering, or capturing conducted in New Zealand or China:
-- (e) minerals and other naturally occurring substances, (not being goods referred to in paragraphs (a) to (d) of this regulation) extracted or taken from the soil, waters, seabed, or beneath the seabed of New Zealand or China:
+- (e) minerals and other naturally occurring substances, (not being goods referred to in paragraphs (a) to (d)) extracted or taken from the soil, waters, seabed, or beneath the seabed of New Zealand or China:
 - (f) goods extracted or taken, from the waters, seabed, or subsoil beneath the seabed within the exclusive economic zone as defined by the domestic law of New Zealand or China as the case may be:
 - (g) fish, shellfish, plant, and other marine life taken from the high seas by a craft registered or recorded in New Zealand or China and flying, or entitled to fly, the flag of New Zealand or China:
 - (h) goods (being goods referred to in paragraph (g)) processed or made on board a craft registered or recorded in New Zealand or China and flying, or entitled to fly, the flag of New Zealand or China:
@@ -2812,12 +2769,13 @@ For the purposes of [regulation 51ZA](#DLM1657831), the following goods must be 
 | RVC = | FOB − VNM | × 100 |
 | FOB |  |  |
 
-|  |  |
-| --- | --- |
-| where— |  |
-| RVC | is the regional value content, expressed as a percentage |
-| FOB | is the FOB value of the goods |
-| VNM | is the CIF value of non-originating materials (including materials of undetermined origin). |
+where—
+
+*RVC* is the regional value content, expressed as a percentage
+
+*FOB* is the FOB value of the goods
+
+*VNM* is the CIF value of non-originating materials (including materials of undetermined origin).
 
 (2) The value of the non-originating materials is—
 
@@ -2860,7 +2818,7 @@ If originating goods or materials from China are incorporated into goods in New 
 - (h) husking, partial or total bleaching, polishing, and glazing of cereals other than rice; and
 - (i) operations to colour sugar or form sugar lumps.
 
-(3) For the purposes of this regulation, **simple** describes activities that do not require special skills, machines, apparatuses, or equipment specially produced or installed for carrying out the activity.
+(3) For the purposes, **simple** describes activities that do not require special skills, machines, apparatuses, or equipment specially produced or installed for carrying out the activity.
 
 <details><summary>Amendment history</summary>
 
@@ -2874,7 +2832,7 @@ If originating goods or materials from China are incorporated into goods in New 
 
 (1) Preferential tariff treatment must be applied only to goods consigned directly from China to New Zealand.
 
-(2) For the purposes of this regulation, the following goods must be treated as having been consigned directly from China to New Zealand:
+(2) For the purposes, the following goods must be treated as having been consigned directly from China to New Zealand:
 
 - (a) goods transported from China to New Zealand without passing through the territory of another country; and
 - (b) goods whose transport involves transit (with or without temporary storage of up to 6 months) through the territory of 1 or more other countries if—
@@ -2937,7 +2895,7 @@ Containers and packing materials used for the transportation of goods must not b
 
 (1) In determining whether goods are originating goods for the purpose of [regulation 51ZA](#DLM1657831), the origin of any neutral elements must not be considered.
 
-(2) For the purposes of this regulation, **neutral elements**—
+(2) For the purposes, **neutral elements**—
 
 - (a) means—
   - (i) goods used in the production, testing, or inspection of other goods without being physically incorporated into the goods; or
@@ -2968,7 +2926,7 @@ Containers and packing materials used for the transportation of goods must not b
 - (a) physical separation of the goods; or
 - (b) an inventory management method recognised in the generally accepted accounting principles.
 
-(2) For the purposes of this regulation, **interchangeable materials** are goods or materials—
+(2) For the purposes, **interchangeable materials** are goods or materials—
 
 - (a) that are interchangeable for commercial purposes; and
 - (b) that have properties that are essentially identical; and
@@ -3299,14 +3257,14 @@ Goods will retain their originating status as determined under [regulation 51ZN]
 
 The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered is—
 
-- (a) except in the case of goods to which paragraph (b) or paragraph (c) of this regulation applies, 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
-- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+- (a) except in the case of goods to which paragraph (b) or paragraph (c) applies, 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
+- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 of the Act,—
   - (i) that are removed from a manufacturing area; and
   - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
 
   by the 15th working day of July in each year in respect of goods removed during the most recent 12-month period from 1 July to 30 June:
 
-- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 of the Act,—
   - (i) that are removed from a manufacturing area; and
   - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
 
@@ -3314,14 +3272,14 @@ The time within which goods to which [section 70](https://github.com/joshmcarthu
 
 <a id="DLM221242"></a>
 
-#### 52A Circumstances in which entry to be made by manufacturer
+#### 52A Circumstances in which entry to be made by owner
 
 (1) This regulation applies if:
 
 - (a) wine is removed from a Customs controlled area that is required to be licensed solely because of [regulation 6(a)](#DLM220047); and
 - (b) the wine was manufactured in New Zealand; and
 - (c) as permitted by [regulation 56](#DLM221248), no entry was made in respect of the wine when it was taken into that Customs controlled area; and
-- (d) at the time of its removal from that Customs controlled area, the wine is owned by a licensee of an area licensed for the purpose described in [section 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
+- (d) at the time of its removal from that Customs controlled area, the wine is owned by a licensee of an area licensed for the purpose described in [section 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) If this regulation applies, any entry that is required to be made in respect of the removal of the wine—
 
@@ -3339,7 +3297,7 @@ The time within which goods to which [section 70](https://github.com/joshmcarthu
 
 #### 53 Manner of specifying volume of alcohol
 
-Where, in respect of an entry required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of alcohol in any alcoholic product is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength calculated in accordance with rules prescribed by the Chief Executive under [section 288(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Where, in respect of an entry required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of alcohol in any alcoholic product is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength calculated in accordance with rules prescribed by the chief executive under [section 288(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM221246"></a>
 
@@ -3357,9 +3315,9 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 #### 56 Certain goods removed from Customs controlled area exempt from entry
 
-(1) Subject to subclause (2) of this regulation, goods subject to excise duty that are removed from a Customs controlled area in accordance with [section 72(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, may be removed without being entered.
+(1) Subject to subclause (2), goods subject to excise duty that are removed from a Customs controlled area in accordance with [section 72(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, may be removed without being entered.
 
-(2) Subclause (1) of this regulation shall not apply where a term, condition, or restriction imposed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in the licence granted in respect of the Customs controlled area requires that an entry shall be made.
+(2) Subclause (1) shall not apply where a term, condition, or restriction imposed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in the licence granted in respect of the Customs controlled area requires that an entry shall be made.
 
 <a id="DLM221249"></a>
 
@@ -3367,26 +3325,26 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 For the purposes of [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is—
 
-- (a) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+- (a) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 of the Act,—
   - (i) that are removed from a manufacturing area; and
   - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
 
   by the last working day of July in each year in respect of goods removed during the most recent 12-month period from 1 July to 30 June:
 
-- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 of the Act,—
   - (i) that are removed from a manufacturing area; and
   - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
 
   by the last working day of July in each year in respect of goods removed during the most recent 6-month period from 1 January to 30 June and by the last working day of January in each year in respect of goods removed during the most recent 6-month period from 1 July to 31 December:
 
-- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) to which paragraphs (a) and (b) of this regulation do not apply; and
-  - (ii) that are removed from a manufacturing area or any area licensed for a purpose specified in [regulation 6](#DLM220047) of these regulations,—
+- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 of the Act,—
+  - (i) to which paragraphs (a) and (b) do not apply; and
+  - (ii) that are removed from a manufacturing area or any area licensed for a purpose specified in [regulation 6](#DLM220047),—
 
   the last working day of the month following the month in which the goods were removed from the Customs controlled area:
 
 - (d) in the case of other goods subject to excise duty that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods were removed:
-- (e) in the case of goods being personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504) of these regulations:
+- (e) in the case of goods being personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504):
 - (f) in the case of any other goods, immediately on removal from a Customs controlled area.
 
 <a id="DLM221250"></a>
@@ -3419,7 +3377,7 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 - (c) the custody or movement of any goods subject to the control of the Customs; or
 - (d) the manufacture of any goods subject to excise duty.
 
-(2) Without limiting the generality of subclause (1) of this regulation and subject to subclauses (3) to (5) of this regulation, the following records are required to be kept:
+(2) Without limiting the generality of subclause (1) and subject to subclauses (3) to (5), the following records are required to be kept:
 
 - (a) shipping, importation, exportation, and transportation documentation including the following:
   - (i) all entries required to be made under the Act:
@@ -3460,13 +3418,13 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
   - (vii) cheque records:
   - (viii) evidence of payments by any other means, including information detailing non-cash compensation transactions:
 - (e) chart and codes of accounts, accounting instruction manuals, and system and programme documentation that describes the accounting system used by the licensee, importer, exporter, or agent:
-- (f) papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs (a) to (e) of this regulation are recorded or stored.
+- (f) papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs (a) to (e) are recorded or stored.
 
-(3) Notwithstanding subclause (2) of this regulation but subject to subclause (1) of this regulation, the licensee of a Customs controlled area licensed for either or both of the purposes described in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [10(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, shall keep or cause to be kept the records specified in paragraph (a) and paragraph (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(3) Notwithstanding subclause (2) but subject to subclause (1), the licensee of a Customs controlled area licensed for either or both of the purposes described in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [10(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, shall keep or cause to be kept the records specified in paragraph (a) and paragraph (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
-(4) Notwithstanding subclause (2) of this regulation, but subject to subclause (1) of this regulation, the licensee of a Customs controlled area licensed for the purpose specified in [regulation 6(a)](#DLM220047) of these regulations shall keep or cause to be kept the records specified in paragraphs (a), (b), (c) and (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(4) Notwithstanding subclause (2), but subject to subclause (1), the licensee of a Customs controlled area licensed for the purpose specified in [regulation 6(a)](#DLM220047) shall keep or cause to be kept the records specified in paragraphs (a), (b), (c) and (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
-(5) Notwithstanding subclause (2) of this regulation, but subject to subclause (1) of this regulation, every exporter shall keep or cause to be kept the records specified in paragraphs (a), (b), and (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(5) Notwithstanding subclause (2), but subject to subclause (1), every exporter shall keep or cause to be kept the records specified in paragraphs (a), (b), and (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
 (6) The records required to be kept by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be kept for a period of 7 years.
 
@@ -3474,64 +3432,64 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 #### 60 Goods damaged or deteriorated in condition
 
-The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
+The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
 
-- (a) the Chief Executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
-- (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods are damaged or deteriorated in condition:
-- (c) notwithstanding paragraph (b) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
+- (a) the chief executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
+- (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods are damaged or deteriorated in condition:
+- (c) notwithstanding paragraph (b), duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive, or have been exported.
 
 <a id="DLM221255"></a>
 
 #### 61 Goods destroyed, pillaged, or lost
 
-(1) The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised unless the Chief Executive is satisfied that the destruction, pillage, or loss was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee.
+(1) The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised unless the chief executive is satisfied that the destruction, pillage, or loss was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee.
 
-(2) Notwithstanding subclause (1) of this regulation, the authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised where the destruction, pillage, or loss has occurred while the goods were being transported between Customs controlled areas.
+(2) Notwithstanding subclause (1), the authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised where the destruction, pillage, or loss has occurred while the goods were being transported between Customs controlled areas.
 
 <a id="DLM221256"></a>
 
 #### 62 Goods diminished in value
 
-The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of the Customs shall be subject to the following conditions:
+The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of the Customs shall be subject to the following conditions:
 
 - (a) the refund or remission of duty is restricted to goods that have diminished in value while stored in a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 - (b) in respect of imported goods, duty may be refunded or remitted only to the extent to which the duty that would be payable on the goods if exported from the country of exportation to New Zealand at the time at which the application for the refund or remission is made is less than the duty payable as determined in accordance with [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (c) notwithstanding paragraphs (a) and (b) of this regulation, duty shall not in any case be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive.
+- (c) notwithstanding paragraphs (a) and (b), duty shall not in any case be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive.
 
 <a id="DLM221257"></a>
 
 #### 63 Goods of faulty manufacture
 
-The authority of the Chief Executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following conditions:
+The authority of the chief executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following conditions:
 
-- (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods have diminished in value by reason of the fault in manufacture:
-- (b) notwithstanding paragraph (a) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
+- (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods have diminished in value by reason of the fault in manufacture:
+- (b) notwithstanding paragraph (a), duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive, or have been exported.
 
 <a id="DLM221258"></a>
 
 #### 64 Goods abandoned to the Crown
 
-The authority of the Chief Executive under [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the Chief Executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
+The authority of the chief executive under [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the chief executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
 
 <a id="DLM221259"></a>
 
 #### 65 Samples allowed free of duty
 
-(1) A sample of the bulk of goods that are subject to the control of the Customs may be delivered free of duty on the condition that, if required by the Chief Executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
+(1) A sample of the bulk of goods that are subject to the control of the Customs may be delivered free of duty on the condition that, if required by the chief executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
 
-(2) Samples of any goods that are a small importation of product intended for marketing purposes to indicate likely product demand, colour range, style, or similar purpose, may be delivered free of duty on the condition that, if required by the Chief Executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
+(2) Samples of any goods that are a small importation of product intended for marketing purposes to indicate likely product demand, colour range, style, or similar purpose, may be delivered free of duty on the condition that, if required by the chief executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
 
 <a id="DLM221260"></a>
 
 #### 66 Security for duty on goods temporarily imported
 
-The condition under which a person giving security may be released from the provisions of that security for the purposes of [section 116(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is that, unless otherwise permitted by the Chief Executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
+The condition under which a person giving security may be released from the provisions of that security for the purposes of [section 116(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is that, unless otherwise permitted by the chief executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
 
 <a id="DLM221261"></a>
 
 #### 67 Amount of drawback allowed
 
-Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267) of these regulations, the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in [section 117(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
+Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267), the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in [section 117(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
 
 |  |  |
 | --- | --- |
@@ -3540,30 +3498,32 @@ Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267) 
 
 where—
 
-- (a) is the value that the Chief Executive is satisfied fairly represents a depreciated value of the Customs value of the goods at the time drawback is claimed, and
-- (b) is the Customs value for duty of the goods when imported into New Zealand; and
-- (c) is the duty originally paid on the goods.
+*a* is the value that the chief executive is satisfied fairly represents a depreciated value of the Customs value of the goods at the time drawback is claimed, and
+
+*b* is the Customs value for duty of the goods when imported into New Zealand; and
+
+*c* is the duty originally paid on the goods.
 
 <a id="DLM221264"></a>
 
 #### 68 Conditions on which drawback allowed
 
-(1) Except as provided in [regulation 69](#DLM221266) of these regulations, drawback of duty may be allowed subject to the following conditions:
+(1) Except as provided in [regulation 69](#DLM221266), drawback of duty may be allowed subject to the following conditions:
 
-- (a) unless otherwise allowed by the Chief Executive, written notice of not less than 6 working hours shall be given of an intention to ship goods for export under drawback and the exporter shall, when required by the Customs, make the goods available for examination:
+- (a) unless otherwise allowed by the chief executive, written notice of not less than 6 working hours shall be given of an intention to ship goods for export under drawback and the exporter shall, when required by the Customs, make the goods available for examination:
 - (b) where imported or excisable goods are exported or are to be exported under drawback, the exporter shall show on the drawback entry the kind, number, and date of the entry on which duty was paid, and shall if so required by the Customs produce the invoice or invoices relating to that entry together with such other documents or particulars as may be required by the Customs to verify the claim for drawback:
-- (c) on completion of the packing of the goods, the packages shall, if so required by the Chief Executive, be secured and sealed by any officer, and be forthwith conveyed to the place of shipment and shipped; or, if not so forthwith conveyed and shipped, the packages shall be removed to some place of security approved by the Chief Executive.
+- (c) on completion of the packing of the goods, the packages shall, if so required by the chief executive, be secured and sealed by any officer, and be forthwith conveyed to the place of shipment and shipped; or, if not so forthwith conveyed and shipped, the packages shall be removed to some place of security approved by the chief executive:
 - (d) where—
   - (i) a motor vehicle described in tariff heading 87.03 (other than a motor home or ambulance); or
   - (ii) a light commercial vehicle of a kind that was, before the coming, into force of the Tariff (Motor Vehicles) Amendment Order 1998. described in any of tariff items 8704.21.11, 8704.31.11, or 8704.90.11—
 
-  is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter satisfies the Chief Executive, whether by production of a contract of sale or otherwise, that the vehicle is not intended to be subsequently imported into New Zealand within a 12-month period following the date of the exportation of the vehicle.
+  is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter satisfies the chief executive, whether by production of a contract of sale or otherwise, that the vehicle is not intended to be subsequently imported into New Zealand within a 12-month period following the date of the exportation of the vehicle.
 
-(2) The Chief Executive may, in his or her discretion, dispense with all or any of the requirements of paragraph (b) of subclause (1) of this regulation.
+(2) The chief executive may, in his or her discretion, dispense with all or any of the requirements of paragraph (b) of subclause (1).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(d): inserted, on 25 May 1998, by [regulation 2](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248197) of the Customs and Excise Amendment Regulations 1998 (SR 1998/103).
+- Regulation 68(1)(d): added, , at 3pm, on 25 May 1998, by [regulation 2](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248197) of the Customs and Excise Amendment Regulations 1998 (SR 1998/103).
 
 </details>
 
@@ -3571,7 +3531,7 @@ where—
 
 #### 69 Minimum amount of drawback allowable
 
-(1) Subject to subclause (2) of this regulation, the minimum amount of drawback of duty allowable on goods in respect of an entry shall be $50.
+(1) Subject to subclause (2), the minimum amount of drawback of duty allowable on goods in respect of an entry shall be $50.
 
 (2) The circumstance in which drawback below $50 shall not be allowed is where the goods in respect of which the drawback of duty is claimed were exported by a person in the course of a business activity carried on by that person.
 
@@ -3586,7 +3546,7 @@ where—
 - (a) when goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
 - (b) when an entry for home consumption in respect of the importation of goods is made, or deemed to be made, or when no entry is required.
 
-(3) Notwithstanding subclause (2) of this regulation, this regulation shall not apply to—
+(3) Notwithstanding subclause (2), this regulation shall not apply to—
 
 - (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
 - (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
@@ -3595,8 +3555,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
-- Subclause (3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
+- Regulation 70(3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
+- Regulation 70(3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
 
 </details>
 
@@ -3604,7 +3564,7 @@ where—
 
 #### 71 Minimum amount of duty refundable
 
-(1) Subject to subclause (2) of this regulation, the minimum amount of duty refundable on goods in respect of an entry shall be $50.
+(1) Subject to subclause (2), the minimum amount of duty refundable on goods in respect of an entry shall be $50.
 
 (2) The circumstance in which duty below $50 shall not be refunded is where the duty liability was incurred by a person in the course of a business activity carried on by that person.
 
@@ -3650,24 +3610,26 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 (3) An applicant to become a registered user of a Customs computerised entry processing system must provide personal identification of the following kinds:
 
 - (a) his or her birth certificate; and
-- (b) a passport, or New Zealand driver's licence, or any other form of official identification bearing a photo of the applicant that is acceptable to the Chief Executive as a comparable form of official identification.
+- (b) a passport, or New Zealand driver's licence, or any other form of official identification bearing a photo of the applicant that is acceptable to the chief executive as a comparable form of official identification.
 
 (4) If the applicant is making the application in a name that is different from that on his or her birth certificate, the applicant must provide—
 
 - (a) a marriage certificate; or
 - (b) a dissolution of marriage order; or
 - (c) a deed poll of change of name; or
-- (d) any other comparable evidence of identity that is acceptable to the Chief Executive as evidence of the identity of the applicant.
+- (d) any other comparable evidence of identity that is acceptable to the chief executive as evidence of the identity of the applicant.
 
 (5) If any form of personal identification required by subclause (3), and if applicable subclause (4), is not written in English,—
 
 - (a) the applicant must provide an English translation of the personal identification; and
-- (b) the English translation provided must be certified by a translator nominated by the Chief Executive.
+- (b) the English translation provided must be certified by a translator nominated by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Subclauses (3) to (5): inserted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74(2): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74(3): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74(4): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74(5): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3695,28 +3657,28 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 
 (1) This regulation applies to samples of goods that have been taken and used by the Customs for the purposes of [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
-(2) Within one month after notice is given to the importer or exporter or owner, as the case may be, of the goods of the results of the examination, weighing, analysis, or testing, the importer, exporter, or owner, as the case may be, of the goods may apply to the Customs to have the goods released.
+(2) Within 1 month after notice is given to the importer or exporter or owner, as the case may be, of the goods of the results of the examination, weighing, analysis, or testing, the importer, exporter, or owner, as the case may be, of the goods may apply to the Customs to have the goods released.
 
-(3) Subject to [Parts 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and subclause (4) of this regulation, where an application is made under subclause (2) of this regulation, the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
+(3) Subject to [Parts 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and subclause (4), where an application is made under subclause (2), the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
 
 (4) The Customs may decline an application to release the goods made under this regulation if the goods have been consumed in the course of the examination, weighing, analysis, or testing of the goods.
 
 (5) Where—
 
-- (a) no application for the release of the goods is made within the period specified in subclause (2) of this regulation; or
-- (b) an application is made, but the importer, exporter, or owner, as the case may be, of the goods who made the application fails to retrieve the goods within a period of one month after the date on which the application was received by the Customs,—
+- (a) no application for the release of the goods is made within the period specified in subclause (2); or
+- (b) an application is made, but the importer, exporter, or owner, as the case may be, of the goods who made the application fails to retrieve the goods within a period of 1 month after the date on which the application was received by the Customs,—
 
-the goods may be sold or destroyed by the Chief Executive as he or she thinks fit.
+the goods may be sold or destroyed by the chief executive as he or she thinks fit.
 
 <a id="DLM221281"></a>
 
 #### 77 Securities for payment of duty
 
-The Chief Executive may require and take securities under [section 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act of the following kinds:
+The chief executive may require and take securities under [section 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act of the following kinds:
 
 - (a) a bond (with or without sureties):
 - (b) a guarantee to her Majesty the Queen:
-- (c) a written undertaking in such form as the Chief Executive may require:
+- (c) a written undertaking in such form as the chief executive may require:
 - (d) a deposit of cash:
 - (e) a combination of any of the above.
 
@@ -3771,14 +3733,15 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 (1) An application for an appeal to be heard by a Customs Appeal Authority under the Act shall—
 
 - (a) be in form 14 and contain the particulars specified in that form; and
-- (b) be filed in an office of the Tribunals Division of the Department for Courts; and
+- (b) be filed in an office of the Tribunals Division of the Ministry of Justice; and
 - (c) be accompanied by a fee of $400.
 
-(2) The fee prescribed by subclause (1)(c) of this regulation is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(2) The fee prescribed by subclause (1)(c) is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c): amended, on 1 July 2004, by [regulation 3](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264074) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
+- Regulation 81(1)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Regulation 81(1)(c): amended, on 1 July 2004, by [regulation 3](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264074) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
 
 </details>
 
@@ -3792,7 +3755,7 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 
 - (a) the applicant has been granted legal aid in respect of the appeal; or
 - (b) the applicant has not been granted legal aid in respect of the appeal and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
   - (iii) has a disposable income within the meaning of [section (4)(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, and that disposable income does not exceed the amount referred to in [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act.
 
@@ -3817,15 +3780,15 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 <details><summary>Amendment history</summary>
 
 - Regulation 81A: inserted, on 1 July 2004, by [regulation 4](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264075) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
-- Subclause (2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Regulation 81A(2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
 
 <a id="DLM221296"></a>
 
-#### 82 Copy of application for appeal to be forwarded to Chief Executive
+#### 82 Copy of application for appeal to be forwarded to chief executive
 
-Within 10 days after the date on which an application in accordance with [regulation 81](#DLM221290) of these regulations is made, the Authority shall forward to the Chief Executive a copy of the application.
+Within 10 days after the date on which an application in accordance with [regulation 81](#DLM221290) is made, the Authority shall forward to the chief executive a copy of the application.
 
 <a id="DLM221297"></a>
 
@@ -3849,44 +3812,44 @@ All declarations required or authorised by the Act shall, where not otherwise pr
 
 #### 85 Postal articles
 
-(1) Postal articles posted by any one exporter, whether addressed to the same or different persons, may, if the Chief Executive so directs, be treated for the purposes of the Act as a single postal article consigned to a single person.
+(1) Postal articles posted by any one exporter, whether addressed to the same or different persons, may, if the chief executive so directs, be treated for the purposes of the Act as a single postal article consigned to a single person.
 
-(2) For the purposes of the Act, where postal articles are posted by any one exporter to a number of different persons, any one of those persons may, or the exporter may, if the Chief Executive so decides, be deemed to be the importer of the goods.
+(2) For the purposes of the Act, where postal articles are posted by any one exporter to a number of different persons, any one of those persons may, or the exporter may, if the chief executive so decides, be deemed to be the importer of the goods.
 
 <a id="DLM221601"></a>
 
-#### 86 Sale of goods by Chief Executive
+#### 86 Sale of goods by chief executive
 
-(1) In any case where the Chief Executive is empowered under the Act to sell any goods, the Chief Executive may sell such goods—
+(1) In any case where the chief executive is empowered under the Act to sell any goods, the chief executive may sell such goods—
 
 - (a) by tender; or
 - (b) by auction.
 
-(2) No bid or tender shall necessarily be accepted, and the goods may be re-offered until sold at a price satisfactory to the Chief Executive.
+(2) No bid or tender shall necessarily be accepted, and the goods may be re-offered until sold at a price satisfactory to the chief executive.
 
-(3) The Chief Executive, or any Customs officer authorised by the Chief Executive, may act as an auctioneer in the sale of the goods without being licensed in that behalf.
+(3) The chief executive, or any Customs officer authorised by the chief executive, may act as an auctioneer in the sale of the goods without being licensed in that behalf.
 
-(4) Notwithstanding subclause (1) of this regulation, the Chief Executive may, in the case of perishable goods, accept such offer for purchase as may be made if the Chief Executive is satisfied with the amount offered.
+(4) Notwithstanding subclause (1), the chief executive may, in the case of perishable goods, accept such offer for purchase as may be made if the chief executive is satisfied with the amount offered.
 
 <a id="DLM221602"></a>
 
 #### 87 Dispersal of proceeds of sale
 
-(1) Except as may be provided in the Act, the proceeds of any sale made pursuant to [regulation 86](#DLM221601) of these regulations are to be dispersed in the following manner and order of priority:
+(1) Except as may be provided in the Act, the proceeds of any sale made pursuant to [regulation 86](#DLM221601) are to be dispersed in the following manner and order of priority:
 
 - (a) in payment of any costs and expenses incurred by the Customs in the storage or sale of the goods:
 - (b) in payment of any duty that may be owing in respect of the goods:
 - (c) in payment of Customs controlled area or other charges:
-- (d) in payment of any freight costs due in respect of the goods if written notice claiming such freight costs has been given to the Chief Executive:
-- (e) ihe residue of any proceeds shall be paid to the person, appearing to the Chief Executive, to be entitled thereto.
+- (d) in payment of any freight costs due in respect of the goods if written notice claiming such freight costs has been given to the chief executive:
+- (e) the residue of any proceeds shall be paid to the person, appearing to the chief executive, to be entitled thereto.
 
-(2) Where no entry has been made in respect of the goods to which this regulation applies, the Chief Executive may, when assessing the duty that may be owing for the purposes of subclause (1)(b) of this regulation, value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Act.
+(2) Where no entry has been made in respect of the goods to which this regulation applies, the chief executive may, when assessing the duty that may be owing for the purposes of subclause (1)(b), value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM221603"></a>
 
 #### 88 Application of Act to member of Armed Forces, access to Defence area, or craft under control of Defence Force
 
-(1) Except as provided in subclause (2) of this regulation, and subject to the succeeding subclauses of this regulation, the powers conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act may be exercised in relation to—
+(1) Except as provided in subclause (2), and subject to the succeeding subclauses, the powers conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act may be exercised in relation to—
 
 - (a) a member of the Armed Forces; or
 - (b) access to a Defence area; or
@@ -3894,7 +3857,7 @@ All declarations required or authorised by the Act shall, where not otherwise pr
 
 in any circumstances where a Customs officer has reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(2) Notwithstanding subclause (1) of this regulation, a Customs officer may exercise any power under [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [155 to 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to—
+(2) Notwithstanding subclause (1), a Customs officer may exercise any power under [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [155 to 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to—
 
 - (a) a member of the Armed Forces; or
 - (b) access to a Defence area; or
@@ -3902,19 +3865,19 @@ in any circumstances where a Customs officer has reasonable cause to believe tha
 
 in the circumstances set out in, and in accordance with the provisions of, those sections notwithstanding that the Customs officer does not have reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(3) Subject to subclause (4) of this regulation, where a Customs officer proposes to exercise any power conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (except any of the powers referred to in subclause (2) of this regulation) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
+(3) Subject to subclause (4), where a Customs officer proposes to exercise any power conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (except any of the powers referred to in subclause (2)) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
 
-(4) Subclause (3) of this regulation shall not apply in any case where, in the opinion of the Customs officer, the delay that would be caused by the giving of the advice would unduly prejudice the exercise of the power.
+(4) Subclause (3) shall not apply in any case where, in the opinion of the Customs officer, the delay that would be caused by the giving of the advice would unduly prejudice the exercise of the power.
 
-(5) Subject to subclauses (6) and (7) of this regulation, no Customs officer shall exercise any power of entry under the Act within a Defence area unless the Customs officer has first obtained the permission of the officer in charge of that Defence area to exercise the power of entry.
+(5) Subject to subclauses (6) and (7), no Customs officer shall exercise any power of entry under the Act within a Defence area unless the Customs officer has first obtained the permission of the officer in charge of that Defence area to exercise the power of entry.
 
-(6) An officer in charge of a Defence area in respect of which a Customs officer proposes to exercise a power of entry under the Act shall only withhold permission under subclause (5) of this regulation where, in the opinion of that officer in charge, the exercise of the power of entry will prejudice the safety or security of the Defence area or any person within that area.
+(6) An officer in charge of a Defence area in respect of which a Customs officer proposes to exercise a power of entry under the Act shall only withhold permission under subclause (5) where, in the opinion of that officer in charge, the exercise of the power of entry will prejudice the safety or security of the Defence area or any person within that area.
 
-(7) Notwithstanding subclause (5) of this regulation, a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs controlled area.
+(7) Notwithstanding subclause (5), a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs controlled area.
 
-(8) Subject to subclause (9) of this regulation, no Customs officer shall exercise any power of search on or in any craft under the control of the Defence Force unless the Customs officer has first obtained the permission of the commanding officer of that craft to exercise the power of search.
+(8) Subject to subclause (9), no Customs officer shall exercise any power of search on or in any craft under the control of the Defence Force unless the Customs officer has first obtained the permission of the commanding officer of that craft to exercise the power of search.
 
-(9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause (8) of this regulation where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
+(9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause (8) where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
 
 <a id="DLM221604"></a>
 
@@ -3928,7 +3891,7 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 </details>
 
-| **Customs controlled area** |  |  | **Annual licence fee\* ($)** |
+| **Customs controlled area** |  |  | **Annual licence fee\***<br>**($)** |
 | --- | --- | --- | --- |
 | Customs controlled area licensed for the purpose specified in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act |  |  | 675.00 |
 | Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act: |  |  |  |
@@ -3963,9 +3926,9 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-###### To the New Zealand Customs Service at:
+**To** the New Zealand Customs Service at \[*place*\]
 
-- 1. Name of applicant:
+- 1 Name of applicant:
 - Trading as \[*where applicable*\]:
 
   |  |  |  |
@@ -3974,8 +3937,8 @@ in the circumstances set out in, and in accordance with the provisions of, those
   |  | *(b)* | *Partnership/Sole trader: full names of all persons involved and trading name if applicable.* |
   |  | *The Articles of Association are to be included with the application.* |  |
 
-- 2. Application is hereby made for a Customs controlled area licence for the purposes of:
-  - (a) the manufacture of goods specified in Part A of the [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996:
+- 2 **Application is hereby made for a Customs controlled area licence for the purposes of:**
+  - (a) the manufacture of goods specified in Part A of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
   - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods:
   - (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (including the holding of the goods while they are awaiting examination):
   - (d) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand:
@@ -3994,8 +3957,8 @@ in the circumstances set out in, and in accordance with the provisions of, those
 | --- | --- |
 | *Note:* | *Delete the categories in (a) to (g) above that are not appropriate. Customs should be consulted if you are unsure which purpose is appropriate.* |
 
-- 3. Address of principal place of business of applicant:
-- 4. Address of other places at which the applicant carries on, or proposes to carry on business:
+- 3 Address of principal place of business of applicant:
+- 4 Address of other places at which the applicant carries on, or proposes to carry on business:
 
 |  |  |  |
 | --- | --- | --- |
@@ -4008,9 +3971,9 @@ in the circumstances set out in, and in accordance with the provisions of, those
 | --- | --- |
 | *Note:* | *A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where Customs controlled goods will be manufactured, stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors and the nature of construction.* |
 
-- 6. Specific activity to be undertaken in the area to be licensed and the hours of operation:
-- 7. Any particular security measures that will be applied to the area to be licensed:
-- 8. \[*Where applicable*\] Details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs:
+- 6 Specific activity to be undertaken in the area to be licensed and the hours of operation:
+- 7 Any particular security measures that will be applied to the area to be licensed:
+- 8 \[*Where applicable*\] details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs:
 
 |  |  |
 | --- | --- |
@@ -4018,34 +3981,34 @@ in the circumstances set out in, and in accordance with the provisions of, those
 | • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(c) above, complete paragraphs 11, 12, and 14 below. |
 | • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(d) above, complete paragraphs 13 and 14 below. |
 
-- 9. Details of the type of excisable goods to be manufactured or stored in the area to be licensed:
+- 9 Details of the type of excisable goods to be manufactured or stored in the area to be licensed:
 
 |  |  |
 | --- | --- |
-| *Note:* | *Description of the goods to be in the same form as in Part A of the [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996 in the case of goods manufactured in New Zealand, and Part B of that Schedule in the case of imported goods.* |
+| *Note:* | *Description of the goods to be in the same form as in Part A of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 in the case of goods manufactured in New Zealand, and Part B of that schedule in the case of imported goods.* |
 
-- 10. Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand:
-- 11. Estimate of cargo volumes for the next three years in respect of the area to be licensed:
-- 12. Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed:
-- 13. Estimate of passenger volumes over the next three years in respect of the area to be licensed:
-- 14. Contact person nominated by the applicant for the purpose of discussing this application:
+- 10 Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand:
+- 11 Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
+- 12 Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed:
+- 13 Estimate of passenger volumes over the next 3 years in respect of the area to be licensed:
+- 14 Contact person nominated by the applicant for the purpose of discussing this application:
 
 |  |  |
 | --- | --- |
 | **General information** |  |
-| *(i)* | *In the case of an area licensed for any of the purposes specified in paragraph 2(b), (c), and (g) above, an annual licence fee shall be payable in accordance with the scale set out in the [Schedule 1](#DLM221604) to the Customs and Excise Regulations 1996.* |
+| *(i)* | *In the case of an area licensed for any of the purposes specified in paragraph 2(b), (c), and (g) above, an annual licence fee shall be payable in accordance with the scale set out in [Schedule 1](#DLM221604) of the Customs and Excise Regulations 1996.* |
 | *(ii)* | *A form of security of a kind set out in [regulation 77](#DLM221281) of the Customs and Excise Regulations 1996 may be required.* |
 
 **I hereby declare that the particulars contained in this application are true and correct.**
 
 Signature of applicant:
 
-Date: \_\_\_\_ 19 \_\_\_\_ .
+Date:
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(f): substituted, on 1 January 2004, by [section 127(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) of the Wine Act 2003 (2003 No 114).
-- Clause 2(f): substituted, on 20 May 2004, by [regulation 4](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254832) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
+- Schedule 2 form 1 clause 2(f): substituted, on 1 January 2004, by [section 127(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) of the Wine Act 2003 (2003 No 114).
+- Schedule 2 form 1 clause 2(f): amended, on 20 May 2004, by [regulation 4](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254832) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
 
 </details>
 
@@ -4057,17 +4020,17 @@ Date: \_\_\_\_ 19 \_\_\_\_ .
 
 [Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant to (Name of licensee) a Customs controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 or [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
+Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant to \[*name of licensee*\] a Customs controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 or [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
 
 This licence is granted subject to the terms, conditions, and restrictions set out in the Procedure Statement issued with this licence.
 
-Dated at \_\_\_\_ this \_\_\_\_ day of  \_\_\_\_ 19 \_\_\_\_  .
+Date:
 
-Chief Executive of the New Zealand Customs Service
+Chief executive of the New Zealand Customs Service
 
 |  |  |
 | --- | --- |
-| **Note:** | [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the Chief Executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject. |
+| **Note:** | [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject. |
 
 <a id="DLM221616"></a>
 
@@ -4085,12 +4048,12 @@ Application is made for a CASE licence for the area specified in this applicatio
 
 - 1 Name of applicant:
 - Trading as \[*if applicable*\]:
-  - \[Note:
-    - (a) *state full address, postal address, and telephone number for each place of business; and*
-    - (b) *indicate the nature of the business (or proposed business) at each place.*\]
+  - \[**Note**:
+    - (a) *registered company—full registered name and company regulation number to be shown;and*
+    - (b) *partnership/sole trader—full names of all persons involved and trading name if applicable.* \]
 - 2 Address of applicant's principal place of business:
 - 3 Addresses of other places at which the applicant carries on, or proposes to carry on, business:
-  - \[Note:
+  - \[**Note**:
     - (a) *state full address, postal address, and telephone number for each place of business; and*
     - (b) *indicate the nature of the business (or proposed business) at each place.*\]
 - 4 Legal description of area to be licensed as a CASE (Lot and DP number from Council area plan):
@@ -4100,10 +4063,23 @@ Application is made for a CASE licence for the area specified in this applicatio
 | \[*Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where goods subject to the control of the Customs will be stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors, and the nature of construction.*\] |
 
 - 5 Specific activity to be undertaken in the area to be licensed and the hours of operation:
+- 6 Any particular security measures that will be applied to the area to be licensed:
+- 7 Details of procedures and records used to account for the consolidating, packaging, repacking, treating, or other handling and storage of goods subject to the control of the Customs \[*if applicable*\]:
+- 8 Details of any CASE licence that the applicant currently holds or has previously held:
+- 9 Details of any Customs-controlled area licence that the applicant currently holds or has previously held:
+- 10 Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
+- 11 Nature of cargo to be handled, and equipment for handling cargo in respect of the area to be licensed:
+- 12 Contact person nominated by the applicant for the purpose of discussing this application:
+
+I, \[*name*\], declare that the particulars contained in this application are true and correct.
+
+Signature of applicant:
+
+Date:
 
 <details><summary>Amendment history</summary>
 
-- Forms 2A and 2B: inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 2A : inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -4121,19 +4097,23 @@ This licence enables the area specified above to be used for the purpose of stor
 
 This licence is granted subject to the terms, conditions, and restrictions set out in the procedure statement issued with this licence.
 
-Dated at  \_\_\_\_ this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ .
+Date:
 
-Chief Executive of the New Zealand Customs Service
+Chief executive of the New Zealand Customs Service
+
+**Note**
+
+Section 13 of the Customs and Excise Act 1996 (as applied by section 19D(1) of that Act) provides that the chief executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
 
 <details><summary>Amendment history</summary>
 
-- Forms 2A and 2B:inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Scedule 2 form 2B :inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
 <a id="DLM221623"></a>
 
-### 3 New Zealand passenger arrival card — Customs information
+### 3 New Zealand passenger arrival card—Customs information
 
 [r 26](#DLM220504)
 
@@ -4153,19 +4133,19 @@ Chief Executive of the New Zealand Customs Service
 |  | date of birth  \_\_\_\_ day c c month c c year c c c c |  |  |
 |  |  |  |  |
 |  |  |  |  |
-|  |  |  | **Please turn over for more questions and to sign in** |
+|  |  |  | **Please turn over for more questions and to sign** |
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Please answer the other side first** |  |  |  |  |  |  |
 | ![Image](232-customs-and-excise-regulations-1996/3.jpg) |  |  |  |  |  |  |
 |  | Are you bringing into New Zealand: See the Customs Notes |  |  |  |  |  |
-|  |  | Yes | No |  |  |  |
+|  |  | yes | no |  |  |  |
 | • | goods that may be prohibited or restricted? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
 | • | goods over the personal concession for alcohol and tobacco products | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
 | • | goods over the NZ$700 personal concession, or for business or commercial use, or carried on behalf of other persons? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
 | • | NZ$10,000 or more, or the equivalent in foreign currency? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
-|  |  |  |  | ![Image](232-customs-and-excise-regulations-1996/7.jpg) | I declare that the information I have given is true, correct, and complete |  |
+|  |  |  |  | ![Image](232-customs-and-excise-regulations-1996/7.jpg) | I declare that the information I have given is true, correct, and complete. |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  | signature | date |
@@ -4174,7 +4154,7 @@ Chief Executive of the New Zealand Customs Service
 
 <details><summary>Amendment history</summary>
 
-- Form 3: substituted, on 1 August 1999, by [regulation 3(1)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999.
+- Schedule 2 form 3: substituted, on 1 August 1999, by [regulation 3(1)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
 
 </details>
 
@@ -4210,7 +4190,7 @@ For more information, see the Customs Notes in the leaflet that was attached to 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Description of Goods | Price Paid | Currency | Official Use Only |
+| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -4225,7 +4205,7 @@ For more information, see the Customs Notes in the leaflet that was attached to 
 
 ###### Declaration
 
-I \[*full name*\] declare that the information I have given is true, correct, and complete. This declaration is also made in respect of  \_\_\_\_  persons aged under 17 travelling with me.
+I \[*full name*\] declare that the information I have given is true, correct, and complete. This declaration is also made in respect of \[*number*\] persons aged under 17 travelling with me.
 
 |  |
 | --- |
@@ -4251,7 +4231,7 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 <details><summary>Amendment history</summary>
 
-- Form 3A: inserted, on 1 August 1999, by [regulation 3(2)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999.
+- Schedule 2 form 3A: inserted, on 1 August 1999, by [regulation 3(2)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
 
 </details>
 
@@ -4265,7 +4245,7 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 <details><summary>Amendment history</summary>
 
-- Form 4: substituted, on 3 February 2003, by [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Scehdule 2 form 4: substituted, on 3 February 2003, by [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -4274,6 +4254,15 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 ### 4A Customs declared goods (New Zealand domiciled crew)
 
 [r 26](#DLM220504)
+
+|  |
+| --- |
+| Form 4A |
+| r 26 |
+
+**CUSTOMS DECLARED GOODS**
+
+**(New Zealand domiciled crew)**
 
 |  |  |
 | --- | --- |
@@ -4291,7 +4280,7 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Description of Goods | Price Paid | Currency | Official Use Only |
+| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -4311,16 +4300,16 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 | --- |
 | **Declaration** |
 |  |
-| I \_\_\_\_  \[*full name*\] declare that the information I have given is true, correct, and complete. |
+| I \[*full name*\] declare that the information I have given is true, correct, and complete. |
 | Signature: \_\_\_\_  Date: |
 | **Payment of Customs charges** |
 | Payment of Customs charges may be made by cash or with an acceptable credit card. |
 | **Privacy Information** |
-| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with the right of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
+| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is The Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
 
 <details><summary>Amendment history</summary>
 
-- Form 4A: inserted, on 3 February 2003, by regulation [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 4A: inserted, on 3 February 2003, by regulation [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -4334,7 +4323,7 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 <details><summary>Amendment history</summary>
 
-- Form 5: substituted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 5: substituted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -4344,12 +4333,21 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 [r 26](#DLM220504)
 
+|  |
+| --- |
+| Form 5A |
+| r 26 |
+
+**CUSTOMS DECLARED GOODS**
+
+**(New Zealand domiciled crew)**
+
 |  |  |
 | --- | --- |
 |  |  |
 | **When you must make this declaration** |  |
 | You must make this declaration if— |  |
-| • | you answered yes “to” any of the questions in the Customs section of your Aircrew Declaration (New Zealand Domiciled Crew); or |
+| • | you answered “yes” to any of the questions in the Customs section of your Aircrew Declaration (Non-New Zealand Domiciled Crew); or |
 | • | you are asked by a Customs officer to make this declaration. |
 | **What you must declare** |  |
 | Please fill in the columns below for **all** goods, the importation of which may be unlawful or prohibited or restricted. |  |
@@ -4360,7 +4358,7 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Description of Goods | Price Paid | Currency | Official Use Only |
+| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -4380,16 +4378,16 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 | --- |
 | **Declaration** |
 |  |
-| I \_\_\_\_  \[*full name*\] declare that the information I have given is true, correct, and complete. |
+| I \[*full name*\] declare that the information I have given is true, correct, and complete. |
 | Signature: \_\_\_\_  Date: |
 | **Payment of Customs charges** |
 | Payment of Customs charges may be made by cash or with an acceptable credit card. |
 | **Privacy Information** |
-| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with the right of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
+| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is The Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
 
 <details><summary>Amendment history</summary>
 
-- Form 5A: inserted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 5A: inserted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -4399,20 +4397,20 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 [r 26](#DLM220504)
 
-###### INDIVIDUAL CREW DECLARATION (SEA) (NEW ZEALAND DOMICILED CREW)
+###### Individual crew declaration (sea) (New Zealand domiciled crew)
 
-- 1. **Declaration of Goods**
+- 1 **Declaration of goods**
   - (a) On arrival of the ship at the first port in New Zealand this form must be completed by each New Zealand domiciled member of the crew, in readiness to be handed to the Customs officer. **The form is required in duplicate**. Each person must state opposite his or her name all the goods in his or her possession or custody, other than those goods covered in paragraph 2 below, WHETHER TO BE LANDED OR NOT:
   - (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION), MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION:
   - (c) All goods must be produced to Customs on request. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT.
-- 2. **Goods not Required to be Declared:**
+- 2 **Goods not required to be declared**
 - Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
-  - • Are intended for your own use or wear; and
-  - • Are not intended for any other person or persons or for gift, sale, or exchange.
-- 3. **Goods that Must be Declared:**
+  - • are intended for your own use or wear; and
+  - • are not intended for any other person or persons or for gift, sale, or exchange.
+- 3 **Goods that must be declared**
   - (a) ALL GOODS IN YOUR POSSESSION OR CUSTODY other than those covered by paragraph 2:
-  - (b) Firearms and ammunition.
-- 4. **Landing of Goods in New Zealand**
+  - (b) firearms and ammunition.
+- 4 **Landing of goods in New Zealand**
 - No goods shall be landed without the written authority of a Customs officer.
 
 ###### **WARNING**
@@ -4433,14 +4431,14 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 | |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
-| Signing off this trip | Yes | No | If yes, please show the Port and Date | Port of | Date |
+| Signing off this trip | Yes | No | If yes, please show the port and date | Port of | Date |
 |  |  |  |  |  |  | |
 | of: \_\_\_\_  \_\_\_\_  Ship: \_\_\_\_  \_\_\_\_ from: \_\_\_\_  \_\_\_\_ arrived: |
-| I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a Duty Free source in New Zealand which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs Officer. |
+| I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a duty free source in New Zealand which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs officer. |
 | NOTE: ALL GOODS EX NEW ZEALAND MUST BE EITHER: (1) listed in your Seaman's Book, or (2) accounted for on a Certificate of Export. |
 | |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco Products | Alcohol | Port of<br>Landing | Other Goods | Purchas<br> Price | Port of<br>Landing | Customs Use Only |
+| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>Landing | Other goods | Purchase<br> price | Port of<br>landing | Customs use only |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
@@ -4456,12 +4454,12 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
-| Signing off this trip | Yes | No | If yes, please show the Port and Date | Port of | Date |
+| Signing off this trip | Yes | No | If yes, please show the port and date | Port of | Date |
 |  |  |  |  |  |  |
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco Products | Alcohol | Port of<br>Landing | Other Goods | Purchas<br> Price | Port of<br>Landing | Customs Use Only |
+| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>Landing | Other goods | Purchase<br> price | Port of<br>landing | Customs use only |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
@@ -4474,30 +4472,32 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 
+\_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer  \_\_\_\_
+
 <a id="DLM221646"></a>
 
 ### 7 Customs
 
 [r 26](#DLM220504)
 
-###### INDIVIDUAL CREW DECLARATION (SEA) (NON-NEW ZEALAND DOMICILED CREW)
+###### Individual crew declaration (Sea) (Non-New Zealand domiciled crew)
 
-- 1. **Declaration of Goods**
+- 1 **Declaration of goods**
   - (a) On arrival of the ship at the first port in New Zealand, this form must be completed by the master, officers, and every member of the crew, in readiness to be handed to the Customs officer. ONE COPY ONLY OF THE FORM IS REQUIRED.
   - (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION) MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION.
-  - (c) All goods must be produced to Customs on request. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT.
-- 2. **Goods not Required to be Declared:**
+  - (c) All goods must be produced to Customs on request, and will be liable to check at the point of departure for overseas. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT.
+- 2 **Goods not required to be declared**
 - Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
   - • Are intended for your own use or wear; and
   - • Are not intended for any other person or persons or for gift, sale, or exchange.
-- 3. **Goods that Must be Declared:**
+- 3 **Goods that must be declared**
   - (a) ALL GOODS FOR LANDING IN NEW ZEALAND:
   - (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ $100.):
   - (c) All quantities of tobacco and alcohol products in your possession:
   - (d) Firearms and ammunition.
-- 4. **Landing of Goods in New Zealand**
+- 4 **Landing of goods in New Zealand**
 - No goods shall be landed without the written authority of a Customs officer.
-- 5. **Placing of Goods under Seal**
+- 5 **Placing of goods under seal**
 - The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent.
 
 ###### **WARNING**
@@ -4506,21 +4506,23 @@ The Privacy Act 1993 provides you with rights of access to, and correction of, p
 
 ###### **DRUG TRAFFICKING IS NOT WORTH THE RISK**
 
-###### Declaration by Person in Charge
+###### Declaration by person in charge
 
-I, \_\_\_\_ ; Person in Charge of the “ \_\_\_\_ ” hereby certify that this form consisting of pages numbered  \_\_\_\_  to  \_\_\_\_  contains my signature and the signatures of all officers and members of my crew, and they have been notified that all articles in their possession or custody, as detailed above, must be entered thereon.
+I, \[*name*\], person in charge of the \[*name of ship*\] hereby certify that this form consisting of pages numbered \[*number*\] to \[*number*\] contains my signature and the signatures of all officers and members of my crew, and they have been notified that all articles in their possession or custody, as detailed above, must be entered thereon.
 
-Master: \_\_\_\_  Date:
+Master:
 
-###### Official Use:
+Date:
 
-I certify that all goods shown as remaining under seal and all articles shown as being left in possession were on board or have been satisfactorily accounted for at the time of the ship's departure from New Zealand for  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_ .
+###### Official use
+
+I certify that all goods shown as remaining under seal and all articles shown as being left in possession were on board or have been satisfactorily accounted for at the time of the ship's departure from New Zealand for \[*place*\] on \[*date*\].
 
 Customs officer
 
 |  |  |  |
 | --- | --- | --- |
-| (Stamp) | Port of | Date |
+| (Stamp) | Port: | Date: |
 
 |  |
 | --- |
@@ -4530,13 +4532,13 @@ Customs officer
 |  |
 | **CREW DECLARATION** |
 | Page No. \_\_\_\_ |
-| Port of  \_\_\_\_ Ship: \_\_\_\_ from \_\_\_\_ arrived \_\_\_\_ 19 \_\_\_\_ |
+| Port of \[*place*\]Ship: \[*name*\] from \[*place*\] arrived \[*date*\]\\ |
 | I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer. |
 |  |
 | |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, Date. | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (Bottles) | Wines (Bottles) | Beer (Bottles or Cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs Use Only |
+| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (bottles) | Wines (bottles) | Beer (bottles or cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4556,7 +4558,7 @@ Customs officer
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, Date. | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (Bottles) | Wines (Bottles) | Beer (Bottles or Cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs Use Only |
+| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (bottles) | Wines (bottles) | Beer (bottles or cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4581,15 +4583,15 @@ Customs officer
 
 [Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-I,  \_\_\_\_ ; Chief Executive of the New Zealand Customs Service, hereby exercise the Crown's right under section 63(1) of the Customs and Excise Act 1996 to acquire the goods described in the attached schedule from \[*state name of person from whom goods are being acquired*\] of \[*address*\] \_\_\_\_ .
+I, \[*full name*\], chief executive of the New Zealand Customs Service, hereby exercise the Crown's right under section 63(1) of the Customs and Excise Act 1996 to acquire the goods described in the attached schedule from \[*state name of person from whom goods are being acquired*\] of \[*address*\].
 
-Signature
+Signature:
 
-Date
+Date:
 
-###### SCHEDULE OF GOODS BEING ACQUIRED
+###### **Schedule of goods being acquired**
 
-###### \[*Describe goods being acquired*\]
+###### \[*describe goods being acquired*\]
 
 <a id="DLM221652"></a>
 
@@ -4640,7 +4642,9 @@ Evidence of change in name, if your name is different from that on your birth ce
 
 \*Other comparable evidence of identity.
 
-\*Delete if inapplicable.
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 ###### Section 2: Applicant contact details
 
@@ -4675,6 +4679,7 @@ Email address:
 | Indicate which of the following reasons apply: |  |
 | Importing goods for your own use | Yes/No |
 | Exporting goods in your own name | Yes/No |
+|  |  |
 | Employed by or conducting business as a— |  |
 | Customs broker dealing in imports | Yes/No |
 | Company/entity that imports goods | Yes/No |
@@ -4701,13 +4706,13 @@ If you are employed by or conducting business as a Customs broker, state the nam
 
 ###### Section 6: Declaration
 
-I,  \_\_\_\_ , declare that the information I have provided is true, correct, and complete.
+I, \[*name*\], declare that the information I have provided is true, correct, and complete.
 
 I am aware of the provisions of [sections 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to 136 of the Customs and Excise Act 1996.
 
-Signature of applicant
+Signature of applicant:
 
-Date
+Date:
 
 ###### *Privacy Act 1993*
 
@@ -4715,12 +4720,14 @@ You are advised that the information requested on this form is collected to enab
 
 The Customs and Excise Act 1996 provides that every entry of goods shall be made in such form and within such time and in such manner as may be prescribed. If you do not supply the information you will not be able to enter goods by means of an electronic message through the Customs computerised entry systems.
 
+You have the right to see and ask for correction, with some exceptions, to the personal information the Customs holds about you. You can do this by contacting either—
+
 - • the Business Assistance sections at Regional Ports; or
-- • any Customs Office.
+- • any Customs office.
 
 <details><summary>Amendment history</summary>
 
-- Form 9: substituted, on 1 December 2004, by [regulation 12(2)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 9: substituted, on 1 December 2004, by [regulation 12(2)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -4732,25 +4739,27 @@ The Customs and Excise Act 1996 provides that every entry of goods shall be made
 
 [Section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-I \[*full name*\], of \[*address*\], having been required by a Customs officer to produce for inspection one or more of the documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996, and being unable to do so, declare that the particulars of my name and address specified above are true and correct.
+I \[*full name*\], of \[*address*\], having been required by a Customs officer to produce for inspection 1 or more of the documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996, and being unable to do so, declare that the particulars of my name and address specified above are true and correct.
 
 Signature:<br>Date:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| *Notes:* | *1.* | *This declaration must be completed on demand made by a Customs officer.* |  |
-|  | *2.* | *The documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996 are:* |  |
-|  |  | *(a)* | *Passport or certificate of identity:* |
-|  |  | *(b)* | *Tickets:* |
-|  |  | *(c)* | *Boarding pass:* |
-|  |  | *(d)* | *Driver's licence:* |
-|  |  | *(e)* | *Any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.* |
+| *Notes:* | *1* | *This declaration must be completed on demand made by a Customs officer.* |  |
+|  | *2* | *The documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996 are:* |  |
+|  |  | *(a)* | *passport or certificate of identity:* |
+|  |  | *(b)* | *tickets:* |
+|  |  | *(c)* | *boarding pass:* |
+|  |  | *(d)* | *driver's licence:* |
+|  |  | *(e)* | *any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.* |
 
-**For Official Use Only**
+**For official use only**
 
 Flight/Ship's Voyage No.:
 
-Signature of Customs Officer: \_\_\_\_  Date:
+Signature of Customs officer:
+
+Date:
 
 **Privacy Act 1993**
 
@@ -4760,7 +4769,7 @@ New Zealand Customs Service
 
 The Customhouse
 
-Whitmore Street
+17–Whitmore Street
 
 Box 2218
 
@@ -4786,7 +4795,9 @@ I am satisfied on an application, in writing made on oath, that there are reason
   - (ii) unlawfully exporting or importing \[*specify goods*\]; or
 - \*(c) any thing that is liable to seizure under the Customs and Excise Act 1996.
 
-\*Delete if inapplicable.
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 This is to authorise you—
 
@@ -4795,17 +4806,19 @@ This is to authorise you—
 - (c) to use any force that is reasonable in the circumstances for making entry (whether by breaking open doors or otherwise) and for breaking open any thing and for preventing the removal from the premises of any thing; and
 - (d) to search for and seize any thing referred to in this warrant, and to seize any other thing that you have reasonable cause to suspect may be evidence of the commission of an offence in respect of which you could have obtained a warrant; and
 - (e) to detain a person who is at the specified place, or who arrives at that place while you are executing this warrant, until you are satisfied that the person is not connected with any thing referred to in this warrant; and
-- (f) to search a person who is at the specified place, or who arrives at that place while you are executing this warrant, if, while you are executing this warrant, you reasonably believe that the thing referred to in this warrant may be on the person's body. When executing this warrant, you are required to comply with [sections 168(3D) and (5) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (f) to search a person who is at the specified place, or who arrives at that place while you are executing this warrant, if, while you are executing this warrant, you reasonably believe that the thing referred to in this warrant may be on the person's body.
+
+When executing this warrant, you are required to comply with [sections 168(3D) and (5) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 If you seize any thing under this warrant, you are required to comply with [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-Dated: \[*date*\].
+Date:
 
-District Court Judge<br>(*or* Community Magistrate<br>*or* Justice of the Peace
+District Court Judge<br>(*or* Community Magistrate<br>*or* Justice of the Peace<br>(*or* Registrar of a District court)
 
 <details><summary>Amendment history</summary>
 
-- Form 11: substituted, on 9 January 2003, by [regulation 7](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166768) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Schedule 2 form 11: substituted, on 9 January 2003, by [regulation 7](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166768) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -4827,7 +4840,9 @@ I am satisfied that the requirements of [section 38J(4)](https://github.com/josh
   - \*(i) there is a risk or threat relevant to the purpose stated in [section 38B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
   - \*(ii) a relevant offence, as defined in [section 38J(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been (*or* is being) (*or* will be) committed; and
 
-\*Delete if inapplicable.
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 - (b) that the search criteria specified in the application to which this warrant relates are reasonably related to the information available to the Customs that gives rise to those reasonable grounds to suspect.
 
@@ -4836,13 +4851,15 @@ This is to authorise you within 14 days after the day on which this warrant is g
 - (a) search for information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to determine whether it includes information that is relevant to the search criteria specified in the application to which this warrant relates; and
 - (b) view any information that is relevant to the search criteria specified in the application to which this warrant relates and that is included in information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
-Dated at  \_\_\_\_  this \_\_\_\_  day of  \_\_\_\_ 20 \_\_\_\_ .
+Date:
+
+Place:
 
 District Court Judge
 
 <details><summary>Amendment history</summary>
 
-- Form 11A: inserted, 1 December 2004, by [regulation 12(3)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 11A: inserted, 1 December 2004, by [regulation 12(3)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -4854,26 +4871,27 @@ District Court Judge
 
 [Section 171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-**To**:  \_\_\_\_  \[*District Court Judge, Justice of the Peace, or Registrar of a District Court who granted emergency warrant*\]
+**To**: *District Court Judge, Justice of the Peace, or Registrar of a District Court who granted emergency warrant*\]
 
-###### REPORT ON EXECUTION AND RESULTS OF EMERGENCY WARRANT
+**Report on execution and results of emergency warrant**
 
-- 1. Emergency warrant granted on:
-- 2. Customs Officer to whom warrant issued:
-- 3. Date and time of entry:
-- 4. Type of premises, place, or thing:
-- 5. Time spent on premises:
-- 6. Number, type, and purpose of assistants to person specified in warrant:
-- 7. Force was (*or* was not) required to effect entry:
-- 8. Owner/occupier was (*or* was not) present:
-- 9. Results of warrant execution:
+- 1 Emergency warrant granted on:
+- 2 Customs officer to whom warrant issued:
+- 3 Date and time of entry:
+- 4 Type of premises, place, or thing:
+- 5 Time spent on premises:
+- 6 Number, type, and purpose of assistants to person specified in warrant:
+- 7 Force was (*or* was not) required to effect entry:
+- 8 Owner/occupier was (*or* was not) present:
+- 9 Results of warrant execution:
 
-|  |  |
-| --- | --- |
-|  |  |
-| (Reporting Officer) | (Report Number) |
-|  |  |
-| (Customs officer) | (Date) |
+Reporting Officer:
+
+Report number:
+
+Customs officer:
+
+Date:
 
 <a id="DLM221668"></a>
 
@@ -4888,11 +4906,13 @@ District Court Judge
 | CUSTOMS OFFICE:  \_\_\_\_ New Zealand. |  |  |
 | No. |  |  |
 | (1) | Insert name of importer or other person known or believed to have an interest in the goods. | To <sup>(1)</sup> |
-| (2) | Insert particulars of the goods seized. | **Take Notice** that <sup>(2)</sup> |
-| (3) | State the provision of section 225 of Act | has/have been seized on the \_\_\_\_  of  \_\_\_\_ 19  \_\_\_\_  as forfeited to the Crown under <sup>(3)</sup> |
+| (2) | Insert particulars of the goods seized. | **Take notice** that <sup>(2)</sup> |
+| (3) | State the provision of section 225 of Act that applies. | has/have been seized on \[*date*\] as forfeited to the Crown under <sup>(3)</sup> |
 | (4) | Insert particulars as to cause of forfeiture. | on the grounds that <sup>(4)</sup> |
 
-Customs officer
+Date, place:
+
+Signature of Customs officer:
 
 <a id="DLM221670"></a>
 
@@ -4902,45 +4922,43 @@ Customs officer
 
 [Section 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-###### PART 1—APPELLANT DETAILS
+###### Part 1—Appellant details
 
 Appellant's name:
 
-of:
+of \[*full address*\]:
 
 Name of legal advisor or agent:
 
 Address for service of documents:
 
-Daytime phone number:
+Daytime phone number: *Area code* \_\_\_\_ *Telephone number* \_\_\_\_ *Area code* \_\_\_\_ *Fax number*
 
-Fax number:
+Fax number: *Area code* \_\_\_\_ *Telephone number* \_\_\_\_ *Area code* \_\_\_\_ *Fax number*
 
-*Area Code* \_\_\_\_ *Telephone number* \_\_\_\_ *Area Code* \_\_\_\_ *Fax number*
-
-###### PART 2—DECISION APPEALED AGAINST
+###### Part 2—Decision appealed against
 
 Name of person who made the decision appealed against \[*if known*\]:
 
 If applicable, the entry number relating to the goods in respect of which the decision appealed against was made:
 
-The Appellant hereby appeals against the decision of the Chief Executive of the New Zealand Customs Service dated the  \_\_\_\_  day of  \_\_\_\_ 19  \_\_\_\_ that:
+The Appellant hereby appeals against the decision of the chief executive of the New Zealand Customs Service \[*date*\] that:
 
-###### PART 3—THE FACTS OF THE CASE
+###### Part 3—The facts of the case
 
 The Appellant relies on the following facts in support of the appeal:
 
-###### PART 4—GROUNDS OF APPEAL
+###### Part 4—Grounds of appeal
 
 The following are the grounds on which the Appellant bases this appeal:
 
-###### PART 5—LIST OF DOCUMENTS
+###### Part 5—List of documents
 
 The Appellant relies on the following documents:
 
-Signature of Appellant or agent
+Signature of Appellant or agent:
 
-Date
+Date:
 
 **This form once completed is to be sent to:**
 
@@ -4958,7 +4976,8 @@ WELLINGTON
 
 <details><summary>Amendment history</summary>
 
-- Form 14: amended, on1 December 2004, by [regulation 12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 14: amended, on 1 December 2004, by [regulation 12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 14: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Services Amendment Act 2003 (2003 No 41).
 
 </details>
 
@@ -4978,18 +4997,18 @@ Signature:
 
 ## Schedule 3 Thai goods containing non-originating materials
 
-rr [51G](#DLM221149), [51J](#DLM221156)
+[rr 51G](#DLM221149), [51J](#DLM221156)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: inserted, on 1 July 2005, by [regulation 4](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335171) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
-- Schedule 3: substituted, on 1 January 2007, by [regulation 5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Schedule 3: substituted, on 1 January 2007, by [regulation 5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440)of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
 |  |
 | --- |
-| *“Schedule 3: Thai goods containing non-originating materials” is not available on this website. For the latest version of the schedule see www.customs.govt.nz.* |
+| *“Schedule 3: Thai goods containing non-originating materials” is not available on this website. For the latest version of the schedule, see www.customs.govt.nz.* |
 
 <a id="DLM1657864"></a>
 
@@ -5021,26 +5040,33 @@ r [51ZA](#DLM1657831)
   - (d) **heading** means the first 4 digits in the tariff classification number under the Harmonized System:
   - (e) **subheading** means the first 6 digits in the tariff classification number under the Harmonized System.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3A note 2: amended, on 1 January 2010, by [regulation 13(2)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552372)of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Schedule 3A note 2(a): amended, on 1 January 2010, by [regulation 13(3)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552372)of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+
+</details>
+
 <a id="DLM1657866"></a>
 
-##### **Product Specific Rules of Origin**
+##### **Product specific rules of origin**
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 01 | Live animals |  |
-| 0101 | Live horses, asses, mules and hinnies. | Origin is conferred if the animal was born and raised in the territory of the Party. |
-| 0102 | Live bovine animals. | Origin is conferred if the animal was born and raised in the territory of the Party. |
-| 0103 | Live swine. | Origin is conferred if the animal was born and raised in the territory of the Party. |
-| 0104 | Live sheep and goats. | Origin is conferred if the animal was born and raised in the territory of the Party. |
-| 0105 | Live poultry, that is to say, fowls of the species Gallus domesticus, ducks geese, turkeys and guinea fowls. | Origin is conferred if the animal was born and raised in the territory of the Party. |
-| 0106 | Other live animals. | Origin is conferred if the animal was born and raised in the territory of the Party. |
+| 0101 | Live horses, asses, mules and hinnies. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| 0102 | Live bovine animals. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| 0103 | Live swine. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| 0104 | Live sheep and goats. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| 0105 | Live poultry, that is to say, fowls of the species Gallus domesticus, ducks geese, turkeys and guinea fowls. | Origin is conferred if the animal was born and raised in the territory of the party. |
+| 0106 | Other live animals. | Origin is conferred if the animal was born and raised in the territory of the party. |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 02 | Meat and edible meat offal |  |
 |  |  | **Chapter Note:**<br>Slaughtering does not confer origin on goods of headings 0201, 0202, 0204 and 0210 |
 | 0201 | Meat of bovine animals, fresh or chilled. | Change to heading 0201 from any other chapter |
-| 0202 | Meat of bovine animals, frozen | Change to heading 0202 from any other chapter |
+| 0202 | Meat of bovine animals, frozen. | Change to heading 0202 from any other chapter |
 | 0203 | Meat of swine, fresh, chilled or frozen. | Change to heading 0203 from any other chapter |
 | 0204 | Meat of sheep or goats, fresh, chilled or frozen. | Change to heading 0204 from any other chapter |
 | 0205 | Meat of horses, asses, mules or hinnies, fresh, chilled or frozen. | Change to heading 0205 from any other chapter |
@@ -5050,7 +5076,7 @@ r [51ZA](#DLM1657831)
 | 0209 | Pig fat, free of lean meat, and poultry fat, not rendered or otherwise extracted, fresh, chilled, frozen, salted, in brine, dried or smoked. | Change to heading 0209 from any other chapter |
 | 0210 | Meat and edible meat offal, salted, in brine, dried or smoked, edible flours and meals of meat or meat offal. | Change to heading 0210 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 03 | Fish and crustaceans, molluscs and other aquatic invertebrates |  |
 | 0301 | Live fish. | Change to heading 0301 from any other chapter |
@@ -5061,7 +5087,7 @@ r [51ZA](#DLM1657831)
 | 0306 | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption. | Change to heading 0306 from any other chapter |
 | 0307 | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; flours, meals and pellets of aquatic invertebrates other than crustaceans, fit for human consumption. | Change to heading 0307 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 04 | Dairy produce; birds’ eggs; natural honey; edible products of animal origin, not elsewhere specified or included |  |
 | 0401 | Milk and cream, not concentrated nor containing added sugar or other sweetening matter. | Change to heading 0401 from any other chapter |
@@ -5075,7 +5101,7 @@ r [51ZA](#DLM1657831)
 | 0409 | Natural honey. | Change to heading 0409 from any other chapter |
 | 0410 | Edible products of animal origin, not elsewhere specified or included. | Change to heading 0410 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 05 | Products of animal origin, not elsewhere specified or included |  |
 | 0501 | Human hair, unworked, whether or not washed or scoured; waste of human hair. | Change to heading 0501 from any other chapter |
@@ -5088,7 +5114,7 @@ r [51ZA](#DLM1657831)
 | 0510 | Ambergris, castoreum, civet and musk; cantharides; bile, whether or not dried; glands and other animal products used in the preparation of pharmaceutical products, fresh, chilled, frozen or otherwise provisionally preserved. | Change to heading 0510 from any other chapter |
 | 0511 | Animal products not elsewhere specified or included; dead animals of Chapter 1 or 3, unfit for human consumption. | Change to heading 0511 from any other chapter |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 06 |  | Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage |  |
 | 0601 |  | Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant, in growth or in flower; chicory plants and roots other than roots of heading 1212. |  |
@@ -5103,7 +5129,7 @@ r [51ZA](#DLM1657831)
 | 0603 |  | Cut flowers and flower buds of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared. | Change to heading 0603 from any other heading |
 | 0604 |  | Foliage, branches and other parts of plants, without flowers or flower buds, and grasses, mosses and lichens, being goods of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared. | Change to heading 0604 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 07 | Edible vegetables and certain roots and tubers |  |
 | 0701 | Potatoes, fresh or chilled. | Change to heading 0701 from any other chapter |
@@ -5121,7 +5147,7 @@ r [51ZA](#DLM1657831)
 | 0713 | Dried leguminous vegetables, shelled, whether or not skinned or split. | Change to heading 0713 from any other heading |
 | 0714 | Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, fresh, chilled, frozen or dried, whether or not sliced or in the form of pellets; sago pith. | Change to heading 0714 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 08 | Edible fruit and nuts; peel of citrus fruit or melons |  |
 | 0801 | Coconuts, Brazil nuts and cashew nuts, fresh or dried, whether or not shelled or peeled. | Change to heading 0801 from any other chapter |
@@ -5136,10 +5162,10 @@ r [51ZA](#DLM1657831)
 | 0810 | Other fruit, fresh. | Change to heading 0810 from any other chapter |
 | 0811 | Fruit and nuts, uncooked or cooked by steaming or boiling in water, frozen, whether or not containing added sugar or other sweetening matter. | Change to heading 0811 from any other chapter |
 | 0812 | Fruit and nuts, provisionally preserved (for example, by sulphur dioxide gas, in brine, in sulphur water or in other preservative solutions), but unsuitable in that state for immediate consumption. | Change to heading 0812 from any other chapter |
-| 0813 | Fruit, dried, other than that of headings 08.01 to 08.06; mixtures of nuts or dried fruits of this Chapter. | Change to heading 0813 from any other heading |
+| 0813 | Fruit, dried, other than that of headings 08.01 to 08.06; mixtures of nuts or dried fruits of this chapter. | Change to heading 0813 from any other heading |
 | 0814 | Peel of citrus fruit or melons (including watermelons), fresh, frozen, dried or provisionally preserved in brine, in sulphur water or in other preservative solutions. | Change to heading 0814 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 09 |  | Coffee, tea, maté and spices |  |
 | 0901 |  | Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion. |  |
@@ -5147,9 +5173,9 @@ r [51ZA](#DLM1657831)
 |  | 090111 | --Not decaffeinated | Change to subheading 090111 from any other chapter |
 |  | 090112 | --Decaffeinated | Change to subheading 090112 from any other chapter |
 |  |  | -Coffee, roasted: |  |
-|  | 090121 | --Not decaffeinated | Change to subheading 090121 from any other subheading provided there is a regional value content of not less than 40 percent. |
-|  | 090122 | --Decaffeinated | Change to subheading 090122 from any other subheading provided there is a regional value content of not less than 40 percent. |
-|  | 090190 | -Other | Change to subheading 090190 from any other subheading provided there is a regional value content of not less than 40 percent. |
+|  | 090121 | --Not decaffeinated | Change to subheading 090121 from any other subheading provided there is a regional value content of not less than 40%. |
+|  | 090122 | --Decaffeinated | Change to subheading 090122 from any other subheading provided there is a regional value content of not less than 40% |
+|  | 090190 | -Other | Change to subheading 090190 from any other subheading provided there is a regional value content of not less than 40% |
 | 0902 |  | Tea, whether or not flavoured. | Change to heading 0902 from any other chapter |
 | 0903 |  | Maté. | Change to heading 0903 from any other chapter |
 | 0904 |  | Pepper of the genus Piper; dried or crushed or ground fruits of the genus Capsicum or of the genus Pimenta. |  |
@@ -5168,19 +5194,19 @@ r [51ZA](#DLM1657831)
 | 0909 |  | Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries. | Change to heading 0909 from any other chapter |
 | 0910 |  | Ginger, saffron, turmeric (curcuma), thyme, bay leaves, curry and other spices. | Change to heading 0910 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 10 | Cereals |  |
-| 1001 | Wheat and meslin. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1002 | Rye. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1003 | Barley. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1004 | Oats. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1005 | Maize (corn). | A good of this heading must be wholly obtained within the territory of the Party |
-| 1006 | Rice. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1007 | Grain sorghum. | A good of this heading must be wholly obtained within the territory of the Party |
-| 1008 | Buckwheat, millet and canary seed; other cereals. | A good of this heading must be wholly obtained within the territory of the Party |
+| 1001 | Wheat and meslin. | A good of this heading must be wholly obtained within the territory of the party |
+| 1002 | Rye. | A good of this heading must be wholly obtained within the territory of the party |
+| 1003 | Barley. | A good of this heading must be wholly obtained within the territory of the party |
+| 1004 | Oats. | A good of this heading must be wholly obtained within the territory of the party |
+| 1005 | Maize (corn). | A good of this heading must be wholly obtained within the territory of the party |
+| 1006 | Rice. | A good of this heading must be wholly obtained within the territory of the party |
+| 1007 | Grain sorghum. | A good of this heading must be wholly obtained within the territory of the party |
+| 1008 | Buckwheat, millet and canary seed; other cereals. | A good of this heading must be wholly obtained within the territory of the party |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 11 | Products of the milling industry; malt; starches; inulin; wheat gluten |  |
 | 1101 | Wheat or meslin flour. | Change to heading 1101 from any other chapter |
@@ -5193,7 +5219,7 @@ r [51ZA](#DLM1657831)
 | 1108 | Starches; inulin. | Change to heading 1108 from any other chapter |
 | 1109 | Wheat gluten, whether or not dried. | Change to heading 1109 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 12 | Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medical plants; straw and fodder |  |
 | 1201 | Soya beans, whether or not broken. | Change to heading 1201 from any other chapter |
@@ -5211,19 +5237,19 @@ r [51ZA](#DLM1657831)
 | 1213 | Cereal straw and husks, unprepared, whether or not chopped, ground, pressed or in the form of pellets. | Change to heading 1213 from any other chapter |
 | 1214 | Swedes, mangolds, fodder roots, hay, lucerne (alfalfa), clover, sainfoin, forage kale, lupines, vetches and similar forage products, whether or not in the form of pellets. | Change to heading 1214 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 13 | Lac; gums, resins and other vegetable saps and extracts |  |
 | 1301 | Lac; natural gums, resins, gum-resins and oleoresins (for example, balsams). | Change to heading 1301 from any other chapter |
 | 1302 | Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products. | Change to heading 1302 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 14 | Vegetable plaiting materials; vegetable products not elsewhere specified or included |  |
 | 1401 | Vegetable materials of a kind used primarily for plaiting (for example, bamboos, rattans, reeds, rushes, osier, raffia, cleaned, bleached or dyed cereal straw, and lime bark). | Change to heading 1401 from any other chapter |
 | 1404 | Vegetable products not elsewhere specified or included. | Change to heading 1404 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 15 | Animal or vegetable fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes |  |
 | 1501 | Pig fat (including lard) and poultry fat, other than that of heading 0209 or 1503. | Change to heading 1501 from any other chapter |
@@ -5242,13 +5268,13 @@ r [51ZA](#DLM1657831)
 | 1514 | Rape, colza or mustard oil and fractions thereof, whether or not refined, but not chemically modified. | Change to heading 1514 from any other chapter |
 | 1515 | Other fixed vegetable fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemically modified. | Change to heading 1515 from any other chapter |
 | 1516 | Animal or vegetable fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinised, whether or not refined, but not further prepared. | Change to heading 1516 from any other chapter |
-| 1517 | Margarine; edible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this Chapter, other than edible fats or oils or their fractions of heading 1516. | Change to heading 1517 from any other chapter |
-| 1518 | Animal or vegetable fats and oils and their fractions, boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 15.16; inedible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this Chapter, not elsewhere specified or included. | Change to heading 1518 from any other chapter |
+| 1517 | Margarine; edible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this chapter, other than edible fats or oils or their fractions of heading 1516. | Change to heading 1517 from any other chapter |
+| 1518 | Animal or vegetable fats and oils and their fractions, boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 15.16; inedible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this chapter, not elsewhere specified or included. | Change to heading 1518 from any other chapter |
 | 1520 | Glycerol, crude; glycerol waters and glycerol lyes. | Change to heading 1520 from any other chapter |
 | 1521 | Vegetable waxes (other than triglycerides), beeswax, other insect waxes and spermaceti, whether or not refined or coloured. | Change to heading 1521 from any other chapter |
 | 1522 | Degras; residues resulting from the treatment of fatty substances or animal or vegetable waxes. | Change to heading 1522 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 16 | Preparations of meat, of fish or of crustaceans, molluscs or other aquatic invertebrates |  |
 | 1601 | Sausages and similar products, of meat, meat offal or blood; food preparations based on these products. | Change to heading 1601 from any other chapter |
@@ -5257,7 +5283,7 @@ r [51ZA](#DLM1657831)
 | 1604 | Prepared or preserved fish; caviar and caviar substitutes prepared from fish eggs. | Change to heading 1604 from any other chapter |
 | 1605 | Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved. | Change to heading 1605 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 17 | Sugars and sugar confectionery |  |
 | 1701 | Cane or beet sugar and chemically pure sucrose, in solid form. | Change to heading 1701 from any other chapter |
@@ -5265,7 +5291,7 @@ r [51ZA](#DLM1657831)
 | 1703 | Molasses resulting from the extraction or refining of sugar. | Change to heading 1703 from any other heading |
 | 1704 | Sugar confectionery (including white chocolate), not containing cocoa. | Change to heading 1704 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 18 | Cocoa and cocoa preparations |  |
 | 1801 | Cocoa beans, whole or broken, raw or roasted. | Change to heading 1801 from any other chapter |
@@ -5275,16 +5301,16 @@ r [51ZA](#DLM1657831)
 | 1805 | Cocoa powder, not containing added sugar or other sweetening matter. | Change to heading 1805 from any other heading |
 | 1806 | Chocolate and other food preparations containing cocoa. | Change to heading 1806 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 19 | Preparations of cereals, flour, starch or milk; pastrycooks’ products |  |
-| 1901 | Malt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40 % by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 04.01 to 04.04, not containing cocoa or containing less than 5 % by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included. | Change to heading 1901 from any other chapter |
-| 1902 | Pasta, whether or not cooked or stuffed (with meat or other substances) or otherwise prepared, such as Spaghetti, macaroni, noodles, lasagne, gnocchi, ravioli, cannelloni; couscous, whether or not prepared. | Change to heading 1902 from any other chapter |
+| 1901 | Malt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40% by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 04.01 to 04.04, not containing cocoa or containing less than 5% by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included. | Change to heading 1901 from any other chapter |
+| 1902 | Pasta, whether or not cooked or stuffed (with meat or other substances) or otherwise prepared, such as spaghetti, macaroni, noodles, lasagne, gnocchi, ravioli, cannelloni; couscous, whether or not prepared. | Change to heading 1902 from any other chapter |
 | 1903 | Tapioca and substitutes therefor prepared from starch, in the form of flakes, grains, pearls, siftings or in similar forms. | Change to heading 1903 from any other chapter |
 | 1904 | Prepared foods obtained by the swelling or roasting of cereals or cereal products (for example, corn flakes); cereals (other than maize (corn)) in grain form or in the form of flakes or other worked grains (except flour, groats and meal), pre-cooked or otherwise prepared, not elsewhere specified or included. | Change to heading 1904 from any other chapter |
 | 1905 | Bread, pastry, cakes, biscuits and other bakers' wares, whether or not containing cocoa; communion wafers, empty cachets of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products. | Change to heading 1905 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 20 | Preparations of vegetables, fruit, nuts or other parts of plants |  |
 | 2001 | Vegetables, fruit, nuts and other edible parts of plants, prepared or preserved by vinegar or acetic acid. | Change to heading 2001 from any other chapter |
@@ -5297,7 +5323,7 @@ r [51ZA](#DLM1657831)
 | 2008 | Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or included. | Change to heading 2008 from any other chapter |
 | 2009 | Fruit juices (including grape must) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar other sweetening matter. | Change to heading 2009 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 21 | Miscellaneous edible preparations |  |
 | 2101 | Extracts, essences and concentrates, of coffee, tea or mate, and preparations with a basis of these products or with a basis of coffee, tea or mate; roasted chicory and other roasted coffee substitutes, and extracts, essences and concentrates thereof. | Change to heading 2101 from any other chapter |
@@ -5307,21 +5333,21 @@ r [51ZA](#DLM1657831)
 | 2105 | Ice cream and other edible ice, whether or not containing cocoa. | Change to heading 2105 from any other heading |
 | 2106 | Food preparations not elsewhere specified or included. | Change to heading 2106 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 22 | Beverages, spirits and vinegar |  |
 |  |  | **Chapter Note:**<br>A good of heading 2208 (excluding subheading 220890) shall not be considered to be originating solely by reason of mere dilution with water or another substance that does not materially alter the characteristics of the good. |
-| 2201 | Waters, including natural or artificial mineral waters and aerated waters, not containing added sugar or other sweetening matter nor flavoured; ice and snow. | A good of this heading must be wholly obtained within the territory of the Party |
+| 2201 | Waters, including natural or artificial mineral waters and aerated waters, not containing added sugar or other sweetening matter nor flavoured; ice and snow. | A good of this heading must be wholly obtained within the territory of the party |
 | 2202 | Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavoured, and other non-alcoholic beverages, not including fruit or vegetable juices of heading 2009. | Change to heading 2202 from any other heading |
 | 2203 | Beer made from malt. | Change to heading 2203 from any other heading |
 | 2204 | Wine of fresh grapes, including fortified wines; grape must other than that of heading 2009. | Change to heading 2204 from any other chapter |
 | 2205 | Vermouth and other wine of fresh grapes flavoured with plants or aromatic substances. | Change to heading 2205 from any other heading |
 | 2206 | Other fermented beverages (for example, cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages and non-alcoholic beverages, not elsewhere specified or included. | Change to heading 2206 from any other heading |
-| 2207 | Undenatured ethyl alcohol of an alcoholic strength by volume of 80 percent vol or higher; ethyl alcohol and other spirits, denatured, of any strength. | Change to heading 2207 from any other heading |
-| 2208 | Undenatured ethyl alcohol of an alcoholic strength by volume of less than 80percent vol; spirits, liqueurs and other spirituous beverages. | Change to heading 2208 from any other heading |
+| 2207 | Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol or higher; ethyl alcohol and other spirits, denatured, of any strength. | Change to heading 2207 from any other heading |
+| 2208 | Undenatured ethyl alcohol of an alcoholic strength by volume of less than 80% vol; spirits, liqueurs and other spirituous beverages. | Change to heading 2208 from any other heading |
 | 2209 | Vinegar and substitutes for vinegar obtained from acetic acid. | Change to heading 2209 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 23 | **Residues and waste from the food industries; prepared animal fodder** |  |
 | 2301 | Flours, meals and pellets, of meat or meat offal, of fish or of crustaceans, molluscs or other aquatic invertebrates, unfit for human consumption; greaves. | Change to heading 2301 from any other chapter |
@@ -5334,14 +5360,14 @@ r [51ZA](#DLM1657831)
 | 2308 | Vegetable materials and vegetable waste, vegetable residues and by-products, whether or not in the form of pellets, of a kind used in animal feeding, not elsewhere specified or included. | Change to heading 2308 from any other heading |
 | 2309 | Preparations of a kind used in animal feeding. | Change to heading 2309 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 24 | Tobacco and manufactured tobacco substitutes |  |
 | 2401 | Unmanufactured tobacco; tobacco refuse. | Change to heading 2401 from any other chapter |
 | 2402 | Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes. | Change to heading 2402 from any other heading |
 | 2403 | Other manufactured tobacco and manufactured tobacco substitutes; homogenised or reconstituted tobacco; tobacco extracts and essences. | Change to heading 2403 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 25 |  | Salt; sulphur; earths and stone; plastering materials, lime and cement |  |
 | 2501 |  | Salt (including table salt and denatured salt) and pure sodium chloride, whether or not in aqueous solution or containing added anti-caking or free-flowing agents; sea water. | Change to heading 2501 from any other chapter |
@@ -5388,15 +5414,15 @@ r [51ZA](#DLM1657831)
 | 2526 |  | Natural steatite, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape; talc. |  |
 |  | 252610 | -Not crushed, not powdered | Change to subheading 252610 from any other chapter |
 |  | 252620 | -Crushed or powdered | Change to subheading 252620 from any other subheading |
-| 2528 |  | Natural borates and concentrates thereof (whether or not calcined), but not including borates separated from natural brine; natural boric acid containing not more than 85 percent of H<sub>3</sub>B0<sub>3</sub> calculated on the dry weight. | Change to heading 2528 from any other chapter |
+| 2528 |  | Natural borates and concentrates thereof (whether or not calcined), but not including borates separated from natural brine; natural boric acid containing not more than 85 % of H<sub>3</sub>B0<sub>3</sub> calculated on the dry weight. | Change to heading 2528 from any other chapter |
 | 2529 |  | Feldspar; leucite; nepheline and nepheline syenite; fluorspar. | Change to heading 2529 from any other chapter |
 | 2530 |  | Mineral substances not elsewhere specified or included. | Change to heading 2530 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 26 | Ores, slag and ash |  |
 | 2601 | Iron ores and concentrates, including roasted iron pyrites. | Change to heading 2601 from any other heading |
-| 2602 | Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20 % or more, calculated on the dry weight. | Change to heading 2602 from any other heading |
+| 2602 | Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight. | Change to heading 2602 from any other heading |
 | 2603 | Copper ores and concentrates. | Change to heading 2603 from any other heading |
 | 2604 | Nickel ores and concentrates. | Change to heading 2604 from any other heading |
 | 2605 | Cobalt ores and concentrates. | Change to heading 2605 from any other heading |
@@ -5417,42 +5443,42 @@ r [51ZA](#DLM1657831)
 | 2620 | Slag, ash and residues (other than from the manufacture of iron or steel) containing metals, arsenic or their compounds. | The country of origin shall be the country in which a good of this heading is derived |
 | 2621 | Other slag and ash, including seaweed ash (kelp); ash and residues from the incineration of municipal waste. | The country of origin shall be the country in which a good of this heading is derived |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 27 |  | **Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes** |  |
-|  |  |  | **Chapter Notes:**<br>For the purposes of headings 2707 and 2710, a "chemical reaction" is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds; or by altering the spatial arrangement of atoms in a molecule. The following are not considered to be chemical reactions for the purposes of this definition:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water or crystallisation.<br>For the purposes of heading 2710, the following processes confer origin:<br>- (a) Atmospheric distillation - A separation process in which petroleum oils are converted, in a distillation tower, into fractions according to boiling point and the vapour then condensed into different liquefied fractions. Liquefied petroleum gas, naphtha, gasoline, kerosene, diesel/heating oil, light gas oils, and lubricating oil are produced from petroleum distillation.<br>- (b) Vacuum distillation - Distillation at a pressure below atmospheric but not so low that it would be classed as molecular distillation. Vacuum distillation is useful for distilling high-boiling and heat-sensitive materials such as heavy distillates in petroleum oils to produce light to heavy vacuum gas oils and residuum. In some refineries, gas oils may be further processed into lubricating oils. Vacuum distillation must occur at 550 degrees centigrade minimum temperature and the process must distil at least 70 percent by volume. |
+|  |  |  | **Chapter Notes:**<br>For the purposes of headings 2707 and 2710, a “chemical reaction” is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds; or by altering the spatial arrangement of atoms in a molecule. The following are not considered to be chemical reactions for the purposes of this definition:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water or crystallisation.<br>For the purposes of heading 2710, the following processes confer origin:<br>- (a) Atmospheric distillation - A separation process in which petroleum oils are converted, in a distillation tower, into fractions according to boiling point and the vapour then condensed into different liquefied fractions. Liquefied petroleum gas, naphtha, gasoline, kerosene, diesel/heating oil, light gas oils, and lubricating oil are produced from petroleum distillation.<br>- (b) Vacuum distillation - Distillation at a pressure below atmospheric but not so low that it would be classed as molecular distillation. Vacuum distillation is useful for distilling high-boiling and heat-sensitive materials such as heavy distillates in petroleum oils to produce light to heavy vacuum gas oils and residuum. In some refineries, gas oils may be further processed into lubricating oils. Vacuum distillation must occur at 550º centigrade minimum temperature and the process must distil at least 70% by volume. |
 | 2701 |  | Coal; briquettes, ovoids and similar solid fuels manufactured from coal. |  |
 |  |  | -Whether or not pulverised but not agglomorated: |  |
-|  | 270111 | --Anthracite | A good of this heading must be wholly obtained within the territory of the Party |
-|  | 270112 | --Bituminous coal | A good of this heading must be wholly obtained within the territory of the Party |
-|  | 270119 | --Other coal | A good of this heading must be wholly obtained within the territory of the Party |
+|  | 270111 | --Anthracite | A good of this heading must be wholly obtained within the territory of the party |
+|  | 270112 | --Bituminous coal | A good of this heading must be wholly obtained within the territory of the party |
+|  | 270119 | --Other coal | A good of this heading must be wholly obtained within the territory of the party |
 |  | 270120 | -Briquettes, ovoids and similar solid fuels manufactured from coal | Change to subheading 270120 from any other subheading |
-| 2702 |  | Lignite, whether or not agglomerated, excluding jet. | A good of this heading must be wholly obtained within the territory of the Party |
-| 2703 |  | Peat (including peat litter), whether or not agglomerated. | A good of this heading must be wholly obtained within the territory of the Party |
+| 2702 |  | Lignite, whether or not agglomerated, excluding jet. | A good of this heading must be wholly obtained within the territory of the party |
+| 2703 |  | Peat (including peat litter), whether or not agglomerated. | A good of this heading must be wholly obtained within the territory of the party |
 | 2704 |  | Coke and semi-coke of coal, of lignite or of peat, whether or not agglomerated; retort carbon. | Change to heading 2704 from any other heading |
 | 2705 |  | Coal gas, water gas, producer gas and similar gases, other than petroleum gases and other gaseous hydrocarbons. | Change to heading 2705 from any other heading |
 | 2706 |  | Tar distilled from coal, from lignite or from peat, and other mineral tars, whether or not dehydrated or partially distilled, including reconstituted tars. | Change to heading 2706 from any other heading |
 | 2707 |  | Oils and other products of the distillation of high temperature coal tar; similar products in which the weight of the aromatic constituents exceeds that of the non-aromatic constituents. | Change to heading 2707 from any other heading |
 | 2708 |  | Pitch and pitch coke, obtained from coal tar or from other mineral tars. | Change to heading 2708 from any other heading |
 | 2709 |  | Petroleum oils and oils obtained from bituminous minerals, crude. | Change to heading 2709 from any other heading |
-| 2710 |  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils. | Change to heading 2710 from any other heading; or A change to any good of heading 2710 from any other good of heading 2710, provided that the good resulting from such change is the product of a chemical reaction, atmospheric distillation or vacuum distillation. |
+| 2710 |  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils. | Change to heading 2710 from any other heading; or A change to any good of heading 2710 from any other good of heading 2710, provided that the good resulting from such change is the product of a chemical reaction, atmospheric distillation or vacuum distillation. |
 | 2711 |  | Petroleum gases and other gaseous hydrocarbons. | Change to heading 2711 from any other heading |
 | 2712 |  | Petroleum jelly; paraffin wax, microcrystalline petroleum wax, slack wax, ozokerite, lignite wax, peat wax, other mineral waxes, and similar products obtained by synthesis or by other processes, whether or not coloured. | Change to heading 2712 from any other heading |
 | 2713 |  | Petroleum coke, petroleum bitumen and other residues of petroleum oils or of oils obtained from bituminous minerals. | Change to heading 2713 from any other heading |
-| 2714 |  | Bitumen and asphalt, natural; bituminous or oil shale and tar sands; asphaltites and asphaltic rocks. | A good of this heading must be wholly obtained within the territory of the Party |
+| 2714 |  | Bitumen and asphalt, natural; bituminous or oil shale and tar sands; asphaltites and asphaltic rocks. | A good of this heading must be wholly obtained within the territory of the party |
 | 2715 |  | Bituminous mixtures based on natural asphalt, on natural bitumen, on petroleum bitumen, on mineral tar or on mineral tar pitch (for example, bituminous mastics, cut-backs). | Change to heading 2715 from any other heading |
-| 2716 |  | Electrical energy. | A good of this heading must be wholly obtained within the territory of the Party |
+| 2716 |  | Electrical energy. | A good of this heading must be wholly obtained within the territory of the party |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 28 |  | **Products of the chemical or allied industries** |  |
-|  |  |  | **Chapter Notes:**<br>1\. Chemical Reaction Origin Rule Any good of Chapters 28 through 38, except a good of heading 3823, that is the product of a chemical reaction shall be considered to be an originating good if the chemical reaction occurred in the territory of the Parties. Unless specified in the line-by-line rules, the "chemical reaction" rule may be applied to any good classified in the above chapters. Note: For the purposes of this section, a "chemical reaction" is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds, or by altering the spatial arrangement of the molecule.The following are not considered to be chemical reactions for the purposes of determining whether a product is an originating good:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water of crystallization. |
-|  |  |  | 2\. Purification Origin Rule. For the purposes of Chapters 28 through 35 and Chapter 38, purification is considered to be origin conferring provided that one of the following criteria is satisfied:<br>- (a) purification of a good resulting in the elimination of 80 percent of the content of existing impurities; or<br>- (b) the reduction or elimination of impurities resulting in a good suitable for one or more of the following applications:<br>- (i) pharmaceutical, medicinal, cosmetic, veterinary, or food grade substances;<br>- (ii) chemical products and reagents for analytical, diagnostic or laboratory uses;<br>- (iii) elements and components for use in micro-elements;<br>- (iv) specialised optical uses;<br>- (v) non toxic uses for health and safety;<br>- (vi) biotechnical use;<br>- (vii) carriers used in a separation process; or<br>- (viii) nuclear grade uses. |
-|  |  |  | 3\. Mixtures and Blends Origin RuleFor the purposes of Chapters 30 and 31, heading 3302, subheading 3502.20, headings 3506 through 3507 and heading 3707, the deliberate and proportionally controlled mixing or blending (including dispersing) of materials to conform to predetermined specifications which results in the production of a good having physical or chemical characteristics which are relevant to the purposes or uses of the good and are different from the input materials is considered to be origin conferring. |
+|  |  |  | **Chapter Notes:**<br>1\. Chemical Reaction Origin Rule<br>Any good of Chapters 28 through 38, except a good of heading 3823, that is the product of a chemical reaction shall be considered to be an originating good if the chemical reaction occurred in the territory of the parties. Unless specified in the line-by-line rules, the “chemical reaction” rule may be applied to any good classified in the above chapters. Note: For the purposes of this section, a “chemical reaction” is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds, or by altering the spatial arrangement of the molecule. The following are not considered to be chemical reactions for the purposes of determining whether a product is an originating good:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water of crystallization. |
+|  |  |  | 2\. Purification Origin Rule. For the purposes of Chapters 28 through 35 and Chapter 38, purification is considered to be origin conferring provided that one of the following criteria is satisfied:<br>- (a) purification of a good resulting in the elimination of 80% of the content of existing impurities; or<br>- (b) the reduction or elimination of impurities resulting in a good suitable for 1 or more of the following applications:<br>- (i) pharmaceutical, medicinal, cosmetic, veterinary, or food grade substances;<br>- (ii) chemical products and reagents for analytical, diagnostic or laboratory uses;<br>- (iii) elements and components for use in micro-elements;<br>- (iv) specialised optical uses;<br>- (v) non toxic uses for health and safety;<br>- (vi) biotechnical use;<br>- (vii) carriers used in a separation process; or<br>- (viii) nuclear grade uses. |
+|  |  |  | 3\. Mixtures and Blends Origin Rule<br>For the purposes of Chapters 30 and 31, heading 3302, subheading 3502.20, headings 3506 through 3507 and heading 3707, the deliberate and proportionally controlled mixing or blending (including dispersing) of materials to conform to predetermined specifications which results in the production of a good having physical or chemical characteristics which are relevant to the purposes or uses of the good and are different from the input materials is considered to be origin conferring. |
 |  |  |  | 4\. Change in Particle Size Origin Rule<br>For the purposes of Chapters 30 and 31:<br>- (a) the deliberate and controlled reduction in particle size of a good, other than by merely crushing (or pressing) resulting in a good having a defined particle size, defined particle size distribution or defined surface area, which are relevant to the purposes of the resulting good and have different physical or chemical characteristics from the input materials is considered to be origin conferring; or<br>- (b) the deliberate and controlled modification in particle size of a good, other than by merely pressing, resulting in a good having a defined particle size, defined particle size distribution or defined surface area, which are relevant to the purposes of the resulting good and have different physical or chemical characteristics from the input materials is considered to be origin conferring. |
-|  |  |  | 5\. Standards Materials Origin Rule<br>For the purposes of Chapters 28 through 32, Chapter 35 and Chapter 38, the production of standards materials is considered to be origin conferring. For the purposes of this rule "standards materials" (including standard solutions) are preparations suitable for analytical, calibrating or referencing uses having precise degrees of purity or proportions which are certified by the manufacturer. |
+|  |  |  | 5\. Standards Materials Origin Rule<br>For the purposes of Chapters 28 through 32, Chapter 35 and Chapter 38, the production of standards materials is considered to be origin conferring. For the purposes of this rule “standards materials” (including standard solutions) are preparations suitable for analytical, calibrating or referencing uses having precise degrees of purity or proportions which are certified by the manufacturer. |
 |  |  |  | 6\. Isomer Separation Origin Rule<br>For the purposes of Chapters 28 through 32 and Chapter 35, the isolation or separation of isomers from mixtures of isomers is to be considered origin conferring. |
-|  |  |  | 7\. Separation prohibition<br>A non-originating material/component will not be deemed to have satisfied all applicable requirements of these rules by reason of a change from one classification to another merely as the result of the separation of one or more individual materials or components from a man-made mixture unless the isolated material/component, itself, also underwent a chemical reaction. |
+|  |  |  | 7\. Separation prohibition<br>A non-originating material/component will not be deemed to have satisfied all applicable requirements of these rules by reason of a change from one classification to another merely as the result of the separation of 1 or more individual materials or components from a man-made mixture unless the isolated material/component, itself, also underwent a chemical reaction. |
 | 2801 |  | Fluorine, chlorine, bromine and iodine. |  |
 |  | 280110 | -Chlorine | Change to subheading 280110 from any other subheading. The Standards Materials Origin Rule does not confer origin to goods of this subheading |
 |  | 280120 | -Iodine | Change to subheading 280120 from any other subheading. The Standards Materials Origin Rule does not confer origin to goods of this subheading |
@@ -5493,7 +5519,7 @@ r [51ZA](#DLM1657831)
 | 2820 |  | Maganese oxides. |  |
 |  | 282010 | -Manganese dioxide | Change to subheading 282010 from any other subheading. The Standards Materials Origin Rule does not confer origin to goods of this subheading |
 |  | 282090 | -Other | Change to subheading 282090 from any other subheading. The Standards Materials Origin Rule does not confer origin to goods of this subheading |
-| 2821 |  | Iron oxides and hydroxides; earth colours containing 70percent or more by weight of combined iron evaluated as Fe<sub>2</sub>O<sub>3</sub>. |  |
+| 2821 |  | Iron oxides and hydroxides; earth colours containing 70% or more by weight of combined iron evaluated as Fe<sub>2</sub>O<sub>3</sub>. |  |
 |  | 282110 | -Iron oxides and hydroxides | Change to subheading 282110 from any other subheading |
 |  | 282120 | -Earth colours | Change to subheading 282120 from any other subheading |
 | 2822 |  | Cobalt oxides and hydroxides; commercial cobalt oxides. | Change to heading 2822 from any other heading |
@@ -5564,7 +5590,7 @@ r [51ZA](#DLM1657831)
 |  |  | -Phospates: |  |
 |  | 283522 | --Of mono- or disodium | Change to subheading 283522 from any other subheading |
 |  | 283524 | --Of potassium | Change to subheading 283524 from any other subheading |
-|  | 283525 | --Calcium hydrogenorthophosphate ("dicalcium phosphate") | Change to subheading 283525 from any other subheading |
+|  | 283525 | --Calcium hydrogenorthophosphate (“dicalcium phosphate”) | Change to subheading 283525 from any other subheading |
 |  | 283526 | --Other phosphates of calcium | Change to subheading 283526 from any other subheading |
 |  | 283529 | --Other | Change to subheading 283529 from any other subheading |
 |  |  | -Polyphosphates: |  |
@@ -5585,7 +5611,7 @@ r [51ZA](#DLM1657831)
 |  | 283719 | --Other | Change to subheading 283719 from any other subheading |
 |  | 283720 | -Complex cyanides | Change to subheading 283720 from any other subheading |
 | 2839 |  | Silicates; commercial alkali metal silicates. |  |
-|  | 283911 | -Of Sodium: sodium metasilicates | Change to subheading 283911 from any other subheading |
+|  | 283911 | -Of sodium: sodium metasilicates | Change to subheading 283911 from any other subheading |
 |  | 283919 | -Sodium: other than sodium metasilicates | Change to subheading 283919 from any other subheading |
 |  | 283990 | -Other | Change to subheading 283990 from any other subheading |
 | 2840 |  | Borates; peroxoborates (perborates). |  |
@@ -5630,7 +5656,7 @@ r [51ZA](#DLM1657831)
 | 2852 |  | Compounds, inorganic or organic, of mercury, excluding amalgams. | Change to heading 2852 from any other heading |
 | 2853 |  | Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals. | Change to heading 2853 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 29 | **Organic chemicals** |  |
 | 2901 | Acyclic hydrocarbons. | Change to heading 2901 from any other heading |
@@ -5676,7 +5702,7 @@ r [51ZA](#DLM1657831)
 | 2941 | Antibiotics. | Change to heading 2941 from any other heading |
 | 2942 | Other organic compounds. | Change to heading 2942 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 30 |  | Pharmaceutical products |  |
 | 3001 |  | Glands and other organs for organo-therapeutic uses, dried, whether or not powdered; extracts of glands or other organs or of their secretions for organo-therapeutic uses; heparin and its salts; other human or animal substances prepared for therapeutic or prophylactic uses, not elsewhere specified or included. | Change to heading 3001 from any other heading |
@@ -5685,7 +5711,7 @@ r [51ZA](#DLM1657831)
 |  | 300220 | -Vaccines for human medicine | Change to subheading 300220 from any other subheading |
 |  | 300230 | -Vaccines for veterinary medicine | Change to subheading 300230 from any other subheading |
 |  | 300290 | -Other | Change to subheading 300290 from any other subheading |
-| 3003 |  | Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retail sale. |  |
+| 3003 |  | Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of 2 or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retail sale. |  |
 |  | 300310 | -Containing penicillins or derivatives thereof, with a penicillanic acid structure, or streptomycins or their derivatives | Change to subheading 300310 from any other subheading |
 |  | 300320 | -Containing other antibiotics | Change to subheading 300320 from any other subheading |
 |  |  | -Containing hormones or other products of heading 2937 but not containing antibiotics: |  |
@@ -5704,7 +5730,7 @@ r [51ZA](#DLM1657831)
 |  | 300450 | -Other medicaments containing vitamins or other products of heading 2936 | Change to subheading 300450 from any other subheading |
 |  | 300490 | -Other | Change to subheading 300490 from any other subheading |
 | 3005 |  | Wadding, gauze, bandages and similar articles (for example, dressings, adhesive plasters, poultices), impregnated or coated with pharmaceutical substances or put up in forms or packings for retail sale for medical, surgical, dental or veterinary purposes. | Change to heading 3005 from any other heading |
-| 3006 |  | Pharmaceutical goods specified in Note 4 to this Chapter. |  |
+| 3006 |  | Pharmaceutical goods specified in Note 4 to this chapter. |  |
 |  | 300610 | -Sterile surgical catgut, similar sterile suture materials (including sterile absorbable surgical or dental yarns) and sterile tissue adhesives for surgical wound closure; sterile laminaria and sterile laminaria tents; sterile absorbable surgical or dental haemostatics; sterile surgical or dental adhesion barriers, whether or not absorbable: | Change to subheading 300610 from any other heading |
 |  | 300620 | -Blood-grouping reagents | Change to subheading 300620 from any other heading |
 |  | 300630 | -Opacifying preparations for X-ray examinations; diagnostic reagents designed to be administered to the patient | Change to subheading 300630 from any other heading |
@@ -5716,7 +5742,7 @@ r [51ZA](#DLM1657831)
 |  | 300691 | --Appliances identifiable for ostomy use | Change to subheading 300691 from any other heading |
 |  | 300692 | --Waste pharmaceuticals | The country of origin shall be the country in which a good of this subheading is derived |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 31 |  | Fertilisers |  |
 | 3101 |  | Animal or vegetable fertilisers, whether or not mixed together or chemically treated; fertilisers produced by the mixing or chemical treatment of animal or vegetable products. | Change to heading 3101 from any other heading except from subheading 230120 or from powders and meals of subheading 050690, heading 0508, or subheading 051191 or 051199 |
@@ -5728,19 +5754,19 @@ r [51ZA](#DLM1657831)
 |  | 310490 | -Other | Change to subheading 310490 from any other heading |
 | 3105 |  | Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this Chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg. | Change to heading 3105 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 32 |  | Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints and varnishes; putty and other mastics; inks |  |
 | 3201 |  | Tanning extracts of vegetable origin; tannins and their salts, ethers, esters and other derivatives. | Change to heading 3201 from any other heading |
 | 3202 |  | Synthetic organic tanning substances; inorganic tanning substances; tanning preparations, whether or not containing natural tanning substances; enzymatic preparations for pre-tanning. |  |
 |  | 320210 | -Synthetic organic tanning substances | Change to subheading 320210 from any other heading |
 |  | 320290 | -Other | Change to subheading 320290 from any other subheading |
-| 3203 |  | Colouring matter of vegetable or animal origin (including dyeing extracts but excluding animal black), whether or not chemically defined; preparations as specified in Note 3 to this Chapter based on colouring matter of vegetable or animal origin. | Change to heading 3203 from any other heading |
-| 3204 |  | Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in Note 3 to this Chapter based on synthetic organic colouring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically defined. | Change to heading 3204 from any other heading |
-| 3205 |  | Colour lakes; preparations as specified in Note 3 to this Chapter based on colour lakes. | Change to heading 3205 from any other heading |
+| 3203 |  | Colouring matter of vegetable or animal origin (including dyeing extracts but excluding animal black), whether or not chemically defined; preparations as specified in Note 3 to this chapter based on colouring matter of vegetable or animal origin. | Change to heading 3203 from any other heading |
+| 3204 |  | Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in Note 3 to this chapter based on synthetic organic colouring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically defined. | Change to heading 3204 from any other heading |
+| 3205 |  | Colour lakes; preparations as specified in Note 3 to this chapter based on colour lakes.<br>Note 3 to this chapter | Change to heading 3205 from any other heading |
 | 3206 |  | Other colouring matter; preparations as specified in Note 3 to this Chapter, other than those of heading 3203, 3204 or 3205; inorganic products of a kind used as luminophores, whether or not chemically defined. |  |
 |  |  | -Pigments and preparations based on titanium dioxide: |  |
-|  | 320611 | --Containing 80 percent or more by weight of titanium dioxide calculated on the dry matter | A regional value content of not less than 50 percent. The Chemical Chapter Notes do not confer origin to goods of this subheading |
+|  | 320611 | --Containing 80% or more by weight of titanium dioxide calculated on the dry matter | A regional value content of not less than 50%. The Chemical Chapter Notes do not confer origin to goods of this subheading |
 |  | 320619 | --Other | Change to subheading 320619 from any other subheading except from subheading 320611 |
 |  | 320620 | -Pigments and preparations based on chromium compounds | Change to subheading 320620 from any other subheading |
 |  |  | -Other colouring matter and other preparations: |  |
@@ -5749,7 +5775,7 @@ r [51ZA](#DLM1657831)
 |  | 320649 | --Other | Change to subheading 320649 from any other subheading |
 |  | 320650 | -Inorganic products of a kind used as luminophores | Change to subheading 320650 from any other subheading |
 | 3207 |  | Prepared pigments, prepared opacifiers and prepared colours, vitrifiable enamels and glazes, engobes (slips), liquid lustres and similar preparations, of a kind used in the ceramic, enamelling or glass industry; glass frit and other glass, in the form of powder, granules or flakes. | Change to heading 3207 from any other heading |
-| 3208 |  | Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in a non-aqueous medium; solutions as defined in Note 4 to this Chapter. | Change to heading 3208 from any other heading |
+| 3208 |  | Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in a non-aqueous medium; solutions as defined in Note 4 to this chapter. | Change to heading 3208 from any other heading |
 | 3209 |  | Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in an aqueous medium. | Change to heading 3209 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this heading |
 | 3210 |  | Other paints and varnishes (including enamels, lacquers and distempers); prepared water pigments of a kind used for finishing leather. | Change to heading 3210 from any other heading |
 | 3211 |  | Prepared driers. | Change to heading 3211 from any other heading |
@@ -5758,17 +5784,17 @@ r [51ZA](#DLM1657831)
 | 3214 |  | Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings; non-refractory surfacing preparations for facades, indoor walls, floors, ceilings or the like. | Change to heading 3214 from any other heading except from subheading 382450 |
 | 3215 |  | Printing ink, writing or drawing ink and other inks, whether or not concentrated or solid. | Change to heading 3215 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
-| Chapter 33 |  | Essential oils and resinoids; perfumery, cosmetic or toilet preparations. |  |
+| Chapter 33 |  | Essential oils and resinoids; perfumery, cosmetic or toilet preparations |  |
 | 3301 |  | Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins; concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by-products of the deterpenation of essential oils; aqueous distillates and aqueous solutions of essential oils |  |
 |  |  | -Essential oils of citrus fruit: |  |
-|  | 330112 | --Of orange | A regional value content of not less than 50 percent |
+|  | 330112 | --Of orange | A regional value content of not less than 50% |
 |  | 330113 | --Of lemon | Change to subheading 330113 from any other subheading |
 |  | 330119 | --Other | Change to subheading 330119 from any other subheading |
 |  |  | -Essential oils other than those of citrus fruit: |  |
 |  | 330124 | --Of peppermint (*Mentha piperita*) | Change to subheading 330124 from any other subheading |
-|  | 330125 | --Of other mints | A regional value content of not less than 30 percent |
+|  | 330125 | --Of other mints | A regional value content of not less than 30% |
 |  | 330129 | --Other | Change to subheading 330129 from any other subheading |
 |  | 330130 | -Resinoids | Change to subheading 330130 from any other heading |
 |  | 330190 | -Other | Change to subheading 330190 from any other heading |
@@ -5782,15 +5808,15 @@ r [51ZA](#DLM1657831)
 |  | 330690 | -Other | Change to subheading 330690 from any other heading |
 | 3307 |  | Pre-shave, shaving or after-shave preparations, personal deodorants, bath preparations, depilatories and other perfumery, cosmetic or toilet preparations, not elsewhere specified or included; prepared room deodorisers, whether or not perfumed or having disinfectant properties. | Change to heading 3307 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
-| Chapter 34 |  | Soap, organic surface-active agents, washing preparations, lubricating preparations, artificial waxes, prepared waxes, polishing or scouring preparations, candles and similar articles, modelling pastes, “dental waxes” and dental preparations with a basis of plaster. |  |
+| Chapter 34 |  | Soap, organic surface-active agents, washing preparations, lubricating preparations, artificial waxes, prepared waxes, polishing or scouring preparations, candles and similar articles, modelling pastes, “dental waxes” and dental preparations with a basis of plaster |  |
 | 3401 |  | Soap; organic surface-active products and preparations for use as soap, in the form of bars, cakes, moulded pieces or shapes, whether or not containing soap; organic surface-active products and preparations for washing the skin, in the form of liquid or cream and put up for retail sale, whether or not containing soap; paper, wadding, felt and nonwovens, impregnated, coated or covered with soap or detergent. | Change to heading 3401 from any other heading |
 | 3402 |  | Organic surface-active agents (other than soap); surface-active preparations, washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading 3401. |  |
 |  |  | -Organic surface-active agents, whether or not put up for retail sale: |  |
 |  | 340211 | --Anionic | Change to subheading 340211 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this subheading |
 |  | 340212 | --Cationic | Change to subheading 340212 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this subheading |
-|  | 340213 | --Non-ionic | A regional value content of not less than 40 percent. The Chemical Chapter Notes do not confer origin to goods of this subheading |
+|  | 340213 | --Non-ionic | A regional value content of not less than 40%. The Chemical Chapter Notes do not confer origin to goods of this subheading |
 |  | 340219 | --Other | Change to subheading 340219 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this subheading |
 |  | 340220 | -Preparations put up for retail sale | Change to subheading 340220 from any other subheading, except from subheading 340290. The Chemical Chapter Notes do not confer origin to goods of this subheading |
 |  | 340290 | -Other | Change to subheading 340290 from any other subheading. The Chemical Chapter Notes do not confer origin to goods of this subheading |
@@ -5802,17 +5828,17 @@ r [51ZA](#DLM1657831)
 |  | 340391 | --Preparations for the treatment of textile materials, leather, furskins or other materials | Change to subheading 340391 from any other subheading |
 |  | 340399 | --Other | Change to subheading 340399 from any other subheading |
 | 3404 |  | Artificial waxes and prepared waxes. |  |
-|  | 340420 | -Of poly(oxyethylene)(polyethylene glycol) | Change to subheading 340420 from any other subheading |
+|  | 340420 | -Of poly(oxyethylene) (polyethylene glycol) | Change to subheading 340420 from any other subheading |
 |  | 340490 | -Other | Change to subheading 340490 from any other subheading, except from heading 1521 or subheading 271220 or 271290 |
 | 3405 |  | Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated or covered with such preparations), excluding waxes of heading 34.04. | Change to heading 3405 from any other heading |
 | 3406 |  | Candles, tapers and the like. | Change to heading 3406 from any other heading |
 | 3407 |  | Modelling pastes, including those put up for children’s amusement; preparations known as “dental wax” or as “dental impression compounds’’, put up in sets, in packings for retail sale or in plates, horseshoe shapes, sticks or similar forms; other preparations for use in dentistry, with a basis of plaster (of calcined gypsum or calcium sulphate). | Change to heading 3407 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 35 |  | Albuminoidal substances; modified starches; glues; enzymes |  |
 | 3501 |  | Casein, caseinates and other casein derivatives; casein glues. | Change to heading 3501 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this heading |
-| 3502 |  | Albumins (including concentrates of two or more whey proteins, containing by weight more than 80percent whey proteins, calculated on the dry matter), albuminates and other albumin derivatives. | Change to heading 3502 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this heading |
+| 3502 |  | Albumins (including concentrates of 2 or more whey proteins, containing by weight more than 80% whey proteins, calculated on the dry matter), albuminates and other albumin derivatives. | Change to heading 3502 from any other heading. The Chemical Chapter Notes do not confer origin to goods of this heading |
 | 3503 |  | Gelatin (including gelatin in rectangular (including square) sheets, whether or not surface-worked or coloured) and gelatin derivatives; isinglass; other glues of animal origin, excluding casein glues of heading 35.01. | Change to heading 3503 from any other heading |
 | 3504 |  | Peptones and their derivatives; other protein substances and their derivatives, not elsewhere specified or included; hide powder, whether or not chromed. | Change to heading 3504 from any other heading |
 | 3505 |  | Dextrins and other modified starches (for example, pregelatinised or esterified starches); glues based on starches, or on dextrins or other modified starches. |  |
@@ -5821,7 +5847,7 @@ r [51ZA](#DLM1657831)
 | 3506 |  | Prepared glues and other prepared adhesives, not elsewhere specified or included; products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg. | Change to heading 3506 from any other heading |
 | 3507 |  | Enzymes; prepared enzymes not elsewhere specified or included. | Change to heading 3507 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 36 | Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations |  |
 | 3601 | Propellent powders. | Change to heading 3601 from any other heading |
@@ -5829,20 +5855,20 @@ r [51ZA](#DLM1657831)
 | 3603 | Safety fuses; detonating fuses; percussion or detonating caps; igniters; electric detonators. | Change to heading 3603 from any other heading |
 | 3604 | Fireworks, signalling flares, rain rockets, fog signals and other pyrotechnic articles. | Change to heading 3604 from any other heading |
 | 3605 | Matches, other than pyrotechnic articles of heading 3604. | Change to heading 3605 from any other heading |
-| 3606 | Ferro-cerium and other pyrophoric alloys in all forms; articles of combustible materials as specified in Note 2 to this Chapter. | Change to heading 3606 from any other heading |
+| 3606 | Ferro-cerium and other pyrophoric alloys in all forms; articles of combustible materials as specified in Note 2 to this chapter. | Change to heading 3606 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 37 | Photographic or cinematographic goods |  |
-| 3701 | Photographic plates and film in the flat, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in the flat, sensitised, unexposed, whether or not in packs. | Change to heading 3701 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the Party and the processes of drying, coating, cutting and packaging, if required, also take place within the Party. |
-| 3702 | Photographic film in rolls, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in rolls, sensitised, unexposed. | Change to heading 3702 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the Party and the processes of drying, coating, cutting and packaging, if required, also take place within the Party. |
-| 3703 | Photographic paper, paperboard and textiles, sensitised, unexposed. | Change to heading 3703 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the Party and the processes of drying, coating, cutting and packaging, if required, also take place within the Party. |
+| 3701 | Photographic plates and film in the flat, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in the flat, sensitised, unexposed, whether or not in packs. | Change to heading 3701 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the party and the processes of drying, coating, cutting and packaging, if required, also take place within the party. |
+| 3702 | Photographic film in rolls, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in rolls, sensitised, unexposed. | Change to heading 3702 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the party and the processes of drying, coating, cutting and packaging, if required, also take place within the party. |
+| 3703 | Photographic paper, paperboard and textiles, sensitised, unexposed. | Change to heading 3703 from any other heading, provided that, where the good is coated with an emulsion or another coating solution, this emulsion or other solution is manufactured within the party and the processes of drying, coating, cutting and packaging, if required, also take place within the party. |
 | 3704 | Photographic plates, film, paper, paperboard and textiles, exposed but not developed. | Change to heading 3704 from any other heading |
 | 3705 | Photographic plates and film, exposed and developed, other than cinematographic film. | Change to heading 3705 from any other heading |
 | 3706 | Cinematographic film, exposed and developed, whether or not incorporating sound track or consisting only of sound track. | Change to heading 3706 from any other heading |
 | 3707 | Chemical preparations for photographic uses (other than varnishes, glues, adhesives and similar preparations); unmixed products for photographic uses, put up in measured portions or put up for retail sale in a form ready for use. | Change to heading 3707 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 38 |  | Miscellaneous chemical products |  |
 | 3801 |  | Artificial graphite; colloidal or semi-colloidal graphite; preparations based on graphite or other carbon in the form of pastes, blocks, plates or other semi-manufactures. |  |
@@ -5883,7 +5909,7 @@ r [51ZA](#DLM1657831)
 | 3816 |  | Refractory cements, mortars, concretes and similar compositions, other than products of heading 3801. | Change to heading 3816 from any other heading |
 | 3817 |  | Mixed alkylbenzenes and mixed alkylnaphthalenes, other than those of heading 2707 or 2902. | Change to heading 3817 from any other heading |
 | 3818 |  | Chemical elements doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics. | Change to heading 3818 from any other heading |
-| 3819 |  | Hydraulic brake fluids and other prepared liquids for hydraulic transmission, not containing or containing less than 70percent by weight of petroleum oils or oils obtained from bituminous minerals. | Change to heading 3819 from any other heading except from heading 2710 |
+| 3819 |  | Hydraulic brake fluids and other prepared liquids for hydraulic transmission, not containing or containing less than 70%t by weight of petroleum oils or oils obtained from bituminous minerals. | Change to heading 3819 from any other heading except from heading 2710 |
 | 3820 |  | Anti-freezing preparations and prepared de-icing fluids. | Change to heading 3820 from any other heading |
 | 3821 |  | Prepared culture media for the development or maintenance of micro-organisims (including viruses and the like) or of plant, human or animal cells. | Change to heading 3821 from any other heading |
 | 3822 |  | Diagnostic or laboratory reagents on a backing, prepared diagnostic or laboratory reagents whether or not on a backing, other than those of heading 3002 or 3006; certified reference materials. | Change to heading 3822 from any other heading |
@@ -5915,12 +5941,12 @@ r [51ZA](#DLM1657831)
 |  | 382482 | --Containing polychlorinated biphenyls (PCBs), polychlorinated terphenyls (PCTs) or polybrominated biphenyls (PBBs) | Change to subheading 382482 from any other subheading |
 |  | 382483 | --Containing tris(2,3-dibromopropyl) phosphate | Change to subheading 382483 from any other subheading |
 |  | 382490 | -Other | Change to subheading 382490 from any other subheading |
-| 3825 |  | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other wastes specified in Note 6 to this Chapter. | The country of origin shall be the country in which a good of this heading is derived |
+| 3825 |  | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other wastes specified in Note 6 to this chapter. | The country of origin shall be the country in which a good of this heading is derived |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 39 | Plastics and articles thereof |  |
-|  |  | **Chapter Note:**<br>1\. Chemical Reaction Origin Rule Any good of Chapters 39 through 40 that is the product of a chemical reaction shall be considered to be an originating good if the chemical reaction occurred in New Zealand or China. Unless specified in the line-by-line rules, the "chemical reaction" rule may be applied to any good classified in the above chapters.<br>Note: For purposes of this section, a "chemical reaction" is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds, or by altering the spatial arrangement of atoms in a molecule. The following are not considered to be chemical reactions for the purposes of determining whether a product is an originating good:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water of crystallization. |
+|  |  | **Chapter Note:**<br>1\. Chemical Reaction Origin Rule<br>Any good of Chapters 39 through 40 that is the product of a chemical reaction shall be considered to be an originating good if the chemical reaction occurred in New Zealand or China. Unless specified in the line-by-line rules, the “chemical reaction” rule may be applied to any good classified in the above chapters.<br>Note: For purposes of this section, a “chemical reaction“is a process (including a biochemical process) which results in a molecule with a new structure by breaking intramolecular bonds and by forming new intramolecular bonds, or by altering the spatial arrangement of atoms in a molecule. The following are not considered to be chemical reactions for the purposes of determining whether a product is an originating good:<br>- (a) dissolving in water or other solvents;<br>- (b) the elimination of solvents including solvent water; or<br>- (c) the addition or elimination of water of crystallization. |
 | 3901 | Polymers of ethylene, in primary forms. | Change to heading 3901 from any other heading. The Chemical Reaction Origin Rule does not confer origin to goods of this heading |
 | 3902 | Polymers of propylene or of other olefins, in primary forms. | Change to heading 3902 from any other heading. The Chemical Reaction Origin Rule does not confer origin to goods of this heading |
 | 3903 | Polymers of styrene, in primary forms. | Change to heading 3903 from any other heading |
@@ -5931,14 +5957,14 @@ r [51ZA](#DLM1657831)
 | 3908 | Polyamides in primary forms. | Change to heading 3908 from any other heading |
 | 3909 | Amino-resins, phenolic resins and polyurethanes, in primary forms. | Change to heading 3909 from any other heading |
 | 3910 | Silicones in primary forms. | Change to heading 3910 from any other heading |
-| 3911 | Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides, polysulphones and other products specified in Note 3 to this Chapter, not elsewhere specified or included, in primary forms. | Change to heading 3911 from any other heading |
+| 3911 | Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides, polysulphones and other products specified in Note 3 to this chapter, not elsewhere specified or included, in primary forms. | Change to heading 3911 from any other heading |
 | 3912 | Cellulose and its chemical derivatives, not elsewhere specified or included, in primary forms. | Change to heading 3912 from any other heading |
 | 3913 | Natural polymers (for example, alginic acid) and modified natural polymers (for example, hardened proteins, chemical derivatives of natural rubber), not elsewhere specified or included, in primary forms. | Change to heading 3913 from any other heading |
 | 3914 | Ion-exchangers based on polymers of headings 39.01 to 39.13, in primary forms. | Change to heading 3914 from any other heading |
 | 3915 | Waste, parings and scrap, of plastics. | The country of origin shall be the country in which a good of this heading is derived. The Chemical Reaction Origin Rule does not confer origin to goods of this heading |
 | 3916 | Monofilament of which any cross-sectional dimension exceeds 1 mm, rods, sticks and profile shapes, whether or not surface-worked but not otherwise worked, of plastics. | Change to heading 3916 from any other heading |
 | 3917 | Tubes, pipes and hoses, and fittings therefor (for example, joints, elbows, flanges), of plastics. | Change to heading 3917 from any other heading |
-| 3918 | Floor coverings of plastics, whether or not self-adhesive, in rolls or in the form of tiles; wall or ceiling coverings of plastics, as defined in Note 9 to this Chapter. | Change to heading 3918 from any other heading |
+| 3918 | Floor coverings of plastics, whether or not self-adhesive, in rolls or in the form of tiles; wall or ceiling coverings of plastics, as defined in Note 9 to this chapter. | Change to heading 3918 from any other heading |
 | 3919 | Self-adhesive plates, sheets, film, foil, tape, strip and other flat shapes, of plastics, whether or not in rolls. | Change to heading 3919 from any other heading |
 | 3920 | Other plates, sheets, film, foil and strip, of plastics, non-cellular and not reinforced, laminated, supported or similarly combined with other materials. | Change to heading 3920 from any other heading. The Chemical Reaction Origin Rule does not confer origin to goods of this heading |
 | 3921 | Other plates, sheets, film, foil and strip, of plastics. | Change to heading 3921 from any other heading |
@@ -5948,7 +5974,7 @@ r [51ZA](#DLM1657831)
 | 3925 | Builders' ware of plastics, not elsewhere specified or included. | Change to heading 3925 from any other heading |
 | 3926 | Other articles of plastics and articles of other materials of headings 3901 to 3914. | Change to heading 3926 from any other heading. The Chemical Reaction Origin Rule does not confer origin to goods of this heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 40 | Rubber and articles thereof |  |
 | 4001 | Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip. | Change to heading 4001 from any other chapter |
@@ -5969,13 +5995,13 @@ r [51ZA](#DLM1657831)
 | 4016 | Other articles of vulcanised rubber other than hard rubber. | Change to heading 4016 from any other heading |
 | 4017 | Hard rubber (for example, ebonite) in all forms, including waste and scrap; articles of hard rubber. | Change to heading 4017 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 41 |  | **Raw hides and skins (other than furskins) and leather** |  |
 |  |  |  | **Chapter Note:**<br>Slaughtering does not confer origin on goods of headings 4101, 4102, and 4103 |
 | 4101 |  | Raw hides and skins of bovine (including buffalo) or equine animals (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split. | Change to heading 4101 from any other chapter |
-| 4102 |  | Raw skins of sheep or lambs (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not with wool on or split, other than those excluded by Note 1(*c*) to this Chapter. | Change to heading 4102 from any other chapter |
-| 4103 |  | Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split, other than those excluded by Note 1(*b*) or 1(*c*) to this Chapter. | Change to heading 4103 from any other chapter |
+| 4102 |  | Raw skins of sheep or lambs (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not with wool on or split, other than those excluded by Note 1(*c*) to this chapter. | Change to heading 4102 from any other chapter |
+| 4103 |  | Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split, other than those excluded by Note 1(*b*) or 1(*c*) to this chapter. | Change to heading 4103 from any other chapter |
 | 4104 |  | Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split, but not further prepared. | Change to heading 4104 from any other heading |
 | 4105 |  | Tanned or crust skins of sheep or lambs, without wool on, whether or not split, but not further prepared. | Change to heading 4105 from any other heading |
 | 4106 |  | Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split, but not further prepared. | Change to heading 4106 from any other heading |
@@ -5987,7 +6013,7 @@ r [51ZA](#DLM1657831)
 |  | 411510 | -Composition leather with a basis of leather or leather fibre, in slabs, sheets or strip, whether or not in rolls | Change to subheading 411510 from any other heading |
 |  | 411520 | -Parings and other waste of leather or of composition leather, not suitable for the manufacture of leather articles; leather dust, powder and flour | The country of origin shall be the country in which a good of this subheading is derived |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 42 | **Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)** |  |
 | 4201 | Saddlery and harness for any animal (including traces, leads, knee pads, muzzles, saddle cloths, saddle bags, dog coats and the like), of any material. | Change to heading 4201 from any other heading |
@@ -5996,7 +6022,7 @@ r [51ZA](#DLM1657831)
 | 4205 | Other articles of leather or of composition leather. | Change to heading 4205 from any other heading |
 | 4206 | Articles of gut (other than silk-worm gut), of goldbeater's skin, of bladders or of tendons. | Change to heading 4206 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 43 | **Furskins and artificial fur; manufactures thereof** |  |
 | 4301 | Raw furskins (including heads, tails, paws and other pieces or cuttings, suitable for furriers' use), other than raw hides and skins of heading 41.01, 41.02 or 41.03. | Change to heading 4301 from any other heading |
@@ -6004,7 +6030,7 @@ r [51ZA](#DLM1657831)
 | 4303 | Articles of apparel, clothing accessories and other articles of furskin. | Change to heading 4303 from any other heading |
 | 4304 | Artificial fur and articles thereof. | Change to heading 4304 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 44 |  | **Wood and articles of wood; wood charcoal** |  |
 | 4401 |  | Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms. |  |
@@ -6020,8 +6046,8 @@ r [51ZA](#DLM1657831)
 | 4406 |  | Railway or tramway sleepers (cross-ties) of wood. | Change to heading 4406 from any other heading |
 | 4407 |  | Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm. | Change to heading 4407 from any other heading |
 | 4408 |  | Sheets for veneering (including those obtained by slicing laminated wood), for plywood or for similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness not exceeding 6 mm. | Change to heading 4408 from any other heading |
-| 4409 |  | Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end | Change to heading 4409 from any other heading |
-| 4410 |  | Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances: | Change to heading 4410 from any other heading |
+| 4409 |  | Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end. | Change to heading 4409 from any other heading |
+| 4410 |  | Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances. | Change to heading 4410 from any other heading |
 | 4411 |  | Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances. | Change to heading 4411 from any other heading |
 | 4412 |  | Plywood, veneered panels and similar laminated wood. | Change to heading 4412 from any other heading |
 | 4413 |  | Densified wood, in blocks, plates, strips or profile shapes. | Change to heading 4413 from any other heading |
@@ -6034,7 +6060,7 @@ r [51ZA](#DLM1657831)
 | 4420 |  | Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in Chapter 94. | Change to heading 4420 from any other heading |
 | 4421 |  | Other articles of wood. | Change to heading 4421 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 45 | **Cork and articles of cork** |  |
 | 4501 | Natural cork, raw or simply prepared; waste cork; crushed, granulated or ground cork. | A change to heading 4501 from any other heading |
@@ -6042,13 +6068,13 @@ r [51ZA](#DLM1657831)
 | 4503 | Articles of natural cork. | A change to heading 4503 from any other heading |
 | 4504 | Agglomerated cork (with or without a binding substance) and articles of agglomerated cork. | A change to heading 4504 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 46 | **Manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork** |  |
 | 4601 | Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bound together in parallel strands or woven, in sheet form, whether or not being finished articles (for example, mats, matting, screens). | A change to heading 4601 from any other chapter |
 | 4602 | Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading 46.01; articles of loofah. | A change to heading 4602 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 47 | **Pulp of wood or of other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard** |  |
 | 4701 | Mechanical wood pulp. | Change to heading 4701 from any other chapter |
@@ -6059,14 +6085,14 @@ r [51ZA](#DLM1657831)
 | 4706 | Pulps of fibres derived from recovered (waste and scrap) paper or paperboard or of other fibrous cellulosic material. | Change to heading 4706 from any other heading |
 | 4707 | Recovered (waste and scrap) paper or paperboard. | Change to heading 4707 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 48 |  | **Paper and paperboard; articles of paper pulp, of paper or of paperboard** |  |
 | 4801 |  | Newsprint, in rolls or sheets. | Change to heading 4801 from any other chapter |
-| 4802 |  | Uncoated paper and paperboard, of a kind used for writing, printing or other graphic purposes, and non perforated punch– cards and punch tape paper, in rolls or rectangular (including square) sheets, of any size, other than paper of heading 48.01 or 48.03; hand–made paper and paperboard. | Change to heading 4802 from any other chapter |
-| 4803 |  | Toilet or facial tissue stock, towel or napkin stock and similar paper of a kind used for household or sanitary purposes, cellulose wadding and webs of cellulose fibres, whether or not creped, crinkled, embossed, perforated, surface–coloured, surface–decorated or printed, in rolls or sheets. | Change to heading 4803 from any other chapter |
+| 4802 |  | Uncoated paper and paperboard, of a kind used for writing, printing or other graphic purposes, and non perforated punch-cards and punch tape paper, in rolls or rectangular (including square) sheets, of any size, other than paper of heading 48.01 or 48.03; hand-ade paper and paperboard. | Change to heading 4802 from any other chapter |
+| 4803 |  | Toilet or facial tissue stock, towel or napkin stock and similar paper of a kind used for household or sanitary purposes, cellulose wadding and webs of cellulose fibres, whether or not creped, crinkled, embossed, perforated, surface-coloured, surface-decorated or printed, in rolls or sheets. | Change to heading 4803 from any other chapter |
 | 4804 |  | Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading 48.02 or 48.03. | Change to heading 4804 from any other chapter |
-| 4805 |  | Other uncoated paper and paperboard, in rolls or sheets, not further worked or processed than as specified in Note 3 to this Chapter. | Change to heading 4805 from any other chapter |
+| 4805 |  | Other uncoated paper and paperboard, in rolls or sheets, not further worked or processed than as specified in Note 3 to this chapter. | Change to heading 4805 from any other chapter |
 | 4806 |  | Vegetable parchment, greaseproof papers, tracing papers and glassine and other glazed transparent or translucent papers, in rolls or sheets. | Change to heading 4806 from any other heading |
 | 4807 |  | Composite paper and paperboard (made by sticking flat layers of paper or paperboard together with an adhesive), not surface-coated or impregnated, whether or not internally reinforced, in rolls or sheets. | Change to heading 4807 from any other heading |
 | 4808 |  | Paper and paperboard, corrugated (with or without glued flat surface sheets), creped, crinkled, embossed or perforated, in rolls or sheets, other than paper of the kind described in heading 48.03. |  |
@@ -6075,8 +6101,8 @@ r [51ZA](#DLM1657831)
 |  | 480830 | -Other kraft paper, creped or crinkled, whether or not embossed or perforated | Change to subheading 480830 from any other heading except from 4804 |
 |  | 480890 | -Other | Change to subheading 480890 from any other chapter |
 | 4809 |  | Carbon paper, self-copy paper and other copying or transfer papers (including coated or impregnated paper for duplicator stencils or offset plates), whether or not printed, in rolls or sheets. | Change to heading 4809 from any other heading |
-| 4810 |  | Paper and paperboard, coated on one or both sides with kaolin (China clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface–coloured, surface–decorated or printed, in rolls or rectangular (including square) sheets, of any size. | Change to heading 4810 from any other heading |
-| 4811 |  | Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface–coloured, surface–decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 48.03, 48.09 or 48.10. | Change to heading 4811 from any other heading |
+| 4810 |  | Paper and paperboard, coated on one or both sides with kaolin (China clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface-oloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size. | Change to heading 4810 from any other heading |
+| 4811 |  | Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface-coloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 48.03, 48.09 or 48.10. | Change to heading 4811 from any other heading |
 | 4812 |  | Filter blocks, slabs and plates, of paper pulp. | Change to heading 4812 from any other heading |
 | 4813 |  | Cigarette paper, whether or not cut to size or in the form of booklets or tubes. | Change to heading 4813 from any other heading |
 | 4814 |  | Wallpaper and similar wall coverings; window transparencies of paper. | Change to heading 4814 from any other heading |
@@ -6090,7 +6116,7 @@ r [51ZA](#DLM1657831)
 |  | 481850 | -Articles of apparel and clothing accessories | Change to subheading 481850 from any other heading |
 |  | 481890 | -Other | Change to subheading 481890 from any other heading |
 | 4819 |  | Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper or paperboard of a kind used in offices, shops or the like. | Change to heading 4819 from any other heading |
-| 4820 |  | Registers, account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles, exercise books, blotting–pads, binders (loose–leaf or other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationery, of paper or paperboard; albums for samples or for collections and book covers, of paper or paperboard. | Change to heading 4820 from any other heading |
+| 4820 |  | Registers, account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose-leaf or other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationery, of paper or paperboard; albums for samples or for collections and book covers, of paper or paperboard. | Change to heading 4820 from any other heading |
 | 4821 |  | Paper or paperboard labels of all kinds, whether or not printed. | Change to heading 4821 from any other heading |
 | 4822 |  | Bobbins, spools, cops and similar supports of paper pulp, paper or paperboard (whether or not perforated or hardened). | Change to heading 4822 from any other heading |
 | 4823 |  | Other paper, paperboard, cellulose wadding and webs of cellulose fibres, cut to size or shape; other articles of paper pulp, paper, paperboard, cellulose wadding or webs of cellulose fibres. |  |
@@ -6102,7 +6128,7 @@ r [51ZA](#DLM1657831)
 |  | 482370 | -Moulded or pressed articles of paper pulp | Change to subheading 482370 from any other heading |
 |  | 482390 | -Other | Change to subheading 482390 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 49 | **Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans** |  |
 | 4901 | Printed books, brochures, leaflets and similar printed matter, whether or not in single sheets. | Change to heading 4901 from any other heading |
@@ -6117,18 +6143,18 @@ r [51ZA](#DLM1657831)
 | 4910 | Calendars of any kind, printed, including calendar blocks. | Change to heading 4910 from any other heading |
 | 4911 | Other printed matter, including printed pictures and photographs. | Change to heading 4911 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 50 | **Silk** |  |
-| 5001 | Silk-worm cocoons suitable for reeling. | The goods of this heading shall be obtained in their natural or unprocessed state within the Parties. |
-| 5002 | Raw silk (not thrown). | The goods of this heading shall be obtained in their natural or unprocessed state within the Parties. |
-| 5003 | Silk waste (including cocoons unsuitable for reeling, yarn waste and garnetted stock) | The goods of this heading shall be obtained in their natural or unprocessed state within the Parties. |
+| 5001 | Silk-worm cocoons suitable for reeling. | The goods of this heading shall be obtained in their natural or unprocessed state within the parties |
+| 5002 | Raw silk (not thrown). | The goods of this heading shall be obtained in their natural or unprocessed state within the parties |
+| 5003 | Silk waste (including cocoons unsuitable for reeling, yarn waste and garnetted stock) | The goods of this heading shall be obtained in their natural or unprocessed state within the parties |
 | 5004 | Silk yarn (other than yarn spun from silk waste) not put up for retail sale. | Change to heading 5004 from any other heading |
 | 5005 | Yarn spun from silk waste, not put up for retail sale. | Change to heading 5005 from any other heading |
 | 5006 | Silk yarn and yarn spun from silk waste, put up for retail sale; silk-worm gut. | Change to heading 5006 from any other heading except from heading 5004 or 5005 |
 | 5007 | Woven fabrics of silk or of silk waste. | Change to heading 5007 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 51 | **Wool, fine or coarse animal hair; horsehair yarn and woven fabric** |  |
 | 5101 | Wool, not carded or combed. | Change to heading 5101 from any other chapter |
@@ -6145,23 +6171,23 @@ r [51ZA](#DLM1657831)
 | 5112 | Woven fabrics of combed wool or of combed fine animal hair. | Change to heading 5112 from any other heading |
 | 5113 | Woven fabrics of coarse animal hair or of horsehair. | Change to heading 5113 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 52 | **Cotton** |  |
-| 5201 | Cotton, not carded or combed. | Change to heading 5201 from any other chapter provided there is a regional value content of not less than 50 percent. |
+| 5201 | Cotton, not carded or combed. | Change to heading 5201 from any other chapter provided there is a regional value content of not less than 50% |
 | 5202 | Cotton waste (including yarn waste and garnetted stock). | The country of origin shall be the country in which a good of this heading is derived |
-| 5203 | Cotton, carded or combed. | Change to heading 5203 from any other chapter provided there is a regional value content of not less than 50 percent. |
+| 5203 | Cotton, carded or combed. | Change to heading 5203 from any other chapter provided there is a regional value content of not less than 50% |
 | 5204 | Cotton sewing thread, whether or not put up for retail sale. | Change to heading 5204 from any other heading |
-| 5205 | Cotton yarn (other than sewing thread), containing 85 percent or more by weight of cotton, not put up for retail sale. | Change to heading 5205 from any other heading |
-| 5206 | Cotton yarn (other than sewing thread), containing less than 85 percent by weight of cotton, not put up for retail sale. | Change to heading 5206 from any other heading |
+| 5205 | Cotton yarn (other than sewing thread), containing 85% or more by weight of cotton, not put up for retail sale. | Change to heading 5205 from any other heading |
+| 5206 | Cotton yarn (other than sewing thread), containing less than 85% by weight of cotton, not put up for retail sale. | Change to heading 5206 from any other heading |
 | 5207 | Cotton yarn (other than sewing thread) put up for retail sale. | Change to heading 5207 from any other heading except from heading 5205 or 5206 |
-| 5208 | Woven fabrics of cotton, containing 85 percent or more by weight of cotton, weighing not more than 200 g/m<sup>2</sup>. | Change to heading 5208 from any other heading |
-| 5209 | Woven fabrics of cotton, containing 85 percent or more by weight of cotton, weighing more than 200 g/m<sup>2</sup>. | Change to heading 5209 from any other heading |
-| 5210 | Woven fabrics of cotton, containing less than 85 percent by weight of cotton, mixed mainly or solely with man-made fibres, weighing not more than 200 g/m<sup>2</sup>. | Change to heading 5210 from any other heading |
-| 5211 | Woven fabrics of cotton, containing less than 85 percent by weight of cotton, mixed mainly or solely with man-made fibres, weighing more than 200 g/m<sup>2</sup>. | Change to heading 5211 from any other heading |
+| 5208 | Woven fabrics of cotton, containing 85% or more by weight of cotton, weighing not more than 200 g/m<sup>2</sup>. | Change to heading 5208 from any other heading |
+| 5209 | Woven fabrics of cotton, containing 85% or more by weight of cotton, weighing more than 200 g/m<sup>2</sup>. | Change to heading 5209 from any other heading |
+| 5210 | Woven fabrics of cotton, containing less than 85% by weight of cotton, mixed mainly or solely with man-made fibres, weighing not more than 200 g/m<sup>2</sup>. | Change to heading 5210 from any other heading |
+| 5211 | Woven fabrics of cotton, containing less than 85% by weight of cotton, mixed mainly or solely with man-made fibres, weighing more than 200 g/m<sup>2</sup>. | Change to heading 5211 from any other heading |
 | 5212 | Other woven fabrics of cotton. | Change to heading 5212 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 53 | **Other vegetable textile fibres; paper yarn and woven fabrics of paper yarn** |  |
 | 5301 | Flax, raw or processed but not spun; flax tow and waste (including yarn waste and garnetted stock). | Change to heading 5301 from any other chapter |
@@ -6175,7 +6201,7 @@ r [51ZA](#DLM1657831)
 | 5310 | Woven fabrics of jute or of other textile bast fibres of heading 5303. | Change to heading 5310 from any other heading |
 | 5311 | Woven fabrics of other vegetable textile fibres; woven fabrics of paper yarn. | Change to heading 5311 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 54 | **Man-made filaments; strip and the like of man-made textile materials** |  |
 | 5401 | Sewing thread of man-made filaments, whether or not put up for retail sale. | Change to heading 5401 from any other chapter |
@@ -6187,7 +6213,7 @@ r [51ZA](#DLM1657831)
 | 5407 | Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404. | Change to heading 5407 from any other heading |
 | 5408 | Woven fabrics of artificial filament yarn, including woven fabrics obtained from materials of heading 5405. | Change to heading 5408 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 55 | **Man-made staple fibres** |  |
 | 5501 | Synthetic filament tow. | Change to heading 5501 from any other chapter |
@@ -6201,13 +6227,13 @@ r [51ZA](#DLM1657831)
 | 5509 | Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale. | Change to heading 5509 from any other heading |
 | 5510 | Yarn (other than sewing thread) of artificial staple fibres, not put up for retail sale. | Change to heading 5510 from any other heading |
 | 5511 | Yarn (other than sewing thread) of man-made staple fibres, put up for retail sale. | Change to heading 5511 from any other heading except from heading 5509 or 5510 |
-| 5512 | Woven fabrics of synthetic staple fibres, containing 85percent or more by weight of synthetic staple fibres. | Change to heading 5512 from any other heading |
-| 5513 | Woven fabrics of synthetic staple fibres, containing less than 85percent by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m<sup>2</sup>. | Change to heading 5513 from any other heading |
-| 5514 | Woven fabrics of synthetic staple fibres, containing less than 85 percent by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m<sup>2</sup>. | Change to heading 5514 from any other heading |
+| 5512 | Woven fabrics of synthetic staple fibres, containing 85% or more by weight of synthetic staple fibres. | Change to heading 5512 from any other heading |
+| 5513 | Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m<sup>2</sup>. | Change to heading 5513 from any other heading |
+| 5514 | Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m<sup>2</sup>. | Change to heading 5514 from any other heading |
 | 5515 | Other woven fabrics of synthetic staple fibres. | Change to heading 5515 from any other heading |
 | 5516 | Woven fabrics of artificial staple fibres. | Change to heading 5516 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 56 | **Wadding, felt and nonwovens; special yarns; twine, cordage, ropes and cables and articles thereof** |  |
 | 5601 | Wadding of textile materials and articles thereof; textile fibres, not exceeding 5 mm in length (flock), textile dust and mill neps. | Change to heading 5601 from any other heading. |
@@ -6220,7 +6246,7 @@ r [51ZA](#DLM1657831)
 | 5608 | Knotted netting of twine, cordage or rope; made up fishing nets and other made up nets, of textile materials. | Change to heading 5608 from any other heading |
 | 5609 | Articles of yarn, strip or the like of heading 54.04 or 54.05, twine, cordage, rope or cables, not elsewhere specified or included. | Change to heading 5609 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 57 | **Carpets and other textile floor coverings** |  |
 | 5701 | Carpets and other textile floor coverings, knotted, whether or not made up. | Change to heading 5701 from any other heading |
@@ -6229,7 +6255,7 @@ r [51ZA](#DLM1657831)
 | 5704 | Carpets and other textile floor coverings, of felt, not tufted or flocked, whether or not made up. | Change to heading 5704 from any other heading except from heading 5602 |
 | 5705 | Other carpets and other textile floor coverings, whether or not made up. | Change to heading 5705 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 58 | **Special woven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embroidery** |  |
 | 5801 | Woven pile fabrics and chenille fabrics, other than fabrics of heading 58.02 or 58.06. | Change to heading 5801 from any other chapter |
@@ -6242,90 +6268,90 @@ r [51ZA](#DLM1657831)
 | 5808 | Braids in the piece; ornamental trimmings in the piece, without embroidery, other than knitted or crocheted; tassels, pompons and similar articles. | Change to heading 5808 from any other chapter |
 | 5809 | Woven fabrics of metal thread and woven fabrics of metallised yarn of heading 56.05, of a kind used in apparel, as furnishing fabrics or for similar purposes, not elsewhere specified or included. | Change to heading 5809 from any other chapter |
 | 5810 | Embroidery in the piece, in strips or in motifs. | Change to heading 5810 from any other heading |
-| 5811 | Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, other than embroidery of heading 58.10. | Change to heading 5811 from any other heading |
+| 5811 | Quilted textile products in the piece, composed of 1 or more layers of textile materials assembled with padding by stitching or otherwise, other than embroidery of heading 58.10. | Change to heading 5811 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 59 | **Impregnated, coated, covered or laminated textile fabrics; textile articles of a kind suitable for industrial use** |  |
 | 5901 | Textile fabrics coated with gum or amylaceous substances, of a kind used for the outer covers of books or the like; tracing cloth; prepared painting canvas; buckram and similar stiffened textile fabrics of a kind used for hat foundations. | Change to heading 5901 from any other chapter |
 | 5902 | Tyre cord fabric of high tenacity yarn of nylon or other polyamides, polyesters or viscose rayon. | Change to heading 5902 from any other chapter |
 | 5903 | Textile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 59.02. | Change to heading 5903 from any other chapter |
-| 5904 | Linoleum, whether or not cut to shape; floor coverings consisting of Coating or covering applied on a textile backing, whether or not cut to shape. | Change to heading 5904 from any other chapter |
+| 5904 | Linoleum, whether or not cut to shape; floor coverings consisting of coating or covering applied on a textile backing, whether or not cut to shape. | Change to heading 5904 from any other chapter |
 | 5905 | Textile wall coverings. | Change to heading 5905 from any other chapter |
 | 5906 | Rubberised textile fabrics, other than those of heading 59.02. | Change to heading 5906 from any other chapter |
 | 5907 | Textile fabrics otherwise impregnated, coated or covered; painted canvas being theatrical scenery, studio back-cloths or the like. | Change to heading 5907 from any other chapter |
 | 5908 | Textile wicks, woven, plaited or knitted, for lamps, stoves, lighters, candles or the like; incandescent gas mantles and tubular knitted gas mantle fabric therefor, whether or not impregnated. | Change to heading 5908 from any other chapter |
 | 5909 | Textile hosepiping and similar textile tubing, with or without lining, armour or accessories of other materials. | Change to heading 5909 from any other chapter |
 | 5910 | Transmission or conveyor belts or belting, of textile material, whether or not impregnated, coated, covered or laminated with plastics, or reinforced with metal or other material. | Change to heading 5910 from any other chapter |
-| 5911 | Textile products and articles, for technical uses, specified in Note 7 to this Chapter. | Change to heading 5911 from any other chapter |
+| 5911 | Textile products and articles, for technical uses, specified in Note 7 to this chapter. | Change to heading 5911 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 60 | **Knitted or crocheted fabrics** |  |
-| 6001 | Pile fabrics, including “long pile” fabrics and terry fabrics, knitted or crocheted. | Change to heading 6001 from any other chapter. |
-| 6002 | Knitted or crocheted fabrics of a width not exceeding 30 cm, containing by weight 5percent or more of elastomeric yarn or rubber thread, other than those of heading 6001 | Change to heading 6002 from any other chapter. |
-| 6003 | Knitted or crocheted fabrics of a width not exceeding 30 cm, other than those of heading 6001 or 6002. | Change to heading 6003 from any other chapter. |
-| 6004 | Knitted or crocheted fabrics of a width exceeding 30 cm, containing by weight 5percent or more of elastomeric yarn or rubber thread, other than those of heading 6001. | Change to heading 6004 from any other chapter. |
-| 6005 | Warp knit fabrics (including those made on galloon knitting machines), other than those of headings 6001 to 6004. | Change to heading 6005 from any other chapter. |
-| 6006 | Other knitted or crocheted fabrics. | Change to heading 6006 from any other chapter. |
+| 6001 | Pile fabrics, including “long pile” fabrics and terry fabrics, knitted or crocheted. | Change to heading 6001 from any other chapter |
+| 6002 | Knitted or crocheted fabrics of a width not exceeding 30 cm, containing by weight 5% or more of elastomeric yarn or rubber thread, other than those of heading 6001. | Change to heading 6002 from any other chapter |
+| 6003 | Knitted or crocheted fabrics of a width not exceeding 30 cm, other than those of heading 6001 or 6002. | Change to heading 6003 from any other chapter |
+| 6004 | Knitted or crocheted fabrics of a width exceeding 30 cm, containing by weight 5% or more of elastomeric yarn or rubber thread, other than those of heading 6001. | Change to heading 6004 from any other chapter |
+| 6005 | Warp knit fabrics (including those made on galloon knitting machines), other than those of headings 6001 to 6004. | Change to heading 6005 from any other chapter |
+| 6006 | Other knitted or crocheted fabrics. | Change to heading 6006 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 61 | Articles of apparel and clothing accessories, knitted or crocheted |  |
-| 6101 | Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, knitted or crocheted, other than those of heading 6103. | Change to heading 6101 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6102 | Women's or girls' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind- cheaters, wind-jackets and similar articles, knitted or crocheted, other than those of heading 6104. | Change to heading 6102 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6103 | Men's or boys' suits, ensembles, jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted. | Change to heading 6103 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6104 | Women's or girls' suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted. | Change to heading 6104 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6105 | Men's or boys' shirts, knitted or crocheted. | Change to heading 6105 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6106 | Women's or girls' blouses, shirts and shirt-blouses, knitted or crocheted. | Change to heading 6106 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6107 | Men's or boys' underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles, knitted or crocheted. | Change to heading 6107 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6108 | Women's or girls' slips, petticoats, briefs, panties, nightdresses, pyjamas, négligés, bathrobes, dressing gowns and similar articles, knitted or crocheted. | Change to heading 6108 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6109 | T-shirts, singlets and other vests, knitted or crocheted. | Change to heading 6109 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6110 | Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted. | Change to heading 6110 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6111 | Babies' garments and clothing accessories, knitted or crocheted. | Change to heading 6111 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6112 | Track suits, ski suits and swimwear, knitted or crocheted. | Change to heading 6112 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6113 | Garments, made up of knitted or crocheted fabrics of heading 59.03, 59.06 or 59.07. | Change to heading 6113 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6114 | Other garments, knitted or crocheted. | Change to heading 6114 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6115 | Panty hose, tights, stockings, socks and other hosiery, including graduated compression hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or crocheted. | Change to heading 6115 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6116 | Gloves, mittens and mitts, knitted or crocheted. | Change to heading 6116 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6117 | Other made up clothing accessories, knitted or crocheted; knitted or crocheted parts of garments or of clothing accessories. | Change to heading 6117 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of one or both of the Parties. |
+| 6101 | Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, knitted or crocheted, other than those of heading 6103. | Change to heading 6101 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6102 | Women's or girls' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind- cheaters, wind-jackets and similar articles, knitted or crocheted, other than those of heading 6104. | Change to heading 6102 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6103 | Men's or boys' suits, ensembles, jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted. | Change to heading 6103 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6104 | Women's or girls' suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted. | Change to heading 6104 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6105 | Men's or boys' shirts, knitted or crocheted. | Change to heading 6105 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6106 | Women's or girls' blouses, shirts and shirt-blouses, knitted or crocheted. | Change to heading 6106 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6107 | Men's or boys' underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles, knitted or crocheted. | Change to heading 6107 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6108 | Women's or girls' slips, petticoats, briefs, panties, nightdresses, pyjamas, négligés, bathrobes, dressing gowns and similar articles, knitted or crocheted. | Change to heading 6108 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6109 | T-shirts, singlets and other vests, knitted or crocheted. | Change to heading 6109 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6110 | Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted. | Change to heading 6110 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6111 | Babies' garments and clothing accessories, knitted or crocheted. | Change to heading 6111 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6112 | Track suits, ski suits and swimwear, knitted or crocheted. | Change to heading 6112 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6113 | Garments, made up of knitted or crocheted fabrics of heading 59.03, 59.06 or 59.07. | Change to heading 6113 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6114 | Other garments, knitted or crocheted. | Change to heading 6114 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6115 | Panty hose, tights, stockings, socks and other hosiery, including graduated compression hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or crocheted. | Change to heading 6115 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6116 | Gloves, mittens and mitts, knitted or crocheted. | Change to heading 6116 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6117 | Other made up clothing accessories, knitted or crocheted; knitted or crocheted parts of garments or of clothing accessories. | Change to heading 6117 from any other chapter, provided that the good is both cut (or knit to shape) and sewn or otherwise assembled in the territory of 1 or both of the parties |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff Iitem | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 62 | Articles of apparel and clothing accessories, not knitted or crocheted |  |
-| 6201 | Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.03. | Change to heading 6201 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6202 | Women's or girls' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.04. | Change to heading 6202 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6203 | Men's or boys' suits, ensembles, jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear). | Change to heading 6203 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6204 | Women's or girls' suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear). | Change to heading 6204 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6205 | Men's or boys' shirts. | Change to heading 6205 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6206 | Women's or girls' blouses, shirts and shirt-blouses. | Change to heading 6206 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6207 | Men's or boys' singlets and other vests, underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles. | Change to heading 6207 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6208 | Women's or girls' singlets and other vests, slips, petticoats, briefs, panties, nightdresses, pyjamas, négligés, bathrobes, dressing gowns and similar articles. | Change to heading 6208 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6209 | Babies' garments and clothing accessories. | Change to heading 6209 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6210 | Garments, made up of fabrics of heading 56.02, 56.03, 59.03, 59.06 or 59.07. | Change to heading 6210 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6211 | Track suits, ski suits and swimwear; other garments. | Change to heading 6211 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6212 | Brassières, girdles, corsets, braces, suspenders, garters and similar articles and parts thereof, whether or not knitted or crocheted. | Change to heading 6212 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6213 | Handkerchiefs. | Change to heading 6213 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6214 | Shawls, scarves, mufflers, mantillas, veils and the like. | Change to heading 6214 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
+| 6201 | Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.03. | Change to heading 6201 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6202 | Women's or girls' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.04. | Change to heading 6202 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6203 | Men's or boys' suits, ensembles, jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear). | Change to heading 6203 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6204 | Women's or girls' suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear). | Change to heading 6204 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6205 | Men's or boys' shirts. | Change to heading 6205 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6206 | Women's or girls' blouses, shirts and shirt-blouses. | Change to heading 6206 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6207 | Men's or boys' singlets and other vests, underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles. | Change to heading 6207 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6208 | Women's or girls' singlets and other vests, slips, petticoats, briefs, panties, nightdresses, pyjamas, négligés, bathrobes, dressing gowns and similar articles. | Change to heading 6208 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6209 | Babies' garments and clothing accessories. | Change to heading 6209 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6210 | Garments, made up of fabrics of heading 56.02, 56.03, 59.03, 59.06 or 59.07. | Change to heading 6210 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6211 | Track suits, ski suits and swimwear; other garments. | Change to heading 6211 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6212 | Brassières, girdles, corsets, braces, suspenders, garters and similar articles and parts thereof, whether or not knitted or crocheted. | Change to heading 6212 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6213 | Handkerchiefs. | Change to heading 6213 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties. |
+| 6214 | Shawls, scarves, mufflers, mantillas, veils and the like. | Change to heading 6214 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
 | 6215 | Ties, bow ties and cravats. | Change to heading 6215 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6216 | Gloves, mittens and mitts. | Change to heading 6216 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
-| 6217 | Other made up clothing accessories; parts of garments or of clothing accessories, other than those of heading 62.12. | Change to heading 6217 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of one or both of the Parties. |
+| 6216 | Gloves, mittens and mitts. | Change to heading 6216 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
+| 6217 | Other made up clothing accessories; parts of garments or of clothing accessories, other than those of heading 62.12. | Change to heading 6217 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of 1 or both of the parties |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 63 | Other made up textile articles; sets; worn clothing and worn textile articles; rags |  |
-| 6301 | Blankets and travelling rugs. | Change to heading 6301 from any other chapter, provided that the fabric has been woven, knitted or otherwise formed in the territory of the parties. |
-| 6302 | Bed linen, table linen, toilet linen and kitchen linen. | Change to heading 6302 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6303 | Curtains (including drapes) and interior blinds; curtain or bed valances. | Change to heading 6303 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6304 | Other furnishing articles, excluding those of heading 9404. | Change to heading 6304 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6305 | Sacks and bags, of a kind used for the packing of goods. | Change to heading 6305 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6306 | Tarpaulins, awnings and sunblinds; tents; sails for boats, sailboards or landcraft; camping goods. | Change to heading 6306 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6307 | Other made up articles, including dress patterns. | Change to heading 6307 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6308 | Sets consisting of woven fabric and yarn, whether or not with accessories, for making up into rugs, tapestries, embroidered table cloths or serviettes, or similar textile articles, put up in packings for retail sale. | Change to heading 6308 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached. |
-| 6309 | Worn clothing and other worn articles. | Change to heading 6309 from originating goods of Chapters 50 to 63. |
-| 6310 | Used or new rags, scrap twine, cordage, rope and cables and worn out articles of twine, cordage, rope or cables, of textile materials. | Change to heading 6310 from originating goods of Chapters 50 to 63. |
+| 6301 | Blankets and travelling rugs. | Change to heading 6301 from any other chapter, provided that the fabric has been woven, knitted or otherwise formed in the territory of the parties |
+| 6302 | Bed linen, table linen, toilet linen and kitchen linen. | Change to heading 6302 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6303 | Curtains (including drapes) and interior blinds; curtain or bed valances. | Change to heading 6303 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6304 | Other furnishing articles, excluding those of heading 9404. | Change to heading 6304 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6305 | Sacks and bags, of a kind used for the packing of goods. | Change to heading 6305 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6306 | Tarpaulins, awnings and sunblinds; tents; sails for boats, sailboards or landcraft; camping goods. | Change to heading 6306 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6307 | Other made up articles, including dress patterns. | Change to heading 6307 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6308 | Sets consisting of woven fabric and yarn, whether or not with accessories, for making up into rugs, tapestries, embroidered table cloths or serviettes, or similar textile articles, put up in packings for retail sale. | Change to heading 6308 from any other chapter, provided that, where the starting material is fabric, the fabric is pre-bleached or unbleached |
+| 6309 | Worn clothing and other worn articles. | Change to heading 6309 from originating goods of Chapters 50 to 63 |
+| 6310 | Used or new rags, scrap twine, cordage, rope and cables and worn out articles of twine, cordage, rope or cables, of textile materials. | Change to heading 6310 from originating goods of Chapters 50 to 63 |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 64 | Footwear, gaiters and the like; parts of such articles |  |
 | 6401 | Waterproof footwear with outer soles and uppers of rubber or of plastics, the uppers of which are neither fixed to the sole nor assembled by stitching, riveting, nailing, screwing, plugging or similar processes. | Change to heading 6401 from any other heading |
@@ -6335,7 +6361,7 @@ r [51ZA](#DLM1657831)
 | 6405 | Other footwear. | Change to heading 6405 from any other heading |
 | 6406 | Parts of footwear (including uppers whether or not attached to soles other than outer soles); removable in-soles, heel cushions and similar articles; gaiters, leggings and similar articles, and parts thereof. | Change to heading 6406 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 65 | Headgear and parts thereof |  |
 | 6501 | Hat-forms, hat bodies and hoods of felt, neither blocked to shape nor with made brims; plateaux and manchons (including slit manchons), of felt. | Change to heading 6501 from any other chapter |
@@ -6345,7 +6371,7 @@ r [51ZA](#DLM1657831)
 | 6506 | Other headgear, whether or not lined or trimmed. | Change to heading 6506 from any other heading |
 | 6507 | Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps, for headgear. | Change to heading 6507 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 66 |  | Umbrellas, sun umbrellas, walking-sticks, seat-sticks, whips, riding-crops and parts thereof |  |
 | 6601 |  | Umbrellas and sun umbrellas (including walking-stick umbrellas, garden umbrellas and similar umbrellas). | Change to heading 6601 from any other heading |
@@ -6354,7 +6380,7 @@ r [51ZA](#DLM1657831)
 |  | 660320 | -Umbrella frames, including frames mounted on shafts (sticks) | Change to subheading 660320 from any other subheading |
 |  | 660390 | -Other | Change to subheading 660390 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 67 | Prepared feathers and down and articles made of feathers or of down; artificial flowers; articles of human hair |  |
 | 6701 | Skins and other parts of birds with their feathers or down, feathers, parts of feathers, down and articles thereof (other than goods of heading 05.05 and worked quills and scapes). | Change to heading 6701 from any other heading |
@@ -6362,7 +6388,7 @@ r [51ZA](#DLM1657831)
 | 6703 | Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making wigs or the like. | Change to heading 6703 from any other heading |
 | 6704 | Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human hair not elsewhere specified or included. | Change to heading 6704 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 68 |  | Articles of stone, plaster, cement, asbestos, mica or similar materials |  |
 | 6801 |  | Setts, curbstones and flagstones, of natural stone (except slate). | Change to heading 6801 from any other heading |
@@ -6382,14 +6408,14 @@ r [51ZA](#DLM1657831)
 |  | 681091 | --Prefabricated structural components for building or civil engineering | Change to subheading 681091 from any other subheading |
 |  | 681099 | --Other | Change to subheading 681099 from any other heading |
 | 6811 |  | Articles of asbestos-cement, of cellulose fibre-cement or the like. | Change to heading 6811 from any other heading |
-| 6812 |  | Fabricated asbestos fibres; mixtures with a basis of asbestos or with a basis of asbestos and magnesium carbonate; articles of such mixtures or of asbestos (for example, thread, woven fabric, clothing, headgear, footwear, gaskets), whether or not reinforced |  |
+| 6812 |  | Fabricated asbestos fibres; mixtures with a basis of asbestos or with a basis of asbestos and magnesium carbonate; articles of such mixtures or of asbestos (for example, thread, woven fabric, clothing, headgear, footwear, gaskets), whether or not reinforced. |  |
 |  | 681280 | -Of crocidolite | Change to subheading 681280 from any other subheading |
 |  |  | -Other: |  |
 |  | 681291 | --Clothing, clothing accessories, footwear and headgear | Change to subheading 681291 from any other subheading |
 |  | 681292 | --Paper, millboard and felt | Change to subheading 681292 from any other subheading |
 |  | 681293 | --Compressed asbestos fibre jointing, in sheets or rolls | Change to subheading 681293 from any other subheading |
 |  | 681299 | --Other | Change to subheading 681299 from any other subheading |
-|  | 6813 | Friction material and articles thereof (for example, sheets, rolls, strips, segments, discs, washers, pads), not mounted, for brakes, for clutches or the like, with a basis of asbestos, of other mineral substances or of cellulose, whether or not combined | Change to heading 6813 from any other heading |
+| 6813 |  | Friction material and articles thereof (for example, sheets, rolls, strips, segments, discs, washers, pads), not mounted, for brakes, for clutches or the like, with a basis of asbestos, of other mineral substances or of cellulose, whether or not combined. | Change to heading 6813 from any other heading |
 | 6814 |  | Worked mica and articles of mica, including agglomerated or reconstituted mica, whether or not on a support of paper, paperboard or other materials. |  |
 |  | 681410 | -Plates, sheets and strips of agglomerated or reconstituted mica, whether or not on a support | Change to subheading 681410 from any other chapter |
 |  | 681490 | -Other | Change to subheading 681490 from any other subheading |
@@ -6398,9 +6424,9 @@ r [51ZA](#DLM1657831)
 |  | 681520 | -Articles of peat | Change to subheading 681520 from any other heading |
 |  |  | -Other articles: |  |
 |  | 681591 | --Containing magnesite, dolomite or chromite | Change to subheading 681591 from any other heading |
-|  | 681599 | --Other | Change to subheading 681599 from any other subheading. |
+|  | 681599 | --Other | Change to subheading 681599 from any other subheading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 69 | Ceramic products |  |
 | 6901 | Bricks, blocks, tiles and other ceramic goods of siliceous fossil meals (for example, kieselguhr, tripolite or diatomite) or of similar siliceous earths. | Change to heading 6901 from any other chapter |
@@ -6418,7 +6444,7 @@ r [51ZA](#DLM1657831)
 | 6913 | Statuettes and other ornamental ceramic articles. | Change to heading 6913 from any other chapter |
 | 6914 | Other ceramic articles. | Change to heading 6914 from any other chapter |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 70 | Glass and glassware |  |
 | 7001 | Cullet and other waste and scrap of glass; glass in the mass. | Change to heading 7001 from any other heading |
@@ -6441,12 +6467,12 @@ r [51ZA](#DLM1657831)
 | 7019 | Glass fibres (including glass wool) and articles thereof (for example, yarn, woven fabrics). | Change to heading 7019 from any other heading |
 | 7020 | Other articles of glass. | Change to heading 7020 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 71 |  | **Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin** |  |
-| 7101 |  | Pearls, natural or cultured, whether or not worked or graded but not strung, mounted or set; pearls, natural or cultured, temporarily strung for convenience of transport. | A good of this heading must be wholly obtained within the territory of the Party |
+| 7101 |  | Pearls, natural or cultured, whether or not worked or graded but not strung, mounted or set; pearls, natural or cultured, temporarily strung for convenience of transport. | A good of this heading must be wholly obtained within the territory of the party |
 | 7102 |  | Diamonds, whether or not worked, but not mounted or set. |  |
-|  | 710210 | -Unsorted | A good of this subheading must be wholly obtained within the territory of the Party |
+|  | 710210 | -Unsorted | A good of this subheading must be wholly obtained within the territory of the party |
 |  |  | -Industrial: |  |
 |  | 710221 | --Unworked or simply sawn, cleaved or bruted | Change to subheading 710221 from any other chapter |
 |  | 710229 | --Other | Change to subheading 710229 from any other subheading |
@@ -6454,13 +6480,13 @@ r [51ZA](#DLM1657831)
 |  | 710231 | --Unworked or simply sawn, cleaved or bruted | Change to subheading 710231 from any other chapter |
 |  | 710239 | --Other | Change to subheading 710239 from any other subheading |
 | 7103 |  | Precious stones (other than diamonds) and semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded precious stones (other than diamonds) and semi-precious stones, temporarily strung for convenience of transport. |  |
-|  | 710310 | -Unworked or simply sawn or roughly shaped | A good of this subheading must be wholly obtained within the territory of the Party |
-|  |  | -Otherwise worked : |  |
+|  | 710310 | -Unworked or simply sawn or roughly shaped | A good of this subheading must be wholly obtained within the territory of the party |
+|  |  | -Otherwise worked: |  |
 |  | 710391 | --Rubies, sapphires and emeralds | Change to subheading 710391 from any other subheading |
 |  | 710399 | --Other | Change to subheading 710399 from any other subheading |
 | 7104 |  | Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport. |  |
 |  | 710410 | -Piezo-electric quartz | Change to subheading 710410 from any other heading |
-|  | 7104.20 | -Other, unworked or simply sawn or roughly shaped | Change to subheading 710420 from any other heading |
+|  | 710420 | -Other, unworked or simply sawn or roughly shaped | Change to subheading 710420 from any other heading |
 |  | 710490 | -Other | Change to subheading 710490 from any other subheading |
 | **7105** |  | Dust and powder of natural or synthetic precious or semi-precious stones. | Change to heading 7105 from any other heading |
 | **7106** |  | Silver (including silver plated with gold or platinum), unwrought or in semi-manufactured forms, or in powder form. | Change to heading 7106 from any other chapter |
@@ -6477,12 +6503,12 @@ r [51ZA](#DLM1657831)
 | 7117 |  | Imitation jewellery. | Change to heading 7117 from any other heading |
 | 7118 |  | Coin. | Change to heading 7118 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 72 | **Iron and steel** |  |
 | 7201 | Pig iron and, spiegeleisen in pigs, blocks or other primary forms. | Change to heading 7201 from any other heading |
 | 7202 | Ferro-alloys. | Change to heading 7202 from any other heading |
-| 7203 | Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products, in lumps, pellets or similar forms; iron having a minimum purity by weight of 99.94percent, in lumps, pellets or similar forms. | Change to heading 7203 from any other heading |
+| 7203 | Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products, in lumps, pellets or similar forms; iron having a minimum purity by weight of 99.94%, in lumps, pellets or similar forms. | Change to heading 7203 from any other heading |
 | 7204 | Ferrous waste and scrap; remelting scrap ingots of iron or steel. | The country of origin shall be the country in which a good of this heading is derived |
 | 7205 | Granules and powders, of pig iron, spiegeleisen, iron or steel. | Change to heading 7205 from any other heading |
 | 7206 | Iron and non-alloy steel in ingots or other primary forms (excluding iron of heading 72.03). | Change to heading 7206 from any other heading |
@@ -6510,7 +6536,7 @@ r [51ZA](#DLM1657831)
 | 7228 | Other bars and rods of other alloy steel; angles, shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or non-alloy steel. | A change to heading 7228 from any other heading except from heading 7227 |
 | 7229 | Wire of other alloy steel. | A change to heading 7229 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 73 |  | **Articles of iron or steel** |  |
 | 7301 |  | Sheet piling of iron or steel, whether or not drilled, punched or made from assembled elements; welded angles, shapes and sections, of iron or steel. | Change to heading 7301 from any other heading |
@@ -6551,7 +6577,7 @@ r [51ZA](#DLM1657831)
 | 7325 |  | Other cast articles of iron or steel. | Change to heading 7325 from any other heading |
 | 7326 |  | Other articles of iron or steel. | Change to heading 7326 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 74 | **Copper and articles thereof** |  |
 | 7401 | Copper mattes; cement copper (precipitated copper). | Change to heading 7401 from any other heading |
@@ -6571,7 +6597,7 @@ r [51ZA](#DLM1657831)
 | 7418 | Table, kitchen or other household articles and parts thereof, of copper; pot scourers and scouring or polishing pads, gloves and the like, of copper; sanitary ware and parts thereof, of copper. | Change to heading 7418 from any other heading |
 | 7419 | Other articles of copper. | Change to heading 7419 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 75 | **Nickel and articles thereof** |  |
 | 7501 | Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy. | Change to heading 7501 from any other heading |
@@ -6583,7 +6609,7 @@ r [51ZA](#DLM1657831)
 | 7507 | Nickel tubes, pipes and tube or pipe fittings (for example, couplings, elbows, sleeves). | Change to heading 7507 from any other heading |
 | 7508 | Other articles of nickel. | Change to heading 7508 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 76 |  | **Aluminium and articles thereof** |  |
 | 7601 |  | Unwrought aluminium. | Change to heading 7601 from any other heading |
@@ -6605,7 +6631,7 @@ r [51ZA](#DLM1657831)
 | 7615 |  | Table, kitchen or other household articles and parts thereof, of aluminium; pot scourers and scouring or polishing pads, gloves and the like, of aluminium; sanitary ware and parts thereof, of aluminium. | Change to heading 7615 from any other heading |
 | 7616 |  | Other articles of aluminium. | Change to heading 7616 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 78 | **Lead and articles thereof** |  |
 | 7801 | Unwrought lead. | Change to heading 7801 from any other heading |
@@ -6613,19 +6639,19 @@ r [51ZA](#DLM1657831)
 | 7804 | Lead plates, sheets, strip and foil; lead powders and flakes. | Change to heading 7804 from any other heading |
 | 7806 | Other articles of lead. | Change to heading 7806 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 79 |  | Zinc and articles thereof |  |
 | 7901 |  | Unwrought zinc. | Change to heading 7901 from any other chapter |
 | 7902 |  | Zinc waste and scrap. | The country of origin shall be the country in which a good of this heading is derived |
 | 7903 |  | Zinc dust, powders and flakes. |  |
-|  | 790310 | -Zinc Dust | Change to subheading 790310 from any other chapter |
+|  | 790310 | -Zinc dust | Change to subheading 790310 from any other chapter |
 |  | 790390 | -Other | Change to subheading 790390 from any other heading |
 | 7904 |  | Zinc bars, rods, profiles and wire. | Change to heading 7904 from any other heading |
 | 7905 |  | Zinc plates, sheets, strip and foil. | Change to heading 7905 from any other heading |
 | 7907 |  | Other articles of zinc. | Change to heading 7907 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 80 | Tin and articles thereof |  |
 | 8001 | Unwrought tin. | Change to heading 8001 from any other heading |
@@ -6633,7 +6659,7 @@ r [51ZA](#DLM1657831)
 | 8003 | Tin bars, rods, profiles and wire. | Change to heading 8003 from any other heading |
 | 8007 | Other articles of tin. | Change to heading 8007 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | **Chapter 81** |  | **Other base metals; cermets; articles thereof** |  |
 | 8101 |  | Tungsten (wolfram) and articles thereof, including waste and scrap. |  |
@@ -6657,10 +6683,10 @@ r [51ZA](#DLM1657831)
 |  | 810390 | -Other | Change to subheading 810390 from any other subheading |
 | 8104 |  | Magnesium and articles thereof, including waste and scrap. |  |
 |  |  | -Unwrought magnesium: |  |
-|  | 810411 | --Containing at least 99.8 percent by weight of magnesium | Change to subheading 810411 from any other subheading. |
-|  | 810419 | --Other | Change to subheading 810419 from any other subheading. |
+|  | 810411 | --Containing at least 99.8% by weight of magnesium | Change to subheading 810411 from any other subheading |
+|  | 810419 | --Other | Change to subheading 810419 from any other subheading |
 |  | 810420 | -Waste and scrap | The country of origin shall be the country in which a good of this subheading is derived |
-|  | 810430 | -Raspings, turnings and granules, graded according to size; powders | Change to subheading 810430 from any other subheading. |
+|  | 810430 | -Raspings, turnings and granules, graded according to size; powders | Change to subheading 810430 from any other subheading |
 |  | 810490 | -Other | Change to subheading 810490 from any other subheading |
 | 8105 |  | Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap. |  |
 |  | 810520 | -Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; powders | Change to subheading 810520 from any other subheading |
@@ -6702,7 +6728,7 @@ r [51ZA](#DLM1657831)
 |  | 811299 | -Other | Change to subheading 811299 from any other heading |
 | 8113 |  | Cermets and articles thereof, including waste and scrap. | For cermets and articles thereof: Change to heading 8113 from any other heading; For waste and scrap items: The country of origin shall be the country in which a good of this heading is derived |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 82 | **Tools, implements, cutlery, spoons and forks, of base metal; parts thereof of base metal** |  |
 | 8201 | Hand tools, the following: spades, shovels, mattocks, picks, hoes, forks and rakes; axes, bill hooks and similar hewing tools; secateurs and pruners of any kind; scythes, sickles, hay knives, hedge shears, timber wedges and other tools of a kind used in agriculture, horticulture or forestry. | Change to heading 8201 from any other chapter |
@@ -6710,7 +6736,7 @@ r [51ZA](#DLM1657831)
 | 8203 | Files, rasps, pliers (including cutting pliers), pincers, tweezers, metal cutting shears, pipe-cutters, bolt croppers, perforating punches and similar hand tools. | Change to heading 8203 from any other chapter |
 | 8204 | Hand-operated spanners and wrenches (including torque meter wrenches but not including tap wrenches); interchangeable spanner sockets, with or without handles. | Change to heading 8204 from any other chapter |
 | 8205 | Hand tools (including glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices, clamps and the like, other than accessories for and parts of, machine tools; anvils; portable forges; hand or pedal-operated grinding wheels with frameworks. | Change to heading 8205 from any other chapter |
-| 8206 | Tools of two or more of the headings 82.02 to 82.05, put up in sets for retail sale. | Change to heading 8206 from any other chapter |
+| 8206 | Tools of 2 or more of the headings 82.02 to 82.05, put up in sets for retail sale. | Change to heading 8206 from any other chapter |
 | 8207 | Interchangeable tools for hand tools, whether or not power-operated, or for machine-tools (for example, for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screw driving), including dies for drawing or extruding metal, and rock drilling or earth boring tools. | Change to heading 8207 from any other chapter |
 | 8208 | Knives and cutting blades, for machines or for mechanical appliances. | Change to heading 8208 from any other chapter |
 | 8209 | Plates, sticks, tips and the like for tools, unmounted, of cermets. | Change to heading 8209 from any other chapter |
@@ -6721,7 +6747,7 @@ r [51ZA](#DLM1657831)
 | 8214 | Other articles of cutlery (for example, hair clippers, butchers' or kitchen cleavers, choppers and mincing knives, paper knives); manicure or pedicure sets and instruments (including nail files). | Change to heading 8214 from any other chapter |
 | 8215 | Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware. | Change to heading 8215 from any other chapter |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 83 |  | Miscellaneous articles of base metal |  |
 | 8301 |  | Padlocks and locks (key, combination or electrically operated), of base metal; clasps and frames with clasps, incorporating locks, of base metal; keys for any of the foregoing articles, of base metal. |  |
@@ -6746,20 +6772,20 @@ r [51ZA](#DLM1657831)
 | 8310 |  | Sign-plates, name-plates, address-plates and similar plates, numbers, letters and other symbols, of base metal, excluding those of heading 9405. | Change to heading 8310 from any other heading |
 | 8311 |  | Wire, rods, tubes, plates, electrodes and similar products, of base metal or of metal carbides, coated or cored with flux material, of a kind used for soldering, brazing, welding or deposition of metal or of metal carbides; wire and rods, of agglomerated base metal powder, used for metal spraying. | Change to heading 8311 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 84 |  | Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof |  |
 | 8401 |  | Nuclear reactors; fuel elements (cartridges), non-irradiated, for nuclear reactors; machinery and apparatus for isotopic separation. |  |
-|  | 840110 | -Nuclear reactors | Change to subheading 840110 from any other subheading. |
-|  | 840120 | -Machinery and apparatus for isotopic separation, and parts thereof | Change to subheading 840120 from any other subheading. |
-|  | 840130 | -Fuel elements (cartridges), non-irradiated | Change to subheading 840130 from any other subheading. |
-|  | 840140 | -Parts of nuclear reactors | Change to subheading 840140 from any other heading. |
+|  | 840110 | -Nuclear reactors | Change to subheading 840110 from any other subheading |
+|  | 840120 | -Machinery and apparatus for isotopic separation, and parts thereof | Change to subheading 840120 from any other subheading |
+|  | 840130 | -Fuel elements (cartridges), non-irradiated | Change to subheading 840130 from any other subheading |
+|  | 840140 | -Parts of nuclear reactors | Change to subheading 840140 from any other heading |
 | 8402 |  | Steam or other vapour generating boilers (other than central heating hot water boilers capable also of producing low pressure steam); super-heated water boilers. |  |
-|  | 840211 | -Watertube boilers with a steam production exceeding 45 t per hour | Change to subheading 840211 from any other subheading. |
-|  | 840212 | -Watertube boilers with a steam production not exceeding 45 t per hour | Change to subheading 840212 from any other subheading. |
-|  | 840219 | -Other vapour generating boilers, including hybrid boilers | Change to subheading 840219 from any other subheading. |
-|  | 840220 | -Super-heated water boilers | Change to subheading 840220 from any other subheading. |
-|  | 840290 | -Parts | Change to subheading 840290 from any other heading. |
+|  | 840211 | -Watertube boilers with a steam production exceeding 45 t per hour | Change to subheading 840211 from any other subheading |
+|  | 840212 | -Watertube boilers with a steam production not exceeding 45 t per hour | Change to subheading 840212 from any other subheading |
+|  | 840219 | -Other vapour generating boilers, including hybrid boilers | Change to subheading 840219 from any other subheading |
+|  | 840220 | -Super-heated water boilers | Change to subheading 840220 from any other subheading |
+|  | 840290 | -Parts | Change to subheading 840290 from any other heading |
 | 8403 |  | Central heating boilers other than those of heading 84.02. |  |
 |  | 840310 | -Boilers | Change to subheading 840310 from any other subheading |
 |  | 840390 | -Parts | Change to subheading 840390 from any other heading |
@@ -6776,8 +6802,8 @@ r [51ZA](#DLM1657831)
 |  | 840681 | --Of an output exceeding 40 MW | Change to subheading 840681 from any other subheading |
 |  | 840682 | --Other turbines of an output not exceeding 40 MW | Change to subheading 840682 from any other subheading |
 |  | 840690 | -Parts | Change to subheading 840690 from any other heading |
-| 8407 |  | Spark-ignition reciprocating or rotary internal combustion piston engines. | Change to heading 8407 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8408 |  | Compression-ignition internal combustion piston engines (diesel or semi-diesel engines). | Change to heading 8408 from any other heading provided there is a regional value content of not less than 40 percent. |
+| 8407 |  | Spark-ignition reciprocating or rotary internal combustion piston engines. | Change to heading 8407 from any other heading provided there is a regional value content of not less than 40% |
+| 8408 |  | Compression-ignition internal combustion piston engines (diesel or semi-diesel engines). | Change to heading 8408 from any other heading provided there is a regional value content of not less than 40% |
 | 8409 |  | Parts suitable for use solely or principally with the engines of heading 84.07 or 84.08. | Change to heading 8409 from any other heading |
 | 8410 |  | Hydraulic turbines, water wheels, and regulators therefor. |  |
 |  | 841011 | -Of a power not exceeding 1,000 kW | Change to subheading 841011 from any other subheading |
@@ -6834,7 +6860,7 @@ r [51ZA](#DLM1657831)
 |  | 841480 | -Other | Change to subheading 841480 from any other subheading |
 |  | 841490 | -Parts | Change to subheading 841490 from any other heading |
 | 8415 |  | Air conditioning machines, comprising a motor-driven fan and elements for changing the temperature and humidity, including those machines in which the humidity cannot be separately regulated. |  |
-|  | 841510 | -Window or wall types, self-contained or "split-system" | Change to subheading 841510 from any other subheading |
+|  | 841510 | -Window or wall types, self-contained or “split-system” | Change to subheading 841510 from any other subheading |
 |  | 841520 | -Of a kind used for persons, in motor vehicles | Change to subheading 841520 from any other subheading |
 |  |  | -Other: |  |
 |  | 841581 | --Incorporating a refrigerating unit and a valve for reversal of the cooling/heat cycle (reversible heat pumps) | Change to subheading 841581 from any other subheading |
@@ -6865,7 +6891,7 @@ r [51ZA](#DLM1657831)
 |  |  | -Parts: |  |
 |  | 841891 | --Furniture designed to receive refrigerating or freezing equipment | Change to subheading 841891 from any other heading |
 |  | 841899 | --Other | Change to subheading 841899 from any other heading |
-| 8419 |  | Machinery, plant or laboratory equipment, whether or not electrically heated (excluding furnaces, ovens and other equipment of heading 85.14), for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting |  |
+| 8419 |  | Machinery, plant or laboratory equipment, whether or not electrically heated (excluding furnaces, ovens and other equipment of heading 85.14), for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting. |  |
 |  |  | -Instantaneous or storage water heaters, non-electric: |  |
 |  | 841911 | --Instantaneous gas water heaters | Change to subheading 841911 from any other subheading |
 |  | 841919 | --Other | Change to subheading 841919 from any other subheading |
@@ -6911,14 +6937,14 @@ r [51ZA](#DLM1657831)
 |  | 842240 | -Other packing or wrapping machinery (including heat-shrink wrapping machinery) | Change to subheading 842240 from any other subheading |
 |  | 842290 | -Parts | Change to subheading 842290 from any other heading |
 | 8423 |  | Weighing machinery (excluding balances of a sensitivity of 5 cg or better), including weight operated counting or checking machines; weighing machine weights of all kinds. |  |
-|  | 842310 | -Personal weighing machines, including baby scales; household scales | Change to subheading 842310 from any other subheading. |
-|  | 842320 | -Scales for continuous weighing of goods on conveyors | Change to subheading 842320 from any other subheading. |
-|  | 842330 | -Constant weight scales and scales for discharging a predetermined weight of material into a bag or container, including hopper scales | Change to subheading 842330 from any other subheading. |
+|  | 842310 | -Personal weighing machines, including baby scales; household scales | Change to subheading 842310 from any other subheading |
+|  | 842320 | -Scales for continuous weighing of goods on conveyors | Change to subheading 842320 from any other subheading |
+|  | 842330 | -Constant weight scales and scales for discharging a predetermined weight of material into a bag or container, including hopper scales | Change to subheading 842330 from any other subheading |
 |  |  | -Other weighing machinery: |  |
-|  | 842381 | --Having a maximum weighing capacity not exceeding 30 kg | Change to subheading 842381 from any other subheading. |
+|  | 842381 | --Having a maximum weighing capacity not exceeding 30 kg | Change to subheading 842381 from any other subheading |
 |  | 842382 | --Having a maximum weighing capacity exceeding 30 kg but not exceeding 5,000 kg | Change to subheading 842382 from any other subheading. |
-|  | 842389 | --Other | Change to subheading 842389 from any other subheading. |
-|  | 842390 | -Weighing machine weights of all kinds; parts of weighing machinery | Change to subheading 842390 from any other heading. |
+|  | 842389 | --Other | Change to subheading 842389 from any other subheading |
+|  | 842390 | -Weighing machine weights of all kinds; parts of weighing machinery | Change to subheading 842390 from any other heading |
 | 8424 |  | Mechanical appliances (whether or not hand-operated) for projecting, dispersing or spraying liquids or powders; fire extinguishers, whether or not charged; spray guns and similar appliances; steam or sand blasting machines and similar jet projecting machines. |  |
 |  | 842410 | -Fire extinguishers, whether or not charged | Change to subheading 842410 from any other subheading |
 |  | 842420 | -Spray guns and similar appliances | Change to subheading 842420 from any other subheading |
@@ -6928,7 +6954,7 @@ r [51ZA](#DLM1657831)
 |  | 842489 | --Other | Change to subheading 842489 from any other subheading |
 |  | 842490 | -Parts | Change to subheading 842490 from any other heading |
 | 8425 |  | Pulley tackle and hoists other than skip hoists; winches and capstans; jacks. | Change to heading 8425 from any other heading |
-| 8426 |  | Ships' derricks; cranes, including cable cranes; mobile lifting frames, straddle carriers and works trucks fitted with a crane. | Change to heading 8426 from any other heading provided there is a regional value content of not less than 40 percent. |
+| 8426 |  | Ships' derricks; cranes, including cable cranes; mobile lifting frames, straddle carriers and works trucks fitted with a crane. | Change to heading 8426 from any other heading provided there is a regional value content of not less than 40% |
 | 8427 |  | Fork-lift trucks; other works trucks fitted with lifting or handling equipment. | Change to heading 8427 from any other heading |
 | 8428 |  | Other lifting, handling, loading or unloading machinery (for example, lifts, escalators, conveyors, teleferics). | Change to heading 8428 from any other heading |
 | 8429 |  | Self-propelled bulldozers, angledozers, graders, levellers, scrapers, mechanical shovels, excavators, shovel loaders, tamping machines and road rollers. | Change to heading 8429 from any other heading |
@@ -6978,7 +7004,7 @@ r [51ZA](#DLM1657831)
 |  | 843710 | -Machines for cleaning, sorting or grading seed, grain or dried leguminous vegetables | Change to subheading 843710 from any other subheading |
 |  | 843780 | -Other machinery | Change to subheading 843780 from any other subheading |
 |  | 843790 | -Parts | Change to subheading 843790 from any other heading |
-| 8438 |  | Machinery, not specified or included elsewhere in this Chapter, for the industrial preparation or manufacture of food or drink, other than machinery for the extraction or preparation of animal or fixed vegetable fats or oils. |  |
+| 8438 |  | Machinery, not specified or included elsewhere in this chapter, for the industrial preparation or manufacture of food or drink, other than machinery for the extraction or preparation of animal or fixed vegetable fats or oils. |  |
 |  | 843810 | -Bakery machinery and machinery for the manufacture of macaroni, spaghetti or similar products | Change to subheading 843810 from any other subheading |
 |  | 843820 | -Machinery for the manufacture of confectionery, cocoa or chocolate | Change to subheading 843820 from any other subheading |
 |  | 843830 | -Machinery for sugar manufacture | Change to subheading 843830 from any other subheading |
@@ -7019,17 +7045,17 @@ r [51ZA](#DLM1657831)
 |  | 844317 | --Gravure printing machinery | Change to subheading 844317 from any other subheading |
 |  | 844319 | --Other | Change to subheading 844319 from any other subheading |
 |  |  | -Other printers, copying machines and facsimile machines, whether or not combined: |  |
-|  | 844331 | --Machines which perform two or more of the functions of printing, copying or facsimile transmission, capable of connecting to an automatic data processing machine or to a network | Change to subheading 844331 from any other subheading |
+|  | 844331 | --Machines which perform 2 or more of the functions of printing, copying or facsimile transmission, capable of connecting to an automatic data processing machine or to a network | Change to subheading 844331 from any other subheading |
 |  | 844332 | --Other, capable of connecting to an automatic data processing machine or to a network | Change to subheading 844332 from any other subheading |
 |  | 844339 | --Other | Change to subheading 844339 from any other subheading |
 |  |  | -Parts and accessories: |  |
 |  | 844391 | --Parts and accessories of printing machinery used for printing by means of plates, cylinders and other printing components of heading 84.42 | Change to subheading 844391 from any other heading |
 |  | 844399 | --Other | Change to subheading 844399 from any other heading |
 | 8444 |  | Machines for extruding, drawing, texturing or cutting man-made textile materials. | Change to heading 8444 from any other heading |
-| 8445 |  | Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft-winding) machines and machines for preparing textile yarns for use on the machines of heading 84.46 or 84.47 | Change to heading 8445 from any other heading |
+| 8445 |  | Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft-winding) machines and machines for preparing textile yarns for use on the machines of heading 84.46 or 84.47. | Change to heading 8445 from any other heading |
 | 8446 |  | Weaving machines (looms). | Change to heading 8446 from any other heading |
 | 8447 |  | Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting. | Change to heading 8447 from any other heading |
-| 8448 |  | Auxiliary machinery for use with machines of heading 84.44, 84.45, 84.46 or 84.47 (for example, dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 84.44, 84.45, 84.46 or 84.47 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles) |  |
+| 8448 |  | Auxiliary machinery for use with machines of heading 84.44, 84.45, 84.46 or 84.47 (for example, dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 84.44, 84.45, 84.46 or 84.47 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles). |  |
 |  |  | -Auxiliary machinery for machines of headings 84.44, 84.45, 84.46 or 84.47: |  |
 |  | 844811 | --Dobbies and Jacquards; card reducing, copying, punching or assembling machines for use therewith | Change to subheading 844811 from any other subheading |
 |  | 844819 | --Other | Change to subheading 844819 from any other subheading |
@@ -7088,16 +7114,16 @@ r [51ZA](#DLM1657831)
 |  | 845522 | --Cold | Change to subheading 845522 from any other subheading |
 |  | 845530 | -Rolls for rolling mills | Change to subheading 845530 from any other subheading |
 |  | 845590 | -Other parts | Change to subheading 845590 from any other heading |
-| 8456 |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes. | Change to heading 8456 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8457 |  | Machining centres, unit construction machines (single station) and multi-station transfer machines, for working metal. | Change to heading 8457 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8458 |  | Lathes (including turning centres) for removing metal. | Change to heading 8458 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8459 |  | Machine-tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centres) of heading 84.58. | Change to heading 8459 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8460 |  | Machine-tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal or cermets by means of grinding stones, abrasives or polishing products, other than gear cutting, gear grinding or gear finishing machines of heading 84.61. | Change to heading 8460 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8461 |  | Machine-tools for planing, shaping, slotting, broaching, gear cutting, gear grinding or gear finishing, sawing, cutting-off and other machine-tools working by removing metal or cermets, not elsewhere specified or included. | Change to heading 8461 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8462 |  | Machine-tools (including presses) for working metal by forging, hammering or die-stamping; machine-tools (including presses) for working metal by bending, folding, straightening, flattening, shearing, punching or notching; presses for working metal or metal carbides, not specified above. | Change to heading 8462 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8463 |  | Other machine-tools for working metal or cermets, without removing material. | Change to heading 8463 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8464 |  | Machine-tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold-working glass. | Change to heading 8464 from any other heading provided there is a regional value content of not less than 40 percent. |
-| 8465 |  | Machine-tools (including machines for nailing, stapling, glueing or otherwise assembling) for working wood, cork, bone, hard rubber, hard plastics or similar hard materials. | Change to heading 8465 from any other heading provided there is a regional value content of not less than 40 percent. |
+| 8456 |  | Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes. | Change to heading 8456 from any other heading provided there is a regional value content of not less than 40%. |
+| 8457 |  | Machining centres, unit construction machines (single station) and multi-station transfer machines, for working metal. | Change to heading 8457 from any other heading provided there is a regional value content of not less than 40%. |
+| 8458 |  | Lathes (including turning centres) for removing metal. | Change to heading 8458 from any other heading provided there is a regional value content of not less than 40%. |
+| 8459 |  | Machine-tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centres) of heading 84.58. | Change to heading 8459 from any other heading provided there is a regional value content of not less than 40% |
+| 8460 |  | Machine-tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal or cermets by means of grinding stones, abrasives or polishing products, other than gear cutting, gear grinding or gear finishing machines of heading 84.61. | Change to heading 8460 from any other heading provided there is a regional value content of not less than 40%. |
+| 8461 |  | Machine-tools for planing, shaping, slotting, broaching, gear cutting, gear grinding or gear finishing, sawing, cutting-off and other machine-tools working by removing metal or cermets, not elsewhere specified or included. | Change to heading 8461 from any other heading provided there is a regional value content of not less than 40% |
+| 8462 |  | Machine-tools (including presses) for working metal by forging, hammering or die-stamping; machine-tools (including presses) for working metal by bending, folding, straightening, flattening, shearing, punching or notching; presses for working metal or metal carbides, not specified above. | Change to heading 8462 from any other heading provided there is a regional value content of not less than 40% |
+| 8463 |  | Other machine-tools for working metal or cermets, without removing material. | Change to heading 8463 from any other heading provided there is a regional value content of not less than 40% |
+| 8464 |  | Machine-tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold-working glass. | Change to heading 8464 from any other heading provided there is a regional value content of not less than 40% |
+| 8465 |  | Machine-tools (including machines for nailing, stapling, glueing or otherwise assembling) for working wood, cork, bone, hard rubber, hard plastics or similar hard materials. | Change to heading 8465 from any other heading provided there is a regional value content of not less than 40% |
 | 8466 |  | Parts and accessories suitable for use solely or principally with the machines of headings 84.56 to 84.65, including work or tool holders, self-opening dieheads, dividing heads and other special attachments for machine-tools; tool holders for any type of tool for working in the hand. | Change to heading 8466 from any other heading |
 | 8467 |  | Tools for working in the hand, pneumatic, hydraulic or with self-contained electric or non-electric motor. |  |
 |  |  | -Pneumatic: |  |
@@ -7119,7 +7145,7 @@ r [51ZA](#DLM1657831)
 |  | 846820 | -Other gas-operated machinery and apparatus | Change to subheading 846820 from any other subheading |
 |  | 846880 | -Other machinery and apparatus | Change to subheading 846880 from any other subheading |
 |  | 846890 | -Parts | Change to subheading 846890 from any other heading |
-| 8469 |  | Typewriters other than printers of headings 84.43; word-processing machines | Change to heading 8469 from any other heading |
+| 8469 |  | Typewriters other than printers of headings 84.43; word-processing machines. | Change to heading 8469 from any other heading |
 | 8470 |  | Calculating machines and pocket-size data recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket-issuing machines and similar machines, incorporating a calculating device; cash registers. | Change to heading 8470 from any other heading |
 | 8471 |  | Automatic data processing machines and units thereof; magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, not elsewhere specified or included. | Change to heading 8471 from any other heading |
 | 8472 |  | Other office machines (for example, hectograph or stencil duplicating machines, addressing machines, automatic banknote dispensers, coin-sorting machines, coin-counting or wrapping machines, pencil-sharpening machines, perforating or stapling machines). | Change to heading 8472 from any other heading |
@@ -7152,15 +7178,15 @@ r [51ZA](#DLM1657831)
 |  | 847720 | -Extruders | Change to subheading 847720 from any other subheading |
 |  | 847730 | -Blow moulding machines | Change to subheading 847730 from any other subheading |
 |  | 847740 | -Vacuum moulding machines and other thermoforming machines | Change to subheading 847740 from any other subheading |
-|  |  | -Other machinery for moulding or otherwise forming : |  |
+|  |  | -Other machinery for moulding or otherwise forming: |  |
 |  | 847751 | --For moulding or retreading pneumatic tyres or for moulding or otherwise forming inner tubes | Change to subheading 847751 from any other subheading |
 |  | 847759 | --Other | Change to subheading 847759 from any other subheading |
 |  | 847780 | -Other machinery | Change to subheading 847780 from any other subheading |
 |  | 847790 | -Parts | Change to subheading 847790 from any other heading |
-| 8478 |  | Machinery for preparing or making up tobacco, not specified or included elsewhere in this Chapter. |  |
+| 8478 |  | Machinery for preparing or making up tobacco, not specified or included elsewhere in this chapter. |  |
 |  | 847810 | -Machinery | Change to subheading 847810 from any other subheading |
 |  | 847890 | -Parts | Change to subheading 847890 from any other heading |
-| 8479 |  | Machines and mechanical appliances having individual functions, not specified or included elsewhere in this Chapter. |  |
+| 8479 |  | Machines and mechanical appliances having individual functions, not specified or included elsewhere in this chapter. |  |
 |  | 847910 | -Machinery for public works, building or the like | Change to subheading 847910 from any other subheading |
 |  | 847920 | -Machinery for the extraction or preparation of animal or fixed vegetable fats or oils | Change to subheading 847920 from any other subheading |
 |  | 847930 | -Presses for the manufacture of particle board or fibre building board of wood or other ligneous materials and other machinery for treating wood or cork | Change to subheading 847930 from any other subheading |
@@ -7170,7 +7196,7 @@ r [51ZA](#DLM1657831)
 |  |  | -Other machines and mechanical appliances: |  |
 |  | 847981 | --For treating metal, including electric wire coil-winders | Change to subheading 847981 from any other subheading |
 |  | 847982 | --Mixing, kneading, crushing, grinding, screening, sifting, homogenising, emulsifying or stirring machines | Change to subheading 847982 from any other subheading |
-|  | 847989 | --Other | Change to subheading 847989 from any other heading provided there is a regional value content of not less than 40 percent. |
+|  | 847989 | --Other | Change to subheading 847989 from any other heading provided there is a regional value content of not less than 40% |
 |  | 847990 | -Parts | Change to heading 847990 from any other heading |
 | 8480 |  | Moulding boxes for metal foundry; mould bases; moulding patterns; moulds for metal (other than ingot moulds), metal carbides, glass, mineral materials, rubber or plastics. | Change to heading 8480 from any other heading |
 | 8481 |  | Taps, cocks, valves and similar appliances for pipes, boiler shells, tanks, vats or the like, including pressure-reducing valves and thermostatically controlled valves. |  |
@@ -7180,7 +7206,7 @@ r [51ZA](#DLM1657831)
 |  | 848140 | -Safety or relief valves | Change to subheading 848140 from any other subheading |
 |  | 848180 | -Other appliances: | Change to subheading 848180 from any other subheading |
 |  | 848190 | -Parts | Change to subheading 848190 from any other heading |
-| 8482 |  | Ball or roller bearings. |  |
+| 8482 |  | Ball or roller bearings |  |
 |  | 848210 | -Ball bearings | Change to subheading 848210 from any other subheading |
 |  | 848220 | -Tapered roller bearings, including cone and tapered roller assemblies | Change to subheading 848220 from any other subheading |
 |  | 848230 | -Spherical roller bearings | Change to subheading 848230 from any other subheading |
@@ -7197,20 +7223,20 @@ r [51ZA](#DLM1657831)
 |  | 848340 | -Gears and gearing, other than toothed wheels, chain sprockets and other transmission elements presented separately; ball or roller screws; gear boxes and other speed changers, including torque converters | Change to subheading 848340 from any subheading |
 |  | 848350 | -Flywheels and pulleys, including pulley blocks | Change to subheading 848350 from any subheading |
 |  | 848360 | -Clutches and shaft couplings (including universal joints) | Change to subheading 848360 from any other subheading |
-|  | 848390 | -Toothed wheels, chain sprockets and other transmission elements presented separately; parts. | Change to subheading 848390 from any other heading |
-| 8484 |  | Gaskets and similar joints of metal sheeting combined with other material or of two or more layers of metal; sets or assortments of gaskets and similar joints, dissimilar in composition, put up in pouches, envelopes or similar packings; mechanical seals. |  |
-|  | 848410 | -Gaskets and similar joints of metal sheeting combined with other material or of two or more layers of metal | Change to subheading 848410 from any other subheading |
+|  | 848390 | -Toothed wheels, chain sprockets and other transmission elements presented separately; parts | Change to subheading 848390 from any other heading |
+| 8484 |  | Gaskets and similar joints of metal sheeting combined with other material or of 2 or more layers of metal; sets or assortments of gaskets and similar joints, dissimilar in composition, put up in pouches, envelopes or similar packings; mechanical seals. |  |
+|  | 848410 | -Gaskets and similar joints of metal sheeting combined with other material or of 2 or more layers of metal | Change to subheading 848410 from any other subheading |
 |  | 848420 | -Mechanical seals | Change to subheading 848420 from any other subheading |
 |  | 848490 | -Other | Change to subheading 848490 from any other subheading |
-| 8486 |  | Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in Note 9 (C) to this Chapter; parts and accessories. |  |
+| 8486 |  | Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in Note 9 (C) to this chapter; parts and accessories. |  |
 |  | 848610 | -Machines and apparatus for the manufacture of boules or wafers | Change to subheading 848610 from any other subheading |
 |  | 848620 | -Machines and apparatus for the manufacture of semiconductor devices or of electronic integrated circuits | Change to subheading 848620 from any other subheading |
 |  | 848630 | -Machines and apparatus for the manufacture of flat panel displays | Change to subheading 848630 from any other subheading |
 |  | 848640 | -Machines and apparatus specified in Note 9 (C) to this Chapter | Change to subheading 848640 from any other subheading |
 |  | 848690 | -Parts and accessories | Change to subheading 848690 from any other heading |
-| 8487 |  | Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features, not specified or included elsewhere in this Chapter. | Change to heading 8487 from any other heading |
+| 8487 |  | Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features, not specified or included elsewhere in this chapter. | Change to heading 8487 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 85 |  | **Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles** |  |
 | 8501 |  | Electric motors and generators (excluding generating sets). | Change to heading 8501 from any other heading |
@@ -7243,7 +7269,7 @@ r [51ZA](#DLM1657831)
 |  | 850660 | -Air-zinc | Change to subheading 850660 from any other subheading |
 |  | 850680 | -Other primary cells and primary batteries: | Change to subheading 850680 from any other subheading |
 |  | 850690 | -Parts | Change to subheading 850690 from any other heading |
-| 8507 |  | **Electric accumulators, including separators therefor, whether or not rectangular (including square).** |  |
+| 8507 |  | **Electric accumulators, including separators therefor, whether or not rectangular (including square)** |  |
 |  | 850710 | -Lead-acid, of a kind used for starting piston engines | Change to subheading 850710 from any other subheading |
 |  | 850720 | -Other lead-acid accumulators | Change to subheading 850720 from any other subheading |
 |  | 850730 | -Nickel-cadmium | Change to subheading 850730 from any other subheading |
@@ -7253,8 +7279,8 @@ r [51ZA](#DLM1657831)
 | 8508 |  | Vacuum cleaners |  |
 |  |  | -With self-contained electric motor: |  |
 |  | 850811 | --Of a power not exceeding 1,500 W and having a dust bag or other receptacle capacity not exceeding 20 l | Change to subheading 850811 from any other subheading |
-|  | 850819 | --Other | Vacuum cleaners, including dry and wet vacuum cleaners of this subheading: Change to subheading 850819 from any other subheading; Machines and mechanical appliances having individual functions, not specified or included elsewhere of this subheading: Change to subheading 850819 from any other heading provided there is a regional value content of not less than 40 percent |
-|  | 850860 | -Other vacuum cleaners | Change to subheading 850860 from any other heading provided there is a regional value content of not less than 40 percent |
+|  | 850819 | --Other | Vacuum cleaners, including dry and wet vacuum cleaners of this subheading: Change to subheading 850819 from any other subheading; Machines and mechanical appliances having individual functions, not specified or included elsewhere of this subheading: Change to subheading 850819 from any other heading provided there is a regional value content of not less than 40% |
+|  | 850860 | -Other vacuum cleaners | Change to subheading 850860 from any other heading provided there is a regional value content of not less than 40% |
 |  | 850870 | -Parts | Change to subheading 850870 from any other heading |
 | 8509 |  | Electro-mechanical domestic appliances, with self contained electric motor, other than vacuum cleaners of heading 85.08. |  |
 |  | 850940 | -Food grinders and mixers; fruit or vegetable juice extractors | Change to subheading 850940 from any other subheading |
@@ -7321,13 +7347,13 @@ r [51ZA](#DLM1657831)
 |  | 851762 | --Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching or routing apparatus | Change to subheading 851762 from any other subheading |
 |  | 851769 | --Other | Change to subheading 851769 from any other subheading |
 |  | 851770 | -Parts | Change to subheading 851770 from any other heading |
-| 8518 |  | Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio frequency electric amplifiers; electric sound amplifier sets. |  |
+| 8518 |  | Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and 1 or more loudspeakers; audio frequency electric amplifiers; electric sound amplifier sets. |  |
 |  | 851810 | -Microphones and stands therefor | Change to subheading 851810 from any other subheading |
 |  |  | -Loudspeakers, whether or not mounted in their enclosures: |  |
 |  | 851821 | --Single loudspeakers, mounted in their enclosures | Change to subheading 851821 from any other subheading |
 |  | 851822 | --Multiple loudspeakers, mounted in the same enclosure | Change to subheading 851822 from any other subheading |
 |  | 851829 | --Other | Change to subheading 851829 from any other subheading |
-|  | 851830 | -Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers | Change to subheading 851830 from any other subheading |
+|  | 851830 | -Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and 1 or more loudspeakers | Change to subheading 851830 from any other subheading |
 |  | 851840 | -Audio-frequency electric amplifiers | Change to subheading 851840 from any other subheading |
 |  | 851850 | -Electric sound amplifier sets | Change to subheading 851850 from any other subheading |
 |  | 851890 | -Parts | Change to subheading 851890 from any other heading |
@@ -7373,8 +7399,8 @@ r [51ZA](#DLM1657831)
 | 8534 |  | Printed circuits. | Change to heading 8534 from any other heading |
 | 8535 |  | Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, fuses, lightning arresters, voltage limiters, surge suppressors, plugs and other connectors, junction boxes), for a voltage exceeding 1,000 volts. | Change to heading 8535 from any other heading |
 | 8536 |  | Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp-holders and other connectors, junction boxes), for a voltage not exceeding 1,000 volts; connectors for optical fibres, optical fibre bundles or cables. | Change to heading 8536 from any other heading |
-| 8537 |  | Boards, panels, consoles, desks, cabinets and other bases, equipped with two or more apparatus of heading 85.35 or 85.36, for electric control or the distribution of electricity, including those incorporating instruments or apparatus of Chapter 90, and numerical control apparatus, other than switching apparatus of heading 85.17. | Change to heading 8537 from any other heading. |
-| 8538 |  | Parts suitable for use solely or principally with the apparatus of heading 85.35, 85.36 or 85.37. | Change to heading 8538 from any other heading. |
+| 8537 |  | Boards, panels, consoles, desks, cabinets and other bases, equipped with 2 or more apparatus of heading 85.35 or 85.36, for electric control or the distribution of electricity, including those incorporating instruments or apparatus of Chapter 90, and numerical control apparatus, other than switching apparatus of heading 85.17. | Change to heading 8537 from any other heading |
+| 8538 |  | Parts suitable for use solely or principally with the apparatus of heading 85.35, 85.36 or 85.37. | Change to heading 8538 from any other heading |
 | 8539 |  | Electric filament or discharge lamps, including sealed beam lamp units and ultra-violet or infra-red lamps; arc-lamps. |  |
 |  | 853910 | -Sealed beam lamp units | Change to subheading 853910 from any other subheading |
 |  |  | -Other filament lamps, excluding ultra-violet or infra-red lamps: |  |
@@ -7389,7 +7415,7 @@ r [51ZA](#DLM1657831)
 |  | 853941 | --Arc-lamps | Change to subheading 853941 from any other subheading |
 |  | 853949 | --Other | Change to subheading 853949 from any other subheading |
 |  | 853990 | -Parts | Change to subheading 853990 from any other heading |
-| 8540 |  | Thermionic, cold cathode or photo-cathode valves and tubes (for example, vacuum or vapour or gas- filled valves and tubes, mercury arc rectifying valves and tubes, cathode-ray tubes, television camera tubes). |  |
+| 8540 |  | Thermionic, cold cathode or photo-cathode valves and tubes (for example, vacuum or vapour or gas-filled valves and tubes, mercury arc rectifying valves and tubes, cathode-ray tubes, television camera tubes). |  |
 |  |  | -Cathode-ray television picture tubes, including video monitor cathode-ray tubes: |  |
 |  | 854011 | --Colour | Change to subheading 854011 from any other subheading |
 |  | 854012 | --Black and white or other monochrome | Change to subheading 854012 from any other subheading |
@@ -7409,7 +7435,7 @@ r [51ZA](#DLM1657831)
 |  | 854099 | --Other | Change to subheading 854099 from any other heading |
 | 8541 |  | Diodes, transistors and similar semiconductor devices; photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light emitting diodes; mounted piezo-electric crystals. |  |
 |  | 854110 | -Diodes, other than photosensitive or light emitting diodes | Change to subheading 854110 from any other subheading |
-|  |  | -Transistors, other than photosensitive transistors : |  |
+|  |  | -Transistors, other than photosensitive transistors: |  |
 |  | 854121 | --With a dissipation rate of less than 1 W | Change to subheading 854121 from any other subheading |
 |  | 854129 | --Other | Change to subheading 854129 from any other subheading |
 |  | 854130 | -Thyristors, diacs and triacs, other than photosensitive devices | Change to subheading 854130 from any other subheading |
@@ -7424,7 +7450,7 @@ r [51ZA](#DLM1657831)
 |  | 854233 | --Amplifiers | Change to subheading 854233 from any other subheading |
 |  | 854239 | --Other | Change to subheading 854239 from any other subheading |
 |  | 854290 | -Parts | Change to subheading 854290 from any other heading |
-| 8543 |  | Electrical machines and apparatus, having individual functions, not specified or included elsewhere in this Chapter. |  |
+| 8543 |  | Electrical machines and apparatus, having individual functions, not specified or included elsewhere in this chapter. |  |
 |  | 854310 | -Particle accelerators | Change to subheading 854310 from any other subheading |
 |  | 854320 | -Signal generators | Change to subheading 854320 from any other subheading |
 |  | 854330 | -Machines and apparatus for electroplating, electrolysis or electrophoresis | Change to subheading 854330 from any other subheading |
@@ -7434,11 +7460,11 @@ r [51ZA](#DLM1657831)
 | 8545 |  | Carbon electrodes, carbon brushes, lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes. | Change to heading 8545 from any other heading |
 | 8546 |  | Electrical insulators of any material. | Change to heading 8546 from any other heading |
 | 8547 |  | Insulating fittings for electrical machines, appliances or equipment, being fittings wholly of insulating material apart from any minor components of metal (for example, threaded sockets) incorporated during moulding solely for purposes of assembly, other than insulators of heading 85.46; electrical conduit tubing and joints therefor, of base metal lined with insulating material. | Change to heading 8547 from any other heading |
-| 8548 |  | Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators; electrical parts of machinery or apparatus, not specified or included elsewhere in this Chapter. |  |
+| 8548 |  | Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators; electrical parts of machinery or apparatus, not specified or included elsewhere in this chapter. |  |
 |  | 854810 | -Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators | The country of origin shall be the country in which a good of this subheading is derived |
 |  | 854890 | -Other | Change to subheading 854890 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | **Chapter 86** | **Railway or tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds** |  |
 | 8601 | Rail locomotives powered from an external source of electricity or by electric accumulators. | Change to heading 8601 from any other heading |
@@ -7449,18 +7475,18 @@ r [51ZA](#DLM1657831)
 | 8606 | Railway or tramway goods vans and wagons, not self-propelled. | Change to heading 8606 from any other heading |
 | 8607 | Parts of railway or tramway locomotives or rolling-stock. | Change to heading 8607 from any other heading |
 | 8608 | Railway or tramway track fixtures and fittings; mechanical (including electro-mechanical) signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing. | Change to heading 8608 from any other heading |
-| 8609 | Containers (including containers for the transport of fluids) specially designed and equipped for carriage by one or more modes of transport. | Change to heading 8609 from any other heading |
+| 8609 | Containers (including containers for the transport of fluids) specially designed and equipped for carriage by 1 or more modes of transport. | Change to heading 8609 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 87 |  | **Vehicles other than railway or tramway rolling-stock, and parts and accessories thereof** |  |
-| 8701 |  | Tractors (other than tractors of heading 8709). | Change to heading 8701 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8702 |  | Motor vehicles for the transport of ten or more persons, including the driver. | Change to heading 8702 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8703 |  | Motor cars and other motor vehicles principally designed for the transport of persons (other than those of heading 87.02), including station wagons and racing cars. | Change to heading 8703 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8704 |  | Motor vehicles for the transport of goods. | Change to heading 8704 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8705 |  | Special purpose motor vehicles, other than those principally designed for the transport of persons or goods (for example, breakdown lorries, crane lorries, fire fighting vehicles, concrete-mixer lorries, road sweeper lorries, spraying lorries, mobile workshops, mobile radiological units). | Change to heading 8705 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8706 |  | Chassis fitted with engines, for the motor vehicles of headings 8701 to 8705. | Change to heading 8706 from any other heading provided there is a regional value content of not less than 45 percent. |
-| 8707 |  | Bodies (including cabs), for the motor vehicles of headings 8701 to 8705. | Change to heading 8707 from any other heading provided there is a regional value content of not less than 45 percent. |
+| 8701 |  | Tractors (other than tractors of heading 8709). | Change to heading 8701 from any other heading provided there is a regional value content of not less than 45% |
+| 8702 |  | Motor vehicles for the transport of 10 or more persons, including the driver. | Change to heading 8702 from any other heading provided there is a regional value content of not less than 45% |
+| 8703 |  | Motor cars and other motor vehicles principally designed for the transport of persons (other than those of heading 87.02), including station wagons and racing cars. | Change to heading 8703 from any other heading provided there is a regional value content of not less than 45% |
+| 8704 |  | Motor vehicles for the transport of goods. | Change to heading 8704 from any other heading provided there is a regional value content of not less than 45% |
+| 8705 |  | Special purpose motor vehicles, other than those principally designed for the transport of persons or goods (for example, breakdown lorries, crane lorries, fire fighting vehicles, concrete-mixer lorries, road sweeper lorries, spraying lorries, mobile workshops, mobile radiological units). | Change to heading 8705 from any other heading provided there is a regional value content of not less than 45% |
+| 8706 |  | Chassis fitted with engines, for the motor vehicles of headings 8701 to 8705. | Change to heading 8706 from any other heading provided there is a regional value content of not less than 45% |
+| 8707 |  | Bodies (including cabs), for the motor vehicles of headings 8701 to 8705. | Change to heading 8707 from any other heading provided there is a regional value content of not less than 45% |
 | 8708 |  | Parts and accessories of the motor vehicles of headings 8701 to 8705. | Change to heading 8708 from any other heading |
 | 8709 |  | Works trucks, self-propelled, not fitted with lifting or handling equipment, of the type used in factories, warehouses, dock areas or airports for short distance transport of goods; tractors of the type used on railway station platforms; parts of the foregoing vehicles. |  |
 |  |  | -Vehicles: |  |
@@ -7468,14 +7494,14 @@ r [51ZA](#DLM1657831)
 |  | 870919 | --Other | Change to subheading 870919 from any other subheading |
 |  | 870990 | -Parts | Change to subheading 870990 from any other heading |
 | 8710 |  | Tanks and other armoured fighting vehicles, motorised, whether or not fitted with weapons, and parts of such vehicles. | Change to heading 8710 from any other heading |
-| 8711 |  | Motorcycles (including mopeds) and cycles fitted with an auxiliary motor, with or without side-cars; side-cars. | Change to heading 8711 from any other heading provided there is a regional value content of not less than 45 percent. |
+| 8711 |  | Motorcycles (including mopeds) and cycles fitted with an auxiliary motor, with or without side-cars; side-cars. | Change to heading 8711 from any other heading provided there is a regional value content of not less than 45% |
 | 8712 |  | Bicycles and other cycles (including delivery tricycles), not motorised. | Change to heading 8712 from any other heading |
 | 8713 |  | Carriages for disabled persons, whether or not motorised or otherwise mechanically propelled. | Change to heading 8713 from any other heading |
 | 8714 |  | Parts and accessories of vehicles of headings 8711 to 8713. | Change to heading 8714 from any other heading |
 | 8715 |  | Baby carriages and parts thereof. | Change to heading 8715 from any other heading |
-| 8716 |  | Trailers and semi-trailers; other vehicles, not mechanically propelled; parts thereof. | Change to heading 8716 from any other heading provided there is a regional value content of not less than 45 percent. |
+| 8716 |  | Trailers and semi-trailers; other vehicles, not mechanically propelled; parts thereof. | Change to heading 8716 from any other heading provided there is a regional value content of not less than 45% |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 88 | **Aircraft, spacecraft and parts thereof** |  |
 | 8801 | Balloons and dirigibles; gliders, hang gliders and other non-powered aircraft. | Change to heading 8801 from any other heading |
@@ -7484,19 +7510,19 @@ r [51ZA](#DLM1657831)
 | 8804 | Parachutes (including dirigible parachutes and paragliders) and rotochutes; parts thereof and accessories thereto. | Change to heading 8804 from any other heading |
 | 8805 | Aircraft launching gear; deck-arrestor or similar gear; ground flying trainers; parts of the foregoing articles. | Change to heading 8805 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 89 | **Ships, boats and floating structures** |  |
-| 8901 | Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods. | Change to heading 8901 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8902 | Fishing vessels; factory ships and other vessels for processing or preserving fishery products. | Change to heading 8902 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8903 | Yachts and other vessels for pleasure or sports; rowing boats and canoes. | Change to heading 8903 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8904 | Tugs and pusher craft. | Change to heading 8904 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8905 | Light-vessels, fire-floats, dredgers, floating cranes, and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platforms. | Change to heading 8905 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8906 | Other vessels, including warships and lifeboats other than rowing boats. | Change to heading 8906 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 8907 | Other floating structures (for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons). | Change to heading 8907 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
+| 8901 | Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods. | Change to heading 8901 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 8902 | Fishing vessels; factory ships and other vessels for processing or preserving fishery products. | Change to heading 8902 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 8903 | Yachts and other vessels for pleasure or sports; rowing boats and canoes. | Change to heading 8903 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 8904 | Tugs and pusher craft. | Change to heading 8904 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 8905 | Light-vessels, fire-floats, dredgers, floating cranes, and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platforms. | Change to heading 8905 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 8906 | Other vessels, including warships and lifeboats other than rowing boats. | Change to heading 8906 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45%t |
+| 8907 | Other floating structures (for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons). | Change to heading 8907 from any other chapter or no change in tariff classification is required provided there is a regional value content of not less than 45% |
 | 8908 | Vessels and other floating structures for breaking up. | Change to heading 8908 from any other chapter |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 90 |  | **Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof** |  |
 | 9001 |  | Optical fibres and optical fibre bundles; optical fibre cables other than those of heading 85.44; sheets and plates of polarising material; lenses (including contact lenses), prisms, mirrors and other optical elements, of any material, unmounted, other than such elements of glass not optically worked. |  |
@@ -7518,8 +7544,8 @@ r [51ZA](#DLM1657831)
 |  | 900580 | -Other instruments | Change to subheading 900580 from any subheading |
 |  | 900590 | -Parts and accessories (including mountings) | Change to subheading 900590 from any other heading |
 | 9006 |  | Photographic (other than cinematographic) cameras; photographic flashlight apparatus and flashbulbs other than discharge lamps of heading 85.39. |  |
-|  | 900610 | -Cameras of a kind used for preparing printing plates or cylinders | Change to subheading 900610 from any other subheading provided there is a regional value content of not less than 30 percent. |
-|  | 900630 | -Cameras specially designed for underwater use, for aerial survey or for medical or surgical examination of internal organs; comparison cameras for forensic or criminological purposes | Change to subheading 900630 from any other subheading |
+|  | 900610 | -Cameras of a kind used for preparing printing plates or cylinders | Change to subheading 900610 from any other subheading provided there is a regional value content of not less than 30% |
+|  | 900630 | -Cameras specially designed for underwater use, for aerial survey or for medical or surgical examination of internal organs; comparison cameras for forensic or criminological purposes. | Change to subheading 900630 from any other subheading |
 |  | 900640 | -Instant print cameras | Change to subheading 900640 from any other subheading |
 |  |  | -Other cameras: |  |
 |  | 900651 | --With a through-the-lens viewfinder (single lens reflex (SLR)), for roll film of a width not exceeding 35 mm | Change to subheading 900651 from any other subheading |
@@ -7546,8 +7572,8 @@ r [51ZA](#DLM1657831)
 |  | 900830 | -Other image projectors | Change to subheading 900830 from any other subheading |
 |  | 900840 | -Photographic (other than cinematographic) enlargers and reducers | Change to subheading 900840 from any other subheading |
 |  | 900890 | -Parts and accessories | Change to subheading 900890 from any other heading |
-| 9010 |  | Apparatus and equipment for photographic (including cinematographic) laboratories, not specified or included elsewhere in this Chapter; negatoscopes; projection screens. |  |
-|  | 901010 | -Apparatus and equipment for automatically developing photographic (including cinematographic) film or paper in rolls or for automatically exposing developed film to rolls of photographic paper | Change to subheading 901010 from any other subheading provided there is a regional value content of not less than 30 percent. |
+| 9010 |  | Apparatus and equipment for photographic (including cinematographic) laboratories, not specified or included elsewhere in this chapter; negatoscopes; projection screens. |  |
+|  | 901010 | -Apparatus and equipment for automatically developing photographic (including cinematographic) film or paper in rolls or for automatically exposing developed film to rolls of photographic paper | Change to subheading 901010 from any other subheading provided there is a regional value content of not less than 30% |
 |  | 901050 | -Other apparatus and equipment for photographic (including cinematographic) laboratories; negatoscopes | Change to subheading 901050 from any other subheading |
 |  | 901060 | -Projection screens | Change to subheading 901060 from any other subheading |
 |  | 901090 | -Parts and accessories | Change to subheading 901090 from any other heading |
@@ -7559,8 +7585,8 @@ r [51ZA](#DLM1657831)
 | 9012 |  | Microscopes other than optical microscopes; diffraction apparatus. |  |
 |  | 901210 | -Microscopes other than optical microscopes; diffraction apparatus | Change to subheading 901210 from any other subheading |
 |  | 901290 | -Parts and accessories | Change to subheading 901290 from any other heading |
-| 9013 |  | Liquid crystal devices not constituting articles provided for more specifically in other headings; lasers, other than laser diodes; other optical appliances and instruments, not specified or included elsewhere in this Chapter. |  |
-|  | 901310 | -Telescopic sights for fitting to arms; periscopes; telescopes designed to form parts of machines, appliances, instruments or apparatus of this Chapter or Section XVI | Change to subheading 901310 from any other subheading |
+| 9013 |  | Liquid crystal devices not constituting articles provided for more specifically in other headings; lasers, other than laser diodes; other optical appliances and instruments, not specified or included elsewhere in this chapter. |  |
+|  | 901310 | -Telescopic sights for fitting to arms; periscopes; telescopes designed to form parts of machines, appliances, instruments or apparatus of this chapter or Section XVI | Change to subheading 901310 from any other subheading |
 |  | 901320 | -Lasers, other than laser diodes | Change to subheading 901320 from any other subheading |
 |  | 901380 | -Other devices, appliances and instruments | Change to subheading 901380 from any other subheading |
 |  | 901390 | -Parts and accessories | Change to subheading 901390 from any other heading |
@@ -7577,15 +7603,15 @@ r [51ZA](#DLM1657831)
 |  | 901580 | -Other instruments and appliances | Change to subheading 901580 from any other subheading |
 |  | 901590 | -Parts and accessories | Change to subheading 901590 from any other heading |
 | 9016 |  | Balances of a sensitivity of 5 cg or better, with or without weights. | Change to heading 9016 from any other heading |
-| 9017 |  | Drawing, marking-out or mathematical calculating instruments (for example, drafting machines, pantographs, protractors, drawing sets, slide rules, disc calculators); instruments for measuring length, for use in the hand (for example, measuring rods and tapes, micrometers, callipers), not specified or included elsewhere in this Chapter. |  |
+| 9017 |  | Drawing, marking-out or mathematical calculating instruments (for example, drafting machines, pantographs, protractors, drawing sets, slide rules, disc calculators); instruments for measuring length, for use in the hand (for example, measuring rods and tapes, micrometers, callipers), not specified or included elsewhere in this chapter. |  |
 |  | 901710 | -Drafting tables and machines, whether or not automatic | Change to subheading 901710 from any other subheading |
 |  | 901720 | -Other drawing, marking-out or mathematical calculating instruments | Change to subheading 901720 from any other subheading |
 |  | 901730 | -Micrometers, callipers and gauges | Change to subheading 901730 from any other subheading |
 |  | 901780 | -Other instruments | Change to subheading 901780 from any other subheading |
 |  | 901790 | -Parts and accessories | Change to subheading 901790 from any other heading |
-| 9018 |  | Instruments and appliances used in medical, surgical, dental or veterinary sciences, including scintigraphic apparatus, other electro-medical apparatus and sight-testing instruments. | Change to heading 9018 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 9019 |  | Mechano-therapy appliances; massage apparatus. psychological aptitude-testing apparatus; ozone therapy, oxygen therapy, aerosol therapy, artificial respiration or other therapeutic respiration apparatus. | Change to heading 9019 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
-| 9020 |  | Other breathing appliances and gas masks, excluding protective masks having neither mechanical parts nor replaceable filters. | Change to heading 9020 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45 percent |
+| 9018 |  | Instruments and appliances used in medical, surgical, dental or veterinary sciences, including scintigraphic apparatus, other electro-medical apparatus and sight-testing instruments. | Change to heading 9018 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 9019 |  | Mechano-therapy appliances; massage apparatus. psychological aptitude-testing apparatus; ozone therapy, oxygen therapy, aerosol therapy, artificial respiration or other therapeutic respiration apparatus. | Change to heading 9019 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45% |
+| 9020 |  | Other breathing appliances and gas masks, excluding protective masks having neither mechanical parts nor replaceable filters. | Change to heading 9020 from any other heading or no change in tariff classification is required provided there is a regional value content of not less than 45% |
 | 9021 |  | Orthopaedic appliances, including crutches, surgical belts and trusses; splints and other fracture appliances; artificial parts of the body; hearing aids and other appliances which are worn or carried, or implanted in the body, to compensate for a defect or disability. | Change to heading 9021 from any other heading |
 | 9022 |  | Apparatus based on the use of X-rays or of alpha, beta or gamma radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like. |  |
 |  |  | -Apparatus based on the use of X-rays, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus: |  |
@@ -7644,7 +7670,7 @@ r [51ZA](#DLM1657831)
 |  | 903084 | --Other, with a recording device | Change to subheading 903084 from any other subheading |
 |  | 903089 | --Other | Change to subheading 903089 from any other subheading |
 |  | 903090 | -Parts and accessories: | Change to subheading 903090 from any other heading |
-| 9031 |  | Measuring or checking instruments, appliances and machines, not specified or included elsewhere in this Chapter; profile projectors. |  |
+| 9031 |  | Measuring or checking instruments, appliances and machines, not specified or included elsewhere in this chapter; profile projectors. |  |
 |  | 903110 | -Machines for balancing mechanical parts | Change to subheading 903110 from any other subheading |
 |  | 903120 | -Test benches | Change to subheading 903120 from any other subheading |
 |  |  | -Other optical instruments and appliances: |  |
@@ -7659,9 +7685,9 @@ r [51ZA](#DLM1657831)
 |  | 903281 | --Hydraulic or pneumatic | Change to subheading 903281 from any other subheading |
 |  | 903289 | --Other | Change to subheading 903289 from any other subheading |
 |  | 903290 | -Parts and accessories | Change to subheading 903290 from any other heading |
-| 9033 |  | Parts and accessories (not specified or included elsewhere in this Chapter) for machines, appliances, instruments or apparatus of Chapter 90. | Change to heading 9033 from any other heading |
+| 9033 |  | Parts and accessories (not specified or included elsewhere in this Chapter) for machines, appliances, instruments or apparatus of chapter 90. | Change to heading 9033 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
 | Chapter 91 |  | Clocks and watches and parts thereof |  |
 | 9101 |  | Wrist-watches, pocket-watches and other watches, including stop-watches, with case of precious metal or of metal clad with precious metal. | Change to heading 9101 from any other heading |
@@ -7671,19 +7697,19 @@ r [51ZA](#DLM1657831)
 | 9105 |  | Other clock. | Change to heading 9105 from any other heading |
 | 9106 |  | Time of day recording apparatus and apparatus for measuring, recording or otherwise indicating intervals of time, with clock or watch movement or with synchronous motor (for example, time-registers, time-recorders). | Change to heading 9106 from any other heading |
 | 9107 |  | Time switches with clock or watch movement or with synchronous motor. | Change to heading 9107 from any other heading |
-| 9108 |  | Watch movements, complete and assembled. | Change to heading 9108 from any other heading provided there is a regional value content of not less than 30 percent. |
-| 9109 |  | Clock movements, complete and assembled. | Change to heading 9109 from any other heading provided there is a regional value content of not less than 30 percent. |
+| 9108 |  | Watch movements, complete and assembled. | Change to heading 9108 from any other heading provided there is a regional value content of not less than 30% |
+| 9109 |  | Clock movements, complete and assembled. | Change to heading 9109 from any other heading provided there is a regional value content of not less than 30% |
 | 9110 |  | Complete watch or clock movements, unassembled or partly assembled (movement sets); incomplete watch or clock movements, assembled; rough watch or clock movements. | Change to heading 9110 from any other heading |
 | 9111 |  | Watch cases and parts thereof. |  |
 |  | 911110 | -Cases of precious metal or of metal clad with precious metal | Change to subheading 911110 from any other subheading |
 |  | 911120 | -Cases of base metal, whether or not gold- or silver-plated | Change to subheading 911120 from any other subheading |
 |  | 911180 | -Other cases | Change to subheading 911180 from any other subheading |
 |  | 911190 | -Parts | Change to subheading 911190 from any other heading |
-| 9112 |  | Clock cases and cases of a similar type for other goods of this Chapter, and parts thereof. | Change to heading 9112 from any other heading |
+| 9112 |  | Clock cases and cases of a similar type for other goods of this chapter, and parts thereof. | Change to heading 9112 from any other heading |
 | 9113 |  | Watch straps, watch bands and watch bracelets, and parts thereof. | Change to heading 9113 from any other heading |
 | 9114 |  | Other clock or watch parts. | Change to heading 9114 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 92 | Musical instruments; parts and accessories of such articles |  |
 | 9201 | Pianos, including automatic pianos; harpsichords and other keyboard stringed instruments. | Change to heading 9201 from any other heading |
@@ -7691,10 +7717,10 @@ r [51ZA](#DLM1657831)
 | 9205 | Other wind musical instruments (for example, clarinets, trumpets, bagpipes). | Change to heading 9205 from any other heading |
 | 9206 | Percussion musical instruments (for example, drums, xylophones, cymbals, castanets, maracas). | Change to heading 9206 from any other heading |
 | 9207 | Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions). | Change to heading 9207 from any other heading |
-| 9208 | Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this Chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signalling instruments. | Change to heading 9208 from any other heading |
+| 9208 | Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signalling instruments. | Change to heading 9208 from any other heading |
 | 9209 | Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning forks and pitch pipes of all kinds. | Change to heading 9209 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 93 | Arms and ammunition; parts and accessories thereof |  |
 | 9301 | Military weapons, other than revolvers, pistols and the arms of heading 9307. | Change to heading 9301 from any other heading |
@@ -7705,9 +7731,9 @@ r [51ZA](#DLM1657831)
 | 9306 | Bombs, grenades, torpedoes, mines, missiles, and similar munitions of war and parts thereof; cartridges and other ammunition and projectiles and parts thereof, including shot and cartridge wads. | Change to heading 9306 from any other heading |
 | 9307 | Swords, cutlasses, bayonets, lances and similar arms and parts thereof and scabbards and sheaths therefor. | Change to heading 9307 from any other heading |
 
-| Tariff Item |  | Description of Products | Product Specific Rules |
+| Tariff item |  | Description of products | Product specific rules |
 | --- | --- | --- | --- |
-| Chapter 94 |  | Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, not elsewhere specified or included; illuminated signs, illuminated name-plates and the like; prefabricated buildings. |  |
+| Chapter 94 |  | Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, not elsewhere specified or included; illuminated signs, illuminated name-plates and the like; prefabricated buildings |  |
 | 9401 |  | Seats (other than those of heading 94.02), whether or not convertible into beds, and parts thereof. |  |
 |  | 940110 | -Seats of a kind used for aircraft | Change to subheading 940110 from any other subheading |
 |  | 940120 | -Seats of a kind used for motor vehicles | Change to subheading 940120 from any other subheading |
@@ -7724,7 +7750,7 @@ r [51ZA](#DLM1657831)
 |  | 940179 | --Other | Change to subheading 940179 from any other subheading |
 |  | 940180 | -Other seats | Change to subheading 940180 from any other subheading |
 |  | 940190 | -Parts | Change to subheading 940190 from any other heading |
-| 9402 |  | **Medical, surgical, dental or veterinary furniture (for example, operating tables, examination tables, hospital beds with mechanical fittings, dentists’ chairs); barbers’ chairs and similar chairs, having rotating as well as both reclining and elevating movements; parts of the foregoing articles.** | Change to heading 9402 from any other heading |
+| 9402 |  | Medical, surgical, dental or veterinary furniture (for example, operating tables, examination tables, hospital beds with mechanical fittings, dentists’ chairs); barbers’ chairs and similar chairs, having rotating as well as both reclining and elevating movements; parts of the foregoing articles. | Change to heading 9402 from any other heading |
 | 9403 |  | Other furniture and parts thereof. |  |
 |  | 940310 | -Metal furniture of a kind used in offices | Change to subheading 940310 from any other subheading |
 |  | 940320 | -Other metal furniture | Change to subheading 940320 from any other subheading |
@@ -7751,17 +7777,17 @@ r [51ZA](#DLM1657831)
 |  | 940599 | --Other | Change to subheading 940599 from any other heading |
 | 9406 |  | Prefabricated buildings. | Change to heading 9406 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 95 | Toys, games and sports requisites; parts and accessories thereof |  |
 | 9503 | Tricycles, scooters, pedal cars and similar wheeled toys; dolls’ carriages; dolls; other toys; reduced-size (“scale”) models and similar recreational models, working or not; puzzles of all kinds. | Change to heading 9503 from any other chapter |
 | 9504 | Articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment. | Change to heading 9504 from any other heading |
 | 9505 | Festive, carnival or other entertainment articles, including conjuring tricks and novelty jokes. | Change to heading 9505 from any other heading |
-| 9506 | Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this Chapter; swimming pools and paddling pools. | Change to heading 9506 from any other heading |
-| 9507 | Fishing rods, fish-hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy "birds" (other than those of heading 92.08 or 97.05) and similar hunting or shooting requisites. | Change to heading 9507 from any other chapter |
+| 9506 | Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and paddling pools. | Change to heading 9506 from any other heading |
+| 9507 | Fishing rods, fish-hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy “birds” (other than those of heading 92.08 or 97.05) and similar hunting or shooting requisites. | Change to heading 9507 from any other chapter |
 | 9508 | Roundabouts, swings, shooting galleries and other fairground amusements; travelling circuses and travelling menageries; travelling theatres. | Change to heading 9508 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 96 | Miscellaneous manufactured articles |  |
 | 9601 | Worked ivory, bone, tortoise-shell, horn, antlers, coral, mother-of-pearl and other animal carving material, and articles of these materials (including articles obtained by moulding). | Change to heading 9601 from any other chapter |
@@ -7783,7 +7809,7 @@ r [51ZA](#DLM1657831)
 | 9617 | Vacuum flasks and other vacuum vessels, complete with cases; parts thereof other than glass inners. | Change to heading 9617 from any other heading |
 | 9618 | Tailors' dummies and other lay figures; automata and other animated displays used for shop window dressing. | Change to heading 9618 from any other heading |
 
-| Tariff Item | Description of Products | Product Specific Rules |
+| Tariff item | Description of products | Product specific rules |
 | --- | --- | --- |
 | Chapter 97 | Works of art, collectors’ pieces and antiques |  |
 | 9701 | Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 49.06 and other than hand-painted or hand-decorated manufactured articles; collages and similar decorative plaques. | Change to heading 9701 from any other heading |
@@ -7791,14 +7817,7 @@ r [51ZA](#DLM1657831)
 | 9703 | Original sculptures and statuary, in any material. | Change to heading 9703 from any other heading |
 | 9704 | Postage or revenue stamps, stamp-postmarks, first-day covers, postal stationery (stamped paper), and the like, used or unused, other than those of heading 49.07. | Change to heading 9704 from any other heading |
 | 9705 | Collections and collectors= pieces of zoological, botanical, mineralogical, anatomical, historical, archaeological, palaeontological, ethnographic or numismatic interest. | Change to heading 9705 from any other heading |
-| 9706 | Antiques of an age exceeding one hundred years. | Change to heading 9706 from any other heading |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3A note 2: amended, on 1 January 2010, by [regulation 13(2)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552372) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
-- Schedule 3A note 2(a): amended, on 1 January 2010, by [regulation 13(3)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552372) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
-
-</details>
+| 9706 | Antiques of an age exceeding 100 years. | Change to heading 9706 from any other heading |
 
 <a id="DLM221679"></a>
 
@@ -7806,14 +7825,14 @@ r [51ZA](#DLM1657831)
 
 [r 51N](#DLM221168)
 
-Goods classified in the following Tariff subheadings may be considered remanufactured goods, except for those designed principally for use in automotive goods of Tariff headings or subheadings 8702, 8703, 8704.21, 8704.31, 8704.32, 8706, and 8707
+Goods classified in the following Tariff subheadings may be considered remanufactured goods, except for those designed principally for use in automotive goods of Tariff headings or subheadings 8702, 8703, 8704.21, 8704.31, 8704.32, 8706, and 8707:
 
 8408.10, 8408.20, 8408.90, 8409.10, 8409.91, 8409.99, 8412.21, 8412.29, 8412.39, 8412.90, 8413.30, 8413.50, 8413.60, 8413.91, 8414.30, 8414.80, 8414.90, 8483.10, 8483.30, 8483.40, 8483.50, 8483.60, 8483.90, 8503.00, 8511.40, 8511.50, 8526.10, 8537.10, 8542.31, 8542.32, 8542.33, and 8542.39
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: inserted, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
-- Schedule 4: amended, on 1 Janaury 2007, by [regulation 6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Schedule 4: added, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Schedule 4: amended, on 1 January 2007, by [regulation 6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441)of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -7844,7 +7863,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | **Chapter 05** | **Products of Animal Origin, Not Elsewhere Specified or Included** |
 | 05.01 - 05.11 | A change to heading 05.01 through 05.11 from any other chapter. |
 | **SECTION II** | **VEGETABLE PRODUCTS** |
-| **Note:** | *Agricultural and horticultural goods grown in the territory of a Party shall be treated as originating in the territory of that Party even if grown from seed, bulbs, rootstock, cuttings, slips or other live parts of plants imported from a non Party.* |
+| **Note:** | *Agricultural and horticultural goods grown in the territory of a party shall be treated as originating in the territory of that party even if grown from seed, bulbs, rootstock, cuttings, slips or other live parts of plants imported from a non party.* |
 | **Chapter 6** | **Live Trees and Other Plants; Bulbs, Roots and the Like; Cut Flowers and Ornamental Foliage** |
 | 06.01 - 06.04 | A change to heading 06.01 through 06.04 from any other chapter. |
 | **Chapter 7** | **Edible Vegetables and Certain Roots and Tubers** |
@@ -8062,7 +8081,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | 3005.10–3005.90 | A change to subheading 3005.10 through 3005.90 from any other subheading, including another subheading within that group. |
 | 3006.10 | Sterile surgical catgut, similar sterile suture materials (including sterile absorbable surgical or dental yarns) and sterile tissue adhesives for surgical wound closure; sterile laminaria and sterile laminaria tents; sterile absorbable surgical or dental haemostatics; sterile surgical or dental adhesion barriers, whether or not absorbable. |
 |  | Rule to read: |
-|  | Change to sterile absorbable surgical or dental yarns or sterile surgical or dental adhesion barriers, whether or not absorbable, from any other chapter apart from Chapter 60, provided that there is a regional value content of not less than 50 percent; or |
+|  | Change to sterile absorbable surgical or dental yarns or sterile surgical or dental adhesion barriers, whether or not absorbable, from any other chapter apart from Chapter 60, provided that there is a regional value content of not less than 50%; or |
 |  | Change to any other goods of subheading 3006.10 from any other subheading. |
 | 3006.20–3006.92 | A change to subheading 3006.20 through 3006.92 from any other subheading, including another subheading within that group. |
 | **Chapter 31** | **Fertilizers** |
@@ -8296,48 +8315,48 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | **SECTION XI** | **TEXTILE AND TEXTILE ARTICLES** |
 | **Chapter 50** | **Silk** |
 | 50.01 - 50.02 | A change to heading 50.01 through 50.02 from any other heading, including another heading within that group. |
-| 50.03 - 50.05 | A change to heading 50.03 through 50.05 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
-| 50.06 | A change to heading 50.06 from any other heading, except from heading 50.04 or 50.05, provided there is a regional value content of not less than 50 percent. |
-| 50.07 | A change to heading 50.07 from any other heading, provided there is a regional value content of not less than 50 percent. |
+| 50.03 - 50.05 | A change to heading 50.03 through 50.05 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
+| 50.06 | A change to heading 50.06 from any other heading, except from heading 50.04 or 50.05, provided there is a regional value content of not less than 50%. |
+| 50.07 | A change to heading 50.07 from any other heading, provided there is a regional value content of not less than 50%. |
 | **Chapter 51** | **Wool, fine or course animal hair; horsehair yarn and woven fabric** |
-| 51.01 - 51.05 | A change to heading 51.01 through 51.05 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
-| 51.06 - 51.09 | A change to heading 51.06 through 51.09 from any other heading, except from headings 51.07 to 51.10, provided there is a regional value content of not less than 50 percent. |
-| 51.10 | A change to heading 51.10 from any other heading, except from headings 51.06 to 51.09, provided there is a regional value content of not less than 50 percent. |
-| 51.11 - 51.13 | A change to heading 51.11 through 51.13 from any other heading, except from headings 51.11 to 51.13, provided there is a regional value content of not less than 50 percent. |
+| 51.01 - 51.05 | A change to heading 51.01 through 51.05 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
+| 51.06 - 51.09 | A change to heading 51.06 through 51.09 from any other heading, except from headings 51.07 to 51.10, provided there is a regional value content of not less than 50%. |
+| 51.10 | A change to heading 51.10 from any other heading, except from headings 51.06 to 51.09, provided there is a regional value content of not less than 50%. |
+| 51.11 - 51.13 | A change to heading 51.11 through 51.13 from any other heading, except from headings 51.11 to 51.13, provided there is a regional value content of not less than 50%. |
 | **Chapter 52** | **Cotton** |
 | 52.01 - 52.03 | A change to heading 52.01 through 52.03 from any other chapter, provided there is a regional value content of 50 per cent. |
-| 52.04 | A change to heading 52.04 from any other heading, provided there is a regional value content of not less than 50 percent. |
-| 52.05 - 52.07 | A change to heading 52.05 through 52.07 from any other heading, except from headings 52.04 to 52.07, provided there is a regional value content of not less than 50 percent. |
-| 52.08 - 52.12 | A change to heading 52.08 through 52.12 from any other heading, except from headings 52.08 to 52.12, provided there is a regional value content of not less than 50 percent. |
+| 52.04 | A change to heading 52.04 from any other heading, provided there is a regional value content of not less than 50%. |
+| 52.05 - 52.07 | A change to heading 52.05 through 52.07 from any other heading, except from headings 52.04 to 52.07, provided there is a regional value content of not less than 50%. |
+| 52.08 - 52.12 | A change to heading 52.08 through 52.12 from any other heading, except from headings 52.08 to 52.12, provided there is a regional value content of not less than 50%. |
 | **Chapter 53** | **Other vegetable textiles fibres; paper yarn and woven fabrics of paper yarn** |
 | 53.01 - 53.05 | A change to heading 53.01 through 53.05 from any other chapter. |
-| 53.06 - 53.11 | A change to heading 53.06 through 53.11 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 53.06 - 53.11 | A change to heading 53.06 through 53.11 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 54** | **Man-made filaments; strip and the like of man-made textile materials.** |
-| 54.01 - 54.05 | A change to heading 54.01 through 54.05 from any other chapter, provided there is a regional value content of not less than 50 percent. |
-| 54.06 | A change to heading 54.06 from any other heading, except from headings 54.02 to 54.05, provided there is a regional value content of not less than 50 percent. |
-| 54.07 - 54.08 | A change to heading 54.07 through 54.08 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 54.01 - 54.05 | A change to heading 54.01 through 54.05 from any other chapter, provided there is a regional value content of not less than 50%. |
+| 54.06 | A change to heading 54.06 from any other heading, except from headings 54.02 to 54.05, provided there is a regional value content of not less than 50%. |
+| 54.07 - 54.08 | A change to heading 54.07 through 54.08 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 55** | **Man-made staple fibres** |
-| 55.01 - 55.08 | A change to heading 55.01 through 55.08 from any other chapter, provided there is a regional value content of not less than 50 percent. |
-| 55.09 - 55.11 | A change to heading 55.09 through 55.11 from any other heading, except from heading 55.08 to 55.11, provided there is a regional value content of not less than 50 percent. |
-| 55.12 - 55.16 | A change to heading 55.12 through 55.16 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 55.01 - 55.08 | A change to heading 55.01 through 55.08 from any other chapter, provided there is a regional value content of not less than 50%. |
+| 55.09 - 55.11 | A change to heading 55.09 through 55.11 from any other heading, except from heading 55.08 to 55.11, provided there is a regional value content of not less than 50%. |
+| 55.12 - 55.16 | A change to heading 55.12 through 55.16 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 56** | **Wadding, felt and nonwovens; special yarns; twine, cordage; ropes and cables and articles thereof** |
-| 56.01 - 56.09 | A change to heading 56.01 through 56.09 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 56.01 - 56.09 | A change to heading 56.01 through 56.09 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 56** | **Wadding, felt and nonwovens; special yarns; twine, cordage; ropes and cables and articles thereof** |
-| 56.01 - 56.09 | A change to heading 56.01 through 56.09 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 56.01 - 56.09 | A change to heading 56.01 through 56.09 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 57** | **Carpets and other textile floor coverings** |
-| 57.01 - 57.05 | A change to heading 57.01 through 57.05 from any other heading, including another heading within that group, except from heading 56.02, provided there is a regional value content of not less than 50 percent. |
+| 57.01 - 57.05 | A change to heading 57.01 through 57.05 from any other heading, including another heading within that group, except from heading 56.02, provided there is a regional value content of not less than 50%. |
 | **Chapter 58** | **Special woven fabrics; tufted textiles fabrics; lace; tapestries; trimmings; embroidery** |
-| 58.01 - 58.11 | A change to heading 58.01 through 58.11 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50 percent. |
+| 58.01 - 58.11 | A change to heading 58.01 through 58.11 from any other heading, including another heading within that group, provided there is a regional value content of not less than 50%. |
 | **Chapter 59** | **Impregnated, coated, covered or laminated textile fabrics; textile articles of a kind suitable for industrial use** |
-| 59.01 - 59.11 | A change to heading 59.01 through 59.11 from any other chapter, provided there is a regional value content of not less than 50 percent. |
+| 59.01 - 59.11 | A change to heading 59.01 through 59.11 from any other chapter, provided there is a regional value content of not less than 50%. |
 | **Chapter 60** | **Knitted or crocheted fabrics** |
-| 60.01 - 60.06 | A change to heading 60.01 through 60.06 from any other chapter, provided there is a regional value content of not less than 50 percent. |
+| 60.01 - 60.06 | A change to heading 60.01 through 60.06 from any other chapter, provided there is a regional value content of not less than 50%. |
 | **Chapter 61** | **Articles of apparel and clothing accessories, knitted or crocheted** |
-| 61.01 - 61.17 | A change to heading 61.01 through 61.17 from any other chapter, provided that the good is both cut, or knit to shape and sewn or otherwise assembled in the territory of a Party, and provided there is a regional value content of not less than 50 percent. |
+| 61.01 - 61.17 | A change to heading 61.01 through 61.17 from any other chapter, provided that the good is both cut, or knit to shape and sewn or otherwise assembled in the territory of a party, and provided there is a regional value content of not less than 50%. |
 | **Chapter 62** | **Articles of apparel and clothing accessories, not knitted or crocheted** |
-| 62.01 - 62.17 | A change to heading 62.01 through 62.17 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of the Party, and provided there is a regional value content of not less than 50 percent. |
+| 62.01 - 62.17 | A change to heading 62.01 through 62.17 from any other chapter, provided that the good is both cut and sewn or otherwise assembled in the territory of the party, and provided there is a regional value content of not less than 50%. |
 | **Chapter 63** | **Other made up textile articles; sets; worn clothing and worn textiles articles; rags** |
-| 63.01 - 63.07 | A change to heading 63.01 through 63.07 from any other chapter, provided that, where the starting point is fabric, the fabric is pre-bleached or unbleached, and a regional value content of not less than 50 percent is met. |
+| 63.01 - 63.07 | A change to heading 63.01 through 63.07 from any other chapter, provided that, where the starting point is fabric, the fabric is pre-bleached or unbleached, and a regional value content of not less than 50% is met. |
 | 63.08 | A change to heading 63.08 from any other chapter, provided there is a regional value content of not less than 50 per cent and that the parts are both cut and sewn in the territory of the Parties. |
 | 63.09 - 63.10 | A change to heading 63.09 through 63.10 from originating goods of chapters 50 to 63. |
 
@@ -8346,13 +8365,13 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 | **SECTION XII** | **FOOTWEAR, HEADGEAR, UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF; PREPARED FEATHERS AND ARTICLES MADE THEREWITH; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR** |
 | **Chapter 64** | **Footwear, gaiters and the like; parts of such articles** |
 | 6401.10 -6401.99 | A change to subheading 6401.10 through 6401.99 from any other heading, except from headings 64.02 to 64.05 or subheading 6406.10, provided there is a regional value content of not less than 50 per cent. |
-| 6402.12 - 6402.20 | A change to subheading 6402.12 through 6402.20 from any other heading provided there is a regional value content of not less than 50 percent. |
-| 6402.91–6402.99 | A change to subheading 6402.91 through 6402.99, except from heading 64.01 to 64.05 or from formed uppers of subheading 6406.10, provided there is a regional value content of not less than 50 percent. |
-| 6403.12 - 6403.99 | A change to subheading 6403.12 through 6403.99 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50 percent. |
-| 6404.11 | A change to subheading 6404.11 from any other heading, except from subheading 6406.10, provided there is a regional value content of not less than 50 percent. |
-| 6404.19 | A change to subheading 6404.19 from any other heading, except from heading 64.01 to 64.05 and from subheading 6406.10, provided there is a regional value content of not less than 50 percent. |
-| 6404.20 | A change to subheading 6404.20 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50 percent. |
-| 64.05 | A change to heading 64.05 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50 percent. |
+| 6402.12 - 6402.20 | A change to subheading 6402.12 through 6402.20 from any other heading provided there is a regional value content of not less than 50%. |
+| 6402.91–6402.99 | A change to subheading 6402.91 through 6402.99, except from heading 64.01 to 64.05 or from formed uppers of subheading 6406.10, provided there is a regional value content of not less than 50%. |
+| 6403.12 - 6403.99 | A change to subheading 6403.12 through 6403.99 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50%. |
+| 6404.11 | A change to subheading 6404.11 from any other heading, except from subheading 6406.10, provided there is a regional value content of not less than 50%. |
+| 6404.19 | A change to subheading 6404.19 from any other heading, except from heading 64.01 to 64.05 and from subheading 6406.10, provided there is a regional value content of not less than 50%. |
+| 6404.20 | A change to subheading 6404.20 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50%. |
+| 64.05 | A change to heading 64.05 from any other heading, except from headings 64.01 to 64.05, provided there is a regional value content of not less than 50%. |
 | 64.06 | A change to heading 64.06 from any other chapter. |
 | **Chapter 65** | **Headgear and parts thereof** |
 | 65.01 - 65.02 | A change to heading 65.01 through 65.02 from any other chapter. |
@@ -8854,7 +8873,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: inserted, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Schedule 5: added, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 - Schedule 5: amended, on 1 January 2007, by [regulation 7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
@@ -8890,7 +8909,7 @@ Goods classified in the following Tariff subheadings are goods to which regulati
 
 |  |
 | --- |
-| *“Schedule 7: Product-specific rules of origin for Australian goods” is not available on this website. For the latest version of the schedule see www.customs.govt.nz.* |
+| *“Schedule 7: Product-specific rules of origin for Australian goods” is not available on this website. For the latest version of the schedule, see www.customs.govt.nz.* |
 
 <a id="DLM2683427"></a>
 
@@ -8910,7 +8929,7 @@ Goods classified in the following Tariff subheadings are goods to which regulati
 
 - (1) In this schedule,—
 
-  **Chapter** means the first 2 digits in the tariff classification number under the HS Code
+  **chapter** means the first 2 digits in the tariff classification number under the HS Code
 
   **heading**  means the first 4 digits in the tariff classification number under the HS Code
 
@@ -12324,15 +12343,48 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Regulations 1996. The eprint incorporates all the amendments to the regulations as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the *\[name of principal Act/Regulations reprinted\]*. The reprint incorporates all the amendments to the *\[type of legislation\]* as at *\[date of reprint\]*, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055307) (SR 2010/192)
 
 [Customs and Excise Amendment Regulations 2010](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912014) (SR 2010/127)
 
@@ -12351,3 +12403,45 @@ Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): [section 20](https://
 [Customs and Excise Amendment Regulations 2008](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057200) (SR 2008/118)
 
 [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034928) (SR 2007/346)
+
+Customs and Excise Amendment Regulations 2007 (SR 2007/225)
+
+Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398)
+
+Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+
+Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333)
+
+Customs and Excise (Rules of Origin for Tarns-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+
+Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
+
+Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379)
+
+Customs and Excise (Fees) Regulations 2004 (SR 2004/367)
+
+Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163)
+
+Customs and Excise Amendment Regulations 2004 (SR 2004/96)
+
+Customs and Excise Amendment Regulations 2003 (SR 2003/392)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420)
+
+Customs and Excise Amendment Regulations 2002 (SR 2002/356)
+
+Customs and Excise Amendment Regulations 2001 (SR 2001/110)
+
+Customs and Excise Amendment Regulations 2000 (SR 2000/275)
+
+Customs and Excise Amendment Act 2000 (2000 No 13): section ??
+
+Customs and Excise Amendment Regulations (No 2) 1999 (SR 1999/309)
+
+Customs and Excise Amendment Regulations 1999 (SR 1999/222)
+
+Customs and Excise Amendment Regulations 1998 (SR 1998/103)
