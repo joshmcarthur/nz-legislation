@@ -10,15 +10,21 @@ gazetted: "2005-07-07"
 
 # Securities Act (Alpine Pacific Developments Limited) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/201/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/201-securities-act-alpine-pacific-developments-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/201/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 August 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Alpine Pacific Developments Limited) Exemption Notice 2005: expired, on 1 August 2010, by [clause 3](#DLM339019).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -620,7 +626,7 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Alpine Pacific Developments Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Alpine Pacific Developments Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -664,3 +670,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
+
+Securities Act (Alpine Pacific Developments Limited) Exemption Notice 2005 (SR 2005/201): [clause 3](#DLM339019)
