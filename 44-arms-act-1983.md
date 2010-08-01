@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 August 2010
 
 **Assent:** 29 November 1983
 
@@ -55,6 +55,8 @@ In this Act, unless the context otherwise requires,—
 - (b) any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act
 
 **arms office** means any Police station or Police office appointed as such by the Commissioner
+
+**cluster munition** has the meaning given to it by [section 6](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2453500) of the Cluster Munitions Prohibition Act 2009
 
 **Commissioner** means the Commissioner of Police
 
@@ -130,6 +132,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **anti-personnel mine**: inserted, on 9 December 1998, by [section 28](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17879) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 2 **antique firearm**: substituted, on 1 November 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 **cluster munition**: inserted, on 1 August 2010, by [section 20(2)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 2 **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2 **member of the Police**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2 **military style semi-automatic firearm**: inserted, on 1 November 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
@@ -153,6 +156,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) a member of the Police or an armourer employed by the Police; or
   - (iii) a person employed by the Police to provide firearms training to members of the Police; or
   - (iv) an officer as defined by [section 4](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17837) of the Anti-Personnel Mines Prohibition Act 1998; or
+  - (iva) an officer as defined by [section 7](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171664) of the Cluster Munitions Prohibition Act 2009; or
   - (v) a person authorised by the Commissioner to provide training to members of the Police in the use of a restricted weapon that is a gas or some other disabling substance, or a device designed to discharge such a substance; or
   - (vi) an employee of the body that, immediately before the commencement of the [Arms Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) was known as the Institute of Environmental Science and Research Ltd; or
   - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police:
@@ -169,6 +173,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 3(2)(a): substituted, on 15 November 2000, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
 - Section 3(2)(a)(ia): inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
+- Section 3(2)(a)(iva): inserted, on 1 August 2010, by [section 20(3)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 
 </details>
 
@@ -208,7 +213,7 @@ unless he is the holder of a dealer's licence issued to him under this Act by a 
 
 (3) A dealer's licence shall be issued if the commissioned officer of Police to whom the application is made is satisfied that the applicant is a fit and proper person to carry on the business of a dealer in, or manufacturer for sale of, firearms, airguns, pistols, and restricted weapons.
 
-(3A) Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines.
+(3A) Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines or cluster munitions.
 
 (4) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
@@ -217,6 +222,7 @@ unless he is the holder of a dealer's licence issued to him under this Act by a 
 <details><summary>Amendment history</summary>
 
 - Section 5(3A): inserted, on 9 December 1998, by [section 30(1)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 5(3A): amended, on 1 August 2010, by [section 20(4)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 
 </details>
 
@@ -421,12 +427,13 @@ shall be granted otherwise than by the Commissioner who shall first be satisfied
 
 (4) Any permit issued for the purposes of [section 16(1)](#DLM72903) may be at any time revoked by a commissioned officer of Police.
 
-(5) A permit for the purposes of [section 16(1)](#DLM72903) is in no case to be granted in respect of an anti-personnel mine.
+(5) A permit for the purposes of [section 16(1)](#DLM72903) is in no case to be granted in respect of an anti-personnel mine or a cluster munition.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 18(5): added, on 9 December 1998, by [section 30(2)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 18(5): amended, on 1 August 2010, by [section 20(5)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 
 </details>
 
@@ -668,7 +675,7 @@ Without limiting the generality of [sections 24](#DLM72923) and [27](#DLM72928),
 
 may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of that kea gun.
 
-(2) Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine) in his capacity as—
+(2) Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply at an Arms Office to a member of the Police for an endorsement permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
 
 - (a) a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of this section; or
 - (b) a bona fide collector of firearms; or
@@ -686,6 +693,7 @@ may apply at an Arms Office to a member of the Police for an endorsement permitt
 
 <details><summary>Amendment history</summary>
 
+- Section 29(2): amended, on 1 August 2010, by [section 20(6)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by [section 30(3)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 29(2)(e): substituted, on 1 November 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
@@ -850,7 +858,7 @@ SR 1959/5 rr 19, 20; SR 1976/143 r 5
 
 #### 34A Power to require or take photographs of applicants
 
-Regulations made under this Act or a member of the Police may require an applicant for a dealer's licence or an applicant for a firearms licence or a person who applies under [section 29(1) or section 29(2)](#DLM72934) or [section 30A](#DLM72940) or [section 36](#DLM72964)  for an endorsement—
+Regulations made under this Act or a member of the Police may require an applicant for a dealer's licence or an applicant for a firearms licence or a person who applies under [section 29(1) or section 29(2)](#DLM72934) or [section 30A](#DLM72940) or [section 36](#DLM72964) for an endorsement—
 
 - (a) to supply, for the purposes of the application, a photograph or photographs of the applicant or person; or
 - (b) to permit a member of the Police to take or to cause to be taken, for the purposes of the application, a photograph or photographs of the applicant or person; or
@@ -888,18 +896,19 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 (2) A permit to procure a pistol, military style semi-automatic firearm, or restricted weapon may be issued if the member of the Police to whom the application is made is satisfied—
 
 - (a) that the person to whom it is issued is a licensed dealer; or
-- (b) that the person to whom it is issued is the holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) or [section 30B](#DLM72942)  and that, by virtue of that licence and its endorsement, that person is permitted to have possession of the pistol, military style semi-automatic firearm, or restricted weapon, as the case may be.
+- (b) that the person to whom it is issued is the holder of a firearms licence that bears an endorsement made under [section 30](#DLM72938) or [section 30B](#DLM72942) and that, by virtue of that licence and its endorsement, that person is permitted to have possession of the pistol, military style semi-automatic firearm, or restricted weapon, as the case may be.
 
 (3) Every permit issued under this section shall, unless sooner revoked, remain in force for such period, not exceeding 1 month, as may be specified in the permit.
 
 (4) Any permit issued under this section may at any time during its currency be revoked by a commissioned officer of Police.
 
-(5) No permit is to be issued under this section in respect of an anti-personnel mine.
+(5) No permit is to be issued under this section in respect of an anti-personnel mine or a cluster munition.
 
 <details><summary>Amendment history</summary>
 
 - Section 35: substituted, on 1 November 1992, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 35(5): added, on 9 December 1998, by [section 30(4)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 35(5): amended, on 1 August 2010, by [section 20(7)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 
 </details>
 
@@ -1974,7 +1983,7 @@ see section 1(2)
 
 (1) This Act may be cited as the [Arms Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md), and shall be read together with and deemed part of the Arms Act 1983 (hereinafter referred to as “the principal Act”).
 
-(2) Except as provided in [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md), this Act shall come into force on 1 November 1992.
+(2) Except as provided in section 7(2), this Act shall come into force on 1 November 1992.
 
 ### Transitional provisions
 
@@ -1990,9 +1999,9 @@ Every firearms licence in force on 1 November 1992 shall, unless sooner cancelle
 
 (1) At any time before the close of 31 October 2002, the Commissioner may, by notice given to any person who was on 1 November 1992 the holder of a firearms licence, call in that person's firearms licence.
 
-(2) Where any person who was the holder of a firearms licence on 1 November 1992 is given a notice under subsection (1), that person, if then the holder of a firearms licence, shall, by the close of such date as is specified in the notice (which date shall be not less than 2 months after the date of the notice), comply with [section 34](#DLM1844451) or [section 35](#DLM1844452).
+(2) Where any person who was the holder of a firearms licence on 1 November 1992 is given a notice under subsection (1), that person, if then the holder of a firearms licence, shall, by the close of such date as is specified in the notice (which date shall be not less than 2 months after the date of the notice), comply with section 34 or section 35.
 
-(3) The notice shall, among other things, inform the licence holder of the substance of [section 34B](#DLM72958) of the principal Act and of [section 38](#DLM1844455) of this Act.
+(3) The notice shall, among other things, inform the licence holder of the substance of section 34B of the principal Act and of section 38 of this Act.
 
 <a id="DLM1844451"></a>
 
@@ -2011,7 +2020,7 @@ If the holder of the firearms licence does not wish to continue to be the holder
   - (ii) 2 photographs of the holder of the firearms licence; and
 - (b) shall, at the same time as he or she complies with paragraph (a), complete at the Arms Office—
   - (i) an application for a new firearms licence; and
-  - (ii) such applications (if any) as are required under any of the provisions of [sections 29(1), 29(2)](#DLM72934), [30A(1)](#DLM72940), and [36](#DLM72964) of the principal Act in respect of endorsements.
+  - (ii) such applications (if any) as are required under any of the provisions of sections 29(1), 29(2), 30A(1), and 36 of the principal Act in respect of endorsements.
 
 (2) The photographs of the holder of the firearms licence (which shall be identical) shall comply with such other requirements (including requirements as to size) as are specified in the notice.
 
@@ -2019,7 +2028,7 @@ If the holder of the firearms licence does not wish to continue to be the holder
 
 #### 36 Re-issue of firearms licences
 
-Where a person who was the holder of a firearms licence on 1 November 1992 and who wishes to continue to be the holder of a firearms licence complies with [section 35](#DLM1844452)  by the close of the date specified in the notice given to that person under [section 33(1)](#DLM1844450), a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to [section 24(2)](#DLM72923) of the principal Act and to compliance by that person with any notice given to that person under [section 37(2)](#DLM1844454) of this Act, issue a new firearms licence to that person.
+Where a person who was the holder of a firearms licence on 1 November 1992 and who wishes to continue to be the holder of a firearms licence complies with section 35 by the close of the date specified in the notice given to that person under section 33(1), a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to section 24(2) of the principal Act and to compliance by that person with any notice given to that person under section 37(2) of this Act, issue a new firearms licence to that person.
 
 <a id="DLM1844454"></a>
 
@@ -2027,7 +2036,7 @@ Where a person who was the holder of a firearms licence on 1 November 1992 and w
 
 (1) Every member of the Police who issues a firearms licence or a dealers' licence on or after 1 November 1992 shall ensure that a photograph of the holder of the licence is affixed to or imaged into the licence.
 
-(2) Notwithstanding that an applicant for a firearms licence or a dealers' licence, or a person to whom a notice has been given under [section 33(1)](#DLM1844450), has supplied photographs of himself or herself to an Arms Office, a member of the Police may give to that person a notice requiring that person to attend at an Arms Office for the purpose of having his or her photograph taken.
+(2) Notwithstanding that an applicant for a firearms licence or a dealers' licence, or a person to whom a notice has been given under section 33(1), has supplied photographs of himself or herself to an Arms Office, a member of the Police may give to that person a notice requiring that person to attend at an Arms Office for the purpose of having his or her photograph taken.
 
 (3) Every notice given to a person under subsection (2) shall specify the days on which and the times during which that person may have his or her photograph taken at the Arms Office.
 
@@ -2035,7 +2044,7 @@ Where a person who was the holder of a firearms licence on 1 November 1992 and w
 
 #### 38 Effect of failure to respond to calling-in of firearms licence
 
-(1) Where a notice under [section 33(1)](#DLM1844450) is given to a person who was the holder of a firearms licence on 1 November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with [section 34](#DLM1844451) or [section 35](#DLM1844452), that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
+(1) Where a notice under section 33(1) is given to a person who was the holder of a firearms licence on 1 November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with section 34 or section 35, that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
 
 (2) Where a licence is deemed to be revoked by subsection (1), the person to whom the licence was issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
 
@@ -2045,8 +2054,8 @@ Where a person who was the holder of a firearms licence on 1 November 1992 and w
 
 (1) Notwithstanding anything in [section 38](#DLM1844455), where a person whose firearms licence has been revoked by section 38(1) satisfies a member of the Police, before the close of 31 October 2002, that—
 
-- (a) that person did not receive the notice sent to that person under [section 33(1)](#DLM1844450); or
-- (b) that person has a reasonable excuse for failing to comply with [section 35](#DLM1844452),—
+- (a) that person did not receive the notice sent to that person under section 33(1); or
+- (b) that person has a reasonable excuse for failing to comply with section 35,—
 
 that member of the Police may direct that that person's firearms licence be reinstated as from the time when it was deemed to be revoked.
 
@@ -2055,13 +2064,13 @@ that member of the Police may direct that that person's firearms licence be rein
 - (a) that firearms licence or a letter explaining why that person is unable to produce that firearms licence; or
 - (b) the photographs required by that notice.
 
-(3) Where a firearms licence is reinstated under subsection (1), a member of the Police shall forthwith proceed to consider under [section 36](#DLM1844453) whether that person is a fit and proper person to be in possession of a firearm or airgun and sections 36 and [37](#DLM1844454) shall, with all necessary modifications, apply accordingly.
+(3) Where a firearms licence is reinstated under subsection (1), a member of the Police shall forthwith proceed to consider under section 36 whether that person is a fit and proper person to be in possession of a firearm or airgun and sections 36 and 37 shall, with all necessary modifications, apply accordingly.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2101,6 +2110,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Cluster Munitions Prohibition Act 2009 (2009 No 68): [section 20](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
