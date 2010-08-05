@@ -10,9 +10,9 @@ gazetted: "2006-09-07"
 
 # Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/276/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/276/en/2010-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2009
+**Version as at:** 5 August 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006 are administered by the Department of Internal Affairs.
+These regulations are administered by the Department of Internal Affairs.
 
 Pursuant to [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,7 +52,7 @@ In these regulations, unless the context requires otherwise,—
 
 **Act** means the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
 
-**provision** means a provision of the Waikato Regional Council Navigation Safety Bylaw 2009
+**provision** means a provision of the Waikato Regional Council Navigation Safety Bylaw 2009.
 
 <details><summary>Amendment history</summary>
 
@@ -106,7 +106,7 @@ The Local Government (Infringement Fees for Offences: Environment Waikato Naviga
 | cl 2.10 | Obstructing waterways or access to waterways | 200 |
 | cl 2.11 | Failing to notify a collision or accident | 200 |
 | cl 2.12 | Damaging buoys, navigation aids, or signage | 200 |
-| cl 2.15 | Operating a vessel in breach of Maritime Rule 22 (collision prevention—lights and shapes) | 200 |
+| cl 2.14 | Operating a vessel in breach of Maritime Rule 22 (collision prevention—lights and shapes) | 200 |
 | cl 2.16 | Refusing to provide certain information requested by an enforcement officer; preventing an enforcement officer from carrying out functions and duties under bylaw | 200 |
 | cl 3.1 | Permitting under-aged driving of powered vessels | 200 |
 | cl 3.2 | Exceeding a speed of 5 knots in designated areas | 200 |
@@ -117,6 +117,12 @@ The Local Government (Infringement Fees for Offences: Environment Waikato Naviga
 | cl 3.9 | Obstructing other persons lawfully using a reserved area; or unlawfully using a reserved area | 200 |
 | cl 4.7 | Operating an unregistered personal watercraft | 200 |
 | cl 4.8 | Operating an unidentified vessel | 200 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 5 August 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/193-local-government-infringement-fees-for-offences-waikato-regional-council.md) of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2010 (SR 2010/193).
+
+</details>
 
 <a id="DLM408284"></a>
 
@@ -251,9 +257,9 @@ Date of notification in *Gazette*: 7 September 2006.
 
 ### 1 General
 
-This is a reprint of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 5 August 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -291,5 +297,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/193-local-government-infringement-fees-for-offences-waikato-regional-council.md) (SR 2010/193)
 
 [Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/414-local-government-infringement-fees-for-offences-waikato-regional-council.md) (SR 2009/414)
