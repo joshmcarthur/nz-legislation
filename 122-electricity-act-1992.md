@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 6 August 2010
 
 **Assent:** 17 December 1992
 
@@ -26,8 +26,6 @@ This Act is administered in the Ministry of Economic Development
 - Title: repealed, on 1 April 2010, by [section 4](../2006/70-electricity-amendment-act-2006.md#DLM394648) of the Electricity Amendment Act 2006 (2006 No 70).
 
 </details>
-
-Be it enacted by the Parliament of New Zealand as follows:
 
 <a id="DLM281863"></a>
 
@@ -997,10 +995,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 - (c) alter, repair, or remove any works so constructed or maintained, or any part of any such works.
 
-(2) No electricity operator shall exercise the powers contained in subsection (1) of this section otherwise than in accordance with such reasonable conditions as may be prescribed by—
-
-- (a) the local authority or other body or person having jurisdiction over the road; and
-- (b) the owner of the pipe, telecommunications line, or works, as the case may require.
+(2) No electricity operator may exercise the powers contained in subsection (1) otherwise than in accordance with such reasonable conditions as may be prescribed by the local authority or other body or person having jurisdiction over the road.
 
 (3) Without limiting the generality of subsection (2) of this section, a local authority or other body or person having jurisdiction over a road may impose under that subsection, in relation to any work undertaken by any electricity operator, a condition requiring the electricity operator to meet the reasonable costs and expenses of that local authority or other body or person—
 
@@ -1022,9 +1017,39 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 <details><summary>Amendment history</summary>
 
 - Section 24(1): amended, on 9 August 2005, by [section 3(1)](../2005/88-electricity-amendment-act-2005.md#DLM360692) of the Electricity Amendment Act 2005 (2005 No 88).
+- Section 24(2): substituted, on 6 August 2010, by [section 14](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924924) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 24(4): substituted, on 9 August 2005, by [section 3(2)](../2005/88-electricity-amendment-act-2005.md#DLM360692) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(5): inserted, on 9 August 2005, by [section 3(2)](../2005/88-electricity-amendment-act-2005.md#DLM360692) of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 24(6): inserted, on 9 August 2005, by [section 3(2)](../2005/88-electricity-amendment-act-2005.md#DLM360692) of the Electricity Amendment Act 2005 (2005 No 88).
+
+</details>
+
+<a id="DLM3164401"></a>
+
+#### 24A Criteria for setting reasonable conditions
+
+(1) In setting, varying, or revoking reasonable conditions under [section 24(2)](#DLM282470), the local authority or other body or person having jurisdiction over the road concerned may consider all or any of the following matters:
+
+- (a) the safe and efficient flow of traffic (whether pedestrian or vehicular):
+- (b) the health and safety of any person who is, or class of persons who are, likely to be directly affected by the work on the road:
+- (c) the need to lessen the damage that is likely to be caused to property (including structural integrity of the roads) as a result of work on the road:
+- (d) the compensation that may be payable under [section 57](#DLM282827) for property that is likely to be damaged as a result of work on the road:
+- (e) the need to lessen disruption to the local community (including businesses):
+- (f) the co-ordination of installation of other networks:
+- (g) the co-ordination with road construction work by the local authority or other body or person who has jurisdiction over that road:
+- (h) the need of the electricity operator to establish an electricity network in a timely manner.
+
+(2) Nothing in subsection (1) limits a local authority's or other body's or person's ability to impose reasonable conditions under [section 24(2)](#DLM282470).
+
+(3) However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
+
+(4) If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
+
+2001 No 103 [s 119](../2001/103-telecommunications-act-2001.md#DLM127423)
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 6 August 2010, by [section 15](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924925) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 
 </details>
 
@@ -1180,7 +1205,7 @@ the cost of the work shall be paid by the owner of the works.
 
 (3) Where any person requires any work to be done under [section 32(1)](#DLM282487) of this Act, no claim by or against that person for betterment shall be allowed in respect of that work.
 
-(4) Where a controlling authority within the meaning of [section 54(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175293) of the Government Roading Powers Act 1989 requires any work to be done under [section 32(1)](#DLM282487) of this Act in relation to any works, subsections (1) to (3) of this section shall apply subject to the following provisions:
+(4) Where a controlling authority (being the New Zealand Transport Agency or the agent of the Minister of Transport) requires any work to be done under [section 32(1)](#DLM282487) of this Act in relation to any works, subsections (1) to (3) of this section shall apply subject to the following provisions:
 
 - (a) in all cases the cost of all fittings that are used in the carrying out of the required work (other than fittings used only during the course of construction) shall be paid by the owner of the works:
 - (b) where—
@@ -1209,6 +1234,7 @@ the cost of the work shall be paid by the owner of the works.
 <details><summary>Amendment history</summary>
 
 - Section 33(2)(a)(iv): substituted, on 25 December 2002, by [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): amended, on 6 August 2010, by [section 16](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924927) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 33(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -8254,11 +8280,37 @@ This Act is the [Electricity Amendment Act 2006](../2006/70-electricity-amendmen
 
 (3) All regulations made under this section that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
 
+**Infrastructure (Amendments Relating to Utilities Access) Act 2010**
+
+2010-08-05
+
+see section 2
+
+<a id="DLM3164409"></a>
+
+#### 1 Title
+
+This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
+
+<a id="DLM3164410"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+### Transitional provision
+
+<a id="DLM3164412"></a>
+
+#### 28 Transitional provision
+
+To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Electricity Act 1992. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Electricity Act 1992. The eprint incorporates all the amendments to the Act as at 6 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -8267,6 +8319,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [sections 14–16](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924924)
 
 [Electricity (Renewable Preference) Repeal Act 2008](../2008/111-electricity-renewable-preference-repeal-act-2008.md#DLM1763600) (2008 No 111)
 
