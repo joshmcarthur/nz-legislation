@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 6 August 2010
 
 **Assent:** 24 December 2002
 
@@ -9314,13 +9314,13 @@ A long-term council community plan must contain a summary of the local authority
 
 #### 7A Affordable housing policy
 
-A long-term council community plan must contain a summary of the local authority's affordable housing policy, if it has adopted one under the [Affordable Housing: Enabling Territorial Authorities Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 7A: inserted, on 17 September 2008, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Schedule 10 clause 7A: repealed, on 6 August 2010, by [section 7(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925111) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM176056"></a>
 
@@ -14759,7 +14759,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14799,6 +14799,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 7](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925111)
 
 [Local Government Amendment Act 2009](../2009/48-local-government-amendment-act-2009.md#DLM2491200) (2009 No 48)
 
