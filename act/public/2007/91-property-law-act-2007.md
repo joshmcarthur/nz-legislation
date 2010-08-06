@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 6 August 2010
 
 **Assent:** 4 October 2007
 
@@ -4870,6 +4870,32 @@ A covenant for the benefit of 2 or more covenantees binds the covenantor to perf
 
 1952 No 51 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<a id="DLM3162600"></a>
+
+#### 277A Certain covenants void
+
+(1) A covenant concerning land is void if a principal purpose of the covenant is to stop the land being used for housing for—
+
+- (a) people on low incomes; or
+- (b) people with special housing needs; or
+- (c) people whose disabilities mean that they need support or supervision in their housing.
+
+(2) Without limiting the covenants that are void under subsection (1), covenants to the following effect are void:
+
+- (a) a covenant that the transferee will not directly or indirectly convey the land to Housing New Zealand Corporation, any other central or local government body, or a private body that may facilitate the occupation of housing on the land by people selected by the corporation or the body:
+- (b) a covenant that the transferee will not directly or indirectly convey the land to Housing New Zealand Corporation, a subsidiary company of Housing New Zealand Corporation, any other central or local government body, or a private body that provides housing to tenants on a subsidised basis:
+- (c) a covenant that the transferee will not directly or indirectly convey the land to a central or local government body or a private body for the purposes of public or institutional housing.
+
+(3) This section applies only to covenants entered into on or after the day on which this section comes into force.
+
+2008 No 67 [ss 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 277A: inserted, on 6 August 2010, by [section 8(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925113) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+
+</details>
+
 <a id="DLM969493"></a>
 
 #### 278 Covenants persons made with themselves
@@ -8452,7 +8478,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8492,6 +8518,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 8](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925113)
 
 [Property Law Amendment Act 2010](../2010/76-property-law-amendment-act-2010.md#DLM3043300) (2010 No 76)
 
