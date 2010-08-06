@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 6 August 2010
 
 **Assent:** 24 August 2004
 
@@ -1685,15 +1685,15 @@ If a project information memorandum contains information previously supplied to 
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
 - (a) any charge fixed by it in relation to the consent; and
-- (b) any levy payable under [section 53](#DLM306390); and
-- (c) if [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 applies, notification under section 25(6) of that Act.
+- (b) any levy payable under [section 53](#DLM306390).
+- (c) *\[Repealed\]*
 
 1991 No 150 s 34(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 49(2)(b): amended, on 17 September 2008, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
-- Section 49(2)(c): added, on 17 September 2008, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 49(2)(b): amended, on 6 August 2010, by [section 4(2)(a)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 49(2)(c): repealed, on 6 August 2010, by [section 4(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
 </details>
 
@@ -9900,7 +9900,7 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9941,11 +9941,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 4](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108)
+
 [Building Amendment Act 2010](../2010/50-building-amendment-act-2010.md#DLM3040000) (2010 No 50)
 
 [Building Amendment Act 2009](../2009/25-building-amendment-act-2009.md#DLM1524700) (2009 No 25)
-
-Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
 [Building (Schedule 1) Order 2008](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592400) (SR 2008/318)
 
