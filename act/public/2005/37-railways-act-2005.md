@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 6 August 2010
 
 **Assent:** 20 April 2005
 
@@ -1920,6 +1920,10 @@ A decision of the Agency appealed against under [section 68](#DLM342650) or [sec
 
 (1) Despite anything in any other Act, no person may exercise a right under an easement, or construct or carry out work on, over, or under any railway infrastructure or railway premises, without having first sought and obtained the written permission of the licensed access provider or railway premises owner concerned.
 
+(1A) The New Zealand Railways Corporation, and any other licensed access provider that the Minister, by notice in the *Gazette*, declares to be subject to this subsection, must publish, on a publicly available Internet site, the criteria that the Corporation or other body will apply when considering whether to grant permission under subsection (1), and must apply those criteria when considering whether to grant permission.
+
+(1B) If a local authority or owner of any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications requests, in writing, permission for access to any railway infrastructure or railway premises for the purpose of carrying out work on any such pipe, line, or other works, the licensed access provider or railway premises owner must respond to the request, in writing, within 30 working days of receiving the request.
+
 (2) The licensed access provider or railway premises owner may require the person to execute a deed or agreement setting out the conditions subject to which the permission is granted.
 
 (3) Permission given under subsection (1) is not negated by a change in the licensed access provider or railway premises owner.
@@ -1936,6 +1940,13 @@ A decision of the Agency appealed against under [section 68](#DLM342650) or [sec
 (7) The rental (if any) from an easement granted to a public body on, over, or under a railway at a level crossing may be no more than nominal.
 
 1992 No 111 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1A): inserted, on 6 August 2010, by [section 26(2)](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924942) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 75(1B): inserted, on 6 August 2010, by [section 26(2)](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924942) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+
+</details>
 
 <a id="DLM342660"></a>
 
@@ -2744,13 +2755,39 @@ Expiry — section 111
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037).*
 
+**Infrastructure (Amendments Relating to Utilities Access) Act 2010**
+
+2010-08-05
+
+see section 2
+
+<a id="DLM3165103"></a>
+
+#### 1 Title
+
+This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
+
+<a id="DLM3165104"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+### Transitional provision
+
+<a id="DLM3165106"></a>
+
+#### 28 Transitional provision
+
+To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Railways Act 2005. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Railways Act 2005. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2760,7 +2797,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2788,6 +2825,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [section 26](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924942)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
 
