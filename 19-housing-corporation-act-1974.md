@@ -9,25 +9,27 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 6 August 2010
 
 **Assent:** 29 June 1974
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Housing Corporation of New Zealand.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Building and Housing.
+
+Title
 
 <details><summary>Amendment history</summary>
 
-- The title was repealed, as from 1 July 2001, by section [25(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37). It previously read “An Act to establish the Housing Corporation of New Zealand and to define its functions, powers, and duties”.
+- Title: repealed, on 1 July 2001, by [section 25(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM411838"></a>
 
@@ -36,6 +38,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 (1) This Act may be cited as the Housing Corporation Act 1974.
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, on 14 October 1974, by the Housing Corporation Act Commencement Order 1974 (SR 1974/245).
+
+</details>
 
 <a id="DLM411839"></a>
 
@@ -48,7 +56,7 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 1A was inserted, as from 1 July 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 1A: inserted, on 1 July 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -58,157 +66,68 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
-**Appointed member**
+**approved securities** means—
 
-<details><summary>Amendment history</summary>
+- (a) the bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
+- (b) any other securities that are for the time being approved by the Minister for the purposes of this Act
 
-- Appointed member: this definition was repealed, as from 8 August 1991, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
+**Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by [section 3(1)](#DLM412001)
 
-</details>
-
-**Approved securities** means—
-
-- (a) The bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
-- (b) Any other securities that are for the time being approved by the Minister for the purposes of this Act:
-
-**committee**
-
-<details><summary>Amendment history</summary>
-
-- Committee: this definition was substituted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Committee: this definition was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section [3(1)](#DLM412001)
-
-<details><summary>Amendment history</summary>
-
-- Corporation: this definition was substituted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
-**Crown entity subsidiary** has the same meaning as in section [8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-<details><summary>Amendment history</summary>
-
-- Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**Director-General**
-
-<details><summary>Amendment history</summary>
-
-- Director-General: this definition was repealed, as from 1 May 1993, by section 2(1) Housing Corporation Amendment Act 1992 (1992 No 78).
-
-</details>
+**Crown entity subsidiary** has the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
 
 **existing company**—
 
 - (a) means HNZ or Community Housing Limited (a company that on the commencement of the [Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) was duly incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)); and
 - (b) includes any subsidiary (within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) of an existing company
 
-<details><summary>Amendment history</summary>
-
-- Existing company: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
-**HNZ** means the company within the meaning of section 2(1) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
-
-<details><summary>Amendment history</summary>
-
-- HNZ: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- HNZ: this definition was amended, as from 1 July 2006, by section [5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
-
-</details>
+**HNZ** means the company within the meaning of section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992
 
 **land** includes interests in land, and houses and buildings
 
-<details><summary>Amendment history</summary>
-
-- Land: this definition was substituted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
 **Minister**, except when immediately followed by the words “of Finance” or “of Housing”, means the Minister of Finance and the Minister of Housing, acting jointly
-
-<details><summary>Amendment history</summary>
-
-- Minister: this definition was substituted, as from 18 August 1992, by section 2(2) Housing Corporation Amendment Act 1992 (1992 No 78).
-- Minister: this definition was substituted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
 
 **Minister of Housing** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the Corporation
 
-<details><summary>Amendment history</summary>
+**property** includes real or personal property, and any estate or interest in any real or personal property, and any debt, and any security and any thing in action, and any licence or authority, and any other right or interest
 
-- Minister of Housing: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
-**Property** includes real or personal property, and any estate or interest in any real or personal property, and any debt, and any security and any thing in action, and any licence or authority, and any other right or interest
-
-<details><summary>Amendment history</summary>
-
-- Property: this definition was amended, as from 8 August 1991, by section 2(2) Housing Corporation Amendment Act 1991 (1990 No 91) by inserting the words “and any security”.
-
-</details>
-
-**Security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
-
-<details><summary>Amendment history</summary>
-
-- Security: this definition was inserted, as from 8 August 1991, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-
-</details>
+**security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
 
 **solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and who holds a current practising certificate as a barrister and solicitor under that Act
 
-**statement of intent** means a statement of intent under section [139](../2004/115-crown-entities-act-2004.md#DLM330540) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
+**State Services Commissioner** means the State Services Commissioner appointed under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
-<details><summary>Amendment history</summary>
-
-- statement of intent: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- statement of intent: this definition was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 139 of the Crown Entities Act 2004” for the words “section 41E of the Public Finance Act 1989”.
-
-</details>
+**statement of intent** means a statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004
 
 **subsidiary**, in relation to the Corporation, means a body that would under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) be a subsidiary of the Corporation if the Corporation were a company within the meaning of that Act
 
-<details><summary>Amendment history</summary>
-
-- Subsidiary: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
-**State Services Commissioner** means the State Services Commissioner appointed under section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
-
-<details><summary>Amendment history</summary>
-
-- State Services Commissioner: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
 **vesting day**,—
 
-- (a) in relation to an existing company or an asset or liability of an existing company, means the day on which the order under section [53](#DLM412450) relating to that company comes into force; and
-- (b) in relation to an asset or liability of the Crown, means the day on which an order under section [53](#DLM412450) relating to that asset or liability comes into force.
+- (a) in relation to an existing company or an asset or liability of an existing company, means the day on which the order under [section 53](#DLM412450) relating to that company comes into force; and
+- (b) in relation to an asset or liability of the Crown, means the day on which an order under [section 53](#DLM412450) relating to that asset or liability comes into force.
+
+1965 No 47 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Vesting day: this definition was inserted, as from 1 July 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-
-</details>
-
-1965 No 47 s [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 2 **solicitor**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 2 **appointed member**: repealed, on 8 August 1991, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 2 **committee**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Corporation**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Director-General**: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 2 **existing company**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2  **HNZ**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **HNZ**: amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 2 **land**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **Minister**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **Minister of Housing**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **property**: amended, on 8 August 1991, by section 2(2) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 2 **security**: inserted, on 8 August 1991, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 2 **solicitor**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2 **State Services Commissioner**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **statement of intent**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **statement of intent**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **subsidiary**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **vesting day**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -218,7 +137,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- This heading was amended, as from 1 July 2001, by section [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Housing New Zealand Corporation” for the words “The Housing Corporation of New Zealand”.
+- Part 1 heading: amended, on 1 July 2001, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -228,26 +147,23 @@ In this Act, unless the context otherwise requires,—
 
 (1) There is hereby established Housing New Zealand Corporation.
 
-(2) The Corporation is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Corporation is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(2A) *\[Repealed\]*
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Corporation except to the extent that this Act expressly provides otherwise.
 
-(4) *\[Repealed\]*
+(5) *\[Repealed\]*
 
-1965 No 47 ss [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [ss 3(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [4(1), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 2001, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Housing New Zealand Corporation” for the words “the Housing Corporation of New Zealand”.
-- Subsection (2)(b) was substituted, and paragraph (c) was repealed, as from 14 August 1986, by section 2(1) Housing Corporation Amendment Act 1986 (1986 No 58).
-- Subsection (2) was substituted, as from 8 August 1991, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2A) was inserted, as from 8 August 1991, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Subsection (2A) was repealed, as from 1 July 2001, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (3) was substituted, as from 1 July 2001, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was substituted, as from 1 July 2001, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 3(1): amended, on 1 July 2001, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(2A): repealed, on 1 July 2001, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(5): repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -255,17 +171,17 @@ In this Act, unless the context otherwise requires,—
 
 #### 3AA Membership of Corporation
 
-(1) The Corporation must have at least 2, but no more than 8, members appointed under section [28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(1) The Corporation must have at least 2, but no more than 8, members appointed under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (2) A person who is employed by a department of State responsible for advising the Minister on the Corporation's performance is disqualified from being a member.
 
-(3) Subsection [(2)](#DLM412012) does not limit section [30](../2004/115-crown-entities-act-2004.md#DLM329956) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) Subsection (2) does not limit [section 30](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004.
 
 (4) Members of the Corporation are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
-- Section 3AA was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 3AA: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -275,8 +191,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3A was inserted, as from 1 February 1987, by section [143(1)](../1986/120-residential-tenancies-act-1986.md#DLM96425) Residential Tenancies Act 1986 (1986 No 120).
-- Section 3A was repealed, as from 18 August 1992, by section 3 Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 3A: repealed, on 18 August 1992, by section 3 of the Housing Corporation Amendment Act 1992 (1992 No 78).
 
 </details>
 
@@ -292,14 +207,14 @@ The Corporation's objectives are—
   - (i) exhibits a sense of social responsibility by having regard to the interests of the community in which it operates; and
   - (ii) exhibits a sense of environmental responsibility by having regard to the environmental implications of its operations; and
   - (iii) operates with good financial oversight and stewardship, and efficiently and effectively manages its assets and liabilities and the Crown's investment; and
-- (b) to ensure that the Minister of Housing receives appropriate policy advice, other advice, and information, on housing and services related to housing; and
-- (c) to arrange for territorial authorities applying the [Affordable Housing: Enabling Territorial Authorities Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) to receive appropriate advice and information, of a policy or other nature, about housing and services related to housing.
+- (b) to ensure that the Minister of Housing receives appropriate policy advice, other advice, and information, on housing and services related to housing.
+- (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Sections 3B to 3D were inserted, as from 1 July 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 3B(b): amended, on 17 September 2008, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
-- Section 3B(c): added, on 17 September 2008, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 3B: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3B(b): amended, on 6 August 2010, by [section 6(2)(a)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 3B(c): repealed, on 6 August 2010, by [section 6(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
 </details>
 
@@ -307,20 +222,20 @@ The Corporation's objectives are—
 
 #### 3C Communication of the Crown's social objectives
 
-(1) To enable the Corporation to achieve the objective stated in section [3B(a)](#DLM412017) and to prepare its statements of intent, the Minister must, at least 2 months before the commencement of each financial year of the Corporation, give it written notice of the Crown's social objectives for the provision of housing and services related to housing by the Corporation.
+(1) To enable the Corporation to achieve the objective stated in [section 3B(a)](#DLM412017) and to prepare its statements of intent, the Minister must, at least 2 months before the commencement of each financial year of the Corporation, give it written notice of the Crown's social objectives for the provision of housing and services related to housing by the Corporation.
 
 (2) Each of the Corporation's statements of intent must state—
 
 - (a) the objectives most recently notified by the Minister; and
 - (b) the steps that the group comprising the Corporation and any Crown entity subsidiaries proposes to take in the financial year concerned and the next 2 financial years to achieve those objectives.
 
-(3) Nothing in subsections [(1)](#DLM412019) and [(2)](#DLM412019) limits or affects sections [141](../2004/115-crown-entities-act-2004.md#DLM330542) and [142](../2004/115-crown-entities-act-2004.md#DLM330543) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or section [20](#DLM412089).
+(3) Nothing in subsections (1) and (2) limits or affects [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542) and [142](../2004/115-crown-entities-act-2004.md#DLM330543) of the Crown Entities Act 2004 or [section 20](#DLM412089).
 
 <details><summary>Amendment history</summary>
 
-- Sections 3B to 3D were inserted, as from 1 July 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (2)(b) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “Crown entity” before the word “subsidiaries”.
-- Subsection (3) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “sections 141 and 142 of the Crown Entities Act 2004” for the words “the Public Finance Act 1989”.
+- Section 3C: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3C(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3C(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -328,11 +243,11 @@ The Corporation's objectives are—
 
 #### 3D Other provisions relating to Corporation
 
-Schedule [1A](#DLM412493) applies to the Corporation.
+[Schedule 1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3B to 3D were inserted, as from 1 July 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3D: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -342,7 +257,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -354,9 +269,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3) to (5) of this section were substituted, and subsection (6) was inserted, as from 1 April 1988, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-- Subsection (3) was further substituted, as from 8 August 1991, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Section 5 was repealed, as from 1 May 1993, by section 4(1) Housing Corporation Amendment Act 1992 (1992 No 78). *See* section 4(3) Housing Corporation Amendment Act 1992 (1992 No 78) as to the person holding office as Director-General of the Corporation vacating office from 1 May 1993.
+- Section 5: repealed, on 1 May 1993, by section 4(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 
 </details>
 
@@ -368,8 +281,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 14 August 1986, by section 2(2) Housing Corporation Amendment Act 1986 (1986 No 58).
-- Section 6 was repealed, as from 19 December 1989, by section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 6: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -381,8 +293,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 10 were substituted, as from 8 August 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 7: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -394,8 +305,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 10 were substituted, as from 8 August 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 8: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -407,8 +317,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 10 were substituted, as from 8 August 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 9: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -420,8 +329,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 10 were substituted, as from 8 August 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 10: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -433,7 +341,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 11: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -445,8 +353,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was substituted, as from 8 August 1991, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 12: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -458,9 +365,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- References in the original section 13 to “the State Services Conditions of Employment Act 1977” were substituted, as from 23 December 1977, for references to the “State Services Remuneration and Conditions of Employment Act 1969” pursuant to section 83(2)(a) State Services Conditions of Employment Act 1977 (1977 No 95). Those references were in turn substituted, as from 1 April 1988, for references to the “State Sector Act 1988” pursuant to section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-- Section 13 was substituted, as from 1 May 1993, by section 5 Housing Corporation Amendment Act 1992 (1992 No 78).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 13: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -470,13 +375,13 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 #### 14 Contracts of Corporation
 
-1965 No 47 s [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 14: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412057"></a>
 
@@ -484,8 +389,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was substituted, as from 18 August 1992, by section 6 Housing Corporation Amendment Act 1992 (1992 No 78).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 15: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -495,13 +399,13 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 #### 16 Committees
 
-1965 No 47 s [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 16: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412062"></a>
 
@@ -509,8 +413,7 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was substituted, as from 18 August 1992, by section 7 Housing Corporation Amendment Act 1992 (1992 No 78).
-- Sections 7 to 17 were repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 17: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -542,19 +445,19 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 - (h) providing housing or services related to housing as agent for departments of State or Crown entities:
 - (i) taking action, in relation to or in connection with the provision of housing or services related to housing, provided for in—
   - (i) the Corporation's current statement of intent; or
-  - (ii) a notice or agreement under section [20](#DLM412089); or
-  - (iii) a plan under section [20A](#DLM412096):
+  - (ii) a notice or agreement under [section 20](#DLM412089); or
+  - (iii) a plan under [section 20A](#DLM412096):
 - (j) conducting research into, and monitoring trends in, housing and services related to housing:
 - (k) advising the Minister of Housing on housing and services related to housing:
 - (l) any other functions conferred on it by this Act or any other enactment.
 
 (3) In performing any of its functions, the Corporation may consult any person or organisation whose views or knowledge it believes will enhance its performance of the function.
 
-(4) Subsection [(2)](#DLM412066) does not limit subsection [(1)](#DLM412066).
+(4) Subsection (2) does not limit subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted, as from 1 July 2001, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 18: replaced, on 1 July 2001, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -570,44 +473,40 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 - (b) any other person or organisation that provides housing without having profit or gain as its principal motive; or
 - (c) any other person or organisation.
 
-(1B) Subsection [(1A)](#DLM412068) does not limit section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(1B) Subsection (1A) does not limit [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 (2) *\[Repealed\]*
 
-(3) Nothing in this section or in section [18](#DLM412066) of this Act shall authorise or empower the Corporation to do anything in respect of any property owned by any other person, without the owner's consent.
+(3) Nothing in this section or in [section 18](#DLM412066) shall authorise or empower the Corporation to do anything in respect of any property owned by any other person, without the owner's consent.
 
-(4) Without limiting section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Corporation may also from time to time—
+(4) Without limiting [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004, the Corporation may also from time to time—
 
-- (a) Act as an agent for the Crown, or for any Government department, or for any other person or body, and in return for such services charge any fees or other remuneration that may be agreed on between the Corporation and the principal; and
+- (a) act as an agent for the Crown, or for any Government department, or for any other person or body, and in return for such services charge any fees or other remuneration that may be agreed on between the Corporation and the principal; and
 - (b) *\[Repealed\]*
-- (c) Acting through a solicitor, or through a person acting under the supervision of a solicitor, draw or prepare for or on behalf of any other person—
-  - (i) Any conveyance within the meaning of the Property Law Act 2007 of any real or personal property; or
-  - (ii) Any deed within the meaning of the Property Law Act 2007 relating to any real or personal property; or
-  - (iii) Any tenancy agreement or lease, or any agreement evidencing any tenancy or lease—
-
-and may provide any legal advice or legal services attendant upon any such work, and in return for such work, advice, or services may charge any fees or other remuneration that may be agreed on between the Corporation and the person for or on behalf of whom it is acting.
+- (c) acting through a solicitor, or through a person acting under the supervision of a solicitor, draw or prepare for or on behalf of any other person—
+  - (i) any conveyance within the meaning of the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) of any real or personal property; or
+  - (ii) any deed within the meaning of the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) relating to any real or personal property; or
+  - (iii) any tenancy agreement or lease, or any agreement evidencing any tenancy or lease—
+- and may provide any legal advice or legal services attendant upon any such work, and in return for such work, advice, or services may charge any fees or other remuneration that may be agreed on between the Corporation and the person for or on behalf of whom it is acting.
 
 (5) The Corporation, in acting for any principal, may with the agreement and on behalf of the principal make any investment in the name of the Corporation.
 
 (6) *\[Repealed\]*
 
-1965 No 47 ss [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [ss 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 2001, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (1A) was inserted, as from 1 July 2001, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (1B) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was repealed, as from 1 July 2001, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 17 of the Crown Entities Act 2004” for the words “the generality of subsection (1) of this section”.
-- Subsection (4)(b) was amended, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68) by inserting the word “; and”.
-- Subsection (4)(b) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (4)(c) was inserted, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 19(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1A): inserted, on 1 July 2001, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 19(1B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(2): repealed, on 1 July 2001, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 19(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(4)(b): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(4)(c): inserted, on 29 April 1987, by section 3 of the Housing Corporation Amendment Act 1987 (1987 No 68).
 - Section 19(4)(c)(i): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 19(4)(c)(ii): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Subsection (6) was inserted, as from 1 July 2001, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (6) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 19(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -617,8 +516,7 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 <details><summary>Amendment history</summary>
 
-- Section 19A was inserted, as from 8 August 1991, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Section 19A was repealed, as from 1 July 2001, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 19A: repealed, on 1 July 2001, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -630,8 +528,7 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 <details><summary>Amendment history</summary>
 
-- Sections 19B and 19C were inserted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Sections 19B and 19C were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 19B: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -643,8 +540,7 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 <details><summary>Amendment history</summary>
 
-- Sections 19B and 19C were inserted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Sections 19B and 19C were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 19C: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -652,11 +548,11 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 <a id="DLM412089"></a>
 
-#### 20 Corporation to give effect to Government policy
+#### 20 Corporation to give effect to government policy
 
 (1) The Minister may require the Corporation to give effect to the policy of the Government, by—
 
-- (a) giving the Corporation a direction under section [103](../2004/115-crown-entities-act-2004.md#DLM330351) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); or
+- (a) giving the Corporation a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004; or
 - (b) giving the Corporation a direction requiring it to enter into a written agreement with the Minister to give effect to a policy stated in the agreement.
 
 (2) *\[Repealed\]*
@@ -667,12 +563,12 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 8 August 1991, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91) by inserting the words “(including its powers under section 19A of this Act)”.
-- Section 20 was substituted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (1)(a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “a direction under section 103 of the Crown Entities Act 2004” for the words “notice in writing that it is required to give effect to a policy stated in the notice”.
-- Subsection (1)(b) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “a direction” for the words “notice in writing”.
-- Subsections (2) and (3) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 20: replaced, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(1)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -680,24 +576,25 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 #### 20A Other provisions relating to directions
 
-(1) Sections [114](../2004/115-crown-entities-act-2004.md#DLM330363) and [115](../2004/115-crown-entities-act-2004.md#DLM330364) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to a direction under section [20](#DLM412089).
+(1) [Sections 114](../2004/115-crown-entities-act-2004.md#DLM330363) and [115](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004 apply to a direction under [section 20](#DLM412089).
 
-(2) When complying with section [115(2)](../2004/115-crown-entities-act-2004.md#DLM330364) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of a direction under section [20(1)(b)](#DLM412089), the Minister must also publish in the *Gazette* and present to the House of Representatives a copy of the agreement entered into with the Corporation in accordance with the direction.
+(2) When complying with [section 115(2)](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004 in respect of a direction under [section 20(1)(b)](#DLM412089), the Minister must also publish in the *Gazette* and present to the House of Representatives a copy of the agreement entered into with the Corporation in accordance with the direction.
 
 (3) The Corporation must prepare, and give to the Minister for approval a draft plan stating how it proposes to give effect to the policy of the Government if,—
 
-- (a) pursuant to a direction under section [20](#DLM412089), it enters into an agreement with the Minister that does not state how the policy of the Government is to be given effect to; or
-- (b) the Minister directs the Corporation to give effect to a government policy under section [103](../2004/115-crown-entities-act-2004.md#DLM330351) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+- (a) pursuant to a direction under [section 20](#DLM412089), it enters into an agreement with the Minister that does not state how the policy of the Government is to be given effect to; or
+- (b) the Minister directs the Corporation to give effect to a government policy under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
-(4) Within 12 sitting days after approving a draft plan given under subsection [(3)](#DLM412096), the Minister must present a copy of the approved plan to the House of Representatives.
+(4) Within 12 sitting days after approving a draft plan given under subsection (3), the Minister must present a copy of the approved plan to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Sections 20A to 20C were inserted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- The heading to section 20A was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “directions” for the word “requirements”.
-- Subsections (1) and (2) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3)(a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “direction” for the word “requirement”.
-- Subsection (3)(b) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 20A: inserted, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20A heading: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(b): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -705,39 +602,38 @@ and may provide any legal advice or legal services attendant upon any such work,
 
 #### 20B Compensation of Corporation for providing certain services
 
-(1) If under section [20](#DLM412089) the Minister requires the Corporation to provide housing or services related to housing (or both) to any persons in return for the payment by the Crown of all or part of the price to the Corporation of doing so (as stated in the notice or agreement concerned),—
+(1) If under [section 20](#DLM412089) the Minister requires the Corporation to provide housing or services related to housing (or both) to any persons in return for the payment by the Crown of all or part of the price to the Corporation of doing so (as stated in the notice or agreement concerned),—
 
 - (a) the Crown must pay to the Corporation all or part of that price (as the case requires); and
 - (b) if the policy is for the Corporation to provide housing and related services to persons who are to be required to pay income-related rents rather than market rents for the housing, the agreement or notice concerned must state that the services are to be provided in return for the payment by the Crown to the Corporation of the difference between the amounts of market rents for the housing and the income-related rents charged.
 
 (2) If, because its statement of intent requires it to do so, the Corporation provides services that it cannot provide on normal business terms, the Crown may wholly or partly recompense it for doing so.
 
-(3) In subsection [(1)(b)](#DLM412202), **income-related rents** and **market rents** have the meanings given to those terms by section [42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+(3) In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by [section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the Housing Restructuring and Tenancy Matters Act 1992.
 
-(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under section [7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (or under that section as applied by section [65](../1992/76-housing-restructuring-act-1992.md#DLM269875) of that Act) has effect as if it were an agreement entered into under a direction under section [20(1)(b)](#DLM412089).
+(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under [section 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by [section 65](../1992/76-housing-restructuring-act-1992.md#DLM269875) of that Act) has effect as if it were an agreement entered into under a direction under [section 20(1)(b)](#DLM412089).
 
-(5) Nothing in this section limits or affects the generality of section [20](#DLM412089).
+(5) Nothing in this section limits or affects the generality of [section 20](#DLM412089).
 
 <details><summary>Amendment history</summary>
 
-- Sections 20A to 20C were inserted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (3) was amended, as from 1 July 2006, by section [5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
-- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “direction under section 20(1)(b)” for the words “requirement under section 20(1)”.
-- Subsection (4) was amended, as from 1 July 2006, by section [5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
+- Section 20B: inserted, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20B(3): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 <a id="DLM412209"></a>
 
-#### 20C Application of sections [20 to 20B](#DLM412089) to subsidiaries
+#### 20C Application of sections 20 to 20B to subsidiaries
 
-Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corporation as if every reference to the Corporation were a reference to a Crown entity subsidiary of the Corporation.
+[Sections 20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corporation as if every reference to the Corporation were a reference to a Crown entity subsidiary of the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Sections 20A to 20C were inserted, as from 1 July 2001, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 20C was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Crown entity subsidiaries of the Corporation” for the word “subsidiaries”.
-- Section 20C was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Crown entity subsidiary of the Corporation” for the word “subsidiary”.
+- Section 20C: inserted, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20C: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -747,16 +643,15 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 (1) The Corporation may from time to time make loans to local authorities for housing purposes.
 
-(2) Any loan made to a local authority by the Corporation under this section may be made either out of money received by the Corporation under subsection [(1)](../1955/51-housing-act-1955.md#DLM291330) of section 32 of the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039), or out of the other funds of the Corporation, as the Corporation may in any case determine.
+(2) Any loan made to a local authority by the Corporation under this section may be made either out of money received by the Corporation under subsection (1) of [section 32](../1955/51-housing-act-1955.md#DLM291330) of the Housing Act 1955, or out of the other funds of the Corporation, as the Corporation may in any case determine.
 
 (3) In this section, **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-1965 No 47 s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 1 July 1998, by section [16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Subsection (3) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 21(3): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -766,7 +661,7 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was repealed, as from 18 August 1992, by section 9(1) Housing Corporation Amendment Act 1992 (1992 No 78). *See* section 9(2) of that Act as to this section continuing to apply in relation to any loan, guarantee or indemnity given by the Corporation before the commencement of the repeal.
+- Section 22: repealed, on 18 August 1992, by section 9(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 
 </details>
 
@@ -778,8 +673,7 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) was substituted, as from 1 October 1988, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustees Amendment Act 1988 (1988 No 119).
-- Section 23 was repealed, as from 18 August 1992, by section 10(1) Housing Corporation Amendment Act 1992 (1992 No 78). *See* section 10(2) of that Act as to this section continuing to apply in relation to any loan, guarantee or indemnity given by the Corporation before the commencement of the repeal.
+- Section 23: repealed, on 18 August 1992, by section 10(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 
 </details>
 
@@ -787,12 +681,11 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 <a id="DLM412222"></a>
 
-#### 23A Guarantees and indemnities under [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
+#### 23A Guarantees and indemnities under Residential Tenancies Act 1986
 
 <details><summary>Amendment history</summary>
 
-- Section 23A was inserted, as from 1 February 1987, by section [143(2)](../1986/120-residential-tenancies-act-1986.md#DLM96425) Residential Tenancies Act 1986 (1986 No 120).
-- Section 23A was repealed, as from 18 August 1992, by section 11(1) Housing Corporation Amendment Act 1992 (1992 No 78). *See* section 11(2) Housing Corporation Amendment Act 1992 as to this section continuing to apply in relation to any loan, guarantee or indemnity given by the Corporation before the commencement of the repeal.
+- Section 23A: repealed, on 18 August 1992, by section 11(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 
 </details>
 
@@ -804,11 +697,11 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 (1) The Minister of Finance may from time to time in writing request the Corporation under this section to make any loan or expend any money or give any guarantee or indemnity, for any purpose specified in this Act, on such conditions as the Minister of Finance may specify.
 
-(2) Where the Corporation makes any loan or expends any money or gives any guarantee or indemnity pursuant to a request by the Minister of Finance under subsection [(1)](#DLM412225) of this section, and in accordance with the conditions specified by the Minister of Finance under that subsection, the Corporation shall be deemed to be guaranteed by the Minister of Finance in respect of any loss that may be incurred by the Corporation arising out of the loan, expenditure, guarantee, or indemnity; and any money payable to the Corporation by the Minister of Finance pursuant to any such guarantee in favour of the Corporation shall be paid to the Corporation from the Crown Bank Account without further appropriation than this section.
+(2) Where the Corporation makes any loan or expends any money or gives any guarantee or indemnity pursuant to a request by the Minister of Finance under subsection (1), and in accordance with the conditions specified by the Minister of Finance under that subsection, the Corporation shall be deemed to be guaranteed by the Minister of Finance in respect of any loss that may be incurred by the Corporation arising out of the loan, expenditure, guarantee, or indemnity; and any money payable to the Corporation by the Minister of Finance pursuant to any such guarantee in favour of the Corporation shall be paid to the Corporation from a Crown Bank Account without further appropriation than this section.
 
 <details><summary>Amendment history</summary>
 
-- The words “Consolidated Account” were substituted for the words “Consolidated Revenue Account”, as from 1 April 1978, pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- Section 24(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -820,13 +713,13 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 #### 25 Securities
 
-1965 No 47 s [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 25 was repealed, as from 1 July 2001, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 25: repealed, on 1 July 2001, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412230"></a>
 
@@ -838,17 +731,17 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 **Corporation** includes a transferee or assignee from the Corporation
 
+**mortgage** includes a charge
+
+**registered** means registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+
+1965 No 47 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+
 <details><summary>Amendment history</summary>
 
-- Subsection (2) Corporation: this definition was inserted, as from 8 August 1991, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 26(2) **Corporation**: inserted, on 8 August 1991, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 
 </details>
-
-**Mortgage** includes a charge
-
-**Registered** means registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
-1965 No 47 s [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <a id="DLM412238"></a>
 
@@ -856,74 +749,77 @@ Sections [20 to 20B](#DLM412089) apply to Crown entity subsidiaries of the Corpo
 
 (1) This section applies to any mortgage under which the Corporation is the mortgagee for the time being and which is a mortgage of the mortgagor's interest in—
 
-- (a) Any lease of any Crown land or of any other land vested in Her Majesty; or
-- (b) Any lease of land that is subject to the [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) or to the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) ; or
-- (c) Any lease to which section [57](../1954/60-maori-vested-lands-administration-act-1954.md#DLM288087) of the [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) applies.
+- (a) any lease of any Crown land or of any other land vested in Her Majesty; or
+- (b) any lease of land that is subject to the [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) or to the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716); or
+- (c) any lease to which [section 57](../1954/60-maori-vested-lands-administration-act-1954.md#DLM288087) of the Maori Vested Lands Administration Act 1954 applies.
 
 (2) In this section—
 
 **Corporation** includes a transferee or assignee from the Corporation
 
-<details><summary>Amendment history</summary>
+**lease** includes an agreement to lease and a licence to occupy
 
-- Subsection (2) Corporation: this definition was inserted, as from 8 August 1991, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-
-</details>
-
-**Lease** includes an agreement to lease and a licence to occupy
-
-**Leasing authority**, in relation to any lease referred to in paragraph [(a)](#DLM412238) of subsection (1) of this section, means the Land Settlement Board; and, in relation to any lease referred to in paragraph [(b)](#DLM412238) or paragraph [(c)](#DLM412238) of that subsection, means the Maori Trustee.
+**leasing authority**, in relation to any lease referred to in paragraph (a) of subsection (1), means the Land Settlement Board; and, in relation to any lease referred to in paragraph (b) or paragraph (c) of that subsection, means the Māori Trustee.
 
 (3) Except with the consent of the Corporation, and on such terms as it thinks fit, it shall not be lawful for any leasing authority to forfeit or cancel the mortgagor's interest in any lease for breach of the conditions, or to accept any surrender thereof, or to cancel the mortgagor's right to compensation for or valuation of improvements, without giving to the Corporation at least 3 months' previous notice in writing of its intention so to do.
 
 (4) Notwithstanding such forfeiture, cancellation, or surrender, the mortgage to the Corporation shall, by virtue of this section, be deemed to be a first charge on the improvements then existing on the land for all money payable in respect thereof by any incoming tenant or occupier of the land (to the extent to which the mortgagor would have had interest therein if his title to the land had been lawfully determined otherwise than by forfeiture, cancellation, or surrender), and such money shall be paid to the Corporation accordingly:
 
-Provided that the Corporation may accept from such incoming tenant or occupier a mortgage of his estate and interest in the land in lieu of cash, and any restrictions imposed by any Act on the right of the tenant to mortgage or assign his interest shall not apply in the case of a mortgage granted under this subsection.
+provided that the Corporation may accept from such incoming tenant or occupier a mortgage of his estate and interest in the land in lieu of cash, and any restrictions imposed by any Act on the right of the tenant to mortgage or assign his interest shall not apply in the case of a mortgage granted under this subsection.
 
 (5) If, in the event of such forfeiture, cancellation, or surrender, the Corporation and the leasing authority are unable to agree as to the value of the mortgagor's interest in the improvements, such value shall be determined by arbitration.
 
 (6) In the event of the Corporation, as mortgagee in possession, granting a lease or other tenancy of the land, or of any part of the land (which it is hereby empowered to do without the consent of the leasing authority), then, for the purpose of preventing forfeiture or cancellation of the mortgagor's title for breach of conditions, but for no other purpose, fulfilment of conditions by the person in actual possession under such lease or other tenancy shall be considered as fulfilment by the mortgagor:
 
-Provided that, in the case of any land administered by the Land Settlement Board, the grant of a lease by the Corporation shall be subject to the approval of the Minister of Lands and in the case of any land administered by the Maori Trustee the grant of a lease by the Corporation shall be subject to the approval of the Minister of Maori Affairs.
+provided that, in the case of any land administered by the Land Settlement Board, the grant of a lease by the Corporation shall be subject to the approval of the Minister of Lands and in the case of any land administered by the Māori Trustee the grant of a lease by the Corporation shall be subject to the approval of the Minister of Maori Affairs.
 
-(7) Where the Corporation as mortgagee in possession of any land grants a lease or other tenancy of the land in accordance with subsection [(6)](#DLM412238) of this section, the rent received by the Corporation shall be apportioned between the Corporation and the leasing authority in proportion to the values of the capital interests in the land of the Corporation and the leasing authority (as representing the Crown or other owner of the land) or in such other proportions as may be mutually agreed to between the Corporation and the leasing authority. Any rent or other revenue that may be received by the leasing authority in respect of a temporary lease or licence granted after the cancellation, forfeiture, or surrender of the mortgagor's title shall be similarly apportioned between the leasing authority and the Corporation.
+(7) Where the Corporation as mortgagee in possession of any land grants a lease or other tenancy of the land in accordance with subsection (6), the rent received by the Corporation shall be apportioned between the Corporation and the leasing authority in proportion to the values of the capital interests in the land of the Corporation and the leasing authority (as representing the Crown or other owner of the land) or in such other proportions as may be mutually agreed to between the Corporation and the leasing authority. Any rent or other revenue that may be received by the leasing authority in respect of a temporary lease or licence granted after the cancellation, forfeiture, or surrender of the mortgagor's title shall be similarly apportioned between the leasing authority and the Corporation.
 
 (8) If the Corporation sells the security in exercise of its powers of sale, any restrictions imposed by any Act on the right of lessee or licensee to mortgage or assign his interest in the land shall not apply with respect to the sale to the purchaser, nor shall any such restrictions apply with respect to the mortgage by the purchaser of his estate or interest in the land to the Corporation to secure the whole or any part of the purchase money.
 
 (9) Any sale by the Corporation in the exercise of its powers of sale may be by public auction or private contract, as the Corporation in its discretion thinks fit, and in the case of sale by private contract advertising shall not be necessary:
 
-Provided that in the case of any land administered by the Land Settlement Board the sale shall be subject to the approval of the Minister of Lands.
+provided that in the case of any land administered by the Land Settlement Board the sale shall be subject to the approval of the Minister of Lands.
 
 (10) Notwithstanding anything to the contrary in any other Act, the power of sale shall be deemed to arise and accrue and may, without the consent of the leasing authority, be exercised by the Corporation at any time after the expiration of the period limited in that behalf by the mortgage.
 
-1965 No 47 s [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2) **Corporation**: inserted, on 8 August 1991, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 27(2) **Corporation**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 27(6) proviso: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+</details>
 
 <a id="DLM412246"></a>
 
 #### 28 Repayment of loans
 
-1965 No 47 s [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 28 was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 28: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412248"></a>
 
 #### 29 Borrowers to contribute to Corporation's funds
 
-(1) Every person who receives from the Corporation a loan of money (except a loan made pursuant to section [24](#DLM412225) of this Act) may be required by the Corporation to pay to the credit of the Corporation's funds a sum to be fixed from time to time by the Corporation, not exceeding in any case 2 percent of the amount of the loan.
+(1) Every person who receives from the Corporation a loan of money (except a loan made pursuant to [section 24](#DLM412225)) may be required by the Corporation to pay to the credit of the Corporation's funds a sum to be fixed from time to time by the Corporation, not exceeding in any case 2% of the amount of the loan.
 
-(2) Any sum payable pursuant to subsection [(1)](#DLM412248) of this section to the Corporation's funds may be paid in cash at the time of the making of the loan or, at the option of the borrower, may be added to the amount of the loan, and in the latter case it may be secured by any security instrument in respect of the loan as if it formed part of the loan.
+(2) Any sum payable pursuant to subsection (1) to the Corporation's funds may be paid in cash at the time of the making of the loan or, at the option of the borrower, may be added to the amount of the loan, and in the latter case it may be secured by any security instrument in respect of the loan as if it formed part of the loan.
 
-1965 No 47 s [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md); 1972 No 104 s 3
+1965 No 47 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md); 1972 No 104 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 29 heading was amended, as from 1 July 2001, by section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Corporation's funds” for the words “General Reserve Fund” in both places where they occur.
-- Section 29 was amended, as from 1 July 2001, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Corporation's funds” for the words “General Reserve Fund” in both places where they occur.
+- Section 29 heading: amended, on 1 July 2001, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 29(1): amended, on 1 July 2001, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 29(2): amended, on 1 July 2001, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -935,39 +831,40 @@ Provided that in the case of any land administered by the Land Settlement Board 
 
 #### 30 Borrowing powers of Corporation and subsidiaries
 
-(1) The Corporation may do any of the things stated in subsection [(2)](#DLM412252) only—
+(1) The Corporation may do any of the things stated in subsection (2) only—
 
 - (a) with the agreement of the Minister of Finance; and
 - (b) in compliance with any conditions subject to which the agreement was given.
 
-(2) The things referred to in subsection [(1)](#DLM412252) are—
+(2) The things referred to in subsection (1) are—
 
 - (a) issue securities for the purpose of providing funds for carrying on its business under this Act, or as consideration for mortgages of land or other securities transferred to it:
 - (b) *\[Repealed\]*
 - (c) grant securities over, or otherwise charge, any of its real or personal property.
 
-(3) A subsidiary of the Corporation may do any of the things stated in subsection [(4)](#DLM412252) only—
+(3) A subsidiary of the Corporation may do any of the things stated in subsection (4) only—
 
 - (a) with the agreement of the Minister of Finance; and
 - (b) in compliance with any conditions subject to which the agreement was given.
 
-(4) The things referred to in subsection [(3)](#DLM412252) are—
+(4) The things referred to in subsection (3) are—
 
 - (a) *\[Repealed\]*
 - (b) issue securities for the purpose of providing funds for carrying on its business, or as consideration for mortgages of land or other securities transferred to it:
 - (c) grant securities over, or otherwise charge, any of its real or personal property.
 
-(5) The Corporation may seek the Minister of Finance's agreement for the purposes of subsection [(1)](#DLM412252) or subsection [(3)](#DLM412252)—
+(5) The Corporation may seek the Minister of Finance's agreement for the purposes of subsection (1) or subsection (3)—
 
-- (a) when it submits a statement of intent or modified statement of intent to the Minister under Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); or
-- (b) when the Minister gives it a notice, or enters an agreement with it, under section [20](#DLM412089); or
+- (a) when it submits a statement of intent or modified statement of intent to the Minister under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004; or
+- (b) when the Minister gives it a notice, or enters an agreement with it, under [section 20](#DLM412089); or
 - (c) at any other time.
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was substituted, and section 30AA was inserted, as from 1 July 2001, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsections (2)(b) and (4)(a) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (5)(a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “under Part 4 of the Crown Entities Act 2004” for the words “under the Public Finance Act 1989”.
+- Section 30: replaced, on 1 July 2001, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30(2)(b): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30(4)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30(5)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -977,19 +874,22 @@ Provided that in the case of any land administered by the Land Settlement Board 
 
 So far as concerns any lender or holder,—
 
-- (a) all money borrowed by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been borrowed in accordance with section [30](#DLM412252); and
-- (b) all securities and charges issued, granted, or varied by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been issued, granted, or varied in accordance with section [30](#DLM412252) or subpart [3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
-- (c) the following must for all purposes be treated as having been undertaken in accordance with section [30](#DLM412252) or subpart [3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
+- (a) all money borrowed by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been borrowed in accordance with [section 30](#DLM412252); and
+- (b) all securities and charges issued, granted, or varied by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been issued, granted, or varied in accordance with [section 30](#DLM412252) or [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004; and
+- (c) the following must for all purposes be treated as having been undertaken in accordance with [section 30](#DLM412252) or [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004:
   - (i) all actions taken by the Corporation or a Crown entity subsidiary in the course of any borrowing or proposed borrowing:
   - (ii) all actions taken by the Corporation or a Crown entity subsidiary in the course of the issue, granting, or variation or proposed issue, granting, or variation of any securities or charge; and
 - (d) the lender or holder does not have to inquire whether, or to what extent, authority has been given under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was substituted, and section 30AA was inserted, as from 1 July 2001, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 30AA was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “Crown entity” before the word “subsidiary” wherever it appears.
-- Paragraphs (b) and (c) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “or subpart 3 of Part 4 of the Crown Entities Act 2004” after the expression “section 30”.
-- Paragraph (d) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “that Act” for the words “that section”.
+- Section 30AA: inserted, on 1 July 2001, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30AA(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)(i): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)(ii): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -999,8 +899,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Section 30A was inserted, as from 31 July 1989, by section 2 Housing Corporation Amendment Act 1989 (1989 No 54).
-- Section 30A was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30A: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1010,18 +909,18 @@ So far as concerns any lender or holder,—
 
 #### 31 Securities issued by Corporation to be guaranteed by Crown
 
-(1) All bonds, stock, and other securities issued by the Corporation before the commencement of the [Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) (including all bonds, stock, and other securities taken over by the Corporation under section [49](#DLM412426) of this Act) are hereby declared to be guaranteed in accordance with the following provisions of this section.
+(1) All bonds, stock, and other securities issued by the Corporation before the commencement of the [Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) (including all bonds, stock, and other securities taken over by the Corporation under [section 49](#DLM412426) of this Act) are hereby declared to be guaranteed in accordance with the following provisions of this section.
 
-(2) If any default is made by the Corporation in the payment of any principal or interest payable by it in respect of any bonds, stock, or other securities referred to in subsection [(1)](#DLM412264) of this section, such principal or interest, as the case may be, shall forthwith be paid by the Minister of Finance out of the Crown Bank Account without further appropriation than this section.
+(2) If any default is made by the Corporation in the payment of any principal or interest payable by it in respect of any bonds, stock, or other securities referred to in subsection (1), such principal or interest, as the case may be, shall forthwith be paid by the Minister of Finance out of a Crown Bank Account without further appropriation than this section.
 
 (3) All money paid by the Minister of Finance under the authority of this section on account of any bonds, stock, or other securities shall constitute a debt due by the Corporation to the Crown, and shall be recoverable accordingly.
 
-1965 No 47 s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 2001, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “issued by the Corporation before the commencement of the Housing Corporation Amendment Act 2001” for the words “of the Corporation”.
-- The words “Consolidated Account” were substituted for the words “Consolidated Revenue Account”, as from 1 April 1978, pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- Section 31(1): amended, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 31(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1031,7 +930,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was repealed, as from 1 October 1988, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119).
+- Section 32: repealed, on 1 October 1988, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -1041,13 +940,13 @@ So far as concerns any lender or holder,—
 
 #### 33 Corporation may borrow money on hypothecation of securities
 
-1965 No 47 s [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 33: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412271"></a>
 
@@ -1055,8 +954,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- This section was substituted, as from 1 February 1990, by section [185](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202445) Reserve Bank of New Zealand Act 1989 (1989 No 157).
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 34: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1066,18 +964,13 @@ So far as concerns any lender or holder,—
 
 #### 35 Advances from Crown Bank Account
 
-1965 No 47 s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 35 was amended, as from 1 April 1978, by section 137(a) Public Finance Act 1977 (1977 No 65) by substituting, in the title, the word “Public” for the words “National Development Loans”.
-- Subsection (2) was substituted, as from 1 April 1978, by section 137(b) Public Finance Act 1977 (1977 No 65).
-- Subsection (3) was repealed, as from 1 April 1978, by section 137(b) Public Finance Act 1977 (1977 No 65).
-- Section 35 was amended, as from 1 July 1989, by section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44) by substituting in the title the reference to the “Crown Bank Account” for the reference to the \[Public\] Account.
-- Section 35(2) was amended, as from 1 July 1989, by section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44) by substituting the reference to the “Crown Bank Account” for the reference to the words “Consolidated Account or the Loans Account”.
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 35: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412281"></a>
 
@@ -1085,7 +978,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 36: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1097,7 +990,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 37: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1109,8 +1002,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Section 38 was substituted, as from 31 March 1989, by section 12 Housing Corporation Amendment Act 1992 (1992 No 78).
-- Section 38 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 38: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1122,7 +1014,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 39: repealed, on 1 July 2001, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1132,26 +1024,24 @@ So far as concerns any lender or holder,—
 
 #### 40 Distribution of profits
 
-(1) The Corporation must pay its surplus for each financial year into the Crown bank account, unless the Minister authorises the Corporation to keep all or any part of it.
+(1) The Corporation must pay its surplus for each financial year into a Crown bank account, unless the Minister authorises the Corporation to keep all or any part of it.
 
-(2) In subsection [(1)](#DLM412290), **surplus** means surplus capital, and any operating net surplus, after any provision the Minister thinks proper has been made for any matters that, in the Minister's opinion (reached in the light of the Corporation's statement of intent) are necessary for the efficient and effective conduct of the Corporation's operations.
+(2) In subsection (1), **surplus** means surplus capital, and any operating net surplus, after any provision the Minister thinks proper has been made for any matters that, in the Minister's opinion (reached in the light of the Corporation's statement of intent) are necessary for the efficient and effective conduct of the Corporation's operations.
 
 <details><summary>Amendment history</summary>
 
-- Section 40 was substituted, as from 1 July 2001, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 40: replaced, on 1 July 2001, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 40(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162792) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
 <a id="DLM412293"></a>
 
-#### 41 Audit of Accounts
+#### 41 Audit of accounts
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 February 1987, by section [143(3)](../1986/120-residential-tenancies-act-1986.md#DLM96425) Residential Tenancies Act 1986 (1986 No 120).
-- Subsection (1A) was repealed, as from 18 August 1992, by section 13(1) Housing Corporation Amendment Act 1992 (1992 No 78).
-- Subsection (2) was amended, as from 1 April 1978, by section 163 Public Finance Act 1977 (1977 No 65) by substituting the words “Public Finance Act 1977” for the words “Public Finance Act 1953”.
-- Section 41 was repealed, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
+- Section 41: repealed, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 
 </details>
 
@@ -1163,9 +1053,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Section 41A was inserted, and section 42 was substituted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
-- Subsection (2) was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
-- Section 41A was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 41A: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1177,9 +1065,7 @@ So far as concerns any lender or holder,—
 
 <details><summary>Amendment history</summary>
 
-- Section 41A was inserted, and section 42 was substituted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
-- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 July 2001, by section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 42 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1195,26 +1081,27 @@ So far as concerns any lender or holder,—
 
 (1) No company or other body corporate may be incorporated or registered under any enactment in New Zealand under—
 
-- (a) the name “Housing Corporation of New Zealand”; or
-- (b) the name “Housing New Zealand Corporation”; or
+- (a) the name Housing Corporation of New Zealand; or
+- (b) the name Housing New Zealand Corporation; or
 - (c) any other name that in the opinion of the Registrar of Companies so resembles either of those names as to be calculated to deceive.
 
 (2) No person other than the Corporation may (alone or with any other person or persons) trade or carry on business under, or in any other way use as the name or description of an unincorporated body or organisation,—
 
-- (a) the name “Housing Corporation of New Zealand”; or
-- (b) the name “Housing New Zealand Corporation”; or
+- (a) the name Housing Corporation of New Zealand; or
+- (b) the name Housing New Zealand Corporation; or
 - (c) any other name so resembling either of those names as to be calculated to deceive.
 
-(2A) Subsections [(1)](#DLM412407) and [(2)](#DLM412407) do not prevent HNZ from continuing to use the name “Housing New Zealand”.
+(2A) Subsections (1) and (2) do not prevent HNZ from continuing to use the name Housing New Zealand.
 
-(3) Any person who contravenes subsection [(2)](#DLM412407) of this section commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
+(3) Any person who contravenes subsection (2) commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
 
-1965 No 47 s [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 1 July 2001, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (2A) was inserted, as from 1 July 2001, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(1): replaced, on 1 July 2001, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(2): replaced, on 1 July 2001, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(2A): inserted, on 1 July 2001, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1222,25 +1109,25 @@ So far as concerns any lender or holder,—
 
 #### 43A Conveyancing
 
-(1) Where, pursuant to paragraph [(c)](#DLM412068) of section 19(4) of this Act, the Corporation draws or prepares any conveyance, deed, agreement, or lease of a kind mentioned in that paragraph for or on behalf of any other person (hereafter in this section called the client), the solicitor referred to in that paragraph shall, in the drawing or preparing of that document and in the provision of any legal advice or legal service attendant upon that work, be deemed for all purposes to be employed by the client, and shall not be subject to direction by the Corporation or by any employee of the Corporation *of the Corporation*.
+(1) Where, pursuant to paragraph (c) of [section 19(4)](#DLM412068), the Corporation draws or prepares any conveyance, deed, agreement, or lease of a kind mentioned in that paragraph for or on behalf of any other person (hereafter in this section called the **client**), the solicitor referred to in that paragraph shall, in the drawing or preparing of that document and in the provision of any legal advice or legal service attendant upon that work, be deemed for all purposes to be employed by the client, and shall not be subject to direction by the Corporation or by any employee of the Corporation.
 
-(2) Nothing in subsection [(1)](#DLM412410) of this section shall affect the right of the solicitor to act for the Corporation or any other person as well as the client.
+(2) Nothing in subsection (1) shall affect the right of the solicitor to act for the Corporation or any other person as well as the client.
 
 (3) *\[Repealed\]*
 
-(4) If, as a result of anything done or omitted to be done by the Corporation in the exercise of any of its powers under section [19(4)(c)](#DLM412068) of this Act, the client suffers any loss, the client shall have the same right (if any) to recover in damages as the client would have had if the Corporation were a solicitor acting on behalf of the client.
+(4) If, as a result of anything done or omitted to be done by the Corporation in the exercise of any of its powers under [section 19(4)(c)](#DLM412068), the client suffers any loss, the client shall have the same right (if any) to recover in damages as the client would have had if the Corporation were a solicitor acting on behalf of the client.
 
-(5) Nothing in [sections 21](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365726), [22](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365727), or [24](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365729) of the Lawyers and Conveyancers Act 2006 shall apply to anything done by the Corporation in the exercise of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
+(5) Nothing in [sections 21](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365726), [22](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365727), or [24](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365729) of the Lawyers and Conveyancers Act 2006 shall apply to anything done by the Corporation in the exercise of any of its powers under [section 19(4)(c)](#DLM412068).
 
-(6) Notwithstanding anything in [section 9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006, no solicitor shall be guilty of misconduct in the solicitor's professional capacity merely because that solicitor is acting in pursuance of the exercise by the Corporation of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
+(6) Notwithstanding anything in [section 9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006, no solicitor shall be guilty of misconduct in the solicitor's professional capacity merely because that solicitor is acting in pursuance of the exercise by the Corporation of any of its powers under [section 19(4)(c)](#DLM412068).
 
-(7) No solicitor employed, engaged, or instructed by the Corporation shall be personally liable for any act done or default made in good faith by the solicitor while acting for the Corporation in the exercise or purported exercise by the Corporation of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
+(7) No solicitor employed, engaged, or instructed by the Corporation shall be personally liable for any act done or default made in good faith by the solicitor while acting for the Corporation in the exercise or purported exercise by the Corporation of any of its powers under [section 19(4)(c)](#DLM412068).
 
 <details><summary>Amendment history</summary>
 
-- Section 43A was inserted, as from 29 April 1987, by section 4 Housing Corporation Amendment Act 1987 (1987 No 68).
-- Subsection (1) was amended, as from 1 May 1993, by section 14 Housing Corporation Amendment Act 1992 (1992 No 78) by substituting the words “any employee of the Corporation” for the words “the Director-General or any other officer”.
-- Subsection (3) was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43A: inserted, on 29 April 1987, by section 4 of the Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 43A(1): amended, on 1 May 1993, by section 14 of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 43A(3): repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43A(5): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 43A(6): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
@@ -1250,13 +1137,13 @@ So far as concerns any lender or holder,—
 
 #### 44 Prohibition of procuration fees
 
-1965 No 47 s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 44 was repealed, as from 1 July 2001, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 44: repealed, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412416"></a>
 
@@ -1264,11 +1151,11 @@ So far as concerns any lender or holder,—
 
 The Corporation shall be liable for taxes and rates to the same extent as if it were a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-1965 No 47 s [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was amended, as from 1 July 2001, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the expression “1993” for the expression “1955”.
+- Section 45: amended, on 1 July 2001, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1278,10 +1165,7 @@ The Corporation shall be liable for taxes and rates to the same extent as if it 
 
 <details><summary>Amendment history</summary>
 
-- A reference, in the original section 46, to the “State Sector Act 1988” was substituted, as from 1 April 1988, for a reference to the “State Services Act 1962” pursuant to section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-- A reference, in the original section 46, to “the Government Superannuation Fund Act 1956” was substituted, for a reference to “the Superannuation Act 1956” by section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 46 was substituted, as from 8 August 1991, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) Housing Corporation Amendment Act 1991 (1991 No 91).
-- Section 46 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 46: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1293,7 +1177,7 @@ The Corporation shall be liable for taxes and rates to the same extent as if it 
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 47: repealed, on 1 July 2001, by [section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1305,10 +1189,10 @@ The Corporation shall be liable for taxes and rates to the same extent as if it 
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing forms of mortgage or other securities given in favour of the Corporation:
-- (b) Providing for such matters as are contemplated by or are necessary for giving full effect to the provisions of this Act and for its due administration.
+- (a) prescribing forms of mortgage or other securities given in favour of the Corporation:
+- (b) providing for such matters as are contemplated by or are necessary for giving full effect to the provisions of this Act and for its due administration.
 
-1965 No 47 s [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+1965 No 47 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <a id="DLM412426"></a>
 
@@ -1318,17 +1202,21 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (2) On the commencement of this Act,—
 
-- (a) Every director of the State Advances Corporation shall retire from office; and
-- (b) All real and personal property that immediately before the commencement of this Act was vested in the State Advances Corporation shall, without conveyance, transfer, or assignment, vest in the Corporation for the estate and interest of the State Advances Corporation of New Zealand, subject to all liabilities, charges, obligations, and trusts affecting the property; and
-- (c) All the contracts, debts, and liabilities of the State Advances Corporation immediately before the commencement of this Act (including every guarantee and indemnity continuing to have effect, immediately before the commencement of this Act, under subsection (3) of section 2 of the State Advances Corporation Amendment Act 1970) shall become the contracts, debts, and liabilities of the Corporation.
+- (a) every director of the State Advances Corporation shall retire from office; and
+- (b) all real and personal property that immediately before the commencement of this Act was vested in the State Advances Corporation shall, without conveyance, transfer, or assignment, vest in the Corporation for the estate and interest of the State Advances Corporation of New Zealand, subject to all liabilities, charges, obligations, and trusts affecting the property; and
+- (c) all the contracts, debts, and liabilities of the State Advances Corporation immediately before the commencement of this Act (including every guarantee and indemnity continuing to have effect, immediately before the commencement of this Act, under subsection (3) of section 2 of the State Advances Corporation Amendment Act 1970) shall become the contracts, debts, and liabilities of the Corporation.
 
 (3) A District Land Registrar shall, on written application by the Corporation, register it as the proprietor of any estate or interest that is registered in his land registration district under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and is vested in the Corporation by this section.
 
-(4) In the financial year ending with the 31st day of March 1975, the Corporation and the State Advances Corporation of New Zealand shall be deemed to be the same body corporate for the purposes of sections [41](#DLM412293) and [42](#DLM412402) of this Act, so that one set of accounts and one general report may be prepared, delivered to the Minister, and laid before Parliament by the Corporation, for that financial year.
+(4) In the financial year ending with 31 March 1975, the Corporation and the State Advances Corporation of New Zealand shall be deemed to be the same body corporate for the purposes of [sections 41](#DLM412293) and [42](#DLM412402), so that one set of accounts and one general report may be prepared, delivered to the Minister, and laid before Parliament by the Corporation, for that financial year.
 
 <details><summary>Amendment history</summary>
 
-- Section 49 was amended, as from 1 July 2001, by section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the word “Corporation” for the words “Housing Corporation of New Zealand”.
+- Section 49(1): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(2)(b): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(2)(c): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(3): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(4): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1340,7 +1228,7 @@ Every reference to the Corporation under its former name of the Housing Corporat
 
 <details><summary>Amendment history</summary>
 
-- Section 49A was inserted, as from 1 July 2001, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49A: inserted, on 1 July 2001, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1348,21 +1236,23 @@ Every reference to the Corporation under its former name of the Housing Corporat
 
 #### 50 Amendments to other enactments, repeals, and savings
 
-(1) The enactments specified in Schedule [1](#DLM412723) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 1](#DLM412723) are hereby amended in the manner indicated in that schedule.
 
-(2) The enactments specified in Schedule [2](#DLM412733) to this Act are hereby repealed.
+(2) The enactments specified in [Schedule 2](#DLM412733) are hereby repealed.
 
-(3) Subject to the other provisions of this Act, and unless in any case the context otherwise requires, every reference in any enactment, regulation, rule, order, agreement, deed, instrument, application, notice, licence or other document whatsoever, in force at the commencement of this Act,—
+(3) Subject to the other provisions of this Act, and unless in any case the context otherwise requires, every reference in any enactment, regulation, rule, order, agreement, deed, instrument, application, notice, licence, or other document whatsoever, in force at the commencement of this Act,—
 
-- (a) To the State Advances Corporation of New Zealand shall hereafter be read as a reference to the Corporation established by this Act:
-- (b) To the Managing Director or General Manager of the State Advances Corporation of New Zealand shall hereafter be read as a reference to the person for the time being holding office as the chief executive (however designated) of the Corporation.
+- (a) to the State Advances Corporation of New Zealand shall hereafter be read as a reference to the Corporation established by this Act:
+- (b) to the Managing Director or General Manager of the State Advances Corporation of New Zealand shall hereafter be read as a reference to the person for the time being holding office as the chief executive (however designated) of the Corporation.
 
-(4) Notwithstanding the repeal of the [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) by this section, all securities vested in the Corporation by section [49](#DLM412426) of this Act that immediately before the commencement of this Act were approved securities of the State Advances Corporation of New Zealand within the meaning of the [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) shall be deemed to be approved securities within the meaning of section [2](#DLM411841) of this Act.
+(4) Notwithstanding the repeal of the [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) by this section, all securities vested in the Corporation by [section 49](#DLM412426) that immediately before the commencement of this Act were approved securities of the State Advances Corporation of New Zealand within the meaning of the [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) shall be deemed to be approved securities within the meaning of [section 2](#DLM411841) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 1 May 1993, by section 15 Housing Corporation Amendment Act 1992 (1992 No 78) by substituting the words “person for the time being holding office as the chief executive (however designated)” for the words “Director-General”.
-- Subsections (3) and (4) were amended, as from 1 July 2001, by section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the word “Corporation” for the words “Housing Corporation of New Zealand”.
+- Section 50(3)(a): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 50(3)(b): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 50(3)(b): amended, on 1 May 1993, by section 15 of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 50(4): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1372,7 +1262,7 @@ Every reference to the Corporation under its former name of the Housing Corporat
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Part 6: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1394,11 +1284,17 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 51: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
 ### Housing New Zealand Limited to become subsidiary of Corporation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
+</details>
 
 <a id="DLM412444"></a>
 
@@ -1406,16 +1302,22 @@ In this Part, unless the context otherwise requires,—
 
 (1) On the commencement of the [Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md), the shares in the capital of the company held immediately before that commencement by the responsible Minister and the Minister of Finance vest in the Corporation.
 
-(2) In subsection [(1)](#DLM412444), **company** and **responsible Minister** have the meanings given to those terms by section [2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+(2) In subsection (1), **company** and **responsible Minister** have the meanings given to those terms by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Subsection (2) was amended, as from 1 July 2006, by section [5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words “and Tenancy Matters” after the word “Restructuring”.
+- Section 52: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 52(2): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 </details>
 
 ### Transfer to Corporation of assets, functions, liabilities, and obligations of existing companies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
+</details>
 
 <a id="DLM412450"></a>
 
@@ -1428,7 +1330,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) any assets of the Crown used principally for the purpose of the Corporation or that existing company; and
   - (iii) any liability of the Crown arising from the operations of the Corporation or that existing company; and
 - (b) confer or impose rights or obligations on the Corporation in relation to any asset or liability vested; and
-- (c) direct any person or authority to register, record, or take notice of any thing done by the order, the consequential effect of section [54](#DLM412452), or both.
+- (c) direct any person or authority to register, record, or take notice of any thing done by the order, the consequential effect of [section 54](#DLM412452), or both.
 
 (2) The Minister—
 
@@ -1438,9 +1340,15 @@ In this Part, unless the context otherwise requires,—
 - (b) must not recommend the making of an order vesting any liability of the Crown in the Corporation unless satisfied that it was incurred in the process of or for the purposes of the performance of the functions of the Corporation or the existing company concerned; and
 - (c) must not recommend the making of an order conferring or imposing a right or obligation on the Corporation in relation to any asset or liability unless satisfied that it is necessary or desirable to do so because of the vesting of the asset or liability in the Corporation.
 
+OIC
+
+[Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
+
+Sections 7 and 65 are repealed with effect on the day on which the order under section 53 of this principal Act relating to HNZ comes into force
+
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 53: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1456,7 +1364,7 @@ On and after the vesting day,—
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 54: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1464,9 +1372,9 @@ On and after the vesting day,—
 
 #### 55 Records and registers
 
-(1) Except as provided in section [53(1)(c)](#DLM412450), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
+(1) Except as provided in [section 53(1)(c)](#DLM412450), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
 
-(2) An order under section [53](#DLM412450) is sufficient notice to all persons of its effect (and of any effect of section [54](#DLM412452)); and no specific notice needs to be given to any person or authority.
+(2) An order under [section 53](#DLM412450) is sufficient notice to all persons of its effect (and of any effect of [section 54](#DLM412452)); and no specific notice needs to be given to any person or authority.
 
 (3) In the absence of evidence to the contrary, it is sufficient proof that any asset or liability is vested in the Corporation if a person presents to a registrar or any other person an instrument, whether or not comprising an instrument of transfer,—
 
@@ -1476,7 +1384,7 @@ On and after the vesting day,—
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 55: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1484,31 +1392,28 @@ On and after the vesting day,—
 
 #### 56 Vesting to take effect as amalgamation for certain purposes
 
-(1) For the purposes of the Inland Revenue Acts (within the meaning of section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)),—
+(1) For the purposes of the Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994),—
 
-- (a) the vesting of the assets and liabilities of an existing company under section [53](#DLM412450) is an amalgamation and a qualifying amalgamation of the company and the Corporation; and
+- (a) the vesting of the assets and liabilities of an existing company under [section 53](#DLM412450) is an amalgamation and a qualifying amalgamation of the company and the Corporation; and
 - (b) the Corporation must be treated as an amalgamated company; and
 - (c) the company must be treated as an amalgamating company; and
 - (d) the company must be treated as having ceased to exist on the vesting day.
 
-(2) If the assets and liabilities of an existing company vest in the Corporation under section [53](#DLM412450),—
+(2) If the assets and liabilities of an existing company vest in the Corporation under [section 53](#DLM412450),—
 
-- (a) section FO 12(1)(b) and (d) of the Income Tax Act 2007 must be treated as having been satisfied; and
-- (b) for the purposes of section [FE 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, the company must be treated as having been solvent immediately before the vesting day.
+- (a) [section FO 12(1)(b) and (d)](../2007/97-income-tax-act-2007.md#DLM1516805) of the Income Tax Act 2007 must be treated as having been satisfied; and
+- (b) for the purposes of [section FE 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, the company must be treated as having been solvent immediately before the vesting day.
 
-(3) For the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the vesting of the assets and liabilities of an existing company under section [53](#DLM412450) is an amalgamation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of the company and the Corporation.
+(3) For the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the vesting of the assets and liabilities of an existing company under [section 53](#DLM412450) is an amalgamation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of the company and the Corporation.
 
-(4) Subsections [(1) to (3)](#DLM412456) apply as if the Corporation were a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(4) Subsections (1) to (3) apply as if the Corporation were a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(5) Subsections [(1)](#DLM412456) and [(2)](#DLM412456) override section [45](#DLM412416).
-
-History note for 56(2)(a) 1 April 2008 — 'pursuant to' wording has been used in the history note as the amendment wording of 2007 No 97 and the words to be changed in the principal differ (words that had been substituted as in 56(2)(a) 1 April 2005 history note were used in the amendment). Even though the words differ, the intention of the amendment is clear, therefore the change has been made. \[CW\]
+(5) Subsections (1) and (2) override [section 45](#DLM412416).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 56(2)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) “sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004” for the words “subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994”“Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 56: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 56(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1531,7 +1436,7 @@ Nothing effected or authorised by this Part—
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 57: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1547,7 +1452,7 @@ If any asset or liability of the Crown is vested in the Corporation under this A
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 58: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1558,7 +1463,7 @@ If any asset or liability of the Crown is vested in the Corporation under this A
 (1) Before the vesting day,—
 
 - (a) an existing company may transfer to the Corporation a specified right or benefit under a contract or lease to which it is a party; and
-- (b) the Corporation may transfer to an existing company a specified right or benefit under a contract or lease to which it is a party, or a right or benefit transferred to it under paragraph [(a)](#DLM412463).
+- (b) the Corporation may transfer to an existing company a specified right or benefit under a contract or lease to which it is a party, or a right or benefit transferred to it under paragraph (a).
 
 (2) The transfer does not prevent the transferor from exercising or enjoying the right or benefit transferred.
 
@@ -1571,24 +1476,24 @@ If any asset or liability of the Crown is vested in the Corporation under this A
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 59: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
 <a id="DLM412465"></a>
 
-#### 60 Application of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+#### 60 Application of Privacy Act 1993
 
 (1) For the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md),—
 
 - (a) the use by the Corporation or its employees of any information gathered or held by an existing company is a directly related purpose; and
 - (b) the use by an existing company or its employees of any information gathered or held by the Corporation or another existing company is a directly related purpose.
 
-(2) Subsection [(1)](#DLM412465) is for the avoidance of doubt.
+(2) Subsection (1) is for the avoidance of doubt.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 60: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1598,7 +1503,7 @@ If any asset or liability of the Crown is vested in the Corporation under this A
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Part 7: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1608,15 +1513,15 @@ If any asset or liability of the Crown is vested in the Corporation under this A
 
 In this Part, unless the context otherwise requires,—
 
-**employment agreement** has the meaning given to it by section [5](../2000/24-employment-relations-act-2000.md#DLM58337) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+**employment agreement** has the meaning given to it by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
 **old agreement**, in relation to a transferred employee, means the employment agreement applying to him or her immediately before he or she became a transferred employee
 
-**transferred employee** means a person appointed to a position in the employment of the Corporation under section [62](#DLM412477).
+**transferred employee** means a person appointed to a position in the employment of the Corporation under [section 62](#DLM412477).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 61: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1627,11 +1532,11 @@ In this Part, unless the context otherwise requires,—
 The Corporation may appoint to a position in its employment a person who is—
 
 - (a) an employee of an existing company; or
-- (b) an employee of a department listed in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) whose chief executive is satisfied that the employee's duties are no longer to be carried out by the department but are instead to be carried out by the Corporation.
+- (b) an employee of a department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 whose chief executive is satisfied that the employee's duties are no longer to be carried out by the department but are instead to be carried out by the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 62: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1639,11 +1544,11 @@ The Corporation may appoint to a position in its employment a person who is—
 
 #### 63 Consultation
 
-The Corporation must not appoint a person to a position in its employment under section [62](#DLM412477) without first consulting the person.
+The Corporation must not appoint a person to a position in its employment under [section 62](#DLM412477) without first consulting the person.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 63: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1651,14 +1556,14 @@ The Corporation must not appoint a person to a position in its employment under 
 
 #### 64 Effect of old employment agreement
 
-Unless it provides otherwise, a transferred employee's old agreement continues to apply to him or her during the period referred to in section [65](#DLM412483), on the same terms and conditions (including its period) as if it were an employment agreement—
+Unless it provides otherwise, a transferred employee's old agreement continues to apply to him or her during the period referred to in [section 65](#DLM412483), on the same terms and conditions (including its period) as if it were an employment agreement—
 
 - (a) entered into with the Corporation, rather than the former employer; and
 - (b) binding on him or her, the Corporation, and any other party to it other than the former employer.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 64: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1666,16 +1571,16 @@ Unless it provides otherwise, a transferred employee's old agreement continues t
 
 #### 65 Period during which old agreement applies
 
-The period during which a transferred employee's old agreement continues to apply begins on his or her appointment to a position in the employment of the Corporation under section [62](#DLM412477), and ends when—
+The period during which a transferred employee's old agreement continues to apply begins on his or her appointment to a position in the employment of the Corporation under [section 62](#DLM412477), and ends when—
 
 - (a) he or she—
   - (i) ceases to be an employee of the Corporation; or
   - (ii) is appointed to some other position in the employment of the Corporation; or
-- (b) any of the conditions of employment applying to him or her under it are varied (otherwise than under section67).
+- (b) any of the conditions of employment applying to him or her under it are varied (otherwise than under [section 67](#DLM412487)).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 65: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1683,14 +1588,14 @@ The period during which a transferred employee's old agreement continues to appl
 
 #### 66 Circumstances in which new employment agreement to apply
 
-The conditions of employment of a person appointed to a position in the employment of the Corporation under section [62](#DLM412477) must be determined in accordance with his or her employment agreement with the Corporation, after—
+The conditions of employment of a person appointed to a position in the employment of the Corporation under [section 62](#DLM412477) must be determined in accordance with his or her employment agreement with the Corporation, after—
 
 - (a) he or she is appointed to some other position in the employment of the Corporation; or
-- (b) any of the conditions of employment applying to him or her under his or her old agreement are varied (otherwise than under section [67](#DLM412487)).
+- (b) any of the conditions of employment applying to him or her under his or her old agreement are varied (otherwise than under [section 67](#DLM412487)).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 66: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1698,16 +1603,16 @@ The conditions of employment of a person appointed to a position in the employme
 
 #### 67 Changes in duties or location
 
-(1) If during the period referred to in section [65](#DLM412483) there is a change to a transferred employee's duties or location arising out of his or her appointment to a position in the employment of the Corporation under section [62](#DLM412477),—
+(1) If during the period referred to in [section 65](#DLM412483) there is a change to a transferred employee's duties or location arising out of his or her appointment to a position in the employment of the Corporation under [section 62](#DLM412477),—
 
 - (a) his or her conditions of employment may be varied by agreement to reflect that change; but
 - (b) the varied conditions must be no less favourable than those he or she was entitled to under his or her old agreement.
 
-(2) Subsection [(1)](#DLM412487) overrides section64.
+(2) Subsection (1) overrides [section 64](#DLM412481).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 67: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1715,11 +1620,11 @@ The conditions of employment of a person appointed to a position in the employme
 
 #### 68 Transfer not enough to break continuous employment
 
-For the purposes of any provisions of a transferred employee's old agreement relating to continuity of service, his or her appointment to a position in the employment of the Corporation under section [62](#DLM412477) is not enough by itself to break his or her employment.
+For the purposes of any provisions of a transferred employee's old agreement relating to continuity of service, his or her appointment to a position in the employment of the Corporation under [section 62](#DLM412477) is not enough by itself to break his or her employment.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 68: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1734,7 +1639,7 @@ A transferred employee is not entitled to receive compensation for redundancy, o
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 69: inserted, on 1 July 2001, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -1742,69 +1647,33 @@ A transferred employee is not entitled to receive compensation for redundancy, o
 
 ## Schedule 1A Further provisions relating to Corporation
 
-s [3D](#DLM412023)
+[s 3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A was inserted, as from 1 July 2001, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Schedule 1A: inserted, on 1 July 2001, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Contents |  |  |  |
-| 1 | Interpretation (Repealed) |  | *Use of information* |
-|  | *Members' appointments* | 27 | Restrictions on disclosure or use of information (Repealed) |
-| 2 | Criteria for appointments (Repealed) | 28 | When member may rely on certain information and advice (Repealed) |
-| 3 | Method of appointment (Repealed) | 29 | When clause [28](#DLM412561) applies (Repealed) |
-| 4 | When appointment takes effect (Repealed) |  | *Procedure of Corporation: general* |
-| 5 | Position where concurrent office (Repealed) | 30 | Procedure generally (Repealed) |
-|  | *Term of office* |  | *Procedure of Corporation: meetings* |
-| 6 | Term of office (Repealed) | 31 | Ordinary meetings (Repealed) |
-| 7 | Restrictions on persons who may be members (Repealed) | 32 | Special meetings (Repealed) |
-| 8 | Members must consent and certify to appointment and disclose interests (Repealed) | 33 | Methods of holding meetings (Repealed) |
-|  | *Duties of members* | 34 | Quorum (Repealed) |
-| 9 | Duties of members (Repealed) | 35 | Who presides at meetings (Repealed) |
-|  | *Liability of members* | 36 | Voting at meetings (Repealed) |
-| 10 | Liability of members and committee members (Repealed) | 37 | Resolutions (Repealed) |
-|  | *Resignation and removal of members* | 38 | Method of contracting (Repealed) |
-| 11 | Resignation (Revoked) | 39 | Attorneys (Repealed) |
-| 12 | Removal from office (Repealed) |  | *Delegations* |
-|  | *Vacancies in the Corporation's membership* | 40 | Ability for Corporation to delegate functions and powers (Repealed) |
-| 13 | Effect of vacancy in membership (Repealed) | 41 | Certain powers must not be delegated |
-|  | *Remuneration* | 42 | Effect of delegation (Repealed) |
-| 14 | Remuneration of members (Repealed) | 43 | Presumption of acting in accordance with delegation (Repealed) |
-|  | *Chairperson and deputy chairperson* | 44 | Other matters relating to delegation (Repealed) |
-| 15 | Appointment (Repealed) |  | *Subsidiaries* |
-| 16 | Term of office (Repealed) | 45 | Subsidiaries (Repealed) |
-| 17 | Resignation (Repealed) |  | *Committees* |
-| 18 | Exercise of chairperson's functions, duties, and powers during vacancy, etc (Repealed) | 46 | Corporation committees (Repealed) |
-|  | *Acts not to be called into question* |  | *Employees* |
-| 19 | Acts not to be called into question (Repealed) | 47 | Appointment of chief executive (Repealed) |
-|  | *Disclosure of interest* | 48 | Appointment of other employees (Repealed) |
-| 20 | Obligation to disclose interest (Repealed) | 49 | Liability of employees (Repealed) |
-| 21 | Meaning of interested (Repealed) | 50 | Personnel policy (Repealed) |
-| 22 | Disclosure of interest (Repealed) | 51 | Equal employment opportunities (Repealed) |
-| 23 | Consequences of disclosure (Repealed) | 52 | Superannuation or retiring allowances (Repealed) |
-| 24 | Matters to be delegated to committee (Repealed) | 53 | Application of certain Acts to members and employees (Repealed) |
-| 25 | Exceptions (Repealed) | 54 | Existing Government Superannuation Fund members |
-| 26 | Effect of non-compliance (Repealed) |  |  |
-
-<a id="DLM412496"></a>
+<a id="DLM3039503"></a>
 
 #### 1 Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412498"></a>
+### Members' appointments
 
-###### Members' appointments
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412499"></a>
 
@@ -1812,7 +1681,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1824,7 +1693,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1836,7 +1705,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1848,15 +1717,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412507"></a>
+### Term of office
 
-###### Term of office
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412508"></a>
 
@@ -1864,7 +1737,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1876,7 +1749,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1888,15 +1761,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412514"></a>
+### Duties of members
 
-###### Duties of members
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412515"></a>
 
@@ -1904,15 +1781,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412517"></a>
+### Liability of members
 
-###### Liability of members
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412518"></a>
 
@@ -1920,15 +1801,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412520"></a>
+### Resignation and removal of members
 
-###### Resignation and removal of members
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412521"></a>
 
@@ -1936,7 +1821,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1948,15 +1833,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412525"></a>
+### Vacancies in Corporation's membership
 
-###### Vacancies in Corporation's membership
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412526"></a>
 
@@ -1964,15 +1853,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412528"></a>
+### Remuneration
 
-###### Remuneration
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412529"></a>
 
@@ -1980,15 +1873,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412531"></a>
+### Chairperson and deputy chairperson
 
-###### Chairperson and deputy chairperson
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412532"></a>
 
@@ -1996,7 +1893,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2008,7 +1905,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2020,7 +1917,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2032,15 +1929,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412540"></a>
+### Acts not to be called into question
 
-###### Acts not to be called into question
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412541"></a>
 
@@ -2048,15 +1949,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412543"></a>
+### Disclosure of interest
 
-###### Disclosure of interest
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412544"></a>
 
@@ -2064,7 +1969,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2076,7 +1981,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2088,7 +1993,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2100,7 +2005,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2112,7 +2017,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2124,7 +2029,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2136,15 +2041,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 26: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412558"></a>
+### Use of information
 
-###### Use of information
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412559"></a>
 
@@ -2152,7 +2061,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2164,7 +2073,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2172,19 +2081,23 @@ s [3D](#DLM412023)
 
 <a id="DLM412563"></a>
 
-#### 29 When clause [28](#DLM412561) applies
+#### 29 When clause 28 applies
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412565"></a>
+### Procedure of Corporation: General
 
-###### Procedure of Corporation: general
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412566"></a>
 
@@ -2192,15 +2105,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412568"></a>
+### Procedure of Corporation: Meetings
 
-###### Procedure of Corporation: meetings
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412569"></a>
 
@@ -2208,7 +2125,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 31: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2220,7 +2137,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2232,7 +2149,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 33: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2244,7 +2161,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 34: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2256,7 +2173,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 35: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2268,7 +2185,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 36: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2280,7 +2197,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 37: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2292,7 +2209,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 38: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2304,15 +2221,13 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 39: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412587"></a>
-
-###### Delegations
+### Delegations
 
 <a id="DLM412588"></a>
 
@@ -2320,7 +2235,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 40: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2330,17 +2245,17 @@ s [3D](#DLM412023)
 
 #### 41 Certain powers must not be delegated
 
-(1) Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Corporation must not delegate the power to grant a power of attorney.
+(1) Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, the Corporation must not delegate the power to grant a power of attorney.
 
-(2) Despite sections [73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) and [74(1)(b)(i)](../2004/115-crown-entities-act-2004.md#DLM330309) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630),—
+(2) Despite [sections 73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) and [74(1)(b)(i)](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004,—
 
 - (a) the Corporation may delegate its general power of delegation to the chief executive; but
 - (b) the chief executive may not further delegate that power.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subclause (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 41(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 41(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2350,7 +2265,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2362,7 +2277,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 43: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2374,15 +2289,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 44: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412599"></a>
+### Subsidiaries
 
-###### Subsidiaries
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412700"></a>
 
@@ -2390,16 +2309,19 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subclause (2) was to be substituted, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40). However, this amendment appears to be redundant as clause 45 had already been repealed, see above.
+- Schedule 1A clause 45: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412703"></a>
+### Committees
 
-###### Committees
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM412704"></a>
 
@@ -2407,15 +2329,13 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 46: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM412706"></a>
-
-###### Employees
+### Employees
 
 <a id="DLM412707"></a>
 
@@ -2423,7 +2343,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 47: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2435,7 +2355,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 48: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2447,7 +2367,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 49: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2459,7 +2379,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 50: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2471,7 +2391,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 51: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2483,7 +2403,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 52: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2495,7 +2415,7 @@ s [3D](#DLM412023)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 42 to 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1A clause 53: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2505,71 +2425,239 @@ s [3D](#DLM412023)
 
 #### 54 Existing Government Superannuation Fund members
 
-(1) Despite clause [53](#DLM412719), a person who, immediately before becoming an employee of the Corporation, was a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for the purposes of that Act, deemed to be employed in the Government service so long as that person continues to be an employee of the Corporation; and that Act applies to that person in all respects as if that person's service as an employee of the Corporation were Government service.
+(1) Despite [clause 53](#DLM412719), a person who, immediately before becoming an employee of the Corporation, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be employed in the Government service so long as that person continues to be an employee of the Corporation; and that Act applies to that person in all respects as if that person's service as an employee of the Corporation were Government service.
 
-(2) Nothing in subclause [(1)](#DLM412721) entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(2) Nothing in subclause (1) entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(3) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subclause [(1)](#DLM412721), **controlling authority**, in relation to that employee, means the Corporation.
+(3) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subclause (1), **controlling authority**, in relation to that employee, means the Corporation.
 
 <a id="DLM412723"></a>
 
 ## Schedule 1 Enactments amended
 
-Section [50(1)](#DLM412430)
+[s 50(1)](#DLM412430)
 
-|  |  |
-| --- | --- |
-|  |  |
-| 1941, No 25—The Rehabilitation Act 1941 (1957 Reprint, Vol 13, p 233) | The amendments specified have been incorporated in the reprinted Rehabilitation Act 1941 (1982, RS Vol 10, p 729). |
-|  |  |
-| 1953, No 94—The Maori Affairs Act 1953 (Reprinted 1968, Vol 3, p 2199) | The amendments specified have been incorporated in the reprinted Maori Affairs Act 1953 (1981, RS Vol 8, p 13). |
-| 1955, No 51—The [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (1957 Reprint, Vol 6, p 221) | The amendment specified has been incorporated in the reprinted [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (1981, RS Vol 7, p 297). |
-|  |  |
-| 1962, No 139—The Sale of Liquor Act 1962 (Reprinted 1969, Vol 4, p 2795) | The amendments specified have been incorporated in the reprinted Sale of Liquor Act 1962 (1982, RS Vol 9, p 201). |
-| 1964, No 32—The [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) | The amendments specified have been incorporated in the reprinted [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) (1984, RS Vol 16, p 139). |
-| 1971, No 51—The [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) | The amendments specified have been incorporated in the reprinted [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) (1988, RS Vol 23, p 771). |
-|  |  |
-| 1974, No 3—The Rural Banking and Finance Corporation Act 1974 | The amendments specified have been incorporated in the reprinted Rural Banking and Finance Corporation Act 1974 (1989, RS Vol 24). |
+<a id="DLM3039527"></a>
 
-<details><summary>Amendment history</summary>
+#### Family Benefits (Home Ownership) Act 1964 (1964 No 32)
 
-- Parts of this Schedule have been repealed by the following enactments:
-- repealed, as from 26 July 1974, by section 3(2)(e) Life Insurance Amendment Act 1974 (1974 No 146) so much as relates to the Life Insurance Act 1908.
-- repealed, as from 26 June 1975, by section [33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202) Ombudsmen Act 1975 (1975 No 9) so much as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
-- repealed, as from 1 April 1978, by section 163(1) Public Finance Act 1977 (1977 No 65) (Impliedly).
-- repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59) so much as relates to the Urban Renewal and Housing Improvement Act 1945.
-- repealed, as from 24 December 1986, by section [3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) Finance Act 1986 (1986 No 134) (Impliedly).
-- repealed, as from 1 April 1994, by section [14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200) so much as relates to the National Housing Commission Act 1972.
-- repealed, as from 1 April 1988, by section [88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20) (Impliedly).
+*Amendment(s) incorporated in the [Act(s)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688).*
 
-</details>
+<a id="DLM3039528"></a>
+
+#### Housing Act 1955 (1955 No 51) (1957 Reprint, Vol 6, p 221)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/51-housing-act-1955.md#DLM291039).*
+
+<a id="DLM4260404"></a>
+
+#### Life Insurance Act 1908 (1908 No 105) (1957 Reprint, Vol 8, p 336)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3039529"></a>
+
+#### Maori Affairs Act 1953 (1953 No 94) (Reprinted 1968, Vol 3, p 2199)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260405"></a>
+
+#### National Housing Commission Act 1972 (1972 No 27)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260406"></a>
+
+#### Parliamentary Commissioner (Ombudsman) Act 1962 (1962 No 10)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260407"></a>
+
+#### Public Revenues Act 1953 (1953 No 73) (Reprinted 1965, Vol 3, p 1547)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3039530"></a>
+
+#### Rehabilitation Act 1941 (1941 No 25) (1957 Reprint, Vol 13, p 233)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3039531"></a>
+
+#### Rural Banking and Finance Corporation Act 1974 (1974 No 3)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260408"></a>
+
+#### Rural Housing Act 1939 (1939 No 32) (1957 Reprint, Vol 13, p 585)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260409"></a>
+
+#### Rural Housing Amendment Act 1940 (1940 No 10) (1957 Reprint, Vol 13, pp 585, 592)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3039532"></a>
+
+#### Sale of Liquor Act 1962 (1962 No 139) (Reprinted 1969, Vol 4, p 2795)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3039533"></a>
+
+#### Stamp and Cheque Duties Act 1971 (1971 No 51)
+
+*Amendment(s) incorporated in the [Act(s)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728).*
+
+<a id="DLM4260410"></a>
+
+#### State Services Act 1962 (1962 No 132) (Reprinted 1971, Vol 4, p 2533)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4260411"></a>
+
+#### Urban Renewal and Housing Improvement Act 1945 (1945 No 17) (Reprinted 1969, Vol 4, p 3235)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM412733"></a>
 
 ## Schedule 2 Enactments repealed
 
-Section [50(2)](#DLM412430)
+[s 50(2)](#DLM412430)
 
-- 1965, No 47—The [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) (other than sections [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) and [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of that Act ).
-- 1970, No 11—The State Advances Corporation Amendment Act 1970.
-- 1972, No 104—The State Advances Corporation Amendment Act 1972.
+<a id="DLM3039534"></a>
+
+#### State Advances Corporation Act 1965 (1965 No 47)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)*)
+
+<a id="DLM3039535"></a>
+
+#### State Advances Corporation Amendment Act 1970 (1970 No 11)
+
+<a id="DLM3039536"></a>
+
+#### State Advances Corporation Amendment Act 1972 (1972 No 104)
+
+**Housing Corporation Amendment Act 1992**
+
+1992-08-18
+
+see section 1
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Housing Corporation Amendment Act 1992, and shall be read together with and deemed part of the Housing Corporation Act 1974 (hereinafter referred to as the “principal Act”).
+
+(2) Except as provided in subsections (3), (4), and (5), this Act shall come into force on the date on which it receives the Royal assent.
+
+(3) Sections 2(1), 4, 5, 8, 14, 15, and 17 shall come into force on a date to be appointed by the Governor-General by Order in Council and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(4) Section 12 shall be deemed to have come into force on 31 March 1989.
+
+(5) Section 16 shall be deemed to have come into force on 1 July 1992.
+
+#### 9 Section empowering Corporation to make loans for industry and other purposes repealed
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Notwithstanding its repeal by subsection (1), section 22 of the principal Act shall continue to apply in relation to any loan made by the Corporation before the commencement of this section.
+
+#### 10 Section empowering Corporation to give guarantees and indemnities repealed
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Notwithstanding its repeal by subsection (1), section 23 of the principal Act shall continue to apply in relation to any guarantee or indemnity given by the Corporation before the commencement of this section.
+
+#### 11 Section relating to guarantees and indemnities under Residential Tenancies Act 1986 repealed
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Notwithstanding its repeal by subsection (1), section 23A of the principal Act shall continue to apply in relation to any guarantee or indemnity given by the Corporation before the commencement of this section.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Housing Corporation Act 1974. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 6](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680)
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Housing Corporation Amendment Act 2001 (2001 No 37)
+
+Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
+
+Housing Corporation Amendment Act 1992 (1992 No 78)
+
+Housing Corporation Amendment Act 1991 (1991 No 91)
+
+State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+Housing Corporation Amendment Act 1987 (1987 No 68)
+
+Housing Corporation Act Commencement Order 1974 (SR 1974/245)
