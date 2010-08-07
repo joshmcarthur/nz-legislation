@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Community Work Centre (Matthews Avenue (Kaitaia)) Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/249/en/2002-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/249/en/2010-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2002
+**Version as at:** 7 August 2010
 
 **Former title:** Periodic Detention Centre (Matthews Avenue (Kaitaia)) Notice 1999
 
@@ -24,6 +24,7 @@ This notice is administered by the Department of Corrections.
 
 <details><summary>Amendment history</summary>
 
+- Community Work Centre (Matthews Avenue (Kaitaia)) Notice 1999: revoked, on 7 August 2010, by [clause 4](../2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md#DLM3126314) of the Community Work Centre (North Park Drive (Kaitaia)) Notice 2010 (SR 2010/224).
 - Notice name: amended, on 30 June 2002, pursuant to [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 
 </details>
@@ -94,7 +95,7 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Community Work Centre (Matthews Avenue (Kaitaia)) Notice 1999. The reprint incorporates all the amendments to the notice as at 30 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Work Centre (Matthews Avenue (Kaitaia)) Notice 1999. The reprint incorporates all the amendments to the notice as at 7 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -134,5 +135,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Community Work Centre (North Park Drive (Kaitaia)) Notice 2010 (SR 2010/224): [clause 4](../2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md#DLM3126314)
 
 Criminal Justice Act 1985 (1985 No 120): [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
