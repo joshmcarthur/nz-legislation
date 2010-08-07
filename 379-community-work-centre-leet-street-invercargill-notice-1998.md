@@ -10,9 +10,9 @@ gazetted: "1998-11-26"
 
 # Community Work Centre (Leet Street (Invercargill)) Notice 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/379/en/2002-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/379/en/2010-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2002
+**Version as at:** 7 August 2010
 
 **Former title:** Periodic Detention Centre (Leet Street (Invercargill)) Notice 1998
 
@@ -24,6 +24,7 @@ This notice is administered by the Department of Corrections.
 
 <details><summary>Amendment history</summary>
 
+- Community Work Centre (Leet Street (Invercargill)) Notice 1998: revoked, on 7 August 2010, by [clause 4](../2010/223-community-work-centre-eye-street-invercargill-notice-2010.md#DLM3124516) of the Community Work Centre (Eye Street (Invercargill)) Notice 2010 (SR 2010/223).
 - Notice name: amended, on 30 June 2002, pursuant to [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 
 </details>
@@ -91,7 +92,7 @@ Date of notification in *Gazette*: 26 November 1998.
 
 ### 1 General
 
-This is a reprint of the Community Work Centre (Leet Street (Invercargill)) Notice 1998. The reprint incorporates all the amendments to the notice as at 30 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Work Centre (Leet Street (Invercargill)) Notice 1998. The reprint incorporates all the amendments to the notice as at 7 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -131,5 +132,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Community Work Centre (Eye Street (Invercargill)) Notice 2010 (SR 2010/223): [clause 4](../2010/223-community-work-centre-eye-street-invercargill-notice-2010.md#DLM3124516)
 
 Criminal Justice Act 1985 (1985 No 120): [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
