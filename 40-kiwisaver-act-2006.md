@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 16 August 2010
 
 **Assent:** 6 September 2006
 
@@ -4394,9 +4394,9 @@ Nothing effected or authorised by the trustees of a registered superannuation sc
 
 <a id="DLM379446"></a>
 
-#### 206 Factual description of, or transmission of information about, KiwiSaver scheme not investment advice
+#### 206 Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service
 
-For the avoidance of doubt, the Crown or any other person does not give investment advice and is not an investment broker or a broker, for the purposes of the [Investment Advisers (Disclosure) Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md) if the Crown or that person—
+For the avoidance of doubt, the Crown or any other person does not perform a financial adviser service for the purposes of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) if the Crown or that person—
 
 - (a) supplies an information pack as required or authorised by this Act; or
 - (b) gives a factual description to another person of the features of a KiwiSaver scheme or of KiwiSaver schemes, (for example, information about admission as a member or termination of membership); or
@@ -4406,6 +4406,8 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <details><summary>Amendment history</summary>
 
+- Section 206 heading: amended, on 16 August 2010, by [section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 206: amended, on 16 August 2010, by [section 162(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 206: amended, on 19 December 2007, by [section 88](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107324) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -5470,9 +5472,9 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 6 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 16 August 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5482,7 +5484,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5518,6 +5520,8 @@ Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 5–6](../2009/1
 Employment Relations Amendment Act 2008 (2008 No 106): [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46, 48, 50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994)
+
+Financial Advisers Act 2008 (2008 No 91): [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
