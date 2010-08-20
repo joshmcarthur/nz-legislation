@@ -10,9 +10,9 @@ gazetted: "2009-01-22"
 
 # Financial Reporting Act (Overseas Issuers) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/2/en/2010-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/2/en/2010-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2010
+**Version as at:** 20 August 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -131,12 +131,14 @@ The [Financial Reporting Act (Overseas Issuers—United States of America) Exemp
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Specified jurisdiction** | **Overseas legislation** | **Overseas GAAP** | **Auditor report requirements** |
+| Germany | The German Commercial Code (Handelsgesetzbuch) and the German Securities Trading Act (Wertpapierhandelsgesetz) | Generally accepted accounting principles in Germany or international accounting standards (within the meaning of Regulation (EC) No 1606/2002) | Section 37v of the Securities Trading Act (Wertpapierhandelsgesetz) |
 | The Netherlands | Part 9 of Book 2 of the Civil Code of the Netherlands | International accounting standards (within the meaning of Regulation (EC) No 1606/2002) | Article 393 of Part 9 of Book 2 of the Civil Code of the Netherlands |
 | United States of America | The Securities Exchange Act of 1934 (US) and the Code of Federal Regulations (US) | Generally accepted accounting practice in the United States of America | Title 17, Part 210 of the Code of Federal Regulations (US) |
 | United Kingdom | The Companies Act 1985 (UK) and the Companies Act 2006 (UK) | Generally accepted accounting principles in the United Kingdom or international accounting standards (within the meaning of Regulation (EC) No 1606/2002) | Section 235 of the Companies Act 1985 (UK) and section 495 of the Companies Act 2006 (UK) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 20 August 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md) of the Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010 (SR 2010/248).
 - Schedule 1: amended, on 18 June 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/163-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2010.md) of the Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2010 (SR 2010/163).
 
 </details>
@@ -176,6 +178,7 @@ K Dunstan,<br>Member.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md)**
 - **Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2010.**
 - **Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2009.**
 
@@ -198,6 +201,7 @@ The Securities Commission considers it is appropriate to revoke the [Financial R
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md)**
 - **Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2010.**
 - **Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2009.**
 
@@ -209,7 +213,7 @@ Date of notification in *Gazette*: 22 January 2009.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act (Overseas Issuers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 18 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act (Overseas Issuers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 20 August 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -249,6 +253,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md) (SR 2010/248)
 
 [Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/163-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2010.md) (SR 2010/163)
 
