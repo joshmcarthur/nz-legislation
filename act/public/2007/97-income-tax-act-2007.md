@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 24 August 2010
 
 **Assent:** 1 November 2007
 
@@ -20,8 +20,6 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Inland Revenue Department
-
-The Parliament of New Zealand enacts as follows:
 
 <a id="DLM1512304"></a>
 
@@ -83534,13 +83532,19 @@ In this Act, unless the context requires otherwise,—
 
 **defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
 
-**dependent child**, for a child and for a person, means a child—
+**dependent child**, for a child and a person,—
 
-- (a) whose care is primarily the responsibility of the person; and
-- (b) who is being maintained as a member of the person’s family; and
-- (c) who is financially dependent on the person; and
-- (d) who is not a child for whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989; and
-- (e) who is not a child for whom a benefit is being paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or 29 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (a) means a child—
+  - (i) whose care is primarily the responsibility of the person; and
+  - (ii) who is maintained as a member of that person's family; and
+  - (iii) who is financially dependent on that person:
+- (b) does not include a child in relation to whom—
+  - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989:
+  - (ii) a benefit is being paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (c) despite paragraph (b)(i), includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989,—
+  - (i) of whom the person is a parent within the meaning of that Act; and
+  - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
+  - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person
 
 **deposit**—
 
@@ -87285,6 +87289,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **deductible foreign equity distribution**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(40)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derivative instrument**: inserted, on 1 April 2008, by [section 550(9)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -110112,7 +110117,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -110121,6 +110126,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220)
 
 Taxation (Budget Measures) Act 2010 (2010 No 27): [59(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [60(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107), [61(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108), [62(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109), [63(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [64(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121), [65(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122), [66(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123), [67(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124), [68(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125), [69(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126), [70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127), [71(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981128), [72(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981131), [75](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [76](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144), [77(1)-(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149), [78](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150), [79](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151), [80](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152), [81(1), (2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157), [84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164), [92](../2010/27-taxation-budget-measures-act-2010.md#DLM2981173), [94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180), [96(2)-(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182)
 
