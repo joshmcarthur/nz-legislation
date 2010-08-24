@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Income Tax Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 24 August 2010
 
 **Assent:** 20 December 1994
 
@@ -58,6 +58,7 @@ A general outline of these changes is set out in the notes at the end of this ep
 - Section MF 10(4B): substituted (with effect on 1 April 1997), on 6 October 2009, by [section 851(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179045) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 10(4C): substituted (with effect on 1 April 1997), on 6 October 2009, by [section 851(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179045) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 10(4D): substituted (with effect on 1 April 1997), on 6 October 2009, by [section 851(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179045) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **dependent child** paragraph (da): inserted, on 24 August 2010 (applying for the 1995–96 and subsequent income years and only for the purpose of validating payments of any credits of tax made under subpart KD of the Income Tax Act 1994 in relation to any of those income years), by [section 5(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170214) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section OB 1 **expenditure on account of an employee** paragraph (e): added (with effect on 1 October 2001), on 6 October 2009, by [section 852(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401885) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **monetary remuneration** paragraph (a): amended (with effect on 1 October 2001), on 6 October 2009, by [section 852(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401885) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **Niue International Trust Fund**: inserted, on 19 December 2007, by [section 288(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172297) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -350,7 +351,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 19 December 2007.
+This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 19 December 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -359,6 +360,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 5](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170214)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [section 164](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226714)
 
