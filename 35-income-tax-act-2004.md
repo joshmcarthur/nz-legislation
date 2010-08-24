@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2009-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2009
+**Version as at:** 24 August 2010
 
 **Assent:** 7 May 2004
 
@@ -24,8 +24,6 @@ A general outline of these changes is set out in the notes at the end of this ep
 - Income Tax Act 2004: repealed, on 1 April 2008, by [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
-
-The Parliament of New Zealand enacts as follows:
 
 <a id="DLM245345"></a>
 
@@ -61755,6 +61753,10 @@ but does not include the Auckland Regional Transport Authority (as established b
 - (b) who is being maintained as a member of the person's family; and
 - (c) who is financially dependent on the person; and
 - (d) who is not a child for whom payments are being made under section [363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
+- (da) despite paragraph (d), who is a child or a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989)—
+  - (i) of whom the person is a parent within the meaning of that Act; and
+  - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
+  - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person; and
 - (e) who is not a child for whom a benefit is being paid under section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **deposit**—
@@ -66872,6 +66874,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **creditable membership** paragraph (b)(i): substituted (with effect on 1 July 2007), on 6 October 2009, by [section 844(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **creditable membership** paragraph (c): added (with effect on 1 July 2007), on 7 December 2009, by [section 162(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226692) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 **debt security**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **dependent child** paragraph (da): inserted, on 24 August 2010 (applying for the 2005–06 and later income years and only for the purpose of validating payments of credits of tax made under subpart KD of the Income Tax Act 2004 made in relation to any of those income years), by [section 6(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170217) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section OB 1 **derivative instrument**: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 844(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **elected period**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11).
@@ -81765,13 +81768,15 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 6](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170217)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 149–163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226674)
 
