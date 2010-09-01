@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2008-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2010-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2008
+**Version as at:** 1 September 2010
 
 Silvia Cartwright, Governor-General
 
@@ -71,10 +71,10 @@ These rules come into force on 10 December 2001.
 **exhibit**—
 
 - (a) includes all books, papers, video and audio tapes, documents, and all other property, matters, and things connected with the proceedings against any appellant that—
-  - (i) were received in the Trial Court when the appellant was committed for trial or for sentence; or
+  - (i) were received in the trial court when the appellant was committed for trial or for sentence; or
   - (ii) have been produced or used in evidence in the proceedings; and
 - (b) includes any written statement given to the Judge by the appellant; but
-- (c) does not include original depositions not used at trial or an indictment or plea filed in the Trial Court
+- (c) does not include original depositions not used at trial or an indictment or plea filed in the trial court
 
 **extended supervision order appeal** means an appeal under [section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657) of the Parole Act 2002 against a decision or order made by a sentencing court under [section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630), [section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644), or [section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646) of that Act
 
@@ -105,7 +105,7 @@ These rules come into force on 10 December 2001.
 
 **summary proceedings appeal** means an appeal under [section 144](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957; and includes an appeal under [section 69(1)(p)](../../../act/public/1999/55-extradition-act-1999.md#DLM26748) of the Extradition Act 1999
 
-**Trial Court** means a District Court or the High Court, as the case may require
+**trial court** means a District Court or the High Court, as the case may require
 
 **Trial Judge** includes a sentencing Judge
 
@@ -481,29 +481,28 @@ SR 1997/168 r 17
 
 #### 12A Complaint against trial counsel
 
-(1) If a ground of appeal is that there was a miscarriage of justice because of the conduct of the appellant's counsel at the trial or sentencing, particulars of the conduct concerned must be given in—
+(1) If a ground of appeal is that there was a miscarriage of justice because of the conduct of the appellant's counsel at the trial or sentencing (**trial counsel**), particulars of the conduct concerned must be given in—
 
 - (a) the notice of appeal; or
-- (b) a memorandum to be filed and served by the appellant within 30 working days of filing the notice of appeal.
+- (b) a memorandum to be filed and served by the appellant within 30 working days after filing the notice of appeal.
 
-(2) The appellant must, within 30 working days of filing notice of appeal,—
+(2) The appellant must, within 30 working days after filing the notice of appeal, file and serve on the prosecutor any affidavits that relate to the ground of appeal.
 
-- (a) provide to the prosecutor a written waiver of privilege addressed to the appellant's counsel at the trial or sentencing; and
-- (b) file and serve on the prosecutor any affidavits that relate to the ground of appeal.
+(3) The prosecutor must file and serve any affidavit in reply within 15 working days after the service of the appellant's affidavit.
 
-(3) If the appellant considers that a waiver of privilege is inappropriate, the appellant may apply for an exemption from subclause (2)(a) and the court, if it considers that an exemption is appropriate, may grant it.
+(4) A party who wishes to cross-examine a deponent who has sworn an affidavit on behalf of the other party must, within 15 working days after service of the affidavit, file and serve on the other party a notice of cross-examination specifying the deponent the party wishes to cross-examine.
 
-(4) The prosecutor must file and serve any affidavit in reply within 15 working days after service of the appellant's affidavit.
+(5) A party on whom a notice is served under subclause (4) must—
 
-(5) *\[Revoked\]*
+- (a) immediately advise the deponent that he or she is required for cross-examination; and
+- (b) advise the deponent of the hearing date of the appeal as soon as it is known; and
+- (c) ensure that the deponent is present at the hearing for cross-examination.
 
-(6) *\[Revoked\]*
+(6) If the appellant wishes to waive privilege under [section 65](../../../act/public/2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 in respect of communications between the appellant and trial counsel, the appellant must, within 30 working days after filing the notice of appeal, provide to the prosecutor a written waiver of privilege in respect of all communications of that kind.
 
 <details><summary>Amendment history</summary>
 
-- Rule 12A: inserted, on 1 May 2005, by [rule 9](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320390) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
-- Rule 12A(5): revoked, on 17 April 2008, by [rule 10](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212427) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-- Rule 12A(6): revoked, on 17 April 2008, by [rule 10](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212427) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 12A: substituted, on 1 September 2010, by [rule 4](../2010/214-court-of-appeal-criminal-amendment-rules-2010.md#DLM3125915) of the Court of Appeal (Criminal) Amendment Rules 2010 (SR 2010/214).
 
 </details>
 
@@ -633,9 +632,9 @@ SR 1997/168 r 18
 
 <a id="DLM96200"></a>
 
-#### 16 Trial Court may direct delivery of documents, etc
+#### 16 Trial court may direct delivery of documents, etc
 
-(1) A Judge of the Trial Court may direct that a document, exhibit, or other thing be delivered out of the Trial Court to any person the Judge considers entitled to delivery, and the Judge may make delivery subject to any conditions he or she thinks fit.
+(1) A Judge of the trial court may direct that a document, exhibit, or other thing be delivered out of the trial court to any person the Judge considers entitled to delivery, and the Judge may make delivery subject to any conditions he or she thinks fit.
 
 (2) However, subclause (1) does not apply to property that could be made subject to an order under [section 404](../../../act/public/1961/43-crimes-act-1961.md#DLM332179) of the Act (which relates to orders for the restitution of property).
 
@@ -643,9 +642,9 @@ SR 1997/168 r 9
 
 <a id="DLM96201"></a>
 
-#### 17 Court of Appeal may request Trial Court to provide report
+#### 17 Court of Appeal may request trial court to provide report
 
-(1) In any proceeding under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act, the Registrar must, if the Court of Appeal or a Judge of the Court of Appeal so directs, request the Judge of the Trial Court to provide the Court of Appeal with a report in writing setting out his or her opinion about the case generally or about any particular point arising in the proceeding.
+(1) In any proceeding under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act, the Registrar must, if the Court of Appeal or a Judge of the Court of Appeal so directs, request the Judge of the trial court to provide the Court of Appeal with a report in writing setting out his or her opinion about the case generally or about any particular point arising in the proceeding.
 
 (2) The Registrar must disclose the report—
 
@@ -927,7 +926,7 @@ A hearing on the papers under [section 392A(1)](../../../act/public/1961/43-crim
 (7) The Registrar must immediately after the delivery time, or in the case of a judgment delivered orally as soon as practicable after the judgment is transcribed, post a copy of the judgment to—
 
 - (a) any party who has given an address for service but who has not made a request under subclause (6); and
-- (b) if appropriate, the Registrar of the Trial Court; and
+- (b) if appropriate, the Registrar of the trial court; and
 - (c) if appropriate and if the party is in custody, the Custody Manager of the relevant prison and the Department of Corrections.
 
 (8) A failure by the Registrar to comply with subclause 4(b), 5(b), (6) or (7) does not affect the validity of the judgment or its delivery time.
@@ -1032,7 +1031,7 @@ The chief executive must, in relation to an extended supervision order appeal,�
 
 #### 37 Payment received under fine must be retained until appeal decided
 
-(1) A person who lawfully receives a fine paid by a person sentenced on conviction to payment of a fine must retain the fine until the Registrar of the Trial Court is notified of the Court of Appeal's decision on any related appeal.
+(1) A person who lawfully receives a fine paid by a person sentenced on conviction to payment of a fine must retain the fine until the Registrar of the trial court is notified of the Court of Appeal's decision on any related appeal.
 
 (2) An appellant who is in custody in default of payment of a fine must be treated for the purposes of [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act and these rules as a person sentenced to imprisonment.
 
@@ -1048,9 +1047,9 @@ SR 1997/168 r 33
 
 <a id="DLM96248"></a>
 
-#### 39 Trial Court Judge may give directions concerning order to pay prosecution costs, etc
+#### 39 Trial court Judge may give directions concerning order to pay prosecution costs, etc
 
-A Judge of the Trial Court may give any directions that he or she considers proper concerning—
+A Judge of the trial court may give any directions that he or she considers proper concerning—
 
 - (a) the suspension, pending appeal, of any order made under [section 4](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385048) of the Costs in Criminal Cases Act 1967; or
 - (b) any consequence flowing from a conviction.
@@ -1714,7 +1713,7 @@ Date of notification in *Gazette*: 20 March 2008.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Criminal) Rules 2001. The reprint incorporates all the amendments to the rules as at 17 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (Criminal) Rules 2001. The reprint incorporates all the amendments to the rules as at 1 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1754,6 +1753,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Criminal) Amendment Rules 2010](../2010/214-court-of-appeal-criminal-amendment-rules-2010.md#DLM3125908) (SR 2010/214)
 
 [Court of Appeal (Criminal) Amendment Rules 2008](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212400) (SR 2008/73)
 
