@@ -10,15 +10,21 @@ gazetted: "2005-09-15"
 
 # Securities Act (Loan and Building Society) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/271/en/2005-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/271-securities-act-loan-and-building-society-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/271/en/2010-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2005
+**Version as at:** 1 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Loan and Building Society) Exemption Notice 2005: expired, on 1 September 2010, by [clause 3](#DLM352047).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -123,7 +129,7 @@ Date of notification in *Gazette*: 15 September 2005.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Loan and Building Society) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 16 September 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Loan and Building Society) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -163,3 +169,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Loan and Building Society) Exemption Notice 2005 (SR 2005/271): [clause 3](#DLM352047)
