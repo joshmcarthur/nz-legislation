@@ -10,9 +10,9 @@ gazetted: "2007-03-22"
 
 # United Nations Sanctions (Iran) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/74/en/2008-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/74/en/2010-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2008
+**Version as at:** 2 September 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The United Nations Sanctions (Iran) Regulations 2007 are administered by the Ministry of Foreign Affairs and Trade.
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Iran) Regulations 2007: revoked, on 2 September 2010, by [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) of the United Nations Sanctions (Iran) Regulations 2010 (SR 2010/264).
+
+</details>
 
 Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
 
@@ -479,7 +485,7 @@ Date of notification in *Gazette*: 22 March 2007.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Iran) Regulations 2007. The reprint incorporates all the amendments to the United Nations Sanctions (Iran) Regulations 2007 as at 18 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Iran) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 2 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -519,6 +525,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+United Nations Sanctions (Iran) Regulations 2010 (SR 2010/264): [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md)
 
 [United Nations Sanctions (Iran) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) (SR 2008/261)
 
