@@ -10,9 +10,9 @@ gazetted: "2002-09-30"
 
 # Securities Act (Group Investment Index Funds) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/316/en/2007-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/316/en/2010-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2007
+**Version as at:** 3 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -67,12 +67,21 @@ This notice expires on the close of 30 September 2012.
 
 **fund** means a Group Investment Fund established under [section 29](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381491) of the Trustee Companies Act 1967, or under [section 63](../../../act/public/2001/100-public-trust-act-2001.md#DLM123779) of the Public Trust Act 2001, that is—
 
-- (a) a passive index fund in that it is required under the terms of its trust deed or the terms of the offer of specified participatory securities to hold securities as near as practically possible to the securities' proportions in an index; and
+- (a) a passive index fund, in that it is required, under the terms of its trust deed or the terms of the offer of specified participatory securities, to hold securities as near as practically possible to the securities' proportions in an index and includes a passive index fund that is permitted, under the terms of its trust deed or the terms of the offer of specified participatory securities, to lend securities; and
 - (b) named in [Schedule 2](#DLM1040311)
+
+**lend** means to lend securities in accordance with—
+
+- (a) the rules of a settlement system; and
+- (b) a process that—
+  - (i) is fully, or predominantly, automated; and
+  - (ii) involves no discretion on the part of the persons referred to in [clause 5](#DLM162847)
 
 **NZX** means New Zealand Exchange Limited
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+**settlement system** means a settlement system that is declared to be a designated settlement system under [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989
 
 **specified participatory security** means a participatory security—
 
@@ -90,8 +99,10 @@ This notice expires on the close of 30 September 2012.
 
 <details><summary>Amendment history</summary>
 
-- Clause 4(1) **fund**: substituted, on 28 September 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007 (SR 2007/301).
+- Clause 4(1) **fund**: substituted, on 3 September 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
+- Clause 4(1) **lend**: inserted, on 3 September 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
 - Clause 4(1) **NZX**: inserted, on 11 June 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/172-securities-act-group-investment-index-funds-exemption-amendment-notice-2004.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2004 (SR 2004/172).
+- Clause 4(1) **settlement system**: inserted, on 3 September 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
 
 </details>
 
@@ -300,9 +311,9 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Group Investment Index Funds) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 28 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Group Investment Index Funds) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 3 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -312,7 +323,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -340,6 +351,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) (SR 2010/301)
 
 [Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) (SR 2007/301)
 
