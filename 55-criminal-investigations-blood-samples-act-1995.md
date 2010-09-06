@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2010-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 6 September 2010
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -84,6 +84,8 @@ An Act—
 
 **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means, approved for the purpose under [section 4B(1)(b)](#DLM369031)
 
+**charged**, in relation to a person, means that an information charging the person with an offence has been filed in a District Court or Youth Court and a summons or warrant to arrest the person has been issued in respect of the offence charged
+
 **child** means a person of or over the age of 10 years but under the age of 14 years
 
 **Commissioner** means the Commissioner of Police
@@ -123,13 +125,7 @@ and **convicted** has a corresponding meaning
 
 **forensic comparison** means the comparison of a DNA profile stored in a DNA profile databank with another DNA profile, where that comparison is undertaken for the purpose of confirming or disproving the involvement of any person in the commission of an offence
 
-**independent adult**, in relation to a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a [Part 2A](#DLM369225) request and who has elected to take a buccal sample himself or herself, means,—
-
-- (a) if a parent or other person having the care of the suspect is present under [section 50(1)(b)](#DLM369558), that parent or person; or
-- (b) if a person referred to in paragraph (a) is not present but the suspect or, if [section 50(3)](#DLM369558) applies, the suspect’s parent or other person having care of the suspect, has chosen to have a lawyer or other person present under section 50(1)(a), that lawyer or other person; or
-- (c) if none of the persons referred to in paragraphs (a) and (b) is present, any person of or over the age of 17 years, who must not be a constable or a Police employee who is not a constable—
-  - (i) chosen by the suspect; or
-  - (ii) if the suspect fails or refuses to choose, chosen by a constable
+**independent adult** has the meaning given to it in section 2A
 
 **indictable offence** has the same meaning as it has in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
@@ -149,6 +145,8 @@ and **convicted** has a corresponding meaning
 
 **Part 2A request** means a request made under [section 24D](#DLM369231)
 
+**Part 2B temporary databank** means a database maintained under [section 24O](#DLM3219806)
+
 **Part 3 order** means an order made by a Judge requiring a bodily sample to be taken pursuant to a databank compulsion notice
 
 **prison officer** means an officer as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
@@ -157,8 +155,9 @@ and **convicted** has a corresponding meaning
 
 - (a) an offence against any of the provisions listed in [Part 1](#DLM369881) of the Schedule; or
 - (b) an offence against any of the provisions listed in [Part 2](#DLM369886) of the Schedule; or
-- (c) an attempt to commit an offence against any of the provisions listed in [Part 1](#DLM369881) or [Part 2](#DLM369886) of the Schedule if the offence is not itself specified as an attempt; or
-- (d) conspiring with any person to commit an offence against any of the provisions listed in [Part 1](#DLM369881) or [Part 2](#DLM369886) of the Schedule if the offence is not itself specified as a conspiracy; or
+- (ba) an offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule; or
+- (c) an attempt to commit an offence against any of the provisions listed in [Part 1](#DLM369881), [2](#DLM369886), or [3](#DLM3222222) of the Schedule if the offence is not itself specified as an attempt; or
+- (d) conspiring with any person to commit an offence against any of the provisions listed in [Part 1](#DLM369881), [2](#DLM369886), or [3](#DLM3222222) of the Schedule if the offence is not itself specified as a conspiracy; or
 - (e) an offence punishable by a term of imprisonment of 7 years or more; or
 - (f) an attempt to commit an offence of the kind referred to in paragraph (e); or
 - (g) conspiring with any person to commit an offence of the kind referred to in paragraph (e)
@@ -192,9 +191,13 @@ whichever is the later
 
 **suspect request** means a request made pursuant to [section 6](#DLM369042)
 
+**triggering offence** means the particular offence that has triggered the authority to take a bodily sample under [section 24J](#DLM3219801) or, as the case may be, [section 24K](#DLM3219802) in a given case
+
 **venous sample** means a sample of venous blood taken in accordance with normal medical procedures
 
-**video record** has the same meaning as in [section 4](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006.
+**video record** has the same meaning as in [section 4](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
+
+**young person** means a person of or over 14 years of age but under 17 years of age.
 
 (2) For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
@@ -205,6 +208,7 @@ whichever is the later
 - Section 2(1) **blood sample** or **sample**: repealed, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **bodily sample** or **sample**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **buccal sample**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) **charged**: inserted, on 6 September 2010, by [section 4(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **child**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **compulsion order**: amended, on 15 April 2004, by [section 5(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **conviction** paragraph (c): amended, on 1 September 2004, by [section 50(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -214,22 +218,50 @@ whichever is the later
 - Section 2(1) **databank compulsion order**: repealed, on 15 April 2004, by [section 5(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **detained under a sentence of imprisonment**: inserted, on 15 April 2004, by [section 5(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 2(1) **independent adult**: inserted, on 15 April 2004, by [section 5(6)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 2(1) **independent adult** paragraph (c): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **independent adult** paragraph (c): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **independent adult** paragraph (c)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **independent adult**: substituted, on 6 September 2010, by [section 4(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **parent** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **parent** paragraph (c): amended, on 15 April 2004, by [section 5(8)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **Part 2A request**: inserted, on 15 April 2004, by [section 5(9)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) **Part 2B temporary databank**: inserted, on 6 September 2010, by [section 4(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **Part 3 order**: inserted, on 15 April 2004, by [section 5(9)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **prison officer**: substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **relevant offence**: substituted, on 15 April 2004, by [section 5(10)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) **relevant offence** paragraph (ba): inserted, on 6 September 2010, by [section 4(4)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) **relevant offence** paragraph (c): amended, on 6 September 2010, by [section 4(5)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) **relevant offence** paragraph (d): amended, on 6 September 2010, by [section 4(5)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **suitably qualified person**: inserted, on 15 April 2004, by [section 5(11)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **suitably qualified person** paragraph (a)(ii): amended, on 15 December 2005, by [section 3](../2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361190) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Section 2(1) **triggering offence**: inserted, on 6 September 2010, by [section 4(6)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **video record**: added, on 27 March 2008, by [section 4](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209407) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
+- Section 2(1) **young person**: added, on 6 September 2010, by [section 4(6)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3218120"></a>
+
+#### 2A Meaning of independent adult
+
+For the purpose of this Act, **independent adult**,—
+
+- (a) in relation to a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a [Part 2A](#DLM369225) request and who has elected to take a buccal sample himself or herself, means,—
+  - (i) if a parent or other person having the care of the suspect is present under [section 50(1)(b)](#DLM369558), that parent or person; or
+  - (ii) if a person referred to in subparagraph (i) is not present but the suspect, or, if [section 50(3)](#DLM369558) applies, the suspect's parent or other person having care of the suspect, has chosen to have a lawyer or other person present under section 50(1)(a), that lawyer or other person; or
+  - (iii) if none of the persons referred to in subparagraphs (i) and (ii) is present, any person of or over the age of 17 years, who must not be a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008,—
+    - (A) chosen by the suspect; or
+    - (B) if the suspect fails or refuses to choose, chosen by a constable:
+- (b) in relation to a young person from whom a bodily sample is being taken under [Part 2B](#DLM3219800), means—
+  - (i) if a parent or other person having the care of the young person is present under [section 50A(2)(b)](#DLM3220311), that parent or person; or
+  - (ii) if a person referred to in subparagraph (i) is not present but the young person, or, if [section 50A(4)](#DLM3220311) applies, the young person's parent or other person having care of the young person has chosen to have a lawyer or other person present under section 50A(2)(a), that lawyer or other person; or
+  - (iii) if none of the persons referred to in subparagraphs (i) and (ii) is present, any person of or over the age of 17 years, who must not be a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008,—
+    - (A) chosen by the young person; or
+    - (B) if the young person fails or refuses to choose, chosen by a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 6 September 2010, by [section 5](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829239) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -359,6 +391,18 @@ Subject to [section 72](#DLM369832), in any criminal investigation in respect of
 - Section 5 heading: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 5: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+</details>
+
+<a id="DLM3218129"></a>
+
+#### 5A Relationship to Part 2B
+
+The authority in this Part to take, or order the taking of, a bodily sample from a person in respect of an offence is not limited by the fact that a bodily sample has been taken from that person under [Part 2B](#DLM3219800) (whether in respect of that offence or a different offence).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 6 September 2010, by [section 6](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829243) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -1169,6 +1213,200 @@ If a buccal sample is taken as a result of a Part 2A request, the Police must en
 
 </details>
 
+<a id="DLM3219800"></a>
+
+## Part 2B Taking bodily sample from person arrested or intended to be charged with relevant offence
+
+<details><summary>Amendment history</summary>
+
+- Part 2B: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219801"></a>
+
+#### 24J Authority to take bodily sample from person of or over 17 years arrested or intended to be charged with relevant offence
+
+(1) A constable may require a person who is of or over the age of 17 years to give a bodily sample if either—
+
+- (a) the person is in the lawful custody of the Police and being detained for committing a relevant offence and is at a Police station or at any other place being used for Police purposes; or
+- (b) a constable has good cause to suspect the person of committing a relevant offence and intends to bring proceedings against the person in respect of that offence by way of summons.
+
+(2) The sample must be taken in accordance with the procedures set out in [Part 4](#DLM369527).
+
+(3) If subsection (1)(b) applies, a constable may detain the person at any place—
+
+- (a) in order for the bodily sample to be taken; and
+- (b) only for the period necessary in order for the bodily sample to be taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 24J: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219802"></a>
+
+#### 24K Authority to take bodily sample from young person arrested or intended to be charged with relevant offence
+
+(1) A constable may require a young person to give a bodily sample if either—
+
+- (a) the person has been arrested for a relevant offence; or
+- (b) a constable has good cause to suspect the person of committing a relevant offence and intends to bring proceedings against the person in respect of that offence by way of summons.
+
+(2) The sample must be taken in accordance with the procedures set out in [Part 4](#DLM369527).
+
+(3) If subsection (1)(b) applies, a constable may detain the person at any place—
+
+- (a) in order for the bodily sample to be taken; and
+- (b) only for the period necessary in order for the bodily sample to be taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 24K: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219803"></a>
+
+#### 24L Relationship to Part 2
+
+Nothing in [Part 2](#DLM369033) limits the authority to take a bodily sample conferred by [section 24J](#DLM3219801) or [24K](#DLM3219802).
+
+<details><summary>Amendment history</summary>
+
+- Section 24L: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219804"></a>
+
+#### 24M Information to be given to person
+
+If a constable proposes to require a person to give a bodily sample under [section 24J](#DLM3219801) or [24K](#DLM3219802), the constable must—
+
+- (a) hand to the person a written notice containing the particulars specified in [section 24N](#DLM3219805); and
+- (b) inform the person in a manner and in language that the person is likely to understand—
+  - (i) what the triggering offence is; and
+  - (ii) of the effect of [sections 24P](#DLM3219807) and [24R](#DLM3219809); and
+  - (iii) of the effect of sections [48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A,](#DLM3220311) and [54A](#DLM3220352); and
+  - (iv) that the sample will be analysed; and
+  - (v) that a DNA profile derived from the sample cannot be used as evidence in criminal proceedings; and
+  - (vi) of the effect of [section 26(ab) and (ac)](#DLM369247); and
+  - (vii) of the effect of [section 60A](#DLM3220357).
+
+<details><summary>Amendment history</summary>
+
+- Section 24M: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219805"></a>
+
+#### 24N Form and content of notice
+
+A notice given under [section 24M](#DLM3219804)—
+
+- (a) must be in the prescribed form; and
+- (b) must contain the following particulars:
+  - (i) a reference to the triggering offence:
+  - (ii) a statement of the effect of [sections 24P](#DLM3219807) and [24R](#DLM3219809):
+  - (iii) a summary of the provisions of sections [48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A,](#DLM3220311) and [54A](#DLM3220352) relating to the procedure for taking the sample:
+  - (iv) a summary of the provisions of [sections 55](#DLM369580), [56](#DLM369582), and [56A](#DLM369584) relating to the procedures for the analysis of the sample and the disclosure of the results of the analysis:
+  - (v) a statement of the effect of [section 26(ab) and (ac)](#DLM369247):
+  - (vi) a reference to the provisions of [section 60A](#DLM3220357) relating to the destruction of the sample and of any information derived from any analysis of the sample:
+  - (vii) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 24N: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219806"></a>
+
+#### 24O Part 2B temporary databank
+
+There may be maintained (whether in computerised form or otherwise), by or on behalf of the Police, a database of DNA profiles derived from bodily samples taken under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 24O: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219807"></a>
+
+#### 24P Information that may be kept on Part 2B temporary databank
+
+A DNA profile derived from a bodily sample taken under this Part may be stored on a Part 2B temporary databank only if—
+
+- (a) the person from whom the bodily sample was taken has been charged with the triggering offence, or a related relevant offence; and
+- (b) circumstances have not yet arisen where—
+  - (i) records of the DNA profile must be destroyed under [section 60A](#DLM3220357); or
+  - (ii) the DNA profile may be stored on a DNA profile databank under [section 26(ab) or (ac)](#DLM369247).
+
+<details><summary>Amendment history</summary>
+
+- Section 24P: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219808"></a>
+
+#### 24Q Removal of DNA profiles from Part 2B temporary databank
+
+When either of the circumstances in [section 24P(b)(i) or (ii)](#DLM3219807) has arisen in relation to a DNA profile, the DNA profile must be removed from the Part 2B temporary databank.
+
+<details><summary>Amendment history</summary>
+
+- Section 24Q: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219809"></a>
+
+#### 24R Access to and disclosure of information on Part 2B temporary databank
+
+(1) Subject to subsections (2) to (5), no person may have access to any information stored on a Part 2B temporary databank, and no person may disclose any of that information, except for 1 or more of the following purposes:
+
+- (a) to compare with unidentified DNA information obtained from the scenes of offences under investigation or otherwise in respect of which a conviction or further conviction is yet to be obtained, for the purpose of a criminal investigation by the Police into the triggering offence or any other offence:
+- (b) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the person to whom the information relates:
+- (c) for the purpose of administering the Part 2B temporary databank.
+
+(2) For the purposes of subsection (1)(a), DNA information is unidentified if no Police investigation has established the particular person to whom the DNA information relates.
+
+(3) Nothing in this section applies in relation to information that does not identify any person.
+
+(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to investigate any complaint made under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+(5) Nothing in this section prohibits access to, or the disclosure of, any information for the purposes of—
+
+- (a) any application for a compulsion order; or
+- (b) the issuing of a databank compulsion notice or the making of a [Part 3](#DLM369243) order; or
+- (c) the prosecution of an offence against [section 77(2)](#DLM369854).
+
+<details><summary>Amendment history</summary>
+
+- Section 24R: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219810"></a>
+
+#### 24S Access to and use of bodily samples taken under this Part
+
+No person may have access to, and no person may use, any bodily sample taken from any person under this Part except for the purpose of deriving from that sample a DNA profile—
+
+- (a) for the purposes of this Part; and
+- (b) where applicable, for storage on a DNA profile databank in accordance with [section 26(ab) or (ac)](#DLM369247).
+
+<details><summary>Amendment history</summary>
+
+- Section 24S: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
 <a id="DLM369243"></a>
 
 ## Part 3 DNA profile databank
@@ -1191,17 +1429,99 @@ There may be maintained (whether in computerised form or otherwise), by or on be
 
 #### 26 Information that may be kept on DNA profile databank
 
-Subject to [sections 60](#DLM369599) and [62](#DLM369806), the following information may be stored on a DNA profile databank:
+Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), the following information may be stored on a DNA profile databank:
 
 - (a) any DNA profile derived from a bodily sample taken from any person pursuant to [Part 2](#DLM369033), where—
   - (i) that person is convicted of the offence in respect of which the sample is taken, or of a related offence, (unless the conviction is subsequently quashed); and
   - (ii) the offence of which the person is convicted is a relevant offence:
+- (ab) any DNA profile derived from a bodily sample taken from a person under [Part 2B](#DLM3219800) if—
+  - (i) that person is convicted of the triggering offence, or of a related relevant offence (unless the conviction is subsequently quashed); and
+  - (ii) the offence of which the person is convicted is a relevant offence; and
+  - (iii) in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or a Youth Court makes an order under [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989:
+- (ac) any DNA profile derived from a bodily sample taken from a young person under [Part 2B](#DLM3219800) if—
+  - (i) a Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the information relating to the offence after finding that the offence was proved; and
+  - (ii) the offence in relation to which the order was made is a relevant offence, or a related offence:
 - (b) subject to [section 36](#DLM369278), any DNA profile derived from a bodily sample taken from any person pursuant to this Part.
 
 <details><summary>Amendment history</summary>
 
+- Section 26: amended, on 6 September 2010, by [section 8(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 26(ab): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ac): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+</details>
+
+<a id="DLM3219862"></a>
+
+#### 26A Removal of certain DNA profiles from DNA profile databank
+
+(1) A DNA profile stored on a DNA profile databank must be removed from the databank and destroyed before the expiry of all fixed periods (**retention periods**) specified in subsection (4) that apply to the storage of the profile.
+
+(2) In the case of a person's DNA profile stored under [section 26(a) or (ab)](#DLM369247), the storage of the profile is subject to subsection (4) if—
+
+- (a) the person was a young person on the date of the offence; and
+- (b) any of the following applies:
+  - (i) a Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
+  - (ii) a Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 but no court imposed a sentence of imprisonment for the offence; or
+  - (iii) a District Court (rather than a Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
+
+(3) In the case of a profile stored under [section 26(ac)](#DLM369247), the storage of the profile is subject to subsection (4) if—
+
+- (a) the person was a young person on the date of the offence; and
+- (b) a Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the information relating to the offence after finding that the offence was proved.
+
+(4) The retention periods and effect of certain subsequent offences are as follows:
+
+| **Sentence or order** | **Retention period for order or conviction** | **Retention period for subsequent offence** |
+| --- | --- | --- |
+| [Section 26(a) or (ab)](#DLM369247): [section 283(a) to (n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by a Youth Court | 10 years after date of that [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by a Youth Court but no imprisonment | 10 years after date of [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): convicted by a District Court but no imprisonment | 10 years after date of conviction | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(ac)](#DLM369247): [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order made after offence proved | 4 years after date of [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order | If a [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order is subsequently made during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
+|  |  | If the person is subsequently convicted by a District Court without imprisonment during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
+|  |  | If another [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 4-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the first 4-year period. |
+
+(5) A person's DNA profile stored under [section 26](#DLM369247) may, unless otherwise provided by this Act, be stored indefinitely on a DNA profile databank if any of the following apply:
+
+- (a) if the profile is stored in relation to an offence and a court imposes a sentence of imprisonment for the offence:
+- (b) if the profile is stored in relation to an offence and a retention period initially applies to the offence and, during that period, a subsequent order or conviction is made or entered against the person that is not specifically provided for in the third column of the table in subsection (4):
+
+  **Example**
+
+  **Examples**
+
+  During a 10-year period for a section 283 order, another section 283 order is made against the person or a conviction (with or without imprisonment) is entered against the person by any court.
+
+  During a 10-year period for a conviction by a District Court, a section 283 order is made against the person or another conviction (with or without imprisonment) is entered against the person by any court.
+
+  During a 4-year retention period for a section 282 order, 2 further section 282 orders are made against the person.
+
+- (c) in any other case (whether the person is a young person or of or over the age of 17 years), no fixed retention period is specified by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3219865"></a>
+
+#### 26B Certain young persons may apply for removal of DNA profiles from DNA profile databank
+
+(1) This section applies to a person if,—
+
+- (a) before the commencement of this section,—
+  - (i) a DNA profile of the person was taken and stored on a DNA databank under [Part 2](#DLM369033) when the person was a young person; and
+  - (ii) a Youth Court made an order in relation to the person under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) or [283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
+- (b) within 10 years after the date of that order, the person is not convicted of an imprisonable offence.
+
+(2) The person’s DNA profile must be removed from the DNA databank and destroyed if the person applies in writing to the Commissioner requesting the removal of the profile.
+
+<details><summary>Amendment history</summary>
+
+- Section 26B: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2049,11 +2369,12 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 </details>
 
-### Attendance for purpose of taking bodily sample
+### Attendance for purpose of taking bodily sample: Compulsion order or databank compulsion notice
 
 <details><summary>Amendment history</summary>
 
 - Heading: substituted, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Heading: amended, on 6 September 2010, by [section 10](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829262) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2262,7 +2583,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 <a id="DLM369552"></a>
 
-#### 48 Method by which bodily sample may be taken
+#### 48 Method by which bodily sample may be taken: samples under Parts 2, 2A, and 3
 
 (1) If a bodily sample is being taken as a result of a [Part 2A](#DLM369225) request, it may only be taken by way of a buccal sample.
 
@@ -2295,9 +2616,36 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 <details><summary>Amendment history</summary>
 
 - Section 48: substituted, on 15 April 2004, by [section 25](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222142) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 48 heading: amended, on 6 September 2010, by [section 11](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829263) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 48(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 48(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 48(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM3219898"></a>
+
+#### 48A Method by which bodily sample may be taken: samples under Part 2B
+
+(1) If a bodily sample is being taken under [Part 2B](#DLM3219800), it may, subject to subsections (2) to (5), be taken by either of the following methods:
+
+- (a) fingerprick sample:
+- (b) buccal sample.
+
+(2) The person from whom the sample is to be taken must be given an opportunity to elect which of the 2 methods referred to in subsection (1) is to be used to take the sample.
+
+(3) A constable may indicate to a person making an election under subsection (2) that the Police prefer a particular method for taking the sample.
+
+(4) The sample must be taken—
+
+- (a) by the method in subsection (1) that the person has chosen; or
+- (b) if the person has been given a reasonable opportunity to elect which of the methods in subsection (1) is to be used to take the sample and has indicated that he or she has no preference as to the method by which the sample is taken, by the method referred to in subsection (1) chosen by a constable.
+
+(5) Despite subsection (4), if reasonable force is required to take the sample, the sample must be taken by fingerprick sample.
+
+<details><summary>Amendment history</summary>
+
+- Section 48A: inserted, on 6 September 2010, by [section 12](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829264) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2317,7 +2665,7 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 
 #### 49A Persons authorised to take buccal samples
 
-(1) If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice from a person of or over the age of 17 years, he or she may elect to—
+(1) If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice or under [Part 2B](#DLM3219800) from a person of or over the age of 17 years, he or she may elect to—
 
 - (a) take the buccal sample himself or herself under the supervision of a constable; or
 - (b) have the buccal sample taken by a suitably qualified person.
@@ -2327,7 +2675,8 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 (3) If a buccal sample is being taken under this Act from a person of or over the age of 14 years but under the age of 17 years, he or she may elect to—
 
 - (a) take the buccal sample himself or herself under the supervision of a constable; or
-- (b) have the buccal sample taken by a suitably qualified person.
+- (b) have the buccal sample taken by a suitably qualified person; or
+- (c) in the case of a sample being taken under [Part 2B](#DLM3219800), have the buccal sample taken by an independent adult under the supervision of a constable.
 
 (4) If a buccal sample is being taken under this Act from a child, he or she may elect—
 
@@ -2350,9 +2699,12 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 15 April 2004, by [section 27](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222146) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 49A(1): amended, on 6 September 2010, by [section 13(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829266) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 49A(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 49A(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 49A(3)(b): amended, on 6 September 2010, by [section 13(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829266) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 49A(3)(c): added, on 6 September 2010, by [section 13(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829266) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 49A(6)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2360,9 +2712,9 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 
 <a id="DLM369558"></a>
 
-#### 50 Person giving sample entitled to have certain other persons present
+#### 50 Person giving sample under Part 2, 2A, or 3 entitled to have certain other persons present
 
-(1) A person from whom a bodily sample is taken is entitled to have the following persons present during the taking of the sample:
+(1) A person from whom a bodily sample is taken under [Part 2](#DLM369033), [2A](#DLM369225), or [3](#DLM369243) is entitled to have the following persons present during the taking of the sample:
 
 - (a) a lawyer, or another person, of the person’s choice; and
 - (b) in the case of a person under the age of 17 years, a parent or other person who has the care of that person.
@@ -2378,10 +2730,134 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 
 <details><summary>Amendment history</summary>
 
+- Section 50 heading: amended, on 6 September 2010, by [section 14(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829267) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 50(1): substituted, on 15 April 2004, by [section 28](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222148) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 50(1): amended, on 6 September 2010, by [section 14(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829267) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 50(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 50(2): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 50(3): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+</details>
+
+<a id="DLM3220311"></a>
+
+#### 50A Other person must be present when young person gives sample under Part 2B
+
+(1) This section and [sections 50B to 50D](#DLM3220312) apply to a young person from whom a bodily sample is to be taken under [Part 2B](#DLM3219800).
+
+(2) The young person is entitled to have the following persons present during the taking of the sample:
+
+- (a) a lawyer, or another person, of the young person's choice; and
+- (b) a parent or other person who has the care of that young person.
+
+(3) The constable responsible for arranging the taking of the bodily sample must—
+
+- (a) ascertain whether the young person wishes to exercise the right conferred on that person by subsection (2); and
+- (b) take all reasonable steps to ensure that each person chosen is notified that the young person wishes him or her to be present during the taking of the sample.
+
+(4) A person referred to in subsection (2)(a) may, unless the young person objects, be chosen on the young person's behalf by a parent or other person who has the care of that young person, and in that case subsection (3) applies with all necessary modifications.
+
+(5) One of the following persons must be present during the taking of a bodily sample from a young person under [Part 2B](#DLM3219800):
+
+- (a) a person chosen under this section by the young person or by a parent or other person who has the care of that young person:
+- (b) a person chosen under [section 50B(5)](#DLM3220312) by the young person or a parent or other person who has the care of that young person:
+- (c) a person chosen under [section 50B(5)](#DLM3220312) by a constable:
+- (d) a person, who is not a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008, chosen by the constable if the young person fails or refuses to make a choice under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 6 September 2010, by [section 15](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829268) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3220312"></a>
+
+#### 50B Further provision if other person chosen to be present not present when choice made
+
+(1) This section applies if—
+
+- (a) a young person chooses under [section 50A](#DLM3220311) to have a person or persons described in section 50A(2) present, or a parent or other person who has the care of that young person chooses under section 50A(4) to have a person described in section 50A(2)(a) present; and
+- (b) any person chosen is not present when the choice is made.
+
+(2) The constable may, by notice in writing to the young person or a parent or other person who has the care of that young person, require the attendance of the young person on a date and at a time and place specified in the notice to give the bodily sample.
+
+(3) If the constable issues a notice under subsection (2), the constable must take all reasonable steps to ensure that each person chosen as described in subsection (1)(a) is notified—
+
+- (a) that the young person wishes him or her to be present during the taking of the sample; and
+- (b) of the date on which, and the time and place at which, the sample is to be taken.
+
+(4) Subsection (5) applies if a constable believes, on reasonable grounds, that any person chosen as described in subsection (1)(a) cannot with reasonable diligence be located or will not be available within a period of time that is reasonable in the circumstances.
+
+(5) The constable may refuse to allow the young person to have the person described in subsection (1)(a) present and—
+
+- (a) may give the young person or a parent or other person who has the care of that young person the opportunity to—
+  - (i) choose another person described in [section 50A(2)](#DLM3220311) to be present; or
+  - (ii) elect that the constable choose a person who is not a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008 to be present; or
+- (b) if the young person or parent or other person fails or refuses to make a choice or an election under paragraph (a), may choose a person who is not a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008 to be present.
+
+(6) If a person chosen under subsection (5) is not present when the choice is made, the constable—
+
+- (a) may, by notice in writing to the young person or a parent or other person who has the care of that young person, require the attendance of the young person on a date and at a time and place specified in the notice to give the bodily sample; and
+- (b) if the constable issues a notice under paragraph (a), must take all reasonable steps to ensure that the person chosen is notified,—
+  - (i) if applicable, that the young person wishes him or her to be present during the taking of the sample; and
+  - (ii) of the date on which, and the time and place at which, the sample is to be taken.
+
+(7) However, if a constable believes, on reasonable grounds, that any person chosen as described in subsection (5)(a)(i) cannot with reasonable diligence be located or will not be available within a period of time that is reasonable in the circumstances, the constable may choose a person who is not a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008 to be present.
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 6 September 2010, by [section 15](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829268) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3220313"></a>
+
+#### 50C Judge may issue warrant for arrest and detention if young person fails to attend in accordance with notice under section 50B
+
+(1) A Judge of the appropriate court may, on application by a person described in subsection (2), issue a warrant to arrest and detain a young person until a bodily sample is taken if the Judge is satisfied that—
+
+- (a) a notice was given to a young person under [section 50B(2) or (6)](#DLM3220312); and
+- (b) the young person failed to attend as specified in the notice to give a bodily sample.
+
+(2) A person referred to in subsection (1) is—
+
+- (a) the constable who gave the notice; or
+- (b) any other constable.
+
+(3) Nothing in this section requires a Judge to direct the issue of an arrest warrant if the Judge is satisfied that the person to whom the notice relates was unable to attend to give a bodily sample on the date specified in the notice due to reasons outside that person’s control.
+
+(4) In subsection (1), **appropriate court** means—
+
+- (a) if the young person has not yet been charged for the triggering offence, the court in which the charge would be laid; or
+- (b) if the young person has been charged for the triggering offence, the court in which the charge was laid.
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 6 September 2010, by [section 15](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829268) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3220315"></a>
+
+#### 50D Form and effect of warrant issued under section 50C
+
+(1) A warrant issued under [section 50C](#DLM3220313)—
+
+- (a) must be in the prescribed form; and
+- (b) expires immediately after a bodily sample is taken from the person to whom the notice under [section 50B](#DLM3220312) (the **notice**) relates.
+
+(2) A warrant under [section 50C](#DLM3220313) authorises—
+
+- (a) the arrest of the person to whom the notice relates; and
+- (b) the detention of that person for as long as is reasonably necessary to take a bodily sample from that person, but in no case longer than 24 hours.
+
+(3) If a bodily sample is taken under a warrant issued under [section 50C](#DLM3220313), this Act applies as if the sample is being taken under [Part 2B](#DLM3219800) in respect of the triggering offence.
+
+(4) The power to arrest and detain a person under a warrant issued under [section 50C](#DLM3220313) may be exercised on 1 occasion only.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 6 September 2010, by [section 15](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829268) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2392,8 +2868,8 @@ A blood sample taken from a person under this Act must be taken by a suitably qu
 Nothing in this Act—
 
 - (a) compels any suitably qualified person to take a bodily sample from any person; or
-- (b) compels any lawyer or person chosen under [section 50(1)(a) or (3)](#DLM369558), or any person referred to in section 50(1)(b), to be present during the taking of a bodily sample; or
-- (c) compels any parent to take a buccal sample from his or her child under [section 49A(4)(b) or (6)(a)](#DLM369556).
+- (b) compels any lawyer or person chosen under [section 50(1)(a) or (3)](#DLM369558) or [50A(2)(a) or (4)](#DLM3220311) or [50B(5)](#DLM3220312), or any person referred to in section 50(1)(b) or 50A(2)(b), to be present during the taking of a bodily sample; or
+- (c) compels any parent to take a buccal sample from his or her child under [section 49A(3)(c), (4)(b), or (6)(a)](#DLM369556).
 
 <details><summary>Amendment history</summary>
 
@@ -2401,7 +2877,10 @@ Nothing in this Act—
 - Section 51(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 51(a): amended, on 15 April 2004, by [section 29(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222149) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 51(b): substituted, on 15 April 2004, by [section 29(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222149) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 51(b): amended, on 6 September 2010, by [section 16(1)(a)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829271) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 51(b): amended, on 6 September 2010, by [section 16(1)(b)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829271) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 51(c): added, on 15 April 2004, by [section 29(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222149) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 51(c): amended, on 6 September 2010, by [section 16(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829271) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2413,10 +2892,12 @@ Nothing in this Act—
 
 - (a) a constable, who, where practicable, shall be of the same sex as the person:
 - (b) the suitably qualified person who is to take the sample or the constable who will supervise the taking of the sample or, if [section 49A(4)(b) or (6)(a)](#DLM369556) applies, the parent taking a buccal sample and the constable who will supervise the taking of the buccal sample:
-- (c) any person who is chosen, pursuant to subsection (1) or subsection (3) of [section 50](#DLM369558), by or on behalf of the person from whom the sample is to be taken:
-- (d) any person referred to in [section 50(1)(b)](#DLM369558), if the person from whom the sample is to be taken wishes the person to be present:
+- (c) any person who is chosen, pursuant to subsection (1) or subsection (3) of [section 50](#DLM369558) or [section 50A(2) or (4)](#DLM3220311) or [50B(5)](#DLM3220312), by or on behalf of the person from whom the sample is to be taken:
+- (d) any person referred to in [section 50(1)(b)](#DLM369558) or [50A(2)(b)](#DLM3220311), if the person from whom the sample is to be taken wishes the person to be present:
 - (da) in the case of a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a [Part 2A](#DLM369225) request and who has elected to take a buccal sample himself or herself, an independent adult, who may be one of the persons referred to in paragraph (c) or paragraph (d):
-- (e) where the person from whom the sample is to be taken is in custody, any person who is for the time being guarding or escorting that person.
+- (e) where the person from whom the sample is to be taken is in custody, any person who is for the time being guarding or escorting that person:
+- (f) any person chosen by a constable under [section 50B(5)](#DLM3220312):
+- (g) any other person who is entitled by or under this Act to be present.
 
 (2) *\[Repealed\]*
 
@@ -2427,8 +2908,12 @@ Nothing in this Act—
 - Section 52(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 52(1)(b): substituted, on 15 April 2004, by [section 30(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222150) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 52(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 52(1)(c): amended, on 6 September 2010, by [section 17(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829272) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 52(1)(d): amended, on 6 September 2010, by [section 17(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829272) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 52(1)(da): inserted, on 15 April 2004, by [section 30(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222150) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 52(1)(e): amended, on 15 April 2004, by [section 30(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222150) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 52(1)(f): added, on 6 September 2010, by [section 17(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829272) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 52(1)(g): added, on 6 September 2010, by [section 17(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829272) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 52(2): repealed, on 15 April 2004, by [section 30(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222150) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 </details>
@@ -2491,6 +2976,23 @@ Subject to [section 52](#DLM369567), a bodily sample taken from a person pursuan
 - Section 54(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 54(3): amended, on 1 June 2005, pursuant to [section 235(1)](../2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 - Section 54(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM3220352"></a>
+
+#### 54A Procedure for taking bodily sample under Part 2B
+
+(1) If a constable proposes to require a person to give a bodily sample under [Part 2B](#DLM3219800), the constable must—
+
+- (a) ascertain from the person whether he or she wishes the sample to be taken by way of fingerprick sample or buccal sample:
+- (b) inform the person that if he or she refuses to give a bodily sample a constable may use or cause to be used reasonable force to assist a suitably qualified person to take a fingerprick sample.
+
+(2) If a person refuses to give a bodily sample when required to do so under [Part 2B](#DLM3219800), a constable may use or cause to be used reasonable force to assist a suitably qualified person to take a fingerprick sample.
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: inserted, on 6 September 2010, by [section 18](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829275) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2663,7 +3165,7 @@ shall be made available, as soon as practicable, to the person from whom the sam
 
 is destroyed,—
 
-- (d) subject to [section 61](#DLM369802), as soon as practicable after the expiry of the period of 12 months beginning on the date on which the sample is taken, if the person is not charged with the offence in relation to which the sample was taken, or a related offence, before the expiry of that period; or
+- (d) subject to [section 61](#DLM369802), as soon as practicable after the expiry of the period of 24 months beginning on the date on which the sample is taken, if the person is not charged with the offence in relation to which the sample was taken, or a related offence, before the expiry of that period; or
 - (e) if the person is charged with such an offence before the expiry of that period, as soon as practicable after—
   - (i) the charge is withdrawn; or
   - (ii) the person is acquitted of the offence,—
@@ -2693,7 +3195,37 @@ then,—
 - Section 60(1)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 60(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 60(1)(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 60(1)(d): amended, on 6 September 2010, by [section 19](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829277) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 60(2)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+</details>
+
+<a id="DLM3220357"></a>
+
+#### 60A Disposal of bodily samples and identifying information obtained under Part 2B
+
+(1) This section applies to—
+
+- (a) a bodily sample taken under [Part 2B](#DLM3219800); and
+- (b) every record of any analysis of that bodily sample carried out on behalf of any constable; and
+- (c) every record, to the extent that it contains—
+  - (i) information about the sample; and
+  - (ii) particulars that are identifiable by any person as particulars identifying that information with the person from whom the sample was taken.
+
+(2) The Commissioner must ensure that the bodily sample referred to in subsection (1)(a) is destroyed as soon as practicable after a DNA profile is obtained from the sample.
+
+(3) The Commissioner must ensure that any record referred to in subsection (1)(b) and (c) is destroyed,—
+
+- (a) subject to [section 61](#DLM369802), as soon as practicable after the expiry of the period of 2 months beginning on the date on which the sample is taken, if the person is not charged with the triggering offence, or a related relevant offence, before the expiry of that period; or
+- (b) if the person is charged with such an offence before the expiry of that period, as soon as practicable after the first of the following to occur:
+  - (i) the charge is withdrawn; or
+  - (ii) the person is acquitted of the offence.
+
+(4) Nothing in this section requires the destruction of a DNA profile that may lawfully be retained in a DNA profile databank.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 6 September 2010, by [section 20](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829278) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2701,7 +3233,12 @@ then,—
 
 #### 61 Extension of period for which sample may be retained
 
-(1) Notwithstanding paragraph (d) of subsection (1) of [section 60](#DLM369599), a High Court Judge may from time to time, on application made in accordance with this section in respect of any bodily sample taken pursuant to [Part 2](#DLM369033) and any record (of the kind referred to in paragraph (b) or paragraph (c) of that subsection) that relates to that sample, extend the period specified in paragraph (d) of that subsection (in this section referred to as the **relevant period**) after which that sample and those records must be destroyed.
+(1) On application in accordance with this section, a High Court Judge may,—
+
+- (a) in respect of a bodily sample taken under [Part 2](#DLM369033) and related records as described in [section 60(1)(b) and (c)](#DLM369599), extend the period specified in section 60(1)(d); or
+- (b) in respect of records as described in [section 60A(1)(b) and (c)](#DLM3220357), extend the period specified in section 60A(3)(a).
+
+(1A) In this section, the period in [section 60(1)(d)](#DLM369599) or, as the case may be, [section 60A(3)(a)](#DLM3220357) is referred to as the **relevant period**.
 
 (2) An application under subsection (1)—
 
@@ -2711,10 +3248,17 @@ then,—
 
 (3) An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the High Court Judge is satisfied—
 
-- (a) that the person from whom the bodily sample was taken has not been charged with the offence in relation to which the sample was taken, or a related offence; and
-- (b) that there is still good cause to suspect that the person committed such an offence; and
-- (c) that there is a good reason for that person not having been charged with such an offence; and
-- (d) that it is important to the investigation of such an offence that the bodily sample, and any records that would otherwise be required to be destroyed, be retained.
+- (a) that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related relevant offence; and
+- (b) either of the circumstances mentioned in subsection (3A) exists.
+
+(3A) The circumstances referred to in subsection (3) are—
+
+- (a) that there is still good cause to suspect that the person committed an offence referred to in subsection (3)(a) and—
+  - (i) there is a good reason for the person not having been charged; and
+  - (ii) it is important to the investigation of the offence that the bodily sample, and any records that would otherwise be required to be destroyed, be retained; or
+- (b) that—
+  - (i) there is not, or no longer, good cause to suspect that the person committed an offence referred to in subsection (3)(a); but
+  - (ii) it is important to the investigation of the offence, or to criminal proceedings in relation to that offence, that the bodily sample, and any records that would otherwise be required to be destroyed, be retained.
 
 (4) An extension or, as the case requires, a further extension of the relevant period may be granted under this section—
 
@@ -2723,14 +3267,16 @@ then,—
 
 commencing on the day after the day on which the relevant period (or, as the case requires, any current extension of the relevant period granted under this section) expires.
 
-(5) Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
+(5) Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample (in the case of a sample taken under [Part 2](#DLM369033)) and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
 
 <details><summary>Amendment history</summary>
 
-- Section 61(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 61(1): substituted, on 6 September 2010, by [section 21(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(1A): inserted, on 6 September 2010, by [section 21(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(2)(a): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 61(3)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 61(3)(d): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 61(3): substituted, on 6 September 2010, by [section 21(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(3A): inserted, on 6 September 2010, by [section 21(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(5): amended, on 6 September 2010, by [section 21(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2801,10 +3347,11 @@ are destroyed as soon as practicable after the conviction is quashed.
 
 #### 63 Material extracted from samples to be destroyed
 
-Where any provision of [section 60](#DLM369599), [section 61A](#DLM369804), or [section 62](#DLM369806) requires the destruction of any bodily sample, any material extracted from that bodily sample shall also be destroyed.
+Where any provision of [section 60](#DLM369599), [60A](#DLM3220357), [61A](#DLM369804), or [62](#DLM369806) requires the destruction of any bodily sample, any material extracted from that bodily sample shall also be destroyed.
 
 <details><summary>Amendment history</summary>
 
+- Section 63: amended, on 6 September 2010, by [section 22](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829282) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 63: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 63: amended, on 15 April 2004, by [section 39](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222163) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
@@ -2822,7 +3369,7 @@ Where any provision of [section 60](#DLM369599), [section 61A](#DLM369804), or [
 
 Where—
 
-- (a) a notice in the prescribed form is required by [section 6(2)(a)](#DLM369042) or [section 8(2)(a)](#DLM369050) or [section 24E(a)](#DLM369233) or [section 30(2)(a)](#DLM369262) or [section 33(b)](#DLM369272) to be given to any person; and
+- (a) a notice in the prescribed form is required by [section 6(2)(a)](#DLM369042), [8(2)(a)](#DLM369050), [24E(a)](#DLM369233), [24N](#DLM3219805), [30(2)(a)](#DLM369262), or [33(b)](#DLM369272) to be given to any person; and
 - (b) the first or preferred language of that person is other than English,—
 
 then—
@@ -2832,6 +3379,7 @@ then—
 
 <details><summary>Amendment history</summary>
 
+- Section 64(a): amended, on 6 September 2010, by [section 23](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829283) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 64(a): amended, on 15 April 2004, by [section 40(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222164) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 64(d): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 64(d): amended, on 15 April 2004, by [section 40(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222164) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -2880,14 +3428,18 @@ Any question of fact to be determined by a High Court Judge or a District Court 
 
 #### 69 Non-attendance of persons not to affect admissibility of evidence
 
-No evidence obtained as a direct or indirect result of a bodily sample taken from a person pursuant to this Act shall be inadmissible in any proceedings merely because any person chosen pursuant to subsection (1) or subsection (3) of [section 50](#DLM369558) is not present during the taking of that sample, if all reasonable steps have been taken to ensure that the person so chosen is notified—
+(1) No evidence obtained as a direct or indirect result of a bodily sample taken from a person pursuant to this Act shall be inadmissible in any proceedings merely because any person chosen pursuant to subsection (1) or subsection (3) of [section 50](#DLM369558) or [section 50A(2)(a) or (4)](#DLM3220311) or [50B(5)](#DLM3220312) is not present during the taking of that sample, if all reasonable steps have been taken to ensure that the person so chosen is notified—
 
 - (a) that the person from whom the sample is to be taken wishes him or her to be present during the taking of the sample; and
 - (b) of the date on which, and the time and place at which, the sample is to be taken.
 
+(2) This section is subject to [section 50A(5)](#DLM3220311).
+
 <details><summary>Amendment history</summary>
 
-- Section 69: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 69(1): amended, on 6 September 2010, by [section 24(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301434) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 69(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 69(2): added, on 6 September 2010, by [section 24(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301434) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -2920,7 +3472,7 @@ then, in any criminal proceedings against that person for that offence or a rela
 
 <a id="DLM369829"></a>
 
-#### 71 Information stored on DNA profile databank not admissible in criminal proceedings
+#### 71 Information stored on DNA profile databank or obtained under Part 2B not admissible in criminal proceedings
 
 (1) Subject to subsections (2) to (4), no DNA profile that is—
 
@@ -2929,16 +3481,45 @@ then, in any criminal proceedings against that person for that offence or a rela
 
 shall be admissible against that person in any criminal proceedings.
 
+(1A) Subject to subsection (4), no DNA profile that is derived from a bodily sample taken under [Part 2B](#DLM3219800) is admissible against any person in any criminal proceedings.
+
 (2) Where a bodily sample is taken pursuant to [Part 2](#DLM369033), nothing in subsection (1) applies in respect of any proceedings for the offence in respect of which the sample was taken or for any related offence.
 
 (3) Nothing in subsection (1) applies in respect of any proceedings on any application for a compulsion order.
 
-(4) Nothing in subsection (1) affects the admissibility of any evidence (other than a DNA profile) relating to the use of any DNA profile in the course of any criminal investigation, if that evidence would otherwise be admissible.
+(4) Nothing in subsection (1) or (1A) affects the admissibility of any evidence (other than a DNA profile) relating to the use of any DNA profile in the course of any criminal investigation, if that evidence would otherwise be admissible.
 
 <details><summary>Amendment history</summary>
 
+- Section 71 heading: amended, on 6 September 2010, by [section 25(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829284) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 71(1)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 71(1A): inserted, on 6 September 2010, by [section 25(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829284) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 71(2): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 71(4): amended, on 6 September 2010, by [section 25(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829284) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+<a id="DLM3220387"></a>
+
+#### 71A Judge may consent to bodily sample taken under Part 2B being retained and used for evidential purposes
+
+(1) A District Court Judge or Youth Court Judge may, on application made in accordance with this section, consent to a bodily sample taken from a person under [Part 2B](#DLM3219800) being retained and used by the Police as an evidential sample.
+
+(2) An application for consent under subsection (1)—
+
+- (a) must be made by a constable; and
+- (b) must be made before the sample concerned is analysed by or on behalf of the Police; and
+- (c) must be in writing and contain—
+  - (i) sufficient information to fairly inform the Judge of the nature of the bodily sample, the statutory authority for taking it, and the date on which it was taken; and
+  - (ii) a statement that satisfies the Judge that the sample has not been analysed; and
+  - (iii) a statement that the constable believes the sample taken from the person would tend to confirm or disprove the person's involvement in the commission of the offence and that gives the reasons for that belief; and
+- (d) may be made without notice.
+
+(3) If the form of an application or consent under this section is not prescribed, the form must be acceptable to the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 6 September 2010, by [section 26](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301435) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -3017,7 +3598,7 @@ Where, pursuant to [section 18(3)(b)(vi)](#DLM369087) or [section 41C(2)(c)](#DL
 
 #### 76 Information relating to bodily samples to be included in annual report of Police
 
-The Commissioner shall include, in every annual report prepared by him or her for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008, the following information for the period under review:
+(1) The Commissioner shall include, in every annual report prepared by him or her for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008, the following information for the period under review:
 
 - (a) the number of occasions on which a blood sample has been taken with the consent of a person given in response to a databank request:
 - (ab) the number of occasions on which a buccal sample has been taken with the consent of a person given in response to a databank request:
@@ -3038,30 +3619,45 @@ The Commissioner shall include, in every annual report prepared by him or her fo
   - (ii) suspect compulsion orders granted in respect of those applications:
 - (e) the number of occasions on which any constable has used or caused to be used force to assist a suitably qualified person to take a fingerprick or buccal sample pursuant to a compulsion order or databank compulsion notice:
 - (ea) the number of occasions on which a buccal sample has been taken as a result of a [Part 2A](#DLM369225) request:
+- (eb) the number of occasions on which a bodily sample has been taken under [Part 2B](#DLM3219800):
+- (ec) the number of occasions on which a DNA profile was derived from a bodily sample taken under [Part 2B](#DLM3219800):
+- (ed) the number of occasions on which a DNA profile derived from a bodily sample taken under [Part 2B](#DLM3219800) matched with DNA information referred to in [section 24R(1)(a)](#DLM3219809):
+- (ee) the number of occasions on which a DNA profile derived from a bodily sample taken under [Part 2B](#DLM3219800) matched DNA information collected from the scene of the offence in respect of which the bodily sample was taken:
+- (ef) the number of occasions on which a constable used reasonable force under [section 54A(2)](#DLM3220352):
+- (eg) the total number of DNA profiles stored on a [Part 2B](#DLM3219800) temporary databank at the end of the period under review:
 - (f) the total number of DNA profiles stored on a DNA profile databank at the end of the period under review, together with a breakdown of that total according to whether the bodily samples from which the DNA profiles were obtained were taken by consent or pursuant to a compulsion order or databank compulsion notice:
 - (g) the number of occasions on which a DNA profile obtained from evidence at the scene of an offence or in connection with an offence is matched with a DNA profile obtained under a [Part 2](#DLM369033) procedure:
 - (h) the number of occasions on which a DNA profile obtained from evidence at the scene of an offence or in connection with an offence is matched with a DNA profile on the DNA profile databank obtained under a [Part 3](#DLM369243) procedure.
+
+(2) The information required by subsection (1)(eb) to (eg) must be provided together with a breakdown of those totals according to the ethnicity of the persons from whom the samples were taken, and the number of young persons from whom the samples were taken, so far as that information is known by the Police.
 
 1978 No 65 [s 29](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23686)
 
 <details><summary>Amendment history</summary>
 
 - Section 76 heading: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 76(ab): inserted, on 15 April 2004, by [section 45(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(ca): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(cb): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(cc): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(cd): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(ce): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(d): substituted, on 15 April 2004, by [section 45(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(da): inserted, on 15 April 2004, by [section 45(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(e): substituted, on 15 April 2004, by [section 45(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 76(ea): inserted, on 15 April 2004, by [section 45(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(f): substituted, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(g): added, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 76(h): added, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 76(1)(ab): inserted, on 15 April 2004, by [section 45(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(ca): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(cb): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(cc): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(cd): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(ce): inserted, on 15 April 2004, by [section 45(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(d): substituted, on 15 April 2004, by [section 45(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(da): inserted, on 15 April 2004, by [section 45(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(e): substituted, on 15 April 2004, by [section 45(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 76(1)(ea): inserted, on 15 April 2004, by [section 45(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(eb): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(ec): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(ed): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(ee): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(ef): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(eg): inserted, on 6 September 2010, by [section 27(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 76(1)(f): substituted, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(g): added, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(1)(h): added, on 15 April 2004, by [section 45(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222169) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(2): added, on 6 September 2010, by [section 27(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829285) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
 
@@ -3072,17 +3668,18 @@ The Commissioner shall include, in every annual report prepared by him or her fo
 (1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who,—
 
 - (a) for the purpose of the providing of a bodily sample pursuant to this Act, personates any other person; or
-- (b) refuses to allow a bodily sample to be taken pursuant to a databank compulsion notice and, as a result of that refusal, no such sample is taken.
+- (b) refuses to allow a bodily sample to be taken under a databank compulsion notice or under [Part 2B](#DLM3219800) and, as a result of that refusal, no sample is taken; or
+- (c) having been given a notice under [section 50B](#DLM3220312) requiring him or her to attend on a specified date and at a specified place and time to give a bodily sample under [Part 2B](#DLM3219800), fails to comply with that notice.
 
 (2) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years who—
 
-- (a) knowingly falsifies any DNA profile stored on a DNA profile databank by the addition, deletion, or modification of any information in that profile; or
-- (b) knowingly provides false information with the intent that it should be stored on a DNA profile databank; or
-- (c) knowing that he or she is not authorised to do so, adds to or deletes from a DNA profile databank any information relating to any person; or
-- (d) in contravention of [section 27](#DLM369249),—
-  - (i) gains or attempts to gain access to a DNA profile databank; or
-  - (ii) discloses any information stored on a DNA profile databank; or
-- (e) in contravention of [section 28](#DLM369251),—
+- (a) knowingly falsifies any DNA profile stored on a DNA profile databank, or a [Part 2B](#DLM3219800) temporary databank, by the addition, deletion, or modification of any information in that profile; or
+- (b) knowingly provides false information with the intent that it should be stored on a DNA profile databank or a [Part 2B](#DLM3219800) temporary databank; or
+- (c) knowing that he or she is not authorised to do so, adds to or deletes from a DNA profile databank, or a [Part 2B](#DLM3219800) temporary databank, any information relating to any person; or
+- (d) in contravention of [section 24R](#DLM3219809) or [27](#DLM369249),—
+  - (i) gains or attempts to gain access to a DNA profile databank or a [Part 2B](#DLM3219800) temporary databank; or
+  - (ii) discloses any information stored on a DNA profile databank or a [Part 2B](#DLM3219800) temporary databank; or
+- (e) in contravention of [section 24S](#DLM3219810) or [28](#DLM369251),—
   - (i) gains or attempts to gain access to a bodily sample to which that section applies; or
   - (ii) uses any such bodily sample.
 
@@ -3093,8 +3690,15 @@ The Commissioner shall include, in every annual report prepared by him or her fo
 <details><summary>Amendment history</summary>
 
 - Section 77(1)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 77(1)(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 77(1)(b): amended, on 15 April 2004, by [section 46](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222170) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 77(1)(b): substituted, on 6 September 2010, by [section 28(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(1)(c): added, on 6 September 2010, by [section 28(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(a): amended, on 6 September 2010, by [section 28(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(b): amended, on 6 September 2010, by [section 28(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(c): amended, on 6 September 2010, by [section 28(4)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(d): amended, on 6 September 2010, by [section 28(5)(a)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(d)(i): amended, on 6 September 2010, by [section 28(5)(b)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(d)(ii): amended, on 6 September 2010, by [section 28(5)(b)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 77(2)(e): amended, on 6 September 2010, by [section 28(6)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829286) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 77(2)(e)(i): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 77(2)(e)(ii): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
@@ -3117,7 +3721,7 @@ No proceedings for contempt of court shall be brought in respect of any refusal 
 
 #### 79 Indemnity
 
-(1) No proceedings, civil or criminal, shall lie against any person in respect of the taking of a fingerprick or buccal sample using force in accordance with [section 54(2) or (3)](#DLM369578).
+(1) No proceedings, civil or criminal, shall lie against any person in respect of the taking of a fingerprick or buccal sample using force in accordance with [section 54(2) or (3)](#DLM369578) or [54A(2)](#DLM3220352).
 
 (2) Nothing in subsection (1) shall apply with respect to any proceeding on the ground of any negligent act or omission in the taking of any bodily sample.
 
@@ -3125,6 +3729,7 @@ No proceedings for contempt of court shall be brought in respect of any refusal 
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 6 September 2010, by [section 29](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829287) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 79(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 79(1): amended, on 15 April 2004, by [section 48](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222172) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 79(2): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -3347,11 +3952,88 @@ The amendments made to this Act by the [Criminal Investigations (Bodily Samples)
 
 </details>
 
+<a id="DLM3222222"></a>
+
+### Part 3
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: added, on 6 September 2010, by [section 30](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829288) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+</details>
+
+| **Offences** | **Provision of Act** |
+| --- | --- |
+|  | *Animal Welfare Act 1999* |
+| Wilful ill-treatment of animals | [section 28](../1999/142-animal-welfare-act-1999.md#DLM50429) |
+| Reckless ill-treatment of animals | [section 28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) |
+|  | *Arms Act 1983* |
+| Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose | [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawful possession of pistol or restricted weapon | [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon | [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Possession of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive at time of committing offence | [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent | [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+|  | *Crimes Act 1961* |
+| Indecent act in public place | [section 125](../1961/43-crimes-act-1961.md#DLM329045) |
+| Indecent act with intent to insult or offend | [section 126](../1961/43-crimes-act-1961.md#DLM329047) |
+| Aggravated assault | [section 192](../1961/43-crimes-act-1961.md#DLM329381) |
+| Assault with intent to injure | [section 193](../1961/43-crimes-act-1961.md#DLM329382) |
+| Male assaults female | [section 194(b)](../1961/43-crimes-act-1961.md#DLM329383) |
+| Cruelty to a child | [section 195](../1961/43-crimes-act-1961.md#DLM329384) |
+| Disabling | [section 197](../1961/43-crimes-act-1961.md#DLM329386) |
+| Possession of offensive weapons or disabling substances | [section 202A](../1961/43-crimes-act-1961.md#DLM329710) |
+| Assault with weapon | [section 202C](../1961/43-crimes-act-1961.md#DLM329725) |
+| Receiving (if the value of the property does not exceed $1,000) | [section 246](../1961/43-crimes-act-1961.md#DLM330408) |
+| Threatening acts | [section 308](../1961/43-crimes-act-1961.md#DLM330792) |
+|  | *Land Transport Act 1998* |
+| Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) or [section 22](../1998/110-land-transport-act-1998.md#DLM434540) involving injury or death | [section 36](../1998/110-land-transport-act-1998.md#DLM434651) |
+| Person in charge of motor vehicle causing injury or death | [section 61](../1998/110-land-transport-act-1998.md#DLM434807) |
+|  | *Summary Offences Act 1981* |
+| Peeping or peering into dwellinghouse | [section 30](../1981/113-summary-offences-act-1981.md#DLM53594) |
+
+**Criminal Investigations (Bodily Samples) Amendment Act 2009**
+
+2009-11-02
+
+see section 2
+
+<a id="DLM3224009"></a>
+
+#### 1 Title
+
+This Act is the [Criminal Investigations (Bodily Samples) Amendment Act 2009](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829200).
+
+<a id="DLM3224010"></a>
+
+#### 2 Commencement
+
+(1) This Act, except for Part 2, comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) Part 2 comes into force on a date to be appointed by the Governor-General by Order in Council, which date must not be earlier than the date appointed under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Criminal Investigations (Bodily Samples) Amendment Act 2009 (except Part 2), brought into force, on 6 September 2010, by the Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2010 (SR 2010/220).
+
+</details>
+
+<a id="DLM3224016"></a>
+
+## Part 1 New authority to take and retain bodily samples, and other amendments to principal Act
+
+### Other amendments to principal Act
+
+<a id="DLM3224089"></a>
+
+#### 31 Savings provision relating to new relevant offences
+
+For the purposes of Part 3 of the principal Act, a conviction entered by any court before the commencement of section 30 of this Act for an offence described in Part 3 of the Schedule of the principal Act (as added by section 30) is not a conviction for a relevant offence.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 6 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3391,6 +4073,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Investigations (Bodily Samples) Amendment Act 2009](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829200) (2009 No 46)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (v), (vii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(1), (4)](../2008/72-policing-act-2008.md#DLM1102383)
 
