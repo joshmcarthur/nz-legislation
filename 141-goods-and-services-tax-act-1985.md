@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 7 September 2010
 
 **Assent:** 3 December 1985
 
@@ -1585,13 +1585,12 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
   - (ii) not less than 75% of the total value of the supplies referred to in subparagraph (i) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
-- (s) the services are an emissions unit and the supply is the transfer of the emissions unit under—
-  - (i) [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002:
-  - (ii) Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of that Act:
-  - (iii) a covenant entered under the [Forests (Permanent Forest Sink) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md); or
+- (s) the services are an emissions unit and the supply is the transfer of the emissions unit, other than a transfer by the Crown under—
+  - (i) an agreement relating to a project to reduce emissions:
+  - (ii) a negotiated greenhouse agreement, to a person because the person exceeds the milestone targets under the agreement.
 - (t) the services are an emissions unit, and the supply is the surrender of the emissions unit under [section 63](../2002/40-climate-change-response-act-2002.md#DLM1662493) of the Climate Change Response Act 2002; or
 - (u) the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
-- (v) the services are an emissions unit and the supply is a sale or other disposal of the emissions unit, other than a transfer of the emissions unit from the Crown without payment of a price; or
+- (v) *\[Repealed\]*
 - (w) the supply is a sale or other disposal of services that are a unit—
   - (i) issued by reference to the sequestration, or avoidance of emission, of human-induced greenhouse gases; and
   - (ii) other than an emissions unit; and
@@ -1636,9 +1635,11 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 11A(1)(r): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 11A(1)(r)(ii): amended, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 191(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(s): substituted, on 6 October 2009, by [section 710(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(u): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by [section 191(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(v): substituted, on 6 October 2009, by [section 710(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): amended, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(w): added, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2585,7 +2586,7 @@ where—
   - (a) would not be able to deduct under [section 20(3)](#DLM83479) in the absence of this section; and
   - (b) would be able to deduct under [section 20(3)](#DLM83479), other than under [section 20(3)(h)](#DLM83479), if all supplies of financial services by the registered person were taxable supplies:
 - (b) is the total value of exempt supplies of financial services by the registered person to the direct supplier in respect of the taxable period:
-- (c) is the total value of supplies by the registered person in respect of the taxable period:
+- (c) is the total value of exempt supplies of financial services by the registered person in respect of the taxable period:
 - (d) is the total value of taxable supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890):
 - (e) is the total value of supplies by the direct supplier in respect of the taxable period, determined under [section 20D](#DLM83890).
 
@@ -2593,6 +2594,7 @@ where—
 
 - Section 20C: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
 - Section 20C formula item a: substituted, on 1 January 2005, by [section 151](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326448) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 20C formula item c: substituted (with effect on 1 January 2005), on 7 September 2010 (applying for taxable periods beginning on or after 1 January 2005), by [section 192(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546449) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -4802,6 +4804,99 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 
 </details>
 
+<a id="DLM3238203"></a>
+
+#### 78AA Exceptions to effect of increase of tax
+
+(1) For the purposes of this section,—
+
+- (a) **rate change day** is the day on which an increase in the rate of tax imposed by [section 8](#DLM82299) comes into force:
+- (b) **original rate** is the rate of tax imposed by [section 8](#DLM82299) immediately before the rate change day.
+
+(2) Despite [section 8(1)](#DLM82299), subsection (3) applies to an insurer who is deemed under [section 5(13B)](#DLM81877) to receive a recovered amount as consideration for a supply—
+
+- (a) to the extent that the insurer, before the rate change day, accepts the claim to which the recovery relates and—
+  - (i) pays the claim:
+  - (ii) agrees the recovered amount unconditionally; and
+- (b) if the amount recovered is received by the insurer on or after the rate change day; and
+- (c) if the insurer elects that subsection (3) apply to the recovery by treating the recovery in that way in a return provided to the Commissioner.
+
+(3) The deemed supply by the insurer is charged with tax at the original rate.
+
+(4) Despite [section 8(1)](#DLM82299), subsection (5) applies to a supply of goods that are personal property by a registered person under an agreement if—
+
+- (a) [section 9(3)(a)](#DLM82419) applies to the supply; and
+- (b) the recipient of the supply makes periodic payments to the registered person during the term of the agreement; and
+- (c) part of the amount payable to the registered person under the agreement is consideration for a supply that is the provision of credit under a credit contract; and
+- (d) if the agreement were to end early, the amount of tax imposed by [section 8](#DLM82299) on the supply of the goods would be calculated on the basis that a periodic payment included an amount of payment for the supply referred to in paragraph (c) that decreased for each successive periodic payment; and
+- (e) the term of the agreement—
+  - (i) begins before the rate change day; and
+  - (ii) ends on or after the rate change day; and
+  - (iii) is less than or equal to 5 years; and
+- (f) the registered person elects that subsection (5) apply to supplies made under the agreement by treating each supply in that way in a return provided to the Commissioner; and
+- (g) within 30 days after the rate change day, the registered person gives notice to the recipient of the supplies, if the recipient is a registered person, that payments by the recipient made after the rate change day include goods and services tax charged at the original rate.
+
+(5) Each successive supply under the agreement that is deemed to take place after the rate change day is charged with tax at the original rate.
+
+(6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) applies if—
+
+- (a) the agreement is made before the day on which the increase in the rate of tax is announced; and
+- (b) after the rate change day, the goods are delivered to the buyer and the property in the goods is transferred to the buyer; and
+- (c) the registered person elects that subsection (7) apply to supplies made under the agreement by treating each supply in that way in a return provided to the Commissioner.
+
+(7) Goods and services tax is charged on the supply of the goods under the agreement (the **agreed supply**) as if there were 2 supplies consisting of—
+
+- (a) a supply on the day before the rate change day, for which the consideration is the payment for the agreed supply that the registered person receives before the rate change day; and
+- (b) a supply on the day that the agreed supply would have occurred in the absence of this subsection, for which the consideration is the payment for the agreed supply that the registered person receives on or after the rate change day.
+
+(8) Subsection (9) applies to a supply of goods or services if—
+
+- (a) the invoice for the supply is dated before the rate change day; and
+- (b) the invoice is issued—
+  - (i) on or before the second Monday after the rate change day; and
+  - (ii) consistently with the registered person's practice of issuing invoices for such supplies; and
+- (c) payment for the supply is due on or before the day that is 60 days after the date of the invoice; and
+- (d) the registered person elects that subsection (9) apply to the supply by treating the supply in that way in a return provided to the Commissioner.
+
+(9) The supply is treated as being made on the day of the date of the invoice, despite [section 9(3)(a)](#DLM82419) if that provision would otherwise apply.
+
+(10) Despite [section 9(1)](#DLM82419), (2)(a), and (3), subsection (11) applies to a supply by a registered person under an agreement if—
+
+- (a) [section 9(3)(a)](#DLM82419) would apply to the supply in the absence of this subsection; and
+- (b) the term of the agreement begins before the rate change day and ends after the rate change day; and
+- (c) under the agreement, the consideration for a supply is set or reviewed for periods of 396 days or less during the term of the agreement; and
+- (d) the registered person elects that subsection (11) apply to supplies made under the agreement during a period in which the day before the rate change day occurs (the **rate change period**) by including on that basis each supply in a return provided to the Commissioner; and
+- (e) within 30 days after the rate change day, the registered person gives notice to the recipient of the supplies, if the recipient is a registered person, that payments made after the rate change day by the recipient for supplies made in the rate change period include goods and services tax charged at the original rate.
+
+(11) If this subsection applies to a supply for a rate change period and, in the absence of this subsection, the supply would be made on or after the rate change day,—
+
+- (a) the supply is treated as being made on the day before the rate change day; and
+- (b) the registered person is treated as issuing a tax invoice as required by [section 24](#DLM83975) for the supply on the day before the rate change day.
+
+(12) Despite [sections 25(3)](#DLM83995) and (3C) and 143A(1)(f), subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
+
+- (a) the rate change day occurs after the registered person provides the tax invoice for the supply; and
+- (b) in the absence of this subsection and subsection (13), the registered person would be required to provide after the rate change day a credit note or debit note for the supply; and
+- (c) the registered person elects that subsection (13) apply to the supply by including on that basis the supply in a return provided to the Commissioner.
+
+(13) If, in the absence of this subsection, the registered person would be required to provide a—
+
+- (a) credit note for a supply,—
+  - (i) the registered person may provide a replacement tax invoice for the supply; and
+  - (ii) goods and services tax is charged on the supply under that invoice at the original rate:
+- (b) debit note for a supply, the registered person may provide a replacement tax invoice for the supply.
+
+(14) Despite [section 5(13)(a)](#DLM81877), a supply of services under section 5(13) by a registered person who receives a payment under a contract of insurance on or after the rate change day is treated as being made on the day before the rate change day if—
+
+- (a) the payment is made before the rate change day; and
+- (b) the registered person receives the payment on or before the second Monday after the rate change day.
+
+<details><summary>Amendment history</summary>
+
+- Section 78AA: inserted, on 7 September 2010, by [section 193](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186466) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM85507"></a>
 
 #### 78A Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs
@@ -4839,7 +4934,7 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 
 <a id="DLM85512"></a>
 
-#### 78B Adjustments to tax payable for persons furnishing returns on payments basis following change in rate of tax
+#### 78B Adjustments to tax payable for persons furnishing returns following change in rate of tax
 
 (1) Where there is a change in the rate of tax imposed by [section 8](#DLM82299) of this Act,—
 
@@ -4867,9 +4962,12 @@ and where a person so notifies the Commissioner, that person shall accordingly f
   - (iii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies; or
   - (iv) any supply made by the registered person that is a specified supply within the meaning of [section 86](#DLM85578) of this Act; and
 - (aa) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on a hybrid basis,—
+  - (ia) any supply that is made by the registered person as a private training establishment granted registration by the Qualifications Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
   - (i) any taxable supply made to the registered person; or
   - (ii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies; and
-- (b) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis, any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) of the **input tax** definition applies,—
+- (b) in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis,—
+  - (i) any supply made by the registered person as a private training establishment granted registration by the Qualifications Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
+  - (ii) any supply made to the registered person that is a supply of secondhand goods to which [section 3A(1)(c)](#DLM81865) applies,—
 
 to the extent that—
 
@@ -4879,11 +4977,19 @@ to the extent that—
 - (d) the supply is not required to be taken into account (otherwise than pursuant to this section) in calculating the tax payable by the registered person in respect of—
   - (i) that part of the taxable period in which the new rate of tax comes into force that is required by [section 78A](#DLM85507) of this Act to be covered by a [Part 1](#DLM81044) return; or
   - (ii) any other taxable period ending before the new rate of tax comes into force; and
-- (e) the supply is not charged with tax at the rate of zero percent; and
+- (e) the supply is not charged with tax at—
+  - (i) the rate of zero percent; or
+  - (ii) a rate that is unaffected by the change to [section 8](#DLM82299); and
 - (f) the supply, in the case of a supply made to the registered person, is a supply in respect of which—
   - (i) a tax invoice or debit note or credit note has been provided in accordance with [sections 24](#DLM83975) and [25](#DLM83995) of this Act and is held by that registered person at the time the prescribed form is furnished in accordance with subsection (2) of this section; or
   - (ii) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6) of this Act, or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995) of this Act; or
   - (iii) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975) of this Act, where the supply is a supply of secondhand goods to which that section relates.
+
+(2B) For the purposes of this section, a taxable supply made by a registered person on or after the date on which the new rate of tax comes into force is treated as being made before that date if—
+
+- (a) the registered person makes the supply as a private training establishment granted registration by the Qualifications Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (b) the consideration for the supply is held in trust on the day before that date; and
+- (c) the registered person includes such supplies in the form referred to in subsection (2).
 
 (3) The adjustment required by this section shall be calculated as follows:
 
@@ -4930,13 +5036,18 @@ that registered person shall, for the purposes of subsection (6) of this section
 <details><summary>Amendment history</summary>
 
 - Sections 78A and 78B were inserted, as from 28 July 1988, by section 4(1) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
+- Section 78B heading: amended, on 7 September 2010, by [section 194(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (1) was substituted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51).
 - Subsection (1)(a) was amended, as from 1 April 1991, by section 6(1)(a) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words “basis; or” for the word “basis,—”
 - Subsection (1)(a)(iii) was inserted, , as from 1 April 1991, by section 6(1)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (2) was substituted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
 - Subsection (2A) was inserted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51).
 - Subsection (2A)(aa) was inserted, as from 1 April 1991, by section 6(2) Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78B(2A)(aa)(ia): inserted, on 7 September 2010, by [section 194(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (2A)(a)(iii), (2A)(aa)(ii), and (2A)(b) was amended, by section [117(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71264) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies”, with application as from 10 October 2000.
+- Section 78B(2A)(b): substituted, on 7 September 2010, by [section 194(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2A)(e): substituted, on 7 September 2010, by [section 194(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2B): inserted, on 7 September 2010, by [section 194(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (4) was amended, as from 13 July 1989, by section [22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51) by substituting the expression “subsection (2)(b)” for the expression “subsection (1)(c)”.
 - Subsection (6) was amended, as from 1 July 1989, by section 16(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “subject to … this section”.
 - Subsections (6A) and (6B) were inserted, as from 1 July 1989, by section 16(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -5582,7 +5693,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 6 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5591,6 +5702,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 191–194](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465)
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 5](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109)
 
