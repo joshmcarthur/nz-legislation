@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2010
+**Version as at:** 7 September 2010
 
 **Assent:** 6 September 2006
 
@@ -160,6 +160,8 @@ This Act is the KiwiSaver Act 2006.
 **Government Actuary** includes any person authorised by delegation by the Government Actuary to exercise or perform any of the duties, functions, or powers of the Government Actuary
 
 **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
+
+**guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232)
 
 **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under [section 72](#DLM379049)
 
@@ -311,6 +313,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **ESCT rules**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **guardian**: inserted, on 7 September 2010, by [section 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **independent trustee** paragraph (a)(i): amended, on 19 December 2007, by [section 27(8)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (a)(ii): substituted, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (a)(iii): repealed, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -656,11 +659,17 @@ The Commissioner must, as soon as practicable after accepting an opt-out notice 
 
 An opt-out notice given in respect of one employment terminates the application of the automatic enrolment rules only in respect of that one employment, and does not apply to any other new employment in respect of which the employee may become subject to the automatic enrolment rules in the future.
 
-### Notice requirements for people who start new employment
+### Notice requirements for employees and employers
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 7 September 2010, by [section 177(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM378854"></a>
 
-#### 22 Employees must give information to employers
+#### 22 Employees giving information to employers
 
 (1) Every person who starts new employment must give notice to the employer of—
 
@@ -671,6 +680,15 @@ An opt-out notice given in respect of one employment terminates the application 
   - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a contributions holiday that has not yet ended.
 
 (2) That information must be given as soon as practicable after the person starts the new employment.
+
+(3) A person who is in temporary employment and who is a member of a KiwiSaver scheme may give their temporary employer a KiwiSaver deduction notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 7 September 2010, by [section 177(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(3): added, on 7 September 2010, by [section 177(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM378855"></a>
 
@@ -720,8 +738,8 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 - (a) every person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee (including a part-time employee) of that employer, and who is aged 18 or over but less than the New Zealand superannuation qualification age, must be eligible, in practice, at the time when the person so becomes an employee,—
   - (i) to become a member of the scheme; and
   - (ii) to transfer to the scheme the member’s accumulation in relation to other superannuation schemes (to the extent that transfers are available from those other superannuation schemes); and
-- (b) the scheme must be a registered superannuation scheme that is registered on or before the day after the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) receives the Royal assent; and
-- (bb) the relevant participation agreement must be entered into by the employer before the day after the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) receives the Royal assent; and
+- (b) the scheme must be a registered superannuation scheme that is registered on or before 7 October 2009; and
+- (bb) *\[Repealed\]*
 - (c) the trust deed of the scheme must have the effect that each member who satisfies the scheme’s requirements for a withdrawal benefit, and who elects to withdraw from membership of the scheme, may transfer the member’s accumulation to another registered superannuation scheme or KiwiSaver scheme (to the extent that transfers are available to those other schemes); and
 - (d) the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee of that employer and a member of the scheme.
 
@@ -742,7 +760,8 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(b): substituted, on 6 October 2009, by [section 718](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401726) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 25(1)(bb): inserted, on 6 October 2009, by [section 718](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401726) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 25(1)(b): amended (with effect on 7 October 2009), on 7 September 2010, by [section 178(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955224) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(1)(bb): repealed (with effect on 7 October 2009), on 7 September 2010, by [section 178(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955224) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(3) **permanent employees**: substituted, on 21 May 2007, by [section 61](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408517) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 </details>
@@ -814,7 +833,11 @@ An employer who provides access to a superannuation scheme for its employees tha
 
 #### 29 How to apply to be exempt employer
 
-(1) A person may apply to the Government Actuary for approval of an employer as an exempt employer.
+(1) A person may make an application to the Government Actuary for approval of an employer (the **current employer**) as an exempt employer if,––
+
+- (a) an application (the **old application**) was received by the Government Actuary on or before 19 November 2009; and
+- (b) as a result of the Government Actuary's consideration of that old application under [section 30](#DLM378868) an employer was approved as an exempt employer; and
+- (c) either that exempt employer is the current employer, or the current employer is a succeeding employer for that exempt employer.
 
 (2) The application must be accompanied by—
 
@@ -822,11 +845,23 @@ An employer who provides access to a superannuation scheme for its employees tha
 - (b) the names, addresses, and tax file numbers of each employer in respect of whom the application is made; and
 - (c) if the application is made in respect of an employer that is part of a group of companies, such details of the names, addresses, tax file numbers, and payroll arrangements of any other members of the group that the Government Actuary may request.
 
+(3) In this section **succeeding employer** means, for an exempt employer,––
+
+- (a) an employer who succeeds the exempt employer due to a merger or acquisition of the exempt employer; and
+- (b) another employer who succeeds a succeeding employer for the exempt employer due to a merger or acquisition of that succeeding employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): substituted (with effect on 7 October 2009), on 7 September 2010, by [section 179(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955225) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 29(3): added (with effect on 7 October 2009), on 7 September 2010, by [section 179(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955225) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM378868"></a>
 
 #### 30 How applications to be exempt employer must be dealt with
 
-(1) The Government Actuary must, within 28 days after receiving an application under [section 29](#DLM378867) and the documents required to accompany the application,—
+(1) The Government Actuary must, within 28 days after receiving an application that may be made under [section 29(1)](#DLM378867) and the documents required under section 29(2) to accompany the application,—
 
 - (a) consider whether he or she is satisfied that each employer in respect of whom the application is made is eligible to be approved as an exempt employer; and
 - (b) if so satisfied, approve the employer as an exempt employer and register the employer on the register of exempt employers.
@@ -835,6 +870,12 @@ An employer who provides access to a superannuation scheme for its employees tha
 
 - (a) give notice to the employer as soon as practicable after approving, or declining to approve, the employer as an exempt employer; and
 - (b) specify in that notice an effective date after which an employee who starts new employment with the employer will be exempt from the automatic enrolment rules (unless those rules do not otherwise apply).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended (with effect on 7 October 2009), on 7 September 2010, by [section 180](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955227) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM378869"></a>
 
@@ -873,9 +914,9 @@ A person may opt in at any time provided—
 
 <a id="DLM378873"></a>
 
-#### 34 How to opt in
+#### 34 Opting in by person 18 years or more
 
-(1) A person who wishes to opt in may do either or both of the following:
+(1) A person who is 18 years or more and who wishes to opt in may do either or both of the following:
 
 - (a) contract directly with a provider of a KiwiSaver scheme to become a member of a KiwiSaver scheme:
 - (b) if the person is an employee, give his or her employer a KiwiSaver deduction notice.
@@ -893,6 +934,8 @@ A person may opt in at any time provided—
 
 <details><summary>Amendment history</summary>
 
+- Section 34 heading: substituted, on 7 September 2010, by [section 181(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 34(1): amended, on 7 September 2010, by [section 181(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 34(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 34(5): substituted, on 1 April 2008, by [section 38(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107226) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -902,11 +945,34 @@ A person may opt in at any time provided—
 
 #### 35 Opting in by persons under 18
 
-(1) A person who is less than 18 years and who wishes to opt in may only opt in in accordance with [section 34(1)(a)](#DLM378873).
+(1) A person who is less than 18 years may only opt in in accordance with this section.
 
-(2) If a provider of a KiwiSaver scheme accepts a person who is less than 18 years as a member of the KiwiSaver scheme, the contract between the provider and the person under 18 years must be treated, for the purposes of the [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), as if the person were aged 18 years.
+(2) A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
 
-1992 No 141 s [63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+- (a) contracting directly with the provider; and
+- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (c) opting in under [section 34(1)(a)](#DLM378873).
+
+(3) A person who is 16 or 17 years old with a guardian may opt in if the person and 1 of their guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+
+- (a) contracting directly with the provider; and
+- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (c) opting in under [section 34(1)(a)](#DLM378873).
+
+(4) A person who is 16 or 17 years old with no guardian may opt in if the person contracts directly with a provider. If the provider accepts the person, then the person is treated as––
+
+- (a) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
+- (b) opting in under [section 34(1)(a)](#DLM378873).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(2): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(3): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(4): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35 compare note: repealed, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM378875"></a>
 
@@ -1639,7 +1705,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 (3) However, the following do not apply to any amount required to be deducted under this subpart:
 
-- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9 to RD 11](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), RD 17, and RD 18 of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; and
+- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; and
 - (b) [sections 139C](../1994/166-tax-administration-act-1994.md#DLM356158), [140 to 140DB](../1994/166-tax-administration-act-1994.md#DLM356176), [141FD](../1994/166-tax-administration-act-1994.md#DLM356602), [141JA](../1994/166-tax-administration-act-1994.md#DLM356619), [142E](../1994/166-tax-administration-act-1994.md#DLM356676), [144](../1994/166-tax-administration-act-1994.md#DLM356913), and [150B](../1994/166-tax-administration-act-1994.md#DLM356945) of the Tax Administration Act 1994.
 
 (4) Any deduction made under this subpart is not part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
@@ -1651,6 +1717,7 @@ The employer must make deductions of contributions from each payment of the empl
 <details><summary>Amendment history</summary>
 
 - Section 67(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(3)(a): amended, on 7 September 2010, by [section 185](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 67(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -1945,14 +2012,14 @@ where—
 
 **Commissioner’s paying rate** is the rate of interest established and notified as the Commissioner’s paying rate by an Order in Council made under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994 as the Commissioner’s paying rate applying on the day on which the contribution is received or treated as received
 
-**lowest tax rate** is the tax rate in [schedule 1, part A](../2007/97-income-tax-act-2007.md#DLM1523192), table 1, row 1, column 3 of the Income Tax Act 2007.
+**lowest tax rate** is the tax rate in [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 2, row 7, column 3 of the Income Tax Act 2007.
 
 (2) The interest rate calculated using the formula is expressed as a percentage, rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(1) **lowest tax rate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 86(1) **lowest tax rate**: amended, on 6 October 2009, by [section 722](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266404) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 86(1) **lowest tax rate**: amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later tax years), by [section 186(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186462) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 86(2): added, on 19 December 2007, by [section 58](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107256) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2929,9 +2996,18 @@ In this Part, unless the context otherwise requires, any term or expression that
 (5) [Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 applies subject to the following:
 
 - (a) the requirement in [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (which relates to a requirement to give members a copy of the annual report) does not apply in relation to a member’s account that is an inactive account unless the member requests a copy of the annual report; and
+- (ab) the requirement in [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) is treated as met in respect of a member, if––
+  - (i) the member has consented, in writing, to receive a world wide web uniform resource locator for access to an electronic copy of the annual report (the **annual report URL**); and
+  - (ii) the provider gives the annual report URL to the member within 6 months of the close of the relevant financial year; and
 - (b) the requirements in [section 17(1)(b)(ii) and (iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) must be treated as if the references to a trust deed exclude participation agreements that do not relate to the relevant member.
 
 (6) [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 applies in relation to a KiwiSaver scheme as if it also required the trustees of a KiwiSaver scheme that is not constituted under an Act of Parliament, and in respect of which any of the trustees is a corporate trustee, to notify the Government Actuary as soon as practicable after the corporate trustee ceases to have at least 1 director who is a New Zealand resident.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(5)(ab): inserted, on 7 September 2010, by [section 187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546441) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM379134"></a>
 
@@ -5149,7 +5225,7 @@ A trustee may reasonably require a member who applies to make a permitted withdr
   - (i) is a discretionary, contingent, or vested beneficiary under the relevant trust; but
   - (ii) has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-(6) In this clause, **estate** means a fee simple estate, a leasehold estate, or a stratum estate.
+(6) In this clause, **estate** means a fee simple estate or a stratum estate.
 
 (7) It is a condition of subclause (3) that—
 
@@ -5164,6 +5240,7 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 7 September 2010, by [section 189(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -5472,7 +5549,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 16 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 7 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5484,7 +5561,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5512,6 +5589,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440), [189(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967)
 
