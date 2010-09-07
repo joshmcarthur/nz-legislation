@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 7 September 2010
 
 **Assent:** 20 December 1994
 
@@ -22,8 +22,6 @@ A general outline of these changes is set out in the notes at the end of this ep
 This Act is administered in the Inland Revenue Department.
 
 An Act to reorganise and consolidate the law relating to the Inland Revenue Department and the administration of income tax matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM348347"></a>
 
@@ -193,6 +191,13 @@ as the context requires
 **Commissioner of Inland Revenue**, or **Commissioner**, means the Commissioner of Inland Revenue appointed or deemed to have been appointed under this Act; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
 **Commissioner-set instalment date** is defined in [section 139C](#DLM356158) for the purposes of that section
+
+**Commissioner's official opinion**—
+
+- (a) means, for a taxpayer,––
+  - (i) an opinion of the Commissioner concerning the tax affairs of the taxpayer, given by the Commissioner, either orally or in writing, after all information relevant to forming the opinion has been provided to the Commissioner, if that information is correct:
+  - (ii) a finalised official statement of the Commissioner, in writing, if it specifically applies to the taxpayer's situation:
+- (b) does not include a private binding ruling
 
 **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under [section 89M(8)](#DLM353308) or [section 89M(11)](#DLM353308)
 
@@ -379,6 +384,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (b) any other person issued with an RWT exemption certificate under [section 32E](#DLM1258114) as a result of an application made claiming the basis for exemption set out in [section 32E(2)(k)](#DLM1258114) or (l), in relation to any tax year in which such person holds the certificate
 
 **Government agency**, in [section 6](#DLM350134), includes any department or Crown entity (as those terms are defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) and any public authority (as defined in the Income Tax Act 2007)
+
+**government screen production payment** means a payment that—
+
+- (a) is in the nature of a large budget screen production grant, post-production digital and visual effects grant, or New Zealand screen production incentive; and
+- (b) is authorised by the New Zealand Film Commission in relation to a company that—
+  - (i) is resident in New Zealand:
+  - (ii) has a permanent establishment in New Zealand
 
 **GST** means goods and services tax
 
@@ -574,7 +586,9 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 </details>
 
-**Property**, in  [section90](#DLM353323) of this Act, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
+**promoter** is defined in [section 141EC](#DLM356481)
+
+**Property**, in  [section 90](#DLM353323) of this Act, has the same meaning as in paragraph (b) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **Proposed adjustment** means—
 
@@ -582,6 +596,13 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 - (b) the way the Commissioner proposes to treat differently a tax position or tax positions taken by a disputant in one or more tax returns,—
 
 for the purposes of one or more return periods; and, where the context permits, and **adjustment** is to include a proposed adjustment
+
+**proscribed question** means—
+
+- (a) whether a fact is correct or exists:
+- (b) what is a person’s purpose or intention, for the purpose of any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that expressly refers to a person's purpose or intention:
+- (c) what is the value of a thing:
+- (d) what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
 **Provisional tax paid** is defined in [section 139C](#DLM356158)
 
@@ -664,6 +685,8 @@ for the purposes of one or more return periods; and, where the context permits, 
 </details>
 
 **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+**RWT rate**, for a person and resident passive income, means the basic rate for RWT given by the Income Tax Act 2007, in [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, for the person and the resident passive income
 
 **second payment period**, in [sections 47](#DLM351529) and [173(1)(b)](#DLM357920) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -931,6 +954,7 @@ under the tax law
 - Section 3(1) **commercial production**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **commercial production**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **Commissioner-set instalment date**: inserted by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **Commissioner's official opinion**: inserted, on 7 September 2010, by [section 126(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **Commissioner's statement of position**: inserted by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **company**: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **company** paragraph (b): amended by [section 3(8)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1010,6 +1034,7 @@ under the tax law
 - Section 3(1) **government agency**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **government agency**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **government agency**: inserted, on 10 April 1995, by section 3(5) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) **government screen production payment**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 126(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **GST**: inserted by [section 3(24)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **GST payable**: inserted, on 1 April 2005, by [section 88(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **GST ratio**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1090,9 +1115,11 @@ under the tax law
 - Section 3(1) **prescribed**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **prescribed**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **primary employment earnings**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **promoter**: inserted, on 7 September 2010, by [section 126(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **property**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **property**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **property**: amended, on 20 May 1999, by [section 62(1)(e)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **proscribed question**: inserted, on 7 September 2010, by [section 126(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **provisional tax paid**: inserted by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional tax payable**: inserted by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional taxpayer**: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1121,6 +1148,7 @@ under the tax law
 - Section 3(1) **return date**: repealed, on 1 April 2005, by [section 169(3)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **return period**: substituted by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **RWT rate**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 126(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **second instalment date**: repealed, on 1 October 2007, by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **second instalment date**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **second instalment date**: amended by [section 3(54)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -3419,13 +3447,17 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (4) If the Commissioner cancels an exemption certificate, the person who was provided the certificate must return it within 7 days of the date of cancellation.
 
-(5) An exemption certificate must not be altered or be used to cause a person making a schedular payment not to withhold an amount of tax for the payment.
+(5) A person must not alter an exemption certificate.
+
+(6) A person must not use an exemption certificate that is not in force, or has been altered, to cause a person to refrain from withholding an amount of tax from a schedular payment.
 
 SR 1979/259 [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md), Income Tax (Withholding Payments) Regulations
 
 <details><summary>Amendment history</summary>
 
 - Section 24M: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24M(5): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24M(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3441,13 +3473,17 @@ SR 1979/259 [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (4) If the Commissioner cancels a special tax rate certificate, the person who was provided the certificate must return it within 7 days of the date of notification of the cancellation.
 
-(5) A special tax rate certificate must not be altered or be used to cause a person making a schedular payment not to withhold an amount of tax for the payment.
+(5) A person must not alter a special tax rate certificate.
+
+(6) A person must not use a special tax rate certificate that is not in force, or has been altered, to cause a person to refrain from withholding an amount of tax from a schedular payment.
 
 SR 1979/259 [regulation 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md), Income Tax (Withholding Payments) Regulations
 
 <details><summary>Amendment history</summary>
 
 - Section 24N: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24N(5): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24N(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 128(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546390) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3532,7 +3568,7 @@ The Commissioner may vary the requirements set out in [RD 22](../2007/97-income-
 
 #### 25A Use of inconsistent RWT rates
 
-(1) This section applies when the Commissioner considers that a person who receives a payment of resident passive income consisting of interest has chosen in relation to the payment an RWT rate that is inconsistent with their marginal tax rate.
+(1) This section applies when the Commissioner considers that a person who receives a payment of resident passive income consisting of interest has had tax withheld at an RWT rate that is inconsistent with their marginal tax rate.
 
 (2) The Commissioner may notify the payer of the interest of the inconsistent rate and provide the payer with the RWT rate for the person.
 
@@ -3541,6 +3577,7 @@ The Commissioner may vary the requirements set out in [RD 22](../2007/97-income-
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 132(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517743) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 25A(1): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 income year), by [section 129(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955214) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3576,10 +3613,13 @@ that person shall prepare and provide to the recipients an RWT withholding certi
 
 (6) An RWT withholding certificate must include the following:
 
-- (a) a statement as to whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies:
-- (b) the date on which the RWT was withheld, or if there is more than 1 instance, the year in which the amounts were withheld:
-- (c) the amount of resident passive income and the amount of RWT withheld:
-- (d) the basic tax rate that applied to the resident passive income.
+- (a) a statement as to whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies; and
+- (b) the date on which the RWT was withheld, or if there is more than 1 instance, the year in which the amounts were withheld; and
+- (c) the amount of resident passive income and the amount of RWT withheld; and
+- (d) the rate for the resident passive income—
+  - (i) found by dividing the total amount of RWT withheld by the amount of resident passive income:
+  - (ii) at which RWT would have been withheld if the resident passive income had been paid or derived at the end of the relevant tax year:
+  - (iii) at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate.
 
 (6A) *\[Repealed\]*
 
@@ -3628,7 +3668,11 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(6): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6): substituted, by [section 7(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431930) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 25(6)(a): substituted, by [section 46(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86444) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 25(6)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(d): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(g): amended, by [section 15(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52551) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 25 (6)(g): substituted, by [section 46(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86444) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 25(6): substituted, by [section 74(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -4018,6 +4062,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
+- Section 31B(2B)(a) (as it read immediately before substitution on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): amended (with effect on 1 October 2007), on 7 September 2010, by [section 131](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955215) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 31B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -4028,11 +4073,11 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 (1) This section sets out the notice requirements for a multi-rate PIE in relation to its investors or a proxy for investors in a multi-rate PIE. The notices must contain the information that the Commissioner considers relevant for a calculation period.
 
-(2) For an exiting investor and a PIE that calculates and pays tax using the quarterly calculation option under section HM 43 of the Income Tax Act 2007, the notice must be provided for each calculation period in which the exit period falls. The notice must be given by the end of the month following the quarter in which the exit period ends.
+(2) For an exiting investor and a PIE that calculates and pays tax using the quarterly calculation option under [section HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007, the notice must be provided for each calculation period in which the exit period falls. The notice must be given by the end of the month following the quarter in which the exit period ends.
 
-(3) For an investor not referred to in subsection (2) who invests in a PIE that calculates and pays tax using the provisional tax calculation option under section HM 44 of that Act, the PIE must notify the investor by 30 June after the end of the tax year, or within 2 months after the end of the PIE's income year if that date is after 30 June.
+(3) For an investor not referred to in subsection (2) who invests in a PIE that calculates and pays tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of that Act, the PIE must notify the investor by 30 June after the end of the tax year, or within 2 months after the end of the PIE's income year if that date is after 30 June.
 
-(4) For an investor not referred to in subsections (2) and (3) who invests in a PIE that calculates and pays tax using the quarterly or exit calculation options under sections HM 42 and HM 43 of that Act, the PIE must notify the investor by 30 June after the end of the tax year.
+(4) For an investor not referred to in subsections (2) and (3) who invests in a PIE that calculates and pays tax using the quarterly or exit calculation options under [sections HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) and [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of that Act, the PIE must notify the investor by 30 June after the end of the tax year.
 
 (5) The PIE must, at least once in a tax year, ask an investor to provide their tax rate under sections HM 56 to HM 59 of that Act.
 
@@ -5083,13 +5128,14 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 
 #### 36C Particulars furnished in electronic format
 
-(1) In the application of any of [sections 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36B](#DLM351137), [36BB](#DLM351145), or [36BC](#DLM351149), information that is required to be furnished electronically is not in a prescribed format unless it is furnished in an electronic format certified by the Commissioner as being the prescribed electronic format.
+(1) In the application of any of [section 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36AB](#DLM351136), [36B](#DLM351137), [36BB](#DLM351145), or [36BC](#DLM351149), information that is required to be furnished electronically is not in a prescribed format unless it is furnished in an electronic format certified by the Commissioner as being the prescribed electronic format.
 
 (2) The production by the Commissioner of a document purporting to be a printed copy of a specification of an electronic format or a part of that specification, in all courts and in all proceedings (including proceedings before a Taxation Review Authority), is sufficient evidence that the electronic format was prescribed.
 
 <details><summary>Amendment history</summary>
 
 - Section 36C: inserted, by [section 12(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431936) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36C(1): amended (with effect on 1 October 2007), on 7 September 2010, by [section 134](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955216) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 36C(1): amended, by [section 93(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186707) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36C(1): amended, on 21 June 2005, by [section 128](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356049) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
@@ -5306,7 +5352,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (2) A return furnished by electronic means must be—
 
-- (a) transmitted in an electronic format prescribed under either [sections 36](#DLM351127), [36A](#DLM351131) or [36B](#DLM351137); and
+- (a) transmitted in an electronic format prescribed under [section 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36AB](#DLM351136), [36B](#DLM351137), [36BB](#DLM351145), [36BC](#DLM351149), or [36E](#DLM351159); and
 - (b) contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
 
 (3) A return that is subject to this section is treated as being furnished on the date it is received at an office of the department.
@@ -5316,6 +5362,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 40: substituted, by [section 16(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431945) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 40(2)(a): amended (with effect on 1 October 2007), on 7 September 2010, by [section 135](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955217) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -5394,7 +5441,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (5) An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by any information the Commissioner requires, including—
 
-- (a) the amount of a housekeeping payment under [section LC 7](../2007/97-income-tax-act-2007.md#DLM1517976) of that Act; and
+- (a) the amount of a housekeeping payment under [section LC 6](../2007/97-income-tax-act-2007.md#DLM1517972) of that Act; and
 - (b) the amount of a charitable or other public benefit gift to which [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act apply.
 
 (6) A taxpayer with a standard balance date or an early balance date may apply for a refund for a tax year after 1 April that follows the end of the taxpayer’s income year. A taxpayer with a late balance date may apply for a refund for a tax year on or after the first day of the taxpayer’s next accounting year.
@@ -5433,6 +5480,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 41A(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41A(4): substituted, by [section 64(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39082) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 41A(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 41A(5)(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 136(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546391) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 41A(5)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41A(5)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41A(5)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6248,7 +6296,7 @@ Every person who at any time is required to make a payment of RWT shall, at the 
 - (d) whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies; and
 - (e) the date on which the RWT was withheld, or if more than 1 amount is withheld, the year in which the amounts were withheld; and
 - (f) the amount of resident passive income and the amount of RWT withheld; and
-- (g) the tax rate for RWT that applied to the resident passive income; and
+- (g) *\[Repealed\]*
 - (h) further information that the Commissioner considers relevant.
 
 (2A) If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the recipient) and has not withheld RWT because the person holds an RWT exemption certificate, the Commissioner may require the following information:
@@ -6300,6 +6348,7 @@ that person shall provide to the Commissioner the information required to be pro
 - Section 51(2)(d): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(e): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(f): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(g): repealed (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 and later tax years), by [section 137(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186459) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 51(2)(g): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2A): inserted, by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2A): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6329,7 +6378,7 @@ that person shall provide to the Commissioner the information required to be pro
 
 A person who in a year pays an amount of resident passive income that is interest, —
 
-- (a) for which RWT is required to be withheld because—
+- (a) for which RWT is not required to be withheld because—
   - (i) the payment was not made by the person in the course of or furtherance of a taxable activity; or
   - (ii) section RE 10 of the Income Tax Act 2007 applies; and
 - (b) that is allowed as a deduction for the purposes of the Income Tax Act 2007; and
@@ -6349,6 +6398,7 @@ shall, in the return of income that the payer is required under this Act to furn
 - Section 52 heading: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 138(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955218) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 52 Paragraph (a)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 52(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 52 paragraph (b): substituted, by section 443 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -10180,7 +10230,7 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 
 (6B) A person who acquires or issues a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
 
-(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published in the *Gazette* within 30 days of the making of the determination or notice, in such form as may be specified by regulations made under this Act.
+(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
 
 (8) For the purposes of this section a determination or notice shall be deemed to be made when it is signed by the Commissioner.
 
@@ -10233,6 +10283,8 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90(5): repealed, on 1 October 1996, by [section 12](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392964) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 90(6): substituted, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(6B): inserted, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90(7): amended, on 7 September 2010, by [section 139(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90(7): amended, on 7 September 2010, by [section 139(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90(7): amended, on 21 December 2004, by [section 104(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(7): amended, on 21 December 2004, by [section 104(2)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(8): amended, on 21 December 2004, by [section 104(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -10348,7 +10400,7 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 
 #### 90AD Notification of determinations and notices
 
-(1) The Commissioner must publish a determination or notice made under [section 90AC](#DLM353362) in the *Gazette* not later than 30 days after the date the determination or notice is made. The determination or notice must be published in a form that is specified by regulations made under this Act.
+(1) The Commissioner must publish a determination or notice made under [section 90AC](#DLM353362) not later than 30 days after the date the determination or notice is made, in a publication chosen by the Commissioner. The determination or notice must be published in a form that is specified by regulations made under this Act.
 
 (2) A determination or notice is made under [section 90AC](#DLM353362) when it is signed by the Commissioner.
 
@@ -10363,9 +10415,11 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 
 - Section 90AD: inserted, on 20 May 1999, by [section 74(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28950) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90AD heading: amended, on 21 December 2004, by [section 106(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(1): amended, on 21 December 2004, by [section 106(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(2): amended, on 21 December 2004, by [section 106(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AA(3): substituted, and subsection (4): inserted, by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(1): amended, on 7 September 2010, by [section 140(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546393) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90AD(1): amended, on 7 September 2010, by [section 140(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546393) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90AD(1): amended, on 21 December 2004, by [section 106(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AD(2): amended, on 21 December 2004, by [section 106(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AD(3): substituted, and subsection (4): inserted, by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
 
@@ -10455,7 +10509,7 @@ A person who enters into a financial arrangement before the date of notification
 
 (6B) A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the first tax year that commences after that date of notification or publication.
 
-(7) All determinations made by the Commissioner under subsection (1) shall be published in the *Gazette* within 30 days of the making of the determination, in such form as may be specified by regulations made under this Act.
+(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
 
 (8) For the purposes of this section, a determination shall be deemed to be made when it is signed by the Commissioner.
 
@@ -10479,6 +10533,8 @@ A person who enters into a financial arrangement before the date of notification
 - Section 90A(6): substituted, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): inserted, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 90A(7): amended, on 7 September 2010, by [section 141(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546394) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 90A(7): amended, on 7 September 2010, by [section 141(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546394) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90A(7): amended, on 21 December 2004, by [section 108(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(7): amended, on 21 December 2004, by [section 108(2)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(8): amended, on 21 December 2004, by [section 108(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -10578,7 +10634,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 (5) If the Commissioner is satisfied that a determination that is made under this section should be varied or rescinded, or restricted or extended in scope, the Commissioner may make a fresh determination that varies, rescinds, restricts or extends that determination.
 
-(6) A determination that is made by the Commissioner under this section must be published in the *Gazette* within 30 days of the making of the determination.
+(6) A determination that is made by the Commissioner under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner.
 
 (7) A determination that is made by the Commissioner under this section may apply for tax years that are specified in the determination.
 
@@ -10595,6 +10651,8 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91AA(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(6): amended, on 7 September 2010, by [section 142(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AA(6): amended, on 7 September 2010, by [section 142(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(7): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -10603,10 +10661,10 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 #### 91AAB Determinations relating to types and diminishing values of listed horticultural plants
 
-(1) For the purpose of sections DO 5 to DO 9 of the Income Tax Act 2007, the Commissioner may determine—
+(1) For the purpose of [sections DO 5 to DO 9](../2007/97-income-tax-act-2007.md#DLM1513926) of the Income Tax Act 2007, the Commissioner may determine—
 
 - (a) that a type of horticultural plant, tree, vine, bush, cane, or other similar plant that is cultivated on land, is a type of listed horticultural plant:
-- (b) the banded rate set out in schedule 12, column 1 of that Act that is to be used to calculate the diminishing value for a type of listed horticultural plant.
+- (b) the banded rate set out in [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344), column 1 of that Act that is to be used to calculate the diminishing value for a type of listed horticultural plant.
 
 (2) In making a determination, the Commissioner must take into account the estimated useful life of the type of plant, and may also take into account—
 
@@ -10619,7 +10677,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 (5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(6) Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in the *Gazette* that—
+(6) Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
 - (a) gives notice that the determination has been issued; and
 - (b) states where copies of the determination can be obtained.
@@ -10631,6 +10689,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91AAB(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAB(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(1)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAB(6): amended, on 7 September 2010, by [section 143](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546396) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -10715,16 +10774,19 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 #### 91AAE Publication and revocation of determinations relating to livestock
 
-(1) A determination issued under any of sections EC 15, EC 23, and EC 24 of the Income Tax Act 2007 must be published in the Gazette no later than 30 days after it has been signed by the Commissioner.
+(1) A determination issued under any of [sections EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), and [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007 must be published no later than 30 days after it has been signed by the Commissioner, in a publication chosen by the Commissioner.
 
-(2) If the Commissioner revokes a determination made under [section EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), or [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007, and substitutes a new determination, that new determination does not apply for an income year that ends on or before the day 30 days before the day on which the new determination is published in the Gazette.
+(2) If the Commissioner revokes a determination made under [section EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), or [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007, and substitutes a new determination, that new determination does not apply for an income year that ends on or before the day 30 days before the day on which the new determination is published.
 
 1994 No 164 ss EL 3A(2), (3), EL 4(7), (8), EL 8(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAE: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 91AAE(1): amended, on 7 September 2010, by [section 144(1)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAE(1): amended, on 7 September 2010, by [section 144(1)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAE(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAE(2): amended, on 7 September 2010, by [section 144(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAE(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -10865,14 +10927,18 @@ This subsection is overridden by subsection (4).
 
 (2) For the purposes of subsection (1)(a), the circumstances are as follows:
 
-- (a) an appropriate special rate would not differ from the economic rate already applicable to the item by an amount equal to or more than 50% of the amount by which the next highest or lowest, as applicable, rate in schedule 12 of the Income Tax Act 2007 is more or less than the already applicable economic rate; or
+- (a) the difference between the economic rate already applicable to the item and an appropriate special rate would be less than 50% of the difference between the already applicable economic rate and the next higher or lower rate, as applicable, in—
+  - (i) [schedule 11](../2007/97-income-tax-act-2007.md#DLM1523342) of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
+  - (ii) [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344) of that Act, if the item is acquired before 1 April 2005; or
 - (b) the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner's receiving the person's application for a special rate; or
 - (c) the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 
 (3) For the purposes of subsection (1)(b), the circumstances are as follows:
 
 - (a) an economic rate, other than a default rate, already applies to the item; or
-- (ab) if a default rate applies to the item, the provisional rate would differ from the default rate by an amount that is less than 50% of the amount by which the next highest or lowest rate, as applicable, set out in [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344) of the Income Tax Act 2007 is more or less than the default rate; or
+- (ab) if a default rate applies to the item, the difference between the default rate and the provisional rate would be less than 50% of the difference between the default rate and the next higher or lower rate, as applicable, in—
+  - (i) [schedule 11](../2007/97-income-tax-act-2007.md#DLM1523342) of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
+  - (ii) [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344) of that Act, if the item is acquired before 1 April 2005; or
 - (b) the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner's receiving the person's application for a provisional rate; or
 - (c) the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 
@@ -10881,9 +10947,9 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAH: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAH(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAH(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 145(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAH(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 648(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAH(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 648(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAH(3)(ab): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 145(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546398) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -10943,7 +11009,7 @@ This subsection is overridden by subsection (4).
 
 #### 91AAK Notice of setting of economic rate
 
-Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM353642), the Commissioner must publish a notice in the Gazette that—
+Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM353642), the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
 - (a) gives notice that the determination has been issued; and
 - (b) states where copies of it can be obtained.
@@ -10953,6 +11019,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAK: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAK: amended, on 7 September 2010, by [section 146](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955219) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAK: amended (with effect on 1 April 2008), on 6 October 2009, by [section 649(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -11002,7 +11069,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
   - (i) a copy of the determination; or
   - (ii) the reasons for declining to issue the determination.
 
-(4) Within 30 days of issuing a determination under [section 91AAG(4)](#DLM353648) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in the Gazette that—
+(4) Within 30 days of issuing a determination under [section 91AAG(4)](#DLM353648) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
 - (a) gives notice that the determination has been issued; and
 - (b) states where copies of it can be obtained.
@@ -11021,6 +11088,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - Section 91AAMD: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAMD(2): amended, on 1 October 2005, by [section 139(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356071) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAMD(2B): inserted, on 1 October 2005, by [section 139(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356071) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005-06 income year.
+- Section 91AAM(4): amended, on 7 September 2010, by [section 147](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546399) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAM(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 650(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401653) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -11065,7 +11133,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (8) Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who requested the determination.
 
-(9) Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in the *Gazette* that—
+(9) Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
 - (a) gives notice that the determination has been issued; and
 - (b) states where copies of the determination can be obtained.
@@ -11078,6 +11146,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - Section 91AAN(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(3)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAN(9): amended, on 7 September 2010, by [section 148](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546400) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11102,7 +11171,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 - (a) the principle that the fair dividend rate method should not be used for an attributing interest in a FIF that is economically equivalent to a loan denominated in New Zealand dollars:
 - (b) the extent to which the assets of a FIF—
-  - (i) are loans, fixed-return foreign equity as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, or arrangements with a fixed economic return:
+  - (i) are loans, fixed-rate foreign equity as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, or arrangements with a fixed economic return:
   - (ii) are denominated in New Zealand dollars:
   - (iii) have a value in New Zealand dollars that is substantially unaffected by variations in currency exchange rates:
 - (c) the compliance costs incurred by a person required to use the fair dividend rate method:
@@ -11120,7 +11189,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (5) The Commissioner must:
 
-- (a) notify the making of a determination in the *Gazette* within 30 days of the date of the determination; and
+- (a) notify the making of a determination within 30 days of the date of the determination, in a publication chosen by the Commissioner; and
 - (b) publish the determination in a publication of the department as soon as possible.
 
 <details><summary>Amendment history</summary>
@@ -11129,12 +11198,14 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - Section 91AAO(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 651(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(2)(b)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 651(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(2)(b)(i): substituted, on 1 April 2008, by [section 228(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(2)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010, by [section 149(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(3D): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11196,11 +11267,12 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (7) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-(8) A determination must be published in the *Gazette* within 30 days of the making of the determination.
+(8) A determination must be published in a publication chosen by the Commissioner within 30 days of the making of the determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 652](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(8): amended, on 7 September 2010, by [section 150](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955220) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11230,7 +11302,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(6) Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in the *Gazette* that—
+(6) Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
 - (a) gives notice that the determination has been issued or changed, as applicable; and
 - (b) states where copies of the determination can be obtained.
@@ -11238,6 +11310,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAR: inserted, on 6 October 2009, by [section 653](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401658) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAR(6): amended, on 7 September 2010, by [section 151](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955221) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11399,7 +11472,7 @@ The Commissioner may at any time make a public ruling on how a taxation law appl
 
 Anything that does not contain these statements is not a public ruling.
 
-(2) The Commissioner shall notify the making of a public ruling by notice in the *Gazette*.
+(2) The Commissioner shall notify the making of a public ruling by notice in a publication chosen by the Commissioner.
 
 (3) The notice shall indicate the subject of the public ruling and state where a copy of the ruling may be obtained.
 
@@ -11411,6 +11484,7 @@ Anything that does not contain these statements is not a public ruling.
 - Section 91DA(1): substituted, on 20 May 1999, by [section 77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DA(1)(e): substituted, by [section 82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DA(1)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91DA(2): amended, on 7 September 2010, by [section 152](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546402) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91DA(3): inserted, on 20 May 1999, by [section 77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
@@ -11490,7 +11564,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 (1) The Commissioner may at any time withdraw a public ruling.
 
-(2) The Commissioner must notify the withdrawal by giving adequate notice in the *Gazette*.
+(2) The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
 
 (3) A public ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is given under subsection (2).
 
@@ -11518,6 +11592,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 - Part 5A section 91DE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91DE(2): substituted, on 20 May 1999, by [section 81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(2): amended, on 7 September 2010, by [section 153](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546403) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91DE(3): substituted, on 20 May 1999, by [section 81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DE(4)(b): substituted, on 20 May 1999, by [section 81(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DE(4): substituted, by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
@@ -11542,12 +11617,12 @@ Anything that does not contain these statements is not a notice of withdrawal of
 (3) The Commissioner may decline to make a private ruling if—
 
 - (a) the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
-- (b) the matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+- (b) the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 - (c) the applicant has outstanding debts relating to earlier binding ruling applications.
 
 (4) The Commissioner may not make a private ruling if—
 
-- (a) the application for the ruling would require the Commissioner to determine questions of fact; or
+- (a) the application for the ruling would require the Commissioner to determine a proscribed question; or
 - (b) at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 - (c) the application is frivolous or vexatious; or
 - (d) the matter on which the ruling is sought—
@@ -11556,10 +11631,10 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - (e) a private ruling already exists on how the relevant taxation law applies to the person and the arrangement, and the proposed ruling would apply to a period or a tax year to which the existing ruling applies; or
 - (f) an assessment relating to the person, the arrangement, and a period or a tax year to which the proposed ruling would apply has been made, unless the application is received by the Commissioner before the date an assessment is made; or
 - (g) the Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
-- (ga) the application relates to an arrangement that is the subject of a notice of proposed adjustment; or
+- (ga) the application is for a ruling in respect of a tax type or a separately identifiable issue, for an arrangement, that is the subject of a notice of proposed adjustment for the arrangement; or
 - (h) in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 - (i) in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
-- (j) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+- (j) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
 
 (4A) Subsection (4)(a) does not apply if the application for the ruling relates to how either [sections GC 6 to GC 14](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
@@ -11571,9 +11646,11 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 - Part 5A section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91E(1): substituted, on 20 May 1999, by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(b): amended, on 7 September 2010, by [section 154(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)(b): amended, on 1 October 1996, by [section 75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)(b): amended, on 20 May 1999, by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(c): inserted, on 20 May 1999, by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(a): amended, on 7 September 2010, by [section 154(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(b): substituted, on 20 May 1999, by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(i): substituted, on 20 May 1999, by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(ii): substituted, on 23 September 1997, by [section 75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
@@ -11582,10 +11659,11 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E(4)(f): substituted, on 20 May 1999, by [section 82(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(f): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)(g): substituted, inserted, on 20 May 1999, by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(4)(ga): substituted, inserted, on 20 May 1999, by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(g): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(ga): substituted, on 7 September 2010, by [section 154(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(i): amended, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): inserted, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): amended, on 7 September 2010, by [section 154(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(j): amended, on 25 November 2003, by [section 121](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232699) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91E(4A): inserted, by section 3(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
 - Section 91E(4A): substituted, on 20 May 1999, by [section 82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -11603,10 +11681,10 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 (1) Notwithstanding anything in any other Act, if—
 
-- (a) a private ruling on a taxation law applies to a person in relation to an arrangement; and
-- (b) the person applies the taxation law in the way stated in the ruling,—
+- (a) a private ruling on a taxation law applies to a person in relation to an arrangement and a tax type for an arrangement; and
+- (b) the person applies the taxation law for the tax type in the way stated in the ruling,—
 
-the Commissioner must apply the taxation law in relation to the person and the arrangement in accordance with the ruling.
+the Commissioner must apply the taxation law in relation to the person, the tax type, and the arrangement in accordance with the ruling.
 
 (1A) Subsection (1) does not apply if a taxpayer has issued the Commissioner with a notice of proposed adjustment to change the effect of a ruling previously applied by the taxpayer.
 
@@ -11615,6 +11693,9 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EA(1): amended, on 7 September 2010, by [section 155(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546405) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EA(1)(a): amended, on 7 September 2010, by [section 155(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546405) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EA(1)(b): amended, on 7 September 2010, by [section 155(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546405) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EA(1A): inserted, on 20 May 1999, by [section 83(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EA(2): repealed, on 20 May 1999, by [section 83(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
@@ -11624,12 +11705,12 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 #### 91EB Application of a private ruling
 
-(1) A private ruling on a taxation law applies to a person in relation to an arrangement—
+(1) A private ruling on a taxation law for a tax type applies to a person in relation to an arrangement—
 
 - (a) only if the taxation law is expressly referred to in the ruling; and
 - (b) only for the period or tax year for which the ruling applies.
 
-(2) A private ruling does not apply to a person in relation to an arrangement if—
+(2) A private ruling does not apply to a person in relation to a tax type for an arrangement, to the extent to which, in relation to the tax type—
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
@@ -11639,8 +11720,10 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EB(1): amended, on 7 September 2010, by [section 156(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EB(1)(b): substituted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB (1)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EB(2): amended, on 7 September 2010, by [section 156(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EB(2)(c): substituted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(2)(d): inserted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
@@ -11721,9 +11804,12 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 (2) The Commissioner may not make assumptions about information which the applicant can provide.
 
+(3) The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
+
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EF: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91E(3): added, on 7 September 2010, by [section 157](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546407) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11754,6 +11840,8 @@ Before the Commissioner makes a private ruling, the Commissioner must give the a
 
 anything that does not contain these statements is not a private ruling.
 
+(1B) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
+
 (2) The Commissioner shall notify the making of a private ruling by sending a copy of the ruling to the person or persons who applied for it.
 
 <details><summary>Amendment history</summary>
@@ -11761,6 +11849,7 @@ anything that does not contain these statements is not a private ruling.
 - Part 5A section 91EH: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EH(1): substituted, on 20 May 1999, by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EH(1)(d): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EH(1B): inserted, on 7 September 2010, by [section 158](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546408) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11794,16 +11883,20 @@ anything that does not contain these statements is not a private ruling.
 
 <a id="DLM353893"></a>
 
-#### 91EJ Disclosure of private ruling
+#### 91EJ Treatment of information
+
+(1) Information supplied to the Commissioner by the applicant for a private ruling is the factual basis on which the Commissioner makes a private ruling.
+
+(2) Despite subsection (1), the Commissioner,—
+
+- (a) as part of the process of making a private ruling, may, but does not have to, inquire into the correctness or existence of the facts contained in the information supplied before making the private ruling:
+- (b) is not stopped by the process of making the private ruling or by the use of the information as the basis of the private ruling from denying, outside the process of making the ruling or subsequent to making the ruling, the correctness or existence of the facts contained in the information supplied.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A section 91EJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EJ: repealed, on 20 May 1999, by [section 88(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28969) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EJ: substituted, on 7 September 2010, by [section 159](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546409) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
-
-*\[Repealed\]*
 
 ### Product rulings
 
@@ -11828,31 +11921,34 @@ anything that does not contain these statements is not a private ruling.
 (3) The Commissioner may decline to make a product ruling if—
 
 - (a) the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
-- (b) the matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+- (b) the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+- (bb) the applicant is a promoter who, in the Commissioner's opinion, did not comply with [section 91FD](#DLM354125) in relation to an earlier binding ruling application; or
 - (c) the applicant has outstanding debts relating to earlier binding ruling applications.
 
 (4) The Commissioner may not make a product ruling if—
 
-- (a) the application for the ruling would require the Commissioner to determine questions of fact; or
+- (a) the application for the ruling would require the Commissioner to determine a proscribed question; or
 - (b) at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 - (c) the application is frivolous or vexatious; or
 - (d) the matter on which the ruling is sought is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
 - (e) a product ruling already exists on how the taxation law applies to the arrangement, and the proposed ruling would apply to a period or tax year to which the existing ruling applies; or
 - (f) in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 - (g) in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
-- (h) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+- (h) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
 
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91F: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91F(3)(b): amended, on 1 October 1996, by [section 76(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91F(3)(b): amended, on 20 May 1999, by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(3)(b): substituted, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(3)(bb): inserted, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)(c): inserted, on 20 May 1999, by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(a): amended, on 7 September 2010, by [section 160(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(4)(b): substituted, on 20 May 1999, by [section 89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)(d): substituted, on 23 September 1997, by [section 76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
 - Section 91F(4)(e): substituted, on 20 May 1999, by [section 89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91F(4)(g): amended, on 26 November 1998, by [section 30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)(h): amended, on 7 September 2010, by [section 160(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(4)(h): amended, on 25 November 2003, by [section 122](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232900) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
@@ -11863,10 +11959,10 @@ anything that does not contain these statements is not a private ruling.
 
 (1) Notwithstanding anything in any other Act, if—
 
-- (a) a product ruling on a taxation law applies to an arrangement; and
-- (b) a person who enters into the arrangement applies the taxation law in the way stated in the ruling,—
+- (a) a product ruling on a taxation law applies to an arrangement and a tax type for an arrangement; and
+- (b) a person who enters into the arrangement applies the taxation law for the tax type in the way stated in the ruling,—
 
-the Commissioner must apply the taxation law in relation to the arrangement in accordance with the ruling.
+the Commissioner must apply the taxation law in relation to the person, the tax type, and the arrangement in accordance with the ruling.
 
 (1A) Subsection (1) does not apply if a taxpayer has issued the Commissioner with a notice of proposed adjustment to change the effect of a ruling previously applied by the taxpayer.
 
@@ -11875,6 +11971,9 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FA(1): amended, on 7 September 2010, by [section 161(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546412) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FA(1)(a): amended, on 7 September 2010, by [section 161(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546412) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FA(1)(b): amended, on 7 September 2010, by [section 161(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546412) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FA(1A): inserted, on 20 May 1999, by [section 90(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FA(2): repealed, on 20 May 1999, by [section 90(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
@@ -11884,12 +11983,12 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 
 #### 91FB Application of a product ruling
 
-(1) A product ruling on a taxation law applies to an arrangement—
+(1) A product ruling on a taxation law for a tax type applies to an arrangement—
 
 - (a) only if the taxation law is expressly referred to in the ruling; and
 - (b) only for the period or tax year for which the ruling applies.
 
-(2) A product ruling does not apply to an arrangement if—
+(2) A product ruling does not apply to a tax type for an arrangement, to the extent to which, in relation to the tax type—
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
@@ -11899,10 +11998,12 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FB(1): amended, on 7 September 2010, by [section 162(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FB(1)(b): substituted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FB: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91FB: substituted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FB: inserted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(1)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FB(2): amended, on 7 September 2010, by [section 162(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FB(2)(c): substituted, on 20 May 1999, by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(2)(d): added, on 20 May 1999, by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11915,7 +12016,7 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 - (a) to an arrangement; or
 - (b) to the consumer of the product that is the subject of the ruling, and to the arrangement.
 
-(1A) A person making an application under subsection (1) or a prospective person, as the case may be, must intend to be a party to the proposed arrangement.
+(1A) A person making an application under subsection (1) or a prospective person, as the case may be, must intend to be a party to the proposed arrangement or a promoter of the proposed arrangement.
 
 (1B) For the purpose of subsection (1)(b), a **consumer** is a party to the arrangement who is not the applicant.
 
@@ -11929,10 +12030,11 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FC: substituted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(1): substituted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FC(1A): inserted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FC: inserted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FC: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FC(1A): amended, on 7 September 2010, by [section 163](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546414) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FC(1B): inserted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11944,6 +12046,7 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 
 - (a) identify the applicant; and
 - (b) disclose all relevant facts and documents relating to the arrangement for which the ruling is sought; and
+- (bb) if the person making the application is the promoter of the arrangement, make a statutory declaration that paragraph (b) has been complied with and that all relevant facts are correct.
 - (c) explain—
   - (i) why it is not practicable to seek a private ruling; and
   - (ii) why the characteristics of the taxpayers who may enter into the arrangement are not relevant to the content of the ruling; and
@@ -11956,6 +12059,7 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FD: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FD(1)(bb): inserted, on 7 September 2010, by [section 164](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546415) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -11983,9 +12087,12 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 (2) The Commissioner may not make assumptions about information which the applicant can provide.
 
+(3) The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of [section 91F(4)(a)](#DLM353898).
+
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FF: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FF(3): added, on 7 September 2010, by [section 165](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546416) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -12017,27 +12124,31 @@ Before the Commissioner makes a product ruling, the Commissioner must give the a
 
 anything that does not contain these statements is not a product ruling.
 
+(1B) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91F(4)(a)](#DLM353898).
+
 (2) The Commissioner must send a copy of the ruling to the applicant as soon as practicable after the date on which the ruling is made.
 
 (3) Unless earlier publication is requested by the applicant in writing, the Commissioner cannot publish a product ruling until 2 months have passed after the date the ruling is made.
 
 (4) If earlier publication is requested by the applicant, the Commissioner must—
 
-- (a) notify the making of the product ruling by notice in the *Gazette*; and
+- (a) notify the making of the product ruling by notice in a publication chosen by the Commissioner; and
 - (b) publish the product ruling in a publication of the department as soon as possible.
 
 (5) After the 2-month period has ended, the Commissioner must—
 
-- (a) notify the making of a product ruling by notice in the *Gazette*; and
+- (a) notify the making of a product ruling by notice in a publication chosen by the Commissioner; and
 - (b) publish each product ruling, in full, in a publication of the department.
 
 (6) A taxpayer, other than the applicant, cannot obtain a copy of a product ruling before it is published by the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A section 91FH: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91FH: substituted, on 20 May 1999, by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FH: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FH(1)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FH(1B): inserted, on 7 September 2010, by [section 166(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FH(4)(a): amended, on 7 September 2010, by [section 166(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FH(5)(a): amended, on 7 September 2010, by [section 166(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -12060,7 +12171,7 @@ anything that does not contain these statements is not a product ruling.
 
 (1) The Commissioner may at any time withdraw a product ruling.
 
-(2) The Commissioner must notify the withdrawal by giving adequate notice in the *Gazette*.
+(2) The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
 
 (3) A product ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is given under subsection (2).
 
@@ -12088,18 +12199,36 @@ anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FJ: substituted, on 20 May 1999, by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ: substituted, and subsection (3A): inserted, on 20 May 1999, by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ: amended, on 20 May 1999, by [section 95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ: amended, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(2): substituted, on 20 May 1999, by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(2): amended, on 7 September 2010, by [section 167](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546418) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FJ(3): substituted, and subsection (3A): inserted, on 20 May 1999, by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4): amended, on 20 May 1999, by [section 95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(b): amended, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91FJ: inserted, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(c): inserted, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(c): amended, on 20 May 1999, by [section 95(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(5)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(ca): inserted, on 20 May 1999, by [section 95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(5)(cb): inserted, on 20 May 1999, by [section 95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(6): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+
+</details>
+
+<a id="DLM3233226"></a>
+
+#### 91FK Treatment of information
+
+(1) Information supplied to the Commissioner by the applicant for a product ruling is the basis on which the Commissioner makes a product ruling.
+
+(2) Despite subsection (1), the Commissioner,—
+
+- (a) as part of the process of making a product ruling, may, but does not have to, inquire into the existence or correctness of facts contained in the information supplied before making the product ruling:
+- (b) is not stopped by the process of making the product ruling or by the use of the information as the basis of the product ruling from inquiring, outside the process of making the ruling or subsequent to making the ruling, into the existence or correctness of facts contained in the information supplied.
+
+<details><summary>Amendment history</summary>
+
+- Section 91FK: inserted, on 7 September 2010, by [section 168](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546419) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -14488,6 +14617,20 @@ If the Commissioner is required to make a refund of overpaid RWT under section R
 
 </details>
 
+<a id="DLM3233228"></a>
+
+#### 120W Commissioner's official opinions
+
+(1) A taxpayer that, but for this section, is liable to pay interest on unpaid tax to the Commissioner, is not liable to pay that interest to the extent to which it arises because they relied on a Commissioner's official opinion.
+
+(2) Subsection (1) applies if the relevant Commissioner's official opinion was given by the Commissioner on or after the day on which the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 120W: inserted, on 7 September 2010, by [section 169](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546422) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM355601"></a>
 
 #### 121 Interest to be charged where residual income tax exceeds provisional tax
@@ -16008,12 +16151,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
   - (ii) any amount that is or would be refundable for an income year after the 2007–08 income year:
 - (c) thirdly, the company must add any income tax paid for the 2007–08 or earlier income year in which the company was an ICA company.
 
-(1C) For the purposes of subsection (1), the company must include in its ICA balance the following debits arising in the transitional period for transactions occurring after the end of the company's 2007–08 income year:
-
-- (a) any debit arising from a dividend paid under [section OZ 8](../2007/97-income-tax-act-2007.md#DLM1632271) of the Income Tax Act 2007 when the ratio is greater than 30/70:
-- (b) any debit that relates to the company's ICA balance at the end of the company's 2007–08 income year—
-  - (i) including any adjustment under subsection (1B):
-  - (ii) excluding any debit for an imputation credit attached to a dividend at an imputation ratio of 30/70 or less.
+(1C) For the purposes of subsection (1), the company must include in its ICA balance the ICA credits and debits for transactions occurring after the end of the company's 2007–08 income year to the extent to which those credits and debits relate to memorandum account debits, credits, and balances dealt with, arising, or calculated using an old company tax rate, but excluding any amount taken into account under subsection (1B).
 
 (2) The company is liable for a special tax known as imputation penalty tax.
 
@@ -16034,7 +16172,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 - Section 140BB(1)(a): repealed (with effect on 1 October 2007), on 6 October 2009, by [section 675(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178957) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140BB(1)(b): repealed (with effect on 1 October 2007), on 6 October 2009, by [section 675(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178957) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140BB(1B): inserted (with effect on 1 October 2007), on 6 October 2009, by [section 675(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178957) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 140BB(1C): inserted (with effect on 1 October 2007), on 6 October 2009, by [section 675(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178957) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 140BB(1C): substituted (with effect on 1 October 2007), on 7 September 2010, by [section 170](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955222) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 140BB(4): added (with effect on 1 October 2007), on 6 October 2009, by [section 675(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178957) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -16309,6 +16447,8 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - (d) the tax shortfall is due to an application of IFRSs which, if viewed objectively, passes the standard of being about as likely as not to represent acceptable accounting practice under IFRSs; and
 - (e) the taxpayer has fully-disclosed the IFRS-related tax position.
 
+(1D) A taxpayer does not take an unacceptable tax position to the extent to which they have taken their position because they have relied on a Commissioner's official opinion.
+
 (2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax and the tax shortfall arising from the taxpayer's tax position is more than both—
 
 - (a) $50,000:
@@ -16358,6 +16498,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141B(1B): inserted, by [section 125(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(1B): amended, on 1 April 2008, by [section 252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(1D): inserted, on 7 September 2010 (applies if the relevant Commissioner's official opinion was given by the Commissioner on or after the day on which this Act receives the Royal assent), by [section 171(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 141B(2): substituted, on 1 April 2008, by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): substituted, by [section 125(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141B(3): amended, by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -16534,7 +16675,7 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 #### 141EC Definition of promoter
 
-(1) In [section 141EB](#DLM356477), **promoter** of an arrangement means—
+(1) In [sections 91FC](#DLM354119), [91FD](#DLM354125), and [141EB](#DLM356477), **promoter** of an arrangement means—
 
 - (a) a person who is a party to, or is significantly involved in formulating, a plan or programme from which an arrangement is offered; or
 - (b) a person who is aware of material and relevant aspects of the arrangement and who sells, issues or promotes the selling or issuing of, the arrangement, whether or not for remuneration.
@@ -16544,6 +16685,7 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 <details><summary>Amendment history</summary>
 
 - Section 141EC: inserted, by [section 128(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186770) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
+- Section 141EC(1): amended, on 7 September 2010, by [section 172](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -22654,7 +22796,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -22663,6 +22805,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [section 126–131](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379), [134–172](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955216)
 
 Taxation (Budget Measures) Act 2010 (2010 No 27): [73(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135), [100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206)
 
