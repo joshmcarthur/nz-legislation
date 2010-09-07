@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2010
+**Version as at:** 7 September 2010
 
 **Assent:** 7 May 2004
 
@@ -2936,13 +2936,12 @@ amalgamated company , amalgamating company , amalgamation , amount , dividend , 
 
 (1) An amount paid by a company to a person is not a dividend if,—
 
-- (a) at the time the person derives the amount, the person's interest in the company is an attributing interest (or would have been if the company had not been liquidated); and
+- (a) at the time the person derives the amount, the person's interest in the company is an attributing interest or would have been an attributing interest if the company had not been liquidated; and
 - (b) the person calculates their FIF income or loss in relation to the interest and the period in which the amount is paid under—
   - (i) the comparative value method:
   - (ii) the deemed rate of return method:
   - (iii) the cost method:
   - (iv) the fair dividend rate method.
-- (c) *\[Repealed\]*
 
 **Exclusion for interests in grey list companies**
 
@@ -2964,7 +2963,9 @@ amount , attributing interest , company , comparative value method , cost method
 
 <details><summary>Amendment history</summary>
 
+- Section CD 26(1) heading: substituted (with effect on 19 December 2007), on 7 September 2010, by [section 197](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955229) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 26(1) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 739(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401740) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 26(1): substituted (with effect on 19 December 2007), on 7 September 2010, by [section 197](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955229) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 26(b): substituted, on 19 December 2007, by [section 11](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171723) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Paragraph (b) was amended, as from 1 April 2007, by section [5(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “comparative value method, the deemed rate of return method, the cost method, or the fair dividend rate method” for “comparative value method or the deemed rate of return method”. *See* section [5(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - Section CD 26(1)(b)(iv): amended (with effect on 1 April 2007), on 6 October 2009, by [section 739(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401740) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -9144,7 +9145,7 @@ contribution , employee , employer , friendly society , fringe benefit , life in
 
 (4) Subsection [(2)](#DLM249808) applies to non-cash benefits that would,—
 
-- (a) if section [CD 23](#DLM246586) (Employee benefits) did not exist, be dividends under section [CD 3](#DLM246174) (Transfers of value generally) if provided to a person in their capacity as a shareholder:
+- (a) if [section CD 23](#DLM246586) (Employee benefits) did not exist, be dividends under [section CD 3](#DLM246174) (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
 - (b) if section [CX 4](#DLM249459) did not exist, be unclassified benefits if provided to a person in their capacity as an employee.
 
 **Notice of election**
@@ -9157,6 +9158,7 @@ Commissioner , company , dividend , employee , employment , FBT rules , fringe b
 
 <details><summary>Amendment history</summary>
 
+- Section CX 16(4)(a): amended (with effect on 21 December 2004), on 7 September 2010, by [section 198(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955230) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (4)(a) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 
 </details>
@@ -22407,7 +22409,7 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
 
 <a id="DLM255550"></a>
 
-#### EE 51 Total deductions in section [EE 47](#DLM255532)
+#### EE 51 Total deductions in section EE 47
 
 **Total deductions**
 
@@ -22433,6 +22435,10 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
   - (i) if the item is a patent, the patent application in relation to which the item was granted:
   - (ii) if the item is a geothermal well that a person acquired under section [EE 44B(2)](#DLM255520), the well before the person acquired it under that section; or
 - (b) the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
+
+**Treatment of mothballed assets**
+
+(3B) Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that has been withdrawn from use in deriving assessable income or carrying on a business for the purpose of deriving assessable income. However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under [section EE 32](#DLM255236).
 
 **Method**
 
@@ -22465,6 +22471,8 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 - Subsection (1)(c) was inserted, as from 18 December 2006, by section [48(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 - Subsection (2)(a) and (b) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
 - Subsection (3)(a) was substituted, as from 18 December 2006, by section [48(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
+- Section EE 51(3B) heading: inserted (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by [section 199(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955231) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 51(3B): inserted (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by [section 199(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955231) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Subsection (5)(a) to (d) was substituted, as from 18 December 2006, by section [48(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application (a) to a patent, if the patent is acquired by a person in their 2005–06 or later income year, and (b) to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 - The list of defined terms was amended, as from 18 December 2006, by section [48(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting “geothermal well” with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 
@@ -27602,7 +27610,8 @@ amount, Commissioner, derivative instrument, fair value method, financial arrang
 - (c) the terms of the relevant method, as modified by subsection (3), allow the person to use it for the financial arrangement; and
 - (d) the financial arrangement––
   - (i) is not treated under IFRSs by the person as a hedge; or
-  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method.
+  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+  - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement.
 
 **Determination alternatives to IFRS**
 
@@ -27634,6 +27643,8 @@ amount, Commissioner, fair value method, financial arrangement, financial arrang
 
 - Section EW 15D: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 60(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15D(1)(d): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 782(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401789) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(1)(d)(ii): amended (with effect on 1 April 2007), on 7 September 2010, by [section 200(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546453) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15D(1)(d)(iii): added (with effect on 1 April 2007), on 7 September 2010, by [section 200(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546453) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15D(2): amended (with effect on 1 April 2007), on 6 October 2009, by [section 782(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401789) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -27650,7 +27661,8 @@ amount, Commissioner, fair value method, financial arrangement, financial arrang
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 - (c) the financial arrangement––
   - (i) is not treated under IFRSs by the person as a hedge; or
-  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
+  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+  - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
 - (d) the person is not in the business of dealing in the financial arrangement; and
 - (e) the person has entered into the financial arrangement in the ordinary course of their business; and
 - (f) the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method described in subsection (2) or the equity-free fair value method described in subsection (3), and have notified the Commissioner at the time of filing a return of income. This paragraph may be ignored in whole or in part if the person carries on a business that is not of a substantially similar nature to other companies in the group, and––
@@ -27678,6 +27690,8 @@ amount, associated person, Commissioner, derivative instrument, fair value metho
 
 - Section EW 15E: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 60(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15E(1)(c): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 783(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401790) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E(1)(c)(ii): amended (with effect on 1 April 2007), on 7 September 2010, by [section 201(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546454) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15E(1)(c)(iii): added (with effect on 1 April 2007), on 7 September 2010, by [section 201(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546454) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15E(1)(f): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 783(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401790) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(3): amended (with effect on 1 April 2007), on 6 October 2009, by [section 783(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401790) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(4) heading: repealed (with effect on 1 April 2007), on 6 October 2009, pursuant to [section 783(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401790) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -29544,7 +29558,7 @@ amount, cash basis person, financial arrangement, income, income year, spreading
 
 - (a) there is a group of 5 or fewer New Zealand residents whose total control interests in the company are more than 50% in any one of the control interest categories:
 - (b) a single New Zealand resident holds a control interest of 40% or more unless at the same time—
-  - (i) another person also holds a 40% or more control interest in the same control interest category; and
+  - (i) the person's control interest is less than or equal to a control interest in the same category held by another person; and
   - (ii) the other person is not a New Zealand resident; and
   - (iii) the other person is not associated with the New Zealand resident:
 - (c) there is a group of 5 or fewer New Zealand residents who can control the exercise of the shareholder decision- making rights for the company and, as a result, control the company's affairs.
@@ -29570,6 +29584,7 @@ accounting period, associated person, CFC, company, control, control interest, c
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) and (b)(iii) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Section EX 1(1)(b)(i): substituted (with effect on 1 April 2005), on 7 September 2010, by [section 202(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546455) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 1(1B): inserted, on 1 October 2007, by [section 14(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408106) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section EX 1(1B): amended (with effect from 1 October 2007), on 19 December 2007, by [section 75](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171838) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 1(2): substituted, on 1 October 2007, by [section 14(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408106) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -32397,6 +32412,7 @@ amount, attributing interest, calculation method, comparative value method, dedu
 
 - The heading to section EX 47 was substituted, as from 1 April 2007, by section [74(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [74(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (1) other than the heading was substituted, as from 1 April 2007, by section [74(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [74(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 47(1)(c): substituted (with effect on 19 December 2007), on 7 September 2010, by [section 203](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955232) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 47(1)(c): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 799(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 47(1)(c): substituted, on 19 December 2007, by [section 93](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171886) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 47(1B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 799(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -45231,9 +45247,17 @@ amount, portfolio allocation period, portfolio class taxable income, portfolio c
 (3) A **portfolio class land loss**, for a portfolio investor class, means the portfolio class taxable loss of the portfolio investor class for a portfolio calculation period—
 
 - (a) at the end of which, the class has interests in portfolio entity investments that—
-  - (i) are investments in land or shares in a portfolio land company; and
+  - (i) are an investment of the type listed in subsection (4); and
   - (ii) have a portfolio class investment value that is more than 50% of the portfolio class investment value for all portfolio entity investments in which the class has interests; and
 - (b) for which the class has a portfolio class taxable loss of more than zero.
+
+**Investment types**
+
+(4) For the purposes of subsection (3)(a)(i), the investment must be—
+
+- (a) an investment in land:
+- (b) an investment in a portfolio land company that is resident in New Zealand:
+- (c) an investment in a non-resident portfolio land company in which the portfolio investor class has a voting interest of more than 20%.
 
 land, net income, net loss, portfolio class investment value, portfolio class land loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio land company, tax year
 
@@ -45241,6 +45265,9 @@ land, net income, net loss, portfolio class investment value, portfolio class la
 
 - Section HL 30: inserted, on 1 October 2007, by [section 97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 30(1): amended, on 1 October 2007, by [section 35](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408149) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 30(3)(a)(i): substituted (with effect on 1 October 2007), on 7 September 2010, by [section 204(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955233) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 30(4) heading: added (with effect on 1 October 2007), on 7 September 2010, by [section 204(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955233) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 30(4): added (with effect on 1 October 2007), on 7 September 2010, by [section 204(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955233) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -49389,12 +49416,13 @@ the Commissioner must, except as otherwise provided in this section, pay to the 
 - (a) is not excluded income of the taxpayer; and
 - (b) would be excluded income of the taxpayer in the absence of [section CX 44D(1)(b)](#DLM250031) (Portfolio investor allocated income and distributions of income by portfolio tax rate entities).
 
-(2) The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax paid by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
+(2) The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax liability satisfied by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section LD 10: added, on 1 October 2007, by [section 118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section LD 10(2): substituted, on 1 October 2007, by [section 40](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408169) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section LD 10(2): amended (with effect on 1 October 2007), on 7 September 2010, by [section 205](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955234) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -49404,11 +49432,12 @@ the Commissioner must, except as otherwise provided in this section, pay to the 
 
 (1) This section applies for a taxpayer and a tax year if the taxpayer is a zero-rated portfolio investor and has for the tax year portfolio investor allocated income from a portfolio tax rate entity that pays income tax in relation to the portfolio investor allocated income.
 
-(2) The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax paid by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
+(2) The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax liability satisfied by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section LD 10B: inserted, on 1 October 2007, by [section 41](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408170) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section LD 10B(2): amended (with effect on 1 October 2007), on 7 September 2010, by [section 206](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955235) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -62387,7 +62416,7 @@ where—
 
 </details>
 
-**fair value method** means a method under [section EW 15B](#DLM1278168) (IFRS taxpayer method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
+**fair value method** means a method under [section EW 15C](#DLM1278171) (IFRS taxpayer method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
 
 **family credit abatement**, means the component of the subpart [KD](#DLM265342) credit calculated under section [KD 2(6)](#DLM265363) (Calculation of subpart KD credit).
 
@@ -65576,7 +65605,7 @@ where—
 **revenue account property**, for a person, means—
 
 - (a) property that is trading stock of the person; or
-- (b) property that would produce income for the person if they disposed of it (not including income under section [EE 41](#DLM255500) (Effect of disposal or event));
+- (b) property for which an amount derived by the person from its disposal would be income (not including income under [section EE 41](#DLM255500) (Effect of disposal or event));
 - (c) an ETS unit of the person
 
 **right**, in sections [EW 32](#DLM258116) (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and [EW 34](#DLM258122) (Consideration in foreign currency), and in the definitions of **short-term agreement for the sale and purchase of property** or **services and short-term option**,—
@@ -66898,6 +66927,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **ETS unit**: inserted, on 26 September 2008, by [section 66(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **excluded security**: amended (with effect on 25 February 2008), on 6 October 2009, by [section 844(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **fair value method**: substituted (with effect on 1 April 2007), on 6 October 2009, by [section 844(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **fair value method**: amended (with effect on 1 April 2007), on 7 September 2010, by [section 207(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 1 **family plus**: repealed (with effect from 1 April 2007), on 19 December 2007, by [section 182(14)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - family plus: paragraph (a) of this definition was substituted, as from 1 April 2006, by section [19(2)](52-taxation-working-for-families-act-2004.md#DLM299592) Taxation (Working for Families) Act 2004 (2004 No 52).
 - family support credit: this definition was substituted, as from 1 April 2005, by section [11(6)](52-taxation-working-for-families-act-2004.md#DLM299552) Taxation (Working for Families) Act 2004 (2004 No 52).
@@ -67072,6 +67102,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **retirement scheme contributor**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **retirement scheme prescribed rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **retirement scheme withholding rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **revenue account property** paragraph (b): amended (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by [section 207(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 1 **revenue account property** paragraph (b): amended, on 26 September 2008, by [section 66(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **revenue account property** paragraph (c): added, on 26 September 2008, by [section 66(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **RSCWT rules**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(50)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -74590,6 +74621,7 @@ s [YA 3](#DLM277148)
 | [CG 5](#DLM247629) | A benefit received from a superannuation scheme by an employer who has received deductions for making employers' contributions to the scheme is income, rather than a reversal of deductions for contributions made in the 12 months before the benefit's receipt |
 | [CU 17](#DLM248332) | The amount repaid is treated as income in the year it is repaid or treated as repaid, rather than in the year the deduction was allowed |
 | [CW 15(1)](#DLM248582) | The day of arrival and the day of departure each counts as a whole day for the purpose of calculating the 92 day period |
+| [CW 31(3)](#DLM248965) | The amounts excepted from the exemption are amounts that a public authority receives as trustee. |
 | [CW 32(3)](#DLM248969) | The amounts excepted from the exemption are amounts that a local authority receives as a trustee |
 | [CX 34(1)](#DLM248976) | The exclusion applies to life insurance policies offered or entered into in New Zealand |
 | [DB 7(6)](#DLM250440) | A non-resident company that has a fixed establishment in New Zealand has a deduction for interest incurred on money borrowed to acquire shares in a group company |
@@ -74607,6 +74639,7 @@ s [YA 3](#DLM277148)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 22A: amended (with effect on 1 April 2005), on 7 September 2010 (applying for the 2005–06 and later income years), by [section 208(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955236) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 22A, the heading to Column 1, was amended, as from 1 April 2005, by section [268(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327244) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 2002”.
 - Schedule 22A, Column 1, was amended, as from 1 April 2005, by section [268(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327244) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “CB 7(2),” after the expression “CB 6,”.
 - The item relating to section CB 9(1)(b) was inserted, as from 1 April 2005, by section [207(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370255) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
@@ -81764,17 +81797,140 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 (10) Subsections (2), (5), and (9) apply for the 2005–06 and later income years.
 
+**Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010**
+
+2010-09-07
+
+see section 2
+
+<a id="DLM3241516"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300).
+
+<a id="DLM3241517"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 195(2) is treated as coming into force on 24 May 1999.
+
+(3) Section 198 is treated as coming into force on 21 December 2004.
+
+(4) Section 192 is treated as coming into force on 1 January 2005.
+
+(5) Sections 199, 202, 207(1) and (3), 208, and 211(1) and (3) are treated as coming into force on 1 April 2005.
+
+(6) [Sections 200](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546453), [201](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546454), and [207(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546456) are treated as coming into force on 1 April 2007.
+
+(7) Sections 66, 131, 134, 135, 170, 204, 205, and 206 are treated as coming into force on 1 October 2007.
+
+(8) Sections 197 and 203 are treated as coming into force on 19 December 2007.
+
+(9) Sections 5, 10, 11, 17, 25, 26, 27, 30, 31, 36, 37, 38, 42, 52, 53, 54, 55, 57, 58, 59, 60, 61, , 63, 64, 65, 75, 81, 82, 83, 84, 86, 87, 89, 90, 92, 95, 97, 98, 99, 100, 105,106, 107, 108, 112, 116, 117(2), (4), (5), (8), (10), (23), (28), and (33), 118, 119, 121(1), (2), and (4), 127, 128, 130(1) to (3), 136, 138, 145, 195(5), and 211(2) and (4) are treated as coming into force on 1 April 2008.
+
+(10) Section 195(4) is treated as coming into force on 1 July 2008.
+
+(11) Section 56 is treated as coming into force on 26 September 2008.
+
+(12) Sections 6(1), (2), (3), and (5)(b), 20, 21, 28(1) and (5)(b) and 117(9), (18), (22), and (24) are treated as coming into force on 1 January 2009.
+
+(13) Section 117(12) is treated as coming into force on 1 April 2009.
+
+(14) Sections 43, 44, 103, 104, 109, 110, and 149(1) are treated as coming into force on 30 June 2009.
+
+(15) Sections 178, 179, and 180 are treated as coming into force on 7 October 2009.
+
+(16) Section 14 is treated as coming into force on 31 December 2009.
+
+(17) Sections 23, 32 to 35, 117(11) and (14), and 126(3) are treated as coming into force on 1 January 2010.
+
+(18) Sections 101 and 102 are treated as coming into force on 1 March 2010.
+
+(19) Sections 7, 8, 9, 19, 24, 67, 70, 72(3) and (4), 73, 74, 80, 91, 93, 113, 115, 117(13), (15), (19), (20), (21), (29), and (34), 120, 121(3), 122, 123, 124, 126(6), 129, 130(4) and (5), 137, and 186 are treated as coming into force on 1 April 2010.
+
+(20) Sections 76, 77, 78, 79, and 117(6), (25), and (31) are treated as coming into force on 1 June 2010.
+
+(21) Sections 6(4) and (5)(a), 18, 22, 28(2), (3), (4), and (5)(a), 29, 45, 46, 47, 48, 49, 50, 85, 117(7), (26), and (35), 189(3), and 191 are treated as coming into force on 1 July 2010.
+
+(22) Sections 39 to 41 and 51 come into force on 26 September 2010.
+
+(23) Sections 69, 71, 72(1) and (2), and 111 come into force on 1 October 2010.
+
+(24) Sections 12, 16, 68, 88, 96, 114, 117(16), (27), (30), and (32), 132, 133, and 173 come into force on 1 April 2011.
+
+(25) Sections 13, 94, 117(3) and (17), 176(1) and (3), 183, 184, 188, and 189(1), (2), (4), and (5) come into force on the first day of the second month after the month in which the Governments of Australia and New Zealand exchange notes, as provided by clause 21 of the Arrangement between them on trans-Tasman retirement savings portability.
+
+## Part 5 Amendments to other Acts and regulations
+
+### Income Tax Act 2004
+
+<a id="DLM3242594"></a>
+
+#### 198 Benefits provided to employees who are shareholders or investors
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2005–06 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person or an income year in relation to a tax position taken by the person for their 2005–06 or later income year—
+  - (i) in the period from 12 December 2004 to the date of the Royal assent of this Act; and
+  - (ii) relating to a return of income, an FBT return, or a GST return filed before the date of the Royal assent of this Act; and
+  - (iii) relying upon section CX 16(4) as it was before the amendment made by subsection (1).
+
+<a id="DLM3242596"></a>
+
+#### 200 Determination alternatives to IFRS
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies for—
+
+- (a) the 2007–08 and later income years, except if paragraph (b) or (c) applies; or
+- (b) the first income year for which the person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
+- (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="DLM3242598"></a>
+
+#### 201 Expected value method and equity-free fair value method
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies for—
+
+- (a) the 2007–08 and later income years, except if paragraph (b) or (c) applies; or
+- (b) the first income year for which the person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
+- (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="DLM3242600"></a>
+
+#### 202 Meaning of CFC
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2005–06 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person in relation to a tax position taken by the person—
+  - (i) before 19 November 2009; and
+  - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 197–208](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955229)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 6](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170217)
 
