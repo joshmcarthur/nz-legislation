@@ -9,13 +9,19 @@ assent: "2010-05-27"
 
 # Taxation (Budget Measures) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/27-taxation-budget-measures-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/27/en/2010-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/27-taxation-budget-measures-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/27/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 September 2010
 
 **Assent:** 27 May 2010
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 <a id="DLM2988000"></a>
 
@@ -67,24 +73,13 @@ ss 4–40
 
 #### 4 Withdrawals
 
-(1) In [section CS 1(1)](../2007/97-income-tax-act-2007.md#DLM1512902), in the words before the paragraphs, “from a superannuation fund” is replaced by “from a superannuation fund before 1 October 2015”.
+<details><summary>Amendment history</summary>
 
-(2) In [section CS 1(2)](../2007/97-income-tax-act-2007.md#DLM1512902), in the formula, “other contributions” is replaced by “other contributions – 2011 amount”.
+- Section 4: repealed, on 7 September 2010, by [section 209](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186470) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-(3) [Section CS 1(5)](../2007/97-income-tax-act-2007.md#DLM1512902) is replaced by the following:
+</details>
 
-> **Other contributions**
->
-> (5) **Other contributions** is the part of the withdrawal that the trustee of the superannuation fund (the **trustee**) establishes,––
->
-> - (a) is not employer-sourced superannuation savings:
-> - (b) is employer-sourced superannuation savings contributed for a pay period ending on or after 1 October 2010.
->
-> **2011 amount**
->
-> (5B) **2011 amount** is the amount that is 50% of the part of the withdrawal that the trustee establishes is employer-sourced superannuation savings contributed for the 2010–11 tax year, but only to the extent to which the trustee can not establish that the relevant contributions were made for a pay period ending before, on, or after 1 October 2010.
-
-(4) In [section CS 1](../2007/97-income-tax-act-2007.md#DLM1512902), in the list of defined terms, “pay period” is inserted.
+*\[Repealed\]*
 
 <a id="DLM2981018"></a>
 
@@ -833,7 +828,14 @@ Before [section 183A](../1994/166-tax-administration-act-1994.md#DLM358729), the
 > (4) In this section, **GST transitional taxable period** means, for a taxpayer,—
 >
 > - (a) a taxable period, as defined in the Goods and Services Tax Act 1985 (a **GST taxable period**), that includes 1 October 2010:
-> - (b) a GST taxable period that includes 1 October 2010 and a later GST taxable period, if that later GST taxable period ends on or before 31 December 2010.
+> - (b) a GST taxable period that includes 1 October 2010 and a later GST taxable period, if that later GST taxable period ends on or before 31 December 2010:
+> - (c) a GST taxable period for which the taxpayer is required to make a return that includes an adjustment under section 78B of the Goods and Services Tax Act 1985 because of the change in the rate of goods and services tax on 1 October 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: amended, on 7 September 2010, pursuant to [section 174](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186461) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM2981102"></a>
 
@@ -1208,7 +1210,13 @@ subsection (2)s only in ss 59–72 (note application rhubarb in s 57(b))
 - (a) in subsection (2), “first 2 quarters of a tax year at 49% of, and, for the 3rd quarter, at 43% of,” is replaced by “first 3 quarters of a tax year at 43% of”; and
 - (b) subsection (3), other than its heading, is replaced by the following:
 
-> (3) The employer must pay FBT at the rate of 49% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 43% under subsection (2).
+> (3) The employer must pay FBT at the rate of 49.25% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 43% under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2)(b): amended, on 7 September 2010, by [section 210](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186471) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM2981126"></a>
 
@@ -1915,10 +1923,49 @@ After [section 177C(1C)](../1994/166-tax-administration-act-1994.md#DLM358357) o
 
 (NB the date is 28 May because the commencement date was 7 days earlier than the assent date — see updated COG)
 
-**Legislative history**
+**Notes**
 
-2010-05-20 Introduction (Bill 155–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2010-05-27 Royal assent
+This is a reprint of the Taxation (Budget Measures) Act 2010. The reprint incorporates all the amendments to the Act as at 7 September 2010, as specified in the list of amendments at the end of these notes.
 
-This Act is administered by the Inland Revenue Department.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 174](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186461), [209](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186470), [210](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186471)
