@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Tax Administration (Binding Rulings) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 7 September 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -85,8 +85,8 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 3(1): amended, on 13 December 2001, by [regulation 3(1)](../2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md#DLM92638) of the Tax Administration (Binding Rulings) Amendment Regulations 2001 (SR 2001/342).
 - Regulation 3(1A): inserted, on 13 December 2001, by [regulation 3(2)](../2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md#DLM92638) of the Tax Administration (Binding Rulings) Amendment Regulations 2001 (SR 2001/342).
-- Regulation 3(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Regulation 3(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 3(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 3(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -110,13 +110,29 @@ In these regulations, unless the context otherwise requires,—
 
 #### 6 Waiver of fees
 
-The Commissioner may in exceptional circumstances, in the Commissioner’s discretion, waive in whole or in part any fee payable by an applicant under these regulations.
+(1) The Commissioner may waive all or part of a fee payable under these regulations if the Commissioner considers it is fair and reasonable in the circumstances to do so, having regard to the nature of the issue that is the subject of the application, the level of skill and experience required in the consideration of the application, and any other relevant factors.
+
+(2) Subclause (1) applies if a person's application for the relevant binding ruling was received by the Commissioner on or after the day on which the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 7 September 2010, by [section 212](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546462) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM289928"></a>
 
-#### 7 Fees inclusive of goods and services tax
+#### 7 Goods and services tax
 
-The fees prescribed by these regulations are inclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(1) The fees prescribed by these regulations include goods and services tax. However, for a supply that is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), the amount of a fee prescribed by these regulations is reduced by an amount equal to the tax fraction of the fee under that Act.
+
+(2) Subclause (1) applies if a person's application for the relevant binding ruling was received by the Commissioner on or after the day on which the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: substituted, on 7 September 2010, by [section 213](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546464) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM289929"></a>
 
@@ -134,9 +150,9 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Tax Administration (Binding Rulings) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tax Administration (Binding Rulings) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -146,7 +162,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -174,6 +190,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 212](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546462), [213](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546464)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
