@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2010
+**Version as at:** 7 September 2010
 
 **Assent:** 1 November 2007
 
@@ -786,7 +786,7 @@ amount , business , income
 
 (5) This section overrides [section CB 1](#DLM1512399).
 
-amount , assessable income , business , dispose , distribution , income year , market value , property , taxable income , trading stock
+amount , assessable income , business , dispose , distribution , income year , market value , property , taxable income trading stock
 
 2004 No 35 s [FB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -1599,13 +1599,20 @@ amount , claim of right , income , income year , possession , property , trustee
 - (a) 1 or more members; or
 - (b) 1 or more members along with 1 or more persons who are not members of the association.
 
-**Income**
+**Income: other income provisions**
 
-(2) If the association derives from the transaction an amount that would be income under ordinary concepts but for the mutual character of the transaction, the amount is income of the association.
+(2) If the association derives from the transaction an amount that would, in the absence of this subsection, be income under a provision in this Part but for the mutual character of the transaction, the amount is income of the association.
 
 amount , association , income , income year , member
 
 2004 No 35 s [HF 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CB 33(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 33(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1512503"></a>
 
@@ -1696,6 +1703,10 @@ amount , income , partner , partnership
 
 (4) The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit for emissions in relation to post-1989 forest land.
 
+**Surrender of unit: under forest sink covenant**
+
+(4B) The person is treated as selling the unit for an amount of zero if the person transfers the emissions unit to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949.
+
 **Surrender of unit: deforestation of some pre-1990 forest land**
 
 (5) The person is treated as selling the unit for an amount of zero if—
@@ -1703,9 +1714,12 @@ amount , income , partner , partnership
 - (a) the person surrenders the emissions unit in relation to the deforestation of pre-1990 forest land; and
 - (b) the person would derive income, other than exempt income or excluded income, from a disposal of the land without timber at the time of the surrender.
 
-**Surrender of post-1989 forest land unit: emissions not relating to post-1989 forest land**
+**Surrender of post-1989 forest land emissions unit or forest sink emissions unit: for other purposes**
 
-(6) The person is treated as selling a post-1989 forest land emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than for emissions in relation to post-1989 forest land.
+(6) The person is treated as selling a post-1989 forest land emissions unit or forest sink emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than—
+
+- (a) for emissions in relation to post-1989 forest land:
+- (b) by a transfer to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949.
 
 **Surrender of unit: free unit other than forest land unit**
 
@@ -1721,16 +1735,29 @@ amount , income , partner , partnership
 - (a) the unit's value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
 - (b) the unit's cost, otherwise.
 
-**Excluded income: post-1989 forest land emissions unit**
+**Excluded income: pre-1990 forest land emissions unit**
 
 (9) [Section CX 51B](#DLM2540369) (Disposal of pre-1990 forest land emissions units) applies to the disposal to another person of a pre-1990 forest land emissions unit.
 
-amount , employee , employer , exempt income , overtime , pay
+**Excluded income: fishing quota emissions unit**
+
+(10) [Section CX 51C](#DLM3227607) (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
+
+amount , employee , employer , exempt income , fishing quota emissions unit , forest sink emissions unit , overtime , pay
 
 <details><summary>Amendment history</summary>
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 10](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178406) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CB 36: added, on 26 September 2008, by [section 68](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131356) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by [section 6(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by [section 6(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 6(5)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -2113,11 +2140,17 @@ dividend , income
 
 #### CD 2 Distribution excluded from being dividend
 
-A distribution, derived by a member of a co-operative company, that is excluded by [section CD 34](#DLM1512650) from being a dividend is income of the member.
+A distribution, derived by a member of a co-operative company, that is excluded by [section CD 34B](#DLM3226706) from being a dividend is income of the member.
 
 co-operative company , dividend , income
 
 2004 No 35 s [CD 1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 2: amended (with effect on 1 April 2010), on 7 September 2010, by [section 7](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955102) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### What is a dividend?
 
@@ -3000,54 +3033,89 @@ amount , capital limitation , Commissioner , co-operative company , dividend , i
 
 #### CD 34 Distribution to member of co-operative company based on member’s transactions
 
-**Election by co-operative company that distribution not be dividend**
+<details><summary>Amendment history</summary>
 
-(1) A co-operative company may choose that an amount of a distribution (the **trading distribution**) to a member of the co-operative company is not a dividend if—
+- Section CD 34: repealed (with effect on 1 April 2010), on 7 September 2010, by [section 8](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546312) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 34 list of defined terms **foreign-sourced amount**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-- (a) the trading distribution is made by the co-operative company, or by a company (the **subsidiary company**) in which the co-operative company owns voting interests equal to 100%; and
-- (b) the requirements of subsection (2) are met.
+</details>
 
-**Further requirements for election**
+*\[Repealed\]*
 
-(2) A co-operative company may make an election under subsection (1) if—
+<a id="DLM3226706"></a>
 
-- (a) the co-operative company is resident in New Zealand for the period to which the trading distribution relates; and
-- (b) the company making the distribution is resident in New Zealand for the period to which the trading distribution relates; and
-- (c) the co-operative company believes on reasonable grounds that the member at the time of the distribution—
+#### CD 34B Distributions to members of co-operative companies
+
+**What this section applies to**
+
+(1) This section applies to a distribution by a co-operative company, or by a company (a **subsidiary**) in which the co-operative company has a voting interest of 100%, if—
+
+- (a) the distribution is made after the Commissioner has received, from the co-operative company, an election in writing to apply this section; and
+- (b) the election has not been revoked.
+
+**General rule: co-operative company distributions not dividends**
+
+(2) If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their––
+
+- (a) transaction shares:
+- (b) projected transactions shareholding:
+- (c) limited non-transaction shares.
+
+**Exception: distributions for excess shareholdings**
+
+(3) Subsection (2)(c) is ignored,––
+
+- (a) for a distribution to a member, if the member holds shares in the co-operative company that—
+  - (i) are not transaction shares, are not their projected transactions shareholding, and are not limited non-transaction shares; and
+  - (ii) may entitle members to enter trading transactions:
+- (b) for all distributions to all members, if the constitution of the co-operative company permits any member to hold shares that––
+  - (i) are not transaction shares, are not their projected transaction shareholding, and are not limited non-transaction shares; and
+  - (ii) may entitle members to enter trading transactions.
+
+**Requirements**
+
+(4) For the purposes of subsection (2), the requirements are––
+
+- (a) the co-operative company is resident in New Zealand for the period to which the distribution relates; and
+- (b) the company making the distribution is resident in New Zealand for the period to which the distribution relates; and
+- (c) the co-operative company believes on reasonable grounds that the member at the time of the distribution––
   - (i) is resident in New Zealand:
-  - (ii) has a fixed establishment in New Zealand; and
-- (d) the value of the trading distribution is determined by the value for the period of transactions between the member and the co-operative company or subsidiary company that meet the requirements of subsection (3); and
-- (e) the number of shares in the co-operative company held by the member determines the value of the transactions with the co-operative company or subsidiary company that the member has a right to enter.
+  - (ii) has a fixed establishment in New Zealand.
 
-**Transactions must involve trading stock**
+**Meaning of transaction shares**
 
-(3) A transaction must—
+(5) In this section, **transaction shares** means the number of shares in the co-operative company that the member holds for trading transactions that occurred in the period to which the distribution relates. The number of shares must determine the value of the trading transactions.
 
-- (a) be the sale and purchase of trading stock of the vendor that is not intangible property; and
-- (b) not be subject to [section CB 2](#DLM1512401) (Amounts received on disposal of business assets that include trading stock).
+**Meaning of limited non-transaction shares**
 
-**Amount excluded from being dividend**
+(6) In this section, **limited non-transaction shares** means the member's shares that are not the member's transaction shares or their projected transactions shareholding, and that may entitle the member to enter trading transactions, if the number of those shares is less than or equal to the greater of the following:
 
-(4) The amount of a trading distribution that is excluded under subsection (1) from being a dividend for a member is the lesser of the following:
+- (a) 20% of the member's transaction shares on the date of entitlement for the distribution under [section 125](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993:
+- (b) 20% of the member's projected transactions shareholding on the date of entitlement for the distribution under [section 125](../1993/105-companies-act-1993.md#DLM320626) of that Act.
 
-- (a) the amount of the trading distribution:
-- (b) the amount of the trading distribution relating to shares in the co-operative company that the member acquires for the purpose of obtaining the right to enter transactions with the co-operative company or subsidiary company.
+**Meaning of projected transactions shareholding**
 
-**Form of election**
+(7) In this section, **projected transactions shareholding** means the number of shares in the co-operative company that the member would have had to hold if the trading transactions actually had occurred that the member had projected, using reasonable assumptions, would occur in the period to which the distribution relates. The number of shares must determine the value of the trading transactions.
 
-(5) The co-operative company makes an election under subsection (1) for an income year containing the period to which a trading distribution relates by giving the Commissioner notice of the election when providing the company’s return of income for the tax year to which the income year corresponds.
+**Meaning of trading transactions**
 
-**Period of election**
+(8) In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are––
 
-(6) The election applies for distributions in the income year referred to in subsection (5) and for distributions in later income years.
+- (a) the sale and purchase of trading stock of the vendor that is not intangible property; and
+- (b) not subject to [section CB 2](#DLM1512401) (Amounts received on disposal of business assets that include trading stock).
 
-company , co-operative company , income year , resident in New Zealand , shareholder , tax year , trading stock
+**Companies Act 1993**
 
-2004 No 35 s [CD 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(9) The 20 working day rule for fixing a date in [section 125(2)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993 does not apply to members' entitlements to receive distributions that are for transaction shares, projected transaction shareholdings, limited non-transaction shares, or shares described in subsection (3), if––
+
+- (a) the co-operative company or the subsidiary, as the case may be, has given a copy of the election described in subsection (1) to the Registrar of Companies before the relevant distributions are paid; and
+- (b) for the purposes of [section 125(1)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
+
+Commissioner , company , co-operative company , dividend , limited non-transaction shares , projected transaction shareholding , resident in New Zealand , share , trading stock , trading transactions , transaction shares
 
 <details><summary>Amendment history</summary>
 
-- Section CD 34 list of defined terms **foreign-sourced amount**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CD 34B: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 9](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546313) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -3430,7 +3498,7 @@ amount , company , dividend , pay
 (9) Subsection (10) applies if—
 
 - (a) the company receives an amount, directly or indirectly, for the issue of shares in the class that is in the form of shares in another company; and
-- (b) immediately after the issue there are 1 or more persons whose common voting interests (or common market value interests), as measured in [section IC 3(3) and (4)](#DLM1517723) (Common ownership: group of companies), in the company and the other company total 10% or greater; and
+- (b) immediately after the issue there are 1 or more persons whose common voting interests (or common market value interests), as measured in [section IC 3(3) to (5)](#DLM1517723) (Common ownership: group of companies), in the company and the other company total 10% or greater; and
 - (c) the receipt is not on an amalgamation.
 
 **Subscriptions amount: no uplift for share-for-share exchanges**
@@ -3551,6 +3619,7 @@ amalgamated company , amalgamating company , amalgamation , amount , associated 
 <details><summary>Amendment history</summary>
 
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 20(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 10(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955103) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(27)(b): amended, on 1 April 2008, by [section 316](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172374) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms **consideration**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 20(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 20(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4443,7 +4512,7 @@ amount , deduction , employee , employer , employer’s superannuation contribut
 
 (3) The income is allocated to the income year in which the amount is received.
 
-amount , business , deduction , depreciation loss , income , income year , trading stock
+amount , business , deduction , depreciation loss , income , income year trading stock
 
 2004 No 35 s [CG 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4545,7 +4614,7 @@ amount , capital contribution , income , income year , return of income
 
 (4) The value of the excepted financial arrangements or share-lending right, calculated under [section ED 1](#DLM1514483) (Valuation of excepted financial arrangements), is income of the person in the income year.
 
-excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier , trading stock
+excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier trading stock
 
 2004 No 35 s [CH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4684,7 +4753,7 @@ amount , arrangement , Commissioner , income , relative
 - (a) on disposal of trading stock under [section GC 1](#DLM1517069) (Disposals of trading stock at below market value):
 - (b) on the lease of a property under [section GC 5](#DLM1517081) (Leases for inadequate rent).
 
-amount , income , lease , trading stock
+amount , income , lease trading stock
 
 ### Interest apportionment on thin capitalisation
 
@@ -5096,11 +5165,13 @@ amount , business , derived from New Zealand , fixed establishment , general ins
   - (ii) the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year, using the basis the insurer used for tax purposes in that prior year, if the current year is the first year that this section applies to the insurer:
 - (b) **closing outstanding claims reserve** is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
-amount , general insurance contract , IFRS 4 , income , income year , insurer , life insurer , outstanding claims reserve
+amount , IFRS 4 , income , income year , insurer , life insurer , outstanding claims reserve , premium
 
 <details><summary>Amendment history</summary>
 
 - Section CR 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 34(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CR 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 11(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CR 4 list of defined terms **premium**: added (with effect on 1 April 2008), on 7 September 2010, by [section 11(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -8764,7 +8835,7 @@ air transport from New Zealand , amount , business , Commissioner , exempt incom
 (1) An amount of income derived by a non-resident company from exploration and development activities in an offshore permit area is exempt income if it is derived in the period that—
 
 - (a) starts on the beginning of the 2005–06 income year for the non-resident company; and
-- (b) ends on 31 December 2009.
+- (b) ends on 31 December 2014.
 
 **Some definitions**
 
@@ -8784,6 +8855,12 @@ air transport from New Zealand , amount , business , Commissioner , exempt incom
 amount , exempt income , exploration and development activities , exploratory well , New Zealand , non-resident company , offshore permit area , permit area
 
 2004 No 35 s [CW 45B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 57(1)(b): substituted (with effect on 31 December 2009), on 7 September 2010, by [section 14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1513312"></a>
 
@@ -8963,7 +9040,7 @@ Commissioner , exempt income , interest
 
 **Honoraria**
 
-(5) For the purposes of this section, and [schedule 4, part B](#DLM1523257) (Rates of tax for schedular payments), an **honorarium** means an amount that a person receives for providing services that—
+(5) For the purposes of this section, an **honorarium** means an amount that a person receives for providing services that—
 
 - (a) is paid at a rate that is less than the market rate for providing the services; and
 - (b) is an amount for which, in the normal course, no payment is fixed for the services provided.
@@ -8984,6 +9061,7 @@ amount , exempt income , honorarium , income year , New Zealand , pay , PAYE rul
 <details><summary>Amendment history</summary>
 
 - Section CW 62B: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 50(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 62B(5): amended, on 7 September 2010 (applying for the 2009–10 and later income years), by [section 15(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955105) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -9385,7 +9463,7 @@ contribution , employee , employer , friendly society , fringe benefit , life in
 
 (4) Subsection (2) applies to non-cash benefits that would,—
 
-- (a) in the absence of  [section CD 32](#DLM1512646) (Employee benefits), be dividends under  [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder:
+- (a) in the absence of  [section CD 32](#DLM1512646) (Employee benefits), be dividends under  [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
 - (b) in the absence of  [section CX 4](#DLM1513337) , be unclassified benefits if provided to a person in their capacity as an employee.
 
 **Notice of election**
@@ -9395,6 +9473,12 @@ contribution , employee , employer , friendly society , fringe benefit , life in
 Commissioner , company , dividend , employee , employment , FBT rules , fringe benefit , fringe benefit tax , group investment fund , investor , non-executive director , notice , return , share , shareholder , trustee , unclassified benefit
 
 2004 No 35 s [CX 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 17(4)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 17(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1513369"></a>
 
@@ -10246,6 +10330,26 @@ amount , emissions unit , excluded income , income , pre-1990 forest land , pre-
 
 </details>
 
+<a id="DLM3227607"></a>
+
+#### CX 51C Disposal of fishing quota emissions units
+
+**Who this section applies to**
+
+(1) This section applies to a person who disposes of a fishing quota emissions unit other than by surrender.
+
+**Excluded income: disposal**
+
+(2) An amount of income that the person derives from the disposal is excluded income if, at the time of the disposal, the person would not derive income, other than exempt income or excluded income, from a disposal of the individual transferable quota to which the emissions unit relates.
+
+amount , emissions unit , excluded income , exempt income , fishing quota emissions unit
+
+<details><summary>Amendment history</summary>
+
+- Section CX 51C: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 18](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955107) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 ### Environmental restoration
 
 <a id="DLM1513466"></a>
@@ -10728,7 +10832,7 @@ excess expenditure , excluded income , farm-out arrangement , transferor
 - (a) the amount has been excluded by section 4(3) of the Land and Income Tax Act 1954 from treatment as a dividend; or
 - (b) the issue has been excluded by section 3(3) of the Income Tax Act 1976 from treatment as a bonus issue.
 
-amount , bonus issue , company , dividend , trading stock
+amount , bonus issue , company , dividend trading stock
 
 2004 No 35 s [CZ 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -10746,7 +10850,7 @@ amount , bonus issue , company , dividend , trading stock
 
 - (a) the company is a close company; and
 - (b) the related person is not a company; and
-- (c) the disposal is not on the liquidation of the company.
+- (c) the disposal is on the liquidation of the company.
 
 **Meaning of related person**
 
@@ -10787,6 +10891,7 @@ amount , close company , company , liquidation , related person , share , shareh
 <details><summary>Amendment history</summary>
 
 - Section CZ 9B: inserted, on 1 April 2010, by [section 67](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178442) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CZ 9B(2)(c): amended (with effect on 1 April 2010), on 7 September 2010, by [section 19](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955110) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CZ 9B(6) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 9(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516217) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CZ 9B(6): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 9(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516217) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -12098,7 +12203,7 @@ income , land , property
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral , trading stock
+amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral trading stock
 
 2004 No 35 s [DB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -12836,7 +12941,7 @@ amount , assessable income , deduction , employee , employment limitation , gene
 
 (5) This section supplements the general permission. The general limitations still apply.
 
-deduction , excepted financial arrangement , general limitation , general permission , income year , original share , revenue account property , share-lending right , share supplier , supplement , trading stock
+deduction , excepted financial arrangement , general limitation , general permission , income year , original share , revenue account property , share-lending right , share supplier , supplement trading stock
 
 2004 No 35 s [DB 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -13127,7 +13232,7 @@ amount , arrangement , close company , Commissioner , deduction , depreciation l
 
 (3) Subsection (1) overrides, and subsection (2) supplements, the general permission. The general limitations still apply.
 
-deduction , general limitations , general permission , lease , trading stock
+deduction , general limitations , general permission , lease trading stock
 
 2004 No 35 ss [GD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), GD 10
 
@@ -13146,7 +13251,10 @@ deduction , general limitations , general permission , lease , trading stock
 
 **When this section applies**
 
-(1) This section applies when a person is transferred an emissions unit under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494), or [Part 4 subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498), of the Climate Change Response Act 2002 for a price of zero.
+(1) This section applies when an emissions unit is transferred to a person for a price of zero—
+
+- (a) under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494), or Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498), of the Climate Change Response Act 2002:
+- (b) in relation to a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 entered by the person.
 
 **No deduction**
 
@@ -13162,6 +13270,7 @@ amount , emissions unit , general permission , loss
 
 - Section DB 60: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 80](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911603) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 60: added, on 26 September 2008, by [section 71](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131366) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section DB 60(1): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 20](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546324) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -13171,7 +13280,10 @@ amount , emissions unit , general permission , loss
 
 **When this section applies**
 
-(1) This section applies when a person incurs a liability under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) for emissions relating to post-1989 forest land or pre-1990 forest land.
+(1) This section applies when a person incurs a liability—
+
+- (a) under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) for emissions relating to post-1989 forest land or pre-1990 forest land:
+- (b) to transfer emissions units to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 entered by the person.
 
 **No deduction**
 
@@ -13181,30 +13293,33 @@ amount , emissions unit , general permission , loss
 
 (3) Subsection (2) overrides the general permission.
 
-amount , deduction , general permission , post-1989 forest land , pre-1990 forest land
+amount , deduction , emissions unit , general permission , post-1989 forest land , pre-1990 forest land
 
 <details><summary>Amendment history</summary>
 
 - Section DB 60B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 81(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178452) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 60B(1): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 21(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546325) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60B list of defined terms **emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 21(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546325) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
 <a id="DLM1793127"></a>
 
-#### DB 61 Surrender of pre-1990 forest land units for post-1989 forest land emissions
+#### DB 61 Surrender of certain emissions units for post-1989 forest land emissions
 
 **When this section applies**
 
-(1) This section applies when a person surrenders a pre-1990 forest land unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) to meet a liability to surrender units in relation to post-1989 forest land.
+(1) This section applies when a person surrenders a pre-1990 forest land emissions unit or fishing quota emissions unit to meet a liability under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) to surrender units in relation to post-1989 forest land.
 
 **Treated as disposal and reacquisition**
 
-(2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
+(2) The person is treated as having disposed of the emissions unit to an unrelated person and as having then reacquired it, in each case immediately before the surrender and for an amount equal to the unit's market value at the time.
 
-amount , post-1989 forest land , pre-1990 forest land unit , surrender
+amount , emissions unit , fishing quota emissions unit , pre-1990 forest land emissions unit , surrender
 
 <details><summary>Amendment history</summary>
 
+- Section DB 61: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 22](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955111) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DB 61: added, on 26 September 2008, by [section 71](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131366) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
@@ -15720,7 +15835,7 @@ amount , associated person , dispose , income , pay , right to take timber , sta
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , cost of timber , deduction , dispose , general permission , income year , timber , trading stock
+amount , capital limitation , cost of timber , deduction , dispose , general permission , income year , timber trading stock
 
 <details><summary>Amendment history</summary>
 
@@ -16008,8 +16123,8 @@ arrangement , capital limitation , completed , deduction , film , film productio
 
 (4) The deduction is allocated under—
 
-- (a) [section EJ 4](#DLM1515097) or [EJ 5](#DLM1515105) (which relate to expenditure incurred in acquiring film rights) if the film is one for which a government screen production payment is made; or
-- (b) [section EJ 7](#DLM1515110) or [EJ 8](#DLM1515112) (which relate to film production expenditure) if the film is not one for which a government screen production payment is made.
+- (a) [section EJ 4](#DLM1515097) or [EJ 5](#DLM1515105) (which relate to expenditure incurred in acquiring film rights) if the film is one for which a large budget film grant is made; or
+- (b) [section EJ 7](#DLM1515110) or [EJ 8](#DLM1515112) (which relate to film production expenditure) if the film is not one for which a large budget film grant is made.
 
 **No other deduction**
 
@@ -16033,7 +16148,7 @@ arrangement , capital limitation , completed , deduction , film , film productio
   - (i) the general permission must be satisfied; or
   - (ii) a provision that supplements the general permission must be satisfied.
 
-arrangement , capital limitation , completed , deduction , film , film production expenditure , film right , general limitation , general permission , government screen production payment , New Zealand , pay , supplement
+arrangement , capital limitation , completed , deduction , film , film production expenditure , film right , general limitation , general permission , large budget film grant , New Zealand , pay , supplement
 
 2004 No 35 s [DS 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -16043,8 +16158,12 @@ arrangement , capital limitation , completed , deduction , film , film productio
 - Section DS 2(3): substituted, on 1 April 2008, by [section 346(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172435) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DS 2(4) heading: substituted, on 1 January 2010, by [section 95(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 2(4): substituted, on 1 January 2010, by [section 95(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 2(4)(a): amended (with effect on 1 January 2010), on 7 September 2010, by [section 23(1)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955114) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DS 2(4)(b): amended (with effect on 1 January 2010), on 7 September 2010, by [section 23(1)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955114) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DS 2(5): amended, on 1 April 2008, by [section 346(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172435) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2 list of defined terms **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 23(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955114) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DS 2 list of defined terms **government screen production payment**: inserted, on 1 January 2010, by [section 95(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 2 list of defined terms **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 23(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955114) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DS 2 list of defined terms **large budget screen production grant**: repealed, on 1 January 2010, by [section 95(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17675,15 +17794,15 @@ amount , balloted loan right , building society , capital limitation , deduction
 
 **Deduction**
 
-(1) A co-operative company, or a company owned by a co-operative company, is allowed a deduction for a distribution made for an income year to a member of the co-operative company if an amount of the distribution is excluded by [section CD 34](#DLM1512650) (Distribution to member of co-operative company based on member’s transactions) from being a dividend.
+(1) A co-operative company, or a company owned by a co-operative company, is allowed a deduction for a distribution made for an income year to a member of the co-operative company if an amount of the distribution is excluded by [section CD 34B](#DLM3226706) (Distributions to members of co-operative companies) from being a dividend.
 
 **Amount of deduction**
 
-(2) The amount of the deduction is the amount of the distribution that is excluded by [section CD 34](#DLM1512650) from being a dividend.
+(2) The amount of the deduction is the amount of the distribution that is excluded by [section CD 34B](#DLM3226706) from being a dividend.
 
 **Timing of deduction**
 
-(3) The deduction is allocated to the income year for which the distribution is made.
+(3) The deduction is allocated to the income year to which the distribution relates.
 
 **Link with subpart [DA](#DLM1513554)**
 
@@ -17692,6 +17811,14 @@ amount , balloted loan right , building society , capital limitation , deduction
 company , co-operative company , deduction , general permission , general limitation , income year , shareholder
 
 2004 No 35 s [DV 10B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DV 11(1): amended (with effect on 1 April 2010), on 7 September 2010, by [section 24(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546326) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 11(2): amended (with effect on 1 April 2010), on 7 September 2010, by [section 24(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546326) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 11(3): amended (with effect on 1 April 2010), on 7 September 2010, by [section 24(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546326) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1514166"></a>
 
@@ -17877,10 +18004,10 @@ amount , co-operative company , deduction , general permission , imputation cred
 
 **When this section applies**
 
-(1) This section applies when an association,—
+(1) This section applies when an association—
 
-- (a) enters into a mutual transaction from which it derives income to which [section CB 33](#DLM1512501) (Amounts derived by mutual associations) applies; and
-- (b) in relation to the transactions, pays association rebates to its members.
+- (a) enters into a mutual transaction; and
+- (b) in relation to the transaction, pays an association rebate to a member.
 
 **Deduction**
 
@@ -17891,7 +18018,7 @@ amount , co-operative company , deduction , general permission , imputation cred
 
 **Allocation**
 
-(3) The deduction is allowed in the income year in which the association derives the income referred to in [section CB 33](#DLM1512501).
+(3) The deduction is allowed in the income year corresponding to the accounting year for which the association rebate is paid.
 
 **Amount paid**
 
@@ -17922,9 +18049,17 @@ assessable income − (deductions + amount distributed).
 
 (8) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , assessable income , association , association rebate , capital limitation , deduction , general permission , imputation credit , income , income year , member , mutual transaction , net income , net loss , pay , share , statutory producer board
+accounting year , amount , assessable income , association , association rebate , capital limitation , deduction , general permission , imputation credit , income , income year , member , mutual transaction , net income , net loss , pay , share , statutory producer board
 
 2004 No 35 s [HF 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(a), (b), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section DV 19(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 25(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955115) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 19(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 25(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955115) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 19 list of defined terms **accounting year**: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 25(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955115) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Partners and partnerships
 
@@ -18078,11 +18213,13 @@ amount , deduction , depreciation loss , film , general permission , income , in
 
 (6) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general insurance contract , general limitation , general permission , IFRS 4 , income year , insurer , life insurer , outstanding claims reserve
+amount , deduction , general limitation , general permission , IFRS 4 , income year , insurer , life insurer , outstanding claims reserve , pay
 
 <details><summary>Amendment history</summary>
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 109(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DW 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 26(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955116) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DW 4 list of defined terms **pay**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 26(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955116) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -18734,7 +18871,7 @@ amount , capital limitation , deduction , diminished value , general limitation 
 - (b) [section EC 2](#DLM1514344) (Valuation of livestock); and
 - (c) [section ED 1](#DLM1514483) (Valuation of excepted financial arrangements).
 
-deduction , excepted financial arrangement , income , income year , original share , pay , revenue account property , share-lending right , share supplier , trading stock
+deduction , excepted financial arrangement , income , income year , original share , pay , revenue account property , share-lending right , share supplier trading stock
 
 2004 No 35 s [EA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18761,7 +18898,7 @@ deduction , excepted financial arrangement , income , income year , original sha
 - (a) the income year in which the person disposes of the property; and
 - (b) the income year in which the property ceases to exist.
 
-deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , pay , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease , trading stock
+deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , pay , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease trading stock
 
 2004 No 35 s [EA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18904,7 +19041,7 @@ amount , arrangement , associated person , business , deduction , employee , emp
 
 This subpart applies when a person who owns or carries on a business has trading stock for the purpose of selling or exchanging it in the ordinary course of the business.
 
-business , trading stock
+business trading stock
 
 2004 No 35 s [EB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18944,7 +19081,7 @@ business , trading stock
 - (i) an emissions unit:
 - (j) a non-Kyoto greenhouse gas unit.
 
-business , depreciable property , emissions unit , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , non-Kyoto greenhouse gas unit , trading stock
+business , depreciable property , emissions unit , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , non-Kyoto greenhouse gas unit trading stock
 
 2004 No 35 s [EB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18981,7 +19118,7 @@ business , depreciable property , emissions unit , excepted financial arrangemen
 
 (3) Despite anything in this subpart, the value of any trading stock that is an excepted financial arrangement must be determined under subpart [ED](#DLM1514482) (Valuation of excepted financial arrangements).
 
-business , excepted financial arrangement , income year , trading stock
+business , excepted financial arrangement , income year trading stock
 
 2004 No 35 s [EB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19006,7 +19143,7 @@ business , excepted financial arrangement , income year , trading stock
 
 (3) In certain circumstances, a person may value closing stock under [section EB 23](#DLM1514335).
 
-closing stock , cost , low-turnover trader , trading stock
+closing stock , cost , low-turnover trader trading stock
 
 2004 No 35 s [EB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19034,7 +19171,7 @@ closing stock , cost , low-turnover trader , trading stock
 
 (3) If the companies stop being part of the same wholly-owned group, company B is treated as disposing of and reacquiring the trading stock for its market value at the time. If the market value of the trading stock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
 
-business , closing stock , Commissioner , company , cost , income year , market value , net income , resident in New Zealand , trading stock , wholly-owned group of companies
+business , closing stock , Commissioner , company , cost , income year , market value , net income , resident in New Zealand trading stock , wholly-owned group of companies
 
 2004 No 35 s [EB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19111,7 +19248,7 @@ closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 
 
 (6) A person who determines the value of their closing stock at cost must use the same cost-flow method of allocating costs as they use in their financial statements for the income year.
 
-closing stock , cost , financial statements , income year , trading stock
+closing stock , cost , financial statements , income year trading stock
 
 2004 No 35 s [EB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19134,7 +19271,7 @@ closing stock , cost , financial statements , income year , trading stock
 
 (2) If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-business , closing stock , cost , financial statements , income year , low-turnover trader , trading stock
+business , closing stock , cost , financial statements , income year , low-turnover trader trading stock
 
 2004 No 35 s [EB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19177,7 +19314,7 @@ business , closing stock , cost , financial statements , income year , low-turno
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that sections [EB 6](#DLM1514298) to EB 8 require to be included.
 
-closing stock , cost , financial statements , income year , NZIAS 2 , trading stock , turnover
+closing stock , cost , financial statements , income year , NZIAS 2 trading stock , turnover
 
 2004 No 35 s [EB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19205,7 +19342,7 @@ closing stock , cost , financial statements , income year , NZIAS 2 , trading st
   - (ii) if there is no such market value, the last price that the person paid during the income year to acquire equivalent trading stock; and
 - (b) does not include an amount of input tax for the supply of the replacement trading stock to the person.
 
-closing stock , financial statements , income year , input tax , trading stock
+closing stock , financial statements , income year , input tax trading stock
 
 2004 No 35 s [EB 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19245,7 +19382,7 @@ closing stock , financial statements , income year , input tax , trading stock
 - (b) discounted selling price, as described in [section EB 9](#DLM1514304) or EB 19; or
 - (c) replacement price, as described in [section EB 10](#DLM1514306) or EB 20.
 
-amount , business , closing stock , cost , financial statements , trading stock
+amount , business , closing stock , cost , financial statements trading stock
 
 2004 No 35 s [EB 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19370,7 +19507,7 @@ cost , low-turnover trader
 
 (3) If the low-turnover trader allocates costs by a budgeted method or a standard cost method, and if any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the low-turnover trader is not required to apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-amount , business , closing stock , cost , depreciation loss , financial statements , income year , low-turnover trader , trading stock
+amount , business , closing stock , cost , depreciation loss , financial statements , income year , low-turnover trader trading stock
 
 2004 No 35 s [EB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19392,7 +19529,7 @@ amount , business , closing stock , cost , depreciation loss , financial stateme
 - (a) the purchase price; and
 - (b) any direct transport and insurance costs that they incur in bringing the stock to the place and condition in which they have it.
 
-closing stock , cost , low-turnover trader , trading stock
+closing stock , cost , low-turnover trader trading stock
 
 2004 No 35 s [EB 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19431,7 +19568,7 @@ closing stock , cost , low-turnover trader , trading stock
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that sections [EB 16](#DLM1514320) to EB 18 require to be included.
 
-closing stock , cost , financial statements , income year , low-turnover trader , NZIAS 2 , trading stock , turnover
+closing stock , cost , financial statements , income year , low-turnover trader , NZIAS 2 trading stock , turnover
 
 2004 No 35 s [EB 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19461,7 +19598,7 @@ closing stock , cost , financial statements , income year , low-turnover trader 
 - (a) the market value of the trading stock on the last day of the income year; or
 - (b) the last price that the low-turnover trader paid during the income year to acquire equivalent trading stock.
 
-financial statements , income year , low-turnover trader , trading stock
+financial statements , income year , low-turnover trader trading stock
 
 2004 No 35 s [EB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19510,7 +19647,7 @@ closing stock , cost , income year , low-turnover trader
 
 (4) A low-turnover trader who makes a change as described in subsection (3) must keep sufficient details of the change, and the reasons for the change, under [section 22](../1994/166-tax-administration-act-1994.md#DLM350462) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader ,  NZIAS 8 , trading stock
+closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader ,  NZIAS 8 trading stock
 
 2004 No 35 s [EB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19538,7 +19675,7 @@ closing stock , cost , generally accepted accounting practice , income tax liabi
 
 (2) The person may use the opening value of their trading stock as the value of their closing stock for the income year.
 
-closing stock , income year , low-turnover trader , trading stock , turnover
+closing stock , income year , low-turnover trader trading stock , turnover
 
 2004 No 35 s [EB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19557,7 +19694,7 @@ closing stock , income year , low-turnover trader , trading stock , turnover
 
 **When this section applies**
 
-(1) This section applies when a person disposes of trading stock together with other assets of a business to another person. This section applies also if a person disposes of an interest in trading stock together with other assets of a business or an interest in those other assets.
+(1) This section applies when a person disposes of trading stock together with other assets of a business to another person. This section also applies if a person disposes of an interest in trading stock together with other assets of a business or an interest in those other assets, whether or not the disposal of the partial interest is to another person.
 
 **Apportionment**
 
@@ -19581,9 +19718,15 @@ closing stock , income year , low-turnover trader , trading stock , turnover
 
 (5) A disposal under this section includes a transfer under a settlement of relationship property.
 
-amount , business , dispose , financial arrangement , financial arrangements rules , land , market value , registered bank , right to take timber , settlement of relationship property , timber , trading stock
+amount , business , dispose , financial arrangement , financial arrangements rules , land , market value , registered bank , right to take timber , settlement of relationship property , timber trading stock
 
 2004 No 35 ss [FB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), FF 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section EB 24(1): amended (with effect on 1 April 2008), on 7 September 2010, by [section 27(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955117) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1514340"></a>
 
@@ -20844,15 +20987,21 @@ amount , bloodstock , business , Commissioner , income , income year , pay
 
 - (a) pre-1990 forest land emissions units relating to pre-1990 forest land, if the holder of the units would derive income, other than exempt income and excluded income, from a disposal of the land without timber:
 - (b) post-1989 forest land emissions units:
+- (bb) forest sink emissions units:
 - (c) replacement forest land emissions units:
+- (cb) fishing quota emissions units, if the holder of the units would derive income, other than exempt income and excluded income, from a disposal of the individual transferable quota to which the units relate:
 - (d) pre-1990 forest land emissions units relating to pre-1990 forest land, if the holder of the units would derive no income other than exempt income and excluded income from a disposal of the land without timber:
+- (db) fishing quota emissions units, if the holder of the units would derive no income, other than exempt income and excluded income, from a disposal of the individual transferable quota to which the units relate:
 - (e) emissions units issued for no consideration—
   - (i) to which [section ED 1B](#DLM2537951) applies; and
   - (ii) that have not been assigned a cost under [section ED 1B(3)(a)](#DLM2537951).
 
 **Exceptions: types of emissions units pooled with other types**
 
-(5C) Despite subsection (5B), emissions units described in paragraphs (a) to (c) of that subsection may be pooled for the purposes of subsection (5).
+(5C) Despite subsection (5B), for the purposes of subsection (5),—
+
+- (a) emissions units described in paragraphs (a) to (cb) may be pooled together:
+- (b) emissions units described in paragraphs (d) and (db) may be pooled together.
 
 **Persons complying with generally accepted accounting practice**
 
@@ -20892,15 +21041,19 @@ amount , bloodstock , business , Commissioner , income , income year , pay
 - (a) the closing value of the excepted financial arrangement for the purposes of [section CH 1](#DLM1512846) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 - (b) the opening value of the excepted financial arrangement for the next income year for the purposes of [section DB 49](#DLM1513726) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-emissions unit , excepted financial arrangement , excluded income , exempt income , forest land emissions unit , generally accepted accounting practice , identical share , income tax liability , income year , NZIAS 8 , original share, post-1989 forest land emissions unit , pre-1990 forest land , pre-1990 forest land emissions unit , replacement forest land emissions unit , revenue account property , share-lending arrangement , share-lending right , share supplier , share user
+emissions unit , excepted financial arrangement , excluded income , exempt income , fishing quota emissions unit , forest land emissions unit , forest sink emissions unit , generally accepted accounting practice , identical share , income tax liability , income year , NZIAS 8 , original share, post-1989 forest land emissions unit , pre-1990 forest land , pre-1990 forest land emissions unit , replacement forest land emissions unit , revenue account property , share-lending arrangement , share-lending right , share supplier , share user
 
 2004 No 35 s [ED 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section ED 1(5B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, pursuant to [section 115(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5B)(bb): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 28(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1(5B)(cb): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 28(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1(5B)(db): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 28(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1(5C): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 28(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C): inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(6): amended, on 1 April 2008, by [section 355(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172447) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -20912,7 +21065,9 @@ emissions unit , excepted financial arrangement , excluded income , exempt incom
 - Section ED 1 list of defined terms **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms **excluded income**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms **exempt income**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 28(5)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms **forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1 list of defined terms **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 28(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546327) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms **NZIAS 8**: amended, on 1 April 2008, by [section 355(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172447) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1 list of defined terms **post-1989 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms **pre-1990 forest land** : inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -20936,6 +21091,7 @@ emissions unit , excepted financial arrangement , excluded income , exempt incom
 - (c) relate to a quantity (the **unit-related quantity**) of emissions, or emissions-related costs, of the person in a period (the **emissions unit period**) that ends in or after the income year; and
 - (d) are not forest land emissions units; and
 - (e) are not replacement forest land emissions units; and
+- (eb) are not fishing quota emissions units; and
 - (f) are not assigned a cost under subsection (3)(a) for an earlier income year.
 
 **Value at end of income year**
@@ -20990,11 +21146,13 @@ emissions unit , excepted financial arrangement , excluded income , exempt incom
 - (a) if the total unit-related quantity for the person can be determined for each part of the emissions unit period included in an income year, the total unit-related quantity that was expected to be emitted or incurred for the emissions unit period; or
 - (b) if paragraph (a) does not apply, the number of days in the emissions unit period.
 
-emissions unit , income year
+emissions unit , fishing quota emissions unit , income year
 
 <details><summary>Amendment history</summary>
 
 - Section ED 1B: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 116](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400285) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 1B(1)(eb): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 29(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955118) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1B list of defined terms **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 29(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955118) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -21248,7 +21406,7 @@ The following property is not **depreciable property**:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
 
-building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
+building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property trading stock
 
 2004 No 35 s [EE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -22012,7 +22170,7 @@ diminishing value rate , economic rate , international aircraft , minibus , stra
 (3) To set the diminishing value rate for a kind of item of depreciable property, the Commissioner—
 
 - (a) obtains a figure by applying the formula in subsection (4) to items of that kind; and
-- (b) rounds the figure up or down to the nearest rate specified in [schedule 12](#DLM1523344), column 1 (Old banded rates of depreciation); and
+- (b) rounds the figure up or down to the nearest rate specified in [schedule 11](#DLM1523336), column 1 (New banded rates of depreciation); and
 - (c) sets the same rate for some or all of the kinds of items of depreciable property that are similar to one another, if the Commissioner thinks it is appropriate to do so having regard to—
   - (i) the rate calculated for each kind; and
   - (ii) the reduction in compliance costs that is likely to be achieved.
@@ -22040,6 +22198,7 @@ building , Commissioner , depreciable property , diminishing value rate , econom
 <details><summary>Amendment history</summary>
 
 - Section EE 30(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 118](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400289) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 30(3)(b): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 30(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546328) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EE 30 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -22374,7 +22533,7 @@ adjusted tax value , building , depreciable property , diminishing value method 
 
 (8) The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a) and (f).
 
-acquire , amount , assessable income , business , deduction , depreciable property , depreciation loss , depreciation recovery income , dispose , fringe benefit tax , income year , property , return of income , trading stock
+acquire , amount , assessable income , business , deduction , depreciable property , depreciation loss , depreciation recovery income , dispose , fringe benefit tax , income year , property , return of income trading stock
 
 2004 No 35 s [EE 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -23237,6 +23396,10 @@ acquire , amount , associated person , deduction , depreciation loss , own , pet
   - (ii) if the item is a geothermal well that a person acquired under [section EE 53(2)](#DLM1514692), for the well before the person acquired it under that section; or
 - (b) the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
+**Treatment of mothballed assets**
+
+(3B) Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that has been withdrawn from use in deriving assessable income or carrying on a business for the purpose of deriving assessable income. However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under [section EE 39](#DLM1514635).
+
 **Method**
 
 (4) The method is—
@@ -23261,6 +23424,13 @@ acquire , amount , associated person , deduction , depreciation loss , own , pet
 acquire , adjusted tax value , amount , assessable income , associated person , business , deduction , depreciation loss , depreciation method , diminishing value method , geothermal well , income year
 
 2004 No 35 s [EE 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 60(3B) heading: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Definitions
 
@@ -23387,7 +23557,7 @@ assessable income , business , depreciable property , estimated useful life , in
 - (a) it existed at the end of the 1992–93 income year; and
 - (b) the Commissioner allowed it to be accounted for in that income year using the standard value method, the replacement value method, or the annual revaluation method.
 
-Commissioner , depreciable property , excluded depreciable property , income year , New Zealand , property , qualifying improvement , qualifying asset , trading stock
+Commissioner , depreciable property , excluded depreciable property , income year , New Zealand , property , qualifying improvement , qualifying asset trading stock
 
 2004 No 35 s [EE 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -26037,7 +26207,7 @@ business , Commissioner , deduction , income year , New Zealand , notice , retur
 (1) A deduction for expenditure that a person incurs in acquiring a film right is allocated under this section if the film is a feature film and—
 
 - (a) the deduction is allowed under [section DS 1](#DLM1514020) (Acquiring film rights):
-- (b) the deduction is allowed under [section DS 2](#DLM1514022) (Film production expenditure) and the film is one for which a government screen production payment is made.
+- (b) the deduction is allowed under [section DS 2](#DLM1514022) (Film production expenditure) and the film is one for which a large budget film grant is made.
 
 **Timing of deduction: retention of film right**
 
@@ -26072,7 +26242,7 @@ business , Commissioner , deduction , income year , New Zealand , notice , retur
 
 (6) In this section, **remaining deduction** means, for an income year, the amount of the deduction for expenditure incurred before the end of the income year that has not been allocated to an earlier income year.
 
-amount , completed , deduction , feature film , film , film income , film right , government screen production payment , income year , remaining deduction
+amount , completed , deduction , feature film , film , film income , film right , income year , large budget film grant , remaining deduction
 
 2004 No 35 s [EJ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -26080,7 +26250,10 @@ amount , completed , deduction , feature film , film , film income , film right 
 
 - Section EJ 4(1): substituted, on 1 April 2008, by [section 360](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172452) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 4(1)(b): substituted, on 1 January 2010, by [section 123(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400292) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 4(1)(b): amended (with effect on 1 January 2010), on 7 September 2010, by [section 32(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955120) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 4 list of defined terms **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 32(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955120) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 4 list of defined terms **government screen production payment**: inserted, on 1 January 2010, by [section 123(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400292) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 4 list of defined terms **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 32(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955120) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -26093,7 +26266,7 @@ amount , completed , deduction , feature film , film , film income , film right 
 (1) A deduction for expenditure that a person incurs in acquiring a film right is allocated under this section if the film is not a feature film and—
 
 - (a) the deduction is allowed under [section DS 1](#DLM1514020) (Acquiring film rights):
-- (b) the deduction is allowed under [section DS 2](#DLM1514022) (Film production expenditure) and the film is one for which a government screen production payment is made.
+- (b) the deduction is allowed under [section DS 2](#DLM1514022) (Film production expenditure) and the film is one for which a large budget film grant is made.
 
 **Timing of deduction: retention of film right**
 
@@ -26112,7 +26285,7 @@ amount , completed , deduction , feature film , film , film income , film right 
 
 (4) In this section, **remaining deduction** means, for an income year, the amount of the deduction that has not been allocated to an earlier income year.
 
-amount , completed , deduction , feature film , film , film income , film right , government screen production payment , income year , remaining deduction
+amount , completed , deduction , feature film , film , film income , film right , income year , large budget film grant , remaining deduction
 
 2004 No 35 s [EJ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -26120,7 +26293,10 @@ amount , completed , deduction , feature film , film , film income , film right 
 
 - Section EJ 5(1): substituted, on 1 April 2008, by [section 361](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172453) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 5(1)(b): substituted, on 1 January 2010, by [section 124(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400293) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 5(1)(b): amended (with effect on 1 January 2010), on 7 September 2010, by [section 33(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955121) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 5 list of defined terms **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 33(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955121) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 5 list of defined terms **government screen production payment**: inserted, on 1 January 2010, by [section 124(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400293) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 5 list of defined terms **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 33(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955121) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -26165,13 +26341,13 @@ Commissioner , completed , film , New Zealand , notice
 
 <a id="DLM1515110"></a>
 
-#### EJ 7 Film production expenditure for New Zealand films having no government screen production payment
+#### EJ 7 Film production expenditure for New Zealand films having no large budget film grant
 
 **New Zealand films**
 
 (1) A deduction under [section DS 2](#DLM1514022) (Film production expenditure) for film production expenditure is allocated under this section if—
 
-- (a) the film is not one for which a government screen production payment is made; and
+- (a) the film is not one for which a large budget film grant is made; and
 - (b) the film has a final certificate under [section EJ 6](#DLM1515108).
 
 **Timing of deduction: up to completion of film**
@@ -26182,29 +26358,33 @@ Commissioner , completed , film , New Zealand , notice
 
 (3) A deduction for film production expenditure incurred after the film is completed is allocated to the income year in which it is incurred.
 
-completed , deduction , film , film production expenditure , government screen production payment , income year , New Zealand
+completed , deduction , film , film production expenditure , income year , large budget film grant , New Zealand
 
 2004 No 35 s [EJ 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EJ 7 heading: amended (with effect on 1 January 2010), on 7 September 2010, by [section 34(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955122) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 7 heading: amended, on 1 January 2010, by [section 125(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400294) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EJ 7 heading: amended, on 1 April 2008, by [section 362(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172454)of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 7(1): substituted, on 1 April 2008, by [section 362(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172454)of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 7(1)(a): substituted, on 1 January 2010, by [section 125(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400294) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 7(1)(a): amended (with effect on 1 January 2010), on 7 September 2010, by [section 34(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955122) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 7 list of defined terms **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 34(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955122) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 7 list of defined terms **government screen production payment**: inserted, on 1 January 2010, by [section 125(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400294) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 7 list of defined terms **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 34(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955122) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
 <a id="DLM1515112"></a>
 
-#### EJ 8 Film production expenditure for other films having no government screen production payment
+#### EJ 8 Film production expenditure for other films having no large budget film grant
 
 **Films other than New Zealand films**
 
 (1) A deduction under [section DS 2](#DLM1514022) (Film production expenditure) for film production expenditure is allocated under this section if—
 
-- (a) the film is not one for which a government screen production payment is made; and
+- (a) the film is not one for which a large budget film grant is made; and
 - (b) the film does not have a final certificate under [section EJ 6](#DLM1515108).
 
 **Timing of deduction: up to completion of film**
@@ -26228,17 +26408,21 @@ completed , deduction , film , film production expenditure , government screen p
 
 (5) In this section, **remaining deduction** means, for an income year, the amount of the deduction for film production expenditure that has not been allocated to an earlier income year.
 
-amount , completed , deduction , film , film income , film production expenditure , film right , government screen production payment , income year , New Zealand , remaining deduction
+amount , completed , deduction , film , film income , film production expenditure , film right , income year , large budget film grant , New Zealand , remaining deduction
 
 2004 No 35 s [EJ 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 8 heading: substituted, on 1 April 2008, by [section 363(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172455) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 8 heading: amended (with effect on 1 January 2010), on 7 September 2010, by [section 35(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955123) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 8 heading: amended, on 1 January 2010, by [section 126(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400295) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EJ 8(1): substituted, on 1 April 2008, by [section 363(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172455) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 8(1)(a): substituted, on 1 January 2010, by [section 126(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400295) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 8(1)(a): amended (with effect on 1 January 2010), on 7 September 2010, by [section 35(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955123) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 8 list of defined terms **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 35(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955123) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 8 list of defined terms **government screen production payment**: inserted, on 1 January 2010, by [section 126(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400295) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 8 list of defined terms **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 35(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955123) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -27420,7 +27604,7 @@ amount , financial arrangement , financial arrangements rules , income
 - (h) petroleum development expenditure:
 - (i) petroleum exploration expenditure.
 
-bloodstock , film , film production expenditure , film right , financial arrangement , financial arrangements rules , income , low-turnover trader , petroleum development expenditure , petroleum exploration expenditure , revenue account property , trading stock
+bloodstock , film , film production expenditure , film right , financial arrangement , financial arrangements rules , income , low-turnover trader , petroleum development expenditure , petroleum exploration expenditure , revenue account property trading stock
 
 2004 No 35 s [EW 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -28046,7 +28230,8 @@ amount , derivative instrument , fair value method , IFRS , impaired credit adju
 - (b) the method is available under its terms for the person to use; and
 - (c) the financial arrangement––
   - (i) is not treated under IFRSs by the person as a hedge; or
-  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method.
+  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+  - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement.
 
 **General IFRS rules**
 
@@ -28090,6 +28275,8 @@ amount , company , derivative instrument , financial arrangement , financial arr
 
 - Section EW 15E: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15E(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 136(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 36](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546329) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15E(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by [section 36](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546329) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15E(2): amended (with effect on 1 April 2009), on 6 October 2009, by [section 136(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(2)(aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 136(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(2)(e): amended (with effect on 1 April 2009), on 7 December 2009, by [section 19(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516223) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -28114,7 +28301,8 @@ amount , company , derivative instrument , financial arrangement , financial arr
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 - (c) the financial arrangement––
   - (i) is not treated under IFRSs by the person as a hedge; or
-  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
+  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+  - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
 - (d) the person and all companies in a group of companies to which the person belongs have chosen to use the expected value method and have notified the Commissioner at the time of filing a return of income.
 
 **Exception for some group members and financial arrangements**
@@ -28145,6 +28333,8 @@ amount , associated person , business , Commissioner , company , derivative inst
 
 - Section EW 15F: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 137(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 37](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546330) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15F(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by [section 37](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546330) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15F(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 137(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 137(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 137(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -28166,7 +28356,8 @@ amount , associated person , business , Commissioner , company , derivative inst
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 - (c) the financial arrangement––
   - (i) is not treated under IFRSs by the person as a hedge; or
-  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; and
+  - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
+  - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
 - (d) the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method and have notified the Commissioner at the time of filing a return of income.
 
 **Exception for some group members and financial arrangements**
@@ -28206,6 +28397,8 @@ amount , business , Commissioner , company , derivative instrument , fair value 
 
 - Section EW 15G: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15G(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 138(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546331) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15G(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by [section 38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546331) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15G(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 138(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 138(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 138(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -30106,7 +30299,7 @@ amount , cash basis person , financial arrangement , income , income year , spre
 
 - (a) there is a group of 5 or fewer New Zealand residents whose total control interests in the company are more than 50% in any one of the control interest categories:
 - (b) a single New Zealand resident holds a control interest of 40% or more unless at the same time—
-  - (i) another person also holds a 40% or more control interest in the same control interest category; and
+  - (i) the person's control interest is less than or equal to a control interest in the same category held by another person; and
   - (ii) the other person is not a New Zealand resident; and
   - (iii) the other person is not associated with the New Zealand resident:
 - (c) there is a group of 5 or fewer New Zealand residents who can control the exercise of the shareholder decision-making rights for the company and, as a result, control the company’s affairs.
@@ -30131,6 +30324,7 @@ accounting period , associated person , CFC , company , control interest , contr
 
 <details><summary>Amendment history</summary>
 
+- Section EX 1(1)(b)(i): substituted (with effect on 1 April 2008), on 7 September 2010, by [section 42(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546332) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 1(2): amended, on 1 April 2008, by [section 381](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172499) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 1(2)(a): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 149(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400335) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 1(2)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 149(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400335) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -30889,7 +31083,7 @@ amount , attributed CFC loss , income interest
 
 - (a) the service is the transmission, emission, or reception of information between New Zealand and the country or territory in which the CFC is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
 - (b) the CFC is a network operator under the [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) (a **network operator**), or—
-  - (i) a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market circumstance exists, market value interests, of more than 50% in the CFC; and
+  - (i) a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in the CFC; and
   - (ii) the group of persons also has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in a network operator; and
 - (c) the service is not performed using equipment that at the time is physically located in New Zealand and is in the possession of the CFC or of another CFC that is associated with the CFC; and
 - (d) the service is not performed by a person who at the time is physically located in New Zealand and is an employee or contractor of the CFC or of another CFC that is associated with the CFC.
@@ -30943,6 +31137,7 @@ accounting period , agreement for the sale or purchase of property or services ,
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by [section 23(3)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by [section 43(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955124) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 20B list of defined terms **group of persons**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **market value circumstance**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **market value interest**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -31467,7 +31662,7 @@ accounting period , CFC , deductible foreign equity distribution , deduction , e
 
 (35) *\[Repealed\]*
 
-absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution , trading stock , variable principal debt instrument
+absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution trading stock , variable principal debt instrument
 
 2004 No 35 s [EX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -31718,7 +31913,7 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 
 **Attributable adjustments**
 
-(7) **Attributable adjustments** is the total of amounts included in the item attributable, in subsection (6), that are—
+(7) **Attributable adjustments** is the total of amounts included in the item **attributable**, in subsection (6), that are—
 
 - (a) if the interest holder chooses that this paragraph apply, income derived from the supply of personal services—
   - (i) included in an attributable CFC amount under [section EX 20B(3)(h)](#DLM2547211); and
@@ -31745,6 +31940,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
 <details><summary>Amendment history</summary>
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by [section 44](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546333) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by [section 27(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516229) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -33979,7 +34175,7 @@ accounting period , amount , attributing interest , branch equivalent income , c
 
 (4) The interest is not trading stock in the period and accordingly subpart [EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign PIE equivalent , grey list company , income , life insurance , loss , portfolio investment entity , trading stock
+amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign PIE equivalent , grey list company , income , life insurance , loss , portfolio investment entity trading stock
 
 2004 No 35 s [EX 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -34830,31 +35026,37 @@ actuarially determined , amount , class of policies , income , life insurer , po
 
 (2) For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the new life insurance rules and in the rules they replace, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the **part-years**) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010. A rule to calculate an opening reserve amount under [sections EY 23 to EY 27](#DLM1515849) at the beginning of an income year under the new rules means the calculation is done on 1 July 2010, at the beginning of the relevant part-year).
 
-**First year part-year calculations: effect**
+**Part-year calculations: effect**
 
 (3) The part-year calculations may give rise to income and deductions for the income year, but they do not create any part-year tax return obligations. The 2 part-year calculations compose 1 income tax liability for 1 income year.
 
 **Part-year calculations for transfers**
 
-(4) Where a life insurer (the **transferor**) transfers life insurance business to another life insurer (the **transferee**), the transferor does a part-year calculation, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs. The transferee also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening part-year reserve amounts under [sections EY 23 to EY 27](#DLM1515849) equal the transferor's relevant closing part-year reserve amounts.
+(4) Where a life insurer (the **transferor**) transfers life insurance business to another life insurer (the **transferee**), the transferor does a part-year calculation, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs. The transferee also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening part-year reserve amounts under [sections EY 23 to EY 27](#DLM1515849) equal the transferor's relevant closing part-year reserve amounts, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
 
 **Part-year calculations for transfers: effect**
 
 (5) Transferor's and transferee's part-year calculations may give rise to income and deductions for the income year, but they do not create any part-year tax return obligations.
 
-**Part-year calculations for transfers: adjustments**
+**Part-year calculations: end of transitional adjustments**
 
-(6) If life reinsurance, associated with a class of policies transferred, is assigned by the transferor to the transferee, then the transferor's relevant closing part-year reserve amounts and the transferee's relevant opening part-year reserve amounts are adjusted, by adding the life reinsurance's value to the transferee's opening, and subtracting it from the transferor's closing.
+(6) If, for a life insurance policy, the transitional adjustment under [section EY 30(7)](#DLM1515885) is calculated for part of an income year, because section EY 30 ceases to apply to the policy before the end of the income year, the life insurer does part-year tax calculations for the policy for the income year, as described in subsection (2), but the income year is divided by the day that section EY 30 ceases to apply. The effect of the part-year calculations is described in subsection (3).
 
 **Part-year calculations: end of transitional adjustments**
 
-(7) Where, for relevant life insurance policies, the life insurer has a relevant period under [section EY 30(5)](#DLM1515885) that ends on 30 June 2015, and 1 July 2015 is not the first day of their income year, the life insurer does part-year tax calculations for the income year that includes 1 July 2015, as described in subsection (2), for the policies, but the income year is divided by 1 July 2015. The effect of the part-year calculations is described in subsection (3).
+(7) *\[Repealed\]*
 
 amount , class of policies , deduction , early life regime application day , income , income tax liability , income year , life insurance , life insurance policies , life insurer , life reinsurance , outstanding claims reserve
 
 <details><summary>Amendment history</summary>
 
 - Section EY 5: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(7) heading: repealed (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(7): repealed (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -35601,7 +35803,7 @@ actuarially determined , amount , class of policies , deduction , income year , 
 
 - (a) **opening outstanding claims reserve** is—
   - (i) the amount of the life insurer’s closing outstanding claims reserve for the class of policies, for the income year before the current year (the **prior year**); or
-  - (ii) if the life insurer has no closing outstanding claims reserve for the prior year, the amount of the life insurer's outstanding claims reserve under subsections (3) and (4) for the class of policies, calculated at the beginning of the current year, but excluding amounts that were included in the closing sum insured for the calculation of mortality profit for the prior year or an earlier income year:
+  - (ii) if the life insurer has no closing outstanding claims reserve for the prior year, the amount that would be the outstanding claims reserve for the class of policies, using subsections (3) and (4) with necessary modifications, calculated at the end of the prior year, but including amounts that were included in the closing sum insured for the calculation of mortality profit for the prior year or an earlier income year:
 - (b) **closing outstanding claims reserve** is the amount of the life insurer’s outstanding claims reserve calculated under subsections (3) and (4) for the class of policies at the end of the current year.
 
 **Outstanding claims reserve calculation**
@@ -35625,6 +35827,7 @@ amount , best estimate assumptions , claim , class of policies , income year , l
 <details><summary>Amendment history</summary>
 
 - Section EY 24: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by [section 46(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955126) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -35646,7 +35849,7 @@ amount , best estimate assumptions , claim , class of policies , income year , l
 
 - (a) **opening premium smoothing reserve** is––
   - (i) the amount of the life insurer’s closing premium smoothing reserve for the class of policies, for the income year (the **prior year**) before the current year; or
-  - (ii) the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing premium smoothing reserve for the prior year:
+  - (ii) the amount that would be the premium smoothing reserve for the class of policies, using the principles in subsection (3) with necessary modifications, calculated at the end of the prior year, if the life insurer has no closing premium smoothing reserve for the prior year:
 - (b) **closing premium smoothing reserve** is the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the end of the current year.
 
 **Premium smoothing reserve calculation: principles**
@@ -35679,6 +35882,7 @@ amount, actuarially determined , best estimate assumptions , class of policies ,
 <details><summary>Amendment history</summary>
 
 - Section EY 25: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 25(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by [section 47(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955127) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -35700,7 +35904,7 @@ amount, actuarially determined , best estimate assumptions , class of policies ,
 
 - (a) **opening unearned premium reserve** is—
   - (i) the amount of the life insurer’s closing unearned premium reserve for the class of policies, for the income year before the current year; or
-  - (ii) the amount of the life insurer’s unearned premium reserve under subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing unearned premium reserve for the income year before the current year:
+  - (ii) the amount that would be the unearned premium reserve for the class of policies, using subsection (3) with necessary modifications, calculated at the end of the prior year, if the life insurer has no closing unearned premium reserve for the income year before the current year:
 - (b) **closing unearned premium reserve** is the amount of the life insurer’s unearned premium reserve under subsection (3) for the class of policies, calculated at the end of the current year.
 
 **Unearned premium reserve**
@@ -35712,6 +35916,7 @@ amount , class of policies , income year , life insurer , life reinsurance , lif
 <details><summary>Amendment history</summary>
 
 - Section EY 26: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 26(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by [section 48(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955128) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -35733,7 +35938,7 @@ amount , class of policies , income year , life insurer , life reinsurance , lif
 
 - (a) **opening capital guarantee reserve** is—
   - (i) the amount of the life insurer’s closing capital guarantee reserve for the class of policies, for the income year before the current year; or
-  - (ii) the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the beginning of the current year, if the life insurer has no closing capital guarantee reserve for the income year before the current year:
+  - (ii) the amount that would be the capital guarantee reserve for the class of policies, using subsection (3) with necessary modifications, calculated at the end of the income year before the current year, if the life insurer has no closing capital guarantee reserve for the income year before the current year:
 - (b) **closing capital guarantee reserve** is the amount of the life insurer’s capital guarantee reserve under subsection (3) for the class of policies, calculated at the end of the current year.
 
 **Capital guarantee reserve**
@@ -35753,6 +35958,7 @@ amount , class of policies , income year , life insurer , pay , policyholder bas
 <details><summary>Amendment history</summary>
 
 - Section EY 27: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 27(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by [section 49(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955129) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -35923,31 +36129,32 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 - (a) reinstating the old policy due to a lapse by the insured in premium payments, if the new policy comes into force within 90 days of the lapse, and the life insurer treats the new policy and old policy the same; or
 - (b) the life insurer being sold, or the life insurer selling its rights and obligations under the old policy.
 
+**Separation of products into separate policies for purposes of transitional adjustment**
+
+(1B) If a life insurance policy is comprised of 2 or more life insurance product types that are capable of being sold separately, and the life insurance cover amounts for each product type are separately identified in the policy, then each of the product types may be treated as a separate life insurance policy for the purposes of this section.
+
 **Life insurance policies**
 
-(2) This section applies to a life insurance policy, excluding an annuity, a group life master policy, credit card repayment insurance, and an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+(2) This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
-- (c) the amount of life insurance cover does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
-  - (i) 10% of the insurance cover at the beginning of the cover review period; and
-  - (ii) the percentage change in consumer price index for the cover review period.
+- (c) the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
+- (d) no new or replacement individual life is covered for a period beginning after the grandparenting start day.
 
-**Group life master policies**
+**Multiple life policies**
 
-(3) This section applies to a group life master policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+(3) This section applies to a multiple life policy through which the life insurer can look to the individual lives covered, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
-- (b) the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a); and
+- (b) the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a) or (b); and
 - (c) to the extent to which, looking through to the individual lives covered, the cover was first in place before the grandparenting start day; and
 - (d) the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
-- (e) the amount of life insurance cover, looking through to the individual lives covered, does not increase for a cover review period that is wholly or partly in the relevant income year by more than the greater of––
-  - (i) 10% of the life insurance cover at the beginning of the cover review period; and
-  - (ii) the percentage change in consumer price index for the cover review period.
+- (e) to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period.
 
 **Credit card repayment insurance and workplace group policies**
 
-(4) This section applies to a credit card repayment insurance and to an workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
+(4) This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy, if it is a credit card repayment insurance, meets the requirements for the period described in subsection (5)(c), or, if it is a workplace group policy, meets the requirements for the period described in subsection (5)(d); and
@@ -35961,7 +36168,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 - (a) for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that––
   - (i) starts on the grandparenting start day; and
   - (ii) finishes on the day that the policy ceases to be in force:
-- (b) for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and the premium does not go up in the period (the **continuous rate period**), the period that starts on the grandparenting start day and ends on the later of the following:
+- (b) for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and for which the premium does not go up in that period (the **continuous rate period**) ignoring any increase directly linked to the percentage change in the consumer price index if that increase was the subject of agreement before the grandparenting start day, the period that starts on the grandparenting start day and ends on the later of the following:
   - (i) the day that is the last day of the continuous rate period:
   - (ii) whichever day described in paragraph (c)(i) and (ii) is earlier:
 - (c) for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
@@ -35971,13 +36178,21 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
   - (i) the day that the policy expires:
   - (ii) the day that is before the 3 years anniversary of the grandparenting start day.
 
+**When this section does not apply: life insurance cover increase for whole cover review period**
+
+(5B) This section does not apply for a policy for the whole of an income year if a cover review period finishes in the year and, for that cover review period, there has been an increase in the amount of life insurance cover as described in subsection (2)(c) or (3)(e) and the life insurer has not made an election for measuring within the cover review period under those subsections.
+
+**When this section does not apply: continuity**
+
+(5C) This section does not apply for a policy for any period after this section has ceased to apply for the policy.
+
 **When this section does not apply: once-only opt out**
 
 (6) This section does not apply to a class of policies after the life insurer irrevocably chooses in a notice received by the Commissioner that this section does not apply for the class.
 
 **Adjustment**
 
-(7) For the income year, a life insurer has an amount of shareholder base allowable deduction calculated for a class of policies using the formula––
+(7) A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy––
 
 |  |
 | --- |
@@ -35987,9 +36202,9 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 (8) In the formula,—
 
-- (a) **premiums** is the life insurer’s total premiums for the income year for the policies, but subtracting relevant life reinsurance premiums:
-- (b) **total net reserving amounts** is the total of reserving amounts for the income year under [sections EY 24 to EY 27](#DLM1515852), but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
-- (c) **expected death strain** is the amount calculated under the expected death strain formula (life) in accordance with [sections EZ 53 to EZ 60](#DLM3112409) (which relate to the transitional adjustment for expected death strain) for the income year.
+- (a) **premiums** is the life insurer’s total premiums for the income year or part of the income year, as applicable, for the policy, but subtracting relevant life reinsurance premiums:
+- (b) **total net reserving amounts** is the total of reserving amounts for the income year or part of the income year, as applicable, for the policy, under [sections EY 24 to EY 27](#DLM1515852), but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
+- (c) **expected death strain** is the amount calculated under the expected death strain formula (life) in accordance with [sections EZ 53 to EZ 60](#DLM3112409) (which relate to the transitional adjustment for expected death strain) for the income year or part of the income year, as applicable, for the policy.
 
 **Negative amounts**
 
@@ -36004,7 +36219,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 **Meaning of credit card repayment insurance**
 
-(11) **Credit card repayment insurance** means a life insurance policy, if the benefits of the cover are for the repayment of an outstanding debt balance of a credit card.
+(11) **Credit card repayment insurance** means a life insurance policy, if the benefits of the cover are for the repayment of an outstanding debt balance of a credit card, or life reinsurance to the extent to which it reinsures such a life insurance policy.
 
 **Meaning of employer sponsored group policies**
 
@@ -36017,40 +36232,74 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 - (a) 1 July 2010, if paragraph (b) does not apply:
 - (b) a life insurer's early life regime application day, if the life insurer irrevocably chooses that day as their grandparenting start day.
 
-**Meaning of group life master policies**
+**Meaning of multiple life policy**
 
-(14) **Group life master policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if the group of individuals is identified in the policy and the general public are excluded. Life reinsurance policies are group life master policies but credit card repayment insurance and workplace group policies are not group life master policies.
+(14) **Multiple life policy**—
+
+- (a) means a life insurance policy with multiple individuals' life insurance cover grouped under it, if the group of individuals is identified in the policy:
+- (b) does not include—
+  - (i) a workplace group policy:
+  - (ii) credit card repayment insurance:
+  - (iii) life reinsurance to the extent to which it reinsures a workplace group policy or credit card repayment insurance.
 
 **Meaning of workplace group policy**
 
-(15) **Workplace group policy** means a life insurance policy with multiple individual's life insurance cover grouped under it, if––
+(15) **Workplace group policy** means a life insurance policy with multiple individuals' life insurance cover grouped under it, or life reinsurance to the extent to which it reinsures such a life insurance policy, if—
 
-- (a) the group of individuals is a class of employees of an employer, and the employer is the sponsor of the policy, or are members of a union registered under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), and the trade union is the sponsor of the policy; and
-- (b) the general public is excluded; and
-- (c) where the sponsor is the employer, joining the life insurance policy is compulsory for the relevant class of employees, and the employer must pay the premiums.
+- (a) the individuals under the policy are—
+  - (i) a group that includes, or consists of, a class of employees of an employer or group of employers, and may include 1 or more of the employers or directors of the employers, and the policy is sponsored by the employers or by the trustees of a superannuation scheme:
+  - (ii) members of a union registered under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) or members of an industry association, and the union or association is the sponsor of the policy:
+  - (iii) the spouses, civil union partners, and de facto partners of employees or members described in subparagraphs (i) and (ii); and
+- (b) in the case of the sponsor being the employer,—
+  - (i) the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
+  - (ii) the life insurer and the employer have entered an agreement about who pays the premium.
 
-amount , Commissioner , cover review period , credit card repayment insurance , class of policies , early life regime application day , grandparenting start day , group life master policy , income year , life insurance , life insurer , life reinsurance , policyholder base allowable deduction , policyholder base income , shareholder base allowable deduction , shareholder base income , workplace group policy
+amount , Commissioner , cover review period , credit card repayment insurance , class of policies , early life regime application day , grandparenting start day , group life master policy , income year , life insurance , life insurer , life reinsurance , pay , policyholder base allowable deduction , policyholder base income , shareholder base allowable deduction , shareholder base income , workplace group policy
 
 <details><summary>Amendment history</summary>
 
 - Section EY 30: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 30(1B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(1B): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended, on 1 July 2010, by [section 38(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(2)(c): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by [section 50(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3)(b): amended, on 1 July 2010, by [section 38(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4) heading: amended, on 1 July 2010, by [section 38(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by [section 38(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)(b): substituted, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)(c): repealed, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5): amended, on 1 July 2010, by [section 38(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5)(c)(ii): amended, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5)(d): added, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5C): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(7): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(a): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)(c): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(11) heading: substituted, on 1 July 2010, by [section 38(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(11): substituted, on 1 July 2010, by [section 38(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(11): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(13)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(12) heading: repealed, on 1 July 2010, by [section 38(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(12): repealed, on 1 July 2010, by [section 38(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(14) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(14): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(14): amended, on 1 July 2010, by [section 38(10)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(15): added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms **employer sponsored group policy**: repealed, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **pay**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms **workplace group policy**: added, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -37191,7 +37440,7 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 - (c) its construction was not completed before 1 April 1994; or
 - (d) the item was not first used by the person before 1 April 1994.
 
-acquire , new asset , trading stock
+acquire , new asset trading stock
 
 2004 No 35 s [EZ 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -37229,7 +37478,7 @@ acquire , new asset , trading stock
 - (a) not used in New Zealand before the date on which the person acquired it; and
 - (b) not an item or part of an item that qualified for a deduction for depreciation under the Income Tax Act 1976 for a period before the date on which the person acquired it.
 
-acquire , new asset , New Zealand , New Zealand-new asset , trading stock
+acquire , new asset , New Zealand , New Zealand-new asset trading stock
 
 2004 No 35 s [EZ 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39010,7 +39259,7 @@ amount , dividend , income year , pay , revenue account property , share
 
 (7) The amount referred to in subsection (2)(b) or (3)(a) must be fairly divided among, and added to, the cost of the shareholder’s remaining shares of the same class.
 
-amount , company , deduction , dividend , market value , notice , off-market cancellation , revenue account property , share , shareholder , shares of the same class , trading stock
+amount , company , deduction , dividend , market value , notice , off-market cancellation , revenue account property , share , shareholder , shares of the same class trading stock
 
 2004 No 35 s [FC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39345,7 +39594,7 @@ amount , hire purchase agreement , loan
 
 (4) The seller is denied a deduction under [section DB 14](#DLM1513604) or DB 31 (which relate to debts sold at a discount and bad debts) for an amount owing under the hire purchase agreement.
 
-amount , deduction , hire purchase agreement , income year , net income , trading stock
+amount , deduction , hire purchase agreement , income year , net income trading stock
 
 2004 No 35 s [FC 10(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)(c)
 
@@ -39753,7 +40002,7 @@ amount , deduction , pay , settlement of relationship property
 
 (7) This section overrides sections [GC 1](#DLM1517069) and GC 2 (which relate to the disposal of trading stock for inadequate consideration).
 
-amount , business , consideration , income year , settlement of relationship property , specified livestock , trading stock , year of transfer
+amount , business , consideration , income year , settlement of relationship property , specified livestock trading stock , year of transfer
 
 2004 No 35 s [FF 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40854,7 +41103,7 @@ amount , deduction , excess debt entity , financial arrangement , fixed-rate for
 
 (2) The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-adjusted tax value , amount , CFC , double tax agreement , excess debt entity , finance lease , generally accepted accounting practice , income interest , income tax liability , income year , lease , market value , natural person , New Zealand , personal property lease asset , source in New Zealand , specified lease , trading stock
+adjusted tax value , amount , CFC , double tax agreement , excess debt entity , finance lease , generally accepted accounting practice , income interest , income tax liability , income year , lease , market value , natural person , New Zealand , personal property lease asset , source in New Zealand , specified lease trading stock
 
 2004 No 35 s [FG 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4)
 
@@ -42373,7 +42622,7 @@ amount , company , consolidated group , income year
   - (ii) the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not group companies for the whole term of the arrangement; or
 - (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [FM 35](#DLM1516725) as part of the consolidated group.
 
-amount , arrangement , company , consolidated group , dividend , excluded income , financial arrangement , financial arrangements rules , income , money lent , pay , trading stock
+amount , arrangement , company , consolidated group , dividend , excluded income , financial arrangement , financial arrangements rules , income , money lent , pay trading stock
 
 2004 No 35 s [HB 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42451,7 +42700,7 @@ amount , assessable income , business , company , consolidated group , deduction
 
 **No deduction (with exception)**
 
-(2) The company is denied a deduction for an amount under [section DV 17](#DLM1514177) (Consolidated groups: expenditure or loss incurred by group companies) if the deduction would be denied to the consolidated group, treating the group as if it were 1 company, except to the extent to which the expenditure or loss or amount of depreciation loss is interest on money that the company has borrowed from a person that is part of the consolidated group, and the company—
+(2) The company is denied a deduction for an amount under [section DV 17](#DLM1514177) (Consolidated groups: expenditure or loss incurred by group companies) if the deduction would be denied to the consolidated group, treating the group as if it were 1 company, except to the extent to which the expenditure or loss or amount of depreciation loss is interest on money that the company has borrowed from a person that is not part of the consolidated group, and the company—
 
 - (a) is allowed a deduction under [section DB 7](#DLM1513991) (Interest: most companies need no nexus with income) or DB 8 (Interest: money borrowed to acquire shares in group companies):
 - (b) would be allowed a deduction under [section DB 7](#DLM1513586) or DB 8 because the company is treated as having used the money borrowed, to the extent of the actual acquisition cost, to acquire certain shares when, through interposed intra-group borrowings, the money borrowed was in fact used by another group company in acquiring the shares.
@@ -42459,6 +42708,12 @@ amount , assessable income , business , company , consolidated group , deduction
 amount , company , consolidated group , deduction , depreciation loss , interest , loss , share , tax year
 
 2004 No 35 s [HB 2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 12(2): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 52(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955133) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1516652"></a>
 
@@ -42554,7 +42809,7 @@ annual gross income , annual total deduction , company , consolidated group , in
 
 (7) Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under [section EZ 7](#DLM1516008) or EZ 8, or for an amount of expenditure or loss under another amortisation provision of this Act.
 
-acquire , adjusted tax value , amortising property , amount , company , consolidated group , deduction , depreciation loss , financial arrangement , financial arrangements rules , income , market value , other amortisation provision , pool , revenue account property , trading stock
+acquire , adjusted tax value , amortising property , amount , company , consolidated group , deduction , depreciation loss , financial arrangement , financial arrangements rules , income , market value , other amortisation provision , pool , revenue account property trading stock
 
 2004 No 35 s [FD 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)
 
@@ -42597,7 +42852,7 @@ business , company , consolidated group , deduction , income year , land
 
 (3) If subsection (2) does not apply, the consideration for the transfer is the cost of the trading stock to company A.
 
-Commissioner , company , consolidated group , income year , nominated company , notify , return of income , trading stock
+Commissioner , company , consolidated group , income year , nominated company , notify , return of income trading stock
 
 2004 No 35 s [FD 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -43772,7 +44027,7 @@ amalgamated company , amalgamating company , amalgamation , amount , income year
 
 (7) An amalgamating company is allowed a deduction under [section DV 15(3)](#DLM1514173) (Amalgamated companies: property passing on resident’s restricted amalgamation) for an amount of depreciation loss for property transferred to the amalgamated company for the period beginning on the first day of the income year of amalgamation and ending on the day before the date of the amalgamation.
 
-amalgamated company , amalgamating company , amortising property , amount , deduction , financial arrangement , income year , land , market value , resident’s restricted amalgamation , revenue account property , trading stock
+amalgamated company , amalgamating company , amortising property , amount , deduction , financial arrangement , income year , land , market value , resident’s restricted amalgamation , revenue account property trading stock
 
 2004 No 35 ss FE 6(1)–(3B), FE 6A
 
@@ -45079,13 +45334,19 @@ director , income , loss , shareholder , year
 (3) This section does not apply when—
 
 - (a) the service provider is an adult employed substantially full-time in the business of the company; and
-- (b) the service provider participates in the management of the company; and
+- (b) the service provider participates in the management or administration of the company; and
 - (c) the amount provided to the service provider was not influenced by their relationship with a shareholder or director; and
 - (d) the service provider is a New Zealand resident.
 
 close company , Commissioner , company , director , dividend , New Zealand resident , shareholder
 
 2004 No 35 s [GD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 25(3)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 53(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955134) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Arrangements involving repatriation of commercial bills
 
@@ -46030,29 +46291,32 @@ amount , arrangement , partner , partnership
 
 **When this section applies**
 
-(1) This section applies if a person (the **transferor**) disposes of trading stock to another person (the **transferee**) for—
+(1) This section applies when a person disposes of trading stock for—
 
 - (a) no consideration:
-- (b) an amount of consideration that is less than the market value of the trading stock at the time of disposal.
+- (b) an amount that is less than the market value of the trading stock at the time of disposal.
 
-**Disposal treated as being for market value**
+**Market value consideration**
 
-(2) For the purposes of this Act, the consideration received by the transferor and provided by the transferee is treated as being an amount equal to the market value at the time.
+(2) The person is treated as deriving an amount equal to the market value of the trading stock at the time of disposal.
+
+**Market value expenditure**
+
+(3) If the person disposes of the trading stock to another person, an amount equal to the market value of the trading stock at the time of disposal is treated as expenditure incurred by the other person in acquiring the trading stock.
 
 **Shares in trading stock**
 
-(3) In this section, **trading stock** includes a share in trading stock.
+(4) In this section, **trading stock** includes an interest in trading stock.
 
 **Exclusions**
 
-(4) This section does not apply to a disposal of trading stock—
+(5) This section does not apply to a disposal of trading stock—
 
 - (a) under a relationship agreement:
-- (b) for use by the transferee in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event, if the transferor and transferee are not associated persons:
-- (c) under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user:
-- (d) in the surrender of an emissions unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
+- (b) by the person to another person who is not associated with them, for use by the other person in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event:
+- (c) under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user.
 
-amount , emissions unit , relationship agreement , self-assessed adverse event , share-lending arrangement , share supplier , share user , surrender , trading stock
+amount , associated person, business , relationship agreement , self-assessed adverse event , share , share-lending arrangement , share supplier , share user trading stock
 
 2004 No 35 s [GD 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3), (4)
 
@@ -46063,6 +46327,7 @@ amount , emissions unit , relationship agreement , self-assessed adverse event ,
 - Section GC 1 list of defined terms **emissions unit**: inserted (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 1 list of defined terms **qualifying event**: repealed (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 1 list of defined terms **surrender**: inserted (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 54(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955135) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -46083,11 +46348,17 @@ amount , emissions unit , relationship agreement , self-assessed adverse event ,
 
 **Limitation**
 
-(3) [Section GC 1(3)](#DLM1517069) does not apply if the disposal is of land with standing timber subject to a right to take timber.
+(3) [Section GC 1(4)](#DLM1517069) does not apply if the disposal is of land with standing timber subject to a right to take timber.
 
-timber , trading stock
+timber trading stock
 
 2004 No 35 s [GD 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3A)
+
+<details><summary>Amendment history</summary>
+
+- Section GC 2(3): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 55(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955139) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517076"></a>
 
@@ -46095,9 +46366,36 @@ timber , trading stock
 
 [Section GC 1](#DLM1517069) applies to a life insurer that disposes of any property, other than a financial arrangement, in the course of their business of life insurance, as if the property were trading stock.
 
-financial arrangement , life insurance , life insurer , property , trading stock
+financial arrangement , life insurance , life insurer , property trading stock
 
 2004 No 35 s [GD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM3251800"></a>
+
+#### GC 3B Disposals of emissions units
+
+**When section GC 1 applies**
+
+(1) [Section GC 1](#DLM1517069) applies to a disposal of an emissions unit as if the emissions unit were trading stock.
+
+**Exclusions**
+
+(2) [Section GC 1](#DLM1517069) does not apply to a disposal of an emissions unit if the disposal is—
+
+- (a) the surrender of the unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
+- (b) the transfer of the unit to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949:
+- (c) the transfer of a forest land emissions unit—
+  - (i) from the person (the **transferor**) who receives the unit from the Crown; and
+  - (ii) to a person (the **transferee**) as a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448); and
+  - (iii) as required by a provision of the forestry rights agreement relating to the allocation of income or emissions units between the transferor and the transferee.
+
+disposal emissions unit trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GC 3B: inserted (with effect on 26 September 2008), on 7 September 2010 (applying for the 2008-09 and later income years), by [section 56(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955140) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517078"></a>
 
@@ -46522,7 +46820,7 @@ amount , arrangement , company , CTR credit , CTR holding company , CTRA , incom
 
 (1) The rules in this subpart allow a company to choose, for taxation purposes,—
 
-- (a) to have a distribution of profits to shareholders imputed, or tax paid to the extent to which it is not imputed; and
+- (a) to have a distribution of profits to shareholders imputed or, to the extent not imputed, distributed as exempt income; and
 - (b) when it has only 1 class of shares, to have tax losses attributed to shareholders in a similar way to those of a partnership.
 
 **Requirements for qualifying companies**
@@ -46545,9 +46843,16 @@ amount , arrangement , company , CTR credit , CTR holding company , CTRA , incom
 
 (6) A shareholder who makes an election referred to in subsection (5) must agree to take personal liability to the extent described in [section HA 8](#DLM1517145).
 
-company , director , income year , loss-attributing qualifying company , pay , qualifying company , share , shareholder , tax , tax loss
+company , director , exempt income , income year , loss-attributing qualifying company , pay , qualifying company , share , shareholder , tax , tax loss
 
 2004 No 35 ss [HG 1(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (d), HG 3(1), HG 4(1), HG 14
+
+<details><summary>Amendment history</summary>
+
+- Section HA 1(1)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 57(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955143) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 1 list of defined terms **exempt income**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 57(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955143) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517130"></a>
 
@@ -46632,11 +46937,17 @@ Commissioner , company , director , income year , LAQC , notice , qualifying com
 
 - (a) a company that is not resident in New Zealand; or
 - (b) a company that is resident in New Zealand but is treated under and for the purposes of a double tax agreement, as not resident in New Zealand; or
-- (c) no longer a qualifying company under [section HA 11(4)](#DLM1517151) because its status as an LAQC has ended.
+- (c) no longer a qualifying company under [section HA 11B(1)](#DLM3238316) because its status as an LAQC has ended.
 
 company , double tax agreement , flat-owning company , income year , LAQC , qualifying company , resident in New Zealand , shareholder
 
 2004 No 35 ss HG 1(a), (b), OB 1 **foreign company**, OB 3(1)(a), (b), (g)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 6(2)(c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 58(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955144) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517143"></a>
 
@@ -46779,7 +47090,7 @@ cancellation , director , liquidation , LAQC , share , shareholder decision-maki
 
 <a id="DLM1517151"></a>
 
-#### HA 11 When requirements no longer met
+#### HA 11 When requirements no longer met: qualifying companies
 
 **When this section applies**
 
@@ -46795,7 +47106,7 @@ cancellation , director , liquidation , LAQC , share , shareholder decision-maki
 
 **LAQCs**
 
-(4) If the company is an LAQC in an income year, but does not meet the requirements for the next income year, its status as a qualifying company is treated as ended from the start of that next income year. However, the company may become a qualifying company again if it later meets the requirements.
+(4) *\[Repealed\]*
 
 **Distribution of dividends**
 
@@ -46837,7 +47148,30 @@ amount , beneficiary income , Commissioner , company , dividend , foreign non-di
 
 <details><summary>Amendment history</summary>
 
+- Section HA 11 heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 59(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 11(4) heading: repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), pursuant to [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 11(4): repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 254(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3238316"></a>
+
+#### HA 11B When requirements no longer met: LAQCs
+
+**When status lost**
+
+(1) If a company is an LAQC in an income year, but does not meet the requirements of [sections HA 1(3)](#DLM1517128) and [HA 5 to HA 10](#DLM1517139) for the next income year, its status as a qualifying company is treated as ended from the start of that next income year.
+
+**Regaining status**
+
+(2) The company may become a qualifying company again if it subsequently meets the requirements set out in [sections HA 5 to HA 9](#DLM1517139).
+
+company , income year , LAQC , qualifying company
+
+<details><summary>Amendment history</summary>
+
+- Section HA 11B: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 60(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955146) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -47172,17 +47506,43 @@ company’s tax loss × shareholder’s effective interest.
 
 (4) The shareholder’s amount of loss is treated as having been incurred in deriving their assessable income. [Section HA 26](#DLM1517197) overrides this subsection.
 
-**Losses not carried forward**
+**Treatment of losses incurred before company has LAQC status**
 
-(5) If the company has a loss balance remaining for a tax year after the uses described in [section IA 3](#DLM1517691) (Using tax losses in tax year), the balance is not carried forward to the next income year, and [HA 21](#DLM1517182) applies.
+(5) Despite subsection (2), a company that has a tax loss component arising in an income year in which it is a qualifying company but before it acquires LAQC status, may include the amount in a loss balance (the **pre-LAQC loss balance**) for the tax year corresponding to the income year, but only to the extent to which the tax loss component remains unused at the end of the tax year.
+
+**Using pre-LAQC loss balance**
+
+(5B) For the tax year referred to in subsection (1), a pre-LAQC loss balance carried forward from the previous tax year is used in the following order:
+
+- (a) first, the LAQC must use the amount under [section IA 4](#DLM1517693) (Using loss balances carried forward to tax year); and
+- (b) secondly, for a remaining unused amount of the loss balance, the LAQC may choose to use the amount under [section IA 3](#DLM1517691) (Using tax losses in tax year); and
+- (c) thirdly, for a remaining unused amount of the loss balance, the LAQC must include the amount in the company's loss balance under [section IA 3(4)](#DLM1517691) at the end of the tax year.
+
+**Continuity requirements and ordering rules**
+
+(5C) The uses referred to in subsection (5B) are subject to the continuity requirements set out in [section IA 5](#DLM1517695) (Restrictions on companies' loss balances carried forward) and the ordering rules set out in [section IA 9](#DLM1517711) (Ordering rules).
 
 **Other foreign losses**
 
 (6) If an election under [section HA 25](#DLM1517195) has not been made in relation to the tax loss then, to the extent to which it is an attributed CFC net loss or a FIF net loss, the amount is treated as if it were the shareholder’s attributed CFC net loss or FIF net loss.
 
-amount , assessable income , attributed CFC net loss , effective interest , FIF net loss , income year , LAQC , loss balance , shareholder , tax loss , tax year
+amount , assessable income , attributed CFC net loss , company , effective interest , FIF net loss , income year , LAQC , loss balance , qualifying company , shareholder , tax loss , tax loss component , tax year
 
 2004 No 35 ss [HG 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), HG 17(1)(a)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 24(5) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24(5): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24(5B) heading: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24(5B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24(5C) heading: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24(5C): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 61(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24 list of defined terms **company**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 61(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24 list of defined terms **qualifying company**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 61(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 24 list of defined terms **tax loss component**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 61(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955149) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517195"></a>
 
@@ -47244,11 +47604,17 @@ amount , attributed CFC net loss , Commissioner , company , FIF net loss , incom
 
 **When loss incurred**
 
-(2) Despite [section 38](../1994/166-tax-administration-act-1994.md#DLM351171) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), the amount of the shareholder’s tax loss is treated as having been incurred on the first day of the next income year.
+(2) Despite [section 38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, the LAQC may choose to treat the amount of the shareholder's tax loss as having been incurred on the first day of the next income year.
 
 amount , income year , LAQC , non-standard balance date , return of income , shareholder , tax loss
 
 2004 No 35 s [HG 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 26(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 62(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955150) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517199"></a>
 
@@ -48326,7 +48692,7 @@ amount , beneficiary income , foreign trust , income , non-complying trust , res
 
 (2) In determining the income tax liability, the trustee is not entitled to—
 
-- (a) have a tax credit under Part L or M (which relate to tax credits); or
+- (a) have a tax credit under [subparts LC](#DLM1517928) and [LD](#DLM1518015) (which relate to tax credits for natural persons and for certain gifts):
 - (b) be a cash basis person, unless [section EW 60](#DLM1515391) (Trustee of deceased’s estate) applies.
 
 **Beneficiary income of minors**
@@ -48344,6 +48710,12 @@ amount , beneficiary income , foreign trust , income , non-complying trust , res
 beneficiary income , cash basis person , deduction , income tax liability , minor , tax credit , taxable income , trustee , trustee income
 
 2004 No 35 ss [DV 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), HH 4(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section HC 24(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 63(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546335) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517322"></a>
 
@@ -48686,7 +49058,7 @@ amount , complying trust , distribution , election expiry date , foreign trust ,
 
 (6) For the purposes of subsections (1) and (3)(b), assessable income does not include an amount derived only as non-resident passive income.
 
-amount , assessable income , business , charitable trust , consideration , depreciation loss , financial arrangement , financial arrangements rules , income , income tax , income tax liability , income year , non-resident , non-resident passive income , pay , resident in New Zealand , settlor , trading stock , trustee , trustee income
+amount , assessable income , business , charitable trust , consideration , depreciation loss , financial arrangement , financial arrangements rules , income , income tax , income tax liability , income year , non-resident , non-resident passive income , pay , resident in New Zealand , settlor trading stock , trustee , trustee income
 
 2004 No 35 s [HH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -50537,6 +50909,10 @@ amount , deduction , income year , limited partner
 
 <details><summary>Amendment history</summary>
 
+- Section HL 4(2) heading (as it read immediately before repeal on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 64(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955151) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 4(2) (as it read immediately before repeal on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 64(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955151) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 4(3) heading (as it read immediately before repeal on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 64(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955151) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 4(3) (as it read immediately before repeal on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 64(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955151) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HL 4: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -50621,6 +50997,7 @@ amount , deduction , income year , limited partner
 
 <details><summary>Amendment history</summary>
 
+- Section HL 9(2) (as it read immediately before repeal on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 65(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955152) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HL 9: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -50961,6 +51338,12 @@ amount , deduction , income year , limited partner
 
 <details><summary>Amendment history</summary>
 
+- Section HL 32(3)(a)(i) (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): substituted (with effect on 1 October 2007), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 66(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 32(4) heading (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): added (with effect on 1 October 2007), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 66(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 32(4) (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): added (with effect on 1 October 2007), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 66(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 32(4) list of defined terms **non-resident** (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): added (with effect on 1 October 2007), on 7 September 2010, by [section 66(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 32(4) list of defined terms **resident in New Zealand** (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): added (with effect on 1 October 2007), on 7 September 2010, by [section 66(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 32(4) list of defined terms **voting interest** (as it read immediately before repeal on 1 April 2010, relating to the period between 1 October 2007 to 31 March 2010): added (with effect on 1 October 2007), on 7 September 2010, by [section 66(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546336) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HL 32: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -51689,7 +52072,7 @@ PIE , resident in New Zealand
 (3) Subsection (1) does not apply if—
 
 - (a) the start of the first quarter would be within 6 months plus 1 day of the date on which the entity becomes a PIE, or the investor class is formed; or
-- (b) the first quarter ends more than 3 months before an announcement by the entity to its investors that it, or the relevant investor class, is winding up within 12 months of the announcement.
+- (b) the first quarter ends within 3 months before an announcement by the entity to its investors that it, or the relevant investor class, is winding up within 12 months of the announcement.
 
 investor class , PIE , quarter
 
@@ -51698,6 +52081,7 @@ investor class , PIE , quarter
 <details><summary>Amendment history</summary>
 
 - Section HM 25: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 25(3)(b): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 67(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955153) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -52612,7 +52996,7 @@ amount , attributed PIE income , attribution period , exit period , foreign tax 
 
 **Using tax credit to satisfy income tax liability**
 
-(2) The PIE may use the tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class. A tax credit under this section is used only after the use of any credit under [section HM 52](#DLM2888825).
+(2) The PIE may use the tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class. A tax credit under this section is used only after the use of any credit under [section HM 51](#DLM2888823).
 
 **Amount**
 
@@ -52625,6 +53009,7 @@ amount , income tax liability , investor , investor class , multi-rate PIE , tax
 <details><summary>Amendment history</summary>
 
 - Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 53(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 70(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955154) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -52777,7 +53162,7 @@ income year , multi-rate PIE , notified investor rate , notify
 
 **When chosen rate lower than rate in sections HM 56 to HM 58**
 
-(4) If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under [sections HM 56 to HM 58](#DLM2888834), income attributed to them by the PIE is not excluded income of the investor under [sections CX 56](#DLM1513477) and [CX 56B](#DLM2891825) (which relate to attributed income of and distributions to certain investors in multi-rate PIEs).
+(4) If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under [sections HM 56 to HM 58](#DLM2888834), income attributed to them by the PIE is not excluded income of the investor under [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs).
 
 **When rate disregarded**
 
@@ -52798,6 +53183,7 @@ Commissioner , excluded income , income , investor , multi-rate PIE , notify , n
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 72(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(c)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -52933,16 +53319,30 @@ amount , calculation period , investor class , land loss , loss balance , pay , 
 
 (3) For the purposes of this section, a **land loss** means a tax loss under [section HM 35(7)](#DLM2888783) of an investor class of a PIE for a calculation period if, at the end of the period, the class has, through the investor interests of the members of the class, an entitlement to the distribution of the proceeds of the PIE's investments that—
 
-- (a) are investments in land or shares in a land investment company; and
+- (a) are an investment of the type listed in subsection (4); and
 - (b) have a value that is more than 50% of the market value of all the PIE's investments in which the class has the entitlement.
 
-amount , calculation period , investor class , investor interest , land , land investment company , land loss , loss balance , market value , multi-rate PIE , pay , PIE , quarter , share , tax loss , taxable income
+**Investment types**
+
+(4) For the purposes of subsection (3)(a), the investment must be—
+
+- (a) an investment in land:
+- (b) an investment in a land investment company that is resident in New Zealand:
+- (c) an investment in a non-resident land investment company in which the investor class has a voting interest of more than 20%.
+
+amount , calculation period , investor class , investor interest , land , land investment company , land loss , loss balance , market value , multi-rate PIE , non-resident , pay , PIE , quarter , resident in New Zealand , share , tax loss , taxable income , voting interest
 
 2007 No 97 [s HL 32(2), (3)](#DLM1517631)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 65: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 65(3)(a): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 73(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65(4) heading: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 73(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65(4): added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 73(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms **non-resident**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 73(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms **resident in New Zealand**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 73(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms **voting interest**: added (with effect on 1 April 2010), on 7 September 2010, by [section 73(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -53047,7 +53447,7 @@ amount , attribution period , formation loss , investor class , market value , P
 
 **Treatment after 3-year period**
 
-(5) After the end of the period of 3 years referred to in subsection (1), any residual formation loss may be carried forward to a tax year in which the entity is a PIE under [section HM 66](#DLM2888861).
+(5) After the end of the period of 3 years referred to in subsection (1), any residual formation loss may be allocated to an attribution period when a calculation is made under [section HM 35(5)](#DLM2888783) of the taxable amount for an investor class.
 
 amount , attribution period , formation loss , investor class , market value , PIE , tax year taxable amount
 
@@ -53056,6 +53456,7 @@ amount , attribution period , formation loss , investor class , market value , P
 <details><summary>Amendment history</summary>
 
 - Section HM 69: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 69(5): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 74(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955156) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -53563,7 +53964,7 @@ airport , airport operator , airport operator’s activities
 (2) A person is a **transitional resident** if—
 
 - (a) they are resident in New Zealand through acquiring a permanent place of abode as described in [section YD 1(2)](#DLM1523134) or through the 183-day rule set out in section YD 1(3); and
-- (b) for a continuous period (the **non-residence period**) of at least 10 years immediately before they meet the requirements of [section YD 1(2)](#DLM1523134) and (3), ignoring the rule in section YD 1(4), (Residence of natural persons) for becoming resident in New Zealand, they—
+- (b) for a continuous period (the **non-residence period**) of at least 10 years immediately before they meet the requirements of [section YD 1(2) or (3)](#DLM1523134), ignoring the rule in section YD 1(4), (Residence of natural persons) for becoming resident in New Zealand, they—
   - (i) did not meet the requirements of that section:
   - (ii) were not resident in New Zealand; and
 - (c) they were not a transitional resident before the non-residence period; and
@@ -53576,7 +53977,7 @@ airport , airport operator , airport operator’s activities
 - (a) beginning from the first day of the residence required by subsection (2)(a); and
 - (b) ending on the day that is the earlier of—
   - (i) the day before the person stops being a New Zealand resident:
-  - (ii) the last day of the 48th month after the month in which they meet the requirements of [section YD 1(2)](#DLM1523134) and (3), ignoring the rule in section YD 1(4),.
+  - (ii) the last day of the 48th month after the month in which they meet the requirements of [section YD 1(2) or (3)](#DLM1523134), ignoring the rule in section YD 1(4),.
 
 **Choosing not to be transitional resident**
 
@@ -53612,8 +54013,10 @@ foreign-sourced amount , New Zealand resident , non-resident , notice , resident
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 75(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186419) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 293(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 293(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 75(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186419) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 293(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 293(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 293(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -53621,45 +54024,81 @@ foreign-sourced amount , New Zealand resident , non-resident , notice , resident
 
 </details>
 
-### RMBS special purpose vehicles
+### Financial institution special purpose vehicles
 
 <details><summary>Amendment history</summary>
 
 - Heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 294(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Heading: amended (with effect on 1 June 2010), on 7 September 2010, by [section 76](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186420) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
 <a id="DLM2575743"></a>
 
-#### HR 9 RMBS special purpose vehicles are transparent
+#### HR 9 Financial institution special purpose vehicles are transparent
 
-For the purposes of the liabilities and obligations under an Inland Revenue Act of a registered bank described in the definition of **RMBS special purpose vehicle**, paragraph (b), and the relevant RMBS special purpose vehicle,––
+For the purposes of the liabilities and obligations under an Inland Revenue Act of a financial institution described in the definition of **financial institution special purpose vehicle**, paragraph (b), and the relevant financial institution special purpose vehicle,––
 
-- (a) the registered bank is treated as carrying on an activity carried on by the RMBS special purpose vehicle, and having a status, intention, and purpose of the RMBS special purpose vehicle, and the RMBS special purpose vehicle is treated as not carrying on that activity or having that status, intention, or purpose:
-- (b) the registered bank is treated as holding property that the RMBS special purpose vehicle holds, and the RMBS special purpose vehicle is treated as not holding that property:
-- (c) the registered bank is treated as being party to any arrangement to which the RMBS special purpose vehicle is a party, and the RMBS special purpose vehicle is treated as not being that party to that arrangement:
-- (d) the registered bank is treated as doing a thing and being entitled to a thing that the RMBS special purpose vehicle does or is entitled to, and the RMBS special purpose vehicle is treated as not doing that thing or being entitled to that thing.
+- (a) the financial institution is treated as carrying on an activity carried on by the financial institution special purpose vehicle, and having a status, intention, and purpose of the financial institution special purpose vehicle, and the financial institution special purpose vehicle is treated as not carrying on that activity or having that status, intention, or purpose:
+- (b) the financial institution is treated as holding property that the financial institution special purpose vehicle holds, and the financial institution special purpose vehicle is treated as not holding that property:
+- (c) the financial institution is treated as being party to any arrangement to which the financial institution special purpose vehicle is a party, and the financial institution special purpose vehicle is treated as not being that party to that arrangement:
+- (d) the financial institution is treated as doing a thing and being entitled to a thing that the financial institution special purpose vehicle does or is entitled to, and the financial institution special purpose vehicle is treated as not doing that thing or being entitled to that thing.
 
-arrangement , Inland Revenue Acts , registered bank , RMBS special purpose vehicle
+arrangement , financial institution , financial institution special purpose vehicle , Inland Revenue Acts
 
 <details><summary>Amendment history</summary>
 
 - Section HR 9: added (with effect on 1 April 2008), on 6 October 2009, by [section 294(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 9 heading: amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9: amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9: amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9: amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(b): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(b): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(d): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9(d): amended (with effect on 1 June 2010), on 7 September 2010, by [section 77(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9 list of defined terms **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 77(4)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9 list of defined terms **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 77(4)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9 list of defined terms **registered bank**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 77(4)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 9 list of defined terms **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 77(4)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186421) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3238984"></a>
+
+#### HR 9B Bankruptcy-remote property during application of section HR 9
+
+Despite [section HR 9](#DLM2575743), property that a financial institution holds because of the application of section HR 9 cannot be attached, charged, disposed of, or otherwise used in the payment of its tax debt, except to the extent that––
+
+- (a) such tax debt—
+  - (i) does not relate to income tax or provisional tax; and
+  - (ii) would have been the relevant financial institution special purpose vehicle's tax debt in the absence of [section HR 9](#DLM2575743):
+- (b) such property could have been attached, charged, disposed of, or otherwise used in payment of the tax debt in the absence of [section HR 9](#DLM2575743).
+
+dispose , financial institution , financial institution special purpose vehicle , income tax , provisional tax , tax
+
+<details><summary>Amendment history</summary>
+
+- Section HR 9B: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 78](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186422) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
 <a id="DLM2575746"></a>
 
-#### HR 10 What happens when vehicle stops being RMBS special purpose vehicle?
+#### HR 10 What happens when vehicle stops being financial institution special purpose vehicle?
 
 **Property transferred and parties reconstituted**
 
-(1) When a company or a trustee of a trust (the **vehicle**) stops being an RMBS special purpose vehicle for any reason, other than on unwind, the following apply:
+(1) When a company or a trustee of a trust (the **vehicle**) stops being an financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
 
-- (a) the relevant registered bank is treated as disposing of its property (the **property**) that has been subject to [section HR 9(b)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an RMBS special purpose vehicle:
-- (b) the vehicle is treated as acquiring the property immediately after the vehicle stops being an RMBS special purpose vehicle:
-- (c) the relevant registered bank is treated as not being a party to an arrangement (the **arrangement**) that it was treated as being a party to under [section HR 9(c)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an RMBS special purpose vehicle:
-- (d) the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an RMBS special purpose vehicle.
+- (a) the relevant financial institution is treated as disposing of its property (the **property**) that has been subject to [section HR 9(b)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+- (b) the vehicle is treated as acquiring the property immediately after the vehicle stops being an financial institution special purpose vehicle:
+- (c) the relevant financial institution is treated as not being a party to an arrangement (the **arrangement**) that it was treated as being a party to under [section HR 9(c)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+- (d) the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an financial institution special purpose vehicle.
 
 **Property transferred: market value**
 
@@ -53667,21 +54106,35 @@ arrangement , Inland Revenue Acts , registered bank , RMBS special purpose vehic
 
 **Parties reconstituted: consideration**
 
-(3) At the time the registered bank or the vehicle becomes a party to an arrangement under subsection (1)(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the registered bank or vehicle (as applicable) for or under the arrangement, ignoring [section HR 9(c)](#DLM2575743), is treated as consideration that has been paid, or is or will be payable, to or by the registered bank or vehicle for or under the arrangement.
+(3) At the time the financial institution or the vehicle becomes a party to an arrangement under subsection (1)(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle (as applicable) for or under the arrangement, ignoring [section HR 9(c)](#DLM2575743), is treated as consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle for or under the arrangement.
 
 **Definition**
 
-(4) In this section, **unwind** means a process, ignoring [section HR 9](#DLM2575743), by which––
+(4) In this section, **unwind** means a process, ignoring [section HR 9](#DLM2575743), by which—
 
-- (a) residential mortgage backed securities held by the relevant registered bank or the Reserve Bank of New Zealand are cancelled; and
-- (b) interests described in the definition of **RMBS special purpose vehicle**, paragraph (b), are transferred to the registered bank; and
+- (a) guarantees and residential mortgage backed securities, as the case may be, described in the definition of **financial institution special purpose vehicle**, paragraph (d) are cancelled; and
+- (b) interests described in the definition of **financial institution special purpose vehicle**, paragraph (b) are transferred to the financial institution; and
 - (c) the vehicle is terminated, by liquidation or otherwise.
 
-arrangement , company , consideration , dispose , liquidation , registered bank , residential mortgage backed securities , RMBS special purpose vehicle , trustee , unwind
+arrangement , company , consideration , dispose , financial institution , financial institution special purpose vehicle , liquidation , residential mortgage backed securities , trustee , unwind
 
 <details><summary>Amendment history</summary>
 
 - Section HR 10: added (with effect on 1 April 2008), on 6 October 2009, by [section 294(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 10 heading: amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(b): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(d): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(3): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(4): substituted (with effect on 1 June 2010), on 7 September 2010, by [section 79(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 79(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 79(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms **registered bank**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 79(5)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 79(5)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -53809,13 +54262,14 @@ limited partnership , partner , partnership
 (3) Subsections (1) and (2) do not apply in the case of—
 
 - (a) a PIE rule that repeals an old law and replaces it with a new law:
-- (b) a PIE rule that is amended after the commencement of [section 292(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of this Act, with effect from the date on which the amendment comes into force.
+- (b) a PIE rule that is amended after the commencement of [section 292(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, with effect from the date on which the amendment comes into force.
 
 PIE rules , portfolio investment entity
 
 <details><summary>Amendment history</summary>
 
 - Section HZ 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 295(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HZ 5(3)(b): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 80(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546338) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -54139,7 +54593,7 @@ company , consolidated group , group of companies , tax loss
 
 **Tax losses of LAQCs**
 
-(2) The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under [section IA 3(4)](#DLM1517691) in the absence of [sections HA 21](#DLM1517182) and [HA 24(5)](#DLM1517190) (which relate to the treatment of losses by LAQCs). The provisions that deal with these losses are [sections HA 24 to HA 27](#DLM1517190).
+(2) The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under [section IA 3(4)](#DLM1517691) if [section HA 21](#DLM1517182) (Loss balances not carried forward) did not exist. The provisions that deal generally with these losses are [sections HA 24 to HA 27](#DLM1517190). But this subsection does not apply to a pre-LAQC loss balance dealt with under section HA 24(5) to (5C) (Treatment of tax losses other than certain foreign losses).
 
 **Policyholder net losses**
 
@@ -54184,6 +54638,7 @@ amount , associated person , attributed CFC net loss , FIF net loss , LAQC , los
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 81(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955157) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IA 7(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 59(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -54360,11 +54815,18 @@ commonality period , company , tax loss , tax year
 
 **Measuring common voting interests**
 
-(3) In subsection (1)(a), if the percentage interests are the same for each company, a person’s common voting interest in the relevant companies at a particular time is the percentage of their voting interests under [section YC 2](#DLM1523060) (Voting interests) in each of the companies at that time. If the percentage interests in the companies differ, the percentage that counts is the lowest percentage voting interest in each of the companies for the period.
+(3) In subsection (1)(a), a person's common voting interest in the relevant companies at a particular time is the percentage of their voting interests under [section YC 2](#DLM1523060) (Voting interests) in each of the companies at the time.
 
 **Measuring common market value interests**
 
-(4) In subsection (1)(b), if the percentage interests are the same for each company, a person’s common market value interest in the relevant companies at a particular time is the percentage of their market value interests under [section YC 3](#DLM1523063) (Market value interests) in each of the companies at that time. If the percentage interests in the companies differ, the percentage that counts is the lowest percentage market value interest in each of the companies for the period.
+(4) In subsection (1)(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under [section YC 3](#DLM1523063) (Market value interests) in each of the companies at the time.
+
+**Common interest percentages**
+
+(5) For the purposes of this section, in measuring a person's common voting interest or common market value interest in 2 or more companies at a particular time,—
+
+- (a) for percentages that are the same in relation to each company, the person's percentage interest at the time:
+- (b) for percentages that differ as between the companies, the lowest percentage interest in each company at the time.
 
 common market value interest , common voting interest , company , group of companies , group of persons , land investment company , market value circumstance , market value interest , multi-rate PIE , voting interest
 
@@ -54377,6 +54839,12 @@ common market value interest , common voting interest , company , group of compa
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 298(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B): inserted, on 1 April 2008, by [section 432(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172630) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 298(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3(3) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(4): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(5) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3 list of defined terms **land investment company**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **portfolio land company**: repealed, on 1 April 2010, by [section 298(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -54613,15 +55081,18 @@ amount , Commissioner , company , dividend , group of companies , notify , tax l
 
 **When this section applies**
 
-(1) This section applies to companies that are part of a group of companies in the tax year of deduction and in later tax years if—
+(1) This section applies to companies that are part of a group of companies in a tax year when—
 
-- (a) a company other than company A in the group has a deduction under [section DB 31](#DLM1513650) (Bad debts) for a bad debt or a decline in the value of shares; and
-- (b) the amount of the debt or the payment for the subscription of the shares has been taken into account in calculating company A’s tax loss for a tax year; and
-- (c) the relevant tax year in which the deduction is made is the 1993–94 tax year or a later tax year.
+- (a) a company (**company C**) in the group has in the tax year a deduction—
+  - (i) under [section DB 31](#DLM1513650) (Bad debts) for a loan to another company in the group:
+  - (ii) for a decline in the value of shares in another company in the group; and
+- (b) a company (**company A**) in the group, other than company C, has a tax loss for the tax year that includes a tax loss component arising from a deduction—
+  - (i) for expenditure funded by the loan referred to in paragraph (a)(i) or by the issue to company A of the shares referred to in paragraph (a)(ii); and
+  - (ii) taken into account in calculating company A's tax loss for the 1993–94 tax year or a later tax year.
 
-**No additions to loss balances**
+**Limitation on loss grouping**
 
-(2) The amount of the tax loss cannot be added to the loss balance, except to the extent to which the tax loss is more than the total amount of the deduction.
+(2) The amount of company A's tax loss cannot be made available to another company in the group to use except to the extent to which the amount of the tax loss is more than the total amount of the deductions referred to in subsection (1)(a). To that extent, company A may choose to make the excess amount available to a group company to use under [section IA 3(2)](#DLM1517691) and [IA 5](#DLM1517695) (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
 
 **Determining decline in value of shares**
 
@@ -54630,9 +55101,18 @@ amount , Commissioner , company , dividend , group of companies , notify , tax l
 - (a) on the disposal of the shares, the amount for which they were disposed of is less than the deduction for the cost of the shares; or
 - (b) when the shares have not been disposed of, their value as calculated under subpart [EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) or otherwise declines.
 
-amount , company , deduction , group of companies , loss balance , pay , share , tax loss , tax year
+amount , company , deduction , group of companies , loan , loss balance , pay , share , tax loss , tax year
 
 2004 No 35 s [IG 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IC 12(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 12(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 12(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 83(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 12 list of defined terms **loan**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 83(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955159) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM2576001"></a>
 
@@ -55068,7 +55548,9 @@ amount , Commissioner , common span , company , corresponding income year , inco
 
 (2) The loss balance is included in a tax loss that company A makes available under [section IA 3(2)](#DLM1517691) (Using tax losses in tax year) to company B only to the extent to which the following requirements, which modify those set out in [section IC 5](#DLM1517730) (Company B using company A’s tax loss), are met:
 
-- (a) a tax loss component included in the loss balance arises in the common span; and
+- (a) the amount of company A's loss balance carried forward to the tax year in which the breach occurred is not more than the amount of—
+  - (i) company B's net income for the common span, if no company in the group other than company B has net income for the common span of more than zero; or
+  - (ii) the total of the amounts of net income for the common span of companies in the group; and
 - (b) continuity of ownership in company A under [section IC 2(1)](#DLM1517721) (Threshold levels for grouping tax losses in tax year) applies in the common span; and
 - (c) company B provides the Commissioner with adequate financial statements under [section IP 6](#DLM1517795); and
 - (d) company A notifies the Commissioner of the treatment of the tax loss under [section IP 7](#DLM1517797).
@@ -55080,6 +55562,12 @@ amount , Commissioner , common span , company , corresponding income year , inco
 amount , Commissioner , common span , company , loss balance , notify , tax loss , tax loss component , tax year
 
 2004 No 35 s IG 2(2)(b)–(f), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section IP 5(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 84(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955160) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Statements and notices
 
@@ -56291,7 +56779,7 @@ imputation credit , income tax liability , non-refundable tax credit , refundabl
 
 **Credits for imputation credits**
 
-(4) A person uses a tax credit for an imputation credit by applying [section LE 2](#DLM1518028) or LE 3 (which relate to the use of remaining tax credits).
+(4) A person uses a tax credit for an imputation credit by applying [section LE 2](#DLM1518028), [LE 2B](#DLM3113117), or [LE 3](#DLM1518034) (which relate to the use of remaining tax credits).
 
 **Refundable credits**
 
@@ -56300,6 +56788,12 @@ imputation credit , income tax liability , non-refundable tax credit , refundabl
 Commissioner , foreign attributed income , foreign income tax , imputation credit , income tax , non-refundable tax credit , refundable tax credit , supplementary dividend , tax credit
 
 2004 No 35 ss [BC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), BC 10
+
+<details><summary>Amendment history</summary>
+
+- Section LA 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 85](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186429) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1517903"></a>
 
@@ -56753,7 +57247,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 **When this section applies**
 
-(1) This section applies for a tax year when a person derives income and is younger than—
+(1) This section applies for a tax year when a person other than an absentee derives income and is younger than—
 
 - (a) 15; or
 - (b) 18, and is attending—
@@ -56792,18 +57286,20 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 - (a) **net income** is the person’s net income for the tax year:
 - (b) **resident passive income** is the resident passive income derived by the person in the tax year.
 
-amount , income , net income , resident passive income , tax credit , tax year
+absentee , amount , income , net income , resident passive income , tax credit , tax year
 
 2004 No 35 s [KC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section LC 3(1): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 86(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546339) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LC 3(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 3(3)(a): amended, on 1 April 2009, by [section 26(2)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(4) formula: amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 59(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LC 3(4) formula: amended, on 1 April 2009, by [section 26(2)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(4) formula: amended (with effect from 1 April 2008), on 29 May 2008, by [section 26(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 3 list of defined terms **absentee**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 86(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546339) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -56917,7 +57413,7 @@ assessable income , compensation , engaged in full-time work , paid work , pay p
 
 **Amount of credit**
 
-(1) A person who makes housekeeping payments in a tax year for the services of a housekeeper and who meets the requirements of [section 41A](../1994/166-tax-administration-act-1994.md#DLM351302) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), has a tax credit equal to the lesser of—
+(1) A person, other than an absentee, who makes housekeeping payments in a tax year for the services of a housekeeper and who meets the requirements of [section 41A](../1994/166-tax-administration-act-1994.md#DLM351302) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), has a tax credit equal to the lesser of—
 
 - (a) $310; and
 - (b) an amount calculated using the formula in subsection (2).
@@ -56936,14 +57432,16 @@ housekeeping payments × 0.33.
 
 (4) A credit under this section is a refundable tax credit under [section LA 7](#DLM1517905) (Remaining refundable credits: tax credits under social policy schemes) and excluded from the application of sections [LA 2](#DLM1517895) to LA 6 (which relate to a person’s income tax liability).
 
-amount , housekeeper , housekeeping payments , refundable tax credit , tax credit , tax year
+absentee , amount , housekeeper , housekeeping payments , refundable tax credit , tax credit , tax year
 
 2004 No 35 s [KC 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (1A)
 
 <details><summary>Amendment history</summary>
 
+- Section LC 6(1): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 87(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546340) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LC 6(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 318](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LC 6(4): amended, on 1 April 2008, by [section 439](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172654) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LC 6 list of defined terms **absentee**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 87(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546340) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -59842,17 +60340,20 @@ amount , dividend , imputation credit , income year , RWT rules , supplementary 
 
 **Limitation on total annual deductions**
 
-(1) Despite [section BD 4](#DLM1512373) (Allocation of deductions to particular income years), the annual total deduction of a supplementary dividend holding company under [section BC 3](#DLM1512336) (Annual total deduction) that is allocated to a tax year must not be more than an amount calculated using the formula—
+(1) Despite [section BD 4](#DLM1512373) (Allocation of deductions to particular income years), the annual total deduction of a supplementary dividend holding company under [section BC 3](#DLM1512336) (Annual total deduction) for a tax year must not be more than an amount calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.l_spt.lp_sg.439_s.lp_10_ssg.453_ss.1_eqn.454_gph.455_v1.jpg)
+|  |  |  |
+| --- | --- | --- |
+| company's income | − | total credits + supplementary dividends |
+| tax rate. |  |  |
 
 **Definition of items in formula**
 
 (2) In the formula,—
 
 - (a) **company’s income** is the supplementary dividend holding company’s income for the income year that corresponds to the tax year:
-- (b) **company’s total credits** is the supplementary dividend holding company’s total amount of tax credits that are non-refundable tax credits, tax credits for imputation credits, and tax credits for foreign dividend payment (FDP) credits for the income year that corresponds to the tax year:
-- (c) **supplementary amount** is the total amount of supplementary dividends derived by the supplementary dividend holding company for the income year that corresponds to the tax year:
+- (b) **total credits** is the supplementary dividend holding company’s total amount of tax credits that are non-refundable tax credits, tax credits for imputation credits, and tax credits for foreign dividend payment (FDP) credits for the income year that corresponds to the tax year:
+- (c) **supplementary dividends** is the total amount of supplementary dividends derived by the supplementary dividend holding company for the income year that corresponds to the tax year:
 - (d) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part [A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Tax loss components**
@@ -59869,6 +60370,10 @@ amount , annual total deduction , corresponding income year , deduction , FDP cr
 
 <details><summary>Amendment history</summary>
 
+- Section LP 10(1): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LP 10(1) formula: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 89(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LP 10(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LP 10(2)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LP 10(2)(d): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -60050,18 +60555,22 @@ amount , calculation period , imputation credit , income tax liability , investo
 
 **Amount of credit**
 
-(2) The investor has a tax credit for the income year in which the PIE's tax year ends. The amount of the credit is equal to the amount of income tax paid by the PIE in relation to the attributed PIE income, and may be used to satisfy the investor's income tax liability for the tax year.
+(2) The investor has a tax credit for the income year in which the PIE's tax year ends. The amount of the credit is equal to the amount of income tax liability satisfied by the PIE in relation to the attributed PIE income, and may be used to satisfy the investor's income tax liability for the tax year.
 
-amount , attributed PIE income , excluded income , income , income year , investor , multi-rate PIE , pay , PIE , prescribed investor rate , tax credit , tax year
+amount , attributed PIE income , excluded income , income , income year , investor , multi-rate PIE , PIE , prescribed investor rate , tax credit , tax year
 
 2007 No 97 [s LS 2](#DLM1518354)
 
 <details><summary>Amendment history</summary>
 
+- Section LS 2(2) (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 90(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955161) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 2 list of defined terms **pay** (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): repealed (with effect on 1 April 2008), on 7 September 2010, by [section 90(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955161) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LS 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 347(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1)(a): amended, on 1 April 2010, by [section 347(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1)(b)(ii): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by [section 83(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LS 2(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 91(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955162) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 2 list of defined terms **pay**: repealed (with effect on 1 April 2010), on 7 September 2010, by [section 91(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955162) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -60075,7 +60584,7 @@ amount , attributed PIE income , excluded income , income , income year , invest
 
 **Amount of credit**
 
-(2) The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to the amount of income tax paid by the PIE for the attributed income for the tax year.
+(2) The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to the amount of income tax liability satisfied by the PIE for the attributed income for the tax year.
 
 **Credit for PIE's foreign tax**
 
@@ -60095,7 +60604,9 @@ amount , attributed PIE income , income tax , income tax liability , income year
 
 <details><summary>Amendment history</summary>
 
+- Section LS 3(2) (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 92(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955163) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LS 3: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LS 3(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 93(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955164) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -63303,7 +63814,7 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 
 **What this section does**
 
-(1) This section defines the debits that arise under this Part in a memorandum account.
+(1) An ICA company has an imputation credit for an amount representing an entitlement to funds held in a tax pooling account if the intermediary transfers the entitlement from another person to the company.
 
 **Imputation debits**
 
@@ -64026,7 +64537,7 @@ amount , ICA company , imputation credit , imputation credit account , intermedi
 
 **Credit**
 
-(1) An ICA company has an imputation credit for an amount that represents an entitlement to funds held in a tax pooling account and transferred by an intermediary to the company’s tax account with the Commissioner or refunded to the company.
+(1) An ICA company has an imputation credit for an amount representing an entitlement to funds held in a tax pooling account if the intermediary transfers the entitlement from another person to the company.
 
 **Table reference**
 
@@ -64034,14 +64545,22 @@ amount , ICA company , imputation credit , imputation credit account , intermedi
 
 **Credit date**
 
-(3) The credit date is—
+(3) The credit date is,—
 
-- (a) the effective date under sections [RP 19](#DLM1520541) and RP 20 (which relate to transfers from tax pooling account) if the amount is transferred to the company’s tax account with the Commissioner; or
-- (b) the day the refund is made to the company.
+- (a) for an entitlement to funds that are transferred by the intermediary from the tax pooling account to the company's tax account with the Commissioner, the credit date under [section RP 19](#DLM1520541) (Transfers from tax pooling accounts) for the amount transferred; or
+- (b) for an entitlement to funds that are refunded by the intermediary from the tax pooling account to the company, the date of the refund; or
+- (c) for an entitlement that is transferred by the intermediary from the company to another person, the date of the transfer.
 
 amount , Commissioner , ICA company , imputation credit , intermediary , tax account with the Commissioner , tax pooling account
 
 2004 No 35 s ME 4(1)(ad), (2)(ad)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 6(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 95(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 6(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 95(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1518712"></a>
 
@@ -64708,7 +65227,7 @@ amount , Commissioner , company , ICA company , imputation debit , notify , prov
 
 - (a) a refund of income tax paid for a period when the company was not an ICA company; or
 - (ab) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-- (b) a refund of income tax paid before a debit arises under [section OB 41](#DLM1518791), but only to the extent to which the amount of the refund is less than the amount of the debit; or
+- (b) a refund of income tax paid before a debit arises under [section OB 41](#DLM1518791), but only to the extent to which the amount of the refund is less than or equal to the amount of the debit; or
 - (c) a refund under subpart [LP](#DLM1518277) (Tax credits for supplementary dividends) because the supplementary dividend generating the refund was paid before a debit arises under [section OB 41](#DLM1518791), but only to the extent to which the amount of the refund is less than the amount of the debit.
 
 **Table references**
@@ -64747,6 +65266,7 @@ amount , company , ICA company , imputation debit , income tax , life insurer , 
 <details><summary>Amendment history</summary>
 
 - Section OB 32(2)(ab): inserted, on 1 July 2010, by [section 388(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32(2)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 97(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955166) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 388(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 388(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 388(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -64803,10 +65323,12 @@ amount , ICA company , imputation debit , income tax , Inland Revenue Acts , pay
 
 **When this section applies**
 
-(1) This section applies when an ICA company pays an intermediary an amount that gives rise to an imputation credit under the following sections, and the amount is later refunded by the intermediary from the tax pooling account:
+(1) This section applies for an ICA company when—
 
-- (a) [section OB 5](#DLM1518708) (table O1: imputation credits, row 3 (deposit in tax pooling account)); or
-- (b) [section OB 6](#DLM1518710) (table O1: imputation credits, row 4 (transfer from tax pooling account)).
+- (a) the company has an entitlement to an amount in a tax pooling account and has an imputation credit for the entitlement under—
+  - (i) [section OB 5](#DLM1518708) (table O1: imputation credits, row 3 (deposit in tax pooling account)); or
+  - (ii) [section OB 6](#DLM1518710) (table O1: imputation credits, row 4 (transfer from tax pooling account)); and
+- (b) the intermediary refunds the amount from the tax pooling account to the company.
 
 **Debit**
 
@@ -64821,26 +65343,30 @@ amount , ICA company , imputation debit , income tax , Inland Revenue Acts , pay
 (4) The debit date for a company that is not a qualifying company is the date found by applying the following paragraphs in order:
 
 - (a) the last day of the previous tax year to the extent of the amount of the debit that is no more than the credit balance in the imputation credit account on that date:
-- (b) the day the refund or transfer is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund or transfer:
+- (b) the day the refund is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund:
 - (c) the last day of the previous tax year for the remainder of the debit.
 
 **Debit date for qualifying companies**
 
-(5) The debit date for a qualifying company is the day the refund or transfer is made.
+(5) The debit date for a qualifying company is the day the refund is made.
 
-amount , company , ICA company , imputation credit , imputation credit account , imputation debit , intermediary , pay , qualifying company , tax year
+amount , company , ICA company , imputation credit , imputation credit account , imputation debit , intermediary , pay , qualifying company , tax pooling account , tax year
 
 2004 No 35 s ME 5(1)(ea), (2)(ea), (eb)
 
 <details><summary>Amendment history</summary>
 
+- Section OB 34(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 98(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955167) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 34(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 390(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 34(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 390(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34(4)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 98(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955167) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 34(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 390(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 34(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 390(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34(5): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 98(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955167) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 34 list of defined terms **company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 390(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 34 list of defined terms **imputation credit account**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 390(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 34 list of defined terms **qualifying company**: added (with effect on 1 April 2008), on 6 October 2009, by [section 390(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 34 list of defined terms **tax pooling account**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 98(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955167) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 34 list of defined terms **tax year**: added (with effect on 1 April 2008), on 6 October 2009, by [section 390(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400944) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -64851,10 +65377,12 @@ amount , company , ICA company , imputation credit , imputation credit account ,
 
 **When this section applies**
 
-(1) This section applies when an ICA company pays an intermediary an amount that gives rise to an imputation credit under the following sections, and the entitlement to the amount is later transferred to another person in the tax pooling account:
+(1) This section applies for an ICA company when—
 
-- (a) [section OB 5](#DLM1518708) (table O1: imputation credits, row 3 (deposit in tax pooling account)); or
-- (b) [section OB 6](#DLM1518710) (table O1: imputation credits, row 4 (transfer from tax pooling account)).
+- (a) the company has an entitlement to an amount in a tax pooling account and has an imputation credit for the entitlement under—
+  - (i) [section OB 5](#DLM1518708) (table O1: imputation credits, row 3 (deposit in tax pooling account)); or
+  - (ii) [section OB 6](#DLM1518710) (table O1: imputation credits, row 4 (transfer from tax pooling account)); and
+- (b) the intermediary transfers the entitlement from the company to another person.
 
 **Debit**
 
@@ -64874,7 +65402,7 @@ amount , company , ICA company , imputation credit , imputation credit account ,
 
 **Debit date for qualifying companies**
 
-(5) The debit date for a qualifying company is the day the refund is made.
+(5) The debit date for a qualifying company is the day the transfer is made.
 
 amount , ICA company , imputation credit , imputation credit account , imputation debit , intermediary , pay , qualifying company , tax pooling account , tax year
 
@@ -64882,7 +65410,9 @@ amount , ICA company , imputation credit , imputation credit account , imputatio
 
 <details><summary>Amendment history</summary>
 
+- Section OB 35(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 99(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955168) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 35(4)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400945) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 35(5): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 99(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955168) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -65973,7 +66503,14 @@ further income tax , imputation rules , income tax
 - (b) *\[Repealed\]*
 - (c) the loss balance carried forward from the previous tax year for companies in the group is more than $1,000,000.
 
-**Election to pay imputation additional tax**
+**Sources of liability**
+
+(1B) Company A is liable for imputation additional tax under—
+
+- (a) subsection (2), if the company has a debit balance in the imputation credit account when the ultimate owner of the company changes:
+- (b) subsection (4), if the company has an amount of excess entitlement under subsection (5) when the ultimate owner of the company changes.
+
+**Liability arising from debit balance**
 
 (2) At the time company A stops being part of the wholly-owned group, it may choose to reduce or eliminate the debit balance by paying imputation additional tax of an amount no greater than the debit balance but, in dealing with the liability, it may transfer some or all of the debit balance under subsection (3) or choose to use its excess entitlement under subsection (4), or a combination of both.
 
@@ -65981,12 +66518,12 @@ further income tax , imputation rules , income tax
 
 (3) Company A may choose to transfer under [section OB 44](#DLM1518805) some or all of a debit balance in the company’s imputation credit account to another company (**company B**) in the same wholly-owned group. An imputation additional tax liability remains for the amount of the debit balance that is not transferred.
 
-**Payment of tax**
+**Liability arising from excess entitlement**
 
-(4) Company A may choose to use the amount of the excess entitlement described in subsection (5) as follows:
+(4) Company A is liable for an amount of imputation additional tax equal to the amount of the excess entitlement described in subsection (5) reduced, to no less than zero, by the amount of any payment that Company A—
 
-- (a) company A may choose to treat company B as having paid provisional tax or income tax but only to the extent to which the amount is no more than the excess tax payment for company A when company A has an excess entitlement:
-- (b) company A may choose to use the amount of the excess entitlement under subsection (2) against the liability for imputation additional tax but only to the extent to which the amount is no more than the amount referred to in paragraph (a).
+- (a) made as provisional tax or income tax; and
+- (b) chooses to treat as having been paid by company B.
 
 **Amount of excess entitlement**
 
@@ -66000,7 +66537,7 @@ further income tax , imputation rules , income tax
 
 **Due date**
 
-(6) If company A chooses to pay imputation additional tax under subsection (2), it must pay the amount to the Commissioner no later than the 20th day of the month following the month in which company A stops being part of the group.
+(6) If company A chooses to pay imputation additional tax under subsections (2) and (4), it must pay the amount to the Commissioner no later than the 20th day of the month following the month in which company A stops being part of the group.
 
 **Joint liability**
 
@@ -66020,9 +66557,17 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 
 <details><summary>Amendment history</summary>
 
+- Section OB 71(1) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(1): substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(1)(b): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 398(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(1B) heading: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 100(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(1B): inserted (with effect on 1 April 2008), on 7 September 2010, by [section 100(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(4): substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 398(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 71(5)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 398(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by [section 100(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by [section 398(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -66035,7 +66580,7 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 
 (1) An ICA company to which subsection (2) applies may be liable for imputation additional tax under—
 
-- (a) subsection (3) as the company’s first liability under this section; or
+- (a) subsection (3) as the company’s first liability under this section:
 - (b) subsection (5) as the company’s second liability under this section.
 
 **Liable company**
@@ -66060,17 +66605,21 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 
 **Second liability**
 
-(5) The company is liable for an amount of imputation additional tax equal to the excess entitlement determined under subsection (6).
+(5) The company is liable for an amount of imputation additional tax, equal to the excess entitlement determined under subsection (6), if a group of people hold common voting interests in the new group that exceed by 67% or more the common voting interests in the former group that are held by the same people immediately before the company joins the new group.
+
+**Possible liability under section OB 72B**
+
+(5B) The company is liable for an amount of imputation additional tax given by [section OB 72B(8)](#DLM3242442) if the requirements of that provision are met.
 
 **Excess entitlement**
 
 (6) The company’s excess entitlement at a particular time is 1 of the following amounts:
 
-- (a) zero, if the credit balance of the company’s imputation credit account at the time is equal to or more than—
-  - (i) the amount in the tax pooling account provided by or for the benefit of the company that is more than the company’s liability to pay income tax or provisional tax at the time; or
-  - (ii) the company’s entitlement to a refund under sections [RM 2](#DLM1520416), and RM 4 to RM 6 (which relate to refunds of excess tax); or
-- (b) the total of the amounts referred to in paragraph (a)(i) and (ii) if no credit balance exists at the time; or
-- (c) the excess of the credit balance over the total of the amounts referred to in paragraph (a)(i) and (ii), if paragraph (b) does not apply.
+- (a) zero, if the credit balance of the company's imputation credit account at the time is equal to or more than the amount (the **total refundable amount**) that is the total of the following:
+  - (i) the amount in the tax pooling account provided by or for the benefit of the company that is more than the company's liability to pay income tax or provisional tax at the time:
+  - (ii) the amount of the refund to which the company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) (which relate to refunds of excess tax), other than an amount affected by a restriction under [section OB 72B(5)](#DLM3242442); or
+- (b) the total refundable amount, if there is no credit balance in the company's imputation credit account at the time; or
+- (c) the excess of the total refundable amount over the credit balance in the company's imputation credit account at the time, if paragraph (b) does not apply.
 
 **Due date**
 
@@ -66087,6 +66636,89 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 amount , Commissioner , company , excess tax payment , ICA company , imputation additional tax , imputation credit account , imputation debit , income tax liability , income year , pay , provisional tax , tax loss , tax pooling account , tax year , wholly-owned group of companies
 
 2004 No 35 s [ME 9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 72(1)(a): amended (with effect on 1 March 2010), on 7 September 2010, by [section 101(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by [section 101(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by [section 101(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(a): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(b): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(c): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3242442"></a>
+
+#### OB 72B Limit on using entitlement to refund after joining wholly-owned group
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) an ICA company joins a wholly-owned group of companies (the **new group**) from another wholly-owned group of companies (the **former group**); and
+- (b) the ICA company is not liable for imputation additional tax under [section OB 72(5)](#DLM1518894).
+
+**Restricted refund amount for company and new group**
+
+(2) Subsections (3) to (8) apply to an amount (the **restricted refund amount**) for the ICA company and the new group that is greater than zero and calculated using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| refund amount | – | ICA credit balance. |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **refund amount** is the total of the following amounts, determined immediately before the ICA company joins the new group:
+  - (i) the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
+  - (ii) the amount of the refund to which the ICA company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+- (b) **ICA credit balance** is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
+
+**Payment to Commissioner**
+
+(4) If the restricted refund amount is greater than the amount referred to in subsection (3)(a)(ii), the ICA company must pay to the Commissioner an amount equal to the excess and the Commissioner must hold the amount with the balance of the restricted refund amount as if the excess were a refund to which the company were entitled under [section RM 2](#DLM1520416) (Refunds for overpaid tax).
+
+**Use of restricted refund amount**
+
+(5) The Commissioner must hold the restricted refund amount for the ICA company and the new group subject to the restriction that the amount—
+
+- (a) may be refunded for an imputation credit only if the ICA company satisfies the Commissioner that the credit—
+  - (i) arises from taxation paid by the ICA company or by a company that is in the same wholly-owned group as the ICA company and was in the former group immediately before the ICA company joined the new group:
+  - (ii) is attached to a dividend received in relation to a shareholding by the ICA company or by a company that is in the same wholly-owned group as the ICA company and was in the former group immediately before the ICA company joined the new group and had the shareholding then; and
+- (b) may be used to satisfy a tax liability of—
+  - (i) the ICA company:
+  - (ii) a company that is in the same wholly-owned group as the ICA company (the **member**), if the ICA company satisfies the Commissioner that the member was in the former group immediately before the ICA company joined the new group.
+
+**Restriction additional to other requirements**
+
+(6) The restriction imposed by subsection (5) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
+
+**Reducing restricted refund amount**
+
+(7) The restricted refund amount for the ICA company and a group is reduced by the amount of—
+
+- (a) a refund permitted under subsection (5)(a) relating to the restricted refund amount:
+- (b) a satisfaction of a tax liability permitted by subsection (5)(b) relating to the restricted refund amount:
+- (c) a payment of imputation additional tax under subsection (8) relating to the restricted refund amount:
+- (d) a payment of imputation additional tax under [section OB 71(4)](#DLM1518890) relating to the restricted refund amount.
+
+**Liability for imputation additional tax**
+
+(8) The ICA company is liable for an amount of imputation additional tax equal to the restricted refund amount for the company and a wholly-owned group of companies (the **old group**) determined immediately after a change in the holding of voting interests in the ICA company if, immediately after the change, a group of people hold common voting interests in the ICA company that exceed, by 67% or more, the common voting interests—
+
+- (a) in the wholly-owned group of companies to which the company belonged immediately before the company joined the old group; and
+- (b) that were held by the same people immediately before the company joined the old group.
+
+Commissioner , common voting interest , company , dividend , ICA company , imputation additional tax , imputation credit , income tax , provisional tax , tax pooling account , wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section OB 72B: inserted (with effect on 1 March 2010), on 7 September 2010, by [section 102](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186434) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Distributions of statutory producer boards and co-operative companies
 
@@ -68809,6 +69441,58 @@ BETA company , branch equivalent tax account , branch equivalent tax credit , re
 
 2004 No 35 s [MF 4(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(e)
 
+### Treatment of debits from conduit relief
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 103(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546345) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3242489"></a>
+
+#### OE 11B Company with debit balance, including debits from conduit relief, in some income years
+
+**When this section applies**
+
+(1) This section applies when a BETA company, in an income year beginning on or after 1 July 2009 (an **affected year**), has a debit balance—
+
+- (a) in its branch equivalent tax account; and
+- (b) that includes an amount (the **CTR-relief amount**) equal to the total of amounts that—
+  - (i) relate to branch equivalent tax debits in the branch equivalent tax account that each arose under [section OE 12](#DLM1519220) in relation to a foreign dividend; and
+  - (ii) equal, for each branch equivalent tax debit, the reduction under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief) of the company's liability to pay FDP to the Commissioner for the foreign dividend.
+
+**Use of CTR-relief amount**
+
+(2) The BETA company may not choose under [section OE 7](#DLM1519200) to apply the CTR-relief amount to satisfy an income tax liability except by an election—
+
+- (a) relating to attributed CFC income that the company allocates to an income year beginning before 1 July 2009; and
+- (b) made before the earlier of—
+  - (i) the first election under [section OE 7](#DLM1519200) relating to attributed CFC income that the company allocates to an affected year:
+  - (ii) the end of the first affected year.
+
+**Determination of CTR-relief amount**
+
+(3) The CTR-relief amount in a branch equivalent tax account is found by—
+
+- (a) treating a branch equivalent tax debit that arises partly from a reduction of FDP under [section RG 7](#DLM1520405) and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
+- (b) if a branch equivalent tax credit arises before the first affected year other than from an election relating to attributed CFC income allocated to an affected year or arises in an affected year from an election meeting the requirements of the exception to subsection (2), treating the credit as—
+  - (i) reducing branch equivalent tax debits in the order in which the debits arise; and
+  - (ii) for branch equivalent tax debits arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
+- (c) if the treatment of a branch equivalent tax credit is not given by paragraph (b), treating the credit as—
+  - (i) reducing branch equivalent tax debits arising from the payment of FDP in the order in which the debits arise; and
+  - (ii) after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under [section RG 7](#DLM1520405) in the order in which the debits arise; and
+  - (iii) for branch equivalent tax debits subject to the same subparagraph and arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
+- (d) counting an amount of a branch equivalent tax credit only once in the reduction of some or all of a branch equivalent tax debit.
+
+attributed CFC income , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , Commissioner , company , FDP foreign dividend  income tax liability , income year
+
+<details><summary>Amendment history</summary>
+
+- Section OE 11B: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 103(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546345) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 ### Branch equivalent tax debits
 
 <details><summary>Amendment history</summary>
@@ -68879,19 +69563,24 @@ BETA company , branch equivalent tax account , branch equivalent tax credit , re
 
 ### **Debit if credit balance at beginning of first affected income year**
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by [section 104](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955170) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM2577912"></a>
 
 #### OE 16B Company with credit balance at beginning of first affected income year
 
-If a BETA company has a credit balance in its branch equivalent tax account at the beginning of the first income year for which this section applies to the company, a branch equivalent tax debit of an amount equal to the credit balance arises in the branch equivalent tax account at that time.
-
-BETA company , branch equivalent tax account , branch equivalent tax debit , company , income year
-
 <details><summary>Amendment history</summary>
 
+- Section OE 16B: repealed (with effect on 30 June 2009), on 7 September 2010, by [section 104](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955170) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OE 16B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 435(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401002) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Persons with branch equivalent tax accounts
 
@@ -70516,7 +71205,7 @@ company , imputation credit account , imputation group , resident imputation sub
 - (a) [section OP 28](#DLM1519468), row 2 (payment of dividend):
 - (b) [section OP 30](#DLM1519472), row 4 (refund of income tax):
 - (c) [section OP 32](#DLM1519476), row 6 (refund from tax pooling account):
-- (d) [section OP 33](#DLM1519478), row 7 (transfer to tax pooling account):
+- (d) [section OP 33](#DLM1519478), row 7 (transfer within tax pooling account):
 - (db) [section OP 33B](#DLM3114222), row 7B (debit for transfer from tax pooling account for policyholder base liability):
 - (e) [section OP 34](#DLM1519480), row 8 (refund of FDP):
 - (f) [section OP 35](#DLM1519482), row 9 (refund of tax credit):
@@ -70536,6 +71225,7 @@ company , consolidated imputation group , imputation credit , imputation credit 
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by [section 513](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172858) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OP 5(2)(d): amended (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(d): amended (with effect on 1 April 2008), on 7 September 2010, by [section 105](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955171) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 5(4)(db): inserted, on 1 July 2010, by [section 445(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(4)(k): amended, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(4)(l): added, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -70694,7 +71384,7 @@ amount , consolidated imputation group , imputation credit , intermediary , pay 
 
 **Credit**
 
-(1) A consolidated imputation group has an imputation credit for an amount that represents an entitlement to funds held in a tax pooling account and transferred by an intermediary.
+(1) A consolidated imputation group has an imputation credit for an amount representing an entitlement to funds held in a tax pooling account if the intermediary transfers the entitlement from another person to the group.
 
 **Table reference**
 
@@ -70702,14 +71392,22 @@ amount , consolidated imputation group , imputation credit , intermediary , pay 
 
 **Credit date**
 
-(3) The credit date is—
+(3) The credit date is,—
 
-- (a) the effective date under [section RP 19](#DLM1520541) (Transfers from tax pooling accounts) if the amount is transferred to the group’s tax account with the Commissioner; or
-- (b) the day the refund is made.
+- (a) for an entitlement to funds that are transferred by the intermediary from the tax pooling account to the group's tax account with the Commissioner, the credit date under [section RP 19](#DLM1520541) (Transfers from tax pooling accounts) for the amount transferred; or
+- (b) for an entitlement to funds that are refunded by the intermediary from the tax pooling account to the group, the date of the refund; or
+- (c) for an entitlement that is transferred by the intermediary from the group to another person, the date of the transfer.
 
 amount , Commissioner , consolidated imputation group , imputation credit , intermediary , tax account with the Commissioner , tax pooling account
 
 2004 No 35 s ME 11(1)(ab), (2)(ab)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 9(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 106(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955172) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 9(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 106(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955172) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1519431"></a>
 
@@ -71251,7 +71949,10 @@ amount , company , consolidated imputation group , imputation debit , income tax
 
 **When this section applies**
 
-(1) This section applies in a tax year when a consolidated imputation group pays an intermediary an amount that gives rise to an imputation credit under sections [OP 8](#DLM1519427) and OP 9, and the amount is later refunded by the intermediary from the tax pooling account.
+(1) This section applies for a consolidated imputation group when—
+
+- (a) the group has an entitlement to an amount in a tax pooling account and has an imputation credit for the entitlement under [sections OP 8](#DLM1519427) and [OP 9](#DLM1519429); and
+- (b) the intermediary refunds the amount from the tax pooling account to the group.
 
 **Debit**
 
@@ -71273,16 +71974,22 @@ amount , consolidated imputation group , deposit , imputation credit , imputatio
 
 2004 No 35 s ME 12(1)(da), (2)(da)
 
+<details><summary>Amendment history</summary>
+
+- Section OP 32(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 107(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955173) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM1519478"></a>
 
-#### OP 33 Consolidated ICA transfer to tax pooling account
+#### OP 33 Consolidated ICA transfer within tax pooling account
 
 **When this section applies**
 
-(1) This section applies in a tax year when a consolidated imputation group transfers to another person an entitlement to funds in a tax pooling account that gives rise to an imputation credit under the following sections as described in the following rows of table O19: imputation credits of consolidated imputation groups:
+(1) This section applies for a consolidated imputation group when—
 
-- (a) [section OP 8](#DLM1519427), row 3 (deposit in tax pooling account):
-- (b) [section OP 9](#DLM1519429), row 4 (transfer from tax pooling account).
+- (a) the group has an entitlement to an amount in a tax pooling account and has an imputation credit for the entitlement under [sections OP 8](#DLM1519427) and [OP 9](#DLM1519429); and
+- (b) the intermediary transfers the entitlement from the group to another person.
 
 **Debit**
 
@@ -71297,12 +72004,20 @@ amount , consolidated imputation group , deposit , imputation credit , imputatio
 (4) The debit date for the debit is—
 
 - (a) the last day of the previous tax year to the extent of the amount of the debit that is no more than the credit balance in the imputation credit account on that date:
-- (b) the day the refund is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund:
+- (b) the day the transfer is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of transfer:
 - (c) the last day of the previous tax year for the remainder of the imputation debit.
 
 amount , consolidated imputation group , imputation credit , imputation credit account , imputation debit , tax pooling account , tax year
 
 2004 No 35 s ME 12(1)(db), (2)(da)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 33 heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 108(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955174) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 33(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 108(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955174) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 33(4)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 108(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955174) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM3114222"></a>
 
@@ -73313,6 +74028,58 @@ amount , branch equivalent tax account , branch equivalent tax credit , branch e
 
 </details>
 
+### Treatment by consolidated BETA groups of BETA debits from conduit relief
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 109(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955175) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3242943"></a>
+
+#### OP 104B Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years
+
+**When this section applies**
+
+(1) This section applies when a consolidated BETA group, in an income year beginning on or after 1 July 2009 (an **affected year**), has a debit balance—
+
+- (a) in its branch equivalent tax account; and
+- (b) that includes an amount (the **CTR-relief amount**) equal to the total of amounts that—
+  - (i) relate to branch equivalent tax debits in the branch equivalent tax account that each arose under [section OP 105](#DLM1519676) in relation to a foreign dividend; and
+  - (ii) equal, for each branch equivalent tax debit, the reduction under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief) of a company's liability to pay FDP to the Commissioner for the foreign dividend.
+
+**Use of CTR-relief amount**
+
+(2) The consolidated BETA group may not choose under [section OP 101](#DLM1519661) to apply the CTR-relief amount to satisfy an income tax liability except by an election—
+
+- (a) relating to attributed CFC income that the consolidated BETA group allocates to an income year beginning before 1 July 2009; and
+- (b) made before the earlier of—
+  - (i) the first election under [section OP 101](#DLM1519661) relating to attributed CFC income that the group allocates to an affected year:
+  - (ii) the end of the first affected year.
+
+**Determination of CTR-relief amount**
+
+(3) The CTR-relief amount in a branch equivalent tax account is found by—
+
+- (a) treating a branch equivalent tax debit that arises partly from a reduction of FDP under [section RG 7](#DLM1520405) and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
+- (b) if a branch equivalent tax credit arises before the first affected year other than from an election relating to attributed CFC income allocated to an affected year or arises in an affected year from an election meeting the requirements of the exception to subsection (2), treating the credit as—
+  - (i) reducing branch equivalent tax debits in the order in which the debits arise; and
+  - (ii) for branch equivalent tax debits arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
+- (c) if the treatment of a branch equivalent tax credit is not given by paragraph (b), treating the credit as—
+  - (i) reducing branch equivalent tax debits arising from the payment of FDP in the order in which the debits arise; and
+  - (ii) after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under [section RG 7](#DLM1520405) in the order in which the debits arise; and
+  - (iii) for branch equivalent tax debits subject to the same subparagraph and arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
+- (d) counting an amount of a branch equivalent tax credit only once in the reduction of some or all of a branch equivalent tax debit.
+
+attributed CFC income , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , Commissioner , company , consolidated BETA group , FDP foreign dividend income tax liability , income year
+
+<details><summary>Amendment history</summary>
+
+- Section OP 104B: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 109(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955175) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 ### Branch equivalent tax debits of consolidated BETA groups
 
 <details><summary>Amendment history</summary>
@@ -73373,6 +74140,7 @@ amount , branch equivalent tax account , branch equivalent tax credit , branch e
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by [section 110](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955177) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 480(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401063) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -73381,15 +74149,14 @@ amount , branch equivalent tax account , branch equivalent tax credit , branch e
 
 #### OP 108B Consolidated BETA group with credit balance at beginning of first affected income year
 
-If a consolidated BETA group has a credit balance in its branch equivalent tax account at the beginning of the first income year for which this section applies to the group, a branch equivalent tax debit of an amount equal to the credit balance arises in the branch equivalent tax account at that time.
-
-branch equivalent tax account , branch equivalent tax debit , consolidated BETA group , income year
-
 <details><summary>Amendment history</summary>
 
+- OP 108B: repealed (with effect on 30 June 2009), on 7 September 2010, by [section 110](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955177) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - OP 108B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 480(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401063) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Table O25 : branch equivalent tax credits of consolidated BETA groups
 
@@ -74411,7 +75178,7 @@ amount , amount of tax , Commissioner , dividend , dividend treated as interest 
 (2) For the purposes of subsection (1), the month in [schedule 3](#DLM1523249), part [A](#DLM1523250), column G or H, for the person’s corresponding income year is—
 
 - (a) the month in column H, if—
-  - (i) the person’s return of income for the income year was linked to a tax agent as described in subsection (3); or
+  - (i) the person’s return of income for the income year was linked to a tax agent as described in subsection (4); or
   - (ii) the person has asked for an income statement under [section 80C](../1994/166-tax-administration-act-1994.md#DLM352140) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or has been sent an income statement under section 80D of that Act, and the Commissioner has been notified that a tax agent will respond to the income statement sent to the person; or
 - (b) the month in column G in any other case.
 
@@ -74433,6 +75200,7 @@ Commissioner , corresponding income year , income statement , notify , pay , ret
 <details><summary>Amendment history</summary>
 
 - Section RA 13(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by [section 38(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328079) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RA 13(2)(a)(i): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 112(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -78351,7 +79119,7 @@ amount , Commissioner , employer , FBT , fringe benefit , pay , quarter , tax ye
 (3) The employer must pay FBT at the rate of––
 
 - (a) 61% of the taxable value of a fringe benefit for any of the first 2 quarters of a tax year for which they do not pay at the rate of 49% under subsection (2):
-- (b) 49% of the taxable value of a fringe benefit for the 3rd quarter of a tax year for which they do not pay at the rate of 43% under subsection (2).
+- (b) 49.25% of the taxable value of a fringe benefit for the 3rd quarter of a tax year for which they do not pay at the rate of 43% under subsection (2).
 
 **Final quarter**
 
@@ -78370,6 +79138,7 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 - Section RD 59(2): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 68(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(3): substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 68(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(3): amended, on 1 April 2009, by [section 7(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764925) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 59(3)(b): amended (with effect on 1 April 2010), on 7 September 2010, by [section 113](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -79340,14 +80109,16 @@ company , Maori authority , notify , pay , replacement payment , resident passiv
 - (a) the payment of resident passive income is made in the 2009–10 tax year; and
 - (b) the tax rate under subsection (3)(a) would be 0.39 in the absence of this subsection.
 
-**Modification for companies and portfolio investment entities for 2010–11 income year**
+**Modification for companies and portfolio investment entities for 2010–11 tax year**
 
 (5) Despite subsection (3)(a), the amount of tax that the person must withhold and pay may, if the person chooses, be calculated under subsection (3) using a **tax rate** of 0.30 if—
 
-- (a) the payment of resident passive income that consists of interest is made to a company or a portfolio investment entity in the 2010–11 income year; and
+- (a) the payment of resident passive income that consists of interest is made in the 2010–11 tax year to—
+  - (i) a portfolio investment entity; or
+  - (ii) a company that is not a trustee or a Maori authority; and
 - (b) the tax rate under subsection (3)(a) would be 0.33 in the absence of this subsection.
 
-amount of tax , Commissioner , company , foreign withholding tax , income year , interest , pay , portfolio investment entity , resident passive income
+amount of tax , Commissioner , company , foreign withholding tax , income year , interest , Maori authority , pay , portfolio investment entity , resident passive income , trustee
 
 2004 No 35 s [NF 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -79358,10 +80129,14 @@ amount of tax , Commissioner , company , foreign withholding tax , income year ,
 - Section RE 12(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 12(4): added, on 1 April 2009, by [section 33(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RE 12(5) heading: added, on 1 April 2010 (applying for the 2010–11 income year), by [section 108(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 12(5) heading: amended (with effect on 1 April 2010), on 7 September 2010, by [section 115(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12(5): added, on 1 April 2010 (applying for the 2010–11 income year), by [section 108(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 12(5)(a): substituted (with effect on 1 April 2010), on 7 September 2010, by [section 115(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12 list of defined terms **company**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **income year**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 12 list of defined terms **Maori authority**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 115(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 12 list of defined terms **trustee**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 115(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -79561,7 +80336,7 @@ amount , amount of tax , credit transfer notice , FDP credit , imputation credit
 
 (2) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in schedule 1, part D, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, clause 3 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **amount paid** is the amount of the dividend paid.
 
 amount , amount of tax , dividend , pay , resident passive income , RWT proxy
@@ -79570,6 +80345,7 @@ amount , amount of tax , dividend , pay , resident passive income , RWT proxy
 
 <details><summary>Amendment history</summary>
 
+- Section RE 18(2)(a) **tax rate**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 116(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 18(2)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -82794,7 +83570,7 @@ In this Act, unless the context requires otherwise,—
 
 **amount of all consideration** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
-**amount of tax**, for a payment, means the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
+**amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
 
 **ancillary tax** means—
 
@@ -83093,7 +83869,7 @@ In this Act, unless the context requires otherwise,—
 
 **CFC** has the same meaning as **controlled foreign company**
 
-**charitable or other public benefit gift** is defined in [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift) for the purposes of [sections LD 1 to LD 3](#DLM1518016) (which relate to tax credits for charitable or other public benefit gifts)
+**charitable or other public benefit gift** is defined in [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift)
 
 **charitable organisation**—
 
@@ -83118,7 +83894,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means the chief executive, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), of the department responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
 - (b) includes any person authorised to perform any of the functions of the chief executive
 
-**child** in subparts MA to MF and MZ (which relate to tax credits for families), and in the definition of **dependent child**, means a person who is not in a marriage, civil union, or de facto relationship between a man and a woman, and who—
+**child** in subparts MA to MF and MZ (which relate to tax credits for families), and in the definition of **dependent child**, means a person who is not in a marriage, civil union, or de facto relationship, and who—
 
 - (a) is aged 15 years or less; or
 - (b) is aged 16 or 17 years and is not financially independent; or
@@ -84125,6 +84901,21 @@ In this Act, unless the context requires otherwise,—
 
 **financial assistance** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
 
+**financial institution** means a registered bank or an entity subject to the [Deposit Takers (Credit Ratings) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) that must use IFRSs to prepare financial statements and to which [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applies
+
+**financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring [section HR 9](#DLM2575743),––
+
+- (a) derives no exempt income; and
+- (b) has all of its financial arrangements that are its assets treated as a financial institution's financial arrangements for financial reporting purposes, but ignoring any current account balance that is incidental to the company's or trustees' sole purpose described in paragraph (e); and
+- (c) receives only funds that are–––
+  - (i) in respect of financial arrangements described in paragraph (b):
+  - (ii) incidental to the company's or trustees' sole purpose described in paragraph (e); and
+- (d) either––
+  - (i) operates to guarantee liabilities of the financial institution or of a company, incorporated in and resident in New Zealand, that is a member of a wholly-owned group of companies which includes the financial institution; or
+  - (ii) operates in respect of the company's or trustees' issue of residential mortgage backed securities; and
+- (e) has interests in financial arrangements only for the sole purpose of carrying out the company's or trustees' operations described in paragraph (d)(i) or (ii); and
+- (f) has financial statements that are prepared using IFRSs and are audited
+
 **financial risk** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
 **financial statements** is defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
@@ -84158,6 +84949,11 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is defined in [section EH 36](#DLM1514902) (Other definitions) for the purposes of this Act except the provision to which paragraph (b) refers:
 - (b) is defined in [section EJ 2(6)](#DLM1515088) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
+
+**fishing quota emissions unit** means an emissions unit—
+
+- (a) transferred, under an allocation plan made under [section 74](../2002/40-climate-change-response-act-2002.md#DLM1662627) of the Climate Change Response Act 2002, to a person as an owner of individual transferable quota as defined in [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996; and
+- (b) held continuously by the person since the issue
 
 **fixed establishment**—
 
@@ -84262,7 +85058,8 @@ In this Act, unless the context requires otherwise,—
 **foreign non-dividend income** means income that is—
 
 - (a) not derived from New Zealand; and
-- (b) not dividends
+- (b) not dividends; and
+- (c) not FIF income calculated under the fair dividend rate method
 
 **foreign PIE equivalent** is defined in [section HM 3](#DLM2888706) (Foreign PIE equivalents)
 
@@ -84283,7 +85080,9 @@ In this Act, unless the context requires otherwise,—
 - (a) is withheld from an amount of income; and
 - (b) is of substantially the same nature as NRWT
 
-**forest land emissions unit** means a pre-1990 forest land emissions unit or a post-1989 forest land emissions unit
+**forest land emissions unit** means a pre-1990 forest land emissions unit, a post-1989 forest land emissions unit, or a forest sink emissions unit
+
+**forest sink emissions unit** means an emissions unit issued to a person in relation to a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 entered by the person
 
 **forester** is defined in [section EH 3(1)(c)](#DLM1514819) (Persons to whom main income equalisation scheme applies)
 
@@ -84345,8 +85144,6 @@ In this Act, unless the context requires otherwise,—
 
 **general insurance** means insurance that is not life insurance
 
-**general insurance contract** has the meaning given in IFRS 4
-
 **general limitation** means a rule described in any of [section DA 2(1) to (6)](#DLM1513558) (General limitations)
 
 **general partner**—
@@ -84380,13 +85177,6 @@ In this Act, unless the context requires otherwise,—
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
 **goods**, in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definition of **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
-
-**government screen production payment** means a payment that—
-
-- (a) is in the nature of a large budget screen production grant or New Zealand screen production incentive; and
-- (b) is authorised by the New Zealand Film Commission in relation to a company that—
-  - (i) is resident in New Zealand:
-  - (ii) has a permanent establishment in New Zealand
 
 **government stock** is defined in [section DZ 11(3)](#DLM1514234) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
@@ -84532,7 +85322,7 @@ In this Act, unless the context requires otherwise,—
 
 **home vendor mortgage** is defined in [section LZ 8](#DLM1518389) (Meaning of home vendor mortgage) for the purposes of sections [LZ 6](#DLM1518379) and LZ 7 (which relate to credits for interest on home vendor mortgages)
 
-**honorarium** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section and [schedule 4](#DLM1523257), part B (Rates of tax for schedular payments)
+**honorarium** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
 
 **household member** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 7](#DLM1517976) (Meaning of housekeeper)
 
@@ -84802,7 +85592,7 @@ In this Act, unless the context requires otherwise,—
 
 **land investment company** means a company that, in a tax year,—
 
-- (a) is not a portfolio investment entity:
+- (a) is not a portfolio investment entity; and
 - (b) on 80% or more of the days in the tax year on which the company has property with a market value of more than $100,000, 90% of that property consists of land or shares in a company that meets the description of this definition, and meets the requirements of [section HM 12](#DLM2888729) (Income sources)
 
 **land loss** is defined in [section HM 65(3)](#DLM2888857) (Use of land losses of investor classes) for the purposes of that section
@@ -84814,6 +85604,14 @@ In this Act, unless the context requires otherwise,—
 - (c) [sections FB 3 to FB 5](#DLM1516333) (which relate to the transfer of land on a settlement of relationship property)
 
 **LAQC** means a loss-attributing qualifying company as defined in [section HA 3](#DLM1517133) (Meaning of loss-attributing qualifying company)
+
+**large budget film grant** means a payment that—
+
+- (a) is in the nature of a large budget screen production grant or post-production digital and visual effects grant; and
+- (b) is made in relation to a film or television production; and
+- (c) is authorised by the New Zealand Film Commission in relation to a company that—
+  - (i) is resident in New Zealand:
+  - (ii) has a permanent establishment in New Zealand
 
 **late balance date** has the meaning given in [section YE 1(7)](#DLM1523164) (References to balance dates and years)
 
@@ -84931,6 +85729,8 @@ In this Act, unless the context requires otherwise,—
 - (c) a listed company:
 - (d) a widely-held company:
 - (e) a foreign company that is not a closely-held company
+
+**limited non-transaction shares** is defined in [section CD 34B](#DLM3226706) (Distributions to members of co-operative companies)
 
 **limited partner** means a limited partner of a limited partnership or an **overseas limited partnership** as defined in [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of the Limited Partnerships Act 2008
 
@@ -85440,7 +86240,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-Kyoto greenhouse gas unit** means a unit that is—
 
-- (a) issued by reference to the sequestration, reduction, or avoidance of emission, of human induced greenhouse gases; and
+- (a) issued by reference to the sequestration, reduction, or avoidance of emission, of human-induced greenhouse gases; and
 - (b) verified to an internationally recognised standard; and
 - (c) not an emissions unit
 
@@ -85884,10 +86684,12 @@ In this Act, unless the context requires otherwise,—
 
 **post-1989 forest land** means post-1989 forest land as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
-**post-1989 forest land emissions unit**, for a person, means an emissions unit—
+**post-1989 forest land emissions unit**, for a person, means an emissions unit transferred under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 for growing trees on post-1989 forest land—
 
-- (a) transferred to the person under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 for growing trees on post-1989 forest land; and
-- (b) held continuously by the person since the issue
+- (a) to the person and held continuously by the person from the transfer:
+- (b) to another person (the **recipient**), who at the time of the transfer is a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) with the person, and—
+  - (i) transferred by the recipient to the person, under a provision of the forestry rights agreement relating to the allocation of income or emissions units between the recipient and the person; and
+  - (ii) held continuously by the person from the transfer by the recipient
 
 **post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by [section BH 1](#DLM1512385) (Double tax agreements)
 
@@ -85895,10 +86697,15 @@ In this Act, unless the context requires otherwise,—
 
 **pre-1990 forest land** means pre-1990 forest land as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
-**pre-1990 forest land emissions unit**, for a person, means an emissions unit—
+**pre-1990 forest land emissions unit**, for a person, means an emissions unit transferred under [Part 4, subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of the Climate Change Response Act 2002 in relation to pre-1990 forest land—
 
-- (a) transferred to the person under Part 4 [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of the Climate Change Response Act 2002 in relation to pre-1990 forest land; and
-- (b) held continuously by the person since the issue
+- (a) to the person and held continuously by the person from the transfer:
+- (b) to another person (the **appointee**), as a person appointed under [section 73](../2002/40-climate-change-response-act-2002.md#DLM1662626) of that Act, and—
+  - (i) transferred by the appointee to the person, as a future owner of the pre-1990 forest land at the time of the transfer to the appointee; and
+  - (ii) held continuously by the person from the transfer by the appointee:
+- (c) to another person (the **recipient**), who at the time of the transfer is a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) with the person, and—
+  - (i) transferred by the recipient to the person, under a provision of the forestry rights agreement relating to the allocation of income or emissions units between the recipient and the person; and
+  - (ii) held continuously by the person from the transfer by the recipient
 
 **pre-1991 budget security** means a fixed-rate share, or a debenture to which [section FA 2](#DLM1516258) (Recharacterisation of certain debentures) applies, that—
 
@@ -86014,6 +86821,8 @@ In this Act, unless the context requires otherwise,—
 - (b) any return or compensation that person A receives for making the livestock available depends on the profits of the business; and
 - (c) person A participates in the profits and losses of the business; and
 - (d) if a partnership between person A and person B arises, person A is bound by the requirements of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) for third parties
+
+**projected transactions shareholding** is defined in [section CD 34B](#DLM3226706)(Distributions to members of co-operative companies)
 
 **property**,—
 
@@ -86222,8 +87031,10 @@ In this Act, unless the context requires otherwise,—
 
 **replacement forest land emissions unit** means an emissions unit acquired by a person if—
 
-- (a) the person has previously disposed of a post-1989 forest land emissions unit other than by surrender under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583); and
-- (b) the person has not since the disposal acquired another emissions unit that replaces the post-1989 forest land emissions unit
+- (a) the person has previously disposed of a post-1989 forest land emissions unit or forest sink emissions unit other than by—
+  - (i) surrender under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
+  - (ii) transfer to the Crown under a forest sink covenant under [section 67Y](../1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949; and
+- (b) the person has not since the disposal acquired another emissions unit that replaces the post-1989 forest land emissions unit or forest sink emissions unit
 
 **replacement payment**, for a returning share transfer, means a payment to a person of an amount that is—
 
@@ -86324,7 +87135,7 @@ In this Act, unless the context requires otherwise,—
 **revenue account property**, for a person, means property that—
 
 - (a) is trading stock of the person:
-- (b) if disposed of, would produce income for the person other than income under [section EE 48](#DLM1514660) (Effect of disposal or event), [FA 5](#DLM1516274) (Assets acquired or disposed of after deductions of payments under lease), or [FA 9](#DLM1516284) (Treatment when lease ends: lessee acquiring asset):
+- (b) if disposed of for valuable consideration, would produce income for the person other than income under [section EE 48](#DLM1514660) (Effect of disposal or event), [FA 5](#DLM1516274) (Assets acquired or disposed of after deductions of payments under lease), or [FA 9](#DLM1516284) (Treatment when lease ends: lessee acquiring asset):
 - (c) is an emissions unit of the person
 
 **right**, in [sections EW 32](#DLM1515313) (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and [EW 34](#DLM1515317) (Consideration in foreign currency), and in the definitions of **short-term agreement for sale and purchase** and **short-term option**,—
@@ -86343,18 +87154,6 @@ In this Act, unless the context requires otherwise,—
 **right to take timber** includes an easement or licence or right of taking profits or produce from the land to the extent to which the easement, licence, or right relates to timber
 
 **ring-fenced tax loss** means an amount referred to in [section IA 7](#DLM1517705) (Restrictions relating to ring-fenced tax losses)
-
-**RMBS special purpose vehicle** means a company or a trustee of a trust that, ignoring [section HR 9](#DLM2575743) (RMBS special purpose vehicles are transparent),––
-
-- (a) derives no exempt income; and
-- (b) has interests in New Zealand-originated residential mortgages, or in loans secured by New Zealand-originated residential mortgages, that are treated, for financial reporting purposes, by a registered bank as held by the registered bank; and
-- (c) the only provision of funds by financial arrangements relates to––
-  - (i) residential mortgage backed securities it has issued; and
-  - (ii) financial arrangements incidental to its operations; and
-- (d) has residential mortgage backed securities it has issued––
-  - (i) held by the registered bank with the intention of participating in the Reserve Bank of New Zealand's domestic liquidity operations:
-  - (ii) held by the Reserve Bank of New Zealand and accepted in that bank's domestic liquidity operations:
-  - (iii) transferred by the Reserve Bank of New Zealand, after acceptance in that bank's domestic liquidity operations, to a person who is resident in New Zealand, or who is not resident in New Zealand but is not associated with the registered bank
 
 **rolling average value** is defined in [section EZ 4(5)](#DLM1515987) (Valuation of livestock bailed or leased as at 2 September 1992) for the purposes of that section
 
@@ -86389,7 +87188,7 @@ In this Act, unless the context requires otherwise,—
 **savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which––
 
 - (a) is greater than zero; and
-- (b) does not arise wholly from the payback of a portion of a policyholder's premiums
+- (b) does not arise wholly from the payback of a some or all of a policyholder's premiums relating to life risk
 
 **schedular income** means income of any of the following types
 
@@ -87015,7 +87814,7 @@ In this Act, unless the context requires otherwise,—
 **trading stock**—
 
 - (a) is defined in [section EB 2](#DLM1514284) (Meaning of trading stock) except for the provisions to which paragraphs (b) and (d) apply:
-- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), FB 13 (Trading stock), and GC 1 to GC 3 (which relate to the sale of trading stock for inadequate consideration),—
+- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), [EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock), FB 13 (Trading stock), and GC 1 to GC 3 (which relate to the sale of trading stock for inadequate consideration),—
   - (i) includes anything produced or manufactured:
   - (ii) includes anything acquired for the purposes of manufacture or disposal:
   - (iii) includes livestock:
@@ -87023,8 +87822,12 @@ In this Act, unless the context requires otherwise,—
   - (v) includes land whose disposal would produce income under any of sections [CB 6](#DLM1512414) to CB 15 (which relate to income from land):
   - (vi) includes any thing for which expenditure is incurred and which would be trading stock if possession of it were taken:
   - (vii) does not include a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
-- (c) for the purposes of [section GC 1](#DLM1517069) (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(3):
+- (c) for the purposes of [section GC 1](#DLM1517069) (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
 - (d) in the old financial arrangements rules, is defined in [section EZ 48](#DLM1516137) (Definitions)
+
+**trading transactions** is defined in [section CD 34B](#DLM3226706) (Distributions to members of co-operative companies)
+
+**transaction shares** is defined in [section CD 34B](#DLM3226706) (Distributions to members of co-operative companies)
 
 **transfer amount** is defined in [section FB 19(3)](#DLM1516365) (Leased assets) for the purposes of that section
 
@@ -87123,7 +87926,7 @@ In this Act, unless the context requires otherwise,—
 
 **unlisted widely-held trust** means a widely-held trust the units or interests in which are not quoted on the official list of a recognised exchange
 
-**unwind** is defined in [section HR 10](#DLM2575746) (What happens when vehicle stops being RMBS special purpose vehicle?)
+**unwind** is defined in [section HR 10](#DLM2575746) (What happens when vehicle stops being financial institution special purpose vehicle?)
 
 **valuation premiums** is defined in [section EY 29(7)](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
@@ -87237,6 +88040,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **after-income tax earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax loss**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87261,8 +88065,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **capital contribution**: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 96(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **capital contribution**: inserted, on 1 April 2008, by [section 23(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **charitable or other public benefit gift**: amended (with effect on 1 April 2008), on 7 September 2010, by [section 117(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87348,9 +88154,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial asset**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(71)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial statements**: substituted, on 1 April 2010, by [section 557(73)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 117(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(75)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate share** paragraph (e): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(76)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate share** paragraph (f): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -87363,16 +88172,22 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign dividend company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(78)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company net earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(79)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign group**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(80)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **foreign non-dividend income** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **foreign non-dividend income** paragraph (c): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **foreign PIE equivalent** : inserted, on 1 April 2010, by [section 557(81)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **forest land emissions unit**: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest land unit**: inserted, on 26 September 2008, by [section 76(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **formation loss**: inserted, on 1 April 2010, by [section 557(83)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **general insurance contract**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(85)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 117(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **government screen production payment**: inserted, on 6 October 2009, by [section 557(86)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **grandparenting start day**: inserted, on 1 July 2010, by [section 557(87)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87382,6 +88197,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **honorarium**: amended (with effect on 1 April 2009), on 7 September 2010, by [section 117(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87411,8 +88227,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Kyoto unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(105)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Kyoto unit**: inserted, on 26 September 2008, by [section 76(5)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **land investment company**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **land investment company** paragraph (a): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 117(13)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **land loss**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **land provisions**: inserted, on 1 April 2010, by [section 557(107)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 117(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **large budget screen production grant**: repealed, on 1 January 2010, by [section 557(108)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lease** paragraph (d)(vii): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -87427,6 +88245,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **life fund PIE** : inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life risk**: inserted, on 1 July 2010, by [section 557(112)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life risk component**: inserted, on 1 July 2010, by [section 557(113)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **limited non-transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **limited partner**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership deduction**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87469,6 +88288,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-filing taxpayer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(130)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(131)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-Kyoto greenhouse gas unit** paragraph (a): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(18)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87558,12 +88378,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(159)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land**: inserted, on 26 September 2008, by [section 76(7)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **post-1989 forest land emissions unit**: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 117(19)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **post-1989 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(159)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(159)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land unit**: inserted, on 26 September 2008, by [section 76(7)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **post-treaty tax rate**: inserted, on 1 February 2010, by [section 118(21)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **pre-1990 forest land**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land**: inserted, on 26 September 2008, by [section 76(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **pre-1990 forest land emissions unit**: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 117(20)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **pre-1990 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: inserted, on 26 September 2008, by [section 76(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -87578,6 +88400,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **profit-related debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(170)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **projected transactions shareholding**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(21)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **proportional-stapling company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(171)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **protected family support**: repealed, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **protected family tax credit**: inserted, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -87600,6 +88423,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement ETS unit**: inserted, on 26 September 2008, by [section 76(9)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **replacement forest land emissions unit** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 118(24)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **reporting standard**: amended, on 1 April 2008, by [section 550(53)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **required interest**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(182)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87617,8 +88442,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **retirement scheme prescribed rate**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(25)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **retirement scheme prescribed rate**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **revenue account property**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(186)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **revenue account property** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(24)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **revenue account property** paragraph (b): amended, on 26 September 2008, by [section 76(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **revenue account property** paragraph (c): added, on 26 September 2008, by [section 76(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 117(25)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **RMBS special purpose vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(187)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **RMBS special purpose vehicle**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(26)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **RMBS special purpose vehicle** paragraph (c): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(26)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -87629,6 +88456,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **savings component**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **savings product policy**: substituted, on 1 July 2010, by [section 118(28)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **savings product policy**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **savings product policy** paragraph (b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 117(26)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **schedular income** paragraph (a): substituted, on 1 July 2010, by [section 557(190)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(191)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87671,12 +88499,17 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Tokelau International Trust Fund**: inserted, on 1 April 2008, by [section 550(65)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **tracking account**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(212)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tracking associate**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(213)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trading stock** paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading stock** paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(214)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading transaction**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **unwind**: amended (with effect on 1 June 2010), on 7 September 2010, by [section 117(31)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -89687,6 +90520,20 @@ accounting year , corresponding income year , early balance date , income year ,
 
 (4) *\[Repealed\]*
 
+**General conversion rates and calculation methods approved by Commissioner**
+
+(5) Despite subsection (2), the amount may be converted into New Zealand currency by applying a rate—
+
+- (a) set by the Commissioner for general use for the purposes of this section:
+- (b) calculated using a method approved by the Commissioner for general use for the purposes of this section.
+
+**Specific conversion rates and calculation methods approved by Commissioner**
+
+(6) Despite subsection (2), a person may convert the amount into New Zealand currency by applying a rate—
+
+- (a) approved by the Commissioner for use in the circumstances of the person:
+- (b) calculated using a method approved by the Commissioner for use in the circumstances of the person.
+
 amount , close of trading spot exchange rate , Commissioner , New Zealand , pay
 
 <details><summary>Amendment history</summary>
@@ -89696,6 +90543,33 @@ amount , close of trading spot exchange rate , Commissioner , New Zealand , pay
 - Section YF 1(3)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 575(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YF 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 575(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YF 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 575(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YF 1(5) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YF 1(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YF 1(6) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YF 1(6): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3228409"></a>
+
+#### YF 2 Other rules for currency conversion: approved alternatives
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a provision other than [section YF 1](#DLM1523167) provides a rate or method for currency conversion; and
+- (b) for the purposes of the provision, a person is required to convert an amount expressed in a currency other than New Zealand currency.
+
+**Representative rates**
+
+(2) The Commissioner may set a representative conversion rate that the person may use, instead of the rate or method referred to in subsection (1)(a), in converting the amount into New Zealand currency.
+
+amount , Commissioner , New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Section YF 2: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 119(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955201) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -90106,6 +90980,9 @@ If [clause 4](#DLM1523224) does not apply does not apply, the payment rate for a
 | 3 | For a person who chooses the payment rate of 0.380, the payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of the person; and |  |
 |  | (b) |  | has received a payment rate election from the person. | 0.380 |
+| 3B | For a person who chooses the payment rate of 0.390 before 1 April 2010, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.380 |
 | 4 | For a person who chooses the payment rate of 0.330, the payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of the person; and |  |
 |  | (b) |  | has received a payment rate election from the person. | 0.330 |
@@ -90134,6 +91011,7 @@ If [clause 4](#DLM1523224) does not apply does not apply, the payment rate for a
 - Schedule 1 Part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 Part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by [section 50(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 1 Part D table 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 2 item 3B: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 120(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -90141,34 +91019,33 @@ If [clause 4](#DLM1523224) does not apply does not apply, the payment rate for a
 
 #### 4 Interest: most companies
 
-The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not:
+The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a trustee or a Maori authority. However, this restriction does not apply if the trustee is a portfolio investment entity.
 
-- (a) a trustee:
-- (b) a Maori authority.
-
-**Table 3**
-
-| **Row** | **Conditions** |  | **Payment rate** |
-| --- | --- | --- | --- |
-| 1 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.33 |
-| 2 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |
-| 3 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate. | 0.38 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.38 |
-
-|  |
-| --- |
-| **How to use this table** |
-| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Table 3** |  |  |  |  |
+| **Row** | **Conditions** |  |  | **Payment rate** |
+| 1 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | has not received a payment rate election from the recipient of the interest. |  | 0.33 |
+| 2 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. |  | 0.33 |
+| 3 | The payer of the interest— |  |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
+|  | (b) | either— |  |  |
+|  |  | (i) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate; or |  |
+|  |  | (ii) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate before 1 April 2010. | 0.38 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  |  | 0.38 |
+| **How to use this table** |  |  |  |  |
+| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
+|  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 Part D clause 4: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 Part D table 3 row 3(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 Part D table 3 row 4: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -90492,13 +91369,24 @@ A contract payment that relates to a non-resident contractor’s contract activi
 
 <a id="DLM1523260"></a>
 
-### Part B Payments of company directors’ fees, examiners’ fees, or honoraria
+### Part B Payments of company directors’ fees, examiners’ fees, honoraria, and other payments
 
 <a id="DLM1523261"></a>
 
 #### 1
 
 A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a 0.33 rate of tax for each dollar of the payment.
+
+<a id="DLM3244600"></a>
+
+#### 1B
+
+A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by––
+
+- (a) a local government elected representative:
+- (b) an official of a community organisation, society, or club:
+- (c) a chair or member of a committee, board, or council:
+- (d) an official, chair, or member of a body or organisation similar to one described in paragraph (b) or (c).
 
 <a id="DLM1523262"></a>
 
@@ -90510,6 +91398,13 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 - (b) marking a candidate’s answer:
 - (c) examining a candidate orally:
 - (d) examining a candidate’s practical work or performance.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by [section 121(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 4 Part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 121(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1523264"></a>
 
@@ -90545,11 +91440,10 @@ In this part,—
 
 **cultivation contract work—**
 
-- (a) means work or services provided under a contract or arrangement on or in connection with land that is used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
-- (b) includes work or services provided—
-  - (i) under a contract or arrangement for the supply of labour, or substantially for the supply of labour:
-  - (ii) in relation to land that is intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
-- (c) does not include work or services provided by—
+- (a) means work or services provided under a contract or arrangement—
+  - (i) for the supply of labour, or substantially for the supply of labour; and
+  - (ii) on or in connection with land that is used or intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+- (b) excludes work or services provided by—
   - (i) a post-harvest facility:
   - (ii) a management entity under a formal management agreement under which the entity is responsible for payment for the work or services provided
 
@@ -90565,6 +91459,7 @@ In this part,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part C clause 2 **cultivation contract work**: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 121(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 4 Part C clause 2 **cultivation contract work**: added, on 1 April 2010, by [section 579(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 4 Part C clause 2 **horticultural contract work**: repealed, on 1 April 2010, by [section 579(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -90996,31 +91891,36 @@ The minimum tax value of a motor vehicle to which this schedule applies is $8,33
 
 The prescribed investor rate for a person who is an investor in a multi-rate PIE is set out in table 1.
 
-| **Table 1**<br>**Row** | **Conditions** |  | **Prescribed rate** |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | For a natural person who is resident in New Zealand and who, in each of the 2 income years before the relevant tax year, derives— |  |  |
-|  | (a) | $48,000 or more in taxable income: |  |
-|  | (b) | $70,000 or more in the sum of their taxable income and attributed PIE income after subtracting any attributed PIE loss. | 0.300 |
-| 2 | For a non-resident person who notifies this rate for the relevant tax year. |  | 0.300 |
+| **Table 1** |  |  |  |
+| **Row** | **Conditions** |  | **Prescribed rate** |
+| 1 | For a natural person who is resident in New Zealand, other than a person described in row 4 or 6. |  | 0.300 |
+| 2 | For a non-resident person. |  | 0.300 |
 | 3 | For a person who— |  |  |
 |  | (a) | is resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
 |  | (b) | notifies this rate for the relevant tax year. | 0.300 |
-| 4 | For a natural person who is resident in New Zealand and is not a person described in row 1 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
-|  | (a) | between $14,000 and $48,000 in taxable income; and |  |
+| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
+|  | (a) | $48,000 or less in taxable income; and |  |
 |  | (b) | $70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.210 |
 | 5 | For a person who— |  |  |
 |  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
 |  | (b) | notifies this rate for the relevant tax year. | 0.210 |
-| 6 | For a natural person who is resident in New Zealand and is not a person described in row 1 or 4 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
+| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
 |  | (a) | $14,000 or less in taxable income; and |  |
-|  | (b) | $48,000 or less in the sum of the taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.125 |
+|  | (b) | $48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.125 |
 | 7 | For a person who— |  |  |
 |  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
 |  | (b) | notifies this rate for the relevant tax year. | 0.125 |
 | 8 | For a person who is a zero-rated investor. |  | 0.000 |
-|  |  |  |  |
 | **How to use this table** |  |  |  |
-| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 1: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 122](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955210) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM2885949"></a>
 
@@ -91841,6 +92741,13 @@ s LZ 1
 - (6) The Earthquake Commission.
 - (7) Auckland Regional Holdings.
 - (8) A boutique investor class, treating interests combined under [section HM 16](#DLM2888737) as held by 1 person.
+- (9) A community trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 29 Part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 123(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186452) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM2904601"></a>
 
@@ -91849,11 +92756,17 @@ s LZ 1
 - (1) A superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563).
 - (2) The fund established by the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 - (3) A public unit trust.
-- (4) A community trust.
+- (4) *\[Repealed\]*
 - (5) A superannuation fund that—
   - (i) was in existence before 17 May 2006; and
   - (ii) would, if treated as a unit trust, meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
   - (iii) has no investor, other than its manager or trustee, who can control its investment decisions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 29 Part B item 4: repealed (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 123(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186452) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1523391"></a>
 
@@ -91970,6 +92883,8 @@ Community Action Overseas (Oxfam NZ)
 CORSO (Incorporated)
 
 Cry for the World Foundation New Zealand Humanitarian Aid Fund
+
+Cure Kids
 
 Cyclone Ofa Relief Fund
 
@@ -92117,6 +93032,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32: amended, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Childfund New Zealand Limited**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Christian Children's Fund of New Zealand Limited (CCFNZ)**: repealed, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 32 **Cure Kids**: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 124(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546376) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 32 **Hamlin Charitable Fistula Hospitals Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Hope Foundation Development Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Hope International Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -110113,11 +111029,351 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
+**Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010**
+
+2010-09-07
+
+see section 2
+
+<a id="DLM3254118"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300).
+
+<a id="DLM3254120"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 195(2) is treated as coming into force on 24 May 1999.
+
+(3) Section 198 is treated as coming into force on 21 December 2004.
+
+(4) Section 192 is treated as coming into force on 1 January 2005.
+
+(5) Sections 199, 202, 207(1) and (3), 208, and 211(1) and (3) are treated as coming into force on 1 April 2005.
+
+(6) Sections 200, 201, and 207(2) are treated as coming into force on 1 April 2007.
+
+(7) Sections 66, 131, 134, 135, 170, 204, 205, and 206 are treated as coming into force on 1 October 2007.
+
+(8) Sections 197 and 203 are treated as coming into force on 19 December 2007.
+
+(9) Sections 5, 10, 11, 17, 25, 26, 27, 30, 31, 36, 37, 38, 42, 52, 53, 54, 55, 57, 58, 59, 60, 61, , 63, 64, 65, 75, 81, 82, 83, 84, 86, 87, 89, 90, 92, 95, 97, 98, 99, 100, 105,106, 107, 108, 112, 116, 117(2), (4), (5), (8), (10), (23), (28), and (33), 118, 119, 121(1), (2), and (4), 127, 128, 130(1) to (3), 136, 138, 145, 195(5), and 211(2) and (4) are treated as coming into force on 1 April 2008.
+
+(10) Section 195(4) is treated as coming into force on 1 July 2008.
+
+(11) Section 56 is treated as coming into force on 26 September 2008.
+
+(12) Sections 6(1), (2), (3), and (5)(b), 20, 21, 28(1) and (5)(b) and 117(9), (18), (22), and (24) are treated as coming into force on 1 January 2009.
+
+(13) Section 117(12) is treated as coming into force on 1 April 2009.
+
+(14) Sections 43, 44, 103, 104, 109, 110, and 149(1) are treated as coming into force on 30 June 2009.
+
+(15) Sections 178, 179, and 180 are treated as coming into force on 7 October 2009.
+
+(16) Section 14 is treated as coming into force on 31 December 2009.
+
+(17) Sections 23, 32 to 35, 117(11) and (14), and 126(3) are treated as coming into force on 1 January 2010.
+
+(18) Sections 101 and 102 are treated as coming into force on 1 March 2010.
+
+(19) Sections 7, 8, 9, 19, 24, 67, 70, 72(3) and (4), 73, 74, 80, 91, 93, 113, 115, 117(13), (15), (19), (20), (21), (29), and (34), 120, 121(3), 122, 123, 124, 126(6), 129, 130(4) and (5), 137, and 186 are treated as coming into force on 1 April 2010.
+
+(20) Sections 76, 77, 78, 79, and 117(6), (25), and (31) are treated as coming into force on 1 June 2010.
+
+(21) Sections 6(4) and (5)(a), 18, 22, 28(2), (3), (4), and (5)(a), 29, 45, 46, 47, 48, 49, 50, 85, 117(7), (26), and (35), 189(3), and 191 are treated as coming into force on 1 July 2010.
+
+(22) Sections 39 to 41 and 51 come into force on 26 September 2010.
+
+(23) Sections 69, 71, 72(1) and (2), and 111 come into force on 1 October 2010.
+
+(24) Sections 12, 16, 68, 88, 96, 114, 117(16), (27), (30), and (32), 132, 133, and 173 come into force on 1 April 2011.
+
+(25) Sections 13, 94, 117(3) and (17), 176(1) and (3), 183, 184, 188, and 189(1), (2), (4), and (5) come into force on the first day of the second month after the month in which the Governments of Australia and New Zealand exchange notes, as provided by clause 21 of the Arrangement between them on trans-Tasman retirement savings portability.
+
+## Part 2 Amendments to Income Tax Act 2007
+
+<a id="DLM3254124"></a>
+
+#### 17 Benefits provided to employees who are shareholders or investors
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2008–09 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person and an income year in relation to a tax position taken for the income year by the person—
+  - (i) in the period from 1 April 2008 to the date of the Royal assent of this Act; and
+  - (ii) in a return of income, an FBT return, or a GST return filed before the date of the Royal assent of this Act; and
+  - (iii) relying upon section CX 17(4) as it was before the amendment made by subsection (1).
+
+<a id="DLM3254127"></a>
+
+#### 27 Apportionment on disposal of business assets that include trading stock
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2008–09 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person and an income year in relation to a tax position taken by the person—
+  - (i) in a return of income filed before 28 October 2009; and
+  - (ii) relating to an apportionment of an amount on a disposal of trading stock and other assets; and
+  - (iii) relying on section EB 24(1) as it was before the amendment made by subsection (1).
+
+<a id="DLM3254130"></a>
+
+#### 42 Meaning of controlled foreign company
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2008–09 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person in relation to a tax position taken by the person—
+  - (i) before 19 November 2009; and
+  - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
+
+<a id="DLM3254132"></a>
+
+#### 45 Part-year tax calculations
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) Subsections (1) to (3) apply––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254137"></a>
+
+#### 46 Outstanding claims reserving amount: non-participation policies not annuities
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254138"></a>
+
+#### 47 Premium smoothing reserving amount: non-participation policies not annuities
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254139"></a>
+
+#### 48 Unearned premium reserving amount: non-participation policies not annuities
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254140"></a>
+
+#### 49 Capital guarantee reserving amount: non-participation policies not annuities
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254141"></a>
+
+#### 50 Transitional adjustments: life risk
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) *Amendment(s) incorporated in the Act(s).*
+
+(5) *Amendment(s) incorporated in the Act(s).*
+
+(6) *Amendment(s) incorporated in the Act(s).*
+
+(7) *Amendment(s) incorporated in the Act(s).*
+
+(8) *Amendment(s) incorporated in the Act(s).*
+
+(9) *Amendment(s) incorporated in the Act(s).*
+
+(10) *Amendment(s) incorporated in the Act(s).*
+
+(11) *Amendment(s) incorporated in the Act(s).*
+
+(12) *Amendment(s) incorporated in the Act(s).*
+
+(13) *Amendment(s) incorporated in the Act(s).*
+
+(14) *Amendment(s) incorporated in the Act(s).*
+
+(15) *Amendment(s) incorporated in the Act(s).*
+
+(16) *Amendment(s) incorporated in the Act(s).*
+
+(17) Subsections (1) to (15) apply––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254169"></a>
+
+#### 54 Disposals of trading stock at below market value
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1)—
+
+- (a) applies for the 2008–09 and later income years, except if paragraph (b) applies:
+- (b) does not apply for a person and an income year in relation to a tax position taken by the person—
+  - (i) in a return of income filed before 28 October 2009; and
+  - (ii) relating to a disposal of trading stock; and
+  - (iii) relying on section GC 1 as it was before the replacement made by subsection (1).
+
+<a id="DLM3254175"></a>
+
+#### 89 Limitation on deductions
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) Subsections (2) and (3)—
+
+- (a) apply for the 2008–09 and later income years, except if paragraph (b) applies:
+- (b) do not apply for a person and an income year after the 2007–08 income year in relation to a tax position for the income year taken by the person—
+  - (i) before 19 November 2009; and
+  - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
+
+<a id="DLM3254180"></a>
+
+#### 117 Definitions
+
+(1) This section amends [section YA 1](#DLM1520575).
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) After the definition of **Australian approved deposit fund**, the following is inserted:
+
+> **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
+
+.
+
+(4) *Amendment(s) incorporated in the Act(s).*
+
+(5) *Amendment(s) incorporated in the Act(s).*
+
+(6) *Amendment(s) incorporated in the Act(s).*
+
+(7) *Amendment(s) incorporated in the Act(s).*
+
+(8) *Amendment(s) incorporated in the Act(s).*
+
+(9) *Amendment(s) incorporated in the Act(s).*
+
+(10) *Amendment(s) incorporated in the Act(s).*
+
+(11) *Amendment(s) incorporated in the Act(s).*
+
+(12) *Amendment(s) incorporated in the Act(s).*
+
+(13) *Amendment(s) incorporated in the Act(s).*
+
+(14) *Amendment(s) incorporated in the Act(s).*
+
+(15) *Amendment(s) incorporated in the Act(s).*
+
+(16) In the definition of **member**, paragraph (b) is repealed.
+
+(17) In the definition of **member credit contribution**, after paragraph (a)(iii), the following is added:
+
+> - (iv) a superannuation contribution that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme:
+
+.
+
+(18) *Amendment(s) incorporated in the Act(s).*
+
+(19) *Amendment(s) incorporated in the Act(s).*
+
+(20) *Amendment(s) incorporated in the Act(s).*
+
+(21) *Amendment(s) incorporated in the Act(s).*
+
+(22) *Amendment(s) incorporated in the Act(s).*
+
+(23) *Amendment(s) incorporated in the Act(s).*
+
+(24) *Amendment(s) incorporated in the Act(s).*
+
+(25) *Amendment(s) incorporated in the Act(s).*
+
+(26) *Amendment(s) incorporated in the Act(s).*
+
+(27) The definition of **significant financial hardship** is repealed.
+
+(28) *Amendment(s) incorporated in the Act(s).*
+
+(29) *Amendment(s) incorporated in the Act(s).*
+
+(30) In the definition of **trust rules**, paragraph (a) is repealed.
+
+(31) *Amendment(s) incorporated in the Act(s).*
+
+(32) The definition of **withdrawal** is repealed.
+
+(33) Subsections (2), (5), (8), (23), and (28) apply for the 2008–09 and later income years.
+
+(34) Subsection (13) applies for the 2010–11 and later income years.
+
+(35) Subsection (26) applies––
+
+- (a) on and after 1 July 2010, except if paragraph (b) applies:
+- (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
+
+<a id="DLM3254339"></a>
+
+#### 121 Schedule 4––Rates of tax for schedular payments
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+(4) Subsection (2) applies to a payment for work and services made in the 2008–09 and later income years, other than a payment––
+
+- (a) for work or services performed before the day that this Act receives the Royal assent; and
+- (b) from which the payer is not obliged to withhold an amount of tax, ignoring subsection (2).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -110126,6 +111382,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 5–11](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101), [14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323), [15](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955105), [17–38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106), [42–50](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546332), [52–67](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955133),[70](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955154), [72(3), (4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155), [73–87](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337), [89–93](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341), [95](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343), [97–110](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955166), [112](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348), [113](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186439), [115](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178), [116](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179), [117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349), [118–124](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220)
 
