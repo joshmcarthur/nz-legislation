@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2010
+**Version as at:** 8 September 2010
 
 **Assent:** 20 December 1989
 
@@ -96,7 +96,7 @@ Title *\[Repealed\]*
 
 **financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
-- (a) a life insurance company, being a company as defined in [section 2](../1908/105-life-insurance-act-1908.md#DLM169550) of the Life Insurance Act 1908; and includes any branch, division, or office of that company; and
+- (a) an insurer that issues, or is liable under, life policies within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010; and includes any branch, division, or office of that insurer; and
 - (b) a building society as defined in [section 2](../1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965; and
 - (c) a registered bank; and
 - (d) a specified person or class of persons (including a body or bodies of persons, whether incorporated or not) who is or are declared by the Governor-General, by Order in Council, to be a financial institution or institutions for the purposes of this Act
@@ -121,6 +121,8 @@ Title *\[Repealed\]*
 
 - (a) in the case of an overseas person that is a body corporate, the country in which that body is incorporated:
 - (b) in the case of an overseas person that is an unincorporated body, the country in which that body has its head office or principal place of business
+
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
@@ -243,11 +245,13 @@ Title *\[Repealed\]*
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **director**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **disclosure statement**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **financial institution** paragraph (a): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **holding company**: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **licensed insurer**: inserted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) **net income**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **New Zealand chief executive officer**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -766,7 +770,7 @@ Every financial institution commits an offence against this Act if, without lawf
 
 #### 39 Powers
 
-Without limiting [section 5](#DLM199886) or any other provision of this Act, the Bank has power, whether in New Zealand or elsewhere, to—
+Without limiting [section 5](#DLM199886) or any other provision of this Act or the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the Bank has power, whether in New Zealand or elsewhere, to—
 
 - (a) carry on the business of banking:
 - (b) issue securities:
@@ -774,6 +778,12 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - (d) if the Bank ceases to carry out any function, make provision, whether or not it is in the Bank's interest to do so, for the benefit of employees of the Bank, or former employees, or their dependants:
 - (e) enter into agreements or arrangements and obtain assurances necessary or desirable for carrying out its functions and exercising its powers:
 - (f) carry on any business or exercise any powers, not inconsistent with any other function of the Bank, which can be conveniently carried on, or exercised in conjunction with its functions and the exercise of its powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM200029"></a>
 
@@ -793,14 +803,20 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 
 #### 41 Duties of Governor
 
-(1) It is the duty of the Governor to ensure that the Bank carries out the functions imposed on it by this Act and the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(1) It is the duty of the Governor to ensure that the Bank carries out the functions imposed on it by—
 
-(2) The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not by this Act, or the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), required to be dealt with by the Board.
+- (a) this Act; and
+- (b) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); and
+- (c) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
+
+(2) The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not by this Act, or either of the following Acts, required to be dealt with by the Board:
+
+- (a) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+- (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 41(2): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 41: substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -850,7 +866,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 (1) No person shall be appointed or reappointed, or continue to hold office, as Governor, Deputy Governor, or a Deputy Governor, if that person—
 
 - (a) is a member of Parliament; or
-- (b) is an employee of a registered bank or of a deposit taker as defined in [section 157C](#DLM1607346); or
+- (b) is an employee of a registered bank or of a deposit taker as defined in [section 157C](#DLM1607346) or of a licensed insurer; or
 - (c) is 70 years of age or over; or
 - (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
 - (e) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
@@ -865,6 +881,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 
 <details><summary>Amendment history</summary>
 
+- Section 46(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 46(1)(b): amended, on 10 September 2008, by [section 11](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411004) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 46(1)(d): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 46(1)(h): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
@@ -946,7 +963,7 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 - (h) that the Governor, except as provided in his or her conditions of employment, has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346) or a licensed insurer; or
   - (iv) had an interest in a bank carrying on business outside New Zealand; or
 - (i) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty or misconduct.
 
@@ -954,6 +971,7 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 <details><summary>Amendment history</summary>
 
+- Section 49(2)(h)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 49(2)(h)(iii): amended, on 10 September 2008, by [section 12](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411005) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
@@ -972,7 +990,7 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 - (d) except as provided in his or her conditions of employment, has, while holding office as Deputy Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346) or a licensed insurer; or
   - (iv) had an interest in a bank carrying on business outside New Zealand.
 
 (3) If a person who holds office as the Deputy Governor or as a Deputy Governor is removed from office under this section, that person shall, unless that person's conditions of employment provide for that person to cease to be employed as an officer of the Bank in the event of removal from office of Deputy Governor under this section, continue to be employed by the Bank.
@@ -980,6 +998,7 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 <details><summary>Amendment history</summary>
 
 - Section 50(2)(a): repealed, on 21 August 2003, by [section 5](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202111) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 50(2)(d)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 50(2)(d)(iii): amended, on 10 September 2008, by [section 13](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411006) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
@@ -999,7 +1018,10 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 (4) A Deputy Governor who is not the Deputy Chief Executive and any officer of the Bank who purports to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-(5) Subject to any general or special directions given or conditions attached by the Governor, any person to whom any powers or functions are delegated under this section may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act or under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), and not by delegation.
+(5) Subject to any general or special directions given or conditions attached by the Governor, any person to whom any powers or functions are delegated under this section may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act or under either of the following Acts, and not by delegation:
+
+- (a) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+- (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
 (6) A delegation under this section may be revoked at any time.
 
@@ -1007,14 +1029,17 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 (8) Any such delegation, until it is revoked, shall continue in force according to its tenor, notwithstanding that the Governor who made it may have ceased to hold office.
 
-(9) To avoid doubt, the Governor's functions and powers include his or her functions and powers under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(9) To avoid doubt, the Governor's functions and powers include his or her functions and powers under the following Acts:
+
+- (a) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+- (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
 1964 No 134 s 18(3), (4)
 
 <details><summary>Amendment history</summary>
 
-- Section 51(5): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 51(9): added, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 51(5): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 51(9): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -1053,7 +1078,7 @@ There shall be a board of directors of the Bank.
 - (f) that the Governor, except as provided in his or her conditions of employment has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346) or a licensed insurer; or
   - (iv) had an interest in a bank carrying on business outside New Zealand; or
 - (g) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct,—
 
@@ -1062,6 +1087,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(a): substituted, on 10 September 2008, by [section 14(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(3)(f)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 53(3)(f)(iii): amended, on 10 September 2008, by [section 14(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
@@ -1156,7 +1182,7 @@ In considering the appointment or reappointment of a person to the office of non
 No person shall be appointed, or reappointed, to the office of non-executive director of the Bank, or hold that office, if that person—
 
 - (a) is a member of Parliament; or
-- (b) is an employee of a registered bank; or
+- (b) is an employee of a registered bank or a licensed insurer; or
 - (c) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
 - (d) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (e) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
@@ -1169,6 +1195,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 <details><summary>Amendment history</summary>
 
+- Section 58(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 58(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 58(g): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -1833,7 +1860,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 #### 68A Trans-Tasman co-operation
 
-(1) When performing functions or duties or exercising powers under this Part, the Bank must—
+(1) When performing functions or duties or exercising powers under this Part or the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the Bank must—
 
 - (a) support prescribed Australian financial authorities in meeting their statutory responsibilities relating to prudential regulation and financial system stability in Australia; and
 - (b) to the extent reasonably practicable, avoid any action that is likely to have detrimental effect on financial system stability in Australia.
@@ -1849,6 +1876,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 <details><summary>Amendment history</summary>
 
 - Section 68A: inserted, on 15 December 2006, by [section 6](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385203) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 68A(1): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -6973,8 +7001,8 @@ The purpose of the 3 accountability documents required under this Part is as fol
 
 (1) The Bank must—
 
-- (a) assess the expected regulatory impacts of any policy that it intends to adopt under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575); and
-- (b) assess the regulatory impacts of the policies adopted and applied under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575) at intervals appropriate to the nature of the policy being assessed; and
+- (a) assess the expected regulatory impacts of any policy that it intends to adopt under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575) and under the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100); and
+- (b) assess the regulatory impacts of the policies adopted and applied under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575) and under the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) at intervals appropriate to the nature of the policy being assessed; and
 - (c) give reports on the assessments to the Minister.
 
 (2) Subsection (1) does not apply in respect of any policy that is of a minor or technical nature.
@@ -6993,6 +7021,8 @@ The purpose of the 3 accountability documents required under this Part is as fol
 <details><summary>Amendment history</summary>
 
 - Section 162AB: inserted, on 10 September 2008, by [section 22](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106343) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162AB(1)(a): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 162AB(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -8198,7 +8228,7 @@ An application for registration as a registered bank under the principal Act tha
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 8 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -8238,6 +8268,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 [Reserve Bank of New Zealand Amendment Act 2009](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474000) (2009 No 53)
 
