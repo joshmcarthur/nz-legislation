@@ -9,9 +9,9 @@ assent: "1997-12-17"
 
 # Adoption (Intercountry) Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/109-adoption-intercountry-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/109/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/109-adoption-intercountry-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/109/en/2010-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 8 September 2010
 
 **Assent:** 17 December 1997
 
@@ -93,7 +93,7 @@ Subject to the provisions of this Act, the provisions of the Convention have the
 
 (1) The chief executive is the New Zealand Central Authority for the purposes of the Convention.
 
-(2) The chief executive has all the duties, may exercise all the powers, and must perform all the functions, that a Central Authority has under the Convention.
+(2) The chief executive has all the duties, may exercise all the powers, and must perform all the functions that a Central Authority has under the Convention.
 
 (3) The chief executive may not be made subject to any order to pay costs relating to adoptions in relation to the exercise or performance, by the chief executive, of any of the chief executive’s duties, powers, or functions as the New Zealand Central Authority.
 
@@ -192,11 +192,12 @@ The New Zealand Central Authority may authorise a body accredited under Chapter 
 
 (2) Every New Zealand accredited body that prepares or receives a report under paragraph 1 of Article 16 of the Convention must give a copy to the New Zealand Central Authority.
 
-(3) A person who is adopted in accordance with the Convention may make an information privacy request under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) for information concerning the person’s origin, notwithstanding that the person may not be a New Zealand citizen or a permanent resident of New Zealand or an individual who is in New Zealand, and [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act is to be read subject to this subsection.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 13(3): repealed, on 8 September 2010, by [section 12](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362836) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
 
 </details>
 
@@ -475,7 +476,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 *Amendment(s) incorporated in the [Act(s)](../1977/61-citizenship-act-1977.md#DLM443820)*.
 
-### Amendment to Births, Deaths, And Marriages Registration Act 1995
+### Amendment to Births, Deaths, and Marriages Registration Act 1995
 
 <a id="DLM423068"></a>
 
@@ -924,7 +925,7 @@ Done at The Hague, on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ \*, in the En
 
 ### 1 General
 
-This is a reprint of the Adoption (Intercountry) Act 1997. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Adoption (Intercountry) Act 1997. The reprint incorporates all the amendments to the Act as at 8 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -964,6 +965,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113): [section 12](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362836)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
