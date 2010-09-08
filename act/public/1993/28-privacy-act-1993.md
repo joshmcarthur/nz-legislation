@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2010-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2010-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2010
+**Version as at:** 8 September 2010
 
 **Assent:** 17 May 1993
 
@@ -21,9 +21,9 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 This Act is administered in the Ministry of Justice.
 
-An Act to promote and protect individual privacy in general accordance with the Recommendation of the Council of the Organisation for Economic Co-operation and Development Concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data, and, in particular,—
+An Act to promote and protect individual privacy in general accordance with the Recommendation of the Council of the Organisation for Economic Co-operation and Development Concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data, and, in particular,
 
-- (a) to establish certain principles with respect to—
+- (a) to establish certain principles with respect to
   - (i) the collection, use, and disclosure, by public and private sector agencies, of information relating to individuals; and
   - (ii) access by each individual to information relating to that individual and held by public and private sector agencies; and
 - (b) to provide for the appointment of a Privacy Commissioner to investigate complaints about interferences with individual privacy; and
@@ -45,14 +45,14 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 #### 2 Interpretation
 
-(1) In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,
 
 **action** includes failure to act; and also includes any policy or practice
 
-**agency**—
+**agency**
 
 - (a) means any person or body of persons, whether corporate or unincorporate, and whether in the public sector or the private sector; and, for the avoidance of doubt, includes a Department; but
-- (b) does not include—
+- (b) does not include
   - (i) the Sovereign; or
   - (ii) the Governor-General or the Administrator of the Government; or
   - (iii) the House of Representatives; or
@@ -79,7 +79,7 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **Director of Human Rights Proceedings** means the Director of Human Rights Proceedings or alternate Director of Human Rights Proceedings appointed under [section 20A](82-human-rights-act-1993.md#DLM304432) of the Human Rights Act 1993
 
-**document** means a document in any form; and includes—
+**document** means a document in any form; and includes
 
 - (a) any writing on any material:
 - (b) any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
@@ -87,7 +87,7 @@ An Act to promote and protect individual privacy in general accordance with the 
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**enactment** means any provision of—
+**enactment** means any provision of
 
 - (a) any Act of Parliament; or
 - (b) any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council
@@ -104,26 +104,26 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **information privacy request** has the meaning given to it by [section 33](#DLM297093)
 
-**intelligence organisation** means—
+**intelligence organisation** means
 
 - (a) the New Zealand Security Intelligence Service; and
 - (b) the Government Communications Security Bureau
 
 **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
-**local authority**—
+**local authority**
 
 - (a) means a local authority or public body named or specified in [Schedule 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) of the Local Government Official Information and Meetings Act 1987; and
-- (b) includes—
+- (b) includes
   - (i) any committee or subcommittee or standing committee or special committee or joint standing committee or joint special committee which the local authority is empowered to appoint under its standing orders or rules of procedure or under any enactment or Order in Council constituting the local authority or regulating its proceedings; and
   - (ii) a committee of the whole local authority
 
 **Minister** means a Minister of the Crown in his or her official capacity
 
-**news activity** means—
+**news activity** means
 
 - (a) the gathering of news, or the preparation or compiling of articles or programmes of or concerning news, observations on news, or current affairs, for the purposes of dissemination to the public or any section of the public:
-- (b) the dissemination, to the public or any section of the public, of any article or programme of or concerning—
+- (b) the dissemination, to the public or any section of the public, of any article or programme of or concerning
   - (i) news:
   - (ii) observations on news:
   - (iii) current affairs
@@ -132,19 +132,19 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **Ombudsman** means an Ombudsman appointed under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
-**organisation**—
+**organisation**
 
-- (a) means—
+- (a) means
   - (i) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975; and
   - (ii) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982; and
-- (b) includes—
+- (b) includes
   - (i) the Office of the Clerk of the House of Representatives:
   - (ii) an intelligence organisation
 
-**permanent resident of New Zealand** means a person who—
+**permanent resident of New Zealand** means a person who
 
 - (a) resides in New Zealand; and
-- (b) is not—
+- (b) is not
   - (i) a person to whom [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 applies; or
   - (ii) a person obliged, by or pursuant to that Act, to leave New Zealand immediately or within a specified time; or
   - (iii) deemed for the purposes of that Act to be in New Zealand unlawfully
@@ -155,10 +155,10 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **public register privacy principle** has the meaning given to it in [section 58](#DLM297424)
 
-**public sector agency**—
+**public sector agency**
 
 - (a) means an agency that is a Minister, a Department, an organisation, or a local authority; and
-- (b) includes any agency that is an unincorporated body (being a board, council, committee, or other body)—
+- (b) includes any agency that is an unincorporated body (being a board, council, committee, or other body)
   - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any public sector agency within the meaning of paragraph (a); and
   - (ii) which is so established in accordance with the provisions of any enactment or by any such public sector agency
 
@@ -168,19 +168,19 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **responsible Minister** means the Minister of Justice
 
-**statutory officer** means a person—
+**statutory officer** means a person
 
 - (a) holding or performing the duties of an office established by an enactment; or
 - (b) performing duties expressly conferred on that person by virtue of that person's office by an enactment
 
-**unique identifier** means an identifier—
+**unique identifier** means an identifier
 
 - (a) that is assigned to an individual by an agency for the purposes of the operations of the agency; and
-- (b) that uniquely identifies that individual in relation to that agency;—
+- (b) that uniquely identifies that individual in relation to that agency;
 
 but, for the avoidance of doubt, does not include an individual's name used to identify that individual
 
-**working day** means any day of the week other than—
+**working day** means any day of the week other than
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
@@ -214,15 +214,15 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 
 (3) Nothing in subsection (1) applies in respect of any information that any officer or employee or member of any agency (not being a public sector agency) would not hold but for that person's membership of, or connection with, any other agency, except where that membership or connection is in that person's capacity as an officer or an employee or a member of that first-mentioned agency.
 
-(4) For the purposes of this Act, where an agency holds information—
+(4) For the purposes of this Act, where an agency holds information
 
 - (a) solely as agent; or
 - (b) for the sole purpose of safe custody; or
-- (c) for the sole purpose of processing the information on behalf of another agency,—
+- (c) for the sole purpose of processing the information on behalf of another agency,
 
 and does not use or disclose the information for its own purposes, the information shall be deemed to be held by the agency on whose behalf that information is so held or, as the case may be, is so processed.
 
-1982 No 156 [s 2(2)–(4)](../1982/156-official-information-act-1982.md#DLM64790)
+1982 No 156 [s 2(2)(4)](../1982/156-official-information-act-1982.md#DLM64790)
 
 <a id="DLM297035"></a>
 
@@ -254,7 +254,7 @@ The information privacy principles are as follows:
 
 **Principle 1 Purpose of collection of personal information**
 
-Personal information shall not be collected by any agency unless—
+Personal information shall not be collected by any agency unless
 
 - (a) the information is collected for a lawful purpose connected with a function or activity of the agency; and
 - (b) the collection of the information is necessary for that purpose.
@@ -263,34 +263,34 @@ Personal information shall not be collected by any agency unless—
 
 (1) Where an agency collects personal information, the agency shall collect the information directly from the individual concerned.
 
-(2) It is not necessary for an agency to comply with subclause (1) if the agency believes, on reasonable grounds,—
+(2) It is not necessary for an agency to comply with subclause (1) if the agency believes, on reasonable grounds,
 
 - (a) that the information is publicly available information; or
 - (b) that the individual concerned authorises collection of the information from someone else; or
 - (c) that non-compliance would not prejudice the interests of the individual concerned; or
-- (d) that non-compliance is necessary—
+- (d) that non-compliance is necessary
   - (i) to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) for the enforcement of a law imposing a pecuniary penalty; or
   - (iii) for the protection of the public revenue; or
   - (iv) for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or
 - (e) that compliance would prejudice the purposes of the collection; or
 - (f) that compliance is not reasonably practicable in the circumstances of the particular case; or
-- (g) that the information—
+- (g) that the information
   - (i) will not be used in a form in which the individual concerned is identified; or
   - (ii) will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or
 - (h) That the collection of the information is in accordance with an authority granted under [section 54](#DLM297419).
 
 **Principle 3 Collection of information from subject**
 
-(1) Where an agency collects personal information directly from the individual concerned, the agency shall take such steps (if any) as are, in the circumstances, reasonable to ensure that the individual concerned is aware of—
+(1) Where an agency collects personal information directly from the individual concerned, the agency shall take such steps (if any) as are, in the circumstances, reasonable to ensure that the individual concerned is aware of
 
 - (a) the fact that the information is being collected; and
 - (b) the purpose for which the information is being collected; and
 - (c) the intended recipients of the information; and
-- (d) the name and address of—
+- (d) the name and address of
   - (i) the agency that is collecting the information; and
   - (ii) the agency that will hold the information; and
-- (e) if the collection of the information is authorised or required by or under law,—
+- (e) if the collection of the information is authorised or required by or under law,
   - (i) the particular law by or under which the collection of the information is so authorised or required; and
   - (ii) whether or not the supply of the information by that individual is voluntary or mandatory; and
 - (f) the consequences (if any) for that individual if all or any part of the requested information is not provided; and
@@ -300,35 +300,35 @@ Personal information shall not be collected by any agency unless—
 
 (3) An agency is not required to take the steps referred to in subclause (1) in relation to the collection of information from an individual if that agency has taken those steps in relation to the collection, from that individual, of the same information or information of the same kind, on a recent previous occasion.
 
-(4) It is not necessary for an agency to comply with subclause (1) if the agency believes, on reasonable grounds,—
+(4) It is not necessary for an agency to comply with subclause (1) if the agency believes, on reasonable grounds,
 
 - (a) that non-compliance is authorised by the individual concerned; or
 - (b) that non-compliance would not prejudice the interests of the individual concerned; or
-- (c) that non-compliance is necessary—
+- (c) that non-compliance is necessary
   - (i) to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) for the enforcement of a law imposing a pecuniary penalty; or
   - (iii) for the protection of the public revenue; or
   - (iv) for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or
 - (d) that compliance would prejudice the purposes of the collection; or
 - (e) that compliance is not reasonably practicable in the circumstances of the particular case; or
-- (f) that the information—
+- (f) that the information
   - (i) will not be used in a form in which the individual concerned is identified; or
   - (ii) will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned.
 
 **Principle 4 Manner of collection of personal information**
 
-Personal information shall not be collected by an agency—
+Personal information shall not be collected by an agency
 
 - (a) by unlawful means; or
-- (b) by means that, in the circumstances of the case,—
+- (b) by means that, in the circumstances of the case,
   - (i) are unfair; or
   - (ii) intrude to an unreasonable extent upon the personal affairs of the individual concerned.
 
 **Principle 5 Storage and security of personal information**
 
-An agency that holds personal information shall ensure—
+An agency that holds personal information shall ensure
 
-- (a) that the information is protected, by such security safeguards as it is reasonable in the circumstances to take, against—
+- (a) that the information is protected, by such security safeguards as it is reasonable in the circumstances to take, against
   - (i) loss; and
   - (ii) access, use, modification, or disclosure, except with the authority of the agency that holds the information; and
   - (iii) other misuse; and
@@ -336,7 +336,7 @@ An agency that holds personal information shall ensure—
 
 **Principle 6 Access to personal information**
 
-(1) Where an agency holds personal information in such a way that it can readily be retrieved, the individual concerned shall be entitled—
+(1) Where an agency holds personal information in such a way that it can readily be retrieved, the individual concerned shall be entitled
 
 - (a) to obtain from the agency confirmation of whether or not the agency holds such personal information; and
 - (b) to have access to that information.
@@ -347,7 +347,7 @@ An agency that holds personal information shall ensure—
 
 **Principle 7 Correction of personal information**
 
-(1) Where an agency holds personal information, the individual concerned shall be entitled—
+(1) Where an agency holds personal information, the individual concerned shall be entitled
 
 - (a) to request correction of the information; and
 - (b) to request that there be attached to the information a statement of the correction sought but not made.
@@ -370,42 +370,42 @@ An agency that holds personal information shall not keep that information for lo
 
 **Principle 10 Limits on use of personal information**
 
-An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,—
+An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,
 
 - (a) that the source of the information is a publicly available publication; or
 - (b) that the use of the information for that other purpose is authorised by the individual concerned; or
-- (c) that non-compliance is necessary—
+- (c) that non-compliance is necessary
   - (i) to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) for the enforcement of a law imposing a pecuniary penalty; or
   - (iii) for the protection of the public revenue; or
   - (iv) for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or
-- (d) that the use of the information for that other purpose is necessary to prevent or lessen a serious and imminent threat to—
+- (d) that the use of the information for that other purpose is necessary to prevent or lessen a serious and imminent threat to
   - (i) public health or public safety; or
   - (ii) the life or health of the individual concerned or another individual; or
 - (e) that the purpose for which the information is used is directly related to the purpose in connection with which the information was obtained; or
-- (f) that the information—
+- (f) that the information
   - (i) is used in a form in which the individual concerned is not identified; or
   - (ii) is used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or
 - (g) that the use of the information is in accordance with an authority granted under [section 54](#DLM297419).
 
 **Principle 11 Limits on disclosure of personal information**
 
-An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,—
+An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,
 
 - (a) that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or
 - (b) that the source of the information is a publicly available publication; or
 - (c) that the disclosure is to the individual concerned; or
 - (d) that the disclosure is authorised by the individual concerned; or
-- (e) that non-compliance is necessary—
+- (e) that non-compliance is necessary
   - (i) to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) for the enforcement of a law imposing a pecuniary penalty; or
   - (iii) for the protection of the public revenue; or
   - (iv) for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or
-- (f) that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to—
+- (f) that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to
   - (i) public health or public safety; or
   - (ii) the life or health of the individual concerned or another individual; or
 - (g) that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or
-- (h) that the information—
+- (h) that the information
   - (i) is to be used in a form in which the individual concerned is not identified; or
   - (ii) is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or
 - (i) that the disclosure of the information is in accordance with an authority granted under [section 54](#DLM297419).
@@ -426,7 +426,7 @@ An agency that holds personal information shall not disclose the information to 
 - Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 12(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 6 principle 12(2): amended, on 1April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
 - Section 6 principle 12(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -437,18 +437,18 @@ An agency that holds personal information shall not disclose the information to 
 
 (1) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision that is contained in any enactment and that authorises or requires personal information to be made available.
 
-(2) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision that is contained in any other Act of Parliament and that—
+(2) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision that is contained in any other Act of Parliament and that
 
 - (a) imposes a prohibition or restriction in relation to the availability of personal information; or
 - (b) regulates the manner in which personal information may be obtained or made available.
 
-(3) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision—
+(3) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision
 
-- (a) that is contained in any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council and in force—
+- (a) that is contained in any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council and in force
   - (i) in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in [section 2(1)](#DLM296645)) that is established for the purposes of assisting or advising, or performing functions connected with, a Department, a Minister, or an organisation, immediately before 1 July 1983; and
   - (ii) in so far as those principles apply to a local authority or a public sector agency (as so defined) that is established for the purposes of assisting or advising, or performing functions connected with, a local authority, immediately before 1 March 1988; and
   - (iii) in so far as those principles apply to any other agency, immediately before the 1st day of July 1993; and
-- (b) that—
+- (b) that
   - (i) imposes a prohibition or restriction in relation to the availability of personal information; or
   - (ii) regulates the manner in which personal information may be obtained or made available.
 
@@ -480,13 +480,13 @@ An agency that holds personal information shall not disclose the information to 
 
 (1) Nothing in [principle 11](#DLM297038) shall apply, before the 1st day of July 1996, in relation to the disclosure, by any agency, of personal information collected before the 1st day of July 1993 for direct marketing purposes, where that disclosure is made to another agency for the purpose of enabling that other agency to engage in direct marketing.
 
-(2) For the purposes of subsection (1) of this section, **direct marketing** means—
+(2) For the purposes of subsection (1) of this section, **direct marketing** means
 
 - (a) the offering of goods or services; or
 - (b) the advertising of the availability of goods or services; or
-- (c) the solicitation of donations or contributions for charitable, cultural, philanthropic, recreational, political, or other purposes,—
+- (c) the solicitation of donations or contributions for charitable, cultural, philanthropic, recreational, political, or other purposes,
 
-by means of—
+by means of
 
 - (d) information or goods sent to any person by mail, facsimile transmission, electronic mail, or other similar means of communication, where the information or goods are addressed to a specific person or specific persons by name; or
 - (e) telephone calls made to specific persons by name.
@@ -519,7 +519,7 @@ by means of—
 
 (1) There shall be a Commissioner called the Privacy Commissioner.
 
-(2) The Commissioner is—
+(2) The Commissioner is
 
 - (a) a corporation sole; and
 - (b) a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
@@ -543,16 +543,16 @@ by means of—
 
 #### 13 Functions of Commissioner
 
-(1) The functions of the Commissioner shall be—
+(1) The functions of the Commissioner shall be
 
 - (a) to promote, by education and publicity, an understanding and acceptance of the information privacy principles and of the objects of those principles:
 - (b) when requested to do so by an agency, to conduct an audit of personal information maintained by that agency for the purpose of ascertaining whether or not the information is maintained according to the information privacy principles:
 - (c) to monitor the use of unique identifiers, and to report to the Prime Minister from time to time on the results of that monitoring, including any recommendation relating to the need for, or desirability of taking, legislative, administrative, or other action to give protection, or better protection, to the privacy of the individual:
 - (d) to maintain, and to publish, in accordance with [section 21](#DLM297072) of this Act, directories of personal information:
 - (e) to monitor compliance with the public register privacy principles, to review those principles from time to time with particular regard to the Council of Europe Recommendations on Communication to Third Parties of Personal Data Held by Public Bodies (Recommendation R(91) 10), and to report to the responsible Minister from time to time on the need for or desirability of amending those principles:
-- (f) to examine any proposed legislation that makes provision for—
+- (f) to examine any proposed legislation that makes provision for
   - (i) the collection of personal information by any public sector agency; or
-  - (ii) the disclosure of personal information by one public sector agency to any other public sector agency,—
+  - (ii) the disclosure of personal information by one public sector agency to any other public sector agency,
 
   or both; to have particular regard, in the course of that examination, to the matters set out in [section 98](#DLM297956) of this Act, in any case where the Commissioner considers that the information might be used for the purposes of an information matching programme; and to report to the responsible Minister the results of that examination:
 
@@ -572,7 +572,7 @@ by means of—
 - (t) to do anything incidental or conducive to the performance of any of the preceding functions:
 - (u) to exercise and perform such other functions, powers, and duties as are conferred or imposed on the Commissioner by or under this Act or any other enactment.
 
-(1A) Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under—
+(1A) Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under
 
 - (a) this Act; and
 - (b) any other Act that expressly provides for the functions, powers, or duties of the Commissioner (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
@@ -591,7 +591,7 @@ by means of—
 
 #### 14 Commissioner to have regard to certain matters
 
-In the performance of his or her functions, and the exercise of his or her powers, under this Act, the Commissioner shall—
+In the performance of his or her functions, and the exercise of his or her powers, under this Act, the Commissioner shall
 
 - (a) have due regard for the protection of important human rights and social interests that compete with privacy, including the general desirability of a free flow of information and the recognition of the right of government and business to achieve their objectives in an efficient way; and
 - (b) take account of international obligations accepted by New Zealand, including those concerning the international technology of communications; and
@@ -710,10 +710,10 @@ In the performance of his or her functions, and the exercise of his or her power
 
 #### 22 Commissioner may require agency to supply information
 
-For the purpose of—
+For the purpose of
 
 - (a) the publication of any directory or any supplementary material pursuant to [section 21](#DLM297072) of this Act; or
-- (b) enabling the Commissioner to respond to enquiries from the public seeking information of the kind referred to in any of paragraphs (a) to (f) of [section 21(1)](#DLM297072) of this Act,—
+- (b) enabling the Commissioner to respond to enquiries from the public seeking information of the kind referred to in any of paragraphs (a) to (f) of [section 21(1)](#DLM297072) of this Act,
 
 the Commissioner may, from time to time, require any agency to supply to the Commissioner such information as the Commissioner may reasonably require in relation to the personal information held by that agency, and the agency shall comply with that requirement.
 
@@ -721,7 +721,7 @@ the Commissioner may, from time to time, require any agency to supply to the Com
 
 #### 23 Privacy officers
 
-It shall be the responsibility of each agency to ensure that there are, within that agency, one or more individuals whose responsibilities include—
+It shall be the responsibility of each agency to ensure that there are, within that agency, one or more individuals whose responsibilities include
 
 - (a) the encouragement of compliance, by the agency, with the information privacy principles:
 - (b) dealing with requests made to the agency pursuant to this Act:
@@ -755,9 +755,9 @@ The provisions of [Schedule 1](#DLM298445) to this Act shall have effect in rela
 
 #### 26 Review of operation of Act
 
-(1) As soon as practicable after the expiry of the period of 3 years beginning on the commencement of this section, and then at intervals of not more than 5 years, the Commissioner shall—
+(1) As soon as practicable after the expiry of the period of 3 years beginning on the commencement of this section, and then at intervals of not more than 5 years, the Commissioner shall
 
-- (a) review the operation of this Act since—
+- (a) review the operation of this Act since
   - (i) the date of the commencement of this section (in the case of the first review carried out under this paragraph); or
   - (ii) the date of the last review carried out under this paragraph (in the case of every subsequent review); and
 - (b) consider whether any amendments to this Act are necessary or desirable; and
@@ -773,27 +773,27 @@ The provisions of [Schedule 1](#DLM298445) to this Act shall have effect in rela
 
 #### 27 Security, defence, international relations, etc
 
-(1) An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely—
+(1) An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely
 
 - (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by—
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by
   - (i) the government of any other country or any agency of such a government; or
   - (ii) any international organisation; or
 - (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
 - (d) to endanger the safety of any individual.
 
-(2) An agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if the disclosure of the information would be likely—
+(2) An agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if the disclosure of the information would be likely
 
-- (a) to prejudice the security or defence of—
+- (a) to prejudice the security or defence of
   - (i) the self-governing state of the Cook Islands; or
   - (ii) the self-governing state of Niue; or
   - (iii) Tokelau; or
   - (iv) the Ross Dependency; or
-- (b) to prejudice relations between any of the Governments of—
+- (b) to prejudice relations between any of the Governments of
   - (i) New Zealand:
   - (ii) the self-governing state of the Cook Islands:
   - (iii) the self-governing state of Niue; or
-- (c) to prejudice the international relations of the Governments of—
+- (c) to prejudice the international relations of the Governments of
   - (i) the self-governing state of the Cook Islands; or
   - (ii) the self-governing state of Niue.
 
@@ -803,7 +803,7 @@ The provisions of [Schedule 1](#DLM298445) to this Act shall have effect in rela
 
 #### 28 Trade secrets
 
-(1) Subject to subsection (2) of this section, an agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if the withholding of the information is necessary to protect information where the making available of the information—
+(1) Subject to subsection (2) of this section, an agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if the withholding of the information is necessary to protect information where the making available of the information
 
 - (a) would disclose a trade secret; or
 - (b) would be likely unreasonably to prejudice the commercial position of the person who supplied or who is the subject of the information.
@@ -816,39 +816,39 @@ The provisions of [Schedule 1](#DLM298445) to this Act shall have effect in rela
 
 #### 29 Other reasons for refusal of requests
 
-(1) An agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if—
+(1) An agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if
 
 - (a) the disclosure of the information would involve the unwarranted disclosure of the affairs of another individual or of a deceased individual; or
-- (b) the disclosure of the information or of information identifying the person who supplied it, being evaluative material, would breach an express or implied promise—
+- (b) the disclosure of the information or of information identifying the person who supplied it, being evaluative material, would breach an express or implied promise
   - (i) which was made to the person who supplied the information; and
   - (ii) which was to the effect that the information or the identity of the person who supplied it or both would be held in confidence; or
-- (c) after consultation undertaken (where practicable) by or on behalf of the agency with an individual's medical practitioner, the agency is satisfied that—
+- (c) after consultation undertaken (where practicable) by or on behalf of the agency with an individual's medical practitioner, the agency is satisfied that
   - (i) the information relates to that individual; and
   - (ii) the disclosure of the information (being information that relates to the physical or mental health of the individual who requested it) would be likely to prejudice the physical or mental health of that individual; or
 - (d) in the case of an individual under the age of 16, the disclosure of that information would be contrary to that individual's interests; or
 - (e) the disclosure of that information (being information in respect of an individual who has been convicted of an offence or is or has been detained in custody) would be likely to prejudice the safe custody or the rehabilitation of that individual; or
 - (f) the disclosure of the information would breach legal professional privilege; or
-- (g) in the case of a request made to Radio New Zealand Limited or Television New Zealand Limited, the disclosure of the information would be likely to reveal the source of information of a bona fide news media journalist and either—
+- (g) in the case of a request made to Radio New Zealand Limited or Television New Zealand Limited, the disclosure of the information would be likely to reveal the source of information of a bona fide news media journalist and either
   - (i) the information is subject to an obligation of confidence; or
   - (ii) the disclosure of the information would be likely to prejudice the supply of similar information, or information from the same source; or
 - (h) the disclosure of the information, being information contained in material placed in any library or museum or archive, would breach a condition subject to which that material was so placed; or
 - (i) the disclosure of the information would constitute contempt of Court or of the House of Representatives; or
-- (ia) the request is made by a defendant or a defendant's agent and is—
+- (ia) the request is made by a defendant or a defendant's agent and is
   - (i) for information that could be sought by the defendant under the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802); or
   - (ii) for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act; or
 - (j) the request is frivolous or vexatious, or the information requested is trivial.
 
-(2) An agency may refuse a request made pursuant to [principle 6](#DLM297038) if—
+(2) An agency may refuse a request made pursuant to [principle 6](#DLM297038) if
 
 - (a) the information requested is not readily retrievable; or
 - (b) the information requested does not exist or cannot be found; or
-- (c) the information requested is not held by the agency and the person dealing with the request has no grounds for believing that the information is either—
+- (c) the information requested is not held by the agency and the person dealing with the request has no grounds for believing that the information is either
   - (i) held by another agency; or
   - (ii) connected more closely with the functions or activities of another agency.
 
-(3) For the purposes of subsection (1)(b) of this section, the term **evaluative material** means evaluative or opinion material compiled solely—
+(3) For the purposes of subsection (1)(b) of this section, the term **evaluative material** means evaluative or opinion material compiled solely
 
-- (a) for the purpose of determining the suitability, eligibility, or qualifications of the individual to whom the material relates—
+- (a) for the purpose of determining the suitability, eligibility, or qualifications of the individual to whom the material relates
   - (i) for employment or for appointment to office; or
   - (ii) for promotion in employment or office or for continuance in employment or office; or
   - (iii) for removal from employment or office; or
@@ -913,40 +913,42 @@ This Part of this Act applies to the following requests (in this Act referred to
 
 <a id="DLM297094"></a>
 
-#### 34 Who may make requests
+#### 34 Individuals may make information privacy requests
 
-An information privacy request may be made only by an individual who is—
+An information privacy request may be made only by an individual.
 
-- (a) a New Zealand citizen; or
-- (b) a permanent resident of New Zealand; or
-- (c) an individual who is in New Zealand.
+<details><summary>Amendment history</summary>
+
+- Section 34: substituted, on 8September 2010, by [section 5](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362812) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
 
 <a id="DLM297095"></a>
 
 #### 35 Charges
 
-(1) Subject to [section 36](#DLM297096) of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
+(1) Subject to [section 36](#DLM297096) of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of
 
 - (a) the provision of assistance in accordance with [section 38](#DLM297098) of this Act; or
 - (b) the making of the request to that agency; or
 - (c) the transfer of the request to any other agency; or
 - (d) the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner; or
 - (e) the making available of information in compliance, in whole or in part, with the request; or
-- (f) in the case of a request made pursuant to subclause (1) of principle 7,—
+- (f) in the case of a request made pursuant to subclause (1) of principle 7,
   - (i) the correction of any information in compliance, in whole or in part, with the request; or
   - (ii) the attaching, to any information, of a statement of any correction sought but not made.
 
-(2) Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
+(2) Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of
 
 - (a) the provision of assistance in accordance with [section 38](#DLM297098) of this Act; or
 - (b) the making of the request to that agency; or
 - (c) the transfer of the request to any other agency; or
 - (d) the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
 
-(3) An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to [principle 7](#DLM297038), of a charge in respect of—
+(3) An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to [principle 7](#DLM297038), of a charge in respect of
 
 - (a) the making available of information in compliance, in whole or in part, with the request; or
-- (b) in the case of a request made pursuant to subclause (1) of principle 7,—
+- (b) in the case of a request made pursuant to subclause (1) of principle 7,
   - (i) the correction of any information in compliance, in whole or in part, with the request; or
   - (ii) the attaching, to any information, of a statement of any correction sought but not made.
 
@@ -964,9 +966,22 @@ An information privacy request may be made only by an individual who is—
 
 (1) Where a public sector agency satisfies the Commissioner that the agency is commercially disadvantaged, in comparison with any competitor in the private sector, by reason that the agency is prevented, by subsection (1) of [section 35](#DLM297095) of this Act, from imposing a charge in respect of any of the matters referred to in paragraph (e) or paragraph (f) of that subsection, the Commissioner may authorise that agency to impose a charge in respect of either or both of those matters.
 
-(2) The Commissioner may impose in respect of any authority granted pursuant to subsection (1) of this section such conditions as the Commissioner thinks fit.
+(1A) The Commissioner may authorise a public sector agency to impose a charge in respect of the matter referred to in [section 35(1)(e)](#DLM297095) if the information privacy request is received from, or on behalf of, an individual who
 
-(3) The Commissioner may, at any time, revoke any authority granted to an agency pursuant to subsection (1) of this section, but shall not revoke any such authority without giving the agency an opportunity to be heard.
+- (a) is residing outside New Zealand; and
+- (b) is not a New Zealand citizen or a permanent resident of New Zealand.
+
+(2) The Commissioner may impose in respect of any authority granted pursuant to subsection (1) or (1A) of this section such conditions as the Commissioner thinks fit.
+
+(3) The Commissioner may, at any time, revoke any authority granted to an agency pursuant to subsection (1) or (1A) of this section, but shall not revoke any such authority without giving the agency an opportunity to be heard.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1A): inserted, on 8September 2010, by [section 6(1)](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362814) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+- Section 36(2): amended, on 8September 2010, by [section 6(2)](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362814) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+- Section 36(3): amended, on 8September 2010, by [section 6(3)](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362814) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
 
 <a id="DLM297097"></a>
 
@@ -980,11 +995,11 @@ If an individual making an information privacy request asks that his or her requ
 
 #### 38 Assistance
 
-It is the duty of every agency to give reasonable assistance to an individual, who—
+It is the duty of every agency to give reasonable assistance to an individual, who
 
 - (a) wishes to make an information privacy request; or
 - (b) in making such a request, has not made the request in accordance with the requirements of this Act; or
-- (c) has not made his or her request to the appropriate agency,—
+- (c) has not made his or her request to the appropriate agency,
 
 to make a request in a manner that is in accordance with the requirements of this Act or to direct his or her request to the appropriate agency.
 
@@ -994,12 +1009,12 @@ to make a request in a manner that is in accordance with the requirements of thi
 
 #### 39 Transfer of requests
 
-Where—
+Where
 
 - (a) an information privacy request is made to an agency or is transferred to an agency in accordance with this section; and
-- (b) the information to which the request relates—
+- (b) the information to which the request relates
   - (i) is not held by the agency but is believed by the person dealing with the request to be held by another agency; or
-  - (ii) is believed by the person dealing with the request to be more closely connected with the functions or activities of another agency,—
+  - (ii) is believed by the person dealing with the request to be more closely connected with the functions or activities of another agency,
 
 the agency to which the request is made shall promptly, and in any case not later than 10 working days after the day on which the request is received, transfer the request to the other agency and inform the individual making the request accordingly.
 
@@ -1009,7 +1024,7 @@ the agency to which the request is made shall promptly, and in any case not late
 
 #### 40 Decisions on requests
 
-(1) Subject to this Act, the agency to which an information privacy request is made or transferred in accordance with this Act shall, as soon as reasonably practicable, and in any case not later than 20 working days after the day on which the request is received by that agency,—
+(1) Subject to this Act, the agency to which an information privacy request is made or transferred in accordance with this Act shall, as soon as reasonably practicable, and in any case not later than 20 working days after the day on which the request is received by that agency,
 
 - (a) decide whether the request is to be granted and, if it is to be granted, in what manner and, subject to [sections 35](#DLM297095) and [36](#DLM297096) of this Act, for what charge (if any); and
 - (b) give or post to the individual who made the request notice of the decision on the request.
@@ -1026,7 +1041,7 @@ the agency to which the request is made shall promptly, and in any case not late
 
 #### 41 Extension of time limits
 
-(1) Where an information privacy request is made or transferred to an agency, the agency may extend the time limit set out in [section 39](#DLM297099) or [section 40(1)](#DLM297400) of this Act in respect of the request if—
+(1) Where an information privacy request is made or transferred to an agency, the agency may extend the time limit set out in [section 39](#DLM297099) or [section 40(1)](#DLM297400) of this Act in respect of the request if
 
 - (a) the request is for a large quantity of information or necessitates a search through a large quantity of information, and meeting the original time limit would unreasonably interfere with the operations of the agency; or
 - (b) consultations necessary to make a decision on the request are such that a proper response to the request cannot reasonably be made within the original time limit.
@@ -1035,7 +1050,7 @@ the agency to which the request is made shall promptly, and in any case not late
 
 (3) The extension shall be effected by giving or posting notice of the extension to the individual who made the request within 20 working days after the day on which the request is received.
 
-(4) The notice effecting the extension shall—
+(4) The notice effecting the extension shall
 
 - (a) specify the period of the extension; and
 - (b) give the reasons for the extension; and
@@ -1057,13 +1072,13 @@ the agency to which the request is made shall promptly, and in any case not late
 - (e) by giving an excerpt or summary of the contents; or
 - (f) by furnishing oral information about its contents.
 
-(2) Subject to [section 43](#DLM297403) of this Act, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would—
+(2) Subject to [section 43](#DLM297403) of this Act, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would
 
 - (a) impair efficient administration; or
 - (b) be contrary to any legal duty of the agency in respect of the document; or
 - (c) prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) of this Act and (in the case of the interests protected by [section 28](#DLM297082) of this Act) there is no countervailing public interest.
 
-(3) Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to [section 32](#DLM297091) of this Act, give to that individual—
+(3) Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to [section 32](#DLM297091) of this Act, give to that individual
 
 - (a) the reason for not providing the information in that way; and
 - (b) if that individual so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest.
@@ -1076,7 +1091,7 @@ the agency to which the request is made shall promptly, and in any case not late
 
 (1) Where the information in respect of which an information privacy request is made is comprised in a document and there is good reason for withholding some of the information contained in that document, the other information in that document may be made available by making a copy of that document available with such deletions or alterations as are necessary.
 
-(2) Where a copy of a document is made available under subsection (1) of this section, the agency shall, subject to [section 32](#DLM297091) of this Act, give to the individual—
+(2) Where a copy of a document is made available under subsection (1) of this section, the agency shall, subject to [section 32](#DLM297091) of this Act, give to the individual
 
 - (a) the reason for withholding the information; and
 - (b) if the individual so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest.
@@ -1087,9 +1102,9 @@ the agency to which the request is made shall promptly, and in any case not late
 
 #### 44 Reason for refusal to be given
 
-Where an information privacy request made by an individual is refused, the agency shall,—
+Where an information privacy request made by an individual is refused, the agency shall,
 
-- (a) subject to [section 32](#DLM297091) of this Act, give to the individual—
+- (a) subject to [section 32](#DLM297091) of this Act, give to the individual
   - (i) the reason for its refusal; and
   - (ii) if the individual so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest; and
 - (b) give to the individual information concerning the individual's right, by way of complaint under [section 67](#DLM297443) of this Act to the Commissioner, to seek an investigation and review of the refusal.
@@ -1100,10 +1115,10 @@ Where an information privacy request made by an individual is refused, the agenc
 
 #### 45 Precautions
 
-Where an information privacy request is made pursuant to subclause (1)(b) of principle 6, the agency—
+Where an information privacy request is made pursuant to subclause (1)(b) of principle 6, the agency
 
 - (a) shall not give access to that information unless it is satisfied concerning the identity of the individual making the request; and
-- (b) shall ensure, by the adoption of appropriate procedures, that any information intended for an individual is received—
+- (b) shall ensure, by the adoption of appropriate procedures, that any information intended for an individual is received
   - (i) only by that individual; or
   - (ii) where the request is made by an agent of the individual, only by that individual or his or her agent; and
 - (c) shall ensure that, where the request is made by an agent of the individual, the agent has the written authority of that individual to obtain the information or is otherwise properly authorised by that individual to obtain the information.
@@ -1122,9 +1137,9 @@ Where an information privacy request is made pursuant to subclause (1)(b) of pri
 
 (1) The Commissioner may from time to time issue a code of practice.
 
-(2) A code of practice may—
+(2) A code of practice may
 
-- (a) modify the application of any one or more of the information privacy principles by—
+- (a) modify the application of any one or more of the information privacy principles by
   - (i) prescribing standards that are more stringent or less stringent than the standards that are prescribed by any such principle:
   - (ii) exempting any action from any such principle, either unconditionally or subject to such conditions as are prescribed in the code:
 - (aa) apply any one or more of the information privacy principles (but not all of those principles) without modification:
@@ -1137,25 +1152,25 @@ Where an information privacy request is made pursuant to subclause (1)(b) of pri
 - (c) any specified activity or class or classes of activities:
 - (d) any specified industry, profession, or calling or class or classes of industries, professions, or callings.
 
-(4) a code of practice may also—
+(4) a code of practice may also
 
 - (a) impose, in relation to any agency that is not a public sector agency, controls in relation to the comparison (whether manually or by means of any electronic or other device) of personal information with other personal information for the purpose of producing or verifying information about an identifiable individual:
-- (b) in relation to charging under [section 35](#DLM297095) of this Act,—
+- (b) in relation to charging under [section 35](#DLM297095) of this Act,
   - (i) set guidelines to be followed by agencies in determining charges:
   - (ii) prescribe circumstances in which no charge may be imposed:
 - (c) prescribe procedures for dealing with complaints alleging a breach of the code, but no such provisions may limit or restrict any provision of [Part 8](#DLM297439) or [Part 9](#DLM297902) of this Act:
 - (d) provide for the review of the code by the Commissioner:
 - (e) provide for the expiry of the code.
 
-(5) A code of practice may not limit or restrict the circumstances in which an individual is entitled,—
+(5) A code of practice may not limit or restrict the circumstances in which an individual is entitled,
 
 - (a) under subclause (1)(a) of principle 6, to obtain confirmation of whether or not a public sector agency holds personal information; or
 - (b) under subclause (1)(b) of principle 6, to have access to personal information held by a public sector agency; or
-- (c) under [principle 7](#DLM297038),—
+- (c) under [principle 7](#DLM297038),
   - (i) to request the correction of personal information held by a public sector agency; or
   - (ii) to request that there be attached to any such information a statement of any correction sought but not made.
 
-(6) Notwithstanding the definition of the term **individual** in [section 2(1)](#DLM296645) of this Act,—
+(6) Notwithstanding the definition of the term **individual** in [section 2(1)](#DLM296645) of this Act,
 
 - (a) for the purposes of the issuing under this section of any code of practice relating to health information (whether or not any such code also relates to any other information), [principle 11](#DLM297038) shall be read as if it applies in respect of health information about any individual, whether living or deceased; and
 - (b) any code of practice so issued shall have effect under [section 53](#DLM297417) of this Act as if [principle 11](#DLM297038) so applied, and the provisions of this Act shall apply accordingly.
@@ -1176,12 +1191,12 @@ Where an information privacy request is made pursuant to subclause (1)(b) of pri
 
 (2) Without limiting subsection (1) of this section, but subject to subsection (3) of this section, any person may apply to the Commissioner for the issue of a code of practice in the form submitted by the applicant.
 
-(3) An application may be made pursuant to subsection (2) of this section only—
+(3) An application may be made pursuant to subsection (2) of this section only
 
 - (a) by a body the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
 - (b) where the code of practice sought by the applicant is intended to apply in respect of the class or classes of agency, or the industry, profession, or calling, that the applicant represents, or any activity of any such class or classes of agency or of any such industry, profession, or calling.
 
-(4) Where an application is made to the Commissioner pursuant to subsection (2) of this section, the Commissioner shall give public notice that the application has been received by the Commissioner, which notice shall contain a statement that—
+(4) Where an application is made to the Commissioner pursuant to subsection (2) of this section, the Commissioner shall give public notice that the application has been received by the Commissioner, which notice shall contain a statement that
 
 - (a) the details of the code of practice sought by the applicant, including a draft of the proposed code, may be obtained from the Commissioner; and
 - (b) submissions on the proposed code may be made in writing to the Commissioner within such period as is specified in the notice.
@@ -1192,9 +1207,9 @@ Where an information privacy request is made pursuant to subclause (1)(b) of pri
 
 #### 48 Notification of intention to issue code
 
-(1) Subject to [section 52](#DLM297416) of this Act, the Commissioner shall not issue a code of practice under [section 46](#DLM297408) of this Act unless—
+(1) Subject to [section 52](#DLM297416) of this Act, the Commissioner shall not issue a code of practice under [section 46](#DLM297408) of this Act unless
 
-- (a) the Commissioner has given public notice of the Commissioner's intention to issue the code, which notice shall contain a statement that—
+- (a) the Commissioner has given public notice of the Commissioner's intention to issue the code, which notice shall contain a statement that
   - (i) the details of the proposed code, including a draft of the proposed code, may be obtained from the Commissioner; and
   - (ii) submissions on the proposed code may be made in writing to the Commissioner within such period as is specified in the notice; and
 - (b) the Commissioner has done everything reasonably possible on his or her part to advise all persons who will be affected by the proposed code, or representatives of those persons, of the proposed terms of the code, and of the reasons for it, has given such persons or their representatives a reasonable opportunity to consider the proposed code and to make submissions on it to the Commissioner, and has considered any such submissions.
@@ -1207,12 +1222,12 @@ Where an information privacy request is made pursuant to subclause (1)(b) of pri
 
 #### 49 Notification, availability, and commencement of code
 
-(1) Where a code of practice is issued under [section 46](#DLM297408) of this Act,—
+(1) Where a code of practice is issued under [section 46](#DLM297408) of this Act,
 
-- (a) the Commissioner shall ensure that there is published in the *Gazette*, as soon as practicable after the code is issued, a notice—
+- (a) the Commissioner shall ensure that there is published in the *Gazette*, as soon as practicable after the code is issued, a notice
   - (i) indicating that the code has been issued; and
   - (ii) showing a place at which copies of the code are available for inspection free of charge and for purchase; and
-- (b) the Commissioner shall ensure that so long as the code remains in force, copies of the code are available—
+- (b) the Commissioner shall ensure that so long as the code remains in force, copies of the code are available
   - (i) for inspection by members of the public free of charge; and
   - (ii) for purchase by members of the public at a reasonable price.
 
@@ -1246,7 +1261,7 @@ All codes of practice issued under [section 46](#DLM297408) of this Act shall be
 
 #### 53 Effect of code
 
-Where a code of practice issued under [section 46](#DLM297408) of this Act is in force,—
+Where a code of practice issued under [section 46](#DLM297408) of this Act is in force,
 
 - (a) the doing of any action that would otherwise be a breach of an information privacy principle shall, for the purposes of [Part 8](#DLM297439) of this Act, be deemed not to be a breach of that principle if the action is done in compliance with the code:
 - (b) failure to comply with the code, even though that failure is not otherwise a breach of any information privacy principle, shall, for the purposes of [Part 8](#DLM297439) of this Act, be deemed to be a breach of an information privacy principle.
@@ -1257,7 +1272,7 @@ Where a code of practice issued under [section 46](#DLM297408) of this Act is in
 
 #### 54 Commissioner may authorise collection, use, or disclosure of personal information
 
-(1) The Commissioner may authorise an agency to collect, use, or disclose personal information, even though that collection, use, or disclosure would otherwise be in breach of principle 2 or principle 10 or principle 11, if the Commissioner is satisfied that, in the special circumstances of the case,—
+(1) The Commissioner may authorise an agency to collect, use, or disclose personal information, even though that collection, use, or disclosure would otherwise be in breach of principle 2 or principle 10 or principle 11, if the Commissioner is satisfied that, in the special circumstances of the case,
 
 - (a) the public interest in that collection or, as the case requires, that use or that disclosure outweighs, to a substantial degree, any interference with the privacy of the individual that could result from that collection or, as the case requires, that use or that disclosure; or
 - (b) that collection or, as the case requires, that use or that disclosure involves a clear benefit to the individual concerned that outweighs any interference with the privacy of the individual that could result from that collection or, as the case requires, that use or that disclosure.
@@ -1270,12 +1285,12 @@ Where a code of practice issued under [section 46](#DLM297408) of this Act is in
 
 #### 55 Certain personal information excluded
 
-Nothing in principle 6 or principle 7 applies in respect of—
+Nothing in principle 6 or principle 7 applies in respect of
 
 - (a) personal information in the course of transmission by post, telegram, cable, telex, facsimile transmission, electronic mail, or other similar means of communication; or
-- (b) evidence given or submissions made to—
+- (b) evidence given or submissions made to
   - (i) a Royal Commission; or
-  - (ii) a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130),—
+  - (ii) a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130),
 
   at any time before the report of the Royal Commission or commission of inquiry has been published or, in the case of evidence or submissions given or made in the course of a sitting open to the public, at any time before the Royal Commission or commission of inquiry has reported to the Governor-General; or
 
@@ -1287,10 +1302,10 @@ Nothing in principle 6 or principle 7 applies in respect of—
 
 #### 56 Personal information relating to domestic affairs
 
-Nothing in the information privacy principles applies in respect of—
+Nothing in the information privacy principles applies in respect of
 
 - (a) the collection of personal information by an agency that is an individual; or
-- (b) personal information that is held by an agency that is an individual,—
+- (b) personal information that is held by an agency that is an individual,
 
 where that personal information is collected or held by that individual solely or principally for the purposes of, or in connection with, that individual's personal, family, or household affairs.
 
@@ -1310,9 +1325,9 @@ Nothing in [principles 1 to 5](#DLM297038) or [principles 8 to 11](#DLM297038) a
 
 #### 58 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part of this Act, unless the context otherwise requires,
 
-**public register** means—
+**public register** means
 
 - (a) any register, roll, list, or other document maintained pursuant to a public register provision:
 - (b) a document specified in [Part 2](#DLM298747) of Schedule 2 to this Act:
@@ -1365,7 +1380,7 @@ Personal information shall be made available from a public register for no charg
 
 (2) On completing any inquiry conducted pursuant to subsection (1) of this section, the Commissioner shall report the Commissioner's findings to the Minister responsible for the administration of the enactment that was the subject of the inquiry, and any such report may include recommendations on the need for, or desirability of, taking any legislative, administrative, or other action to ensure adherence or greater adherence to the information privacy principles or the public register privacy principles, or both.
 
-(3) The Commissioner may, on complaint made to the Commissioner by any person or on the Commissioner's own initiative, investigate—
+(3) The Commissioner may, on complaint made to the Commissioner by any person or on the Commissioner's own initiative, investigate
 
 - (a) the actions of any agency that is responsible for administering any public register if it appears that the agency is not, in the administration of that register, complying with the information privacy principles, or the public register privacy principles, or both:
 - (b) the actions of any person if it appears that the person is not complying with [principle 2](#DLM297431) of the public register privacy principles.
@@ -1386,15 +1401,15 @@ The public register privacy principles do not confer on any person any legal rig
 
 (1) The Commissioner may from time to time issue, in relation to any public register, a code of practice.
 
-(2) A code of practice issued under this section may—
+(2) A code of practice issued under this section may
 
-- (a) modify the application, in relation to a public register, of any one or more of the public register privacy principles, or any one or more of the information privacy principles, or both, by—
+- (a) modify the application, in relation to a public register, of any one or more of the public register privacy principles, or any one or more of the information privacy principles, or both, by
   - (i) prescribing standards that are more stringent or less stringent than the standards that are prescribed by any such principle:
   - (ii) exempting any action from any such principle, either unconditionally or subject to such conditions as are prescribed in the code:
 - (b) prescribe how any one or more of the public register privacy principles, or any one or more of the information privacy principles, or both, are to be applied, or are to be complied with:
 - (c) impose requirements that are not prescribed by any public register privacy principle.
 
-(3) A code of practice issued under this section may also contain provisions—
+(3) A code of practice issued under this section may also contain provisions
 
 - (a) providing for the review of the code by the Commissioner:
 - (b) providing for the expiry of the code.
@@ -1407,7 +1422,7 @@ The public register privacy principles do not confer on any person any legal rig
 
 #### 64 Effect of code
 
-Where a code of practice issued under [section 63](#DLM297436) of this Act is in force,—
+Where a code of practice issued under [section 63](#DLM297436) of this Act is in force,
 
 - (a) the doing of any action that would otherwise be a breach of a public register privacy principle or an information privacy principle shall, for the purposes of this Part of this Act, be deemed not to be a breach of that principle if the action is done in compliance with the code:
 - (b) failure to comply with the code, even though that failure is not otherwise a breach of any public register privacy principle, shall, for the purposes of this Part of this Act, be deemed to be a breach of a public register privacy principle.
@@ -1430,20 +1445,20 @@ Where a code of practice issued under [section 63](#DLM297436) of this Act is in
 
 #### 66 Interference with privacy
 
-(1) For the purposes of this Part of this Act, an action is an interference with the privacy of an individual if, and only if,—
+(1) For the purposes of this Part of this Act, an action is an interference with the privacy of an individual if, and only if,
 
-- (a) in relation to that individual,—
+- (a) in relation to that individual,
   - (i) the action breaches an information privacy principle; or
   - (ii) the action breaches a code of practice issued under [section 63](#DLM297436) of this Act (which relates to public registers); or
   - (iii) the provisions of [Part 10](#DLM297914) of this Act (which relates to information matching) have not been complied with; and
-- (b) in the opinion of the Commissioner or, as the case may be, the Tribunal, the action—
+- (b) in the opinion of the Commissioner or, as the case may be, the Tribunal, the action
   - (i) has caused, or may cause, loss, detriment, damage, or injury to that individual; or
   - (ii) has adversely affected, or may adversely affect, the rights, benefits, privileges, obligations, or interests of that individual; or
   - (iii) has resulted in, or may result in, significant humiliation, significant loss of dignity, or significant injury to the feelings of that individual.
 
-(2) Without limiting subsection (1) of this section, an action is an interference with the privacy of an individual if, in relation to an information privacy request made by the individual,—
+(2) Without limiting subsection (1) of this section, an action is an interference with the privacy of an individual if, in relation to an information privacy request made by the individual,
 
-- (a) the action consists of a decision made under [Part 4](#DLM297080) or [Part 5](#DLM297092) of this Act in relation to the request, including—
+- (a) the action consists of a decision made under [Part 4](#DLM297080) or [Part 5](#DLM297092) of this Act in relation to the request, including
   - (i) a refusal to make information available in response to the request; or
   - (ii) a decision by which an agency decides, in accordance with [section 42](#DLM297402) or [section 43](#DLM297403) of this Act, in what manner or, in accordance with [section 40](#DLM297400) of this Act, for what charge the request is to be granted; or
   - (iii) a decision by which an agency imposes conditions on the use, communication, or publication of information made available pursuant to the request; or
@@ -1486,7 +1501,7 @@ Where a code of practice issued under [section 63](#DLM297436) of this Act is in
 
 #### 69 Investigation of interference with privacy of individual
 
-(1) The functions of the Commissioner under this Part of this Act shall be—
+(1) The functions of the Commissioner under this Part of this Act shall be
 
 - (a) to investigate any action that is or appears to be an interference with the privacy of an individual:
 - (b) to act as conciliator in relation to any such action:
@@ -1500,7 +1515,7 @@ Where a code of practice issued under [section 63](#DLM297436) of this Act is in
 
 #### 70 Action on receipt of complaint
 
-(1) On receiving a complaint under this Part of this Act, the Commissioner may—
+(1) On receiving a complaint under this Part of this Act, the Commissioner may
 
 - (a) investigate the complaint; or
 - (b) decide, in accordance with [section 71](#DLM297448) of this Act, to take no action on the complaint.
@@ -1511,16 +1526,16 @@ Where a code of practice issued under [section 63](#DLM297436) of this Act is in
 
 #### 71 Commissioner may decide to take no action on complaint
 
-(1) The Commissioner may in his or her discretion decide to take no action or, as the case may require, no further action, on any complaint if, in the Commissioner's opinion,—
+(1) The Commissioner may in his or her discretion decide to take no action or, as the case may require, no further action, on any complaint if, in the Commissioner's opinion,
 
 - (a) the length of time that has elapsed between the date when the subject-matter of the complaint arose and the date when the complaint was made is such that an investigation of the complaint is no longer practicable or desirable; or
 - (b) the subject-matter of the complaint is trivial; or
 - (c) the complaint is frivolous or vexatious or is not made in good faith; or
 - (d) the individual alleged to be aggrieved does not desire that action be taken or, as the case may be, continued; or
 - (e) the complainant does not have a sufficient personal interest in the subject-matter of the complaint; or
-- (f) where—
+- (f) where
   - (i) the complaint relates to a matter in respect of which a code of practice issued under [section 46](#DLM297408) of this Act is in force; and
-  - (ii) the code of practice makes provision for a complaints procedure,—
+  - (ii) the code of practice makes provision for a complaints procedure,
 
   the complainant has failed to pursue, or to pursue fully, an avenue of redress available under that complaints procedure that it would be reasonable for the complainant to pursue; or
 
@@ -1574,16 +1589,34 @@ Where a code of practice issued under [section 63](#DLM297436) of this Act is in
 
 </details>
 
+<a id="DLM3242805"></a>
+
+#### 72C Referral of complaint to overseas privacy enforcement authority
+
+(1) Where, on receiving a complaint under this Part, the Commissioner considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of an overseas privacy enforcement authority, the Commissioner may consult with that authority in order to determine the appropriate means of dealing with the complaint.
+
+(2) As soon as practicable after consulting with the overseas privacy enforcement authority under subsection (1), the Commissioner must determine whether the complaint should be dealt with, in whole or in part, under this Act.
+
+(3) If the Commissioner determines that the complaint should be dealt with, in whole or in part, by the overseas privacy enforcement authority, and both the authority and the complainant agree, the Commissioner may refer the complaint or, as the case requires, the appropriate part of the complaint, to the authority to be dealt with.
+
+(4) In this section, **overseas privacy enforcement authority** or **authority** means any overseas public body that is responsible for enforcing legislation that protects personal information, and that has the power to conduct investigations and pursue enforcement proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 72C: inserted, on 8September 2010, by [section 7](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362815) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
 ### Proceedings of Commissioner
 
 <a id="DLM297455"></a>
 
 #### 73 Proceedings of Commissioner
 
-Before proceeding to investigate any matter under this Part of this Act, the Commissioner—
+Before proceeding to investigate any matter under this Part of this Act, the Commissioner
 
 - (a) shall inform the complainant (if any), the person to whom the investigation relates, and any individual alleged to be aggrieved (if not the complainant), of the Commissioner's intention to make the investigation; and
-- (b) shall inform the person to whom the investigation relates of—
+- (b) shall inform the person to whom the investigation relates of
   - (i) the details of the complaint (if any) or, as the case may be, the subject-matter of the investigation; and
   - (ii) the right of that person to submit to the Commissioner, within a reasonable time, a written response in relation to the complaint or, as the case may be, the subject-matter of the investigation.
 
@@ -1607,12 +1640,12 @@ Where any investigation is made following a complaint, the Commissioner shall co
 
 #### 76 Compulsory conferences
 
-(1) The Commissioner may call a conference of the parties to a complaint by—
+(1) The Commissioner may call a conference of the parties to a complaint by
 
 - (a) posting to each of them a notice requesting their attendance at a time and place specified; or
 - (b) such other means as is agreed to by the parties concerned.
 
-(2) The objectives of the conference shall be—
+(2) The objectives of the conference shall be
 
 - (a) to identify the matters in issue between the parties; and
 - (b) to try to obtain agreement between the parties on the resolution of those matters.
@@ -1627,16 +1660,16 @@ Where any investigation is made following a complaint, the Commissioner shall co
 
 #### 77 Procedure after investigation
 
-(1) Where the Commissioner, after making any investigation under this Part of this Act, is of the opinion,—
+(1) Where the Commissioner, after making any investigation under this Part of this Act, is of the opinion,
 
 - (a) in the case of a complaint, that the complaint has substance, the Commissioner shall use his or her best endeavours to secure a settlement between any parties concerned and, if the Commissioner considers it appropriate, a satisfactory assurance against the repetition of any action that was the subject-matter of the investigation or the doing of further actions of a similar kind by the person concerned; or
 - (b) in any other case, that the matter ought to be proceeded with, the Commissioner shall use his or her best endeavours to secure such an assurance as is referred to in paragraph (a) of this subsection.
 
-(2) If,—
+(2) If,
 
 - (a) in the circumstances referred to in [section 74](#DLM297456) of this Act, the Commissioner is unable to secure such a settlement and assurance as is referred to in that section; or
 - (b) in the circumstances referred to in paragraph (a) or paragraph (b) of subsection (1) of this section, the Commissioner is unable to secure such a settlement and assurance or, as the case may be, such an assurance as is referred to in either of those paragraphs; or
-- (c) in any case to which [section 74](#DLM297456) of this Act or subsection (1) of this section applies, it appears that the action that was the subject-matter of the complaint or, as the case may be, the investigation was done in contravention of such an assurance as is referred to in that section or that subsection, given on a previous occasion, or that any term of such a settlement as is referred to in that section or that subsection, reached on a previous occasion, has not been complied with,—
+- (c) in any case to which [section 74](#DLM297456) of this Act or subsection (1) of this section applies, it appears that the action that was the subject-matter of the complaint or, as the case may be, the investigation was done in contravention of such an assurance as is referred to in that section or that subsection, given on a previous occasion, or that any term of such a settlement as is referred to in that section or that subsection, reached on a previous occasion, has not been complied with,
 
 the Commissioner may refer the matter to the Director of Human Rights Proceedings for the purpose of deciding whether proceedings under [section 82](#DLM297469) of this Act should be instituted against the person against whom the complaint was made or in respect of whom the investigation was conducted.
 
@@ -1665,10 +1698,10 @@ the Commissioner may refer the matter to the Director of Human Rights Proceeding
 
 (1) This section applies to any interference with the privacy of an individual involving a breach of any of [principles 1](#DLM297038), [2](#DLM297038), [3](#DLM297038), [4](#DLM297038), [8](#DLM297038), [9](#DLM297038), [10](#DLM297038), and [11](#DLM297038), in any case where the action that constitutes the breach occurs before the 1st day of July 1996.
 
-(2) Notwithstanding anything in this Part of this Act, but subject to subsection (3) of this section, where—
+(2) Notwithstanding anything in this Part of this Act, but subject to subsection (3) of this section, where
 
 - (a) any complaint is made under this Part of this Act; or
-- (b) any investigation is commenced under this Part of this Act,—
+- (b) any investigation is commenced under this Part of this Act,
 
 then, in so far as the complaint or investigation relates to an interference with the privacy of an individual (being an interference to which this section applies), the following provisions shall apply:
 
@@ -1728,7 +1761,7 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 #### 82 Proceedings before Human Rights Review Tribunal
 
-(1) This section applies to any person—
+(1) This section applies to any person
 
 - (a) in respect of whom an investigation has been conducted under this Part of this Act in relation to any action alleged to be an interference with the privacy of an individual; or
 - (b) in respect of whom a complaint has been made in relation to any such action, where conciliation under [section 74](#DLM297456) of this Act has not resulted in a settlement.
@@ -1757,10 +1790,10 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 #### 83 Aggrieved individual may bring proceedings before Human Rights Review Tribunal
 
-Notwithstanding [section 82(2)](#DLM297469) of this Act, the aggrieved individual (if any) may himself or herself bring proceedings before the Human Rights Review Tribunal against a person to whom [section 82](#DLM297469) of this Act applies if the aggrieved individual wishes to do so, and—
+Notwithstanding [section 82(2)](#DLM297469) of this Act, the aggrieved individual (if any) may himself or herself bring proceedings before the Human Rights Review Tribunal against a person to whom [section 82](#DLM297469) of this Act applies if the aggrieved individual wishes to do so, and
 
 - (a) the Commissioner or the Director of Human Rights Proceedings is of the opinion that the complaint does not have substance or that the matter ought not to be proceeded with; or
-- (b) in a case where the Director of Human Rights Proceedings would be entitled to bring proceedings, the Director of Human Rights Proceedings—
+- (b) in a case where the Director of Human Rights Proceedings would be entitled to bring proceedings, the Director of Human Rights Proceedings
   - (i) agrees to the aggrieved individual bringing proceedings; or
   - (ii) declines to take proceedings.
 
@@ -1820,19 +1853,19 @@ In any proceedings before the Human Rights Review Tribunal, the Director of Huma
 
 #### 86 Right of Proceedings Commissioner to appear in proceedings
 
-(1) Whether or not the Director of Human Rights Proceedings is or was a party to the proceedings before the Human Rights Review Tribunal, the Director may appear and be heard, in person or by counsel,—
+(1) Whether or not the Director of Human Rights Proceedings is or was a party to the proceedings before the Human Rights Review Tribunal, the Director may appear and be heard, in person or by counsel,
 
 - (a) in any proceedings under this Part before the Human Rights Review Tribunal; and
 - (b) in relation to any proceedings that are or have been before the Human Rights Review Tribunal under this Part, in any proceedings in a District Court, the High Court, the Court of Appeal, or the Supreme Court.
 
-(2) Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right—
+(2) Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right
 
 - (a) to call evidence on any matter (including evidence in rebuttal) that should be taken into account in the proceedings:
-- (b) to examine, cross-examine, and re-examine witnesses,—
+- (b) to examine, cross-examine, and re-examine witnesses,
 
 but shall have no greater rights than parties to the proceedings in respect of the calling of evidence or evidence in rebuttal, or in respect of the examination, cross-examination, and re-examination of witnesses.
 
-(3) Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any court in relation to those proceedings, the Tribunal or the Court, as the case may be, may make such order as it thinks fit—
+(3) Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any court in relation to those proceedings, the Tribunal or the Court, as the case may be, may make such order as it thinks fit
 
 - (a) as to the payment by any party to the proceedings before the Tribunal or the Court of the costs incurred by the Director of Human Rights Proceedings in so doing; or
 - (b) as to the payment by the Director of Human Rights Proceedings of any costs incurred by any of the parties to the proceedings before the Tribunal or the Court by reason of the appearance of the Director of Human Rights Proceedings.
@@ -1841,7 +1874,7 @@ but shall have no greater rights than parties to the proceedings in respect of t
 
 (5) The Privacy Commissioner may appear and be heard in any proceedings in which the Director of Human Rights Proceedings would be entitled to appear and be heard under this section but declines to do so, and, where the Privacy Commissioner so appears, the provisions of this section shall apply accordingly with all necessary modifications.
 
-(6) Nothing in this section limits or affects—
+(6) Nothing in this section limits or affects
 
 - (a) [section 85(2)](#DLM297479) of this Act; or
 - (b) any power of a court to award costs in any proceedings to which the Director of Human Rights Proceedings is a party.
@@ -1884,7 +1917,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (2) Damages recovered by the Director of Human Rights Proceedings under this section shall be paid to the aggrieved individual on whose behalf the proceedings were brought or, if that individual is a minor who is not married or in a civil union or lacks the capacity to manage his or her own financial affairs, in the discretion of the Director of Human Rights Proceedings to Public Trust.
 
-(3) Where money is paid to Public Trust under subsection (2) of this section,—
+(3) Where money is paid to Public Trust under subsection (2) of this section,
 
 - (a) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 shall apply in the case of a minor who is not married or in a civil union; and
 - (b) [Part 9A](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127574) of the Protection of Personal and Property Rights Act 1988 shall apply in the case of an individual who lacks the capacity to manage his or her own financial affairs.
@@ -1893,7 +1926,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 <details><summary>Amendment history</summary>
 
-- Section 88(1A): inserted, on 4 June 2005, by [section 74](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351721) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 88(1A): inserted, on 4 June 2005, by [section 74](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351721) of the Prisoners and Victims Claims Act 2005 (2005 No 74).
 - Section 88(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 88(2): amended, on 22 October 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/94-privacy-amendment-act-2003.md) of the Privacy Amendment Act 2003 (2003 No 94).
 - Section 88(2): amended, on 19 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) of the Privacy Amendment Act 2002 (2002 No 73).
@@ -1929,7 +1962,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (1) Every investigation under [Part 8](#DLM297439) of this Act by the Commissioner shall be conducted in private.
 
-(2) Subject to [section 120](#DLM298422) of this Act,—
+(2) Subject to [section 120](#DLM298422) of this Act,
 
 - (a) the Commissioner may hear or obtain information from such persons as the Commissioner thinks fit:
 - (b) the Commissioner may make such inquiries as the Commissioner thinks fit:
@@ -1952,7 +1985,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (4) The Commissioner may from time to time, by notice in writing, require any person who in the Commissioner's opinion is able to give information relevant to an investigation being conducted by the Commissioner under [Part 8](#DLM297439) of this Act, or an inquiry being carried out by the Commissioner under [section 13(1)(m)](#DLM297056) of this Act, to furnish such information, and to produce such documents or things in the possession or under the control of that person, as in the opinion of the Commissioner are relevant to the subject-matter of the investigation or inquiry.
 
-(5) Where the attendance of any person is required by the Commissioner under this section, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
+(5) Where the attendance of any person is required by the Commissioner under this section, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,
 
 - (a) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
 - (b) the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
@@ -1975,7 +2008,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 #### 93 Extension of time limit
 
-(1) Where any requirement to which [section 92](#DLM297905) of this Act applies is made to any agency, the agency may extend the time limit set out in subsection (2) of that section in respect of that requirement if—
+(1) Where any requirement to which [section 92](#DLM297905) of this Act applies is made to any agency, the agency may extend the time limit set out in subsection (2) of that section in respect of that requirement if
 
 - (a) the requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or things, and meeting the original time limit would unreasonably interfere with the operations of the agency; or
 - (b) consultations necessary before the requirement can be complied with are such that the requirement cannot reasonably be complied with within the original time limit; or
@@ -1985,7 +2018,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (3) The extension shall be effected by giving or posting notice of the extension to the Commissioner within 20 working days after the day on which the requirement is received.
 
-(4) The notice effecting the extension shall—
+(4) The notice effecting the extension shall
 
 - (a) specify the period of the extension; and
 - (b) give the reasons for the extension; and
@@ -1999,16 +2032,16 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (1) Except as provided in [section 119](#DLM298421) of this Act, every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, the Commissioner or any employee of the Commissioner as witnesses have in any court.
 
-(1A) Nothing in subsection (1) prevents the Commissioner or any employee of the Commissioner from—
+(1A) Nothing in subsection (1) prevents the Commissioner or any employee of the Commissioner from
 
 - (a) requiring, under [section 91](#DLM297904), the furnishing of any information or the production of any document or thing which is the subject of a complaint under [Part 8](#DLM297439) and in respect of which privilege is claimed by any person; and
-- (b) considering the information or inspecting any such document or thing—
+- (b) considering the information or inspecting any such document or thing
 
 for the purpose of determining whether the information, document, or thing would be properly withheld, but not so as to give the Commissioner or employee any information, or enable the Commissioner or employee to make any use of the information, document, or thing, that he or she would not, apart from this subsection, be entitled to.
 
-(1B) On the production of any information, document, or thing pursuant to subsection (1A), the Commissioner or any employee of the Commissioner—
+(1B) On the production of any information, document, or thing pursuant to subsection (1A), the Commissioner or any employee of the Commissioner
 
-- (a) must not, without the consent of the producer of the information, document, or thing, and of any person who is the subject of the information, document, or thing, release the information, document, or thing, or any information derived from the document or thing, to any person other than—
+- (a) must not, without the consent of the producer of the information, document, or thing, and of any person who is the subject of the information, document, or thing, release the information, document, or thing, or any information derived from the document or thing, to any person other than
   - (i) the producer of the information, document, or thing; or
   - (ii) any barrister or solicitor engaged by the Commissioner for the purpose of providing legal advice as to whether the information, document, or thing would be properly withheld by that producer under subsection (1); or
   - (iii) where the Commissioner gives his or her opinion on the claim of privilege to the Director of Human Rights Proceedings under paragraph (b), to the Director of Human Rights Proceedings:
@@ -2040,14 +2073,14 @@ for the purpose of determining whether the information, document, or thing would
 
 (2) Compliance with a requirement of the Commissioner (being a requirement made pursuant to subsection (1) of this section) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
-(3) Where—
+(3) Where
 
-- (a) the Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice—
+- (a) the Prime Minister certifies that the giving of any information, or the production of any document or thing, might prejudice
   - (i) the security or defence of New Zealand, or the international relations of the Government of New Zealand; or
   - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982 (which relates to the Cook Islands, Niue, Tokelau, and the Ross Dependency); or
-- (b) the Attorney-General certifies that the giving of any information, or the production of any document or thing,—
+- (b) the Attorney-General certifies that the giving of any information, or the production of any document or thing,
   - (i) might prejudice the prevention, investigation, or detection of offences; or
-  - (ii) might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,—
+  - (ii) might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,
 
 neither the Commissioner nor any employee of the Commissioner shall require the information to be given or, as the case may be, the document or thing to be produced.
 
@@ -2057,17 +2090,17 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 
 #### 96 Proceedings privileged
 
-(1) This section applies to—
+(1) This section applies to
 
 - (a) the Commissioner; and
 - (b) every person engaged or employed in connection with the work of the Commissioner.
 
-(2) Subject to subsection (3) of this section,—
+(2) Subject to subsection (3) of this section,
 
 - (a) *\[Repealed\]*
 - (b) no person to whom this section applies shall be required to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
 
-(3) Nothing in subsection (2) of this section applies in respect of proceedings for—
+(3) Nothing in subsection (2) of this section applies in respect of proceedings for
 
 - (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
@@ -2094,9 +2127,9 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 
 #### 97 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part of this Act, unless the context otherwise requires,
 
-**adverse action** means any action that may adversely affect the rights, benefits, privileges, obligations, or interests of any specific individual; and, without limiting the generality of the foregoing, includes any decision—
+**adverse action** means any action that may adversely affect the rights, benefits, privileges, obligations, or interests of any specific individual; and, without limiting the generality of the foregoing, includes any decision
 
 - (a) to cancel or suspend any monetary payment:
 - (b) to refuse an application for a monetary payment:
@@ -2118,7 +2151,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **information matching rules** means the rules for the time being set out in [Schedule 4](#DLM298789) to this Act
 
-**Monetary payment** includes—
+**Monetary payment** includes
 
 - (a) a benefit within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (b) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
@@ -2171,7 +2204,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (gd): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (ha): inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 **specified agency** paragraph (k): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 97 **specified agency** paragraph (l): added, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 **specified agency** paragraph (l): added, on 20May 2010, by [section78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No25).
 
 </details>
 
@@ -2187,7 +2220,7 @@ The following matters are the matters referred to in [section 13(1)(f)](#DLM2970
 - (b) whether or not the use of the programme to achieve that objective will result in monetary savings that are both significant and quantifiable, or in other comparable benefits to society:
 - (c) whether or not the use of an alternative means of achieving that objective would give either of the results referred to in paragraph (b) of this section:
 - (d) whether or not the public interest in allowing the programme to proceed outweighs the public interest in adhering to the information privacy principles that the programme would otherwise contravene:
-- (e) whether or not the programme involves information matching on a scale that is excessive, having regard to—
+- (e) whether or not the programme involves information matching on a scale that is excessive, having regard to
   - (i) the number of agencies that will be involved in the programme; and
   - (ii) the amount of detail about an individual that will be matched under the programme:
 - (f) whether or not the programme will comply with the information matching rules.
@@ -2222,10 +2255,10 @@ The following matters are the matters referred to in [section 13(1)(f)](#DLM2970
 
 #### 101 Further provisions relating to results of information matching programme
 
-(1) Notwithstanding anything in [section 100](#DLM297959) of this Act, where—
+(1) Notwithstanding anything in [section 100](#DLM297959) of this Act, where
 
 - (a) a specified agency derives or receives information produced by an authorised information matching programme; and
-- (b) as a result of deriving or receiving that information, the agency becomes aware of a discrepancy,—
+- (b) as a result of deriving or receiving that information, the agency becomes aware of a discrepancy,
 
 that agency shall destroy that information not later than the expiration of the period of 60 working days after the agency becomes aware of that discrepancy unless, before the expiration of that period, the agency has considered that information and made a decision to take adverse action against any individual on the basis of that discrepancy.
 
@@ -2243,11 +2276,11 @@ that agency shall destroy that information not later than the expiration of the 
 
 #### 102 Extension of time limit
 
-Where a specified agency derives or receives information produced by an authorised information matching programme, the Commissioner may, either generally or in respect of any case or class of cases, extend the time limit set out in [section 101](#DLM297960) of this Act in respect of that information if the Commissioner is satisfied that,—
+Where a specified agency derives or receives information produced by an authorised information matching programme, the Commissioner may, either generally or in respect of any case or class of cases, extend the time limit set out in [section 101](#DLM297960) of this Act in respect of that information if the Commissioner is satisfied that,
 
 - (a) because of the large quantity of information so derived or received by the agency; or
 - (b) because of the complexity of the issues involved; or
-- (c) for any other reason,—
+- (c) for any other reason,
 
 the agency cannot reasonably be required to meet the time limit.
 
@@ -2257,24 +2290,24 @@ the agency cannot reasonably be required to meet the time limit.
 
 #### 103 Notice of adverse action proposed
 
-(1) Subject to subsections (1A) to (2A) of this section and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+(1) Subject to subsections (1A) to (2A) of this section and to [section180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme
 
-- (a) unless that agency has given that individual written notice—
+- (a) unless that agency has given that individual written notice
   - (i) specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
   - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 - (b) Until the expiration of those 5 working days.
 
-(1A) Nothing in subsection (1) of this section shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that Department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the Department gives the individual written notice—
+(1A) Nothing in subsection (1) of this section shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that Department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the Department gives the individual written notice
 
 - (a) specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the Department proposes to take; and
-- (b) stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
+- (b) stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both
 
 and the adverse action shall not be taken until the expiration of those 5 working days.
 
-(1B) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately suspending payment to an individual of all or part of an interim instalment of a credit of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 when a discrepancy is identified in information supplied to the Commissioner under [section 85G](../1994/166-tax-administration-act-1994.md#DLM352853) of the Tax Administration Act 1994 if, before or immediately after the decision to suspend, the Commissioner gives a written notice to the individual that—
+(1B) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately suspending payment to an individual of all or part of an interim instalment of a credit of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 when a discrepancy is identified in information supplied to the Commissioner under [section 85G](../1994/166-tax-administration-act-1994.md#DLM352853) of the Tax Administration Act 1994 if, before or immediately after the decision to suspend, the Commissioner gives a written notice to the individual that
 
 - (a) provides details of the discrepancy and the suspension of payment of the credit of tax and any other adverse action which the Commissioner proposes to take; and
-- (b) states that the individual has 5 working days from the receipt of the notice to show cause why payment of the credit of tax ought not to have been suspended or why the adverse action should not be taken, or both—
+- (b) states that the individual has 5 working days from the receipt of the notice to show cause why payment of the credit of tax ought not to have been suspended or why the adverse action should not be taken, or both
 
 and the other adverse action must not be taken until expiration of those 5 working days.
 
@@ -2282,16 +2315,16 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 (2) Nothing in subsection (1) or subsection (1A) or subsection (1B) of this section prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-(2A) Nothing in subsection (1) prevents any sworn member of the police or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under [section 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is—
+(2A) Nothing in subsection (1) prevents any sworn member of the police or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under [section 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is
 
 - (a) informed of the intention to execute the warrant; and
-- (b) given an opportunity to confirm—
+- (b) given an opportunity to confirm
   - (i) whether or not he or she is the individual named in the warrant; and
   - (ii) that neither of the following circumstances applies:
     - (A) the fine has been paid:
     - (B) an arrangement to pay the fine over time has been entered into.
 
-(3) Every notice required to be given to any individual under subsection (1) or subsection (1A) or subsection (1B) of this section may be given by delivering it to that individual, and may be delivered—
+(3) Every notice required to be given to any individual under subsection (1) or subsection (1A) or subsection (1B) of this section may be given by delivering it to that individual, and may be delivered
 
 - (a) personally; or
 - (b) by leaving it at that individual's usual or last known place of residence or business or at the address specified by that individual in any application or other document received from that individual; or
@@ -2299,17 +2332,17 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 (4) If any such notice is sent to any individual by post, then in the absence of proof to the contrary, the notice shall be deemed to have been delivered to that individual on the fourth day after the day on which it was posted, and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
 
-(5) In this section,—
+(5) In this section,
 
 **bailiff** means a bailiff of the District Court or of the High Court
 
-**fine** means—
+**fine** means
 
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957 or an amount of reparation:
 - (b) a fine or other sum of money to which any of [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which any of [sections 43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the Misuse of Drugs Amendment Act 1978 applies
 
-**reparation** means—
+**reparation** means
 
 - (a) any amount that is required to be paid under a sentence of reparation; or
 - (b) any amount that is required to be paid under any order of reparation as defined in [section 145D](../2002/9-sentencing-act-2002.md#DLM136888) of the Sentencing Act 2002.
@@ -2349,7 +2382,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - (b) any difficulties experienced in the operation of an authorised information matching programme, and how those difficulties are being, or have been, overcome:
 - (c) whether or not internal audits or other forms of assessment are undertaken by an agency in relation to an authorised information matching programme, and, if so, the results of those audits or assessments:
 - (d) where an agency dispenses with the giving of notice under [section 103](#DLM297962) of this Act, the reasons why such a dispensation is made, and the grounds in support of those reasons:
-- (e) the details of the operation of an authorised information matching programme, including—
+- (e) the details of the operation of an authorised information matching programme, including
   - (i) the number of matches undertaken:
   - (ii) the proportion of matches that revealed discrepancies in information involved in the matching:
   - (iii) the number of discrepancies so revealed:
@@ -2366,10 +2399,10 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 #### 105 Information matching programmes to be reported on in annual report
 
-(1) The Commissioner shall include in every annual report of the Commissioner under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004, in relation to each authorised information matching programme that is carried out (in whole or in part) during the year to which the report relates,—
+(1) The Commissioner shall include in every annual report of the Commissioner under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004, in relation to each authorised information matching programme that is carried out (in whole or in part) during the year to which the report relates,
 
 - (a) an outline of the programme; and
-- (b) an assessment of the extent of the programme's compliance, during that year, with—
+- (b) an assessment of the extent of the programme's compliance, during that year, with
   - (i) [sections 99 to 103](#DLM297958) of this Act; and
   - (ii) the information matching rules; and
 - (c) the details of each extension granted under [section 102](#DLM297961) of this Act, the reasons why the extension was granted, and the grounds in support of those reasons; and
@@ -2391,12 +2424,12 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 #### 106 Review of statutory authorities for information matching
 
-(1) As soon as practicable after the 1st day of January 1994, and then at intervals of not more than 5 years, the Commissioner shall—
+(1) As soon as practicable after the 1st day of January 1994, and then at intervals of not more than 5 years, the Commissioner shall
 
-- (a) review the operation of every information matching provision since—
+- (a) review the operation of every information matching provision since
   - (i) the 19th day of December 1991 (in the case of the first review carried out under this paragraph); or
   - (ii) the date of the last review carried out under this paragraph (in the case of every subsequent review); and
-- (b) consider whether or not, in the Commissioner's opinion,—
+- (b) consider whether or not, in the Commissioner's opinion,
   - (i) the authority conferred by the information matching provision should be continued; and
   - (ii) any amendments to the provision are necessary or desirable; and
 - (c) report the Commissioner's findings to the responsible Minister.
@@ -2421,7 +2454,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 #### 108 Avoidance of controls on information matching through use of exceptions to information privacy principles
 
-Where the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of principle 2 or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of—
+Where the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of principle 2 or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of
 
 - (a) any authorised information matching programme; or
 - (b) any information matching programme the objective of which is similar in nature to any authorised information matching programme.
@@ -2440,13 +2473,13 @@ Notwithstanding anything in the [Official Information Act 1982](../1982/156-offi
 
 #### 110 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part of this Act, unless the context otherwise requires,
 
 **accessing agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798) to this Act as an agency to which law enforcement information held by a holder agency is available
 
 **holder agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798) to this Act as an agency the records of which are available to an accessing agency or agencies
 
-**law enforcement information** means any information that—
+**law enforcement information** means any information that
 
 - (a) is about an identifiable individual; and
 - (b) is specified in [Schedule 5](#DLM298798) to this Act:
@@ -2497,6 +2530,198 @@ An accessing agency may have access to law enforcement information held by a hol
 
 </details>
 
+<a id="DLM3242809"></a>
+
+## Part 11A Transfer of personal information outside New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Part 11A: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242810"></a>
+
+#### 114A Interpretation
+
+In this Part, unless the context otherwise requires,
+
+**OECD Guidelines** means the Organisation for Economic Co-operation and Development Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data
+
+**State** includes any State, territory, province, or other part of a country
+
+**transfer prohibition notice** means a notice given under [section 114B](#DLM3242817) prohibiting the transfer of personal information from New Zealand to another State.
+
+<details><summary>Amendment history</summary>
+
+- Section 114A: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242817"></a>
+
+#### 114B Prohibition on transfer of personal information outside New Zealand
+
+(1) The Commissioner may prohibit a transfer of personal information from New Zealand to another State if the Commissioner is satisfied, on reasonable grounds, that
+
+- (a) the information has been, or will be, received in New Zealand from another State and is likely to be transferred to a third State where it will not be subject to a law providing comparable safeguards to this Act; and
+- (b) the transfer would be likely to lead to a contravention of the basic principles of national application set out in Part Two of the OECD Guidelines and set out in [Schedule 5A](#DLM3242847).
+
+(2) In determining whether to prohibit a transfer of personal information, the Commissioner must also consider, in addition to the matters set out in subsection (1) and [section 14](#DLM297058), the following:
+
+- (a) whether the transfer affects, or would be likely to affect, any individual; and
+- (b) the general desirability of facilitating the free flow of information between New Zealand and other States; and
+- (c) any existing or developing international guidelines relevant to transborder data flows, including (but not limited to)
+  - (i) the OECD Guidelines:
+  - (ii) the European Union Directive 95/46/EC on the Protection of Individuals with Regard to the Processing of Personal Data and on the Free Movement of Such Data.
+
+(3) Subsection (1) does not apply if the transfer of the information, or the information itself, is
+
+- (a) required or authorised by or under any enactment; or
+- (b) required by any convention or other instrument imposing international obligations on New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 114B: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242818"></a>
+
+#### 114C Commissioner's power to obtain information
+
+(1) To enable the Commissioner to determine whether to prohibit a transfer of personal information, the Commissioner may hear or obtain information from such persons as the Commissioner considers necessary, and for this purpose [Part 9](#DLM297902) applies as if the Commissioner were carrying out an inquiry under [section 13(1)(m)](#DLM297056).
+
+(2) In exercising his or her powers under subsection (1), the Commissioner may regulate his or her procedure in such manner as the Commissioner thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 114C: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242819"></a>
+
+#### 114D Transfer prohibition notice
+
+(1) A prohibition under [section 114B(1)](#DLM3242817) is to be effected by the service of a transfer prohibition notice on the agency proposing to transfer the personal information concerned.
+
+(2) A transfer prohibition notice must
+
+- (a) state the name of the agency to whom it relates; and
+- (b) describe the personal information concerned; and
+- (c) state that the transfer of the personal information concerned from New Zealand to a specified State is prohibited either
+  - (i) absolutely; or
+  - (ii) until the agency has taken the steps stated in the notice to protect the interests of any individual or individuals affected by the transfer; and
+- (d) state the time when the notice takes effect; and
+- (e) state the ground for the prohibition; and
+- (f) state that the agency on whom the notice is served may lodge an appeal against the notice to the Human Rights Review Tribunal, and the time within which the appeal must be lodged.
+
+(3) The time when the notice takes effect under subsection (2)(d) must not be before the end of the period within which an appeal against the notice can be lodged.
+
+(4) If an appeal is brought, the notice does not take effect pending the determination or withdrawal of the appeal.
+
+(5) If the Commissioner, by reason of special circumstances, considers that the prohibition should take effect as a matter of urgency in relation to all or any part of the notice,
+
+- (a) subsections (3) and (4) do not apply; and
+- (b) the notice takes effect on the sixth working day after the date on which the notice is served; and
+- (c) the notice must include
+  - (i) a statement that the Commissioner considers that the prohibition must take effect as a matter of urgency; and
+  - (ii) a statement of the reasons why the Commissioner has reached that conclusion.
+
+Data Protection Act 1988 s 11 (Ire)
+
+<details><summary>Amendment history</summary>
+
+- Section 114D: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242820"></a>
+
+#### 114E Commissioner may vary or cancel notice
+
+(1) If, at any time, the Commissioner considers that all or any of the provisions of a transfer prohibition notice served on an agency need not be complied with in order to avoid a contravention of basic principles of privacy or data protection, the Commissioner may vary or cancel the transfer prohibition notice by serving notice to that effect on the agency concerned.
+
+(2) An agency on whom a transfer prohibition notice has been served may, at any time after the end of the period during which an appeal under [section 114G(1)(a)](#DLM3242822) can be lodged, apply in writing to the Commissioner for the notice to be varied or cancelled under subsection (1).
+
+(3) The Commissioner must, within 20 working days after the date on which an application under subsection (2) is received, notify the agency of
+
+- (a) his or her decision; and
+- (b) his or her reasons, if the application is refused.
+
+(4) If the Commissioner exercises his or her discretion under subsection (1), the variation or cancellation of the transfer prohibition notice takes effect on the day after the date on which notice of the Commissioners decision to vary or cancel the transfer prohibition notice is served.
+
+Data Protection Act 1998 s 41 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 114E: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242821"></a>
+
+#### 114F Offence in relation to transfer prohibition notice
+
+Every person who, without reasonable excuse, fails or refuses to comply with a transfer prohibition notice commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 114F: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242822"></a>
+
+#### 114G Appeals against transfer prohibition notice
+
+(1) An agency on whom a transfer prohibition notice is served may appeal to the Human Rights Review Tribunal
+
+- (a) against the whole or any part of the notice; or
+- (b) if the notice contains a statement by the Commissioner in accordance with [section 114D(5)(c)](#DLM3242819), against the decision to include that statement in respect of all or any part of the notice; or
+- (c) against the decision of the Commissioner to vary the notice in accordance with [section 114E(1)](#DLM3242820); or
+- (d) against the refusal of an application under [section 114E(2)](#DLM3242820) to vary or cancel the notice.
+
+(2) An appeal under subsection (1) must be lodged,
+
+- (a) in the case of an appeal under subsection (1)(a) or (b), within 15 working days from the date on which the transfer prohibition notice was served on the agency concerned:
+- (b) in the case of an appeal under subsection (1)(c) or (d), within 15 working days from the date on which notice of the decision or refusal was served on the agency concerned.
+
+(3) The Tribunal must allow an appeal or substitute any other decision or notice that could have been made or served by the Commissioner if it considers that
+
+- (a) the decision or notice against which the appeal is brought is not in accordance with the law; or
+- (b) to the extent that the decision or notice involved an exercise of discretion by the Commissioner, the Commissioner ought to have exercised his or her discretion differently.
+
+(4) The Tribunal may review any determination of fact on which the decision or notice in question was based.
+
+(5) On any appeal under subsection (1)(b), the Tribunal may
+
+- (a) direct
+  - (i) that the notice in question must have effect as if it did not contain the statement that is mentioned in the notice; or
+  - (ii) that the inclusion of the statement must not have effect in relation to any part of the notice; and
+- (b) make any modifications required to give effect to that direction.
+
+Data Protection Act 1998 ss 48, 49 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 114G: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242823"></a>
+
+#### 114H Application of Human Rights Act 1993
+
+[Section 87](82-human-rights-act-1993.md#DLM304904) and [Part 4](82-human-rights-act-1993.md#DLM304981) of the Human Rights Act 1993 apply, with all necessary modifications (if any), in relation to proceedings under [section 114G](#DLM3242822) as if they were proceedings under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 114H: inserted, on 8September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
 <a id="DLM298408"></a>
 
 ## Part 12 Miscellaneous provisions
@@ -2507,7 +2732,7 @@ An accessing agency may have access to law enforcement information held by a hol
 
 #### 115 Protection against certain actions
 
-(1) Where any personal information is made available in good faith pursuant to [principle 6](#DLM297038),—
+(1) Where any personal information is made available in good faith pursuant to [principle 6](#DLM297038),
 
 - (a) no proceedings, civil or criminal, shall lie against the Crown or any other person in respect of the making available of that information, or for any consequences that follow from the making available of that information; and
 - (b) no proceedings, civil or criminal, in respect of any publication involved in, or resulting from, the making available of that information shall lie against the author of the information or any other person by reason of that author or other person having supplied the information to an agency.
@@ -2524,9 +2749,9 @@ An accessing agency may have access to law enforcement information held by a hol
 
 (2) Notwithstanding anything in subsection (1) of this section, the Commissioner may disclose such matters as in the Commissioner's opinion ought to be disclosed for the purposes of giving effect to this Act.
 
-(3) Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to [section 77(2)](#DLM297459) of this Act, the power conferred by subsection (2) of this section shall not extend to—
+(3) Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to [section 77(2)](#DLM297459) of this Act, the power conferred by subsection (2) of this section shall not extend to
 
-- (a) any matter that might prejudice—
+- (a) any matter that might prejudice
   - (i) the security, defence, or international relations of New Zealand (including New Zealand's relations with the government of any other country or with any international organisation); or
   - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
   - (iii) the prevention, investigation, or detection of offences; or
@@ -2545,11 +2770,11 @@ An accessing agency may have access to law enforcement information held by a hol
 
 #### 117 Consultation with Ombudsmen
 
-Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with an Ombudsman in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation—
+Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with an Ombudsman in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation
 
 - (a) for the purposes of making a determination under [section 72](#DLM297449) of this Act:
 - (b) in relation to any matter arising out of or in the course of an investigation under [Part 8](#DLM297439) of this Act:
-- (c) in relation to any matter relating to privacy, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,—
+- (c) in relation to any matter relating to privacy, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,
 
 and, for the purposes of any such consultation, the Commissioner may disclose to an Ombudsman such information as the Commissioner considers necessary for that purpose.
 
@@ -2563,11 +2788,11 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 #### 117A Consultation with Health and Disability Commissioner
 
-Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation—
+Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation
 
 - (a) for the purposes of making a determination under [section 72A](#DLM297450) of this Act:
 - (b) in relation to any matter arising out of or in the course of an investigation under [Part 8](#DLM297439) of this Act:
-- (c) in relation to any matter that is within the jurisdiction of the Health and Disability Commissioner, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,—
+- (c) in relation to any matter that is within the jurisdiction of the Health and Disability Commissioner, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,
 
 and, for the purposes of any such consultation, the Commissioner may disclose to the Health and Disability Commissioner such information as the Commissioner considers necessary for that purpose.
 
@@ -2581,11 +2806,11 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 #### 117B Consultation with Inspector-General of Intelligence and Security
 
-Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with the Inspector-General of Intelligence and Security under the [Inspector-General of the Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation—
+Notwithstanding anything in [section 116](#DLM298411) of this Act, the Commissioner may from time to time undertake consultation with the Inspector-General of Intelligence and Security under the [Inspector-General of the Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation
 
 - (a) for the purposes of making a determination under [section 72B](#DLM297452) of this Act:
 - (b) in relation to any matter arising out of or in the course of an investigation under [Part 8](#DLM297439) of this Act:
-- (c) in relation to any matter that is within the jurisdiction of the Inspector-General of Intelligence and Security, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,—
+- (c) in relation to any matter that is within the jurisdiction of the Inspector-General of Intelligence and Security, whether or not the matter arises out of a particular complaint made under [Part 8](#DLM297439) of this Act,
 
 and, for the purposes of any such consultation, the Commissioner may disclose to the Inspector-General of Intelligence and Security such information as the Commissioner considers necessary for that purpose.
 
@@ -2611,10 +2836,10 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 #### 119 Exclusion of public interest immunity
 
-(1) Subject to subsection (2) of this section, the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of—
+(1) Subject to subsection (2) of this section, the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of
 
 - (a) any investigation by or proceedings before the Commissioner or the Tribunal under this Act; or
-- (b) any application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of any decision under this Act;—
+- (b) any application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of any decision under this Act;
 
 but not so as to give any party any information that he or she would not, apart from this section, be entitled to.
 
@@ -2696,7 +2921,7 @@ The Commissioner shall not, in any report or statement made pursuant to this Act
 
 #### 125 Delegation of powers by officers of local authority
 
-(1) Any officer or employee of a local authority may from time to time, by writing under that officer's or employee's hand, either generally or particularly, delegate to any other officer or employee of the local authority all or any of the powers exercisable by the first-mentioned officer or employee under this Act, except—
+(1) Any officer or employee of a local authority may from time to time, by writing under that officer's or employee's hand, either generally or particularly, delegate to any other officer or employee of the local authority all or any of the powers exercisable by the first-mentioned officer or employee under this Act, except
 
 - (a) the power to delegate under this section; and
 - (b) any power delegated to that officer or employee by a local authority pursuant to [section 124](#DLM298431) of this Act, unless that delegation authorises that officer or employee to delegate that power to other officers or employees pursuant to this section.
@@ -2733,7 +2958,7 @@ The Commissioner shall not, in any report or statement made pursuant to this Act
 
 #### 127 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who,—
+Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who,
 
 - (a) without reasonable excuse, obstructs, hinders, or resists the Commissioner or any other person in the exercise of their powers under this Act:
 - (b) without reasonable excuse, refuses or fails to comply with any lawful requirement of the Commissioner or any other person under this Act:
@@ -2752,6 +2977,21 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - (a) providing the procedure for the service of notices and documents under this Act:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+
+<a id="DLM3242845"></a>
+
+#### 128A Power to amend Schedule 5A
+
+The Governor-General may, by Order in Council,
+
+- (a) amend [Schedule 5A](#DLM3242847) by making such amendments to the text of the basic principles of national application set out in that schedule as are required to bring that text up to date:
+- (b) repeal [Schedule 5A](#DLM3242847), and substitute a new schedule setting out, in an up-to-date form, the text of the basic principles of national application.
+
+<details><summary>Amendment history</summary>
+
+- Section 128A: inserted, on 8September 2010, by [section 9](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM2389113) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
 
 ### Amendments, repeals, and revocations
 
@@ -2779,12 +3019,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 131 Privacy Commissioner to complete work in progress of Wanganui Computer Centre Privacy Commissioner
 
-Where—
+Where
 
 - (a) any request made under section 14(1) of the Wanganui Computer Centre Act 1976; or
-- (b) any complaint made under section 15 of that Act—
+- (b) any complaint made under section 15 of that Act
 
-is pending at the commencement of this section, then, notwithstanding the repeal of that Act by [section 129(2)](#DLM298439) of this Act,—
+is pending at the commencement of this section, then, notwithstanding the repeal of that Act by [section 129(2)](#DLM298439) of this Act,
 
 - (c) the Commissioner may deal with that request or, as the case requires, that complaint as if the Commissioner were the Wanganui Computer Centre Privacy Commissioner under that Act; and
 - (d) that Act shall continue and be in force for that purpose.
@@ -2793,7 +3033,7 @@ is pending at the commencement of this section, then, notwithstanding the repeal
 
 #### 132 Savings
 
-For the avoidance of doubt, and without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal, by [section 129(2)](#DLM298439) of this Act, of the Wanganui Computer Centre Act 1976 shall not affect—
+For the avoidance of doubt, and without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal, by [section 129(2)](#DLM298439) of this Act, of the Wanganui Computer Centre Act 1976 shall not affect
 
 - (a) the continued existence of the Wanganui Computer Centre continued by section 3(1) of that Act; or
 - (b) the computer system established in connection with that computer centre; or
@@ -3050,8 +3290,8 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Schedule 2 Part 1: amended, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 Part 1: amended, on 1April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No74).
+- Schedule 2 Part 1: amended, on 1April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No70).
 - Schedule 2 Part 1 Animal Products Act 1999: inserted, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Schedule 2 Part 1 Births and Deaths Registration Act 1951: repealed, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths and Marriages Registration Act 1995 (1995 No 16).
 - Schedule 2 Part 1 Births, Deaths, and Marriages Registration Act 1995: repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -3080,7 +3320,7 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1 Industrial and Provident Societies Amendment Act 1952: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Schedule 2 Part 1 Insolvency Act 2006: amended, on 17 November 2009, by [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106) of the Insolvency Amendment Act 2009 (2009 No 52).
+- Schedule 2 Part 1 Insolvency Act 2006: amended, on 17November 2009, by [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106) of the Insolvency Amendment Act 2009 (2009 No52).
 - Schedule 2 Part 1 Land Transfer Regulations 1966: inserted, on 19 November 1998, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - Schedule 2 Part 1 Land Transport Act 1998: inserted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Schedule 2 Part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295) of the Limited Partnerships Act 2008 (2008 No 1).
@@ -3106,7 +3346,7 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1 Radiocommunications Act 1989: inserted, on 12 October 2001, by [section 61](../2000/8-radiocommunications-amendment-act-2000.md#DLM54349) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Schedule 2 Part 1 Rating Powers Act 1988: repealed, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Schedule 2 Part 1 Rating Valuations Act 1998: inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
-- Schedule 2 Part 1 Real Estate Agents Act 2008: inserted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
+- Schedule 2 Part 1 Real Estate Agents Act 2008: inserted, on 16November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No66).
 - Schedule 2 Part 1 Registered Architects Act 2005: inserted, on 1 July 2006, by [section 83](../2005/38-registered-architects-act-2005.md#DLM344098) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Part 1 Sale of Liquor Act 1989: inserted, on 1 September 1999, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Schedule 2 Part 1 Secondhand Dealers and Pawnbrokers Act 2004: inserted, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
@@ -3155,7 +3395,7 @@ Documents held by local authorities and containing authorities for the carrying 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 20 May 2010, by [section 78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Schedule 3: amended, on 20May 2010, by [section78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No25).
 - Schedule 3: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule 3: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 3: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
@@ -3173,7 +3413,7 @@ Documents held by local authorities and containing authorities for the carrying 
 - Schedule 3: amended, on 1 April 2005, by [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Schedule 3: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Schedule 3: amended, on 19 December 2002, by [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) of the Citizenship Amendment Act 2002 (2002 No 62).
-- Schedule 3: amended, on 27 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Schedule 3: amended, on 27 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional ProvisionsOverseas Pensions) Amendment Act 2002 (2002 No 8).
 - Schedule 3: amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Schedule 3: amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 3: amended, on 15 December 2000, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
@@ -3231,10 +3471,10 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 (2) The technical standards established by an agency in accordance with subclause (1) of this clause shall deal with the following matters:
 
-- (a) the integrity of the information to be matched, with particular reference to—
+- (a) the integrity of the information to be matched, with particular reference to
   - (i) key terms and their definition; and
   - (ii) relevance, timeliness, and completeness:
-- (b) the matching techniques to be used in the programme, with particular reference to—
+- (b) the matching techniques to be used in the programme, with particular reference to
   - (i) the matching algorithm:
   - (ii) any use of unique identifiers:
   - (iii) the nature of the matters being sought to be identified by the matching process:
@@ -3271,10 +3511,10 @@ Except as provided in any other enactment, unique identifiers shall not be used 
 
 (1) Personal information that is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme and that does not reveal a discrepancy shall be destroyed as soon as practicable by that agency.
 
-(2) Where—
+(2) Where
 
 - (a) personal information is disclosed, pursuant to an information matching provision, to an agency for use in an authorised information matching programme; and
-- (b) that information reveals a discrepancy,—
+- (b) that information reveals a discrepancy,
 
 that information shall be destroyed by that agency as soon as practicable after that information is no longer needed by that agency for the purposes of taking any adverse action against any individual.
 
@@ -3309,7 +3549,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 <details><summary>Amendment history</summary>
 
 - Schedule 5: substituted, on 27 June 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
-- Schedule 5: amended, on 1 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) of the Privacy Amendment Act 2009 (2009 No 39).
+- Schedule 5: amended, on 1December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) of the Privacy Amendment Act 2009 (2009 No39).
 - Schedule 5 *Ministry of Justice records* Details of hearings: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Ministry of Justice records* Suspended sentences: repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Ministry of Justice Records* Non-performance of bail conditions: inserted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
@@ -3395,7 +3635,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 - Column 3 of Schedule 5 was amended, as from 1 June 2005, by section [205(3)](../2004/50-corrections-act-2004.md#DLM297131) Corrections Act 2004 (2004 No 50) by substituting “community programme, or community work” for “or community programme” in paragraph (b) opposite the item “Restraining orders” under the heading “Police records”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Column 3 of Schedule 5 was amended, as from 1 June 2005, by section [205(3)](../2004/50-corrections-act-2004.md#DLM297131) Corrections Act 2004 (2004 No 50) by substituting the item relating to Police opposite the item “Community-based sentences and conditions of release” under the heading “Department of Corrections records”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Schedule 5: the item relating to records of inmates in this Schedule was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institutions”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Schedule 5: the item relating to records of inmates in this Schedule was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prisoners” for “inmates” in both places they appeared.. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52). Note that “inmate” in the third column of the item relating to “records of inmates” in Schedule 5 was not changed to “prisoner” in accordance with the other changes made to this schedule by the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50), possibly in error.
+- Schedule 5: the item relating to records of inmates in this Schedule was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prisoners” for “inmates” in both places they appeared.. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52). Note that “inmate” in the third column of the item relating to records of inmates in Schedule 5 was not changed to “prisoner” in accordance with the other changes made to this schedule by the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50), possibly in error.
 - Schedule 5: the items relating to the heading “Police records” were amended, as from 4 June 2005, by section [75(a)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351722) Prisoners' and Victims' Claims Act 2005 (2005 No 74) by substituting in the item relating to the Ministry of Justice in the third column, opposite the item “Offender identity”, “the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005; or” for “and the Victims' Rights Act 2002; or”.
 - Schedule 5: the items relating to the heading “Police Records” were amended, as from 4 June 2005, by section [75(b)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351722) Prisoners' and Victims' Claims Act 2005 (2005 No 74) by substituting in the item relating to the Ministry of Justice in the third column, opposite the item “Victim identity”, “the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005” for “and the Victims' Rights Act 2002”.
 - Schedule 5 was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting, in the part headed “Land Transport Safety Authority Records” the item relating to the “Rail licensing register”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
@@ -3438,18 +3678,18 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Department of Corrections |
 |  |  |  |
 |  |  | Serious Fraud Office |
-| Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to— |
+| Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to |
 |  |  | (a) Obtaining information about parties to offences for the purpose of processing cases before a court: |
 |  |  | (b) Updating Police records) |
 |  |  | Ministry of Transport |
-| Offender identity | Particulars of the identity of persons who have been charged with an offence | Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned). |
+| Offender identity | Particulars of the identity of persons who have been charged with an offence | Ministry of Justice (access is limited to<br>- (a) identity details for the purposes of<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned). |
 |  |  | Ministry of Transport |
-|  |  | Department of Corrections (access is limited to identity details for the purposes of— |
+|  |  | Department of Corrections (access is limited to identity details for the purposes of |
 |  |  | (a) Entering information relating to prosecutions initiated otherwise than by the Police; or |
 |  |  | (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or |
 |  |  | (b) Research conducted by the Department, and with the limitation that Schedule information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned) |
-|  |  | Ministry of Justice (access is limited to— |
-|  |  | (a) identity details for the purposes of— |
+|  |  | Ministry of Justice (access is limited to |
+|  |  | (a) identity details for the purposes of |
 |  |  | (i) entering information relating to prosecutions initiated otherwise than by the Police; or |
 |  |  | (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or |
 |  |  | (iii) updating an existing database of court proceedings; or |
@@ -3457,7 +3697,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Ministry of Transport |
 | Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
 |  |  | Ministry of Transport |
-| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of— |
+| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of |
 |  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998; or |
 |  |  | (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998) |
 |  |  |  |
@@ -3472,7 +3712,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  |  |
 | Vehicles impounded under [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
 | Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |
-|  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
+|  |  | Ministry of Justice (access is limited to obtaining information for the purposes of |
 |  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998: |
 |  |  | (b) Carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (c) Carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
@@ -3483,13 +3723,13 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Ministry of Transport |
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |
 |  |  | Ministry of Transport |
-| Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to— |
+| Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to |
 |  |  | (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
 |  |  | (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or |
 |  |  | (c) a non-association order; or |
 |  |  | (d) a sentence of home detention (including while subject to post-detention conditions). |
 |  |  | Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |
-| Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |
+| Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to |
 |  |  | (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
 |  |  | (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or |
 |  |  | (c) a non-association order. |
@@ -3509,7 +3749,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Police |
 |  |  | Local authorities authorised under section [112](#DLM298401) of this Act |
 |  |  | Serious Fraud Office |
-|  |  | Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be— |
+|  |  | Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be |
 |  |  | (a) Registered as owners of vehicles on the motor vehicles register; or |
 |  |  | (b) Holders of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)) |
 | Transport services licensing register | A national register of all transport service licences | Police |
@@ -3527,13 +3767,13 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Police |
 |  |  | Local authorities authorised under section [112](#DLM298401) of this Act |
 |  |  | Serious Fraud Office |
-|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
+|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by |
 |  |  | (a) [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |
 |  |  | An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
 | Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)) |
-|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
+|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by |
 |  |  | (a) section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 
@@ -3543,7 +3783,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 | Subject | Description | Access Available to |
 | --- | --- | --- |
-| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons (a) released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or (b) released on parole, home detention, or compassionate release under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or sentenced to supervision, intensive supervision, community work, community detention, or home detention. | Police (access is limited to— |
+| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons (a) released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or (b) released on parole, home detention, or compassionate release under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or sentenced to supervision, intensive supervision, community work, community detention, or home detention. | Police (access is limited to |
 | (a) the person's area of reporting: |  |  |
 | (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
 |  |  |  |
@@ -3551,6 +3791,78 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Ministry of Transport |
 | Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
 |  |  |  |
+
+<a id="DLM3242847"></a>
+
+## Schedule 5A Basic principles of national application set out in Part Two of the OECD Guidelines
+
+[s 114B(1)(b)](#DLM3242817)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5A: inserted, on 8September 2010, by [section 10](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM2389115) of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+
+</details>
+
+<a id="DLM3242848"></a>
+
+###### Collection limitation principle
+
+There should be limits to the collection of personal data and any such data should be obtained by lawful and fair means and, where appropriate, with the knowledge or consent of the data subject.
+
+<a id="DLM3242849"></a>
+
+###### Data quality principle
+
+Personal data should be relevant to the purposes for which they are to be used, and, to the extent necessary for those purposes, should be accurate, complete and kept up-to-date.
+
+<a id="DLM3242850"></a>
+
+###### Purpose specification principle
+
+The purposes for which personal data are collected should be specified not later than at the time of data collection and the subsequent use limited to the fulfilment of those purposes or such others as are not incompatible with those purposes and as are specified on each occasion of change of purpose.
+
+<a id="DLM3242851"></a>
+
+###### Use limitation principle
+
+Personal data should not be disclosed, made available or otherwise used for purposes other than those specified in accordance with \[the Purpose specification principle above\] except:
+
+- (a) with the consent of the data subject; or
+- (b) by the authority of law.
+
+<a id="DLM3242852"></a>
+
+###### Security safeguards principle
+
+Personal data should be protected by reasonable security safeguards against such risks as loss or unauthorised access, destruction, use, modification or disclosure of data.
+
+<a id="DLM3242853"></a>
+
+###### Openness principle
+
+There should be a general policy of openness about developments, practices and policies with respect to personal data. Means should be readily available of establishing the existence and nature of personal data, and the main purposes of their use, as well as the identity and usual residence of the data controller.
+
+<a id="DLM3242854"></a>
+
+###### Individual participation principle
+
+An individual should have the right:
+
+- (a) to obtain from a data controller, or otherwise, confirmation of whether or not the data controller has data relating to him;
+- (b) to have communicated to him, data relating to him
+  - within a reasonable time;
+  - at a charge, if any, that is not excessive;
+  - in a reasonable manner; and
+  - in a form that is readily intelligible to him;
+- (c) to be given reasons if a request made under subparagraphs (a) and (b) is denied, and to be able to challenge such denial; and
+- (d) to challenge data relating to him and, if the challenge is successful to have the data erased, rectified, completed or amended.
+
+<a id="DLM3242855"></a>
+
+###### Accountability principle
+
+A data controller should be accountable for complying with measures which give effect to the principles stated above.
 
 <a id="DLM299172"></a>
 
@@ -3741,7 +4053,7 @@ Section 1
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. The eprint incorporates all the amendments to the Act as at 20 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Privacy Act 1993. The eprint incorporates all the amendments to the Act as at 8September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3749,19 +4061,21 @@ Relevant provisions of any amending enactments that contain transitional, saving
 
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 List of amendments incorporated in this eprint (mostrecentfirst)
 
-Education Amendment Act 2010 (2010 No 25): [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md)
+[Privacy (Cross-border Information) Amendment Act2010](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362800) (2010 No113)
 
-Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
+Education Amendment Act 2010 (2010 No25): [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md)
 
-[Privacy Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) (2009 No 39)
+Insolvency Amendment Act 2009 (2009 No52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
+[Privacy Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) (2009 No39)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606)
 
-Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
+Real Estate Agents Act 2008 (2008 No66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
@@ -3785,9 +4099,9 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615)
 
-Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
-Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
+Electricity Amendment Act 2006 (2006 No70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
