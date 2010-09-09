@@ -10,15 +10,21 @@ gazetted: "2001-12-21"
 
 # Land Transport (Blood Test Fee) Notice 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/417/en/2001-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/417-land-transport-blood-test-fee-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/417/en/2010-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2001
+**Version as at:** 9 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Blood Test Fee) Notice 2001: revoked, on 9 September 2010, by clause 11 of the Land Transport (Blood Test Fee) Notice 2010 (*Gazette* 2010, p 2630).
+
+</details>
 
 Pursuant to [section 67(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434825) of the Land Transport Act 1998, the Minister of Police gives the following notice.
 
@@ -52,14 +58,6 @@ Dated at Wellington this 19th day of December 2001.
 
 G W Hawkins,<br>Minister of Police.
 
-<a id="DLM108146"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 29 December 2001, prescribes a blood test fee of $93 (inclusive of any goods and services tax payable) for the purposes of [section 67](../../../act/public/1998/110-land-transport-act-1998.md#DLM434825) of the Land Transport Act 1998.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 December 2001.
@@ -68,9 +66,9 @@ Date of notification in *Gazette*: 21 December 2001.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Blood Test Fee) Notice 2001. The reprint incorporates all the amendments to the notice as at 22 December 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Blood Test Fee) Notice 2001. The reprint incorporates all the amendments to the notice as at 9 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -80,7 +78,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -108,3 +106,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Blood Test Fee) Notice 2010 (*Gazette* 2010, p 2630)
