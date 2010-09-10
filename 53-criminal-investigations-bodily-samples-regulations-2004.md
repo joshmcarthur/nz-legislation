@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2010-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2010-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2010
+**Version as at:** 10 September 2010
 
 Silvia Cartwright, Governor-General
 
@@ -1448,14 +1448,6 @@ Yes, if you refuse to give a bodily sample as required by this notice, a constab
 
 \[[Section 54A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3220352), Criminal Investigations (Bodily Samples) Act 1995.\]
 
-###### Can I have someone with me when I give my sample?
-
-Yes, you may have a lawyer or another person of your choice with you when the sample is taken.
-
-(Full notification is given, and the people you choose can be recorded, at the end of this notice.)
-
-\[[Section 50](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369558), Criminal Investigations (Bodily Samples) Act 1995.\]
-
 ###### How is the bodily sample dealt with once it is taken?
 
 This depends on the sample method you choose.
@@ -1540,24 +1532,6 @@ If you are convicted of a relevant offence, your DNA profile will be kept on the
 
 \[[Sections 26A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219862) and [60A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3220357), Criminal Investigations (Bodily Samples) Act 1995.\]
 
-###### Notification of right to have person present during taking of bodily sample
-
-You may have a lawyer or another person of your choice with you when the sample is taken.
-
-If you wish to have someone present and you wish the Police to notify that person, the Police will take all reasonable steps to do so. Please note that it is the responsibility of the person requested to be present to take steps to attend when the bodily sample is taken. The Police have no responsibility for arranging transportation or accommodation or for paying costs associated with that person's attendance.
-
-*Select one of the following:*
-
-- • I do not require Police to notify any person concerning my DNA sample.
-- • I wish Police to notify the following persons of the time, date, and place where the sample is to be taken.
-
-###### **Requested person details** (to have present during the taking of the bodily sample)
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **First name** | **Last name** | **Address** | **Phone (home)** | **Phone (work)** |
-| \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify*\] |
-
 I understand the information explained in this notice: Yes/No
 
 Date:
@@ -1571,6 +1545,8 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 <details><summary>Amendment history</summary>
 
 - Schedule form 5B: inserted, on 6 September 2010, by [regulation 4(a)](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126709) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2010 (SR 2010/221).
+- Schedule form 5B: amended (with effect on 6 September 2010), on 10 September 2010 by [regulation 4(a)](../2010/305-criminal-investigations-bodily-samples-amendment-regulations-no-2-2010.md#DLM3188807) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2010 (SR 2010/305).
+- Schedule form 5B: amended (with effect on 6 September 2010), on 10 September 2010 by [regulation 4(b)](../2010/305-criminal-investigations-bodily-samples-amendment-regulations-no-2-2010.md#DLM3188807) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2010 (SR 2010/305).
 
 </details>
 
@@ -2446,7 +2422,7 @@ Date of notification in *Gazette*: 18 March 2004.
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 6 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 10 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2486,6 +2462,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2010](../2010/305-criminal-investigations-bodily-samples-amendment-regulations-no-2-2010.md#DLM3188800) (SR 2010/305)
 
 [Criminal Investigations (Bodily Samples) Amendment Regulations 2010](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126764) (SR 2010/221)
 
