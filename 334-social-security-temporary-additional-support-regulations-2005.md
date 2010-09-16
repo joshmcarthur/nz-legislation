@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2010-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 16 September 2010
 
 Silvia Cartwright, Governor-General
 
@@ -222,6 +222,7 @@ In these regulations, unless the context otherwise requires,—
 - (k) for the first 12 months after the payment concerned is made, any payment made to the person—
   - (i) by the trust established under the trust deed dated 4 December 1993 and known, on that date, as the EVSA Youth Development Trust, but known immediately before the commencement of this paragraph as the EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust; and
   - (ii) on or after 17 August 2007; or
+- (ka) for the first 12 months after the payment concerned is made, any payment made in relation to the effects of the Canterbury earthquake of 4 September 2010 to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources); or
 - (l) for the first 12 months after any payment of a kind referred to in paragraph (k) is made, any amount of income derived from that payment; or
 - (m) for the first 12 months after the payment concerned is made, any payment made by or on behalf of the Crown to the person because the person is a victim; or
 - (n) for the first 12 months after any payment of a kind referred to in paragraph (m) is made, any amount of income derived by the person from that payment.
@@ -246,6 +247,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(j): added, on 3 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/350-social-security-temporary-additional-support-amendment-regulations-no-3-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2008 (SR 2008/350).
 - Regulation 8(3)(j): amended, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(k): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
+- Regulation 8(3)(ka): inserted, on 16 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010 (SR 2010/320).
 - Regulation 8(3)(l): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
@@ -692,6 +694,18 @@ The programmes referred to in [clause 4(b)](#DLM363282) are—
 - (e) the Care Supplement Programme:
 - (f) the Special Transfer Allowance Programme 2000.
 
+<a id="DLM3244502"></a>
+
+#### 5A
+
+For the first 12 months after the payment concerned is made, the items referred to in [clause 1](#DLM1794700) do not include any payment made in relation to the effects of the Canterbury earthquake of 4 September 2010 on or after 13 September 2010 out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5A: inserted, on 16 September 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010 (SR 2010/320).
+
+</details>
+
 <a id="DLM1794705"></a>
 
 #### 6
@@ -932,7 +946,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 16 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -972,6 +986,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) (SR 2010/320)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
