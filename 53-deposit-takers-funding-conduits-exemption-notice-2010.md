@@ -10,9 +10,9 @@ gazetted: "2010-03-11"
 
 # Deposit Takers (Funding Conduits) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2010-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2010-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2010
+**Version as at:** 17 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -40,7 +40,7 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-Except as provided in [clause 10(2)](#DLM2797304) or [clause 11(2)](#DLM3122507), this notice expires on the close of 1 September 2014.
+Except as provided in [clause 10A(2)](#DLM3250704) or [clause 11(2)](#DLM3122507), this notice expires on the close of 1 September 2014.
 
 2014-09-02
 
@@ -48,6 +48,7 @@ Except as provided in [clause 10(2)](#DLM2797304) or [clause 11(2)](#DLM3122507)
 
 <details><summary>Amendment history</summary>
 
+- Clause 3: amended, on 17 September 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010 (SR 2010/313).
 - Clause 3: amended, on 23 July 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
 
 </details>
@@ -126,7 +127,7 @@ The exemption in [clause 6](#DLM2797300) is subject to the further condition tha
 
 [Deposit Takers (Funding Conduits) Exemption Notice 2010](#DLM2795875)
 
-see cl 10(2) above
+see cl 10(2) previously
 
 <details><summary>Amendment history</summary>
 
@@ -136,23 +137,38 @@ see cl 10(2) above
 
 *\[Expired\]*
 
+<a id="DLM3250704"></a>
+
+#### 10A Temporary exemption from requirement to have current credit rating
+
+(1) Works Finance (NZ) Limited is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act.
+
+(2) This clause expires on the close of 31 March 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10A: inserted, on 17 September 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010 (SR 2010/313).
+
+</details>
+
 <a id="DLM3122507"></a>
 
 #### 11 Further temporary exemption from requirement to have current credit rating
 
 (1) GPG Finance plc is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act.
 
-(2) This clause expires on the close of 31 December 2010.
+(2) This clause expires on the close of 31 March 2011.
 
-2011-01-01
+2011-04-01
 
 [Deposit Takers (Funding Conduits) Exemption Notice 2010](#DLM2795875)
 
-see cl 11(2) above
+see cl 11(2) above and also 10A(2)
 
 <details><summary>Amendment history</summary>
 
 - Clause 11: added, on 23 July 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
+- Clause 11(2): amended, on 17 September 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010 (SR 2010/313).
 
 </details>
 
@@ -186,6 +202,7 @@ Grant Spencer,<br>Deputy Governor.
 
 **Note: The following statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md)**
 
 This notice, which comes into force on the day after its notification in the *Gazette*, exempts the deposit takers listed in the Schedule (**specified funding conduits**) from [sections 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) and [157M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059) of the Reserve Bank of New Zealand Act 1989 (the **Act**). The exemptions are subject to conditions, although *[clause 10](#DLM2797304)* exempts 2 specified funding conduits temporarily from section 157I of the Act unconditionally. The notice expires on 1 September 2014, except for *clause 10*, which expires on 1 September 2010.
@@ -202,6 +219,7 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md)**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -212,7 +230,7 @@ Date of notification in *Gazette*: 11 March 2010.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 2 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 17 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -252,6 +270,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) (SR 2010/313)
 
 [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) (SR 2010/200)
 
