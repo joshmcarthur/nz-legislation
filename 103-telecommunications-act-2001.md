@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2010-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 23 September 2010
 
 **Assent:** 19 December 2001
 
@@ -5376,6 +5376,17 @@ The following standard access principles apply to designated access services and
 | *Final pricing principle:* | TSLRIC |
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principles:* | Nil |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
+| **Mobile termination access services (MTAS)** |  |
+| *Description of service:* | Termination (and its associated functions) on a cellular mobile telephone network of any, or any combination, of the following:<br>- (a) voice calls originating on a fixed telephone network:<br>- (b) voice calls originating on another cellular mobile telephone network:<br>- (c) short-message-service (SMS) originating on another cellular mobile telephone network<br>For the avoidance of doubt, these services include the termination of internationally originated voice calls and SMS, and voice-over-Internet-protocol-originated voice calls, where these are handed over at a mobile switching centre in New Zealand |
+| *Conditions:* | Nil |
+| *Access provider:* | A person who operates a cellular mobile telephone network |
+| *Access seeker:* | A service provider who seeks access to the service |
+| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
+| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
+| *Initial pricing principle:* | Benchmarking against the costs of providing similar services in comparable countries that result from the application of—<br>- (a) a forward-looking cost-based methodology; or<br>- (b) if the Commission considers that a forward-looking cost-based methodology does not best give effect to the purpose set out in [section 18](#DLM125775), whichever of the following methods that the Commission considers best gives effect to that purpose:<br>- (i) a pure bill and keep method; or<br>- (ii) a pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and a forward-looking cost-based methodology applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
+| *Final pricing principle:* | Either—<br>- (a) TSLRIC; or<br>- (b) if the Commission considers that TSLRIC does not best give effect to the purpose set out in [section 18](#DLM125775), whichever of the following methods that the Commission considers best gives effect to that purpose:<br>- (i) a pure bill and keep method; or<br>- (ii) a pure bill and keep method applied to two-way traffic in balance (or to a specified margin of out-of-balance traffic) and TSLRIC applied to out-of-balance traffic (or traffic beyond a specified out-of-balance margin) |
+| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
+| *Additional matters that must be considered regarding the application of [section 18](#DLM125775):* | Nil |
 
 |  |
 | --- |
@@ -5384,6 +5395,12 @@ The following standard access principles apply to designated access services and
 |  |
 | --- |
 | ![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 subpart 1: amended, on 23 September 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md#DLM3167638) of the Telecommunications (Mobile Termination Access Services) Order 2010 (SR 2010/262).
+
+</details>
 
 <a id="DLM127797"></a>
 
@@ -6572,7 +6589,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 23 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6584,7 +6601,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6612,6 +6629,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Telecommunications (Mobile Termination Access Services) Order 2010](../../../secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md#DLM3167648) (SR 2010/262)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [sections 5–12](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924910)
 
