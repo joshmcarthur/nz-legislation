@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 August 2010
+**Version as at:** 23 September 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -54,6 +54,8 @@ In these regulations, unless the context otherwise requires,—
 
 **CO<sub>2</sub>e** means carbon dioxide equivalent
 
+**dry-weight**, in relation to a product or an activity (other than a cementitious product or activity), means 100% equivalent dry-weight (0% moisture content)
+
 **saleable**, in relation to a product specified in these regulations,—
 
 - (a) means the product is of a quality generally considered by persons who are regularly in the market for that product to be—
@@ -63,6 +65,12 @@ In these regulations, unless the context otherwise requires,—
   - (i) is substandard and has been discarded by the person who produced the product:
   - (ii) is recycled while carrying out an eligible industrial activity:
   - (iii) is scrapped or lost before it is packaged for sale.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **dry-weight**: inserted, on 23 September 2010, by [regulation 4](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228618) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+
+</details>
 
 ### General provisions
 
@@ -420,6 +428,73 @@ The allocation factor for electricity used to determine—
 
 </details>
 
+<a id="DLM3258736"></a>
+
+#### 23 Manufacture of iron and steel from iron sand
+
+(1) The manufacture of iron and steel from iron sand is an eligible industrial activity.
+
+(2) The products produced by the manufacture of iron and steel from iron sand that must be used as the basis of allocation are—
+
+- (a) Product A, which consists of the total tonnes of molten iron, as measured before the addition of any cold ferrous feed (for example, scrap steel or solid pig iron), that is produced by carrying out the eligible industrial activity:
+- (b) Product B, which consists of the total tonnes of cast carbon steel products that are—
+  - (i) produced by carrying out the eligible industrial activity; and
+  - (ii) of saleable quality:
+- (c) Product C, which consists of the total tonnes of vanadium-bearing materials that are—
+  - (i) produced by carrying out the eligible industrial activity; and
+  - (ii) of saleable quality:
+- (d) Product D, which consists of the total tonnes of flat products of hot-rolled carbon steel that are—
+  - (i) produced by carrying out the eligible industrial activity; and
+  - (ii) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143),—
+
+**carbon steel** means a material that contains by mass more iron (Fe) than any other single element and has a carbon (C) content that does not exceed 2%
+
+**flat products of hot-rolled carbon steel** means hot-rolled steel products produced in hot strip or plate mills that are flat in profile (for example, plate and hot-rolled coil), and typically are greater than 600 mm in width and less than 150 mm in thickness
+
+**manufacture of iron and steel from iron sand** means the chemical and physical transformation of iron sand into pig iron products, cast carbon steel products, and hot-rolled carbon steel products, where iron sand is the predominant feed material,—
+
+- (a) involving the conduct of the following processes:
+  - (i) the—
+    - (A) chemical and physical transformation of iron sand into iron, which proceeds via the reduction of oxides of iron using carbon as the predominant reducing agent; and
+    - (B) conditioning or pre-treatment of molten iron to remove impurities, upstream of the steel-making process; and
+  - (ii) the—
+    - (A) subsequent solidification of molten iron into pig iron; or
+    - (B) chemical and physical transformation of molten iron and cold ferrous feed (for example, solid pig iron and ferrous scrap) into saleable cast carbon steel products or saleable hot-rolled carbon steel products (where the hot-rolling of the hot-rolled carbon steel products commences at over 800°C); and
+- (b) where the outputs are—
+  - (i) saleable pig iron products that are not subsequently used in the steel-making process:
+  - (ii) saleable cast carbon steel products that are not subsequently hot-rolled:
+  - (iii) saleable vanadium-bearing materials with a minimum vanadium concentration (expressed as V<sub>2</sub>O<sub>5</sub>) of 8%:
+  - (iv) saleable hot-rolled carbon steel products
+
+**molten iron** means molten iron that has a maximum carbon (C) mass content of 6% and a minimum total iron (Fe) content of 94%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: added, on 23 September 2010, by [regulation 5](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228621) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+
+</details>
+
+<a id="DLM3258745"></a>
+
+#### 24 Production of gelatine
+
+(1) The production of gelatine is an eligible industrial activity.
+
+(2) The product produced by the production of gelatine that must be used as the basis of allocation is the total tonnes, on a dry-weight basis, of gelatine that is—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the Schedule, **production of gelatine** means the physical and chemical transformation of collagen contained in animal material, including skins, bones, and connective tissues, where the output of the activity is gelatine with at least 97% protein content on a dry-weight basis.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: added, on 23 September 2010, by [regulation 5](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228621) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+
+</details>
+
 <a id="DLM3075143"></a>
 
 ## Schedule Prescribed emissions intensity and allocative baselines
@@ -430,6 +505,7 @@ The allocation factor for electricity used to determine—
 | --- | --- | --- | --- | --- |
 | Aluminium smelting |  | High |  | 9.687 |
 | Manufacture of carbon steel from cold ferrous feed |  | Moderate |  | Product A:<br>0.3896<br>Product B:<br>0.1438<br> |
+| Manufacture of iron and steel from iron sand |  | High<br> |  | Product A:<br>3.0705<br>Product B:<br>0.11701<br>Product C:<br>0.2712<br>Product D:<br>0.1608 |
 | Production of burnt lime |  | High |  | 1.428 |
 | Production of carbamide (urea) |  | High |  | 1.621 |
 | Production of cartonboard |  | High |  | Product A:<br> 1.117<br>Product B: <br>0.4633<br>Product C:<br> 0.3183 |
@@ -437,6 +513,7 @@ The allocation factor for electricity used to determine—
 | Production of cementitious products |  | High |  | Product A:<br>0.9392<br>Product B:<br>0.02266 |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A:<br>0.2249<br>Product B:<br>0.8784<br>Product C:<br>0.2209 |
 | Production of ethanol |  | Moderate |  | 1.465 |
+| Production of gelatine |  | Moderate |  | 6.413 |
 | Production of glass containers |  | Moderate |  | 0.5884 |
 | Production of hydrogen peroxide |  | High |  | 1.381 |
 | Production of market pulp |  | High |  | Product A:<br> 0.5853<br>Product B:<br>1.338<br>Product C:<br>1.014 |
@@ -447,6 +524,7 @@ The allocation factor for electricity used to determine—
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 23 September 2010, by [regulation 6](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
 - Schedule: amended, on 12 August 2010, by [regulation 5](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
 
 </details>
@@ -461,7 +539,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 12 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 23 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -501,5 +579,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228611) (SR 2010/327)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2010](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134600) (SR 2010/237)
