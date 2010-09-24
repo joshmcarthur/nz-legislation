@@ -10,9 +10,9 @@ gazetted: "1998-10-01"
 
 # Securities Act (Dividend Reinvestment) Exemption Notice 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/293/en/2005-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/293-securities-act-dividend-reinvestment-exemption-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/293/en/2010-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2005
+**Version as at:** 24 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -34,15 +34,15 @@ Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 (3) [Clause 6](#DLM261580) comes into force on 1 January 1999.
 
-(4) This notice expires on the close of 30 September 2010.
+(4) This notice expires on the close of 30 September 2015.
 
-2010-10-01
+2015-10-01
 
 [Securities Act (Dividend Reinvestment) Exemption Notice 1998](#DLM261557)
 
 <details><summary>Amendment history</summary>
 
-- Clause 1(4): amended, on 30 September 2005, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/275-securities-act-dividend-reinvestment-exemption-amendment-notice-2005.md) of the Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2005 (SR 2005/275).
+- Clause 1(4): amended, on 24 September 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/323-securities-act-dividend-reinvestment-exemption-amendment-notice-2010.md) of the Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2010 (SR 2010/323).
 
 </details>
 
@@ -61,7 +61,7 @@ Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 **group investment fund** means a group investment fund established under [section 29](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381491) of the Trustee Companies Act 1967 or section 42A of the Public Trust Office Act 1957
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **scheme**—
 
@@ -76,6 +76,12 @@ Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 (2) Any term or expression that is not defined in this notice, but that is defined in the Act or the Regulations, has the meaning given to it by the Act or the Regulations.
 
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **Regulations**: amended, on 24 September 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/323-securities-act-dividend-reinvestment-exemption-amendment-notice-2010.md) of the Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2010 (SR 2010/323).
+
+</details>
+
 <a id="DLM261577"></a>
 
 #### 3 Application of notice
@@ -89,7 +95,13 @@ This notice applies to any specified securities offered by the issuer of those s
 
 #### 4 Exemption
 
-Every issuer and every person acting on its behalf are exempted from [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)) in respect of any specified securities to which this notice applies.
+Every issuer and every person acting on its behalf are exempted from [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any specified securities to which this notice applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 24 September 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/323-securities-act-dividend-reinvestment-exemption-amendment-notice-2010.md) of the Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2010 (SR 2010/323).
+
+</details>
 
 <a id="DLM261579"></a>
 
@@ -134,9 +146,9 @@ Date of notification in *Gazette*: 1 October 1998.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Dividend Reinvestment) Exemption Notice 1998. The reprint incorporates all the amendments to the notice as at 30 September 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Dividend Reinvestment) Exemption Notice 1998. The reprint incorporates all the amendments to the notice as at 24 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -146,7 +158,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -175,4 +187,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/275-securities-act-dividend-reinvestment-exemption-amendment-notice-2005.md) (SR 2005/275)
+[Securities Act (Dividend Reinvestment) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/323-securities-act-dividend-reinvestment-exemption-amendment-notice-2010.md) (SR 2010/323)
