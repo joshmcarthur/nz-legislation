@@ -9,11 +9,19 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2010-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2010-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 September 2010
 
 **Assent:** 7 May 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Office of Treaty Settlements.
 
 <a id="DLM1630004"></a>
 
@@ -86,9 +94,7 @@ assent: "2010-05-07"
 - (m) that the Crown respects the deeply felt obligation of Waikato-Tainui to protect te mana o te awa; and
 - (n) that the Crown seeks a settlement that will recognise and sustain the special relationship of Waikato-Tainui with the Waikato River; and
 - (o) that the Crown undertakes to assist and work with Waikato-Tainui to restore their mana whakahaere; and
-- (p) that Waikato-Tainui wish to promote the concept of a korowai to bring the River tribes together as an affirmation of their common purpose to protect te mana o te awa:
-
-The Parliament of New Zealand therefore enacts as follows:
+- (p) that Waikato-Tainui wish to promote the concept of a korowai to bring the River tribes together as an affirmation of their common purpose to protect te mana o te awa.
 
 <a id="DLM1630007"></a>
 
@@ -104,6 +110,18 @@ This Act comes into force as follows:
 
 - (a) the whole Act may be brought into force on a date appointed by the Governor-General by an Order in Council made on the advice of the Minister for Treaty of Waitangi Negotiations; or
 - (b) different provisions may be brought into force on different dates appointed by the Governor-General by Orders in Council made on the advice of the Minister for Treaty of Waitangi Negotiations.
+
+OIC SR 2010/379 2010-11-25
+
+[Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](#DLM1630000)
+
+sections 22 to 34, 88 to 91, and 96 and Schedules 4 to 6 and 8
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22 to 34, 88 to 91, and 96 and Schedules 4 to 6 and 8 brought into force, on 24 September 2010, by the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266).
+
+</details>
 
 <a id="DLM1630009"></a>
 
@@ -1889,7 +1907,7 @@ In [sections 82 to 84](#DLM1630149),—
 - (d) state that, if the Trust wishes to accept the offer, it must do so within 2 months after the date on which it receives the notice; and
 - (e) state that time is of the essence to the offer.
 
-(3) Subsection (4)  applies if the Trust does 1 of the following within 2 months after the date on which it receives the notice given under subsection (1):
+(3) Subsection (4) applies if the Trust does 1 of the following within 2 months after the date on which it receives the notice given under subsection (1):
 
 - (a) gives the owner a written or electronic notice of acceptance of the offer; or
 - (b) agrees with the owner in writing or electronically to purchase the Huntly Power Station.
@@ -1983,7 +2001,7 @@ In [section 86](#DLM1630157),—
 - (d) state that, if the Trust wishes to accept the offer, it must do so within 2 months after the date on which it receives the notice; and
 - (e) state that time is of the essence to the offer.
 
-(3) Subsection (4)  applies if the Trust does 1 of the following within 2 months after the date on which it receives the notice given under subsection (1):
+(3) Subsection (4) applies if the Trust does 1 of the following within 2 months after the date on which it receives the notice given under subsection (1):
 
 - (a) give the owner a written or electronic notice of acceptance of the offer; or
 - (b) agree with the owner in writing or electronically to purchase the licence.
@@ -2176,7 +2194,7 @@ On and from the settlement date,—
 
 The enactments in [Schedule 8](#DLM1630219) are amended as set out in that schedule.
 
-OIC
+OIC SR 2010/379 2010-11-25
 
 [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM267986)
 
@@ -3021,7 +3039,7 @@ The Authority is a body corporate separate from—
 
 #### 11 Members bound by decisions
 
-(1) Members are bound by the decisions and recommendations made by the Authority and by recommendations that have become binding under clause 10.
+(1) Members are bound by the decisions and recommendations made by the Authority and by recommendations that have become binding under [clause 10](#DLM2833977).
 
 (2) Members must not take steps to undermine the decisions and recommendations.
 
@@ -3293,20 +3311,49 @@ The following process applies to the preparation of a draft of the integrated ri
 > - (a) [section 74](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, to the extent to which the later regulations relate to included species in the Te Arawa fisheries area:
 > - (b) [section 93(3)](#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010.
 
-**Legislative history**
+**Notes**
 
-2008-09-23 Introduction (Bill 302–1), first reading and referral to Māori Affairs Committee
+### 1 General
 
-2010-02-10 Interim report of Māori Affairs Committee
+This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 24 September 2010, as specified in the list of amendments at the end of these notes.
 
-2010-03-24 Reported from Māori Affairs Committee (Bill 302–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2010-04-20 Second reading
+### 2 Status of reprints
 
-2010-04-27 Committee of the whole House (Bill 302–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2010-05-06 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2010-05-07 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Office of Treaty Settlements.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266)
