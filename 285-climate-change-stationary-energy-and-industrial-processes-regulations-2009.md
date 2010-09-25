@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2010-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 25 September 2010
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -283,9 +283,17 @@ where—
 
 *S* is—<br>- (a) the figure determined in accordance with [Schedule 1](#DLM2390374) if the person—<br>- (i) includes a stockpile adjustment for the class of coal; or<br>- (ii) does not include a stockpile adjustment, but a stockpile adjustment was included when emissions from importing the class of coal were calculated and reported in the previous emissions return submitted for the activity; or<br>- (b) zero, if the person does not include a stockpile adjustment for the class of coal and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a stockpile adjustment was not included when emissions from importing the class of coal were calculated and reported in the previous emissions return submitted for the activity.
 
+(1A) For the purposes of subclause (1), a person must include a stockpile adjustment if the emissions return is the final emissions return relating to the period ending on the date on which the name of the person is removed from the register of participants in respect of the activity of importing coal.
+
 (2) An emissions return submitted by a person required to comply with this regulation must record the person’s total emissions from the activity of importing coal in the relevant year, calculated by adding together the emissions for each class of coal calculated under subclause (1).
 
 (3) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1A): inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 6](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256680) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 ### Mining coal
 
@@ -307,7 +315,7 @@ where—
 - (b) the calorific value of the coal referred to in paragraph (a); and
 - (ba) the total number of tonnes of mined coal of the class sold by the person in the year to each opt-in coal participant, as recorded at the point of sale; and
 - (bb) the calorific value of the coal referred to in paragraph (ba); and
-- (c) the total number of tonnes of mined coal of the class exported by the person in the year, as recorded at the customs point; and
+- (c) the total number of tonnes of mined coal of the class exported in the year, as recorded at the customs point; and
 - (d) the calorific value of the coal referred to in paragraph (c); and
 - (e) the total number of tonnes of mined coal of the class combusted by the person in the year; and
 - (f) the calorific value of the coal referred to in paragraph (e); and
@@ -332,6 +340,7 @@ where—
 - Regulation 10(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(bb): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 10(1)(c): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 7](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256681) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 10(3): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 </details>
@@ -350,7 +359,7 @@ where—
 
 *BA* is the total number of tonnes of coal of the class sold by the person in the year to opt-in coal participants, as recorded under [regulation 10(1)(ba)](#DLM2390309)
 
-*B* is the total number of tonnes of the class of coal exported by the person in the year, as recorded under [regulation 10(1)(c)](#DLM2390309)
+*B* is the total number of tonnes of the class of coal exported in the year, as recorded under [regulation 10(1)(c)](#DLM2390309)
 
 *C* is the total number of tonnes of the class of coal combusted by the person in the year, as recorded under [regulation 10(1)(e)](#DLM2390309)
 
@@ -396,6 +405,7 @@ where—
 
 - Regulation 11(1) formula: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 11(1) formula item BA: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 11(1) formula item B: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 8](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256682) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -538,6 +548,8 @@ where—
   - (i) the mass fraction of carbon dioxide in the gas, as determined by the accounting system referred to in subclause (4); and
   - (ii) the mass fraction of methane in the gas, as determined by the accounting system referred to in subclause (4).
 
+(2A) If, and to the extent that, the person combusts, flares, or vents mined natural gas for which there is no point of sale, subclause (1)(c) or (d) or (2)(a) applies as if “before the point of sale” were omitted.
+
 (3) To obtain the information required by subclause (1)(e) in respect of the natural gas referred to in subclause (1)(a), (b), and (ba),—
 
 - (a) the gas must be sampled with continuous monitoring equipment where available at least every 30 minutes, or, where this is not available, periodically with sufficient frequency to be representative of the information sought, but at least at intervals of not longer than 3 months, and in accordance with—
@@ -569,6 +581,7 @@ where—
 - Regulation 16(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(2): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(2A): inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 9](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256683) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 16(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(5): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(6): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -834,17 +847,17 @@ A person who wishes to use the standard method option 2 to calculate emissions f
   *T* is the temperature, in Kelvin, of the gas at the time of measurement; and
 
 - (d) using the results of the calculations under paragraph (c), estimate a representative rate of emissions for each mr<sub>gastype</sub> per hour; and
-- (e) estimate total emissions for the year of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O by adding together the emissions for each gas type for each hour of the year, in accordance with the following formula:
+- (e) estimate total emissions for the year of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O in accordance with the following formula:
 
-  E<sub>gastype year</sub> = Σ (mr<sub>gastype hour</sub> × t)
+  E<sub>gastype year</sub>= mr<sub>gastype hour</sub> × t
 
   where—
 
-  *E<sub>gastype year</sub>* is the emissions of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O emitted for the year in tonnes
+  *E<sub>gastype year</sub>* is the emissions for each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O emitted for the year in tonnes
 
   *mr<sub>gastype hour</sub>* is the representative rate of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O per hour for each hour of the year, as determined under paragraph (d)
 
-  *t* is 3 600, the number of seconds in an hour; and
+  *t* is the number of hours that the equipment has operated in the year.
 
 - (f) calculate the emissions for the class of waste or used oil, used tyres, or waste in accordance with the following formula:
 
@@ -863,6 +876,12 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 - (a) the relevant monitoring equipment must operate for more than 90% of the time period over which emissions are monitored (excluding any period during which the equipment is not in operation because it is being calibrated); and
 - (b) if part of the monitoring equipment is not operating for a period, readings taken during periods when the equipment was operating may be used to estimate data on a pro rata basis for the period that the equipment was not operating; and
 - (c) the calibration gases used in characterisation of the monitoring equipment must be certified by a person or laboratory accredited to ISO 34:2000 by International Accreditation New Zealand, an overseas accreditation agency with whom International Accreditation New Zealand has a mutual recognition agreement, or an overseas accreditation agency recognised under New Zealand’s mutual recognition arrangements, as being within 2% of the concentration specified on the cylinder label.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(e): substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 10](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256684) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2391631"></a>
 
@@ -1225,9 +1244,17 @@ where—
 
 *S* is—<br>- (a) the figure determined in accordance with [Schedule 1](#DLM2390374), if the person—<br>- (i) includes a stockpile adjustment for the class of coal; or<br>- (ii) does not include a stockpile adjustment, but a stockpile adjustment was included when emissions from purchasing the class of coal were calculated and reported in the previous emissions return submitted for the activity; or<br>- (b) zero, if the person does not include a stockpile adjustment for the class of coal and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a stockpile adjustment was not included when emissions from purchasing the class of coal were calculated and reported in the previous emissions return submitted for the activity.
 
+(1A) For the purposes of subclause (1), a person must include a stockpile adjustment if the emissions return is the final emissions return relating to the period ending on the date on which the name of the person is removed from the register of participants in respect of the activity of purchasing coal.
+
 (2) An emissions return submitted by a person who is required to comply with this regulation must record the person’s total emissions from the activity of purchasing coal in the relevant year, calculated by adding together the emissions for each class of coal purchased calculated under subclause (1).
 
 (3) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1A): inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 12](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256825) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 ### Purchasing natural gas
 
@@ -1263,10 +1290,19 @@ where—
   - (i) ASTM D1945–03 (analysis of natural gas by gas chromatography); or
   - (ii) any equivalent standard or test method related to an organisation that is listed in [regulation 3(2)](286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378407) of the Climate Change (Unique Emissions Factors) Regulations 2009).
 
-(3) In addition, if the person elects to include a storage adjustment under [regulation 50(7)](#DLM2390339), then the person must also collect and record the following information:
+(3) In addition, for the purposes of the gas storage adjustment under [regulation 50(7)](#DLM2390339), the person must also collect and record the following information:
 
-- (a) the total number of terajoules of opt-in natural gas injected in the year into a gas storage facility by the person; and
-- (b) the total number of terajoules of opt-in natural gas extracted in the year from a gas storage facility by the person.
+- (a) the total number of terajoules of opt-in natural gas injected in the year into a gas storage facility by or on behalf of the person; and
+- (b) the total number of terajoules of opt-in natural gas extracted in the year from a gas storage facility by or on behalf of the person.
+
+(4) In this regulation, **gas storage facility** means an underground feature or formation used for storing mined natural gas transferred from its original location for subsequent recovery, whether or not the underground feature or formation also contains natural gas that has not been mined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(3): substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 13](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256826) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 49(4): added (with effect on 1 January 2010), on 25 September 2010, by [regulation 13](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256826) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2390339"></a>
 
@@ -1340,19 +1376,29 @@ where—
 
 (7) Total emissions from the activity of purchasing natural gas for the year must be calculated as follows:
 
-TE = Σ(EP) − Σ(EE) − S
+TE = Σ(EP) − Σ(EE) − S × EF<sub>avge</sub>
 
 where—
 
 *EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), or (5)
 
+*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#DLM2390353) of Schedule 2
+
 *EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), or (5)
 
-*S* is,—<br>- (a) if the person elects to include a storage adjustment for natural gas for the year, the figure calculated as follows:<br>S = (G − H) × EF<sub>avge</sub><br>where—<br>*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#DLM2390353) of Schedule 2<br>*G* is the total number of terajoules of opt-in natural gas injected in the year by the person in the year into a gas storage facility, as collected under [regulation 49(3)(a)](#DLM2390337)<br>*H* is the total number of terajoules of opt-in natural gas extracted in the year from a gas storage facility by the person, as recorded under [regulation 49(3)(b)](#DLM2390337); or<br>- (b) the figure for S used in the previous year’s emissions return, if the person elects not to include a storage adjustment for opt-in natural gas purchased in the year but a storage adjustment was included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity; or<br>- (c) zero, if the person does not include a storage adjustment for opt-in natural gas for the year and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a storage adjustment was not included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity
+*S* is the figure calculated in accordance with [Schedule 3](#DLM3265735)
 
 *TE* is the total emissions for the activity of purchasing natural gas from 1 or more participants who mine natural gas where the total natural gas purchased exceeds 2 petajoules per year in tonnes.
 
 (8) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(7) formula: substituted (with effect on 1 January 2010), on 25 zSeptember 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EF: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item S: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2390374"></a>
 
@@ -1371,22 +1417,39 @@ In this schedule,—
 - (a) that has been formed by adding obligation coal to a base stockpile; and
 - (b) in respect of which the aggregate number of tonnes of coal removed from the stockpile has not, at 1 January in the year, exceeded the number of tonnes in the base stockpile
 
-**base date** means 1 January in the first stockpile adjustment year
+**base date** means the later of the following dates:
 
-**base stockpile** means a stockpile of coal owned by the person at the base date
+- (a) 1 July 2010:
+- (b) the date from which a participants' current registration takes effect under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act
+
+**base stockpile** means a stockpile owned by the person at the base date
 
 **coal** includes coal that was imported or mined (in the case of purchased coal) before 1 January 2010
 
 **first stockpile adjustment year** means—
 
-- (a) the first year in respect of which a stockpile adjustment is claimed in relation to a stockpile of coal; or
+- (a) the first year in respect of which a stockpile adjustment is claimed in relation to a stockpile; or
 - (b) where a stockpile adjustment has not been claimed in respect of a year, the next year in respect of which a stockpile adjustment for the stockpile is claimed
 
 **mixed stockpile** means a stockpile that is made up of—
 
 - (a) imported coal of more than 1 class; or
 - (b) coal purchased from a coal miner of more than one class; or
-- (c) imported coal and coal purchased from a coal miner.
+- (c) imported coal and coal purchased from a coal miner
+
+**stockpile** means an amount of coal owned by a person as determined by—
+
+- (a) the person's accounting and business records; or
+- (b) physical measurement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 **base date**: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 1 **base stockpile**: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 1 **first stockpile adjustment year** paragraph (a): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 1 **stockpile**: added (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(4)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2394451"></a>
 
@@ -1400,18 +1463,32 @@ In this schedule,—
 
 #### 3 Information to be collected and recorded for purposes of stockpile adjustment
 
-(1) A person who wishes to include a stockpile adjustment in relation to a class of coal under [regulation 8(1)](#DLM2390322) or [47(1)](#DLM2390335) must collect and record information about—
+(1) A person who wishes or is required to include a stockpile adjustment in relation to a class of coal under [regulation 8(1)](#DLM2390322) or [47(1)](#DLM2390335) must collect and record information about—
 
 - (a) the total number of tonnes of coal of the class added to the stockpile in the year; and
 - (b) the calorific value of the coal referred to in paragraph (a); and
 - (c) the total number of tonnes of coal of the class removed from the stockpile in the year.
 
-(2) If a person wishes to include a stockpile adjustment in relation to a class of coal on a mixed stockpile, subclause (1)(c) must be read as referring to the total tonnes of coal removed from the mixed stockpile in the year.
+(2) If a person wishes or is required to include a stockpile adjustment in relation to a class of coal on a mixed stockpile, subclause (1)(c) must be read as referring to the total tonnes of coal removed from the mixed stockpile in the year.
 
-(3) If a person wishes to include a stockpile adjustment in relation to an amalgamated stockpile in a year, the person must collect and record the following information:
+(3) If a person wishes or is required to include a stockpile adjustment in relation to an amalgamated stockpile in a year, the person must collect and record the following information:
 
 - (a) the total number of tonnes of the person’s base stockpile; and
 - (b) the aggregate number of tonnes of coal removed from the amalgamated stockpile between the base date and 31 December in the year.
+
+(4) For the purposes of these regulations, a person may determine the amount of coal added to or removed from a stockpile using—
+
+- (a) the person's accounting and business records; or
+- (b) physical measurement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(1): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(5)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 3(2): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(5)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 3(3): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(5)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 1 clause 3(4): added (with effect on 1 January 2010), on 25 September 2010, by [regulation 15(6)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256831) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2394452"></a>
 
@@ -1837,8 +1914,7 @@ In this schedule—
 | Ohaaki | 0.0575 | tCO<sub>2</sub>e/t steam |
 | Poihipi Road | 0.0049 | tCO<sub>2</sub>e/t steam |
 | Rotokawa I | 0.0214 | tCO<sub>2</sub>e/t steam |
-| Wairakei G14 | 0.0050 | tCO<sub>2</sub>e/t steam |
-| Wairakei A and B | 0.0050 | tCO<sub>2</sub>e/t steam |
+| Wairakei station site | 0.0050 | tCO<sub>2</sub>e/t steam |
 | Any other plant or process using geothermal steam to produce electricity or industrial heat | 0.0300 | tCO<sub>2</sub>e/t steam |
 
 <a id="DLM2390357"></a>
@@ -1857,10 +1933,10 @@ In this schedule—
 
 | **Class** | **Emissions** <br>**factor** | **Unit** |
 | --- | --- | --- |
-| Used or waste oil | 78.35 | tCO<sub>2</sub>e/TJ |
-| Used tyres | 150.99 | tCO<sub>2</sub>e/TJ |
-| Municipal waste—biomass | 1.969 | tCO<sub>2</sub>e/TJ |
-| Municipal waste—consisting of or containing non-biomass | 97.53 | tCO<sub>2</sub>e/TJ |
+| Used or waste oil | 70.71 | tCO<sub>2</sub>e/TJ |
+| Used tyres | 136.27 | tCO<sub>2</sub>e/TJ |
+| Municipal waste—biomass | 1.78 | tCO<sub>2</sub>e/TJ |
+| Municipal waste—non-biomass | 88.02 | tCO<sub>2</sub>e/TJ |
 
 <a id="DLM2391651"></a>
 
@@ -1893,18 +1969,92 @@ In this schedule—
 
 | **Class** | **Emissions** <br>**factor** | **Unit** |
 | --- | --- | --- |
-| Kaimiro | 55.14 | tCO<sub>2</sub>e/TJ |
-| Kapuni | 53.09 | tCO<sub>2</sub>e/TJ |
+| Kaimiro | 55.95 | tCO<sub>2</sub>e/TJ |
+| Kapuni | 53.01 | tCO<sub>2</sub>e/TJ |
 | Kapuni LTS | 84.15 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 57.45 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.42 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.35 | tCO<sub>2</sub>e/TJ |
-| Ngatoro | 53.12 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.28 | tCO<sub>2</sub>e/TJ |
-| Rimu/Kauri | 51.91 | tCO<sub>2</sub>e/TJ |
-| TAWN | 54.91 | tCO<sub>2</sub>e/TJ |
-| Turangi | 54.72 | tCO<sub>2</sub>e/TJ |
-| National average (2008 calendar year) | 53.64 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.11 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.85 | tCO<sub>2</sub>e/TJ |
+| McKee | 52.66 | tCO<sub>2</sub>e/TJ |
+| Ngatoro | 55.72 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.03 | tCO<sub>2</sub>e/TJ |
+| Rimu/Kauri | 51.96 | tCO<sub>2</sub>e/TJ |
+| TAWN | 52.78 | tCO<sub>2</sub>e/TJ |
+| Turangi | 54.17 | tCO<sub>2</sub>e/TJ |
+| National average (2009 calendar year) | 53.48 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2 table 7: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2 table 10: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(4)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3265735"></a>
+
+## Schedule 3 Storage adjustments for activities of purchasing natural gas
+
+[r 50(7)](#DLM2390339)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: added (with effect on 1 January 2010), on 25 September 2010, by [regulation 17](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256645) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3265736"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**base date** means the later of the following dates:
+
+- (a) 1 July 2010; or
+- (b) the date from which a participant's current registration takes effect under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act
+
+**base gas**—
+
+- (a) means natural gas (net of any extractions) injected into a facility, by or on behalf of the person, before the base date; but
+- (b) does not include any natural gas in the facility that has not been mined.
+
+<a id="DLM3265741"></a>
+
+#### 2 Calculating S
+
+(1) For the purposes of [regulation 50(7)](#DLM2390339), S must be calculated in accordance with this clause.
+
+(2) In a year when—
+
+- (a) there are no extractions from a gas storage facility; or
+- (b) cumulative extractions from the gas storage facility by or on behalf of the person are less than or equal to base gas (that is, ΣH ≤ B), then—
+
+  S = G
+
+(3) In the first year that the cumulative extractions from the gas storage facility by or on behalf of the person are greater than base gas (that is, ΣH \> B) then—
+
+S = G − (ΣH − B)
+
+(4) In any subsequent year, after the year in which subclause (3) applies, then—
+
+S = G − H
+
+(5) In the final emissions return before removal of the person from the register under [section 58](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662488) or [59](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662489) of the Act, then—
+
+S = −1 × Σ(SY)
+
+(6) In this clause—
+
+*B* is the total number of terajoules of base gas
+
+*G* is the total number of terajoules of opt-in natural gas injected by or on behalf of the person in the year into the gas storage facility as collected under [regulation 49(3)(a)](#DLM2390337)
+
+*H* is the total number of terajoules of opt-in natural gas extracted by or on behalf of the person in the year from a gas storage facility, as recorded under [regulation 49(3)(b)](#DLM2390337)
+
+*SY* is the figure for S used by the person to claim a storage adjustment for each year since the base date
+
+*ΣH* is the sum of H from the base date.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1916,7 +2066,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 25 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1956,5 +2106,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256655) (SR 2010/340)
 
 Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
