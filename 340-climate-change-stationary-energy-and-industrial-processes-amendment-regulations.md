@@ -10,7 +10,7 @@ gazetted: "2010-09-24"
 
 # Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/340/en/2010-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/340/en/2010-09-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Anand Satyanand, Governor-General
 
@@ -64,17 +64,17 @@ Regulations 4, 5, 11 and 18.
 
 > **ASHRAE designation** means the designation of a refrigerant mix from Standard 34–2007 *Designation and Safety Classification of Refrigerants*, published in 2007 by the American National Standards Institute/American Society of Heating, Refrigerating and Air-Conditioning Engineers, Inc
 >
-> **charge**, in relation to sulphur hexafluoride or a class of hydro fluorocarbons or per fluorocarbons contained in pre-charged equipment or motor vehicles, means the amount of the gas or class of gas contained in the equipment or motor vehicles
+> **charge**, in relation to sulphur hexafluoride or a class of hydrofluorocarbons or perfluorocarbons contained in pre-charged equipment or motor vehicles, means the amount of the gas or class of gas contained in the equipment or motor vehicles
 >
 > **excluded goods** means,—
 >
 > - (a) for the purposes of regulations 44E and 44F, any goods containing sulphur hexafluoride in respect of which the person is exempt from being a participant under clause 14 of the Climate Change (General Exemptions) Order 2009; and
 > - (b) for the purposes of regulations 44K to 44N,—
->   - (i) any goods containing hydro fluorocarbons or per fluorocarbons in respect of which the person is exempt from being a participant under clause 15(1) of the Climate Change (General Exemptions) Order 2009; and
+>   - (i) any goods containing hydrofluorocarbons or perfluorocarbons in respect of which the person is exempt from being a participant under clause 15(1) of the Climate Change (General Exemptions) Order 2009; and
 >   - (ii) any household goods, or other effects of a passenger of a ship or aircraft (accompanied or unaccompanied) that—
->     - (A) contain hydro fluorocarbons or per fluorocarbons; and
+>     - (A) contain hydrofluorocarbons or perfluorocarbons; and
 >     - (B) are not intended for gift, sale, or exchange; and
->   - (iii) any goods containing hydro fluorocarbons or per fluorocarbons that have medical uses necessary for human health, including metered dose inhalers
+>   - (iii) any goods containing hydrofluorocarbons or perfluorocarbons that have medical uses necessary for human health, including metered dose inhalers
 >
 > **GWP** means global warming potential
 >
@@ -90,13 +90,11 @@ Regulations 4, 5, 11 and 18.
 >
 > **synthetic greenhouse gas** means—
 >
-> - (a) any hydro fluorocarbon (HFC); or
-> - (b) any per fluorocarbon (PFC); or
+> - (a) any hydrofluorocarbon (HFC); or
+> - (b) any perfluorocarbon (PFC); or
 > - (c) sulphur hexafluoride (SF<sub>6</sub>)
 >
 > **type**, in relation to pre-charged equipment or a motor vehicle, means a model or type of pre-charged equipment or motor vehicle that has the same characteristics, including (but not limited to) the amount and composition of synthetic greenhouse gases it contains
-
-.
 
 (2) [Regulation 3(1)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2393488) is amended by revoking the definition of **category** and substituting the following definition:
 
@@ -107,24 +105,22 @@ Regulations 4, 5, 11 and 18.
 >   - (ii) if a unique emissions factor for fugitive coal seam gas is in force in relation to the coal, the category of coal to which the unique emissions factor relates; and
 > - (b) in relation to motor vehicles, means a category specified in table 3 of Schedule 2A
 
-.
-
 <a id="DLM3256603"></a>
 
 #### 5 Meaning of class
 
 [Regulation 4](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391635) is amended by adding the following paragraphs:
 
-> - (h) in relation to hydro fluorocarbons or per fluorocarbons, means—
+> - (h) in relation to hydrofluorocarbons or perfluorocarbons, means—
 >   - (i) a refrigerant gas or mix described by reference to its ASHRAE designation and listed in the first column of table 2 of Schedule 2A; or
 >   - (ii) any other mix of constituents that—
 >     - (A) is not listed in the first column of table 2 of Schedule 2A; but
->     - (B) contains a hydro fluorocarbon or per fluorocarbon listed in table 1 of Schedule 2A; or
->   - (iii) if it is not mixed with other constituents, any hydro fluorocarbon or per fluorocarbon listed in table 1 of Schedule 2A:
+>     - (B) contains a hydrofluorocarbon or perfluorocarbon listed in table 1 of Schedule 2A; or
+>   - (iii) if it is not mixed with other constituents, any hydrofluorocarbon or perfluorocarbon listed in table 1 of Schedule 2A:
 > - (i) in relation to synthetic greenhouse gases means—
 >   - (i) sulphur hexafluoride; or
->   - (ii) a class of hydro fluorocarbons or per fluorocarbons specified in paragraph (h); or
->   - (iii) a mix of sulphur hexafluoride and a class of hydro fluorocarbons or per fluorocarbons specified in paragraph (h).
+>   - (ii) a class of hydrofluorocarbons or perfluorocarbons specified in paragraph (h); or
+>   - (iii) a mix of sulphur hexafluoride and a class of hydrofluorocarbons or perfluorocarbons specified in paragraph (h).
 
 <a id="DLM3256680"></a>
 
@@ -247,37 +243,37 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 >
-> ### Importing hydro fluorocarbons or per fluorocarbons
+> ### Importing hydrofluorocarbons or perfluorocarbons
 >
 > #### 44G Application of regulations 44H to 44N
 >
-> A person must comply with regulations 44H to 44N if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydro fluorocarbons or per fluorocarbons, including hydro fluorocarbons or per fluorocarbons contained in goods.
+> A person must comply with regulations 44H to 44N if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons, including hydrofluorocarbons or perfluorocarbons contained in goods.
 >
-> #### 44H Collection and recording of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons
+> #### 44H Collection and recording of information for purpose of calculating emissions from importing hydrofluorocarbons or perfluorocarbons
 >
-> (1) Information must be collected and recorded and emissions must be calculated in respect of imported hydro fluorocarbons or per fluorocarbons—
+> (1) Information must be collected and recorded and emissions must be calculated in respect of imported hydrofluorocarbons or perfluorocarbons—
 >
-> - (a) in accordance with regulations 44I and 44J, if the hydro fluorocarbons or per fluorocarbons are imported in bulk in the year; and
-> - (b) in accordance with regulations 44K and 44L, if the hydro fluorocarbons or per fluorocarbons are imported in pre-charged equipment in the year; and
-> - (c) in accordance with regulations 44M and 44N, if the hydro fluorocarbons or per fluorocarbons are imported in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles in the year.
+> - (a) in accordance with regulations 44I and 44J, if the hydrofluorocarbons or perfluorocarbons are imported in bulk in the year; and
+> - (b) in accordance with regulations 44K and 44L, if the hydrofluorocarbons or perfluorocarbons are imported in pre-charged equipment in the year; and
+> - (c) in accordance with regulations 44M and 44N, if the hydrofluorocarbons or perfluorocarbons are imported in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles in the year.
 >
 > (2) An emissions return for the activity must record the person's total emissions for the period covered by the return, calculated by adding together the emissions—
 >
-> - (a) for each class of hydro fluorocarbons or per fluorocarbons—
+> - (a) for each class of hydrofluorocarbons or perfluorocarbons—
 >   - (i) imported in bulk by the person in the period, as calculated under regulation 44J; and
 >   - (ii) imported in pre-charged equipment by the person in the year, as calculated under regulation 44L; and
 > - (b) for motor vehicles imported by the person in the period, as determined under regulation 44N.
 >
-> #### 44I Collection of information for purpose of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+> #### 44I Collection of information for purpose of calculating emissions from importing bulk hydrofluorocarbons or perfluorocarbons
 >
 > The person must collect and record—
 >
-> - (a) the constituents of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year; and
-> - (b) the total number of kilograms of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year, as recorded at the customs point.
+> - (a) the constituents of each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year; and
+> - (b) the total number of kilograms of each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year, as recorded at the customs point.
 >
-> #### 44J Method of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+> #### 44J Method of calculating emissions from importing bulk hydrofluorocarbons or perfluorocarbons
 >
-> (1) Emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year must be calculated in accordance with the following formula:
+> (1) Emissions in relation to each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year must be calculated in accordance with the following formula:
 >
 > |  |  |  |
 > | --- | --- | --- |
@@ -286,25 +282,25 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > where—
 >
-> *A* is the total number of kilograms of the class of hydro fluorocarbons or per fluorocarbons imported in bulk in the year, as recorded under regulation 44I(b)
+> *A* is the total number of kilograms of the class of hydrofluorocarbons or perfluorocarbons imported in bulk in the year, as recorded under regulation 44I(b)
 >
-> *E* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons imported in bulk
+> *E* is the emissions in tonnes for the class of hydrofluorocarbons or perfluorocarbons imported in bulk
 >
-> *GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table; and<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under regulation 44R; and<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in table 1 of Schedule 2A.
+> *GWP* is, for a class of hydrofluorocarbons or perfluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table; and<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydrofluorocarbon or perfluorocarbon, the GWP figure determined under regulation 44R; and<br>- (c) that contains a single hydrofluorocarbon or perfluorocarbon, the GWP figure for the hydrofluorocarbon or perfluorocarbon in table 1 of Schedule 2A.
 >
 > (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 >
-> #### 44K Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+> #### 44K Collection of information for purpose of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in pre-charged equipment
 >
-> The following information must be collected and recorded in relation to each class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment in the year:
+> The following information must be collected and recorded in relation to each class of hydrofluorocarbons or perfluorocarbons imported in pre-charged equipment in the year:
 >
-> - (a) the constituents of the class of hydro fluorocarbons or per fluorocarbons; and
-> - (b) the total number of units of each type of pre-charged equipment containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
-> - (c) the hydro fluorocarbons or per fluorocarbons charge in grams for the type of pre-charged equipment.
+> - (a) the constituents of the class of hydrofluorocarbons or perfluorocarbons; and
+> - (b) the total number of units of each type of pre-charged equipment containing the class of hydrofluorocarbons or perfluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
+> - (c) the hydrofluorocarbons or perfluorocarbons charge in grams for the type of pre-charged equipment.
 >
-> #### 44L Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+> #### 44L Method of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in pre-charged equipment
 >
-> (1) Emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment by the person in the year must be calculated in accordance with the following formula:
+> (1) Emissions in relation to each class of hydrofluorocarbons or perfluorocarbons imported in pre-charged equipment by the person in the year must be calculated in accordance with the following formula:
 >
 > |  |  |  |  |
 > | --- | --- | --- | --- |
@@ -313,35 +309,35 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > where—
 >
-> *A* is, for each type of pre-charged equipment containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year, the total number of units of the type of pre-charged equipment that were not excluded goods, as recorded under regulation 44K(b)
+> *A* is, for each type of pre-charged equipment containing the class of hydrofluorocarbons or perfluorocarbons imported by the person in the year, the total number of units of the type of pre-charged equipment that were not excluded goods, as recorded under regulation 44K(b)
 >
-> *B* is the hydro fluorocarbons or per fluorocarbons charge in grams for the type of pre-charged equipment, as recorded under regulation 44K(c)
+> *B* is the hydrofluorocarbons or perfluorocarbons charge in grams for the type of pre-charged equipment, as recorded under regulation 44K(c)
 >
-> *E* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment
+> *E* is the emissions in tonnes for the class of hydrofluorocarbons or perfluorocarbons imported in pre-charged equipment
 >
-> *GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under regulation 44R; and<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in table 1 of Schedule 2A.
+> *GWP* is, for a class of hydrofluorocarbons or perfluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydrofluorocarbon or perfluorocarbon, the GWP figure determined under regulation 44R; and<br>- (c) that contains a single hydrofluorocarbon or perfluorocarbon, the GWP figure for the hydrofluorocarbon or perfluorocarbon in table 1 of Schedule 2A.
 >
 > (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 >
-> #### 44M Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+> #### 44M Collection of information for purpose of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in motor vehicles
 >
-> (1) If the person imports hydro fluorocarbons or per fluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles (other than excluded goods) in the year, the person may elect whether to collect information and calculate emissions in respect of the motor vehicles under—
+> (1) If the person imports hydrofluorocarbons or perfluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles (other than excluded goods) in the year, the person may elect whether to collect information and calculate emissions in respect of the motor vehicles under—
 >
 > - (a) subclause (2) and section 44N(1) (the **actual charge method**); or
 > - (b) subclause (3) and section 44N(2) (the **default charge method**); or
 > - (c) a combination of those provisions (that is, some vehicles in accordance with the actual charge method and others in accordance with the default charge method).
 >
-> (2) The person must collect and record the following information in relation to each class of hydro fluorocarbons or per fluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicles in respect of which the person wishes to calculate emissions in accordance with the actual charge method:
+> (2) The person must collect and record the following information in relation to each class of hydrofluorocarbons or perfluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicles in respect of which the person wishes to calculate emissions in accordance with the actual charge method:
 >
-> - (a) the constituents of the class of hydro fluorocarbons or per fluorocarbons; and
-> - (b) the total number of each type of motor vehicle containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
-> - (c) the hydro fluorocarbons or per fluorocarbons charge in grams for the type of motor vehicle.
+> - (a) the constituents of the class of hydrofluorocarbons or perfluorocarbons; and
+> - (b) the total number of each type of motor vehicle containing the class of hydrofluorocarbons or perfluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
+> - (c) the hydrofluorocarbons or perfluorocarbons charge in grams for the type of motor vehicle.
 >
-> (3) The person must collect and record, for each category of motor vehicle in respect of which the person wishes to use the default charge method to calculate emissions from hydro fluorocarbons or per fluorocarbons in any refrigeration, air conditioning, or other systems integrated into or powered by the motor vehicles, the total number of motor vehicles in that category imported by the person in the year that were not excluded goods, as recorded at the customs point.
+> (3) The person must collect and record, for each category of motor vehicle in respect of which the person wishes to use the default charge method to calculate emissions from hydrofluorocarbons or perfluorocarbons in any refrigeration, air conditioning, or other systems integrated into or powered by the motor vehicles, the total number of motor vehicles in that category imported by the person in the year that were not excluded goods, as recorded at the customs point.
 >
-> #### 44N Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+> #### 44N Method of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in motor vehicles
 >
-> (1) A person who wishes to use the actual charge method to calculate emissions from any motor vehicles imported in the year must calculate emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in those vehicles using the following formula:
+> (1) A person who wishes to use the actual charge method to calculate emissions from any motor vehicles imported in the year must calculate emissions in relation to each class of hydrofluorocarbons or perfluorocarbons imported in those vehicles using the following formula:
 >
 > |  |  |  |  |
 > | --- | --- | --- | --- |
@@ -350,13 +346,13 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > where—
 >
-> *A* is, for each type of motor vehicle containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year, the total number of units of the type of motor vehicle imported that were not excluded goods, as recorded under regulation 44M(2)(b)
+> *A* is, for each type of motor vehicle containing the class of hydrofluorocarbons or perfluorocarbons imported by the person in the year, the total number of units of the type of motor vehicle imported that were not excluded goods, as recorded under regulation 44M(2)(b)
 >
-> *B* is the hydro fluorocarbons or per fluorocarbons charge in grams for the type of motor vehicle, as recorded under regulation 44M(2)(c)
+> *B* is the hydrofluorocarbons or perfluorocarbons charge in grams for the type of motor vehicle, as recorded under regulation 44M(2)(c)
 >
-> *E<sub>1</sub>* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons
+> *E<sub>1</sub>* is the emissions in tonnes for the class of hydrofluorocarbons or perfluorocarbons
 >
-> *GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under regulation 44R:<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in table 1 of Schedule 2A.
+> *GWP* is, for a class of hydrofluorocarbons or perfluorocarbons—<br>- (a) listed in the first column of table 2 of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in table 2 of Schedule 2A and that contains more than 1 hydrofluorocarbon or perfluorocarbon, the GWP figure determined under regulation 44R:<br>- (c) that contains a single hydrofluorocarbon or perfluorocarbon, the GWP figure for the hydrofluorocarbon or perfluorocarbon in table 1 of Schedule 2A.
 >
 > (2) A person who wishes to use the default charge method to calculate emissions from any motor vehicles imported in the year must calculate emissions in relation to each category of those motor vehicles imported, using the following formula:
 >
@@ -375,17 +371,17 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > *GWP* is the GWP figure for HFC-134a in table 1 of Schedule 2A.
 >
-> (3) The person must calculate total emissions in relation to hydro fluorocarbons or per fluorocarbons in motor vehicles imported by the person in the year using the following formula:
+> (3) The person must calculate total emissions in relation to hydrofluorocarbons or perfluorocarbons in motor vehicles imported by the person in the year using the following formula:
 >
 > TE = Σ(E<sub>1</sub>) + Σ(E<sub>2</sub>)
 >
 > where—
 >
-> *E<sub>1</sub>* is the emissions in tonnes for each class of hydro fluorocarbons or per fluorocarbons in respect of which the person has calculated emissions using the actual charge method, as calculated under subclause (1)
+> *E<sub>1</sub>* is the emissions in tonnes for each class of hydrofluorocarbons or perfluorocarbons in respect of which the person has calculated emissions using the actual charge method, as calculated under subclause (1)
 >
 > *E<sub>2</sub>* is the emissions in tonnes for each category of motor vehicle in respect of which the person has calculated emissions using the default charge method, as calculated under subclause (2)
 >
-> *TE* is the total emissions in tonnes for hydro fluorocarbons or per fluorocarbons in motor vehicles imported by the person in the year.
+> *TE* is the total emissions in tonnes for hydrofluorocarbons or perfluorocarbons in motor vehicles imported by the person in the year.
 >
 > (4) The emissions that must be included in the person’s emissions return for the year is the greater of—
 >
@@ -407,7 +403,7 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > #### 44O Application of regulations 44P and 44Q
 >
-> A person must comply with regulations 44P and 44Q if the person, in any year, is a participant under section 54(1)(a) of the Act in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of manufacturing sulphur hexafluoride, hydro fluorocarbons, or per fluorocarbons, other than through producing aluminium resulting in the consumption of anodes or the production of anode effects.
+> A person must comply with regulations 44P and 44Q if the person, in any year, is a participant under section 54(1)(a) of the Act in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of manufacturing sulphur hexafluoride, hydrofluorocarbons, or perfluorocarbons, other than through producing aluminium resulting in the consumption of anodes or the production of anode effects.
 >
 > #### 44P Collection of information for purpose of calculating emissions from manufacturing synthetic greenhouse gases
 >
@@ -490,13 +486,9 @@ The following headings and regulations are inserted after [regulation 44](../200
 
 > *EF<sub>avge</sub>* is the national average emissions factor for natural gas from table 10 of Schedule 2
 
-.
-
 (3) [Regulation 50(7)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339) is amended by omitting item S and substituting the following item:
 
 > *S* is the figure calculated in accordance with Schedule 3
-
-.
 
 <a id="DLM3256831"></a>
 
@@ -509,8 +501,6 @@ The following headings and regulations are inserted after [regulation 44](../200
 > - (a) 1 July 2010:
 > - (b) the date from which a participants' current registration takes effect under section 57 of the Act
 
-.
-
 (2) The definition of **base stockpile** in [clause 1](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394438) of Schedule 1 is amended by omitting “of coal”.
 
 (3) Paragraph (a) of the definition of **first stockpile adjustment year** in [clause 1](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394438) of Schedule 1 is amended by omitting “of coal”.
@@ -521,8 +511,6 @@ The following headings and regulations are inserted after [regulation 44](../200
 >
 > - (a) the person's accounting and business records; or
 > - (b) physical measurement
-
-.
 
 (5) [Clause 3](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390368) of Schedule 1 is amended by inserting “or is required” after “wishes” in each place where it appears.
 
@@ -673,7 +661,7 @@ Schedule 2A as set out in [Schedule 4](#DLM3256639) of these regulations is inse
 > |  |  |
 > | --- | --- |
 > | **Gas** | **GWP figure** |
-> | *Hydro fluorocarbons* |  |
+> | *Hydrofluorocarbons* |  |
 > | HFC-23 | 11 700 |
 > | HFC-32 | 650 |
 > | HFC-41 | 150 |
@@ -687,7 +675,7 @@ Schedule 2A as set out in [Schedule 4](#DLM3256639) of these regulations is inse
 > | HFC-227ea | 2 900 |
 > | HFC-236fa | 6 300 |
 > | HFC-245ca | 560 |
-> | *Per fluorocarbons* |  |
+> | *Perfluorocarbons* |  |
 > | Per fluoromethane – CF<sub>4</sub> | 6 500 |
 > | Per fluoroethane – C<sub>2</sub>F<sub>6</sub> | 9 200 |
 > | Per fluoropropane – C<sub>3</sub>F<sub>8</sub> | 7 000 |
@@ -699,9 +687,9 @@ Schedule 2A as set out in [Schedule 4](#DLM3256639) of these regulations is inse
 > | *Sulphur hexafluoride* |  |
 > | SF<sub>6</sub> | 23 900 |
 >
-> ### Table 2 GWP figures for classes of hydro fluorocarbons or per fluorocarbons
+> ### Table 2 GWP figures for classes of hydrofluorocarbons or perfluorocarbons
 >
-> | **Class**<br>*GWP* | **Type of hydro fluorocarbon**<br>**HFC-23**<br>*11 700* | **HFC-32**<br>*650* | **HFC-125**<br>*2 800* | **HFC-134a**<br>*1 300* | **HFC-143a**<br>*3 800* | **HFC-152a**<br>*140* | **Type of per fluorocarbon**<br>**PFC-218**<br>*7 000* | **Other gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+> | **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-23**<br>*11 700* | **HFC-32**<br>*650* | **HFC-125**<br>*2 800* | **HFC-134a**<br>*1 300* | **HFC-143a**<br>*3 800* | **HFC-152a**<br>*140* | **Type of perfluorocarbon**<br>**PFC-218**<br>*7 000* | **Other gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > | R23 | 100% |  |  |  |  |  |  |  | 11 700 |
 > | R134a |  |  |  | 100% |  |  |  |  | 1 300 |
@@ -735,7 +723,7 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These regulations, which are deemed to have come into force on 1 January 2010 (except *[regulations 4](#DLM3256601), [5](#DLM3256603), [11](#DLM3256605), and [18](#DLM3256607)*, which come into force on 1 January 2011), amend the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206).
 
-The amendments set out the requirements for the collection of information and the calculation of emissions under [section 62](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Climate Change Response Act 2002 in relation to importing sulphur hexafluoride, importing hydro fluorocarbons or per fluorocarbons, and manufacturing synthetic greenhouse gases.
+The amendments set out the requirements for the collection of information and the calculation of emissions under [section 62](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Climate Change Response Act 2002 in relation to importing sulphur hexafluoride, importing hydrofluorocarbons or perfluorocarbons, and manufacturing synthetic greenhouse gases.
 
 These regulations also amend the requirements for collecting information and calculating emissions for importing, mining, and purchasing coal and mining and purchasing natural gas.
 
