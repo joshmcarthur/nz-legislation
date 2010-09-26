@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 26 September 2010
 
 **Assent:** 1 November 2007
 
@@ -28901,6 +28901,10 @@ creditor workout , fair value method , financial arrangement , IFRS , income yea
 - (a) starting or stopping the use of IFRSs to prepare financial statements at the same time as starting or stopping the use of a method for IFRS under [section EW 15B](#DLM1629848):
 - (b) starting to use a method for IFRS under [section EW 15B](#DLM1629848) for a financial arrangement for the first time.
 
+**Modification**
+
+(8) [Section EZ 52C](#DLM3282600) (Change of spreading method: *Determination G22* to *Determination G22A*) modifies this section.
+
 Commissioner , creditor workout , fair value method , financial arrangement , financial statements , IFRS , income , income tax liability , income year , sound commercial reason , spreading method
 
 2004 No 35 s [EW 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -28916,6 +28920,8 @@ Commissioner , creditor workout , fair value method , financial arrangement , fi
 - Section EW 26(7) heading: added, on 1 April 2008, by [section 377(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26(7): added, on 1 April 2008, by [section 377(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 145(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 26(8) heading: added, on 26 September 2010, by [section 39](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186402) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 26(8): added, on 26 September 2010, by [section 39](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186402) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 26 list of defined terms **creditor workout**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 145(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26 list of defined terms **fair value method**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26 list of defined terms **financial statements**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -28965,9 +28971,20 @@ income (new method) - expenditure (new method) - income (old method) + expenditu
 
 (8) **Expenditure (old method)** is expenditure incurred by the person under the financial arrangement in earlier income years.
 
+**Modification**
+
+(9) [Section EZ 52C](#DLM3282600) (Change of spreading method: *Determination G22* to *Determination G22A*) modifies this section.
+
 amount , financial arrangement , income , income year , spreading method
 
 2004 No 35 s [EW 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 27(9) heading: added, on 26 September 2010, by [section 40](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186403) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 27(9): added, on 26 September 2010, by [section 40](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186403) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 ### Calculation and allocation of income and expenditure when rights and obligations under financial arrangement cease
 
@@ -29135,7 +29152,7 @@ Dear Pedant: I know that subs (7) ended in a fullstop rather than “; and” as
 
 **Consideration in particular cases**
 
-(8) If any of sections [EW 32](#DLM1515313) to EW 48 applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
+(8) If any of [sections EW 32 to EW 48](#DLM1515313), or [EZ 52D](#DLM3282602) applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
 
 **Income**
 
@@ -29167,6 +29184,7 @@ amount , consideration , deduction , dividend , financial arrangement , IFRS , i
 - Section EW 31(7): amended, on 1 April 2008, by [section 379(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)(a): added, on 1 April 2008, by [section 379(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)(b): added, on 1 April 2008, by [section 379(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(8): amended, on 26 September 2010, by [section 41](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 31(9)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 147(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178492) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31 list of defined terms **IFRS**: inserted, on 1 April 2008, by [section 379(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms **non-integral fee**: inserted, on 1 April 2008, by [section 379(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -38646,6 +38664,81 @@ creditor workout , financial arrangement , IFRS , income year
 
 - Section EZ 52B: added (with effect on 1 April 2008), on 6 October 2009, by [section 198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266307) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 52B(2)(a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 40](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM3282600"></a>
+
+#### EZ 52C Change of spreading method: *Determination G22* to *Determination G22A*
+
+**How and when this section applies**
+
+(1) This section does not alter or affect a person's tax position in relation to *Determination G22: Optional convertible notes denominated in New Zealand dollars convertible at the option of the holder* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,––
+
+- (a) *Determination G22A: Optional convertible notes denominated in New Zealand dollars* did not apply while *Determination G22* applied, because of the application of [section 90AE](../1994/166-tax-administration-act-1994.md#DLM353388) of the Tax Administration Act 1994, or the application of *Determination G22A*, clause 3(1)(b); and
+- (b) *Determination G22A* starts applying immediately after––
+  - (i) [section 90AE](../1994/166-tax-administration-act-1994.md#DLM353388) of the Tax Administration Act 1994 stops applying; or
+  - (ii) *Determination G22A*, clause 3(1)(b) stops applying.
+
+**Spreading method adjustment**
+
+(2) Despite [sections EW 26](#DLM1515288) and [EW 27](#DLM1515290) (which relate to changes of spreading method), the person must not calculate a spreading method adjustment under section EW 27 for the change of spreading method, for the financial arrangement, from *Determination G22* to *Determination G22A*.
+
+**Part years under Determinations instead of spreading method adjustment**
+
+(3) In the income year in which subsection (2) applies, for the financial arrangement, *Determination G22* applies for the part-year before the change to *Determination G22A*, and *Determination G22A* applies for the part-year after the change from *Determination G22*.
+
+amount , assessment , financial arrangement , spreading method
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 52C: inserted, on 26 September 2010, by [section 51](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="DLM3282602"></a>
+
+#### EZ 52D Base price adjustment: financial arrangements to which *Determination G22* and *Determination G22A* applied
+
+**How and when this section applies**
+
+(1) This section does not alter or affect a person's tax position in relation to *Determination G22* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,––
+
+- (a) [section EZ 52C](#DLM3282600) applied; and
+- (b) *Determination G22A* applies when the person is required to calculate a base price adjustment for the financial arrangement.
+
+**Consideration adjustment**
+
+(2) For the financial arrangement, the consideration referred to in [section EW 31(7)](#DLM1515304) (Base price adjustment formula) is adjusted in accordance with subsections (3) to (6).
+
+**Issuer**
+
+(3) If the person is the issuer of the financial arrangement, an amount calculated under subsections (5) and (6) is added to all consideration that has been paid, and all consideration that is or will be payable, by the issuer for or under the financial arrangement.
+
+**Holder**
+
+(4) If the person is a holder of the financial arrangement, an amount, referrable to the person's holding, calculated under subsections (5) and (6) is added to all consideration that has been paid, and all consideration that is or will be payable, to the holder for or under the financial arrangement.
+
+**Calculation**
+
+(5) For the purposes of subsections (3) and (4) the amount is calculated using the following formula:
+
+|  |
+| --- |
+| X − Z. |
+
+**Definition of items in formula**
+
+(6) In the formula,––
+
+- (a) **X** is, for the financial arrangement, an amount equal to the item **s** in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time immediately before the change of spreading method described in [section EZ 52C(2)](#DLM3282600):
+- (b) **Z** is, for the financial arrangement, an amount equal to the item **s** in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time when it first applied.
+
+amount , consideration , financial arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 52D: inserted, on 26 September 2010, by [section 51](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -111373,7 +111466,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 26 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -111383,7 +111476,7 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 5–11](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101), [14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323), [15](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955105), [17–38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106), [42–50](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546332), [52–67](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955133),[70](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955154), [72(3), (4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155), [73–87](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337), [89–93](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341), [95](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343), [97–110](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955166), [112](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348), [113](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186439), [115](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178), [116](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179), [117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349), [118–124](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375)
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 5–11](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101), [14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323), [15](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955105), [17–67](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106), [70](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955154), [72(3), (4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155), [73–87](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546337), [89–93](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341), [95](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343), [97–110](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955166), [112](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348), [113](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186439), [115](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178), [116](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179), [117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349), [118–124](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220)
 
