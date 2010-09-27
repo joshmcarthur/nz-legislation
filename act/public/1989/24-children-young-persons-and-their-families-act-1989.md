@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2010
+**Version as at:** 27 September 2010
 
 **Assent:** 27 May 1989
 
@@ -7842,6 +7842,19 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - (a) the child or young person is or was a child or young person to whom [section 361](#DLM154309) applies or applied; and
 - (b) under [section 362](#DLM154313), the child or young person is or was placed in the charge of the parent.
 
+(5) The minimum rates of payment determined under subsection (1) in respect of the board and lodgings of children and young persons must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate as at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+
+(6) The adjustments (by any percentage movement upwards in the CPI) required under subsection (5) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (5) and (9), be calculated,—
+
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
+
+(7) An adjustment under subsection (5) must not reduce the weekly amounts payable under subsection (1) in respect of the board and lodgings of children and young persons.
+
+(8) Every Order in Council made under subsection (5) comes into force or is considered to have come into force on 1 April of the calendar year in which it is made, and applies to the rates payable in respect of the board and lodgings of children and young persons on and after that date.
+
+(9) In this section, **CPI** means the consumers price index-all groups published by Statistics New Zealand.
+
 1974 No 72 s 68
 
 <details><summary>Amendment history</summary>
@@ -7851,7 +7864,12 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 363(2): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 363(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 363(3): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section363(4): added, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(4): added, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(5): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(6): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(7): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(8): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(9): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 
 </details>
 
@@ -10403,7 +10421,7 @@ The Criminal Disclosure Act 2008.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 24 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 27 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
