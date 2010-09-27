@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2010-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2010
+**Version as at:** 27 September 2010
 
 **Assent:** 29 September 1989
 
@@ -16474,6 +16474,23 @@ In this Part of this Act, unless the context otherwise requires,—
 - (a) increase the value or maximum value of any allowance, or the rate or maximum rate at which any allowance may be paid; or
 - (b) extend the class or classes of person entitled to receive an allowance, or entitled to be paid an allowance at any particular rate.
 
+(3B) The rates of student allowances set under this section (except the rates of allowances provided in respect of accommodation expenses) must be adjusted, by regulations made under subsection (1), as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by an amount equal to the percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+
+(3C) The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (3B) and (3F), be calculated,—
+
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
+
+(3D) An adjustment under subsection (3B) must not reduce the weekly amounts of student allowances payable.
+
+(3E) Every adjustment made under subsection (3B) comes into force, or is considered to have come into force, on 1 April of the calendar year in which it is made, and applies to student allowances payable on and after that date.
+
+(3F) In this section,—
+
+**CPI** means the consumers price index-all groups published by Statistics New Zealand
+
+**standard tax** means the amount of tax reckoned on a weekly basis that would be withholdable in accordance with tax code “M” stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
+
 (4) The power to make regulations under subsection (1) includes (and is deemed always to have included) power to make regulations—
 
 - (a) authorising the Secretary, for the purposes of assessing the eligibility of any person for an allowance, to take into account the income of that person's parents or spouse or partner:
@@ -16487,6 +16504,11 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 303: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 303(2)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(3A): inserted, on 17 May 2006, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 303(3B): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3C): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3D): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3E): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3F): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(4): added, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(4)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -20967,7 +20989,7 @@ The validity of any action of the Authority must be determined as if at all mate
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 20 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 27 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -21007,6 +21029,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education Amendment Act (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) (2010 No 103)
 
 [Education Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) (2010 No 25)
 
