@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2010
+**Version as at:** 27 September 2010
 
 **Assent:** 30 September 1954
 
@@ -2290,7 +2290,7 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 
 **income** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
-**Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $80 per week
+**Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $100 per week
 
 **New Zealand superannuation** means New Zealand superannuation paid or payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
 
@@ -2316,6 +2316,7 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 - Section 67(1) **employment income** paragraph (a)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 67(1) **employment income** paragraph (b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(1) **employment income** paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 67(1) **Income Test 3**: amended, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 67(1) **Income Test 3**: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) **Income Test 3**: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) **New Zealand superannuation**: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -2641,19 +2642,25 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 
 (3) If a person to whom this section applies receives a veteran’s pension at a rate specified in clause 1 of [Schedule 11](#DLM286347), the Department must, in calculating the veteran’s pension payable, reduce the amount of the pension paid and payable by—
 
-- (a) 30 cents for every $1 of the employment income derived by the person (before the deduction of income tax) in excess of $80 per week, but not in excess of $180 per week; and
-- (b) 70 cents for every $1 of the employment income derived by the person (before the deduction of income tax) in excess of $180 per week.
+- (a) 30 cents for every $1 of the employment income derived by the person (before the deduction of income tax) in excess of $100 per week, but not in excess of $200 per week; and
+- (b) 70 cents for every $1 of the employment income derived by the person (before the deduction of income tax) in excess of $200 per week.
 
 (4) If a person to whom this section applies receives a veteran’s pension at a rate specified in clause 2 of [Schedule 11](#DLM286347), the Department must, in calculating the veteran’s pension payable, reduce the amount of the pension paid and payable by—
 
-- (a) 30 cents for every $1 of the combined income derived by the person and the person’s spouse or civil union partner or de facto partner in excess of $80 per week, but not in excess of $180 per week; and
-- (b) 70 cents for every $1 of the combined income derived by the person and the person’s spouse or civil union partner or de facto partner in excess of $180 per week.
+- (a) 30 cents for every $1 of the combined income derived by the person and the person’s spouse or civil union partner or de facto partner in excess of $100 per week, but not in excess of $200 per week; and
+- (b) 70 cents for every $1 of the combined income derived by the person and the person’s spouse or civil union partner or de facto partner in excess of $200 per week.
 
 <details><summary>Amendment history</summary>
 
 - Section 74D: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 74D(3)(a): amended, on 27 September 2010, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(3)(a): amended, on 27 September 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(3)(b): amended, on 27 September 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)(a): amended, on 27 September 2010, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)(a): amended, on 27 September 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 74D(4)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74D(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74D(4)(b): amended, on 27 September 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 74D(4)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74D(4)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 
@@ -3217,12 +3224,6 @@ Every person who, immediately before the commencement of this Part, was entitled
 (5) Every Order in Council made under this section shall have the force of law as if it was enacted by this Act.
 
 (6) The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
-
-2011-03-02
-
-[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md)
-
-Order deemed expired on close of 1 March 2011 unless confirmed and validated prior to that date
 
 <details><summary>Amendment history</summary>
 
@@ -4384,7 +4385,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 28 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 27 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4424,6 +4425,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[War Pensions Amendment Act (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) (2010 No 106)
 
 [War Pensions Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/31-war-pensions-amendment-act-2010.md) (2010 No 31)
 
