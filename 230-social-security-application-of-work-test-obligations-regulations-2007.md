@@ -10,9 +10,9 @@ gazetted: "2007-08-23"
 
 # Social Security (Application of Work Test Obligations) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/230/en/2008-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/230-social-security-application-of-work-test-obligations-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/230/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2008
+**Version as at:** 27 September 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Social Security (Application of Work Test Obligations) Regulations 2007 are administered by the Ministry of Social Development.
+These regulations are administered by the Ministry of Social Development.
 
 Pursuant to [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -61,36 +61,34 @@ In these regulations,—
 
 #### 4 Application of work test obligations
 
-(1) The work test obligations set out in [section 102(2)(b), (c), and (g)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act apply Monday to Sunday (inclusive).
+(1) The work test obligations set out in [section 102A(1)(b), (c), and (h)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act apply Monday to Sunday (inclusive).
 
 (2) Subclause (1) is subject to subclauses (3) and (4).
 
-(3) The work test obligation set out in [section 102(2)(g)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act only applies on a weekend day in relation to a job seeker development activity if—
+(2A) The work test obligation set out in [section 102A(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies Monday to Sunday (inclusive).
 
-- (a) the chief executive did not require the job seeker development activity to be included in the person's job seeker agreement under [section 102(2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; and
+(3) The work test obligation set out in [section 102A(1)(h)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act only applies on a weekend day in relation to a job seeker development activity if—
+
+- (a) the chief executive did not require the job seeker development activity to be included in the person's job seeker agreement under [section 102(2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (before its repeal by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010); and
 - (b) the person has agreed that the work test obligation applies to the job seeker development activity on the weekend day; and
 - (c) the application of the work test obligation to the job seeker development activity on the weekend day is recorded in the person's job seeker agreement.
 
-(4) The work test obligation set out in [section 102(2)(g)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act only applies on a weekend day in relation to a recognised community activity if—
+(4) The work test obligation set out in [section 102A(1)(h)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act only applies on a weekend day in relation to a recognised community activity if—
 
 - (a) the person has agreed that the work test obligation applies to the recognised community activity on the weekend day; and
 - (b) the application of the work test obligation to the recognised community activity on the weekend day is recorded in the person's job seeker agreement.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 27 September 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Regulation 4(2A): inserted, on 27 September 2010, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Regulation 4(3): amended, on 27 September 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Regulation 4(3)(a): amended, on 27 September 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Regulation 4(4): amended, on 27 September 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM1349300"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 September 2007, extend the application of the following work test obligations so that they apply to a person who is a work-tested beneficiary on any day of the week:
-
-- the obligation to accept any offer of suitable employment, whether full-time employment, part-time work, temporary employment, or employment that is seasonal or subsidised:
-- the obligation to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive:
-- the obligation to undertake and complete any job seeker development activity or recognised community activity described in the beneficiary's job seeker agreement.
-
-However, the latter obligation only applies on a weekend day if the person has agreed to undertake the job seeker development activity or recognised community activity on a Saturday or Sunday, or both of these days, and this is recorded in his or her job seeker agreement. In relation to a job seeker development activity, the person must also have agreed, without being required to do so, that the activity be included in his or her job seeker agreement.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -100,9 +98,9 @@ Date of notification in *Gazette*: 23 August 2007.
 
 ### 1 General
 
-This is a reprint of the Social Security (Application of Work Test Obligations) Regulations 2007. The reprint incorporates all the amendments to the Social Security (Application of Work Test Obligations) Regulations 2007 as at 21 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Application of Work Test Obligations) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 27 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -112,7 +110,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -140,3 +138,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105): [sections 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md)
