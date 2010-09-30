@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Fisheries (Total Allowable Catches) Notice (No 2) 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/274/en/2009-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/274/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2009
+**Version as at:** 30 September 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -56,8 +56,7 @@ The total allowable catch for each quota management area in respect of each fish
 | **Species** | **Quota management area** | **Fishstock** | **Total allowable catch (greenweight tonnes)** |
 | --- | --- | --- | --- |
 | Barracouta | 5 & 6 | BAR 5 | 7 475.000 |
-| Black cardinalfish | 2 | CDL 2 | 1 780.000 |
-|  | 3 | CDL 3 | 196.000 |
+| Black cardinalfish | 3 | CDL 3 | 196.000 |
 |  | 6 | CDL 6 | 1.000 |
 |  | 7 | CDL 7 | 39.000 |
 |  | 8 | CDL 8 | 0.000 |
@@ -125,7 +124,7 @@ The total allowable catch for each quota management area in respect of each fish
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/272-fisheries-total-allowable-catches-notice-no-2-1998-amendment-notice-2009.md) of the Fisheries (Total Allowable Catches) Notice (No 2) 1998 Amendment Notice 2009 (SR 2009/272).
+- Schedule: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/343-fisheries-total-allowable-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Catch) Amendment Notice 2010 (SR 2010/343).
 - Schedule: amended, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
 
 </details>
@@ -142,7 +141,7 @@ Date of notification in *Gazette*: 17 September 1998.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Total Allowable Catches) Notice (No 2) 1998. The reprint incorporates all the amendments to the notice as at 30 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Total Allowable Catches) Notice (No 2) 1998. The reprint incorporates all the amendments to the notice as at 30 September 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -183,6 +182,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280): [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168)
+Fisheries (Total Allowable Catch) Amendment Notice 2010 (SR 2010/343): [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/343-fisheries-total-allowable-catch-amendment-notice-2010.md)
 
-[Fisheries (Total Allowable Catches) Notice (No 2) 1998 Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/272-fisheries-total-allowable-catches-notice-no-2-1998-amendment-notice-2009.md) (SR 2009/272)
+Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280): [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168)
