@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 30 September 2010
 
 **Assent:** 1 December 1982
 
@@ -22,8 +22,6 @@ A general outline of these changes is set out in the notes at the end of this ep
 This Act is administered in the Treasury
 
 An Act to consolidate and amend the law relating to friendly and certain other societies, to make better provision for the formation and administration of credit unions, and to provide for matters related thereto
-
-Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM59736"></a>
 
@@ -57,16 +55,6 @@ In this Act, unless the context otherwise requires,—
 **Association** means an association of credit unions registered as such under [Part 3](#DLM60280) of this Act
 
 **bank** means a person carrying on in New Zealand the business of banking; and includes the Reserve Bank of New Zealand, Post Office Bank Limited, any savings bank company under the [Private Savings banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md), and any trustee bank's successor company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
-
-<details><summary>Amendment history</summary>
-
-- Bank: this definition was amended, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the words “Post Office Bank Limited” for the words “the Post Office Savings Bank”.
-- References to the Banking Act 1982, the Private Savings Bank Act 1983, and the Trustee Banks Act 1983 replaced earlier references to the Banking Act 1908, the Private Savings Bank Act 1964, and the Trustee Banks Act 1948.
-- Bank: the words “person carrying on in New Zealand the business of banking” were substituted, as from 30 June 1995, for the words “bank within the meaning of the Banking Act 1982” pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) Banking Act Repeal Act 1995 (1995 No 32).
-- Bank: the words “trustee bank's successor company incorporated under the Companies Act 1955” were substituted, as from 1 May 1988, for the words “trustee savings bank constituted under the Trustee Banks Act 1983” pursuant to section 40(1) Trustee Bank Restructuring Act 1988 (1988 No 90). The reference to the Companies Act 1993 was in turn substituted, for the reference to the Companies Act 1955, as from the close of the 30 June 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) Companies Act Repeal Act 1993 (1993 No 126).
-- Bank: the words “savings bank company under the Private Savings banks (Transfer of Undertakings) Act 1992” were substituted, as from 10 September 1993, for the words “private savings bank constituted under the Private Savings Banks Act 1983” pursuant to [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
-
-</details>
 
 **benevolent society** means a society of the kind specified in [section 11(1)(b)](#DLM59829) of this Act
 
@@ -120,6 +108,17 @@ In this Act, unless the context otherwise requires,—
 
 1909 No 12 ss 2, 24; 1915 No 64 s 2; 1970 No 63 s 2(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 2 **bank**: References to the Banking Act 1982, the Private Savings Bank Act 1983, and the Trustee Banks Act 1983 replaced earlier references to the Banking Act 1908, the Private Savings Bank Act 1964, and the Trustee Banks Act 1948.
+- Section 2 **bank**: amended, on the close of 30 June 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
+- Section 2 **bank**: amended, on 30 June 1995, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
+- Section 2 **bank**: amended, on 10 September 1993, pursuant to [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
+- Section 2 **bank**: amended, on 1 May 1988, pursuant to section 40(1) of the Trustee Bank Restructuring Act 1988 (1988 No 90).
+- Section 2 **bank**: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+
+</details>
+
 <a id="DLM59812"></a>
 
 ## Part 1 Registrar and officers
@@ -138,7 +137,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- The reference to the State Sector Act 1988 in subsection (1) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 3(1): amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -160,7 +159,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- The reference to the State Sector Act 1988 in subsection (1) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 4(1): amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -193,7 +192,7 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 <details><summary>Amendment history</summary>
 
-- The reference to the State Sector Act 1988 was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 6: amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -239,8 +238,9 @@ Friendly Societies Act 1974, s 89 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8) by omitting the words “Subject to subsection (2) of this section,”.
-- Subsections (2) and (3) were repealed, as from 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(1): amended, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(2): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(3): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -258,7 +258,7 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 <details><summary>Amendment history</summary>
 
-- The words “statements of financial position” were substituted, as from 1 October 1997, for the words “balance sheets” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 9: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -602,7 +602,8 @@ then, on application in writing by the secretary and 3 adult members of the soci
 
 <details><summary>Amendment history</summary>
 
-- The words “person subject to a property order under the Protection of Personal and Property Rights Act 1988” in subsection (1)(a) and (b) were substituted, as from 1 October 1988, for the words “protected patient within the meaning of the Mental Health Act 1969” and the words “protection order under the Aged and Infirm Persons Protection Act 1912”, respectively, pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(a): amended, on 1 October 1988, pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(b): amended, on 1 October 1988, pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 
 </details>
 
@@ -778,9 +779,10 @@ Friendly Societies Act 1974, s 61 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 42(1): amended, on 30 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611406) of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
-- Subsection (1) was amended by clause 2 Friendly Societies and Credit Unions Order 1987 (SR 1987/30) by substituting the expression “$30,000” for the expression “$15,000”. This amount was further increased, as from 29 June 1990, by clause 2 Friendly Societies and Credit Unions Order 1990 (SR 1990/144) by substituting the expression “$45,000” for the expression “$30,000”.
-- Subsection (1) was amended, as from 9 April 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) Friendly Societies and Credit Unions Order 1998 (SR 1998/41) by substituting the expression “$60,000” for the expression “$45,000”.
-- Subsection (1) was amended, as from 5 August 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md#DLM272598) Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210) by substituting the expression “$5,000” for the expression “$750”.
+- Section 42(1): amended, on 5 August 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md#DLM272598) of the Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210).
+- Section 42(1): amended, on 9 April 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) of the Friendly Societies and Credit Unions Order 1998 (SR 1998/41).
+- Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1990 (SR 1990/144).
+- Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1987 (SR 1987/30).
 
 </details>
 
@@ -810,8 +812,8 @@ Friendly Societies Act 1974, s 61 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse, civil union partner, de facto partner” for the words “husband, wife”.
-- Subsection (5) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage”.
+- Section 43(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 43(5): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -831,7 +833,7 @@ Friendly Societies Act 1974, s 61 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage”.
+- Section 44(4): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -852,7 +854,7 @@ Friendly Societies Act 1974, s 61 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(a): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1)(a) was substituted, as from 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 45(1)(a): substituted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 45(1)(ab): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
@@ -869,7 +871,7 @@ Friendly Societies Act 1974, s 61 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was substituted, as from 1 April 1986, by section 2 Friendly Societies and Credit Unions Amendment Act 1985 (1985 No 118).
+- Section 46: substituted, on 1 April 1986, by section 2 of the Friendly Societies and Credit Unions Amendment Act 1985 (1985 No 118).
 
 </details>
 
@@ -925,7 +927,7 @@ but shall not be obliged to make any investment that he considers to be of an un
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119) by substituting the words “Without limiting the matters to which a trustee may have regard pursuant to Part 2 of the Trustee Act 1956, in the exercise” for the words “In the exercise”.
+- Section 49(2): amended, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -958,7 +960,7 @@ Subject to this Act, a trustee may invest the funds of a registered society or b
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was substituted, as from 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119).
+- Section 52: substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -979,7 +981,7 @@ Subject to this Act, a trustee may invest the funds of a registered society or b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119) by substituting the words “Without limiting the powers of investment contained in section 52 of this Act, invest” for the word “Invest”.
+- Section 53(1)(b): amended, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -1032,7 +1034,7 @@ A registered society or branch may (if its rules so provide) out of any surplus 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(f) was inserted, as from 10 July 1987, by section 2 Friendly Societies and Credit Unions Amendment Act 1987 (1987 No 142).
+- Section 57(1)(f): inserted, on 10 July 1987, by section 2 of the Friendly Societies and Credit Unions Amendment Act 1987 (1987 No 142).
 
 </details>
 
@@ -1053,9 +1055,9 @@ Friendly Societies Act 1974, s 55 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 58 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
-- Section 58 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”) wherever they occur. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
-- Subsection (3) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by omitting the words “he or”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 58 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 58: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 58(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -1075,7 +1077,7 @@ Friendly Societies Act 1912, s 26A (NSW)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for transitional provisions.
+- Section 59(3): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -1104,7 +1106,7 @@ Friendly Societies Act 1974, s 29 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
+- Section 60(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -1138,8 +1140,8 @@ Friendly Societies Act 1974, s 30(1)-(4), (6) (UK)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
-- Subsection (6) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
+- Section 61 amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(6): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -1151,18 +1153,18 @@ Friendly Societies Act 1974, s 30(1)-(4), (6) (UK)
 
 (2) Subsection (1) of this section shall not apply to a society or branch if—
 
-- (a) the receipts and payments of that society or branch in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
-- (b) the value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
+- (a) the receipts and payments of that society or branch in respect of the preceding financial year did not, in the aggregate, exceed $50,000; and
+- (b) the value of its assets at the end of that year did not, in the aggregate, exceed $50,000.
 
 (3) Subsection (1) of this section shall not apply to a registered branch if—
 
 - (a) the conditions specified in subsection (2)(a) of this section are satisfied in respect of that branch; and
-- (b) at the end of the preceding financial year at least 75 percent of its assets had been transferred to the society of which it is a branch or to another registered branch of that society for the purpose of being invested, in accordance with [section 50](#DLM59886) of this Act, by that society or other branch, and the value of its assets not so transferred did not, in the aggregate, exceed $20,000; and
+- (b) at the end of the preceding financial year at least 75 percent of its assets had been transferred to the society of which it is a branch or to another registered branch of that society for the purpose of being invested, in accordance with [section 50](#DLM59886) of this Act, by that society or other branch, and the value of its assets not so transferred did not, in the aggregate, exceed $50,000; and
 - (c) the society or branch to which the assets were transferred is one to which subsection (1) of this section applies in the financial year in question.
 
 (4) A registered society or branch to which, by virtue of subsection (2) or subsection (3) of this section, subsection (1) of this section does not apply in respect of any financial year shall, in this Act, be referred to as an exempt society or, as the case may be, an exempt branch, in respect of that financial year.
 
-(5) For the purposes of subsection (4) of this section, where the preceding financial year of a registered society or branch was greater than a period of 12 months, as provided under [section 59](#DLM60202) of this Act, the amount of $20,000 referred to in subsection (2) and subsection (3) of this section shall be increased proportionately.
+(5) For the purposes of subsection (4) of this section, where the preceding financial year of a registered society or branch was greater than a period of 12 months, as provided under [section 59](#DLM60202) of this Act, the amount of $50,000 referred to in subsection (2) and subsection (3) of this section shall be increased proportionately.
 
 (6) The Registrar may give a direction in the case of any particular society or branch which is not an exempt society or branch and which has not complied with subsection (1) of this section requiring it to comply with the said subsection within such period as he may specify in the direction; and any society or branch which fails to so comply within the specified time commits an offence against this Act.
 
@@ -1177,7 +1179,11 @@ Friendly Societies Act 1974, s 31 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” in subsection (2) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 62(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 62(2)(a): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(2)(b): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(3)(b): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(5): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
 
 </details>
 
@@ -1213,9 +1219,9 @@ Friendly Societies Act 1974, s 31 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was substituted, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 63(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Subsection (1)(b) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 63(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 63(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1241,7 +1247,7 @@ Friendly Societies Act 1974, s 32(1)-(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -1262,7 +1268,7 @@ Friendly Societies Act 1974, s 33 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 65: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -1346,8 +1352,8 @@ Friendly Societies Act 1974, s 38 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
-- Subsection (6) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
+- Section 68: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 68(6): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -1398,8 +1404,11 @@ Friendly Societies Act 1974, s 39 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3)(b) and (c), and (5), were substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” in subsections (3)(b) and (5)(b) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 70(3)(b): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 70(3)(b): substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 70(3)(c): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 70(5): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 70(5)(b): substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -1431,8 +1440,9 @@ Friendly Societies Act 1974, s 39 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, and subsection (3) inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 72: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 72(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 72(3): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -1449,8 +1459,8 @@ Every registered society or branch shall keep available for inspection (without 
 
 <details><summary>Amendment history</summary>
 
-- Section 73 was substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” in paragraph (a) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 73: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 73(a): substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -1537,8 +1547,8 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 15 April 2004, by [section 3(1)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28) by inserting the words “(unless that member or person is a trustee appointed under section 33(2)(a) of the Securities Act 1978)” after the words “through a member”.
-- Subsection (2)(b) was amended, as from 15 April 2004, by [section 3(2)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28) by inserting the words “(unless that person aggrieved or other person claiming through that person is a trustee appointed under section 33(2)(a) of the Securities Act 1978)” after the words “such person aggrieved”.
+- Section 78(2)(a): amended, on 15 April 2004, by [section 3(1)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 78(2)(b): amended, on 15 April 2004, by [section 3(2)](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244508) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 </details>
 
@@ -1569,7 +1579,7 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) Arbitration Act 1996 (1996 No 99) by omitting the words “in the Arbitration Act 1908 or”.
+- Section 80(1): amended, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
 
 </details>
 
@@ -1587,7 +1597,7 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) Disputes Tribunal Act 1988 (1988 No 110).
+- Section 81(3): substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunal Act 1988 (1988 No 110).
 
 </details>
 
@@ -1617,7 +1627,7 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4)(b) was amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or the Companies Act 1993, as the case may be”.
+- Section 82(4)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1657,7 +1667,9 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3), (7) and (8) were amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or the Companies Act 1993, as the case may be”, in each case.
+- Section 83(3): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 83(7): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 83(8): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1680,9 +1692,10 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
-- The original subsections (1) and (4) were amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
-- The original subsection (3) was repealed, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- This section was substituted, as from 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) Co-operative Companies Act 1996 (1996 No 24). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/211-co-operative-companies-act-commencement-order-1996.md#DLM217302) Co-operative Companies Act Commencement Order 1996 (SR 1996/211).
+- Section 84: substituted, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 84(1): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 84(3): repealed, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 84(4): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1822,7 +1835,7 @@ or of his own volition in respect of any particular registered society or branch
 
 <details><summary>Amendment history</summary>
 
-- Section 90 was substituted, and section 90A was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 90: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1836,7 +1849,7 @@ or of his own volition in respect of any particular registered society or branch
 
 <details><summary>Amendment history</summary>
 
-- Section 90 was substituted, and section 90A was inserted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 90A: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -1924,7 +1937,7 @@ Friendly Societies Act 1974, s 88 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) Disputes Tribunals Act 1988 (1988 No 110) .
+- Section 93(4): substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110) .
 
 </details>
 
@@ -2077,8 +2090,8 @@ Credit Unions Act 1979, s 1(1), (2) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 22 November 2006, by [section 4(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Paragraph (d) was substituted, as from 22 November 2006, by [section 4(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(a): substituted, on 22 November 2006, by [section 4(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(d): substituted, on 22 November 2006, by [section 4(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -2129,8 +2142,9 @@ Credit Unions Act 1979, ss 1(4), (5), (6), 31 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 22 November 2006, by [section 5](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392481) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (4) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 102(1): substituted, on 22 November 2006, by [section 5](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392481) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(2): substituted, on 22 November 2006, by [section 5](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392481) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(4): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2163,7 +2177,7 @@ Credit Unions Act 1979, s 4 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, as from 22 November 2006, by [section 6](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392483) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 104(1)(b): substituted, on 22 November 2006, by [section 6](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392483) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -2186,7 +2200,7 @@ Credit Unions Act 1979, s 4 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 22 November 2006, by [section 7](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392484) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 105(4): substituted, on 22 November 2006, by [section 7](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392484) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -2219,9 +2233,10 @@ Credit Unions Act 1979, s 5 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (3) was amended by regulation 3 Friendly Societies and Credit Unions Order 1987 (SR 1987/30) by substituting the expression “$20,000” for the expression “$10,000”. This amount was further increased, as from 29 June 1990, by regulation 3 Friendly Societies and Credit Unions Order 1990 (SR 1990/144) by substituting the expression “$30,000” for the expression “$20,000”.
-- Subsection (3) was further amended, as from 9 April 1998, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/41-friendly-societies-and-credit-unions-order-1998.md) Friendly Societies and Credit Unions Order 1998 (SR 1998/41) by substituting the expression “$40,000” for the expression “$30,000”.
+- Section 106(1): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 106(3): amended, on 9 April 1998, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/41-friendly-societies-and-credit-unions-order-1998.md) of the Friendly Societies and Credit Unions Order 1998 (SR 1998/41).
+- Section 106(3): amended, on 29 June 1990, by clause 3 of the Friendly Societies and Credit Unions Order 1990 (SR 1990/144).
+- Section 106(3): amended by clause 3 of the Friendly Societies and Credit Unions Order 1987 (SR 1987/30).
 
 </details>
 
@@ -2248,7 +2263,7 @@ Credit Unions Act 1979, s 7 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 17 December 1985, by section 2 Friendly Societies and Credit Unions Amendment (No 2) Act 1985 (1985 No 177) by substituting the words “all rank equally and be” for the words “be of one class all ranking equally and”.
+- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment (No 2) Act 1985 (1985 No 177).
 
 </details>
 
@@ -2301,7 +2316,7 @@ Regardless of anything to the contrary in the rules of a credit union, a credit 
 
 <details><summary>Amendment history</summary>
 
-- Section 109A was inserted, as from 15 April 2004, by [section 4](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244509) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 109A: inserted, on 15 April 2004, by [section 4](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244509) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 </details>
 
@@ -2329,7 +2344,7 @@ Credit Unions Act 1979, s 11 (UK); Credit Union Act 1969, s 6 (NSW)
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 110: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2361,7 +2376,7 @@ Credit Unions Act 1979, s 11 (UK); Credit Union Act 1969, s 6 (NSW)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 15 April 2004, by [section 5](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244511) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 112(1A): inserted, on 15 April 2004, by [section 5](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244511) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 </details>
 
@@ -2469,7 +2484,7 @@ Credit Unions Act 1979, s 13 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119).
+- Section 117(2): substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -2500,7 +2515,7 @@ For the purposes of this Part of this Act, the following provisions of this Act 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) Total assets: the words statement of financial position were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 119(1): substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2529,7 +2544,7 @@ For the purposes of this Part of this Act, the following provisions of this Act 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
+- Section 120(3): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2555,8 +2570,8 @@ and, for these purposes the provisions of [section 60](#DLM60204) of this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 121 was substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2588,7 +2603,7 @@ and any such order may make different provision in relation to different cases o
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 122: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2622,9 +2637,9 @@ and any such order may make different provision in relation to different cases o
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was substituted, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 123(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Subsection (1)(b) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 123(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -2648,7 +2663,7 @@ to audit its accounts and statement of financial position for that year.
 
 <details><summary>Amendment history</summary>
 
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2668,7 +2683,7 @@ to audit its accounts and statement of financial position for that year.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
+- Section 125(2): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2705,8 +2720,10 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) and (c) and subsection (4) were substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127(3)(b): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 127(3)(c): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 127(4): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2736,8 +2753,9 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted and subsection (3) inserted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 129: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 129(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 129(3): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2781,8 +2799,8 @@ Every credit union shall keep available for inspection (without charge) by a mem
 
 <details><summary>Amendment history</summary>
 
-- Section 132 was substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 132: substituted, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 132: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2830,7 +2848,7 @@ Credit Unions Act 1979, s 16 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was amended, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1993”.
+- Section 134(5): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -2859,8 +2877,8 @@ Credit Unions Act 1979, s 21 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* [section 13](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392492) of that Act as to the transitional provision.
-- Subsection (4A) was inserted, as from 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* [section 13](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392492) of that Act as to the transitional provision.
+- Section 135(4): substituted, on 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 135(4A): inserted, on 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -2878,7 +2896,7 @@ Credit Unions Act 1979, s 21 (UK)
 
 <details><summary>Amendment history</summary>
 
-- This heading was substituted for the previous heading “Inspection, winding up, and suspension of business”, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Heading: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -2903,8 +2921,8 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 <details><summary>Amendment history</summary>
 
-- Section 138 was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 138 was substituted, as from 22 November 2006, by [section 10](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392487) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* [section 13](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392492) of that Act as to the transitional provision.
+- Section 138: substituted, on 22 November 2006, by [section 10](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392487) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 138: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -2918,7 +2936,8 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 <details><summary>Amendment history</summary>
 
-- Section 138 was substituted, and section 138A inserted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 138: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 138A inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -2983,8 +3002,8 @@ Credit Unions Act 1979, s 19 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (1A) was inserted, as from 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* [section 13](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392492) of that Act as to the transitional provision.
+- Section 140(1): substituted, on 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 140(1A): inserted, on 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -3048,8 +3067,8 @@ Industrial and Provident Societies Act 1965, s 24 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(e) was substituted, as from 22 November 2006, by [section 12(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (4) was substituted, as from 22 November 2006, by [section 12(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(3)(e): substituted, on 22 November 2006, by [section 12(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(4): substituted, on 22 November 2006, by [section 12(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
 
@@ -3231,8 +3250,8 @@ When a fine has been imposed upon a registered society or branch, or credit unio
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the expression “section 229” for the expression “section 230”.
-- Subsection (2) was repealed, as from 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39).
+- Section 155(1): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 155(2): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -3330,48 +3349,27 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 [s 11](#DLM59829)
 
 - (1) For the relief or maintenance of the members of the society, their spouses, civil union partners, or de facto partners (in this schedule referred to as a member's **spouse or partner**) (including any former spouse or partner), children (including step-children), fathers, mothers, brothers, sisters, nephews, nieces, or wards being orphans, during sickness or other infirmity (whether bodily or mental) or at any age after 50 or when their spouse or partner has died, or for the relief or maintenance of the orphan children (including step-children) of members during minority or at any later time while they are receiving full-time education.
-
-<details><summary>Amendment history</summary>
-
-- Clause 1 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partners, or de facto partners (in this schedule referred to as a member's spouse or partner)” after the word “spouses”.
-- Clause 1 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in each place where it appears.
-
-</details>
-
 - (2) For insuring money to be paid—
   - (a) on the birth of a member's child; or
   - (b) on the death of a member; or
   - (c) for the funeral expenses of a member, the spouse or partner (including any former spouse or partner), or child of a member, or of the surviving spouse or partner of a member; or
   - (d) with respect to persons of the Jewish persuasion, during the period of confined mourning; or
   - (e) in respect of loan balances or shares in a credit union, where the common bond of members of the credit union is membership of the society.
-
-<details><summary>Amendment history</summary>
-
-- Clause 2(c) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in each place where it appears.
-
-</details>
-
 - (3) For the relief or maintenance of members when travelling in search of employment, or when in distressed circumstances.
 - (4) For medical or surgical attendance, relief, or requisites for members, their spouses or partners (including any former spouse or partner), children (including step-children), fathers, mothers, brothers, sisters, nephews, nieces, or wards being orphans.
-
-<details><summary>Amendment history</summary>
-
-- Clause 4 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse”.
-- Clause 4 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partners” after the word “spouses”.
-
-</details>
-
 - (5) For the endowment of members or nominees of members at any age or on marriage or entry into civil union.
-
-<details><summary>Amendment history</summary>
-
-- Clause 5 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by adding the words “or entry into civil union”.
-
-</details>
-
 - (6) For insuring money to be paid to a member of the society on the duration for a specified period of the member's life, either with or without provision for the payment of money in the event of his or her death before the expiry of that period.
 - (7) For the insurance against fire of the tools or implements of the trade or calling of the members.
 - (8) For guaranteeing the performance of their duties by officers and employees of the society or of any of its branches.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1, clause 1: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1, clause 2(c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1, clause 4: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1, clause 5: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
 
 <a id="DLM61326"></a>
 
@@ -3415,18 +3413,17 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 - (7) Annual returns to the Registrar through the society relating to the affairs and numbers of members of the branch.
 - (8) The inspection of the books and accounts of the branch by every person having an interest in the funds of the branch.
 - (9) The manner in which disputes of a kind referred to in [section 78(2)](#DLM60240) must be settled.
-
-<details><summary>Amendment history</summary>
-
-- Clause 9 was substituted, as from 15 April 2004, by [section 6](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244512) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-
-</details>
-
 - (10) In the case of dividing societies, a provision for meeting all claims upon the branch existing at the time of division before any such division takes place.
 - (11) The voluntary dissolution of the branch by the consent of the central body and of at least 75 percent of the number of its members.
 - (12) The right of members of the branch to apply to the Registrar for an investigation of the affairs of the branch or for winding it up.
 - (13) In the case of a branch of a friendly society, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 - (14) Such other matters as may be specified by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3, clause 9: substituted, on 15 April 2004, by [section 6](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244512) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+
+</details>
 
 <a id="DLM61357"></a>
 
@@ -3447,13 +3444,6 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 - (11) Annual returns to the Registrar relating to the affairs and numbers of members of the credit union.
 - (12) The inspection of the books and accounts of the credit union by every person having an interest in the funds of the credit union.
 - (13) The manner in which disputes of a kind referred to in [section 78(2)](#DLM60240) must be settled.
-
-<details><summary>Amendment history</summary>
-
-- Clause 13 was substituted, as from 15 April 2004, by section [7](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244514) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-
-</details>
-
 - (14) Provision for the withdrawal of members from the credit union and for the claims of the representatives of deceased members or the trustees of the property of bankrupt members, and for the payment of nominees.
 - (15) Provision for terminating the membership of members in order to comply with the limit provided for on the number of non-qualifying members of a credit union and for the repayment of the shares held by, and of any loans made to, a member whose membership is terminated for such a purpose.
 - (16) The right of members of the credit union to apply to the Registrar for an investigation of the affairs of the credit union.
@@ -3461,6 +3451,12 @@ All fines imposed on a member by a registered society or branch pursuant to its 
   - (a) to be transferred to another credit union, or Association of credit unions; or
   - (b) if not so transferred, to be applied for charitable purposes.
 - (18) Such other matters as may be specified by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4, clause 13: substituted, on 15 April 2004, by [section 7](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244514) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+
+</details>
 
 <a id="DLM61377"></a>
 
@@ -3498,7 +3494,7 @@ The Consumers' Co-operative Society (Manawatu) Limited.
 
 <details><summary>Amendment history</summary>
 
-- This Schedule was amended by omitting the following items:
+- Schedule: amended by omitting the following items:
 - Labour Department Act 1954: omitted as from 16 October 1989 by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md) Labour Department Act Repeal Act 1989 (1989 No 82).
 - Section 16(1) Trade Unions Act 1908: omitted as from 15 May 1991 by section 171 Employment Contracts Act 1991 (1991 No 22).
 - Land Tax Act 1976: omitted as from 1 April 1990 by section 2(4)(a) Land Tax Amendment Act 1989 (1989 No 50), and as from 31 March 1992 by [section 4(3)](../1990/92-land-tax-abolition-act-1990.md#DLM214677) Land Tax Abolition Act 1990 (1990 No 92). *See* also [section 5(b)](../1990/92-land-tax-abolition-act-1990.md#DLM214679) Land Tax Abolition Act 1990 (1990 No 92) for the savings provisions.
@@ -3599,7 +3595,7 @@ So much of [Schedule 1](../1950/54-crown-proceedings-act-1950.md#DLM262405) as r
 
 ### 1 General
 
-This is an eprint of the Friendly Societies and Credit Unions Act 1982. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Friendly Societies and Credit Unions Act 1982. The eprint incorporates all the amendments to the Act as at 30 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3608,6 +3604,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
