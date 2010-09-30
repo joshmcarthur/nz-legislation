@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2006-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2006
+**Version as at:** 30 September 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -88,9 +88,9 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 |  | Contravention of [section 12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) (restrictions on use of coastal marine area) | 500 |
 |  | Contravention of [section 13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970) (restriction on certain uses of beds of lakes and rivers) | 500 |
 |  | Contravention of [section 14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974) (restrictions relating to water) | 500 |
-|  | Contravention of [section 15(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) and (b) (discharge of contaminants or water into water or onto or into land where contaminant is likely to enter water) | 750 |
-|  | Contravention of [section 15(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) and (d) (discharge of contaminants into environment from industrial or trade premises) | 1,000 |
-|  | Contravention of [section 15(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminant into air or onto or into land) | 300 |
+|  | Contravention of [section 15(1)(a) and (b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants or water into water or onto or into land where contaminant is likely to enter water) | 750 |
+|  | Contravention of [section 15(1)(c) and (d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants into environment from industrial or trade premises) | 1,000 |
+|  | Contravention of [section 15(2) or (2A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminant into air or onto or into land) | 300 |
 | [Section 338(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice (other than a notice under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562)) | 750 |
 | [Section 338(1)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of a water shortage direction under [section 329](../../../act/public/1991/69-resource-management-act-1991.md#DLM239001) | 500 |
 | [Section 338(1A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 15A(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231983) (dumping of waste or other matter from any ship, aircraft, or offshore installation) | 500 |
@@ -101,6 +101,7 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2010, by [regulation 4](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181607) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 1: amended, on 15 January 2004, by [regulation 3](../2003/385-resource-management-infringement-offences-amendment-regulations-2003.md#DLM235772) of the Resource Management (Infringement Offences) Amendment Regulations 2003 (SR 2003/385).
 
 </details>
@@ -176,17 +177,17 @@ Payments by cheque should be crossed “Not Transferable”.
 | 1 | If you pay the infringement fee within 28 days after the service of this notice, no further action will be taken against you in respect of this infringement offence. Payments should be made to the enforcement authority at the address shown on the front of this notice.<br>**Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time to pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 3 and 4 below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement. |  |  |  |
 |  |  |  |  |  |
 | *Further action* |  |  |  |  |
-| 2 | If you wish to raise any matter relating to circumstances of the alleged offence, you should do so by writing to the enforcement authority at the address shown on the front of this notice within 28 days after the service of this notice. |  |  |  |
-| 3 | If you deny liability and wish to request a hearing in the District Court in respect of the alleged offence, you must, within 28 days after the service of this notice, write to the enforcement authority at the address shown on the front page of this notice requesting a court hearing in respect of the offence. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.<br>**Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty. |  |  |  |
-| 4 | If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must, within 28 days after the service of this notice, write to the enforcement authority at the address shown on the front page of this notice requesting a hearing in respect of the offence **and** in the same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. There is no provision for an oral hearing before the court if you follow this course of action.<br>**Note**: Costs will be imposed in addition to any penalty. |  |  |  |
+| 2 | If you wish to raise any matter relating to circumstances of the alleged offence, you should do so by writing a letter and delivering it to the enforcement authority at the address shown on the front of this notice within 28 days after the service of a reminder notice in respect of the offence. |  |  |  |
+| 3 | If you deny liability and wish to request a hearing in the District Court in respect of the alleged offence, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a court hearing in respect of the offence. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.<br>**Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty. |  |  |  |
+| 4 | If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a hearing in respect of the offence **and** in the same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. There is no provision for an oral hearing before the court if you follow this course of action.<br>**Note**: Costs will be imposed in addition to any penalty. |  |  |  |
 |  |  |  |  |  |
 | *Non-payment of fee* |  |  |  |  |
-| 5 | If you do not pay the infringement fee and do not request a hearing within 28 days after the issue of this notice, you will be served with a reminder notice (unless the enforcement authority decides otherwise). |  |  |  |
-| 6 | If you do not pay the infringement fee and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of the reminder notice, you will become liable to pay **costs in addition to the infringement fee** (unless the enforcement authority decides not to commence court proceedings against you). |  |  |  |
+| 5 | If you do not pay the infringement fee and do not deliver a letter requesting a hearing within 28 days after the service of this notice, you will be served with a reminder notice (unless the enforcement authority decides otherwise). |  |  |  |
+| 6 | If you do not pay the infringement fee and do not deliver a letter requesting a hearing in respect of the alleged infringement offence within 28 days after the service of the reminder notice, you will become liable to pay **costs in addition to the infringement fee** (unless the enforcement authority decides not to commence court proceedings against you). |  |  |  |
 |  |  |  |  |  |
 | *Defence* |  |  |  |  |
-| 7 | You will have a complete defence against proceedings relating to the alleged offence if the infringement fee is paid to the enforcement authority at the address shown on the front page of this notice within 28 days after the date of service of this notice on you. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence. |  |  |  |
-| 8 | (1) | This paragraph describes a defence additional to the one described in paragraph 7. This defence is available if you are charged with an infringement offence against any of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918), [11](../../../act/public/1991/69-resource-management-act-1991.md#DLM231942), [12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949), [13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970), [14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974), and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991. |  |  |
+| 7 | You will have a complete defence against proceedings relating to the alleged offence if the infringement fee is paid to the enforcement authority at the address shown on the front page of this notice within 28 days after the service of a reminder notice in respect of the offence. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence. |  |  |  |
+| 8 | (1) | This paragraph describes a defence additional to the one described in paragraph 7. This defence is available if you are charged with an infringement offence against any of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918), [12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949), [13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970), [14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974), and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991. |  |  |
 |  | (2) | You must prove either of the following to have the defence: |  |  |
 |  |  | (a) | that— |  |
 |  |  |  | (i) | the action or event to which the infringement notice relates was necessary for the purposes of saving or protecting life or health, or preventing serious damage to property, or avoiding an actual or likely adverse effect on the environment; and |
@@ -221,13 +222,19 @@ Payments by cheque should be crossed “Not Transferable”.
 |  |  | (b) | that you took all reasonable steps to— |  |
 |  |  |  | (i) | prevent the commission of the offence; and |
 |  |  |  | (ii) | remedy any effects of the act or omission giving rise to the offence. |
-|  | (3) | If you are a body corporate, you must prove either of the following to have the defence: |  |  |
+|  | (3) | If you are not a natural person (for example, you are a body corporate), you must prove either of the following to have the defence: |  |  |
 |  |  | (a) | that— |  |
-|  |  |  | (i) | neither the directors nor any person concerned in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be, or was being, committed; and |
+|  |  |  | (i) | neither the directors (if any) nor any person involved in your management knew, or could reasonably be expected to have known, that the offence was to be, or was being, committed; and |
 |  |  |  | (ii) | you took all reasonable steps to remedy any effects of the act or omission giving rise to the offence; or |
 |  |  | (b) | that you took all reasonable steps to— |  |
 |  |  |  | (i) | prevent the commission of the offence; and |
 |  |  |  | (ii) | remedy any effects of the act or omission giving rise to the offence. |
+| 8B | (1) | This paragraph describes a defence additional to the defences described in paragraphs 7, 8, and 8A. This defence is available if you are charged with an infringement offence against [section 15A(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231983) of the Resource Management Act 1991 (relating to dumping waste or other matter in the coastal marine area from a ship, aircraft, or offshore installation). |  |  |
+|  | (2) | In order to have the defence, you must prove all of the following in relation to the act or omission that is alleged to constitute the offence: |  |  |
+|  |  | - (a) that the act or omission was necessary—<br>- (i) to save or prevent danger to human life; or<br>- (ii) to avert a serious threat to any ship, aircraft, or offshore installation; or<br>- (iii) in the case of *force majeure* caused by stress of weather, to secure the safety of any ship, aircraft, or offshore installation; and<br>- (b) that the act or omission was a reasonable step to take in all the circumstances; and<br>- (c) that the act or omission was likely to result in less damage than would otherwise have occurred; and<br>- (d) that the act or omission was taken or omitted in such a way that the likelihood of damage to human or marine life was minimised. |  |  |
+| 8C | (1) | This paragraph describes a defence additional to the defences described in paragraphs 7, 8, 8A, and 8B. This defence is available if you are charged with an infringement offence against [section 15B(1) or (2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 (relating to certain discharges of a harmful substance, a contaminant, or water in the coastal marine area from a ship or offshore installation). |  |  |
+|  | (2) | You must prove either of the following to have the defence: |  |  |
+|  |  | - (a) that the harmful substance, contaminant, or water was discharged for the purpose of securing the safety of a ship or an offshore installation, or for the purpose of saving life and that the discharge was a reasonable step to effect that purpose; or<br>- (b) that the harmful substance, contaminant, or water escaped as a consequence of damage to a ship or its equipment or to an offshore installation or its equipment, and—<br>- (i) such damage occurred without your negligence or deliberate act; and<br>- (ii) as soon as practicable after that damage occurred, all reasonable steps were taken to prevent the escape of the harmful substance, contaminant, or water or, if any such escape could not be prevented, to minimise any escape. |  |  |
 |  |  |  |  |  |
 | *Queries/correspondence* |  |  |  |  |
 | 9 | When writing or making payment of an infringement fee, please indicate— |  |  |  |
@@ -242,6 +249,21 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(3)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(3)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(4)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(4)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(5)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(5)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(6)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(7)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(8)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(9)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(10)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(10)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 2: amended, on 30 September 2010, by [regulation 5(11)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 2: amended, on 10 October 2006, by [regulation 6(a)](../2006/267-resource-management-infringement-offences-amendment-regulations-no-2-2006.md#DLM407156) of the Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006 (SR 2006/267).
 - Schedule 2: amended, on 10 October 2006, by [regulation 6(b)](../2006/267-resource-management-infringement-offences-amendment-regulations-no-2-2006.md#DLM407156) of the Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006 (SR 2006/267).
 - Schedule 2: amended, on 10 October 2006, by [regulation 6(c)](../2006/267-resource-management-infringement-offences-amendment-regulations-no-2-2006.md#DLM407156) of the Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006 (SR 2006/267).
@@ -336,10 +358,10 @@ Please read the summary of rights printed on the next page.
 | --- | --- | --- | --- | --- |
 | 1 | You have not paid the infringement fee described on the front page, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice. |  |  |  |
 | 2 | You will become liable to pay **costs in addition to the infringement fee** if— |  |  |  |
-|  | (a) | you do not pay the infringement fee; and |  |  |
-|  | (b) | you do not ask for a hearing within 28 days after being served with this reminder notice; and |  |  |
+|  | (a) | you do not pay the infringement fee within 28 days after you are served with this reminder notice; and |  |  |
+|  | (b) | you do not deliver a letter requesting a hearing to the enforcement authority within 28 days after you are served with this reminder notice; and |  |  |
 |  | (c) | the enforcement authority decides to bring court proceedings against you. |  |  |
-| 3 | (1) | This defence is available if you are charged with an infringement offence against any of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918), [11](../../../act/public/1991/69-resource-management-act-1991.md#DLM231942), [12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949), [13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970), [14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974), and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991. |  |  |
+| 3 | (1) | This defence is available if you are charged with an infringement offence against any of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918), [12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949), [13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970), [14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974), and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991. |  |  |
 |  | (2) | You must prove either of the following to have the defence: |  |  |
 |  |  | (a) | that— |  |
 |  |  |  | (i) | the action or event to which the infringement notice relates was necessary for the purposes of saving or protecting life or health, or preventing serious damage to property, or avoiding an actual or likely adverse effect on the environment; and |
@@ -374,13 +396,19 @@ Please read the summary of rights printed on the next page.
 |  |  | (b) | that you took all reasonable steps to— |  |
 |  |  |  | (i) | prevent the commission of the offence; and |
 |  |  |  | (ii) | remedy any effects of the act or omission giving rise to the offence. |
-|  | (3) | If you are a body corporate, you must prove either of the following to have the defence: |  |  |
+|  | (3) | If you are not a natural person (for example, you are a body corporate), you must prove either of the following to have the defence: |  |  |
 |  |  | (a) | that— |  |
-|  |  |  | (i) | neither the directors nor any person concerned in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be, or was being, committed; and |
+|  |  |  | (i) | neither the directors (if any) nor any person involved in your management knew, or could reasonably be expected to have known, that the offence was to be, or was being, committed; and |
 |  |  |  | (ii) | you took all reasonable steps to remedy any effects of the act or omission giving rise to the offence; or |
 |  |  | (b) | that you took all reasonable steps to— |  |
 |  |  |  | (i) | prevent the commission of the offence; and |
 |  |  |  | (ii) | remedy any effects of the act or omission giving rise to the offence. |
+| 4A | (1) | This paragraph describes a defence additional to the defences described in paragraphs 3 and 4. This defence is available if you are charged with an infringement offence against [section 15A(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231983) of the Resource Management Act 1991 (relating to dumping waste or other matter in the coastal marine area from a ship, aircraft, or offshore installation). |  |  |
+|  | (2) | In order to have the defence, you must prove all of the following in relation to the act or omission that is alleged to constitute the offence:<br>- (a) that the act or omission was necessary—<br>- (i) to save or prevent danger to human life; or<br>- (ii) to avert a serious threat to any ship, aircraft, or offshore installation; or<br>- (iii) in the case of *force majeure* caused by stress of weather, to secure the safety of any ship, aircraft, or offshore installation; and |  |  |
+|  |  | - (b) that the act or omission was a reasonable step to take in all the circumstances; and<br>- (c) that the act or omission was likely to result in less damage than would otherwise have occurred; and<br>- (d) that the act or omission was taken or omitted in such a way that the likelihood of damage to human or marine life was minimised. |  |  |
+| 4B | (1) | This paragraph describes a defence additional to the defences described in paragraphs 3, 4, and 4A. This defence is available if you are charged with an infringement offence against [section 15B(1) or (2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 (relating to certain discharges of a harmful substance, a contaminant, or water in the coastal marine area from a ship or offshore installation). |  |  |
+|  | (2) | You must prove either of the following to have the defence: |  |  |
+|  |  | - (a) that the harmful substance, contaminant, or water was discharged for the purpose of securing the safety of a ship or an offshore installation, or for the purpose of saving life and that the discharge was a reasonable step to effect that purpose; or<br>- (b) that the harmful substance, contaminant, or water escaped as a consequence of damage to a ship or its equipment or to an offshore installation or its equipment, and—<br>- (i) such damage occurred without your negligence or deliberate act; and<br>- (ii) as soon as practicable after that damage occurred, all reasonable steps were taken to prevent the escape of the harmful substance, contaminant, or water or, if any such escape could not be prevented, to minimise any escape. |  |  |
 | 5 | If you pay all the infringement fees for all the alleged offences described in the infringement notice in a lump sum, please provide a note of— |  |  |  |
 |  | (a) | the infringement notice number; and |  |  |
 |  | (b) | the date of each infringement offence; and |  |  |
@@ -395,6 +423,18 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 **Note**: All payments, all queries, and all correspondence about this infringement must be directed to the enforcement authority at the address shown.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(2)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(3)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(4)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(5)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(6)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(6)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+- Schedule 3: amended, on 30 September 2010, by [regulation 6(7)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -405,9 +445,9 @@ Date of notification in *Gazette*: 14 October 1999.
 
 ### 1 General
 
-This is a reprint of the Resource Management (Infringement Offences) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 October 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management (Infringement Offences) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 30 September 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -417,7 +457,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -445,6 +485,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Resource Management (Infringement Offences) Amendment Regulations 2010](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181600) (SR 2010/280)
 
 [Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006](../2003/385-resource-management-infringement-offences-amendment-regulations-2003.md#DLM235765) (SR 2006/267)
 
