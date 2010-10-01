@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 October 2010
 
 **Assent:** 9 April 2003
 
@@ -167,6 +167,8 @@ This Act binds the Crown.
 
 **Institute** means the Motor Vehicle Dealers Institute Incorporated referred to in the former Act
 
+**licensed car wrecker** means a person who is a licensed secondhand dealer (under the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111)) who buys, in the course of that person's business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person
+
 **licensee** has the corresponding meaning to the definition of licence set out in section 2(1) of the former Act
 
 **licensee company** has the meaning given to it by section 2(1) of the former Act
@@ -305,6 +307,7 @@ This Act binds the Crown.
 
 - Section 6(1) **hire purchase agreement**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **invalid carriage**: repealed, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) **licensed car wrecker**: inserted, on 1 October 2010, by [section 4](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061911) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) **mobility device**: inserted, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor cycle** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 6(1) **motor vehicle** paragraph (b)(i): repealed, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -327,11 +330,17 @@ In this Act, **motor vehicle trader**—
 
 - (a) means any person who carries on the business of motor vehicle trading (whether or not that person carries on any other business); and
 - (b) includes—
-  - (i) a car market operator:
+  - (i) *\[Repealed\]*
   - (ii) an importer:
   - (iii) a wholesaler:
   - (iv) a car auctioneer:
   - (v) a car consultant.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(b)(i): repealed, on 1 October 2010, by [section 5](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061914) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188541"></a>
 
@@ -364,18 +373,21 @@ In this Act, **motor vehicle trader**—
   - (i) the Crown; or
   - (ii) a motor vehicle trader registered under this Act; or
   - (iii) any person who is or has been employed by the manufacturer; or
-- (f) a licensed secondhand dealer under the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) who buys, in the course of that person's business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person; or
+- (ea) a car market operator; or
+- (f) a licensed car wrecker; or
 - (g) a finance company selling any motor vehicle under a transaction in which a motor vehicle trader acts as an intermediary between the finance company and the buyer (whether or not the motor vehicle trader acts as an agent of the finance company); or
 - (h) a finance company, an insurance company, a rental car company, a storage provider (within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998), or any other person, that sells any motor vehicle as an incidental part of the person's ordinary business; or
 - (i) carrying on any other business besides carrying on the business of motor vehicle trading and who, in the course of that other business,—
   - (i) buys any motor vehicle for use in connection with that business, with or without the intention of reselling it after such use; or
   - (ii) resells the vehicle after using it in connection with that business.
 
-(2) Subsection (1)(d), (h), and (i) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act who is not a car market operator.
+(2) Subsection (1)(d), (h), and (i) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1)(f): amended, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
+- Section 9(1)(ea): inserted, on 1 October 2010, by [section 6(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061915) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(1)(f): substituted, on 1 October 2010, by [section 6(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061915) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(2): amended, on 1 October 2010, by [section 6(3)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061915) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 </details>
 
@@ -428,9 +440,25 @@ A person must not tamper with a motor vehicle's odometer.
 
 #### 14 Particulars about used motor vehicle must be displayed
 
-(1) A motor vehicle trader must not offer or display for sale, or cause or permit to be offered or displayed for sale, a used motor vehicle unless there is attached to that motor vehicle in a prominent position a notice containing the particulars set out in [section 15(1)](#DLM188555).
+(1) A motor vehicle trader who offers or displays a used motor vehicle for sale, or causes or permits a used motor vehicle to be offered or displayed for sale, must ensure that a notice containing the particulars set out in [section 15(1)](#DLM188555) is attached to the vehicle in a prominent position.
 
-(2) A motor vehicle trader who is a car market operator must take reasonable steps to ensure that a consumer selling a used motor vehicle through the motor vehicle trader attaches to the motor vehicle in a prominent position the notice referred to in subsection (1).
+(1A) If a motor vehicle is offered or displayed for sale by a motor vehicle trader through a car market operator's facility (as referred to in paragraph (a)(ii) of the definition of car market operator in [section 6(1)](#DLM188116)), the motor vehicle trader complies with the obligation in subsection (1) if the notice is readily accessible (for instance, by a hyperlink) from—
+
+- (a) the place where the motor vehicle is offered or displayed for sale; and
+- (b) the place through which, or by means of which, the contract for sale may be completed.
+
+(2) A car market operator must take reasonable steps to ensure that a motor vehicle trader offering or displaying a used motor vehicle for sale through the car market operator complies with the motor vehicle trader's obligation in subsection (1).
+
+(3) Subsections (1) and (2) do not apply if a used motor vehicle is offered or displayed for sale—
+
+- (a) by a motor vehicle trader registered under this Act; and
+- (b) exclusively to other motor vehicle traders registered under this Act, or to licensed car wreckers, or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: substituted, on 1 October 2010, by [section 7](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641001) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188555"></a>
 
@@ -477,6 +505,17 @@ A person must not tamper with a motor vehicle's odometer.
   - (ii) in any other case, immediately before the sale of the motor vehicle; and
 - (b) keep a copy of that notice and acknowledgment for a period of not less than 6 years after the date of the acknowledgment; and
 - (c) make a copy of that notice and acknowledgment available for inspection at all reasonable times by the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with [section 125](#DLM188918).
+
+(3) Subsection (2) does not apply if the sale of the used motor vehicle is to—
+
+- (a) a motor vehicle trader registered under this Act; or
+- (b) a licensed car wrecker.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): added, on 1 October 2010, by [section 8](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061917) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188559"></a>
 
@@ -796,9 +835,45 @@ The registration of a motor vehicle trader—
 
 (1) An application for renewal of the registration of a motor vehicle trader must be made to the Registrar before the date on which the registration expires.
 
-(2) [Sections 31 to 38](#DLM188581) apply, with any necessary modifications, to an application for renewal of registration as if it were an application for registration.
+(1A) The application for renewal must—
+
+- (a) set out (with any necessary modifications) all the information specified in [section 32(1)](#DLM188582) and (2)(a); and
+- (b) be accompanied by the prescribed fee (which is the same as the fee for registration under [section 31(2)(b)](#DLM188581), unless a separate fee is prescribed); and
+- (c) be accompanied by the levy imposed under [section 143](#DLM188941) (if any); and
+- (d) include a certificate that confirms the matters identified in subsection (1B) and is signed by,—
+  - (i) if the application is made by an individual, that person; or
+  - (ii) if the application is made by a company, any person concerned in the management of the company.
+
+(1B) The certificate to be included in the application must confirm—
+
+- (a) that the applicant or, in the case of an applicant that is a company, every person concerned in the management of the company is not disqualified from registration as a motor vehicle trader in his or her own right; and
+- (b) that the contents of the application are true and accurate.
+
+(1C) The application for renewal may be accompanied by a statutory declaration of the kind referred to in [section 40A(3)(b)](#DLM3276326), made by a person concerned in the management of the company, if the person has previously supplied only a certificate under [section 40A(4)](#DLM3276326).
+
+(2) [Sections 33 to 38](#DLM188584) apply to an application for renewal of registration as if the application were an application for registration, except that—
+
+- (a) an application for renewal is properly completed if it complies with subsections (1A) and (1B) of this section rather than with [section 34(2)](#DLM188585); and
+- (b) if the Registrar accepts the application, he or she must provide the applicant with written notice of the date on which the renewal of registration takes effect, instead of providing the things listed in [section 36(b)](#DLM188588).
 
 (3) If an application for renewal of registration has been made but not determined before the date on which the registration would otherwise expire, the registration continues in force until the application is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1A): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1B): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1C): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(2): substituted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
+### Obligation to notify Registrar of changes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2010, by [section 10](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061919) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188593"></a>
 
@@ -813,9 +888,42 @@ The registration of a motor vehicle trader—
 (2) In this section, **change in circumstances**—
 
 - (a) means—
-  - (i) any change in the information that a person referred to in subsection (1) has provided under [sections 31](#DLM188581) and [32](#DLM188582):
+  - (i) any change in the information that a person referred to in subsection (1) has provided under [section 31](#DLM188581), [32](#DLM188582), or [39](#DLM188592):
   - (ii) any matter that results in that person becoming disqualified for registration under this Act; and
 - (b) includes any change that may be prescribed (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2)(a)(i): amended, on 1 October 2010, by [section 11](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061921) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
+<a id="DLM3276326"></a>
+
+#### 40A Obligation to notify Registrar if new person concerned in management of company
+
+(1) This section applies if—
+
+- (a) a person becomes concerned in the management of a company that is registered under this Act as a motor vehicle trader; and
+- (b) the person was not concerned in the management of the company at the time the company last applied for registration or renewal of registration under this Act.
+
+(2) Within 30 working days of the person becoming concerned in the management of the company, the motor vehicle trader must notify the Registrar that a new person has become concerned in the management of the company.
+
+(3) The notification must be in writing and must—
+
+- (a) set out the full name, residential address, date of birth, and occupation of the new person; and
+- (b) include a statutory declaration by the new person that states that he or she is not disqualified from registration as a motor vehicle trader in his or her own right; and
+- (c) include the prescribed fee (if any) for notification under this section.
+
+(4) If the new person ordinarily spends fewer than 300 days each calendar year in New Zealand, the notification need not include the statutory declaration required by subsection (3)(b), but must instead include a certificate signed by the new person stating that he or she is not disqualified from registration as a motor vehicle trader in his or her own right.
+
+(5) The option referred to in subsection (4) is not available if there are already 3 people concerned in the management of the company who have taken advantage of that option and have not since supplied a statutory declaration of the kind referred to in subsection (3)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 1 October 2010, by [section 12](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061922) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188596"></a>
 
@@ -848,11 +956,14 @@ The Registrar must remove a motor vehicle trader's name from the register if the
 
 (1A) Subsection (1)(c) does not apply in respect of a motor vehicle trader who is disqualified from registration by virtue only of the making of a property order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
 
+(1B) The Registrar must cancel the registration of a motor vehicle trader that is a company if the Registrar is satisfied that any person concerned in the management of the company is disqualified from registration under this Act.
+
 (2) A motor vehicle trader has the right to appeal, under [section 64](#DLM188829), the Registrar's decision to cancel the trader's registration.
 
 <details><summary>Amendment history</summary>
 
 - Section 42(1A): inserted, on 10 September 2008, by [section 10(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404046) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 42(1B): inserted, on 1 October 2010, by [section 13](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061924) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 </details>
 
@@ -1169,14 +1280,15 @@ The functions of the Registrar are—
   - (iii) failing to pay money to a principal, as set out in [section 103](#DLM188888):
   - (iv) entering false information into a record of contracts for sale, as set out in [section 105(1)(a)](#DLM188890):
   - (v) falsifying any matter recorded in a record of contracts for sale, as set out in [section 105(1)(b)](#DLM188890):
-  - (vi) making a false statutory declaration or providing false information to the Registrar, as set out in [section 107](#DLM188893):
+  - (vi) making a false statutory declaration, giving a false certificate, or providing false or misleading information, as set out in [section 107](#DLM188893):
+  - (vii) failing to notify the Registrar when a new person becomes concerned in the management of a company, as set out in [section 108A](#DLM3276360):
 - (b) a person who has, more than once within a period of 10 consecutive years, done any of the following things:
   - (i) failed to comply with an order of the Disputes Tribunal:
   - (ii) been concerned in the management of a company that is a banned person:
   - (iii) been concerned in the management of a company that is registered as a motor vehicle trader under this Act and that has gone into liquidation because of the company's inability to pay its debts as and when they became due:
   - (iv) been concerned in the management of a company that has failed to provide compensation for any loss incurred by a finance company resulting from the company selling a motor vehicle for which that finance company holds a security interest:
   - (v) been concerned in the management of a company that has failed to comply with an order of the Disputes Tribunal:
-- (c) a person who, while registered as a motor vehicle trader under this Act,—
+- (c) a motor vehicle trader, or a person who has at any time within the previous 5 years been a motor vehicle trader, who—
   - (i) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
   - (ii) is convicted of a crime involving dishonesty; or
   - (iii) is convicted of an offence against [sections 17 to 22](../1986/121-fair-trading-act-1986.md#DLM96942) or [sections 24 to 26](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986:
@@ -1189,6 +1301,9 @@ The functions of the Registrar are—
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1)(a)(vi): substituted, on 1 October 2010, by [section 14(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061925) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)(a)(vii): added, on 1 October 2010, by [section 14(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061925) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)(c): amended, on 1 October 2010, by [section 14(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061925) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 68(1)(c)(i): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -1482,7 +1597,7 @@ A search of the list for personal information that has not been carried out in a
 
 #### 87 Adjudicator to submit annual report
 
-(1) The adjudicator of each Disputes Tribunal must submit an annual report to the Minister.
+(1) The adjudicator of each Disputes Tribunal must submit an annual report to the Minister within 3 months after 30 June in each year.
 
 (2) The report must—
 
@@ -1490,7 +1605,17 @@ A search of the list for personal information that has not been carried out in a
 - (b) detail any cases that in the adjudicator's opinion require special mention; and
 - (c) make any recommendations for amendments to this Act (if any) that the adjudicator thinks desirable based on the experience of the Disputes Tribunal.
 
-(3) The Minister must make copies of the report available to the news media within 28 days after the Minister receives the report.
+(3) Within 28 days of receiving an adjudicator's annual report, the Minister—
+
+- (a) must make it available, free of charge, on an Internet site that is publicly accessible at all reasonable times; and
+- (b) may also make it publicly available in whatever other ways he or she considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): amended, on 1 October 2010, by [section 15(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061926) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 87(3): substituted, on 1 October 2010, by [section 15(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061926) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Panel
 
@@ -1536,11 +1661,13 @@ A search of the list for personal information that has not been carried out in a
 - (a) inquire into and determine any application or claim, as the case may be, under any of the following Acts if that application or claim is in respect of the sale of any motor vehicle:
   - (i) the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md):
   - (ii) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-  - (iii) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); and
+  - (iii) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052):
+  - (iv) the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); and
 - (b) make any order that a court or a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) may make under,—
   - (i) in the case of proceedings under the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of that Act; or
   - (ii) in the case of proceedings under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), [section 43(2)](../1986/121-fair-trading-act-1986.md#DLM97304) of that Act; or
-  - (iii) in the case of proceedings under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), [section 39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or [section 47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of that Act.
+  - (iii) in the case of proceedings under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), [section 39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or [47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of that Act; or
+  - (iv) in the case of proceedings under the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of that Act.
 
 (2) A Disputes Tribunal may order that the rights and obligations of the buyer of a motor vehicle under a collateral credit agreement vest in a motor vehicle trader if—
 
@@ -1554,6 +1681,15 @@ A search of the list for personal information that has not been carried out in a
 
 (4) This section is subject to [section 90](#DLM188867).
 
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(a)(iii): substituted, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)(a)(iv): added, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)(b)(iii): substituted, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)(b)(iv): added, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
 <a id="DLM188867"></a>
 
 #### 90 Limits on jurisdiction of Disputes Tribunals
@@ -1561,9 +1697,15 @@ A search of the list for personal information that has not been carried out in a
 (1) A Disputes Tribunal has jurisdiction only if—
 
 - (a) one party, but not both parties, to the application or claim is a motor vehicle trader; and
-- (b) the total sum of the application or claim does not exceed $50,000.
+- (b) the total sum of the application or claim does not exceed $100,000.
 
 (2) Despite subsection (1)(b), the parties to the application or claim may consent in writing to the determination of the application or claim by the Disputes Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1)(b): amended, on 1 October 2010, by [section 17](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061927) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188868"></a>
 
@@ -1592,39 +1734,27 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 
 (2) A Disputes Tribunal may order that any proceedings be transferred to a court or other body that also has jurisdiction to determine the matter if the Disputes Tribunal is satisfied that the proceedings would be more properly determined in that court or other body.
 
-### Privileged statements
-
-<a id="DLM188872"></a>
-
-#### 94 Disputes Tribunal must direct publication of privileged statements in certain cases
-
-(1) A Disputes Tribunal must, for the purpose of protecting the public, direct the Chief Executive of the Ministry of Justice to publish a notice in the *Gazette* if—
-
-- (a) an application is made to the Disputes Tribunal about a matter that falls within its jurisdiction; and
-- (b) in determining the application, the Disputes Tribunal decides against a motor vehicle trader.
-
-(2) The notice must state—
-
-- (a) that it is made under this Act; and
-- (b) either one of the following:
-  - (i) in the case of a motor vehicle trader who is an individual, the full name of that individual and the trading name of his or her motor vehicle trading business:
-  - (ii) in the case of a motor vehicle trader that is a company, the name of that company and the trading name of the company's motor vehicle trading business; and
-- (c) the amount of any award made against the motor vehicle trader; and
-- (d) that a copy of the Disputes Tribunal's decision may be obtained from the office of the Disputes Tribunal.
-
-(3) A notice—
-
-- (a) may only be published in the *Gazette*,—
-  - (i) if no appeal against the decision of the Disputes Tribunal has been brought, after the time allowed for an appeal has expired; or
-  - (ii) if an appeal against the decision of the Disputes Tribunal has been brought, after the appeal has been determined and only if the decision of the Disputes Tribunal has not been quashed; and
-- (b) is protected by qualified privilege.
-
-(4) A Disputes Tribunal may, at any time, direct the Chief Executive of the Ministry of Justice to give the news media a copy of the Disputes Tribunal's decision on the application referred to in subsection (1).
+### Notice of decisions
 
 <details><summary>Amendment history</summary>
 
-- Section 94(1): amended, on 15 December 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 94(4): amended, on 15 December 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Heading: substituted, on 1 October 2010, by [section 18](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061928) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
+<a id="DLM188872"></a>
+
+#### 94 Decisions to be publicly available
+
+(1) Every decision of the Disputes Tribunal on an application or claim must be made publicly available as soon as practicable after the last date on which any appeal against the decision may be lodged.
+
+(2) The ways in which decisions are made publicly available must include making a copy of the decision available, free of charge, on an Internet site that is publicly accessible at all reasonable times.
+
+(3) If a decision is appealed, a statement to the effect that the decision has been appealed must be included with the copy of the decision that is made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 94: substituted, on 1 October 2010, by [section 18](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061928) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 </details>
 
@@ -1705,11 +1835,18 @@ A person who fails to comply with [section 14(1)](#DLM188554) must be taken to h
 
 <a id="DLM188886"></a>
 
-#### 102 Failure to take reasonable steps to ensure compliance with section 14(2) an offence
+#### 102 Failure by car market operator to comply with section 14(2) an offence
 
-(1) A motor vehicle trader who is a car market operator commits an offence if that motor vehicle trader fails to take reasonable steps to ensure that a consumer complies with [section 14(2)](#DLM188554).
+(1) A car market operator commits an offence if the car market operator, contrary to [section 14(2)](#DLM188554), fails to take reasonable steps to ensure that a motor vehicle trader who sells any used motor vehicle through the car market operator complies with the motor vehicle trader's obligations under section 14(1).
 
 (2) The penalty on conviction for an offence against this section is set out in [section 116](#DLM188906).
+
+<details><summary>Amendment history</summary>
+
+- Section 102 heading: amended, on 1 October 2010, by [section 19(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061931) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 102(1): substituted, on 1 October 2010, by [section 19(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061931) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Offences relating to other requirements for motor vehicle trading
 
@@ -1749,18 +1886,31 @@ A person who fails to comply with [section 14(1)](#DLM188554) must be taken to h
 
 (2) The penalty on conviction for an offence against this section is set out in [section 116](#DLM188906).
 
-### Offences relating to application for registration
+### Offences relating to registration and notification to Registrar
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2010, by [section 20](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061932) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188893"></a>
 
-#### 107 Offence to provide false or misleading information
+#### 107 Offence of providing false declarations, etc
 
-(1) A person commits an offence if the person, for the purposes of any application for registration under this Act,—
+(1) A person commits an offence if the person—
 
-- (a) makes a false statutory declaration under [section 31](#DLM188581) or [section 32](#DLM188582), knowing it to be false; or
-- (b) supplies to the Registrar any false or misleading information, knowing it to be false or misleading.
+- (a) makes a false statutory declaration or certificate under any of [sections 31](#DLM188581), [32](#DLM188582), or [40A](#DLM3276326), knowing it to be false; or
+- (b) gives a false certificate in an application under [section 39](#DLM188592) for renewal of registration, knowing it to be false; or
+- (c) for the purpose of applying for registration or renewal of registration, or of notifying the Registrar of changes under [section 40](#DLM188593) or [40A](#DLM3276326) supplies the Registrar with any false or misleading information, knowing it to be false or misleading.
 
-(2) The penalty for an offence against this section is set out in [section 118](#DLM188908).
+(2) The penalty on conviction for an offence against this section is set out in [section 118](#DLM188908).
+
+<details><summary>Amendment history</summary>
+
+- Section 107: substituted, on 1 October 2010, by [section 20](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061932) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188894"></a>
 
@@ -1769,6 +1919,20 @@ A person who fails to comply with [section 14(1)](#DLM188554) must be taken to h
 (1) A person commits an offence if the person fails, without reasonable excuse, to notify the Registrar of any change in circumstances in accordance with [section 40](#DLM188593).
 
 (2) The penalty on conviction for an offence against this section is set out in [section 116](#DLM188906).
+
+<a id="DLM3276360"></a>
+
+#### 108A Offence to fail to notify Registrar when new person concerned in management of company
+
+(1) A motor vehicle trader that is a company and is registered under this Act commits an offence if the motor vehicle trader fails, without reasonable excuse, to notify the Registrar that a new person has become concerned in the management of the company, as required by [section 40A](#DLM3276326).
+
+(2) The penalty on conviction for an offence against this section is set out in [section 116](#DLM188906).
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 1 October 2010, by [section 21](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061935) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Offences relating to inspection and search
 
@@ -1858,16 +2022,24 @@ All infringement fees are payable to the Registrar, and the Registrar must pay a
 
 (2) The provisions are—
 
-- (a) [section 102](#DLM188886) (which relates to failing to take reasonable steps to ensure that a consumer complies with [section 14(2)](#DLM188554)):
+- (a) [section 102](#DLM188886) (which relates to failing to take reasonable steps to ensure that a motor vehicle trader complies with [section 14(2)](#DLM188554)):
 - (b) [section 105(1)(a)](#DLM188890) (which relates to entering any false information into a record of contracts for sale):
 - (c) [section 105(1)(b)](#DLM188890) (which relates to falsifying any matter recorded in a record of contracts for sale):
 - (d) [section 105(1)(c)](#DLM188890) (which relates to failing to comply with the other requirements of [section 21](#DLM188564)):
 - (e) [section 106](#DLM188891) (which relates to failing to produce a certificate of registration, or a copy of the certificate, when requested to do so):
 - (f) [section 108](#DLM188894) (which relates to failing to notify the Registrar of any change in circumstances):
+- (fa) [section 108A](#DLM3276360) (which relates to failing to notify the Registrar when a new person is concerned in the management of a company):
 - (g) [section 109(1)(a)](#DLM188896) (which relates to resisting or obstructing an inspection by the Registrar or any person authorised by the Registrar):
 - (h) [section 109(1)(b)](#DLM188896) (which relates to failing to comply with any requirement made by the Registrar, or a person authorised by the Registrar, during an inspection):
 - (i) [section 109(1)(c)](#DLM188896) (which relates to giving false or misleading information to the Registrar, or any person authorised by the Registrar, during an inspection):
 - (j) [section 110](#DLM188897) (which relates to resisting or obstructing any person executing, or assisting in the execution of, a search warrant).
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(a): amended, on 1 October 2010, by [section 22(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061937) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 116(2)(fa): inserted, on 1 October 2010, by [section 22(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061937) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188907"></a>
 
@@ -1900,8 +2072,15 @@ All infringement fees are payable to the Registrar, and the Registrar must pay a
 - (c) [section 96](#DLM188877) (which relates to a person participating in the business of motor vehicle trading while banned by this Act from doing so):
 - (d) [section 97](#DLM188878) (which relates to a person failing to comply with any conditions of a ban imposed by the District Court or, as the case may be, the High Court):
 - (e) [section 99](#DLM188881) (which relates to tampering with odometers):
-- (f) [section 107(1)(a)](#DLM188893) (which relates to making a false statutory declaration to the Registrar):
-- (g) [section 107(1)(b)](#DLM188893) (which relates to supplying false or misleading information to the Registrar).
+- (f) [section 107](#DLM188893) (which relates to making false declarations, etc).
+- (g) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2)(f): substituted, on 1 October 2010, by [section 23](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061938) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 118(2)(g): repealed, on 1 October 2010, by [section 23](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061938) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM188909"></a>
 
@@ -2577,15 +2756,26 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 #### 7 Joinder of parties
 
-(1) If the adjudicator finds that a person who appears to him or her to have sufficient connection with the proceedings in relation to the application has not been given notice of the proceedings, he or she may direct that notice of the proceedings and the date, time, and place for the hearing be given to that person.
+(1) If the adjudicator finds that a person who appears to him or her to have sufficient connection with the proceedings in relation to the application has not been given notice of the proceedings, he or she may join the person as a party and direct that notice of the proceedings and the date, time, and place for the hearing be given to that person.
 
 (2) A notice referred to in subclause (1) must be in writing and must include all of the following:
 
+- (aa) a statement that the person is joined as a party to the proceedings, and a statement that costs may be awarded against the person, as a party, if he or she fails to attend the hearing:
 - (a) sufficient particulars to fairly inform the person to whom it is given of the substance of the matters to be dealt with at the hearing:
 - (b) a reference to the relevant provision of this Act under the authority of which the hearing will be held:
 - (c) where information on the procedure of the Disputes Tribunal may be obtained.
 
 (3) For the purposes of this clause, a person has sufficient connection with the proceedings in relation to an application if that person's presence as a party to the proceedings is necessary to enable the Disputes Tribunal to determine effectively and completely the questions arising on the application or to grant the relief that it considers to be due.
+
+(4) A person who is joined as a party under this clause is not to be treated as a party for the purposes of [section 90(1)(a)](#DLM188867).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1): amended, on 1 October 2010, by [section 24(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(2)(aa): inserted, on 1 October 2010, by [section 24(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(4): added, on 1 October 2010, by [section 24(3)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Hearings
 
@@ -2690,14 +2880,22 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 - (a) in the opinion of the Disputes Tribunal,—
   - (i) the proceedings are frivolous or vexatious or ought not to have been brought:
   - (ii) the matter ought reasonably to have been settled before proceeding to a hearing but that the party against whom an award of costs is to be made refused, without reasonable excuse, to take part in the discussions referred to in [clause 5(1)(b)](#DLM188983) or acted in a contemptuous or improper manner during those discussions; or
-- (b) any applicant to the Disputes Tribunal, after receiving notice of the hearing, fails to attend the hearing without good cause.
+- (b) any party, after receiving notice of a hearing, fails to attend the hearing without good cause.
 
 (2) In any case to which subclause (1) applies, the Disputes Tribunal may order a party to pay—
 
-- (a) to the Crown either or both of the following:
+- (a) to the Crown all, or any part of, either or both of the following:
   - (i) the reasonable costs of the Disputes Tribunal hearing:
   - (ii) the fees and expenses of any witness that have been paid or are payable by the Crown; or
-- (b) to another party the reasonable costs of that other party in connection with the proceedings.
+- (b) to another party all, or any part of, the reasonable costs of that other party in connection with the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14(1)(b): substituted, on 1 October 2010, by [section 24(4)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 14(2)(a): amended, on 1 October 2010, by [section 24(5)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 14(2)(b): amended, on 1 October 2010, by [section 24(6)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Enforcement of decisions
 
@@ -2705,13 +2903,19 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 #### 15 Enforcement of Disputes Tribunal's decisions
 
-(1) Either party to the proceedings may file a duplicate of any decision of a Disputes Tribunal in the office of the District Court.
+(1) Any party to the proceedings may file a duplicate of any decision of a Disputes Tribunal in the office of the District Court.
 
 (2) Upon filing, the decision is enforceable in all respects as a final judgment of the District Court in its civil jurisdiction.
 
 (3) No decision of a Disputes Tribunal may be filed unless the time allowed for an appeal against the decision has expired and no appeal has been brought.
 
 (4) For the purposes of this clause, **District Court**, in relation to the filing under subclause (1) of a decision of a Disputes Tribunal, means the District Court nearest to the place of business at which the motor vehicle in respect of which the decision is given was sold.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15(1): amended, on 1 October 2010, by [section 24(7)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 ### Appeals
 
@@ -2821,7 +3025,7 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2861,6 +3065,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Motor Vehicle Sales Amendment Act 2010](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061900) (2010 No 112)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
