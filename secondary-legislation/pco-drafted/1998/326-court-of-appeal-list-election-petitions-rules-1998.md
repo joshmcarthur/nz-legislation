@@ -10,9 +10,9 @@ gazetted: "1998-10-22"
 
 # Court of Appeal (List Election Petitions) Rules 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/1998-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 1998
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -54,12 +54,18 @@ Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **petition**—
 
-- (a) means an election petition presented under [section 229(4)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act (that is, an election petition relating to the allocation of seats by the Chief Electoral Officer under [sections 191 to 193](../../../act/public/1993/87-electoral-act-1993.md#DLM310034) of the Act); and
-- (b) includes a petition complaining of no return that the court, under [section 229(2)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act, allows to be heard as provided with respect to an ordinary petition under [section 229(4)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act:
+- (a) means an election petition presented under [section 229(4)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act (that is, an election petition relating to the allocation of seats by the Electoral Commission under [sections 191 to 193](../../../act/public/1993/87-electoral-act-1993.md#DLM310034) of the Act); and
+- (b) includes a petition complaining of no return that the court, under [section 229(2)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act, allows to be heard as provided with respect to an ordinary petition under [section 229(4)](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act
 
 **Registrar** means a Registrar of the court; and includes a Deputy Registrar of the court.
 
 (2) Terms used and not defined in these rules but defined in the Act have the meanings given to them by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2(1) **petition** paragraph (a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM263377"></a>
 
@@ -102,7 +108,13 @@ These rules apply to the determination, under [sections 258 to 262](../../../act
 - (b) be signed by the petitioner or, if there are 2 or more petitioners, each petitioner; and
 - (c) be presented to the court by being filed in the registry of the court.
 
-(2) The Registrar must send a copy of the petition to the Chief Electoral Officer as soon as it is filed.
+(2) The Registrar must send a copy of the petition to the Electoral Commission as soon as it is filed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(2): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 ### Service of petition
 
@@ -117,9 +129,15 @@ These rules apply to the determination, under [sections 258 to 262](../../../act
 - (a) in relation to a respondent political party, delivery to—
   - (i) the Secretary of the political party in person; or
   - (ii) the address for the time being of the Secretary of the political party; and
-- (b) in relation to the Chief Electoral Officer, delivery to—
-  - (i) the Chief Electoral Officer in person:
-  - (ii) the address for the time being of the Chief Electoral Officer.
+- (b) in relation to the Electoral Commission, delivery to—
+  - (i) an Electoral Commissioner in person; or
+  - (ii) the address of the Electoral Commission.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6(2)(b): substituted, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM263384"></a>
 
@@ -325,9 +343,9 @@ Parties listed in part of ballot paper related to party vote:
 
 Candidates submitted by each party under [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993 are listed under the name of that party in Schedule 1.
 
-Candidates of each party declared elected by the Chief Electoral Officer are listed under the name of that party in Schedule 2.
+Candidates of each party declared elected by the Electoral Commission are listed under the name of that party in Schedule 2.
 
-Date of declaration made under [section 193(5)](../../../act/public/1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 by the Chief Electoral Officer:
+Date of declaration made under [section 193(5)](../../../act/public/1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 by the Electoral Commission:
 
 ###### Petitioner(s)
 
@@ -337,7 +355,7 @@ Name(s):
 
 ###### Respondent(s)
 
-Name(s): \[*insert the name(s) of the other political parties named in the part of the ballot paper that relates to the party vote, and, if the petition complains of the conduct of the Chief Electoral Officer, the name of the Chief Electoral Officer.*\]
+Name(s): \[*insert the name(s) of the other political parties named in the part of the ballot paper that relates to the party vote, and insert “the Electoral Commission” if the petition complains of the conduct of the Electoral Commission.*\]
 
 ###### Grounds
 
@@ -358,7 +376,7 @@ Date:
 **Note:** Once completed this petition must be presented by being filed—
 
 - (a) at the Registry of the Court of Appeal (*see* [section 258(5)](../../../act/public/1993/87-electoral-act-1993.md#DLM310465) of the Electoral Act 1993); and
-- (b) within 28 days of the date of the declaration made under [section 193(5)](../../../act/public/1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 by the Chief Electoral Officer (*see* section 259 of the Electoral Act 1993).
+- (b) within 28 days of the date of the declaration made under [section 193(5)](../../../act/public/1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 by the Electoral Commission (*see* section 259 of the Electoral Act 1993).
 
 This petition is filed by the petitioner(s) in person. The address for service of the petitioner(s) is
 
@@ -390,7 +408,14 @@ Documents for service on the petitioner(s) may be left at that address for servi
 
 ###### **Schedule 1** **Candidates submitted by each party under section 127 of Electoral Act 1993**
 
-###### **Schedule 2** **Candidates of each party declared elected by Chief Electoral Officer**
+###### **Schedule 2** **Candidates of each party declared elected by Electoral Commission**
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Schedule form 1: amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM263708"></a>
 
@@ -472,16 +497,6 @@ Signature(s) of Petitioner(s):
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM263715"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 December 1998, are made under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518). They replace provisions relating to list election petitions in the Election Petition Rules 1996. The Election Petition Rules 1996 expire with the close of 30 November 1998.
-
-The Election Petition Rules 1996 also contain provisions relating to constituency election petitions (which are presented to the High Court). Those provisions are replaced by a new [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules. The new [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is inserted by the High Court Amendment Rules (No 2) 1998, which also revoke the Election Petition Rules 1996 and the Election Petition Amendment Rules 1997.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 October 1998.
@@ -490,7 +505,7 @@ Date of notification in *Gazette*: 22 October 1998.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 23 October 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -530,3 +545,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(1)(c), (2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
