@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Liquid Fossil Fuels) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 October 2010
 
 Anand Satyanand, Governor-General
 
@@ -145,19 +145,28 @@ These regulations come into force on 1 January 2009.
 
 #### 5 Collection of information by obligation fuel participants for purpose of calculating emissions
 
-An obligation fuel participant must collect the following information in relation to each class of obligation fuel owned by the participant at the time the fuel is removed for home consumption in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or otherwise removed from a refinery during a year:
+(1) An obligation fuel participant must collect the following information in relation to each class of obligation fuel owned by the participant at the time the fuel is removed for home consumption in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or otherwise removed from a refinery during a year:
 
 - (a) the volume of the obligation fuel removed for home consumption less the volume of biofuels in that fuel:
 - (b) the volume of the obligation fuel removed from a refinery other than for home consumption less the volume of biofuels in that fuel:
-- (c) the volume of the obligation fuel sold to any person for use on an international aviation or maritime trip (other than a fishing trip) where the sale is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel:
+- (c) the volume of the obligation fuel sold by the participant or a third party for use on an international aviation or maritime trip (other than a fishing trip) where the sale is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel:
 - (d) if the obligation fuel is obligation jet fuel, the volume of the obligation jet fuel sold to each obligation jet fuel participant where the sale is not zero-rated under the [Goods and Services Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel:
 - (e) the volume of the obligation fuel exported where the related sale is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel—
   - (i) whether or not the fuel was previously removed for home consumption; and
   - (ii) other than in the circumstances set out in paragraph (c).
 
+(2) In this regulation, **third party**—
+
+- (a) means a person who purchased the obligation fuel from—
+  - (i) the person required to comply with this regulation and [regulation 6](#DLM1635634); or
+  - (ii) a person who purchased the obligation fuel from the person referred to in subparagraph (i); but
+- (b) does not include an opt-in fuel participant.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 5: amended, on 1 January 2010, by [regulation 5](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378212) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
+- Regulation 5(1): amended, on 1 January 2010, by [regulation 5](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378212) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
+- Regulation 5(1)(c): amended, on 1 October 2010, by [regulation 4(1)](../2010/334-climate-change-liquid-fossil-fuels-amendment-regulations-2010.md#DLM3253513) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2010 (SR 2010/334).
+- Regulation 5(2): added, on 1 October 2010, by [regulation 4(2)](../2010/334-climate-change-liquid-fossil-fuels-amendment-regulations-2010.md#DLM3253513) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2010 (SR 2010/334).
 
 </details>
 
@@ -254,7 +263,7 @@ where—
 
 ## Schedule Emissions factors for tonnes of carbon dioxide equivalent greenhouse gases per kilolitre
 
-rr [6(1)](#DLM1635634), [8(1)](#DLM1635638)
+[rr 6(1)](#DLM1635634), [8(1)](#DLM1635638)
 
 |  |  |
 | --- | --- |
@@ -285,9 +294,9 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Liquid Fossil Fuels) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Liquid Fossil Fuels) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -297,7 +306,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -325,6 +334,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Liquid Fossil Fuels) Amendment Regulations 2010](../2010/334-climate-change-liquid-fossil-fuels-amendment-regulations-2010.md#DLM3253506) (SR 2010/334)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
