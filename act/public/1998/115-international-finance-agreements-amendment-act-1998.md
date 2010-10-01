@@ -9,13 +9,19 @@ assent: "1998-12-18"
 
 # International Finance Agreements Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/115/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/115/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2010
 
 **Assent:** 18 December 1998
 
-An Act to amend the [International Finance Agreements Act 1961](../1961/3-international-finance-agreements-act-1961.md#DLM325998)
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Treasury.
+
+An Act to amend the International Finance Agreements Act 1961
 
 <a id="DLM18062"></a>
 
@@ -29,18 +35,24 @@ OIC SR 2010/269 2010-10-01
 
 [International Finance Agreements Act 1961](../1961/3-international-finance-agreements-act-1961.md#DLM325998)
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): International Finance Agreements Amendment Act 1998 brought into force, on 1 October 2010, by the [International Finance Agreements Amendment Act 1998 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/269-international-finance-agreements-amendment-act-1998-commencement-order-2010.md#DLM3167031) (SR 2010/269).
+
+</details>
+
 <a id="DLM18063"></a>
 
-#### 2 Schedule [1](../1961/3-international-finance-agreements-act-1961.md#DLM326544) amended
+#### 2 Schedule 1 amended
 
-(1) Schedule [1](../1961/3-international-finance-agreements-act-1961.md#DLM326544) of the principal Act is amended by repealing Section [1](../1961/3-international-finance-agreements-act-1961.md#DLM326505) of Article XV, and substituting the following section:
+(1) [Schedule 1](../1961/3-international-finance-agreements-act-1961.md#DLM326544) of the principal Act is amended by repealing [Section 1](../1961/3-international-finance-agreements-act-1961.md#DLM326505) of Article XV, and substituting the following section:
 
 > #### Section 1 Authority to Allocate Special Drawing Rights
 >
 > - (a) To meet the need, as and when it arises, for a supplement to existing reserve assets, the Fund is authorized to allocate special drawing rights in accordance with the provisions of Article XVIII to members that are participants in the Special Drawing Rights Department.
 > - (b) In addition, the Fund shall allocate special drawing rights to members that are participants in the Special Drawing Rights Department in accordance with the provisions of Schedule M.
 
-(2) Schedule [1](../1961/3-international-finance-agreements-act-1961.md#DLM326544) of the principal Act is amended by inserting, after Schedule [L](../1961/3-international-finance-agreements-act-1961.md#DLM326961), the following schedule:
+(2) [Schedule 1](../1961/3-international-finance-agreements-act-1961.md#DLM326544) of the principal Act is amended by inserting, after [Schedule L](../1961/3-international-finance-agreements-act-1961.md#DLM326961), the following schedule:
 
 > ## Schedule M Special one-time allocation of special drawing rights
 >
@@ -71,3 +83,19 @@ OIC SR 2010/269 2010-10-01
 > - (b) Special drawing rights being held in an escrow account shall not be available for any use and shall not be included in any calculations of allocations or holdings of special drawing rights for the purposes of the Articles, except for calculations under this Schedule. If special drawing rights allocated to a participant are held in an escrow account when the participant terminates its participation in the Special Drawing Rights Department or when it is decided to liquidate the Special Drawing Rights Department, such special drawing rights shall be canceled.
 > - (c) For the purposes of this paragraph, overdue obligations to the Fund consist of overdue repurchases and charges in the General Resources Account, overdue principal and interest on loans in the Special Disbursement Account, overdue charges and assessments in the Special Drawing Rights Department, and overdue liabilities to the Fund as trustee.
 > - (d) Except for the provisions of this paragraph, the principle of separation between the General Department and the Special Drawing Rights Department and the unconditional character of special drawing rights as reserve assets shall be maintained.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the International Finance Agreements Amendment Act 1998. The eprint incorporates all the amendments to the Act as at 1 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[International Finance Agreements Amendment Act 1998 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/269-international-finance-agreements-amendment-act-1998-commencement-order-2010.md#DLM3167031) (SR 2010/269)
