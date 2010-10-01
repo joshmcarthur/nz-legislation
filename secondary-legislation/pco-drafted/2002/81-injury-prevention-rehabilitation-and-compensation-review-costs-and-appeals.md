@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2008-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2008
+**Version as at:** 1 October 2010
 
 Silvia Cartwright, Governor-General
 
@@ -193,34 +193,34 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 17 October 2008, by [regulation 4](../2008/303-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM1596107) of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2008 (SR 2008/303).
+- Schedule 1: substituted, on 1 October 2010, by [regulation 4](../2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM3236712) of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2010 (SR 2010/330).
 
 </details>
 
-<a id="DLM1686864"></a>
+<a id="DLM3281300"></a>
 
-##### *[Section 148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840), Injury Prevention, Rehabilitation, and Compensation Act 2001*
+##### *Section 148, Accident Compensation Act 2001*
 
 | **Item** |  | **Maximum award**<br>**($)** | **Rate**<br>**($)** |
 | --- | --- | --- | --- |
 | Applicant's or another person's representation (footnote: Awards for items under this heading may be made in respect of 1 representative only.)— |  |  |  |
-| - (a) preparation and lodging of application for review under [section 135](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823) |  | 114.40 |  |
-| - (b) participation in a case conference on behalf of applicant or another person before review hearing |  | 57.20 |  |
-| - (c) other preparation of case for review |  | 343.20 |  |
-| - (d) appearance at hearing on behalf of applicant or another person— |  | 343.20 |  |
-|  | - (i) 1st hour of hearing (or part thereof) |  | 171.60 |
-|  | - (ii) 2nd hour of hearing |  | 28.60 per 15 minutes |
-|  | - (iii) later hours of hearing |  | 14.30 per 15 minutes |
-| All relevant and reasonably necessary reports for applicant or another person by any registered specialists (footnote: As defined by regulation 3.) |  | 915.20 |  |
+| - (a) preparation and lodging of application for review under section 135 |  | 116.94 |  |
+| - (b) participation in a case conference on behalf of applicant or another person before review hearing |  | 58.47 |  |
+| - (c) other preparation of case for review |  | 350.83 |  |
+| - (d) appearance at hearing on behalf of applicant or another person— |  | 350.83 |  |
+|  | - (i) 1st hour of hearing (or part thereof) |  | 175.41 |
+|  | - (ii) 2nd hour of hearing |  | 29.23 per 15 minutes |
+|  | - (iii) later hours of hearing |  | 14.62 per 15 minutes |
+| All relevant and reasonably necessary reports for applicant or another person by any registered specialists (footnote: As defined by regulation 3.) |  | 935.54 |  |
 | All relevant and reasonably necessary reports prepared for applicant or another person by a person with a recognised qualification to express a competent view on a matter in issue (for example, a person undertaking an occupational assessment, an architect, or a general medical practitioner)— |  |  |  |
-| - (a) if only 1 report is provided |  | 457.60 |  |
-| - (b) if 2 or more reports are provided |  | 686.40 |  |
+| - (a) if only 1 report is provided |  | 467.77 |  |
+| - (b) if 2 or more reports are provided |  | 701.65 |  |
 | at the following rates: |  |  |  |
-| - (a) 1st hour (or part thereof) of preparation |  |  | 171.60 |
-| - (b) 2nd hour of preparation |  |  | 42.90 per 15 minutes |
-| - (c) 3rd hour of preparation |  |  | 28.60 per 15 minutes |
-| Other expenses reasonably incurred by applicant or another person, or on behalf of an applicant or other person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, representative, or a witness or support person such as whanau support; disbursements such as photocopying, childcare, or telephone charges)— |  | 572.00 |  |
-|  | for transport within this category | 150.00 | 0.28 per kilometre for private transport |
+| - (a) 1st hour (or part thereof) of preparation |  |  | 175.41 |
+| - (b) 2nd hour of preparation |  |  | 43.85 per 15 minutes |
+| - (c) 3rd hour of preparation |  |  | 29.23 per 15 minutes |
+| Other expenses reasonably incurred by applicant or another person, or on behalf of an applicant or other person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, representative, or a witness or support person such as whanau support; disbursements such as photocopying, childcare, or telephone charges)— |  | 584.71 |  |
+|  | for transport within this category | 153.33 | 0.29 per kilometre for private transport |
 
 <a id="DLM117460"></a>
 
@@ -266,7 +266,7 @@ Date of notification in *Gazette*: 28 March 2002.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 17 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -306,6 +306,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2010](../2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM3236705) (SR 2010/330)
 
 [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2008](../2008/303-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM1596100) (SR 2008/303)
 
