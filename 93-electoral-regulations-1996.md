@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -277,17 +277,23 @@ provided that the fee shall be reduced to $30 if the Registrar of Electors is sa
 
 #### 16 List of constituency candidates
 
-The Returning Officer's advice to the Chief Electoral Officer under [section 147](../../../act/public/1993/87-electoral-act-1993.md#DLM309632) of the Act shall—
+The Returning Officer's advice to the Electoral Commission under [section 147](../../../act/public/1993/87-electoral-act-1993.md#DLM309632) of the Act shall—
 
 - (a) state the names of the constituency candidates exactly as they are to be printed on the ballot paper; and
 - (b) state, in relation to the name of each constituency candidate, either the name of the candidate's political party or the word “INDEPENDENT”; and
 - (c) be accompanied by copies of the party logos (if any) submitted under [section 143(3A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309493) of the Act in respect of the constituency candidates.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
 <a id="DLM210037"></a>
 
 #### 17 Printing of ballot papers
 
-(1) The Chief Electoral Officer must arrange for the printing of special ballot papers for every electoral district as soon as practicable after nomination day.
+(1) The Electoral Commission must arrange for the printing of special ballot papers for every electoral district as soon as practicable after nomination day.
 
 (2) The ballot paper must be,—
 
@@ -299,6 +305,7 @@ The Returning Officer's advice to the Chief Electoral Officer under [section 147
 <details><summary>Amendment history</summary>
 
 - Regulation 17: substituted, on 16 May 2002, by [regulation 4](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120249) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 17(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -306,7 +313,7 @@ The Returning Officer's advice to the Chief Electoral Officer under [section 147
 
 #### 18 Party lists
 
-(1) Where, for the purposes of any general election being conducted in accordance with the Act, lists of candidates (in this regulation called **party lists**) are submitted to the Chief Electoral Officer under [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act, the Chief Electoral Officer shall, as soon as reasonably practicable after nomination day for that election, send to each Returning Officer copies of each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act).
+(1) Where, for the purposes of any general election being conducted in accordance with the Act, lists of candidates (in this regulation called **party lists**) are submitted to the Electoral Commission under [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act, the Electoral Commission must, as soon as reasonably practicable after nomination day for that election, send to each Returning Officer copies of each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act).
 
 (2) Where the names of more than 65 candidates are included on a party list only the first 65 of those names shall be included on each copy of that list sent under subclause (1) to each Returning Officer.
 
@@ -316,6 +323,7 @@ The Returning Officer's advice to the Chief Electoral Officer under [section 147
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(1): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 18(1): amended, on 16 May 2002, by [regulation 5(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 18(3): revoked, on 16 May 2002, by [regulation 5(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 18(4): revoked, on 16 May 2002, by [regulation 5(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
@@ -326,15 +334,15 @@ The Returning Officer's advice to the Chief Electoral Officer under [section 147
 
 #### 19 Facilities for special voting
 
-(1) Following the close of nominations and the completion of the discharge by the Chief Electoral Officer of his or her duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates, ballot papers may be issued to special voters at any time before the close of the poll—
+(1) Following the close of nominations and the completion of the discharge by the Electoral Commission of its duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates, ballot papers may be issued to special voters at any time before the close of the poll—
 
 - (a) in the case of a general election, by any Returning Officer or any Issuing Officer, to electors of any electoral district:
 - (b) in the case of a by-election in any electoral district, by the Returning Officer for the district, or any Issuing Officer or any Registrar of Electors, or any person authorised by any Registrar of Electors to electors of the district.
 
 (2) Where an election is to be held in any district, the Returning Officer—
 
-- (a) shall, throughout the period beginning with the completion of the discharge by the Chief Electoral Officer of his or her duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates and ending with the close of the day before polling day, maintain within the district at least 1 office at which ballot papers and voting papers may be issued to special voters on such days and at such times as the Returning Officer decides; and
-- (b) may maintain outside the district, at any time in the period beginning with the completion of the discharge by the Chief Electoral Officer of his or her duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates and ending with the close of the day before polling day, 1 or more offices at which ballot papers and voting papers may be issued to special voters on such days and at such times as the Returning Officer decides.
+- (a) shall, throughout the period beginning with the completion of the discharge by the Electoral Commission of its duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates and ending with the close of the day before polling day, maintain within the district at least 1 office at which ballot papers and voting papers may be issued to special voters on such days and at such times as the Returning Officer decides; and
+- (b) may maintain outside the district, at any time in the period beginning with the completion of the discharge by the Electoral Commission of its duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates and ending with the close of the day before polling day, 1 or more offices at which ballot papers and voting papers may be issued to special voters on such days and at such times as the Returning Officer decides.
 
 (3) Ballot papers and voting papers may be issued to special voters during the hours of polling by any Issuing Officer in a like manner as by Returning Officers.
 
@@ -351,8 +359,11 @@ The Returning Officer's advice to the Chief Electoral Officer under [section 147
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(1): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 19(1)(a): amended, on 16 May 2002, by [regulation 6(1)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 19(1)(b): amended, on 16 May 2002, by [regulation 6(1)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 19(2)(a): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 19(2)(b): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 19(3): amended, on 16 May 2002, by [regulation 6(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 19(7): added, on 16 May 2002, by [regulation 6(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -381,7 +392,7 @@ An application for a special vote may be made—
 (2) The Issuing Officer shall, in the case of a general election,—
 
 - (a) insert in the ballot paper in [form 14](#DLM211024) in the space for the declaration number, the consecutive number printed or otherwise entered on the declaration referred to in subclause (5)(a)(i); and
-- (b) except where the ballot paper has been printed in accordance with [regulation 17](#DLM210037), insert in the part of the ballot paper in [form 14](#DLM211024) relating to the party vote the name of each political party that has submitted a list of candidates in accordance with [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act) as shown on the list supplied by the Chief Electoral Officer; and
+- (b) except where the ballot paper has been printed in accordance with [regulation 17](#DLM210037), insert in the part of the ballot paper in [form 14](#DLM211024) relating to the party vote the name of each political party that has submitted a list of candidates in accordance with [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act) as shown on the list supplied by the Electoral Commission; and
 - (c) except where the ballot paper has been printed in accordance with [regulation 17](#DLM210037), insert in the part of the ballot paper in [form 14](#DLM211024) relating to the electorate vote the names of the constituency candidates; and
 - (d) except where the ballot paper has been printed in accordance with [regulation 17](#DLM210037), insert in the part of the ballot paper in [form 14](#DLM211024) relating to the electorate vote immediately under the name of each constituency candidate in the manner prescribed by [section 150(6)(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM309641) of the Act, either—
   - (i) the name of the constituency candidate's political party; or
@@ -420,6 +431,7 @@ An application for a special vote may be made—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21(2)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 21(5)(b): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 21(7): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -454,7 +466,7 @@ An application for a special vote may be made—
 - (a) [regulations 25](#DLM210066) and [26](#DLM210073):
 - (b) [regulation 37(4)](#DLM210099).
 
-(6) Subclause (7) applies if the Chief Electoral Officer intends to appoint, or has appointed, every polling place in a General electoral district that is situated in a Māori electoral district as a polling place for that Māori electoral district.
+(6) Subclause (7) applies if the Electoral Commission intends to appoint, or has appointed, every polling place in a General electoral district that is situated in a Māori electoral district as a polling place for that Māori electoral district.
 
 (7) If this subclause applies,—
 
@@ -471,6 +483,7 @@ An application for a special vote may be made—
 - Regulation 22(4): amended, on 16 May 2002, by [regulation 8(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 22(4)(b)(i): amended, on 16 May 2002, by [regulation 8(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 22(6): added, on 16 May 2002, by [regulation 8(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 22(6): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 22(7): added, on 16 May 2002, by [regulation 8(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -769,13 +782,15 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 #### 29 Endorsement of envelopes
 
-(1) Every envelope received before the close of the poll by a Returning Officer for a district other than that for which the vote was issued, or by any Issuing Officer or by the Chief Electoral Officer shall be marked with his or her official mark.
+(1) Every envelope received before the close of the poll by a Returning Officer for a district other than that for which the vote was issued, or by any Issuing Officer or by the Electoral Commission must be marked with the official mark of that Officer or of the Electoral Commission, as the case may be.
 
-(2) Any envelope received after the close of the poll shall be marked “Received after close of poll”, and shall be signed by the Returning Officer or Issuing Officer or Chief Electoral Officer, as the case may be, and marked with his or her official mark.
+(2) Any envelope received after the close of the poll shall be marked “Received after close of poll”, and shall be signed by the Returning Officer or Issuing Officer or an Electoral Commissioner (on behalf of the Electoral Commission), as the case may be, and marked with the official mark of that Officer or of the Electoral Commission.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29(1): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 29(1): amended, on 16 May 2002, by [regulation 13](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120228) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 29(2): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 29(2): amended, on 16 May 2002, by [regulation 13](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120228) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -830,7 +845,7 @@ Every Issuing Officer shall, either before or immediately after the close of the
 
 - (a) was not received before the close of the poll by an Issuing Officer, as provided by [regulation 27(6) or regulation 27(7)](#DLM210074); or
 - (b) in the case of a vote issued under [Part 3](#DLM210510), was not received as provided in [regulation 50(1)(a), (b), or (c)](#DLM210534); or
-- (c) in the case of a vote issued under [Part 4](#DLM210540), was not received either as provided in [regulation 61(1) or (2)](#DLM210558), or in accordance with the requirements of the Chief Electoral Officer under [regulation 62](#DLM210560),—
+- (c) in the case of a vote issued under [Part 4](#DLM210540), was not received either as provided in [regulation 61(1) or (2)](#DLM210558), or in accordance with the requirements of the Electoral Commission under [regulation 62](#DLM210560),—
 
 the Returning Officer shall disallow the vote.
 
@@ -839,6 +854,7 @@ the Returning Officer shall disallow the vote.
 <details><summary>Amendment history</summary>
 
 - Regulation 34(2)(b): amended, on 16 May 2002, by [regulation 15(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120230) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 34(2)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 34(2)(c): amended, on 16 May 2002, by [regulation 15(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120230) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -996,14 +1012,14 @@ After the votes have been recorded at the official count and after any recount h
 
 #### 43 Overseas Returning Officers and Overseas Issuing Officers
 
-(1) For the purpose of taking the votes of persons outside New Zealand, the Chief Electoral Officer or some person authorised by the Chief Electoral Officer in that behalf shall appoint such Overseas Returning Officers as the Chief Electoral Officer or the person so authorised thinks necessary.
+(1) For the purpose of taking the votes of persons outside New Zealand, the Electoral Commission or some person authorised by the Electoral Commission in that behalf shall appoint such Overseas Returning Officers as the Electoral Commission or the person so authorised thinks necessary.
 
-(2) The Chief Electoral Officer or some person authorised by the Chief Electoral Officer in that behalf shall, where the election is a general election being conducted in accordance with the Act, forward to every Overseas Returning Officer—
+(2) The Electoral Commission or some person authorised by the Electoral Commission in that behalf shall, where the election is a general election being conducted in accordance with the Act, forward to every Overseas Returning Officer—
 
 - (a) copies of the ballot papers printed in accordance with [regulation 17(2)](#DLM210037); and
 - (b) a copy of the party list required by [regulation 18](#DLM210039) to be sent to each Returning Officer.
 
-(3) The Chief Electoral Officer or some person authorised by the Chief Electoral Officer in that behalf shall, where the election is a by-election, forward to every Overseas Returning Officer, copies of the ballot paper printed in accordance with [regulation 17(3)](#DLM210037).
+(3) The Electoral Commission or some person authorised by the Electoral Commission in that behalf shall, where the election is a by-election, forward to every Overseas Returning Officer, copies of the ballot paper printed in accordance with [regulation 17(3)](#DLM210037).
 
 (4) Every Overseas Returning Officer shall arrange for votes to be taken at such places and appoint such Overseas Issuing Officers as the Overseas Returning Officer thinks necessary.
 
@@ -1012,6 +1028,9 @@ After the votes have been recorded at the official count and after any recount h
 <details><summary>Amendment history</summary>
 
 - Regulation 43 heading: amended, on 16 May 2002, by [regulation 20(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120237) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 43(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 43(2): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 43(3): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 43(4): amended, on 16 May 2002, by [regulation 20(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120237) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 43(5): amended, on 16 May 2002, by [regulation 20(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120237) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -1021,11 +1040,12 @@ After the votes have been recorded at the official count and after any recount h
 
 #### 44 Declarations by Overseas Returning Officers and Overseas Issuing Officers
 
-Every Overseas Returning Officer and Overseas Issuing Officer shall, before entering on the duties of his or her office, make and subscribe before a Commonwealth representative, a permanent officer in the service of the Government of New Zealand, an Overseas Returning Officer (or in the case of an Overseas Issuing Officer, another Overseas Issuing Officer), a medical practitioner, a minister of religion, a solicitor or attorney, a notary public, a Justice of the Peace, or an officer of the naval, military, or air forces of New Zealand or before such other person as is approved for the purpose by the Chief Electoral Officer, a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act.
+Every Overseas Returning Officer and Overseas Issuing Officer shall, before entering on the duties of his or her office, make and subscribe before a Commonwealth representative, a permanent officer in the service of the Government of New Zealand, an Overseas Returning Officer (or in the case of an Overseas Issuing Officer, another Overseas Issuing Officer), a medical practitioner, a minister of religion, a solicitor or attorney, a notary public, a Justice of the Peace, or an officer of the naval, military, or air forces of New Zealand or before such other person as is approved for the purpose by the Electoral Commission, a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44 heading: amended, on 16 May 2002, by [regulation 21(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 44: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 44: amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 44: amended, on 16 May 2002, by [regulation 21(2)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 44: amended, on 16 May 2002, by [regulation 21(2)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
@@ -1061,7 +1081,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 #### 45A Electronic issue of ballot papers
 
-(1) As soon as reasonably practicable after the close of nominations and at any time before the close of the poll, the Chief Electoral Officer may issue special ballot papers and special voting papers electronically to persons outside New Zealand who are,—
+(1) As soon as reasonably practicable after the close of nominations and at any time before the close of the poll, the Electoral Commission may issue special ballot papers and special voting papers electronically to persons outside New Zealand who are,—
 
 - (a) in the case of a general election, electors of any electoral district; or
 - (b) in the case of a by-election, electors of the electoral district in which the by-election is to be or is being held.
@@ -1079,7 +1099,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 - (b) [regulation 21(4)](#DLM210048):
 - (c) [regulation 21(5)(a)(iii) and (iv)](#DLM210048).
 
-(5) A copy of the official mark of the Chief Electoral Officer must be present on ballot papers and declarations issued under this regulation.
+(5) A copy of the official mark of the Electoral Commission must be present on ballot papers and declarations issued under this regulation.
 
 (6) For the purposes of this regulation, special ballot papers and special voting papers are issued electronically if the special ballot papers and special voting papers are able to be—
 
@@ -1089,6 +1109,8 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 <details><summary>Amendment history</summary>
 
 - Regulation 45A: inserted, on 16 May 2002, by [regulation 23](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120240) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 45A(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 45A(5): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1130,17 +1152,20 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 
 (1) Any person to whom special ballot papers and special voting papers are issued under [regulation 45](#DLM210519) or [regulation 45A](#DLM210521) may, after voting in the manner prescribed for special voters by [Part 2](#DLM210035), either—
 
-- (a) post an envelope containing the declaration form and ballot paper and voting papers (if any) to a Returning Officer or the Chief Electoral Officer in New Zealand; or
+- (a) post an envelope containing the declaration form and ballot paper and voting papers (if any) to a Returning Officer or the Electoral Commission in New Zealand; or
 - (b) deliver or post an envelope containing the declaration form and the ballot paper and voting papers (if any) to an Overseas Returning Officer.
 
-(2) If a declaration form and ballot paper and voting papers (if any) are posted to the Chief Electoral Officer in an envelope under subclause (1)(a), the Chief Electoral Officer or other authorised person must—
+(2) If a declaration form and ballot paper and voting papers (if any) are posted to the Electoral Commission in an envelope under subclause (1)(a), an Electoral Commissioner, on behalf of the Electoral Commission, or other authorised person must—
 
-- (a) mark the envelope with the official mark of the Chief Electoral Officer or of the authorised person; and
+- (a) mark the envelope with the official mark of the Electoral Commission or of the authorised person; and
 - (b) post or deliver the envelope to the Returning Officer for the district for which the vote was issued.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 47: substituted, on 16 May 2002, by [regulation 25](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120243) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 47(1)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 47(2): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 47(2)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1151,13 +1176,14 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 (1) Any elector to whom special ballot papers and any special voting papers are issued under [regulation 45](#DLM210519) or [regulation 45A](#DLM210521) may, after voting in the manner prescribed for special voters,—
 
 - (a) if applicable, remove any gummed paper that is fixed over the consecutive number on the ballot paper or any voting paper; and
-- (b) forward the ballot paper, any voting papers, and the declaration to the Chief Electoral Officer by facsimile.
+- (b) forward the ballot paper, any voting papers, and the declaration to the Electoral Commission by facsimile.
 
 (2) [Regulation 63](#DLM210562) applies, with all necessary modifications, to ballot papers, voting papers, and declarations forwarded by facsimile.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 47A: inserted, on 16 May 2002, by [regulation 25](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120243) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 47A(1)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1201,22 +1227,31 @@ and shall mark each parcel to show the nature of its contents.
 - (a) the Overseas Returning Officer, having compiled and certified as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused voting papers and all unused declarations in form 20 or form 21; and
 - (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt voting papers and spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other papers in connection with the election (including the list compiled under subclause (1)(a)); and
-- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Chief Electoral Officer at Wellington.
+- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
 
 (3) The Overseas Returning Officer shall, if the parcels contain papers relating to a by-election, deal with those parcels and the other parcels similarly made up by the Overseas Returning Officer as follows:
 
 - (a) the Overseas Returning Officer having compiled, and certified as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused declarations in form 20 or form 21; and
 - (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other used papers in connection with the by-election (including the list compiled under subclause 1(a)); and
-- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Chief Electoral Officer at Wellington.
+- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
 
-(4) The Chief Electoral Officer shall enclose in 1 or more parcels the packets received by the Chief Electoral Officer in accordance with this regulation, and shall properly secure the parcels and endorse each parcel with a description of its contents, and sign the endorsement, and shall forthwith forward the said parcels to the Clerk of the House of Representatives.
+(4) An Electoral Commissioner, on behalf of the Electoral Commission, must—
 
-(5) The Clerk shall forthwith give or send to the Chief Electoral Officer a receipt for the parcels, which receipt shall be signed by the Clerk.
+- (a) enclose in 1 or more parcels the packets received by the Electoral Commission in accordance with this regulation; and
+- (b) properly secure the parcels; and
+- (c) endorse each parcel with a description of its contents; and
+- (d) sign the endorsement and immediately forward the parcels to the Clerk of the House of Representatives.
+
+(5) The Clerk shall forthwith give or send to the Electoral Commission a receipt for the parcels, which receipt shall be signed by the Clerk.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 49(1)(b)(ii): revoked, on 16 May 2002, by [regulation 27](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120247) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 49(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(3)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(4): substituted, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(5): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1226,9 +1261,9 @@ and shall mark each parcel to show the nature of its contents.
 
 (1) This regulation shall apply to every envelope appearing to contain a special vote issued under this Part which is—
 
-- (a) received by a Returning Officer or the Chief Electoral Officer in New Zealand before the close of the poll; or
+- (a) received by a Returning Officer or the Electoral Commission in New Zealand before the close of the poll; or
 - (b) received by a Returning Officer in New Zealand after the close of the poll but not later than 7 pm on the tenth day after polling day, and endorsed as having been received by an Overseas Returning Officer or an Overseas Issuing Officer before 4 pm local time on the day before polling day; or
-- (c) received by a Returning Officer in New Zealand after the close of the poll but not later than 7 pm on the tenth day after polling day, and endorsed as having been received by the Chief Electoral Officer before the close of the poll.
+- (c) received by a Returning Officer in New Zealand after the close of the poll but not later than 7 pm on the tenth day after polling day, and endorsed as having been received by the Electoral Commission before the close of the poll.
 
 (2) The Returning Officer for the district in respect of which the vote was issued shall open the declaration compartment of the envelope and extract the declaration form and thereafter the provisions of [regulations 32 to 42](#DLM210087) shall apply:
 
@@ -1236,9 +1271,11 @@ provided that where the declaration is in [form 20](#DLM211037) the Returning Of
 
 <details><summary>Amendment history</summary>
 
+- Regulation 50(1)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 50(1)(a): amended, on 16 May 2002, by [regulation 28(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120248) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 50(1)(b): substituted, on 16 May 2002, by [regulation 28(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120248) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 50(1)(c): added, on 16 May 2002, by [regulation 28(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120248) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 50(1)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1288,9 +1325,9 @@ This Part applies to—
 
 <a id="DLM210544"></a>
 
-#### 54 Chief Electoral Officer may approve application for issue of ballot papers from special voter to whom Part applies
+#### 54 Electoral Commission may approve application for issue of ballot papers from special voter to whom Part applies
 
-The Chief Electoral Officer may approve an application made by a special voter to whom this Part applies for ballot papers to be issued to that voter by—
+The Electoral Commission may approve an application made by a special voter to whom this Part applies for ballot papers to be issued to that voter by—
 
 - (a) post; or
 - (b) if by post is impracticable, facsimile; or
@@ -1299,18 +1336,22 @@ The Chief Electoral Officer may approve an application made by a special voter t
 <details><summary>Amendment history</summary>
 
 - Regulation 54: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 54 heading: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 54: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
 <a id="DLM210546"></a>
 
-#### 55 Chief Electoral Officer may appoint Issuing Officer
+#### 55 Electoral Commission may appoint Issuing Officer
 
-The Chief Electoral Officer may appoint an Issuing Officer for the issuing of ballot papers to special voters to whom this Part applies.
+The Electoral Commission may appoint an Issuing Officer for the issuing of ballot papers to special voters to whom this Part applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 55: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 55 heading: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 55: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1318,7 +1359,7 @@ The Chief Electoral Officer may appoint an Issuing Officer for the issuing of ba
 
 #### 56 Ballot paper and party list
 
-(1) The Chief Electoral Officer must send to each special voter whose application for the issue of ballot papers is approved under [regulation 54](#DLM210544) and to each Issuing Officer appointed under [regulation 55](#DLM210546),—
+(1) The Electoral Commission must send to each special voter whose application for the issue of ballot papers is approved under [regulation 54](#DLM210544) and to each Issuing Officer appointed under [regulation 55](#DLM210546),—
 
 - (a) in the case of a general election,—
   - (i) a copy or copies, as may be appropriate, of the ballot paper printed in accordance with [regulation 17(2)(a)](#DLM210037); and
@@ -1328,12 +1369,12 @@ The Chief Electoral Officer may appoint an Issuing Officer for the issuing of ba
   - (i) a copy or copies, as may be appropriate, of the ballot paper printed in accordance with [regulation 17(2)(b)](#DLM210037); and
   - (ii) a copy or copies, as may be appropriate, of the declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039) that may be required.
 
-(2) However, if it appears to the Chief Electoral Officer that the copies of the papers referred to in subclause (1) may not reach the special voter or Issuing Officer within the time allowed for the issue of special votes, the Chief Electoral Officer must—
+(2) However, if it appears to the Electoral Commission that the copies of the papers referred to in subclause (1) may not reach the special voter or Issuing Officer within the time allowed for the issue of special votes, the Electoral Commission must—
 
-- (a) require each Issuing Officer to advise the Chief Electoral Officer, in relation to the island or territory or remote location or the fishing boat in respect of which the Issuing Officer is appointed, of the addresses of the places of residence of electors who are qualified to vote; and
+- (a) require each Issuing Officer to advise the Electoral Commission, in relation to the island or territory or remote location or the fishing boat in respect of which the Issuing Officer is appointed, of the addresses of the places of residence of electors who are qualified to vote; and
 - (b) in the case of a general election, forward by facsimile to the special voter or Issuing Officer, in relation to the electoral district in which those places of residence are situated,—
   - (i) a copy or copies, as may be appropriate, of the ballot papers for those electoral districts; and
-  - (ii) any of the names of the candidates on each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act) that the Chief Electoral Officer considers practicable and the order of preference in which those names are listed; and
+  - (ii) any of the names of the candidates on each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act) that the Electoral Commission considers practicable and the order of preference in which those names are listed; and
   - (iii) a copy or copies, as may be appropriate, of the declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039) that may be required; and
 - (c) in the case of a by-election where any of the places of residence are situated in the electoral district in which the by-election is being held, forward, by facsimile to the special voter or Issuing Officer,—
   - (i) a copy or copies, as may be appropriate, of the ballot paper for that district; and
@@ -1342,6 +1383,10 @@ The Chief Electoral Officer may appoint an Issuing Officer for the issuing of ba
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 56(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 56(2): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 56(2)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 56(2)(b)(ii): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1358,12 +1403,13 @@ Every Issuing Officer must, before acting in that capacity, make a declaration i
 - (e) a solicitor or attorney; or
 - (f) a notary public; or
 - (g) a Justice of the Peace; or
-- (h) any other person approved for the purpose by the Chief Electoral Officer.
+- (h) any other person approved for the purpose by the Electoral Commission.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 57(c): amended, on 12 September 2008, by [regulation 4](../2008/296-electoral-amendment-regulations-2008.md#DLM1595307) of the Electoral Amendment Regulations 2008 (SR 2008/296).
+- Regulation 57(h): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1434,15 +1480,15 @@ After voting in the manner prescribed for special voters by [Part 2](#DLM210035)
 (1) Any special voter to whom this Part applies may, after voting in the manner prescribed for special voters by [Part 2](#DLM210035),—
 
 - (a) remove any gummed paper that is fixed over the consecutive number on the ballot paper or any voting paper; and
-- (b) forward the ballot paper, any voting papers, and the declaration to the Chief Electoral Officer by facsimile before the close of poll.
+- (b) forward the ballot paper, any voting papers, and the declaration to the Electoral Commission by facsimile before the close of poll.
 
 (2) If an Issuing Officer appointed to act under this Part considers that it is doubtful whether an envelope containing a special vote will reach the Returning Officer within the time specified by [regulation 34(1)](#DLM210089), the Issuing Officer must, if a completed consent form in [form 22](#DLM211041) is attached to that envelope, deal with that envelope in accordance with this regulation.
 
 (3) If the Issuing Officer is satisfied that no other person is present at the facsimile transmission area, the Issuing Officer must, before the close of the poll, take each envelope required to be dealt with under this regulation and must—
 
-- (a) extract the declaration form from the declaration compartment of each envelope, write the consecutive number from the declaration form on to the outside of that envelope, and forward those declarations by facsimile to the Chief Electoral Officer; and
+- (a) extract the declaration form from the declaration compartment of each envelope, write the consecutive number from the declaration form on to the outside of that envelope, and forward those declarations by facsimile to the Electoral Commission; and
 - (b) replace each declaration in the declaration compartment of the corresponding envelope, together with the consent form in [form 22](#DLM211041); and
-- (c) extract the ballot paper and any voting papers from the compartments of each of the envelopes marked “BALLOT AND/OR VOTING PAPERS”, remove the piece of gummed paper covering the consecutive number on the ballot paper and any voting papers, and forward the ballot paper and any voting papers to the Chief Electoral Officer by facsimile; and
+- (c) extract the ballot paper and any voting papers from the compartments of each of the envelopes marked “BALLOT AND/OR VOTING PAPERS”, remove the piece of gummed paper covering the consecutive number on the ballot paper and any voting papers, and forward the ballot paper and any voting papers to the Electoral Commission by facsimile; and
 - (d) replace the ballot paper and any voting papers in the compartment of the corresponding envelope marked “BALLOT AND/OR VOTING PAPERS”; and
 - (e) reseal both compartments of the envelope; and
 - (f) endorse on the envelope the words “Opened and forwarded by facsimile under Part 4 of the Electoral Regulations 1996”, and sign and date that endorsement.
@@ -1450,6 +1496,9 @@ After voting in the manner prescribed for special voters by [Part 2](#DLM210035)
 <details><summary>Amendment history</summary>
 
 - Regulation 61: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 61(1)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 61(3)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 61(3)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1457,20 +1506,24 @@ After voting in the manner prescribed for special voters by [Part 2](#DLM210035)
 
 #### 62 Dictation of special votes
 
-(1) The Chief Electoral Officer may approve an application from any special voter to whom this Part applies for that voter to vote by dictation if there is no facsimile machine available for the use of that voter or the Issuing Officer.
+(1) The Electoral Commission may approve an application from any special voter to whom this Part applies for that voter to vote by dictation if there is no facsimile machine available for the use of that voter or the Issuing Officer.
 
-(2) The Chief Electoral Officer must make any arrangements that the Chief Electoral Officer considers to be necessary for the issue and receipt of special votes by dictation, including,—
+(2) The Electoral Commission must make any arrangements that the Electoral Commission considers to be necessary for the issue and receipt of special votes by dictation, including,—
 
 - (a) to the extent possible, arrangements to preserve the secrecy of the ballot; and
 - (b) arrangements for the votes to be made by—
   - (i) radio telephone; or
-  - (ii) any other means that the Chief Electoral Officer may approve.
+  - (ii) any other means that the Electoral Commission may approve.
 
-(3) A special vote by dictation must be received by the Chief Electoral Officer by 4 pm New Zealand time on the Thursday before polling day.
+(3) A special vote by dictation must be received by the Electoral Commission by 4 pm New Zealand time on the Thursday before polling day.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 62: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 62(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 62(2): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 62(2)(b)(ii): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 62(3): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1478,15 +1531,18 @@ After voting in the manner prescribed for special voters by [Part 2](#DLM210035)
 
 #### 63 Receipt of special votes by facsimile
 
-If the Chief Electoral Officer or other authorised person receives ballot papers, voting papers, and declarations by facsimile transmission in accordance with [regulation 47A](#DLM210527) or [regulation 61](#DLM210558), the Chief Electoral Officer or authorised person must—
+If the Electoral Commission or an authorised person receives ballot papers, voting papers, and declarations by facsimile transmission in accordance with [regulation 47A](#DLM210527) or [regulation 61](#DLM210558), an Electoral Commissioner, on behalf of the Electoral Commission, or the authorised person must—
 
-- (a) ensure that particulars of the time and date of receipt of the ballot papers, voting papers, and declarations at the Chief Electoral Office are endorsed on those papers; and
+- (a) ensure that particulars of the time and date of receipt of the ballot papers, voting papers, and declarations at the Electoral Commission are endorsed on those papers; and
 - (b) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration form in the appropriate compartments of a special voter envelope; and
-- (c) mark the envelope with the official mark of the Chief Electoral Officer or of the authorised person, as the case may be, and post or deliver it to the Returning Officer for the district for which the vote was issued.
+- (c) mark the envelope with the official mark of the Electoral Commission or of the authorised person, as the case may be, and post or deliver it to the Returning Officer for the district for which the vote was issued.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 63: amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 63(a): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 63(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1517,7 +1573,7 @@ If the Returning Officer receives an envelope that appears to contain a copy of 
   - (iii) any other papers; and
   - (iv) all envelopes dealt with in accordance with [regulation 61(3)](#DLM210558); and
 - (b) mark each parcel made up under paragraph (a) to show the nature of its contents; and
-- (c) post or forward the parcels to the Chief Electoral Officer as soon as practicable.
+- (c) post or forward the parcels to the Electoral Commission as soon as practicable.
 
 (2) Immediately after polling day for a by-election, the Issuing Officer must—
 
@@ -1528,20 +1584,25 @@ If the Returning Officer receives an envelope that appears to contain a copy of 
   - (iii) any other papers; and
   - (iv) all envelopes dealt with in accordance with [regulation 61(3)](#DLM210558); and
 - (c) mark each parcel made up under paragraph (b) to show the nature of its contents; and
-- (d) post or forward the parcels to the Chief Electoral Officer as soon as practicable.
+- (d) post or forward the parcels to the Electoral Commission as soon as practicable.
 
-(3) The Chief Electoral Officer must—
+(3) An Electoral Commissioner, on behalf of the Electoral Commission, must—
 
-- (a) enclose in 1 or more parcels the parcels received by the Chief Electoral Officer in accordance with this regulation (except the parcels containing only unused papers); and
+- (a) enclose in 1 or more parcels the parcels received by the Electoral Commission in accordance with this regulation (except the parcels containing only unused papers); and
 - (b) properly secure the parcels; and
 - (c) endorse each parcel with a description of its contents; and
 - (d) sign the endorsement and immediately forward the parcels to the Clerk of the House of Representatives.
 
-(4) The Clerk of the House of Representatives must immediately give or send to the Chief Electoral Officer a signed receipt for the parcels.
+(4) The Clerk of the House of Representatives must immediately give or send to the Electoral Commission a signed receipt for the parcels.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 64A: inserted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 64A(1)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(3): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(3)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(4): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1952,7 +2013,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 <a id="DLM211041"></a>
 
-### 22 Consent by elector to special vote being forwarded by facsimile machine to Chief Electoral Officer
+### 22 Consent by elector to special vote being forwarded by facsimile machine to Electoral Commission
 
 [rr 56](#DLM210548), [57](#DLM210550), [59](#DLM210554)
 
@@ -1962,7 +2023,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 | My surname is  \_\_\_\_ |  |
 | My full given or first names are  \_\_\_\_ |  |
 | The envelope to which this form is attached contains my declaration and ballot and voting papers. |  |
-| I hereby give my consent to the Issuing Officer to whom this envelope is delivered inspecting my declaration and my ballot and voting papers and forwarding by facsimile machine the contents of the declaration and ballot and voting papers to the Chief Electoral Officer or to a person authorised by the Chief Electoral Officer. |  |
+| I hereby give my consent to the Issuing Officer to whom this envelope is delivered inspecting my declaration and my ballot and voting papers and forwarding by facsimile machine the contents of the declaration and ballot and voting papers to the Electoral Commission or to a person authorised by the Electoral Commission. |  |
 |  |  |
 |  | \_\_\_\_ <br>Signature of elector |
 |  | \_\_\_\_ <br>Date |
@@ -1970,6 +2031,8 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 22 heading: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Schedule 1 form 22: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Schedule 1 form 22: amended, on 16 May 2002, by [regulation 33(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) of the  Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -2022,9 +2085,9 @@ Date of notification in *Gazette*: 9 May 1996.
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2034,7 +2097,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2062,6 +2125,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(1)(c), (2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
 [Electoral Amendment Regulations 2008](../2008/296-electoral-amendment-regulations-2008.md#DLM1595300) (SR 2008/296)
 
