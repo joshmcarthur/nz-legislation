@@ -10,9 +10,9 @@ gazetted: "2000-12-14"
 
 # Marine Safety Charges Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/268/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/268/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -89,7 +89,7 @@ These regulations are the Marine Safety Charges Regulations 2000.
 
 **Load Line Certificate** means an International Load Line Certificate or International Load Line Exemption Certificate issued in accordance with the Load Lines Convention or the Maritime Rules
 
-**Load Lines Convention**
+**Load Lines Convention**—
 
 - (a) in relation to a New Zealand commercial ship, means the International Convention on Load Lines, 1966 as described in the [Schedule](../1994/273-maritime-transport-act-conventions-order-1994.md#DLM197274) of the Maritime Transport Act (Conventions) Order 1994:
 - (b) in relation to a foreign commercial ship, means the Convention or the Protocol of 1988
@@ -218,10 +218,7 @@ Marine safety charges are not payable for any ship of any of the following class
 
 #### 7 Rates of marine safety charges
 
-(1) Marine safety charges are payable for each category of ship set out in the first column of the tables in the [Schedule](#DLM1757012) at the appropriate rate set out in—
-
-- (a) the second column of the table in [Part 1](#DLM1757013) of the Schedule, for the 7 months starting on 1 December 2008:
-- (b) the second column of the table in [Part 2](#DLM1757015) of the Schedule, for the year starting on 1 July 2009 and each subsequent year.
+(1) Marine safety charges are payable for each category of ship set out in the first column of the [Schedule](#DLM1757012) at the appropriate rate set out in the second column of the Schedule on the basis set out in the third column of the Schedule.
 
 (2) Marine safety charges payable on an annual basis are payable in advance.
 
@@ -233,6 +230,7 @@ Marine safety charges are not payable for any ship of any of the following class
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 1 December 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
+- Regulation 7(1): substituted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) of the Marine Safety Charges Amendment Regulations 2010 (SR 2010/184).
 
 </details>
 
@@ -419,41 +417,21 @@ The Marine Safety Charges Regulations 1990 (SR 1990/335) are revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: added, on 1 December 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
+- Schedule: substituted, on 1 October 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) of the Marine Safety Charges Amendment Regulations 2010 (SR 2010/184).
 
 </details>
 
-<a id="DLM1757013"></a>
-
-### Part 1 Rates applicable from 1 December 2008
-
-| **Category of ship** |  | **Rate** |  | **Basis of payment** |
-| --- | --- | --- | --- | --- |
-| - 1 Foreign non-passenger ship (with summer load line) |  | 11.52 cents per deadweight tonne |  | First New Zealand port visit per voyage |
-|  | 3.92 cents per deadweight tonne |  | Subsequent New Zealand port visits per voyage |  |
-| - 2 Foreign non-passenger ship (with no summer load line) |  | 17.25 cents per unit of gross tonnage |  | First New Zealand port visit per voyage |
-| 4.31 cents per unit of gross tonnage |  | Subsequent New Zealand port visits per voyage |  |  |
-| - 3 Foreign passenger ship |  | $8.07 multiplied by the passenger capacity of the ship |  | Each New Zealand port visit |
-| - 4 New Zealand non-passenger ship |  | $2.79 per deadweight tonne |  | Annual |
-| - 5 New Zealand passenger ship |  | $269.00 multiplied by the passenger capacity of the ship |  | Annual |
-| - 6 New Zealand fishing ship |  | Greater of—<br>- (a) $14.59 multiplied by the overall length of the ship in metres:<br>- (b) $4.38 per unit of gross tonnage of the ship |  | Annual |
-| - 7 Any commercial ship or commercial river raft not included in any other category |  | Greater of—<br>- (a) $18.25 multiplied by the overall length of the ship in metres:<br>- (b) $5.47 per unit of gross tonnage of the ship |  | Annual |
-
-<a id="DLM1757015"></a>
-
-### Part 2 Rates applicable from 1 July 2009
-
-| **Category of ship** |  | **Rate** |  | **Basis of payment** |
-| --- | --- | --- | --- | --- |
-| - 1 Foreign non-passenger ship (with summer load line) |  | 11.84 cents per deadweight tonne |  | First New Zealand port visit per voyage |
-|  | 4.02 cents per deadweight tonne |  | Subsequent New Zealand port visits per voyage |  |
-| - 2 Foreign non-passenger ship (with no summer load line) |  | 17.25 cents per unit of gross tonnage of the ship |  | First New Zealand port visit per voyage |
-| 4.31 cents per unit of gross tonnage of the ship | Subsequent New Zealand port visits per voyage |  |  |  |
-| - 3 Foreign passenger ship |  | $8.29 multiplied by the passenger capacity of the ship |  | Each New Zealand port visit |
-| - 4 New Zealand non-passenger ship |  | $2.86 per deadweight tonne |  | Annual |
-| - 5 New Zealand passenger ship |  | $277.00 multiplied by the passenger capacity of the ship |  | Annual |
-| - 6 New Zealand fishing ship |  | Greater of—<br>- (a) $15.00 multiplied by the overall length of the ship in metres:<br>- (b) $4.50 per unit of gross tonnage of the ship |  | Annual |
-| - 7 Any commercial ship or commercial river raft not included in any other category |  | Greater of—<br>- (a) $18.75 multiplied by the overall length of the ship in metres:<br>- (b) $5.63 per unit of gross tonnage of the ship |  | Annual |
+| **Category of ship** |  |  | **Rate** |  | **Basis of payment** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Foreign non-passenger ship (with summer load line) |  | 11.84 cents per deadweight tonne |  | First New Zealand port visit per voyage |
+|  |  | 4.02 cents per deadweight tonne |  | Subsequent New Zealand port visits per voyage |  |
+| 2 | Foreign non-passenger ship (with no summer load line) |  | 17.25 cents per unit of gross tonnage of the ship |  | First New Zealand port visit per voyage |
+| 4.31 cents per unit of gross tonnage of the ship | Subsequent New Zealand port visits per voyage |  |  |  |  |
+| 3 | Foreign passenger ship |  | $3.30 multiplied by the passenger capacity of the ship |  | Each New Zealand port visit |
+| 4 | New Zealand non-passenger ship |  | $2.86 per deadweight tonne |  | Annual |
+| 5 | New Zealand passenger ship |  | $277.00 multiplied by the passenger capacity of the ship |  | Annual |
+| 6 | New Zealand fishing ship |  | Greater of—<br>- (a) $15.00 multiplied by the overall length of the ship in metres:<br>- (b) $4.50 per unit of gross tonnage of the ship |  | Annual |
+| 7 | Any commercial ship or commercial river raft not included in any other category |  | Greater of—<br>- (a) $18.75 multiplied by the overall length of the ship in metres:<br>- (b) $5.63 per unit of gross tonnage of the ship |  | Annual |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -465,9 +443,9 @@ Date of notification in *Gazette*: 14 December 2000.
 
 ### 1 General
 
-This is a reprint of the Marine Safety Charges Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Safety Charges Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -477,7 +455,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -505,6 +483,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Marine Safety Charges Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) (SR 2010/184)
 
 [Marine Safety Charges Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) (SR 2008/319)
 
