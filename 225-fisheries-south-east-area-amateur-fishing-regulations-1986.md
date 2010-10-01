@@ -10,17 +10,27 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 October 2010
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Paul Reeves, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Agriculture and Fisheries.
+At Wellington this 2nd day of September 1986
 
-PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>The Right Hon G W R Palmer presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Agriculture and Forestry.
+
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM115599"></a>
 
@@ -38,7 +48,7 @@ These regulations apply in respect of all persons taking or possessing any fish 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 was substituted, as from 15 July 1999, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
+- Regulation 2: substituted, on 15 July 1999, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
 
 </details>
 
@@ -48,404 +58,178 @@ These regulations apply in respect of all persons taking or possessing any fish 
 
 In these regulations, unless the context otherwise requires,—
 
-**Act,** means the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
-
-<details><summary>Amendment history</summary>
-
-- Act: this definition was inserted, as from 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
-
-</details>
+**Act** means the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
 **Akaroa Harbour taiapure** means the area described in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/28-fisheries-akaroa-harbour-taiapure-order-2006.md) of the Fisheries (Akaroa Harbour Taiapure) Order 2006
 
-**Barracouta** means a fish of the species *Thyrsites atun*
+**barracouta** means a fish of the species *Thyrsites atun*
 
-<details><summary>Amendment history</summary>
+**blue cod** means a fish of the species *Parapercis colias*
 
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+**blue moki** means a fish of the species *Latridopsis ciliaris*
 
-</details>
+**blue shark** means a fish of the species *Prionace glauca*
 
-**Blue cod** means a fish of the species *Parapercis colias*
+**bluenose** means a fish of the species *Hyperoglyphe antarctica*
 
-<details><summary>Amendment history</summary>
+**bronze shark** means a fish of the species *Carcharhinus brachyurus*
 
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Blue moki** means a fish of the species *Latridopsis ciliaris*
-
-<details><summary>Amendment history</summary>
-
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Bluenose** means a fish of the species *Hyperoglyphe antarctica*
-
-<details><summary>Amendment history</summary>
-
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Blue shark** means a fish of the species *Prionace glauca*
-
-<details><summary>Amendment history</summary>
-
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Bronze shark** means a fish of the species *Carcharhinus brachyurus*
-
-<details><summary>Amendment history</summary>
-
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
-
-<details><summary>Amendment history</summary>
-
-- Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
+**butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
 
 **cat's eye** means the shellfish of the species *Turbo smaragdus*
 
-**Chatham Islands rock lobster fishery** means the rock lobster fishery within all that area of New Zealand fisheries waters enclosed by a line commencing at the point 40° 25′S and 178°W on the outer limits of the exclusive economic zone, then proceeding along the outer limits of the zone to the point 51° 50′S and 174° 35′E, then proceeding in a straight line to the point 50° 55′S and 173° 50′E, then proceeding along the outer limits of the zone to the point 48° 15′S and 174°E, then proceeding in a straight line to the point of commencement
+**Chatham Islands rock lobster fishery** means the rock lobster fishery within all that area of New Zealand fisheries waters enclosed by a line commencing at the point 40°25′S and 178°W on the outer limits of the exclusive economic zone, then proceeding along the outer limits of the zone to the point 51°50′S and 174°35′E, then proceeding in a straight line to the point 50°55′S and 173°50′E, then proceeding along the outer limits of the zone to the point 48°15′S and 174°E, then proceeding in a straight line to the point of commencement
 
-<details><summary>Amendment history</summary>
+**cockle** means the mollusc *Chione (Austrovenus) stutchburyi*
 
-- Chatham Islands rock lobster fishery: this definition was inserted, as from 1 March 1998, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
+**East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) of the Fisheries (East Otago Taiapure) Order 1999
 
-</details>
+**eel** means the shortfin eel (*Anguilla australis*) and the longfin eel (*Anguilla dieffenbachii*)
 
-**Cockle** means the mollusc *Chione (Austrovenus) stutchburyi:*
+**elephant fish** means a fish of the species *Callorhynchus milii*
 
-<details><summary>Amendment history</summary>
+**flatfish** means a fish of the species—
 
-- Cockle: this definition was inserted, as from 30 November 1995, by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/237).
+- (a) sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
+- (b) lemon sole (*Pelotretis flavilatus*); or
+- (c) New Zealand sole (*Peltorhampus novaezeelandiae*); or
+- (d) flounder (“yellow belly”) (*Rhombosolea leporina*); or
+- (e) black flounder (*Rhombosolea retiaria*); or
+- (f) greenback flounder (*Rhombosolea tapirina*); or
+- (g) brill (*Colistium guntheri*); or
+- (h) turbot (*Colistium nudipinnis*)
 
-</details>
+**fyke net** means any trap net (set with or without leaders or wings) with the trap section having single or multiple throats and supported by hoops or rings with the leaders or the net being held in position by poles or anchoring devices or by both poles and anchoring devices
 
-**Eel** means the shortfin eel (*Anguilla australis*) and the longfin eel (*Anguilla dieffenbachii*)
+**grey mullet** means a fish of the species *Mugil cephalus*
 
-**Elephant fish** means a fish of the species *Callorhynchus milii*
+**hammerhead shark** means a fish of the species *Sphyrna zygaena*
 
-<details><summary>Amendment history</summary>
+**hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
-- Elephant fish and Flatfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+**herring** means the yellow-eyed mullet (*Aldrichetta forsteri*); but does not include the sardine (*Sardinops neopilchardus*) or the species of mullet known as *Mugil cephalus* or kanae
 
-</details>
+**kahawai** means a fish of the species *Arripis trutta*
 
-**Flatfish** means a fish of the species—
+**Kaikoura–North Canterbury area** means all that area of New Zealand fisheries waters enclosed by a line commencing at a point 42°10.0′S and 176°00.0′E; then proceeding south along the 176°00.0′E line of longitude to latitude 43°23.62′S; then proceeding west along the 43°23.62′S line of latitude to the mean high-water mark of the east coast of the South Island (approximately 172°42.43′E, near the south bank of the Waimakariri River); then proceeding in a generally north-easterly direction along the mean high-water mark of the South Island to latitude 42°10.0′S (approximately 173°56.5′E, near Clarence Point); then proceeding east along the 42°10.0′S line of latitude until reaching the point of commencement
 
-- (a) Sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
-- (b) Lemon sole (*Pelotretis flavilatus*); or
-- (c) New Zealand sole (*Peltorhampus novazeelandiae*); or
-- (d) Flounder (yellow belly) (*Rhombosolea leporina*); or
-- (e) Black flounder (*Rhombosolea retiaria*); or
-- (f) Greenback flounder (*Rhombosolea tapirina*); or
-- (g) Brill (*Colistium guntheri*); or
-- (h) Turbot (*Colistium nudipinnis*):
+**kingfish** means a fish of the species *Seriola lalandi* (formerly known as *Seriola grandis*)
 
-<details><summary>Amendment history</summary>
+**lamprey** means a fish of the species *Geotria australis*
 
-- Elephant fish and Flatfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+**ling** means a fish of the species *Genypterus blacodes*
 
-</details>
+**mako shark** means a fish of the species *Isurus oxyrinchus*
 
-**Fyke net** means any trap net (set with or without leaders or wings) with the trap section having single or multiple throats and supported by hoops or rings with the leaders or the net being held in position by poles or anchoring devices or by both poles and anchoring devices
+**Maori** has the same meaning as in [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
-**Grey mullet** means a fish of the species *Mugil cephalus*
+**marblefish** means a fish of the species *Aplodactylus etheridgi* or *Aplodactylus arctidens*
 
-<details><summary>Amendment history</summary>
-
-- Grey mullet, Hammerhead shark and Hapuku/bass: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Groper**
-
-<details><summary>Amendment history</summary>
-
-- Groper: A new definition of Groper was inserted by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59) and repealed, as from 30 September 1993, by regulation 2(1) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Hammerhead shark** means a fish of the species *Sphyrna zygaena*
-
-<details><summary>Amendment history</summary>
-
-- Grey mullet, Hammerhead shark and Hapuku/bass: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Hapuku bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
-
-<details><summary>Amendment history</summary>
-
-- Grey mullet, Hammerhead shark and Hapuku/bass: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Herring** means the yellow-eyed mullet (*Aldrichetta forsteri*); but does not include the sardine (*Sardinops neopilchardus*) or the species of mullet known as *Mugil cephalus* or kanae
-
-**Kahawai** means a fish of the species *Arripis trutta*
-
-<details><summary>Amendment history</summary>
-
-- Kahawai, Kingfish, Lamprey, Ling and Mako shark: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Kaikoura-North Canterbury Area** means all that area of New Zealand fisheries waters enclosed by a line commencing at a point 42°10.0'S and 176° 00.0'E; then proceeding south along the 176° 00.0'E line of longitude to latitude 43° 23.62'S; then proceeding west along the 43° 23.62'S line of latitude to the mean high-water mark of the east coast of the South Island (approximately 172° 42.43'E, near the south bank of the Waimakariri River); then proceeding in a generally north-easterly direction along the mean high-water mark of the South Island to latitude 42° 10.0'S (approximately 173° 56.5'E, near Clarence Point); then proceeding east along the 42° 10.0'S line of latitude until reaching the point of commencement
-
-<details><summary>Amendment history</summary>
-
-- Kaikoura-North Canterbury Area: this definition was inserted, as from 14 December 2000, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
-
-</details>
-
-**Kingfish** means a fish of the species *Seriola lalandi* (formerly known as *Seriola grandis*)
-
-<details><summary>Amendment history</summary>
-
-- Kahawai, Kingfish, Lamprey, Ling and Mako shark: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Lamprey** means a fish of the species *Geotria australis*
-
-<details><summary>Amendment history</summary>
-
-- Kahawai, Kingfish, Lamprey, Ling and Mako shark: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Ling** means a fish of the species *Genypterus blacodes*
-
-<details><summary>Amendment history</summary>
-
-- Kahawai, Kingfish, Lamprey, Ling and Mako shark: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Mako shark** means a fish of the species *Isurus oxyrinchus*
-
-<details><summary>Amendment history</summary>
-
-- Kahawai, Kingfish, Lamprey, Ling and Mako shark: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Maori** has the same meaning as in the Maori Affairs Act 1953.
-
-**Marblefish** means a fish of the species *Aplodactylus etheridgi* or *Aplodactylus arcticdens*
-
-<details><summary>Amendment history</summary>
-
-- Marblefish, Marlin, Porbeagle shark, Red cod: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Marlin** means a fish of the species *Tetrapturus audax, Makaira nigricans,* or *Makaira indica*
-
-<details><summary>Amendment history</summary>
-
-- Marblefish, Marlin, Porbeagle shark, Red cod: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
+**marlin** means a fish of the species *Tetrapturus audax, Makaira nigricans,* or *Makaira indica*
 
 **Onawe Peninsula marine area** means the area described in the [Schedule](#DLM2418340)
 
-**Porbeagle shark** means a fish of the species *Lamna nasus*
+**porbeagle shark** means a fish of the species *Lamna nasus*
 
-<details><summary>Amendment history</summary>
+**red cod** means a fish of the species *Pseudophycis bacchus*
 
-- Marblefish, Marlin, Porbeagle shark, Red cod: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+**red coral** means a coelenterate of the order stylasterina
 
-</details>
+**red gurnard** means a fish of the species *Chelidonichthys kumu*
 
-**Red cod** means a fish of the species *Pseudophycis bacchus*
+**red moki** means a fish of the species *Cheilodactylus spectabilis*
 
-<details><summary>Amendment history</summary>
+**rig** means a fish of the species *Mustelus lenticulatus*
 
-- Marblefish, Marlin, Porbeagle shark, Red cod: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+**rock lobster** means the fish whose scientific name is *Jasus edwardsii*, commonly known as the spiny or red rock lobster
 
-</details>
-
-**Red coral** means a coelenterate of the order stylasterina
-
-<details><summary>Amendment history</summary>
-
-- Red coral, South-East Fishery Management Area: these definitions were inserted by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
-
-</details>
-
-**Red gurnard** means a fish of the species *Chelidonichthys kumu*
-
-<details><summary>Amendment history</summary>
-
-- Red gurnard, Red moki, Rig: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Red moki** means a fish of the species *Chelidonichthys spectabilis*
-
-<details><summary>Amendment history</summary>
-
-- Red gurnard, Red moki, Rig: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Rig** means a fish of the species *Mustelus lenticulatus*
-
-<details><summary>Amendment history</summary>
-
-- Red gurnard, Red moki, Rig: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Rock lobster** means the fish whose scientific name is *Jasus edwardsii*, commonly known as the spiny or red rock lobster
-
-<details><summary>Amendment history</summary>
-
-- Rock lobster: this definition was inserted, as from 1 March 1998, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
-
-</details>
-
-**School shark** means a fish of the species *Galeorhinus australis*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
+**school shark** means a fish of the species *Galeorhinus australis*
 
 **sea horse** means a fish of the genus *Hippocampus*
 
 **sea perch** or **Jock Stewart** means a fish of the genus *Helicolenus*
 
-**Set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
+**set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
+
+**seven gilled shark** means a fish of the species *Notorhynchus cepedianus* or *Heptranchias perlo*
+
+**skate ray** means a fish of the order *Rajiformes*
+
+**snapper** means a fish of the species *Chrysophrys auratus*
+
+**South-East fishery management area** means the fishery management area described as the South-East fishery management area in the Schedule of the Notice Declaring Fishery Management Areas that was published in the *Gazette* on 5 February 1986 at page 412
+
+**spiky dog** means a fish of the species *Squalus acanthias*
+
+**stargazer** means a fish of the species *Kathetostoma giganteum*
+
+**tarakihi** means a fish of the species *Nemadactylus macropterus*
+
+**thresher shark** means a fish of the species *Alopias vulpinus*
+
+**trevally** means a fish of the species *Caranx georgianus*
+
+**trumpeter** means a fish of the species *Latris lineata*
+
+**warehou** means a fish of the species *Seriolella punctata* or *Seriolella brama*
+
+**wrasse** means a fish of the family *Labridae*.
 
 <details><summary>Amendment history</summary>
 
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Seven gilled shark** means a fish of the species *Notorhynchus cepedianus* or *Heptranchias perlo*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Skate ray** means a fish of the Order *Rajiformes*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**South-East Fishery Management Area** means the fishery management area described as the South-East Fishery Management Area in the Schedule to the notice declaring fishery management areas that was published in the *Gazette* on the 5th day of February 1986 at page 412
-
-<details><summary>Amendment history</summary>
-
-- Red coral, South-East Fishery Management Area: these definitions were inserted by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
-
-</details>
-
-**Spiky dog** means a fish of the species *Squalus acanthias*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Snapper** means a fish of the species *Chrysophrys auratus*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Stargazer** means a fish of the species *Kathetostoma giganteum*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Tarakihi** means a fish of the species *Nemadactylus macropterus*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Thresher shark** means a fish of the species *Alopias vulpinus*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Trevally** means a fish of the species *Caranx georgianus*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Trumpeter** means a fish of the species *Latris lineata*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**Warehou** means a fish of the species *Seriolella punctata* or *Seriolella brama*
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-
-</details>
-
-**White pointer**
-
-<details><summary>Amendment history</summary>
-
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
-- White pointer: this definition was revoked, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49).
-
-</details>
-
-**Wrasse** means a fish of the family *Labridae*.
-
-<details><summary>Amendment history</summary>
-
+- Regulation 3 **Act**: inserted, on 15 July 1999, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
 - Regulation 3 **Akaroa Harbour taiapure**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **barracouta**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **blue cod**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **blue moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **blue shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **bluenose**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **bronze shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **butterfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 - Regulation 3 **cat's eye**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **Chatham Islands rock lobster fishery**: inserted, on 1 March 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
+- Regulation 3 **cockle**: inserted, on 30 November 1995, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/237).
+- Regulation 3 **East Otago taiapure**: inserted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+- Regulation 3 **elephant fish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **flatfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **grey mullet**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **groper**: revoked, on 30 September 1993, by regulation 2(1) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **hammerhead shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **hapuku/bass**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **kahawai**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **Kaikoura–North Canterbury area**: inserted, on 14 December 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
+- Regulation 3 **kingfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **lamprey**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **ling**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **mako shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **Maori**: amended, on 1 July 1993, pursuant to [section 362(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Regulation 3 **marblefish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **marlin**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 - Regulation 3 **Onawe Peninsula marine area**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **porbeagle shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **red cod**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **red coral**: added, on 9 May 1991, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
+- Regulation 3 **red gurnard**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **red moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **rig**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **rock lobster**: inserted, on 1 March 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
+- Regulation 3 **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 - Regulation 3 **sea horse**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
-- Regulation 3 **sea perch**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
-- School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **sea perch** or **Jock Stewart**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **set net**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **seven gilled shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **skate ray**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **snapper**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **South-East fishery management area**: added, on 9 May 1991, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
+- Regulation 3 **spiky dog**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **stargazer**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **tarakihi**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **thresher shark**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **trevally**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **trumpeter**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **warehou**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 3 **white pointer**: revoked, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49).
+- Regulation 3 **wrasse**: added, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
 
@@ -453,76 +237,75 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3A Maximum daily number of fish
 
-(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses [(2)](#DLM115950) and [(3)](#DLM115950):
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2) and (3):
 
-| Species | Maximum Daily Number |
+| **Species** | **Maximum daily number** |
 | --- | --- |
-| Barracouta \_\_\_\_ | — |
-| Blue cod \_\_\_\_ | — |
-| Blue moki \_\_\_\_ | 15 |
-| Bluenose \_\_\_\_ | — |
-| Blue shark \_\_\_\_ | 1 |
-| Bronze shark \_\_\_\_ | 1 |
-| Butterfish \_\_\_\_ | 15 |
-| Elephant fish \_\_\_\_ | 5 |
-| Flatfish \_\_\_\_ | — |
-| Grey mullet \_\_\_\_ | — |
-| Hammerhead shark \_\_\_\_ | 1 |
-| Kahawai \_\_\_\_ | 15 |
-| Lamprey \_\_\_\_ | — |
-| Ling \_\_\_\_ | — |
-| Mako shark \_\_\_\_ | 1 |
-| Marblefish \_\_\_\_ | — |
-| Marlin \_\_\_\_ | 1 |
-| Porbeagle shark \_\_\_\_ | 1 |
-| Quinnat salmon \_\_\_\_ | 2 |
-| Red cod \_\_\_\_ | 10 |
-| Red gurnard \_\_\_\_ | — |
-| Red moki \_\_\_\_ | 15 |
-| Rig \_\_\_\_ | 5 |
-| School shark \_\_\_\_ | 5 |
-| Seven gilled shark \_\_\_\_ | 1 |
-| Skate ray \_\_\_\_ | 5 |
-| Snapper \_\_\_\_ | 10 |
-| Spiky dog \_\_\_\_ | 15 |
-| Stargazer \_\_\_\_ | — |
-| Tarakihi \_\_\_\_ | 15 |
-| Thresher shark \_\_\_\_ | 1 |
-| Trevally \_\_\_\_ | — |
-| Trumpeter \_\_\_\_ | 15 |
-| Warehou \_\_\_\_ | 15 |
-|  |  |
-| Wrasse \_\_\_\_ | — |
+| Barracouta | — |
+| Blue cod | — |
+| Blue moki | 15 |
+| Blue shark | 1 |
+| Bluenose | — |
+| Bronze shark | 1 |
+| Butterfish | 15 |
+| Elephant fish | 5 |
+| Flatfish | — |
+| Grey mullet | — |
+| Hammerhead shark | 1 |
+| Kahawai | 15 |
+| Lamprey | — |
+| Ling | — |
+| Mako shark | 1 |
+| Marblefish | — |
+| Marlin | 1 |
+| Porbeagle shark | 1 |
+| Quinnat salmon | 2 |
+| Red cod | 10 |
+| Red gurnard | — |
+| Red moki | 15 |
+| Rig | 5 |
+| School shark | 5 |
+| Seven gilled shark | 1 |
+| Skate ray | 5 |
+| Snapper | 10 |
+| Spiky dog | 15 |
+| Stargazer | — |
+| Tarakihi | 15 |
+| Thresher shark | 1 |
+| Trevally | — |
+| Trumpeter | 15 |
+| Warehou | 15 |
+| Wrasse | — |
 
 (2) No person may, on any day,—
 
-- (a) Take from within the South-East Fishery Management Area any fish in excess of the maximum daily number specified in respect of that fish in the table set out in subclause [(1)](#DLM115950); or
-- (b) Possess more than the specified maximum daily number of any such fish in that area; or
-- (c) Possess more than the specified maximum daily number of any such fish taken from within that area.
+- (a) take from within the South-East fishery management area any fish in excess of the maximum daily number specified in respect of that fish in the table set out in subclause (1); or
+- (b) possess more than the specified maximum daily number of any such fish in that area; or
+- (c) possess more than the specified maximum daily number of any such fish taken from within that area.
 
 (3) No person may, on any day,—
 
-- (a) Take from within the South-East Fishery Management Area more than 30 fish to which the table set out in subclause [(1)](#DLM115950) applies; or
-- (b) Possess more than 30 of any such fish in that area; or
-- (c) Possess more than 30 of any such fish taken from within that area.
+- (a) take from within the South-East fishery management area more than 30 fish to which the table set out in subclause (1) applies; or
+- (b) possess more than 30 of any such fish in that area; or
+- (c) possess more than 30 of any such fish taken from within that area.
 
 (3A) No person may, on any day,—
 
-- (a) take from the Kaikoura-North Canterbury Area more than 10 blue cod; or
+- (a) take from the Kaikoura–North Canterbury area more than 10 blue cod; or
 - (b) possess more than 10 blue cod in that area; or
 - (c) possess more than 10 blue cod taken from within that area.
 
 (4) No person may, on any day,—
 
-- (a) Take from within the South-East Fishery Management Area a total quantity of hapuku/bass and kingfish exceeding 5; or
-- (b) Possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
-- (c) Possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
+- (a) take from within the South-East fishery management area a total quantity of hapuku/bass and kingfish exceeding 5; or
+- (b) possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
+- (c) possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
 
 (5) No person may, on any day,—
 
-- (a) Take from within the South-East Fishery Management Area more than 3 kingfish; or
-- (b) Possess more than 3 kingfish in that area; or
-- (c) Possess more than 3 kingfish taken from within that area.
+- (a) take from within the South-East fishery management area more than 3 kingfish; or
+- (b) possess more than 3 kingfish in that area; or
+- (c) possess more than 3 kingfish taken from within that area.
 
 (6) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish (as specified in this regulation), but not more than 3 times the daily limit.
 
@@ -530,13 +313,41 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
-- Subclause (1) of the original regulation 3A was amended, as from 1 October 1994, by regulation 2 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1994/186) by substituting the item relating to snapper in the table.
-- Regulation 3A was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
-- Regulation 3A(1) table Red cod: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/29).
-- Subclause (1) was amended, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49) by omitting the item relating to “white pointer”.
-- Subclause (3A) was inserted, as from 14 December 2000, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
-- Subclauses (6) and (7) were inserted, as from 1 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 3A: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
+- Regulation 3A(1) table: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/29).
+- Regulation 3A(1) table: amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49).
+- Regulation 3A(3A): inserted, on 14 December 2000, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
+- Regulation 3A(6): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 3A(7): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+
+</details>
+
+<a id="DLM3293039"></a>
+
+#### 3AB East Otago taiapure: maximum daily number of finfish
+
+(1) No person may, on any day,—
+
+- (a) take more than 10 finfish from the southern part of the East Otago taiapure; or
+- (b) possess more than 10 finfish in the southern part of the East Otago taiapure; or
+- (c) possess more than 10 finfish taken from the southern part of the East Otago taiapure.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the maximum daily number of finfish specified in subclause (1), but not more than 3 times the maximum daily number.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the maximum daily number of finfish.
+
+(4) In this regulation, **southern part of the East Otago taiapure** means the area—
+
+- (a) commencing at the easternmost point of Huriawa Peninsula (at 45°38.40′S and 170°40.47′E); and
+- (b) then proceeding due east to a point (at 45°38.40′S and 170°40.69′E); and
+- (c) then proceeding south-west to Brinns Point (at 45°40.32′S and 170°39.18′E); and
+- (d) then proceeding south-west to a point on Warrington Spit (at 45°43.73′S and 170°36.00′E); and
+- (e) then proceeding south-east to Potato Point (at 45°44.42′S and 170°38.30′E); and
+- (f) then proceeding generally west and north along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3AB: inserted, on 1 October 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
 
 </details>
 
@@ -544,9 +355,9 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3B Minimum set net mesh size
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), the mesh size of any set net used or possessed by any person in the South-East Fishery Management Area shall not be less than the appropriate size specified in the following table:
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, the mesh size of any set net used or possessed by any person in the South-East fishery management area shall not be less than the appropriate size specified in the following table:
 
-| *Species of fish* | *Minimum Set Net Mesh Size (mm)* |
+| **Species of fish** | **Minimum set net mesh size**<br> **(mm)** |
 | --- | --- |
 | Blue moki | 114 |
 | Bluenose | 160 |
@@ -558,7 +369,7 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
+- Regulation 3B: inserted, on 30 September 1993, by regulation 3 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
 
@@ -566,11 +377,11 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 3C Minimum legal size for blue cod
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person shall take from the South-East Fishery Management Area any blue cod that is less than 30 cm in length or possess any blue cod taken from that area that is less than 30 cm in length.
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person shall take from the South-East fishery management area any blue cod that is less than 30 cm in length or possess any blue cod taken from that area that is less than 30 cm in length.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
+- Regulation 3C: inserted, on 30 September 1993, by regulation 3 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
 
@@ -585,15 +396,15 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 (2) No person shall use a set net in the following waters:
 
-- (a) *Upper Otago Harbour:* All those waters of the upper harbour which lie to the north and west of a line from Burns Point (at 45° 53.20′S and 170° 31.60′E) to a point on the low tide training wall (at 45° 52.62′S and 170° 31.70′E); then generally in a northeasterly direction along the low tide training wall to a point (at 45° 50.18′S and 170° 36.08′E); then to Kilgour Point (at 45° 49.96′S and 170° 36.15′E):
-- (b) *Port Chalmers:* All those waters in the lower harbour in the vicinity of Port Chalmers which lie to the west of a line from Back Beach Point (at 45° 49.21′S and 170° 37.67′E), to a beacon (at 45° 49.26′S and 170° 37.92′E); then to the shore at Rocky Point (at 45° 48.35′S and 170° 37.70′E):
+- (a) *upper Otago Harbour*: all those waters of the upper harbour which lie to the north and west of a line from Burns Point (at 45°53.20′S and 170°31.60′E) to a point on the low tide training wall (at 45°52.62′S and 170°31.70′E); then generally in a north-easterly direction along the low tide training wall to a point (at 45°50.18′S and 170°36.08′E); then to Kilgour Point (at 45°49.96′S and 170°36.15′E):
+- (b) *Port Chalmers*: all those waters in the lower harbour in the vicinity of Port Chalmers which lie to the west of a line from Back Beach Point (at 45°49.21′S and 170°37.67′E), to a beacon (at 45°49.26′S and 170°37.92′E); then to the shore at Rocky Point (at 45°48.35′S and 170°37.70′E):
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
-- (e) *Catlins Lake:* All those waters of the Catlins Lake and tributaries running into the Catlins Lake that lie up stream of the main road bridge commencing at a point (at 46° 28.50′S and 169° 45.60′E); then in a southerly direction to 46° 28.60′S and 169° 45.60′E.
+- (e) *Catlins Lake*: all those waters of the Catlins Lake and tributaries running into the Catlins Lake that lie up stream of the main road bridge commencing at a point (at 46°28.50′S and 169°45.60′E); then in a southerly direction to 46°28.60′S and 169°45.60′E.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
+- Regulation 3D: inserted, on 30 September 1993, by regulation 3 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 - Regulation 3D(1)(a): revoked, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 - Regulation 3D(1)(b): revoked, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 - Regulation 3D(2)(c): revoked, on 1 October 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
@@ -609,12 +420,13 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1A) Subclause (1) does not authorise the use of a set net in any part of the East Otago taiapure that is within the area defined in [regulation 6E](#DLM115983).
 
-(2) In this regulation, **East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) to the Fisheries (East Otago Taiapure) Order 1999.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3E: inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md)of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (2007/248).
+- Regulation 3E: inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (SR 2007/248).
 - Regulation 3E(1A): inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
+- Regulation 3E(2): revoked, on 1 October 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
 
 </details>
 
@@ -624,10 +436,10 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 No person shall use any net, other than a fyke net, for taking finfish in the following waters:
 
-- (a) The Kaiapoi River or its tributaries upstream from the Williams Street Bridge:
-- (b) Between the 1st day of February and the 30th day of April (both days inclusive) in any one year,—
-  - (i) The Kaiapoi River or its tributaries downstream from the Williams Street Bridge:
-  - (ii) That part of the Waimakariri River lying within straight lines drawn from the site of a white post on the north bank of the Waimakariri River 200m downstream of the mouth of the Kaiapoi River, to the site of a white post on the south bank of the Waimakariri River; then by straight line to the site of a white post on the north bank of the Waimakariri River 200m upstream of the mouth of the Kaiapoi River (the post on the south bank being situated approximately midway between the two posts on the north bank).
+- (a) the Kaiapoi River or its tributaries upstream from the Williams Street Bridge:
+- (b) between 1 February and 30 April (both days inclusive) in any 1 year,—
+  - (i) the Kaiapoi River or its tributaries downstream from the Williams Street Bridge:
+  - (ii) that part of the Waimakariri River lying within straight lines drawn from the site of a white post on the north bank of the Waimakariri River 200 m downstream of the mouth of the Kaiapoi River, to the site of a white post on the south bank of the Waimakariri River; then by straight line to the site of a white post on the north bank of the Waimakariri River 200 m upstream of the mouth of the Kaiapoi River (the post on the south bank being situated approximately midway between the 2 posts on the north bank).
 
 <a id="DLM115966"></a>
 
@@ -645,7 +457,7 @@ No person shall use any net, other than a fyke net, for taking finfish in the fo
 
 #### 5 Net mesh size restricted at Lake Ellesmere
 
-No person shall use for taking finfish, other than herring, a net having a mesh of less than 100mm in the waters of Lake Ellesmere.
+No person shall use for taking finfish, other than herring, a net having a mesh of less than 100 mm in the waters of Lake Ellesmere.
 
 <a id="DLM115970"></a>
 
@@ -653,21 +465,21 @@ No person shall use for taking finfish, other than herring, a net having a mesh 
 
 (1) No person shall—
 
-- (a) Use any net for taking finfish in any river or stream flowing into Lake Ellesmere other than a net used in accordance with the [Freshwater Fisheries Regulations 1983](../1983/277-freshwater-fisheries-regulations-1983.md#DLM92491), or any District Anglers Notice for the time being in force:
-- (b) Use any net for taking finfish in the waters of Lake Ellesmere lying within an arc of a circle having a radius of 1.2 km around the centre of the mouth of—
-  - (i) The Irwell River:
+- (a) use any net for taking finfish in any river or stream flowing into Lake Ellesmere other than a net used in accordance with the [Freshwater Fisheries Regulations 1983](../1983/277-freshwater-fisheries-regulations-1983.md#DLM92491), or any District Anglers Notice for the time being in force:
+- (b) use any net for taking finfish in the waters of Lake Ellesmere lying within an arc of a circle having a radius of 1.2 km around the centre of the mouth of—
+  - (i) the Irwell River:
   - (ii) Harts Creek:
-  - (iii) The Selwyn River:
+  - (iii) the Selwyn River:
   - (iv) No 2 Drain:
-  - (v) The Halswell River—
+  - (v) the Halswell River—
 
   the points where that circular arc meets the shore of the lake being indicated in each case by posts painted with alternate black and yellow bands, such bands being approximately 30 cm in height, each such post being surmounted by a triangular plate, painted yellow.
 
-(2) For the purposes of this regulation, the mouth of any river or stream shall be the place where the waters of the river or stream meet the waters of the lake and, in any case where a river or stream has more than one mouth, shall include every outlet of the river or stream and the shore of the lake between those outlets.
+(2) For the purposes of this regulation, the mouth of any river or stream shall be the place where the waters of the river or stream meet the waters of the lake and, in any case where a river or stream has more than 1 mouth, shall include every outlet of the river or stream and the shore of the lake between those outlets.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) was amended, as from 1 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274) by omitting the words “Part 5 of the Fisheries Act 1983,”.
+- Regulation 6(1)(a): amended, on 1 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
 
 </details>
 
@@ -675,19 +487,19 @@ No person shall use for taking finfish, other than herring, a net having a mesh 
 
 #### 6A Use of drag nets in Akaroa Harbour and Lyttelton Harbour
 
-(1) Notwithstanding regulation [13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221), a person may use a drag net in the waters specified in subclause [(2)](#DLM115972) of this regulation, or possess a drag net in or adjacent to those waters, if—
+(1) Notwithstanding [regulation 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 (SR 1986/221), a person may use a drag net in the waters specified in subclause (2), or possess a drag net in or adjacent to those waters, if—
 
-- (a) The net length does not exceed 40m; and
-- (b) The total warp length does not exceed 600m.
+- (a) the net length does not exceed 40 m; and
+- (b) the total warp length does not exceed 600 m.
 
-(2) Subclause [(1)](#DLM115972) of this regulation applies to—
+(2) Subclause (1) applies to—
 
-- (a) Those waters lying inside a straight line drawn from the south-eastern extremity of Timutimu Head (otherwise known as Iron Head) (at 43° 54.0′S and 172° 57′E) to the southern extremity of Te Ruahine Point (at 43° 53.3′S and 172° 58.2′E):
-- (b) Those waters lying inside a straight line drawn from Godley Head lighthouse (at 43° 35.4′S and 172° 48.5′E) to Adderley Head (at 43° 35′S and 172° 49.7′E).
+- (a) those waters lying inside a straight line drawn from the south-eastern extremity of Timutimu Head (otherwise known as Iron Head) (at 43°54.0′S and 172°57′E) to the southern extremity of Te Ruahine Point (at 43°53.3′S and 172°58.2′E):
+- (b) those waters lying inside a straight line drawn from Godley Head lighthouse (at 43°35.4′S and 172°48.5′E) to Adderley Head (at 43°35′S and 172°49.7′E).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 6A and 6B were inserted by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1989/354).
+- Regulation 6A: inserted, on 14 December 1989, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1989/354).
 
 </details>
 
@@ -697,13 +509,14 @@ No person shall use for taking finfish, other than herring, a net having a mesh 
 
 No person shall—
 
-- (a) Take any quinnat salmon that is less than 45cm in length from those waters of Otago Harbour that are enclosed by a straight line drawn from Heywards Point (at 45° 45.4′S and 170° 41.4′E) to Taiaroa Head (at 45° 46.5′S and 170° 43.6′E); or
-- (b) Possess any quinnat salmon less than 45cm in length that is taken from those waters.
+- (a) take any quinnat salmon that is less than 45 cm in length from those waters of Otago Harbour that are enclosed by a straight line drawn from Heywards Point (at 45°45.4′S and 170°41.4′E) to Taiaroa Head (at 45°46.5′S and 170°43.6′E); or
+- (b) possess any quinnat salmon less than 45 cm in length that is taken from those waters.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 6A and 6B were inserted by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1989/354).
-- Regulation 6B, paragraphs (a) and (b) were amended by regulation 3 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59) by substituting the expression “50cm” for the expression “40cm”, and by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1992/271) by substituting the expression “45cm” for the expression “50cm” in both paragraphs.
+- Regulation 6B: inserted, on 14 December 1989, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1989/354).
+- Regulation 6B(a): amended, on 22 October 1992, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1992/271).
+- Regulation 6B(b): amended, on 22 October 1992, by regulation 2 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1992/271).
 
 </details>
 
@@ -781,6 +594,90 @@ No person may—
 
 </details>
 
+<a id="DLM3293043"></a>
+
+#### 6DB East Otago taiapure: maximum daily number of paua
+
+(1) Despite [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person may, on any day,—
+
+- (a) take more than 5 paua from the East Otago taiapure; or
+- (b) possess more than 5 paua in the East Otago taiapure; or
+- (c) possess more than 5 paua taken from the East Otago taiapure.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the maximum daily number of paua specified in subclause (1), but not more than 3 times the maximum daily number.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the maximum daily number of paua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6DB: inserted, on 1 October 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+
+</details>
+
+<a id="DLM3293044"></a>
+
+#### 6DC East Otago taiapure: maximum daily number of kina
+
+(1) Despite [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person may, on any day,—
+
+- (a) take more than 10 kina from the East Otago taiapure; or
+- (b) possess more than 10 kina in the East Otago taiapure; or
+- (c) possess more than 10 kina taken from the East Otago taiapure.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the maximum daily number of kina specified in subclause (1), but not more than 3 times the maximum daily number.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the maximum daily number of kina.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6DC: inserted, on 1 October 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+
+</details>
+
+<a id="DLM3293045"></a>
+
+#### 6DD East Otago taiapure: maximum daily number of shellfish
+
+(1) No person may, on any day,—
+
+- (a) take more than 50 shellfish from the East Otago taiapure; or
+- (b) possess more than 50 shellfish in the East Otago taiapure; or
+- (c) possess more than 50 shellfish taken from the East Otago taiapure.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the maximum daily number of shellfish specified in subclause (1), but not more than 3 times the maximum daily number.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the maximum daily number of shellfish.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6DD: inserted, on 1 October 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+
+</details>
+
+<a id="DLM3293046"></a>
+
+#### 6DE East Otago taiapure: taking of paua prohibited in Huriawa Peninsula area for 2-year period
+
+(1) No person may, during the period 1 October 2010 to 30 September 2012 (both dates inclusive),—
+
+- (a) take any paua from the Huriawa Peninsula area; or
+- (b) possess any paua in the Huriawa Peninsula area; or
+- (c) possess any paua that has been taken from the Huriawa Peninsula area.
+
+(2) In this regulation, **Huriawa Peninsula area** means the area—
+
+- (a) commencing at a point on the mean high-water mark (at 45°38.44′S and 170°39.81′E); and
+- (b) then proceeding north-west to a point 50 m offshore (at 45°38.41′S and 170°39.80′E); and
+- (c) then proceeding generally east then west around the Huriawa Peninsula along a line every point of which is 50 m from the mean high-water mark to a point offshore that is 50 m south of the mean high-water mark (at 45°38.57′S and 170°39.78′E); and
+- (d) then proceeding north-west to a point (at 45°38.54′S and 170°39.77′E); and
+- (e) then proceeding generally east then west along the mean high-water mark around the Huriawa Peninsula to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6DE: inserted, on 1 October 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+
+</details>
+
 <a id="DLM115983"></a>
 
 #### 6E Set net fishing prohibited in certain area from Clarence Point to Slope Point
@@ -832,7 +729,7 @@ No person may—
 - (41) then follows a line in a generally southerly direction by the mean high-water mark to the eastern side of Haldane Estuary (at 46°39.52′S and 169°02.37′E); and
 - (42) then proceeds in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); and
 - (43) then follows a line in a generally southerly direction by the mean high-water mark to Slope Point (at 46°40.50′S and 169°00.00′E); and
-- (44) then proceeds 4 nautical miles in a south-easterly direction along the South-East Fishery Management Area boundary from Slope Point to a point (at 46°44.36′S and 169°03.57′E); and
+- (44) then proceeds 4 nautical miles in a south-easterly direction along the South-East fishery management area boundary from Slope Point to a point (at 46°44.36′S and 169°03.57′E); and
 - (45) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.74′E); and
 - (46) then proceeds west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
@@ -884,11 +781,11 @@ No person may—
 
 #### 6F Taking and possession of red coral prohibited
 
-No person shall take any red coral from the South-East Fishery Management Area or possess any red coral taken from that area.
+No person shall take any red coral from the South-East fishery management area or possess any red coral taken from that area.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 6C to 6F were inserted by regulation 4 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
+- Regulation 6F: inserted, on 9 May 1991, by regulation 4 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
 
 </details>
 
@@ -896,11 +793,11 @@ No person shall take any red coral from the South-East Fishery Management Area o
 
 #### 6G Drag netting prohibited in Catlins River
 
-No person shall use a dragnet in the waters of the Catlins Lake described in regulation [3D(2)(e)](#DLM115963) of these regulations.
+No person shall use a dragnet in the waters of the Catlins Lake described in [regulation 3D(2)(e)](#DLM115963).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6G was inserted by regulation 4 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 6G: inserted, on 30 September 1993, by regulation 4 of the Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
 
@@ -914,8 +811,7 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was substituted, as from 23 October 1996, by regulation 2 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 7 (SR 1996/271).
-- Regulation 7 was further substituted, as from 4 December 1997, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/286-fisheries-south-east-area-amateur-fishing-amendment-regulations-1997.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1997 (SR 1997/286).
+- Regulation 7: substituted, on 4 December 1997, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/286-fisheries-south-east-area-amateur-fishing-amendment-regulations-1997.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1997 (SR 1997/286).
 
 </details>
 
@@ -925,9 +821,7 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7A was inserted, as from 30 November 1995, by regulation 3 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/237).
-- Subclause (1) was substituted, as from 5 November 1998, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/301-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-1998.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/301).
-- Regulation 7A was revoked, as from 21 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332).
+- Regulation 7A: revoked, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332).
 
 </details>
 
@@ -939,18 +833,19 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 (1) No person may—
 
-- (a) Take any rock lobster from the waters of the Chatham Islands rock lobster fishery during the months of March and April in any year; or
-- (b) Fish using any rock lobster pot in those waters during those months; or
-- (c) Be in possession of any rock lobster that is taken from those waters during those months.
+- (a) take any rock lobster from the waters of the Chatham Islands rock lobster fishery during the months of March and April in any year; or
+- (b) fish using any rock lobster pot in those waters during those months; or
+- (c) be in possession of any rock lobster that is taken from those waters during those months.
 
-(2) A person contravenes this subclause if the person, in taking or being in possession of rock lobsters in breach of subclause [(1)](#DLM115997), takes or is in possession of not more than 6 rock lobsters.
+(2) A person contravenes this subclause if the person, in taking or being in possession of rock lobsters in breach of subclause (1), takes or is in possession of not more than 6 rock lobsters.
 
-(3) A person contravenes this subclause if the person, in taking or being in possession of rock lobsters in breach of subclause [(1)](#DLM115997), takes or is in possession of more than 6 rock lobsters.
+(3) A person contravenes this subclause if the person, in taking or being in possession of rock lobsters in breach of subclause (1), takes or is in possession of more than 6 rock lobsters.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7B was inserted, as from 1 March 1998, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
-- Subclauses (2) and (3) were inserted, as from 1 October 2001, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 7B: inserted, on 1 March 1998, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998 (SR 1998/27).
+- Regulation 7B(2): added, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 7B(3): added, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
 
 </details>
 
@@ -958,13 +853,13 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 #### 7C Handgathering of dredge oysters
 
-(1) Despite regulations [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) and [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), any person may take dredge oysters from the waters of the South-East (Coast) Fishery Management Area (excluding the waters surrounding the Chatham Islands) at any time by the method of handgathering, without limit as to size or season, and may possess any dredge oysters so taken.
+(1) Despite [regulations 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) and [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, any person may take dredge oysters from the waters of the South-East (Coast) fishery management area (excluding the waters surrounding the Chatham Islands) at any time by the method of handgathering, without limit as to size or season, and may possess any dredge oysters so taken.
 
 (2) In this regulation, **dredge oyster** means a shellfish of the species *Tiostrea chilensis*.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7C was inserted, as from 5 November 1998, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/301-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-1998.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 1998 (SR 1998/301).
+- Regulation 7C: inserted, on 5 November 1998, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/301-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-1998.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 1998 (SR 1998/301).
 
 </details>
 
@@ -972,19 +867,23 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 #### 8 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(6)](#DLM115950), [3B to 6B](#DLM115958), [6C(4)](#DLM115977), [6D](#DLM115980), [6DA](#DLM2418332), [6F to 7](#DLM115985), or [7B(1)(b)](#DLM115997) or [(2)](#DLM115997).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(6)](#DLM115950), [3AB(2)](#DLM3293039), [3B to 6B](#DLM115958), [6C(4)](#DLM115977), [6D](#DLM115980), [6DA](#DLM2418332), [6DB(2)](#DLM3293043), [6DC(2)](#DLM3293044), [6DD(2)](#DLM3293045), [6DE](#DLM3293046), [6F to 7](#DLM115985), or [7B(1)(b) or (2)](#DLM115997).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with any of regulations [3A(7)](#DLM115950), [6C(5)](#DLM115977), [6E](#DLM115983), or [7B(3)](#DLM115997).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with any of [regulations 3A(7)](#DLM115950), [3AB(3)](#DLM3293039), [6C(5)](#DLM115977), [6DB(3)](#DLM3293043), [6DC(3)](#DLM3293044), [6DD(3)](#DLM3293045), [6E](#DLM115983), or [7B(3)](#DLM115997).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 8: substituted, on 1 October 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 8(1): amended, on 1 October 2010, by [regulation 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+- Regulation 8(1): amended, on 1 October 2010, by [regulation 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
 - Regulation 8(1): amended, on 1 October 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
-- Regulation 8(1): amended, on 20 November 2008, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/408-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-3-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/408).
+- Regulation 8(1): amended, on 20 November 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/408-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-3-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/408).
 - Regulation 8(1): amended, on 1 October 2008, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
-- Subclause (1) was amended, as from 21 October 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332) by substituting the expression “7” for the expression “7A”.
+- Regulation 8(1): amended, on 21 October 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332).
+- Regulation 8(2): amended, on 1 October 2010, by [regulation 8(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
+- Regulation 8(2): amended, on 1 October 2010, by [regulation 8(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/299).
 - Regulation 8(2): amended, on 1 October 2009, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
 - Regulation 8(2): amended, on 1 October 2008, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
@@ -1000,7 +899,7 @@ The Fisheries (Christchurch Amateur Fishing) Notice 1983 (SR 1983/305) and the F
 
 ## Schedule Onawe Peninsula marine area
 
-r3
+[r 3](#DLM115802)
 
 <details><summary>Amendment history</summary>
 
@@ -1011,15 +910,13 @@ r3
 All the marine and estuarine waters surrounding Onawe Peninsula in Akaroa Harbour that are enclosed by a line—
 
 - (a) commencing at a point east of the southernmost point of Onawe Flat Road on the eastern coast of Onawe Peninsula at 43°45.79′S and 172°55.63′E; then
-- (b) proceeding in a north-easterly direction for 50m to a point at 43°45.78′S and 172°55.67′E; then
-- (c) proceeding south and then north along a line every point of which is 50m from the mean high-water springs mark of Onawe Peninsula to a point 50m off the coast on the western side of the peninsula at 43°45.82′S and 172°55.54′E; then
-- (d) proceeding in a north-easterly direction for 50m to a point south-west of the most southern point of Onawe Flat Road on the western coast of Onawe Peninsula at 43°45.80′S and 172°55.58′E.
+- (b) proceeding in a north-easterly direction for 50 m to a point at 43°45.78′S and 172°55.67′E; then
+- (c) proceeding south and then north along a line every point of which is 50 m from the mean high-water springs mark of Onawe Peninsula to a point 50 m off the coast on the western side of the peninsula at 43°45.82′S and 172°55.54′E; then
+- (d) proceeding in a north-easterly direction for 50 m to a point south-west of the most southern point of Onawe Flat Road on the western coast of Onawe Peninsula at 43°45.80′S and 172°55.58′E.
 
-P G MILLEN,
+P G Millen,<br>Clerk of the Executive Council.
 
-Clerk of the Executive Council.
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1027,15 +924,48 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/299-fisheries-south-east-area-amateur-fishing-amendment-regulations-2010.md) (SR 2010/299)
 
 [Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) (SR 2009/249)
 
@@ -1048,3 +978,31 @@ This eprint has not been officialised. For more information about officialisatio
 [Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) (SR 2008/29)
 
 Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (SR 2007/248)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) (SR 2007/49)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) (SR 2004/332)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) (SR 2001/274)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) (SR 2000/241)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) (SR 1999/182)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/301-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-1998.md) (SR 1998/301)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/27-fisheries-south-east-area-amateur-fishing-amendment-regulations-1998.md) (SR 1998/27)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/286-fisheries-south-east-area-amateur-fishing-amendment-regulations-1997.md) (SR 1997/286)
+
+Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/237)
+
+Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1992/271)
+
+Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59)
+
+Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1989/354)
