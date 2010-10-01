@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -20,7 +20,7 @@ Michael Hardie Boys, Governor-General
 
 At Wellington this 21st day of September 1998
 
-Present:<br> The Right Hon Jenny Shipley presiding in Council
+Present:<br>The Right Hon Jenny Shipley presiding in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -564,12 +564,17 @@ SR 1991/295 rr 34, 36
     - (B) is ordinarily resident in New Zealand; and
     - (C) has resided in New Zealand for at least 2 years; or
   - (iii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand for at least 2 years (other than as a consequence of being a citizen of a country to which paragraph (ii)(A) applies); or
-  - (iv) satisfies the chief executive that he or she is a refugee and is entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand; and
+  - (iv) satisfies the chief executive that he or she is a refugee and is entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand; or
+  - (v) satisfies the chief executive that he or she is entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
+    - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) as a refugee; and
+    - (B) held a residence permit issued under that Act; and
 - (b) makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) either—
   - (i) is enrolled in a full-time course at a tertiary provider or secondary school and meets the attendance and performance requirements of that provider or school for tuition; or
   - (ii) is approved to study overseas under [regulation 26](#DLM260367); or
   - (iii) is approved to study in a part-time course under subclause (2).
+
+(1A) Subclause (1)(a)(v) is subject to [regulation 47A(a)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
 
 (2) An allowance continued by [regulation 3(a) to (e)](#DLM259987) may be paid to every student enrolled, or intending to enrol, in a course that is less than a full-time course, who would otherwise be eligible for such allowance, if—
 
@@ -592,6 +597,9 @@ SR 1991/295 rr 9, 22(3)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1)(a)(iv): amended, on 1 October 2010, by [regulation 4(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1)(a)(v): added, on 1 October 2010, by [regulation 4(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 
@@ -599,9 +607,9 @@ SR 1991/295 rr 9, 22(3)
 
 <a id="DLM260340"></a>
 
-#### 13 Student not eligible for certain allowances where student or spouse or partner receiving social security payments
+#### 13 Student not eligible for certain allowances where student or spouse or partner receiving social security payments, New Zealand superannuation, or veteran's pension
 
-No student is eligible for an allowance continued by [regulation 3(a) to (c)](#DLM259987) while that student or that student's spouse or partner is receiving any of the following benefits under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+(1) No student is eligible for an allowance continued by [regulation 3(a) to (c)](#DLM259987) while that student or that student's spouse or partner is receiving any of the following benefits under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
 - (a) a sickness benefit:
 - (ab) an unemployment benefit:
@@ -611,14 +619,24 @@ No student is eligible for an allowance continued by [regulation 3(a) to (c)](#D
 - (e) an invalid's benefit:
 - (f) a widow's benefit.
 
+(2) No student is eligible for an allowance continued by [regulation 3](#DLM259987) while that student or that student's spouse or partner is receiving either or both of the following:
+
+- (a) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
+- (b) a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).
+
+(3) Subclause (2) is subject to [regulation 47A(b)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+
 SR 1991/295 r 19
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13 heading: amended, on 1 October 2010, by [regulation 6(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 13 heading: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 13: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 13(a): substituted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
-- Regulation 13(ab): inserted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 13(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 13(1)(a): substituted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 13(1)(ab): inserted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 13(2): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 13(3): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
 </details>
 
@@ -683,6 +701,8 @@ SR 1991/295 r 24
 
 (1) Every student who is eligible for a basic grant or an independent circumstances grant, and has not lost that eligibility, must be paid the appropriate amount calculated under [Schedule 2](#DLM260819), unless that schedule provides that the grant is not payable to the student.
 
+(1A) The rates in [Schedule 2](#DLM260819) (as amended by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) and the [Schedule](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184422) of the Student Allowances Amendment Regulations (No 2) 2010) must be used for any payment on or after 1 October 2010 of an allowance continued by [regulation 3](#DLM259987) (regardless of whether the allowance is one awarded in respect of a course of study commencing before, on, or after 1 October 2010).
+
 (2) *\[Revoked\]*
 
 (3) Every student who is eligible for an accommodation benefit, and has not lost that eligibility, must be paid the appropriate amount determined in accordance with [regulation 24](#DLM260362) and [Schedule 3](#DLM260887).
@@ -692,6 +712,7 @@ SR 1991/295 r 24
 <details><summary>Amendment history</summary>
 
 - Regulation 18(1): amended, on 1 September 2005, by [regulation 11(1)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347855) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Regulation 18(1A): inserted, on 1 October 2010, by [regulation 7](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184410) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 18(2): revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(3)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 
 </details>
@@ -706,42 +727,61 @@ SR 1991/295 r 24
 
 <a id="DLM260357"></a>
 
-#### 20 Maximum period of certain allowances
+#### 20 Maximum periods of allowances
 
-(1) Except in the circumstances described in this regulation and [regulations 21](#DLM260358), [22](#DLM260359), and [30(3)](#DLM260378), no student is entitled to receive an allowance continued by [regulation 3(a) to (c)](#DLM259987) for more than 200 weeks.
+(1) No student is entitled (except in the circumstances described in this regulation and in [regulations 21](#DLM260358), [22](#DLM260359), and [30(3)](#DLM260378)) to receive for more than the following period allowances continued by [regulation 3](#DLM259987):
 
-(2) The period of 200 weeks specified in subclause (1) commences when a student first receives an allowance continued by [regulation 3(a) to (c)](#DLM259987), but does not include any period when no allowance of that type is paid.
+- (a) 92 weeks, if the allowances are for any recognised course or courses of study leading to the completion of any recognised programme or programmes that are a full-time course or courses of secondary instruction:
+- (b) 200 weeks, if the allowances are for any other recognised course or courses of study.
 
-(3) For the purposes of subclauses (1) and (2), the recipient of an allowance continued by [regulation 3(a) to (c)](#DLM259987) is deemed not to have received any payments under it in respect of any course of study if that recipient withdraws from the course before the commencement of his or her final examination period, and, with the consent of the chief executive,—
+(2) The period of 92 weeks specified in subclause (1)(a)—
+
+- (a) commences when a student first receives an allowance continued by [regulation 3](#DLM259987) in respect of the course or courses specified in subclause (1)(a); but
+- (b) does not include any period when no allowance of that type is paid.
+
+(3) The period of 200 weeks specified in subclause (1)(b)—
+
+- (a) commences when a student first receives an allowance continued by [regulation 3](#DLM259987) in respect of the course or courses specified in subclause (1)(b); but
+- (b) does not include any period when no allowance of that type is paid.
+
+(4) For the purposes of subclauses (1) to (3), the recipient of an allowance continued by [regulation 3](#DLM259987) is deemed not to have received any payments under it in respect of a course of study if that recipient withdraws from the course before the commencement of his or her final examination period and, with the chief executive's consent, ensures all payments made to the recipient in respect of the course under the allowance are refunded to the chief executive before the following deadline:
 
 - (a) within 12 months of the commencement of the course, where it is a full academic year long; and
-- (b) before the end of the course, in every other case,—
+- (b) before the end of the course, in every other case.
 
-refunds to the chief executive all payments made to him or her in respect of the course under the allowance.
+(5) No recipient of an allowance continued by [regulation 3](#DLM259987) is entitled to receive, or may receive, despite anything in these regulations, any payments under that allowance in respect of any period during which he or she undertakes paid employment that is recognised as fulfilling part of the requirements of the recognised course of study in respect of which the allowance was awarded.
 
-(4) Despite subclause (2), any period during which a person is paid an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study undertaken at a secondary school or a course declared by the Minister of Education to be a transition course must be disregarded for the purposes of subclauses (1) and (2).
+(6) The period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks specified in subclause (1)(b) must be reduced, for a student who has been paid a basic grant, independent circumstances grant, or accommodation benefit before 1 January 1999, by the number of weeks calculated under [regulation 48](#DLM260813).
 
-(5) Despite subclause (2), any period during which a student receives an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course declared by the chief executive to be a course to which this regulation does not apply must be disregarded for the purposes of subclauses (1) and (2).
+(7) The chief executive may, where he or she considers that in any particular case special circumstances exist, grant a person eligibility for an allowance continued by [regulation 3](#DLM259987) for a period longer than the period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks specified in subclause (1)(b).
 
-(6) Despite anything in these regulations, no recipient of an allowance continued by [regulation 3(a) to (c)](#DLM259987) may receive, or be entitled to receive, any payments under that allowance in respect of any period during which he or she undertakes paid employment, that is recognised as fulfilling part of the requirements of the recognised course of study in respect of which the allowance was awarded.
+(8) Subclauses (1) to (7) are subject to [regulation 47A(c)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
 
-(7) Any student who has been paid a basic grant, independent circumstances grant, or accommodation benefit before 1 January 1999 is entitled to receive an allowance continued by [regulation 3(a) to (c)](#DLM259987) for the period of 200 weeks specified in subclause (1) less the number of weeks calculated in accordance with [regulation 48](#DLM260813).
+<details><summary>Amendment history</summary>
 
-(8) The chief executive may, where he or she considers that in any particular case special circumstances exist, grant a person eligibility for an allowance continued by [regulation 3(a) to (c)](#DLM259987) for a period longer than 200 weeks.
+- Regulation 20: substituted, on 1 October 2010, by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
-(9) For the purposes of ascertaining the maximum period of entitlement of any student to receive an allowance continued by [regulation 3(a) to (c)](#DLM259987), the fact that the student received payments under an A-Bursary or a B-Bursary must be disregarded.
-
-SR 1991/295 r 30
+</details>
 
 <a id="DLM260358"></a>
 
-#### 21 Payment of certain allowances for long programme of study
+#### 21 Payment of certain allowances for long programme of study (other than secondary instruction)
 
-(1) Where, in the opinion of the Minister of Education, the minimum period for the completion of a recognised programme is greater than 200 weeks, the Minister may approve the payment of an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of that programme for a specified period (expressed in weeks) that is, in the Minister's opinion, that minimum period.
+(1) Where, in the opinion of the Minister of Education, the minimum period for the completion of a recognised programme (other than a full-time course of secondary instruction) is greater than 200 weeks, the Minister may approve the payment of an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of that programme for a specified period (expressed in weeks) that is, in the Minister's opinion, that minimum period.
 
 (2) Despite subclause (1), a student may not be paid an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a programme to which subclause (1) applies, on more than 1 occasion.
 
+(3) Subclauses (1) and (2) are subject to [regulation 47A(d)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+
 SR 1991/295 r 11
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21 heading: amended, on 1 October 2010, by [regulation 9(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 21(1): amended, on 1 October 2010, by [regulation 9(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 21(3): added, on 1 October 2010, by [regulation 9(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+
+</details>
 
 <a id="DLM260359"></a>
 
@@ -750,10 +790,10 @@ SR 1991/295 r 11
 (1) The chief executive may approve the payment to a student of an allowance continued by [regulation 3(a) to (c)](#DLM259987) with the effect that the student may receive an allowance of that kind (as an exception to the maximum period of eligibility under [regulation 20(1)](#DLM260357)) for more than 200 weeks if—
 
 - (a) the student has received an allowance of that kind—
-  - (i) in respect of 1 or more recognised programmes; and
-  - (ii) for less than or equal to 200 weeks, or (for example, because of an earlier grant of eligibility or approval under [regulation 20(8)](#DLM260357) or [21](#DLM260358), or this subclause) for more than 200 weeks; and
+  - (i) in respect of 1 or more recognised programmes (other than 1 or more full-time courses of secondary instruction); and
+  - (ii) for less than or equal to 200 weeks, or (for example, because of an earlier grant of eligibility or approval under [regulation 20(6)](#DLM260357) or [21](#DLM260358), or this subclause) for more than 200 weeks; and
 - (b) the payment is—
-  - (i) in respect of a further recognised programme (other than a long programme of study approved by the Minister of Education under [regulation 21](#DLM260358)); and
+  - (i) in respect of a further recognised programme (other than a full-time course of secondary instruction, or a long programme of study approved by the Minister of Education under [regulation 21](#DLM260358)); and
   - (ii) for a specified period (expressed in weeks) that is, in the chief executive's opinion, the minimum period necessary to complete that programme.
 
 (2) Despite subclause (1), a student may not be paid an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a programme to which subclause (1)(b)(i) applies unless—
@@ -761,11 +801,17 @@ SR 1991/295 r 11
 - (a) the chief executive of the Ministry of Education is satisfied that it is in the national interest for the student to undertake the programme for the purposes of retraining for employment; or
 - (b) the chief executive of the Ministry of Education permits payment in any particular case or class of case.
 
+(3) Subclauses (1) and (2) are subject to [regulation 47A(e)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 22 heading: amended, on 3 July 2009, by [regulation 4(1)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
 - Regulation 22(1): substituted, on 3 July 2009, by [regulation 4(2)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
+- Regulation 22(1)(a)(i): amended, on 1 October 2010, by [regulation 10(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 22(1)(a)(ii): amended, on 1 October 2010, by [regulation 10(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 22(1)(b)(i): amended, on 1 October 2010, by [regulation 10(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 22(2): amended, on 3 July 2009, by [regulation 4(3)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
+- Regulation 22(3): added, on 1 October 2010, by [regulation 10(4)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
 </details>
 
@@ -901,7 +947,7 @@ SR 1991/295 r 26
 
 <a id="DLM260378"></a>
 
-#### 30 Suspension of certain allowances for failure of full-time course of study
+#### 30 Suspension of certain allowances for failure of full-time course of study (other than secondary instruction)
 
 (1) Subject to [regulations 12(2)](#DLM260337) and [17](#DLM260350) and this regulation, an allowance continued by [regulation 3(a) to (e)](#DLM259987) must be suspended if the amount of work (if any) passed by the recipient in the most recent course of study for which an allowance was paid (the **relevant course**) was, in the opinion of the chief executive, equivalent to half of or less than half of a full-time course.
 
@@ -912,7 +958,7 @@ SR 1991/295 r 26
 
 the chief executive may direct that that allowance should not be suspended despite the amount of work the recipient has passed in the relevant course; and, in that case, that allowance may not be suspended merely because of the work passed by that recipient in the relevant course.
 
-(3) Where the chief executive gives a direction under subclause (2), the chief executive may also direct that the recipient of the allowance concerned may receive payments under that allowance for such further period as the chief executive specifies which may exceed the maximum period of eligibility for an allowance continued by [regulation 3(a) to (c)](#DLM259987), allowed under [regulation 20](#DLM260357).
+(3) Where the chief executive gives a direction under subclause (2), the chief executive may also direct that the recipient of the allowance concerned may receive payments under that allowance for such further period as the chief executive specifies which may exceed the maximum period of eligibility for an allowance continued by [regulation 3(a) to (c)](#DLM259987), allowed under [regulation 20(1)(b)](#DLM260357).
 
 (4) Nothing in this regulation applies to secondary students.
 
@@ -920,9 +966,11 @@ SR 1991/295 r 31
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30 heading: amended, on 1 October 2010, by [regulation 11(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184415) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 30(1): amended, on 19 January 2007, by [regulation 6(1)(a)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
 - Regulation 30(1): amended, on 19 January 2007, by [regulation 6(1)(b)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
 - Regulation 30(2): amended, on 19 January 2007, by [regulation 6(2)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
+- Regulation 30(3): amended, on 1 October 2010, by [regulation 11(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184415) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
 </details>
 
@@ -956,11 +1004,20 @@ SR 1991/295 r 32
 - (b) before postponing that course he or she had successfully completed work that is, in the opinion of the chief executive, equivalent to at least more than half of that part of the work of the course of study that was offered before that postponement and in respect of which the allowance concerned was awarded; and
 - (c) that recipient resumes the course of study concerned at approximately the same point at a subsequent time and at a similar point in the course at which it was postponed,—
 
-then, only the weeks that the student was attending the course count as part of the maximum period of eligibility for an allowance continued by [regulation 3(a) to (c)](#DLM259987), allowed under [regulation 20](#DLM260357).
+then, only the weeks that the student was attending the course count as part of the maximum period of eligibility for an allowance continued by [regulation 3(a) to (c)](#DLM259987), allowed under [regulation 20(1)(a)](#DLM260357) or, if applicable, 20(1)(b).
+
+(1A) Subclause (1) is subject to [regulation 47A(f)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
 
 (2) Nothing in subclause (1) entitles the recipient of an allowance continued by [regulation 3(a) to (c)](#DLM259987) which is awarded in respect of a course of study postponed under that subclause to be paid that allowance for any period between the postponement of that course and its resumption.
 
 SR 1991/295 r 33
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 1 October 2010, by [regulation 12(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184416) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 33(1A): inserted, on 1 October 2010, by [regulation 12(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184416) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+
+</details>
 
 <a id="DLM260386"></a>
 
@@ -1225,6 +1282,25 @@ if the chief executive is satisfied that the applicant has directly or indirectl
 
 SR 1991/295 r 51
 
+<a id="DLM3279238"></a>
+
+#### 47A Applications on or after 1 October 2010 for allowances for courses commencing before 1 January 2011
+
+An application made on or after 1 October 2010 for an allowance in respect of a course of study commencing before 1 January 2011, despite any other provision of these regulations to the contrary,—
+
+- (a) is not subject to [regulation 12(1)(a)(v)](#DLM260337) but is subject to regulation 12(1)(a) as in force immediately before it was amended by [regulation 4](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (b) is not subject to [regulation 13(2)](#DLM260340) but is subject to regulation 13 as in force immediately before it was amended by [regulation 6](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (c) is not subject to [regulation 20(1)](#DLM260357) to (7) but is subject to the regulation 20 revoked on 1 October 2010 by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (d) is not subject to [regulation 21(1)](#DLM260358) and (2) but is subject to regulation 21 as in force immediately before it was amended by [regulation 9](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (e) is not subject to [regulation 22(1)](#DLM260359) and (2) but is subject to regulation 22 as in force immediately before it was amended by [regulation 10](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (f) is not subject to [regulation 33(1)](#DLM260385) but is subject to regulation 33(1) as in force immediately before it was amended by [regulation 12](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184416) of the Student Allowances Amendment Regulations (No 2) 2010.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47A: inserted, on 1 October 2010, by [regulation 13](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184417) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+
+</details>
+
 <a id="DLM260813"></a>
 
 #### 48 Previous allowances
@@ -1294,12 +1370,12 @@ SR 1991/295 r 52
 
 (1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $391.56.
 
-| **Item** | **Circumstances** | **Value**<br>**($)** |
+| **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 380.55 |
-| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has 1 or more supported children | 322.98 |
-| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 221.85 |
-| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 184.87 |
+| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 369.30 |
+| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has 1 or more supported children | 314.17 |
+| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 216.89 |
+| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 180.74 |
 
 (2) However, if the student's personal income exceeds $195.78 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1309,7 +1385,7 @@ SR 1991/295 r 52
 
 - Schedule 2 clause 1 heading: amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
 - Schedule 2 clause 1(1): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
-- Schedule 2 clause 1(1) table: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
+- Schedule 2 clause 1(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Schedule 2 clause 1(2): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
 - Schedule 2 clause 1(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
@@ -1321,10 +1397,10 @@ SR 1991/295 r 52
 
 (1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $391.56.
 
-| **Item** | **Circumstances** | **Value**<br>**($)** |
+| **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student is not living with his or her spouse or partner | 119.39 |
-| 2 | The student is living with his or her spouse or partner | 80.15 |
+| 1 | The student is not living with his or her spouse or partner | 116.73 |
+| 2 | The student is living with his or her spouse or partner | 78.36 |
 
 (2) However, if the student's personal income exceeds $195.78 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1336,7 +1412,7 @@ SR 1991/295 r 52
 
 - Schedule 2 clause 2 heading: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
 - Schedule 2 clause 2(1): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
-- Schedule 2 clause 2(1) table: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
+- Schedule 2 clause 2(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Schedule 2 clause 2(2): amended, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 2(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 2(3): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
@@ -1359,13 +1435,13 @@ SR 1991/295 r 52
 
 (1) The table sets out the value of a basic grant payable for a week to a single student.
 
-| **Item** | **Circumstances** | **Value**<br>**($)** |
+| **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student has 1 or more supported children | 322.98 |
-| 2 | The student is 24 or older, childless, and not living in a parental home | 221.85 |
-| 3 | The student is 24 or older, childless, and living in a parental home | 177.47 |
-| 4 | The student is under 24, childless, and not living in a parental home | 184.87 |
-| 5 | The student is under 24, childless, and living in a parental home | 147.90 |
+| 1 | The student has 1 or more supported children | 314.17 |
+| 2 | The student is 24 or older, childless, and not living in a parental home | 216.89 |
+| 3 | The student is 24 or older, childless, and living in a parental home | 173.51 |
+| 4 | The student is under 24, childless, and not living in a parental home | 180.74 |
+| 5 | The student is under 24, childless, and living in a parental home | 144.59 |
 
 (2) However, if the student's personal income exceeds $195.78 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1381,7 +1457,7 @@ SR 1991/295 r 52
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3(1) table: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
+- Schedule 2 clause 3(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Schedule 2 clause 3(2): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
 - Schedule 2 clause 3(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 3(3): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
@@ -1407,7 +1483,7 @@ SR 1991/295 r 52
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $184.87.
+(1) The value of an independent circumstances grant payable for a week to a student is $180.74.
 
 (2) However, if the student's personal income exceeds $195.78 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
@@ -1415,7 +1491,7 @@ SR 1991/295 r 52
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4(1): substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
+- Schedule 2 clause 4(1): substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Schedule 2 clause 4(2): amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
 - Schedule 2 clause 4(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
@@ -1588,7 +1664,7 @@ Date of notification in *Gazette*: 28 August 2008.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1600,7 +1676,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1628,6 +1704,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Allowances Amendment Regulations (No 2) 2010](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184400) (SR 2010/291)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
