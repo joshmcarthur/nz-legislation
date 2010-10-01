@@ -10,9 +10,9 @@ gazetted: "1995-10-26"
 
 # Citizens Initiated Referenda Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/227/en/1996-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/227/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 1996
+**Version as at:** 1 October 2010
 
 Catherine A Tizard, Governor-General
 
@@ -86,13 +86,13 @@ Every voting paper issued for an indicative referendum shall be in [form 1](#DLM
 
 #### 6 Declaration by polling officer or scrutineer
 
-In relation to an indicative referendum, a declaration in [form 2](#DLM207128) of the Schedule shall be used instead of a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Electoral Act 1993.
+In relation to an indicative referendum, a declaration in [form 2](#DLM207128) of the Schedule  shall be used instead of a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Electoral Act 1993.
 
 <a id="DLM207124"></a>
 
 #### 7 Information in relation to indicative referendum
 
-(1) The Chief Electoral Officer shall print and forward to each Returning Officer before polling day such information sheets and other material as the Chief Electoral Officer considers appropriate about—
+(1) The Electoral Commission must print and forward to each Returning Officer before polling day such information sheets and other material as the Electoral Commission considers appropriate about—
 
 - (a) the precise question to be put to voters in the indicative referendum; and
 - (b) the method of voting at the indicative referendum on the question referred to in paragraph (a); and
@@ -100,7 +100,14 @@ In relation to an indicative referendum, a declaration in [form 2](#DLM207128) o
 
 (2) The information sheets and other material forwarded under subclause (1) shall be forwarded to each Returning Officer in such quantities as to enable every elector who wishes to do so to inspect those information sheets and that material before casting a vote.
 
-(3) Nothing in subclause (1) limits the power of the Chief Electoral Officer to print, publish, advertise, distribute, or exhibit such information sheets and other material about the indicative referendum as the Chief Electoral Officer considers appropriate.
+(3) Nothing in subclause (1) limits the power of the Electoral Commission to print, publish, advertise, distribute, or exhibit such information sheets and other material about the indicative referendum as the Electoral Commission considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 7(3): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
 
 <a id="DLM207125"></a>
 
@@ -163,7 +170,7 @@ Date of notification in *Gazette*: 26 October 1995.
 
 ### 1 General
 
-This is a reprint of the Citizens Initiated Referenda Regulations 1995. The reprint incorporates all the amendments to the regulations as at 10 May 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizens Initiated Referenda Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -203,5 +210,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2010 (2010 No 26): [regulation 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790), (2)(c)
 
 Citizens Initiated Referenda Regulations 1995, Amendment No 1 (SR 1996/94): regulation 2
