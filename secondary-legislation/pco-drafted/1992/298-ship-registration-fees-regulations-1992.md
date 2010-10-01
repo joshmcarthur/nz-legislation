@@ -10,17 +10,27 @@ gazetted: "1992-10-22"
 
 # Ship Registration (Fees) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/298/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/298/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 1 October 2010
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Thomas Eichelbaum, Administrator of the Government
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Transport.
+At Wellington this 19th day of October 1992
 
-PURSUANT to section [87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>The Hon Paul East presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Transport.
+
+Pursuant to [section 87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the Ship Registration Act 1992, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM167168"></a>
 
@@ -36,22 +46,15 @@ PURSUANT to section [87](../../../act/public/1992/89-ship-registration-act-1992.
 
 In these regulations, unless the context otherwise requires,—
 
-**The Act** means the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
+**the Act** means the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
-**Director** means the Director of Maritime New Zealand; and includes the deputy of the Director
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 20(2) Maritime Transport Act 1993 (1993 No 89).
-- Director: this definition was amended, as from 1 July 2005, by section [11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words “Maritime New Zealand” for the words “Maritime Safety”. *See* sections [11](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
-
-</details>
-
-**Secretary**
+**Director** means the Director of Maritime New Zealand; and includes the deputy of the Director.
 
 <details><summary>Amendment history</summary>
 
-- Secretary: this definition was revoked, as from 20 August 1993, by section 20(2) Maritime Transport Act 1993 (1993 No 89).
+- Regulation 2 **Director**: added, on 20 August 1993, by section 20(2) of the Maritime Transport Act 1993 (1993 No 89).
+- Regulation 2 **Director**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Regulation 2 **Secretary**: revoked, on 20 August 1993, by section 20(2) of the Maritime Transport Act 1993 (1993 No 89).
 
 </details>
 
@@ -59,7 +62,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Fees
 
-(1) There shall be paid for the issue of the documents specified in the [Schedule](#DLM167183) to these regulations, and for the other matters specified in the Schedule, the fees specified in that Schedule.
+(1) There shall be paid for the issue of the documents specified in the [Schedule](#DLM167183), and for the other matters specified in the Schedule, the fees specified in that schedule.
 
 (2) The fees set out in—
 
@@ -78,12 +81,12 @@ In these regulations, unless the context otherwise requires,—
 
 The Director may authorise the refund or waiver of any fee, in whole or in part, where the ship in respect of which the fee is payable—
 
-- (a) Is operated principally for training purposes on a national basis by an incorporated society or a charitable trust; or
-- (b) Is operated principally for search and rescue purposes.
+- (a) is operated principally for training purposes on a national basis by an incorporated society or a charitable trust; or
+- (b) is operated principally for search and rescue purposes.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4 was substituted, as from 20th August 1993, by section 20(2) Maritime Transport Act 1993 (1993 No 89).
+- Regulation 4: substituted, on 20 August 1993, by section 20(2) of the Maritime Transport Act 1993 (1993 No 89).
 
 </details>
 
@@ -91,18 +94,23 @@ The Director may authorise the refund or waiver of any fee, in whole or in part,
 
 #### 5 Fees inclusive of goods and services tax
 
-The fees prescribed by these regulations are inclusive of goods and services tax at the rate of 12.5 percent payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+The fees prescribed by these regulations are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/284-ship-registration-fees-amendment-regulations-2010.md) of the Ship Registration (Fees) Amendment Regulations 2010 (SR 2010/284).
+
+</details>
 
 <a id="DLM167183"></a>
 
 ## Schedule Ship registration pricing
 
-r [3](#DLM167179)
+[r 3](#DLM167179)
 
 <details><summary>Amendment history</summary>
 
 - Schedule: substituted, on 1 November 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/321-ship-registration-fees-amendment-regulations-2008.md) of the Ship Registration (Fees) Amendment Regulations 2008 (SR 2008/321).
-- The Schedule was substituted, as from 11 January 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) Ship Registration (Fees) Amendment Regulations 2000 (SR 2000/270).
 
 </details>
 
@@ -115,7 +123,7 @@ r [3](#DLM167179)
 | Initial registry or re-registry—existing ship not exceeding 24 m | 1,495 | 1,794 |
 | Initial registry—demise charter ship | 1,780 | 2,135 |
 | Provisional certificate of registry | 712 | 855 |
-| Exemption from Part A registration ([s6(3)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275942) of the Ship Registration Act 1992) | 698 | 837 |
+| Exemption from Part A registration ([s 6(3)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275942) of the Ship Registration Act 1992) | 698 | 837 |
 | Temporary pass | 498 | 599 |
 | Transfer of ship or shares in a ship | 428 | 513 |
 | Transmission of ship or share in a ship by operation of law | 428 | 513 |
@@ -151,19 +159,7 @@ r [3](#DLM167179)
 | Computer printout of registration details | 71 | 86 |
 | Inspection of the Register | 35 | 41 |
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
-
-<a id="DLM167187"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force 28 days after the date of their notification in the *Gazette*, prescribe fees payable under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026).
-
-The new fees replace fees formerly specified in Part 6 of the Shipping (Fees) Regulations 1990.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -173,12 +169,51 @@ Date of notification in *Gazette*: 22 October 1992.
 
 ### 1 General
 
-This is an eprint of the Ship Registration (Fees) Regulations 1992. It incorporates all the amendments to the regulations as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Ship Registration (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Ship Registration (Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/284-ship-registration-fees-amendment-regulations-2010.md) (SR 2010/284)
 
 [Ship Registration (Fees) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/321-ship-registration-fees-amendment-regulations-2008.md) (SR 2008/321)
+
+Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
+
+Maritime Transport Act 1993 (1993 No 89): section 20(2)
