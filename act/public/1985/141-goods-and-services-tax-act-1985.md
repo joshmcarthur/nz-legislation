@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 1 October 2010
 
 **Assent:** 3 December 1985
 
@@ -996,7 +996,7 @@ This Act shall bind the Crown.
 
 #### 8 Imposition of goods and services tax on supply
 
-(1) Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 12.5 percent on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after the 1st day of October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
+(1) Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 15 percent on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after the 1st day of October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
 
 (2) For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident:
 
@@ -1053,6 +1053,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 45(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 8(1): amended, on 1 July 1989, by section 15(1) of the Finance Act 1989 (1989 No 13).
 - Section 8(2): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(2) proviso: repealed, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -1262,9 +1263,9 @@ Provided further that for the purposes of this subsection, the purchase price of
 
 (5C) Despite subsection (5A), a person who is a party to an arrangement that is not a credit contract but is a credit contract under [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as being a credit contract in relation to the person.
 
-(6) Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that part of that supply were chargeable with tax at the rate of 7.5 percent, be the value of that part of that supply of domestic goods and services:
+(6) Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that part of that supply were chargeable with tax at the rate of 9 percent, be the value of that part of that supply of domestic goods and services:
 
-Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 7.5 percent, be the value of that supply of domestic goods and services.
+Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 9 percent, be the value of that supply of domestic goods and services.
 
 (7) If goods and services are treated by [section 21I(1)](#DLM83958) as being supplied by a person, the consideration in money for the supply is—
 
@@ -1362,7 +1363,9 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 10(5B): inserted, on 1 April 2005, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(5C): inserted, on 1 April 2005, by [section 287(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(6): substituted, on 3 December 1985, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(6): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6): amended, on 1 July 1989, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 10(6) proviso: amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 46(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981086) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(7): substituted, on 18 December 2006, by [section 213(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401652) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 10(7)(a): amended, on 1 April 2008, by [section 272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1736,7 +1739,7 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 
 #### 12 Imposition of goods and services tax on imports
 
-(1) Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 12.5 percent on the importation of goods (not being fine metal) into New Zealand, being goods that are—
+(1) Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 15 percent on the importation of goods (not being fine metal) into New Zealand, being goods that are—
 
 - (a) entered therein, or delivered, for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
 - (b) entered for delivery to a manufacturing area licensed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
@@ -1791,6 +1794,7 @@ by reference to the value of the goods as determined under subsection (2) of thi
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 12(1): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by [section 47(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981087) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods And Services Tax Amendment Act 2001 (2001 No 68).
 - Section 12(4)(c): amended, on 1 October 1996, by [section 53(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 12(4)(c) proviso: amended, by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -2752,6 +2756,21 @@ If a person makes a return that includes a figure for the value of supplies char
 
 </details>
 
+<a id="DLM3295110"></a>
+
+#### 21CB Rate for change of use before 1 October 2010
+
+For a registered person who is treated as supplying goods and services as described in [sections 21](#DLM83898) and [21D](#DLM83936), the rate of goods and services tax used for attributing output tax under [section 21C](#DLM83934) for the supply of those goods and services is the rate that applied for the supply of goods and services immediately before 1 October 2010 if,––
+
+- (a) before 1 October 2010, the goods and services are applied for a purpose other than making taxable supplies; and
+- (b) the registered person chooses to apply this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 21CB: inserted, on 1 October 2010, by [section 48](../2010/27-taxation-budget-measures-act-2010.md#DLM2981088) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
 <a id="DLM83936"></a>
 
 #### 21D Attribution of output tax in contemplation of sale of goods and services
@@ -2809,7 +2828,7 @@ Despite [section 21(1)](#DLM83898), a registered person is not treated as supply
 
 #### 21F Deductions from output tax for goods and services applied for making taxable supplies
 
-(1) For the purpose of this Act, the goods and services referred to in [section 21E](#DLM83938) are treated as being supplied in the taxable period to the person or partnership, and the Commissioner must, to the extent that the goods and services are applied, allow the person or partnership to make a deduction under [section 20(3)](#DLM83479) for the tax fraction of the lesser of—
+(1) For the purpose of this Act, the goods and services referred to in [section 21E](#DLM83938) are treated as being supplied in the taxable period to the person or partnership, and the Commissioner must, to the extent that the goods and services are applied, allow the person or partnership to make a deduction under [section 20(3)](#DLM83479) for the COU tax fraction of the lesser of—
 
 - (a) the cost of the goods and services, including any tax charged or input tax deduction claimed for the goods and services; and
 - (b) the open market value of the supply of the goods and services.
@@ -2818,10 +2837,17 @@ Despite [section 21(1)](#DLM83898), a registered person is not treated as supply
 
 (3) *\[Repealed\]*
 
+(4) For the purposes of this section, **COU tax fraction** means––
+
+- (a) the tax fraction, if paragraph (b) does not apply:
+- (b) the tax fraction that applied at the time that the goods and services referred to in [section 21E](#DLM83938) were acquired by the person, if, before 1 October 2010, the goods and services are applied in a taxable period for a purpose of making taxable supplies either by the person or, if the person is a member of a partnership, by the partnership.
+
 <details><summary>Amendment history</summary>
 
 - Section 21F: inserted, by [section 100(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71221) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 21F(1): amended, on 1 October 2010, by [section 49(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981090) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21F(3): repealed, by [section 102(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149772) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 21F(4): added, on 1 October 2010, by [section 49(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981090) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
 
@@ -2902,9 +2928,14 @@ Despite [section 21(1)](#DLM83898), a registered person is not treated as supply
 (4) If sections DD 1 to DD 3 of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by section DD 2 of that Act,—
 
 - (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
-- (b) the time of the supply is treated as being the earlier of—
+- (b) unless subsection (4B) applies, the time of the supply is treated as being the earlier of—
   - (i) the date on which the person furnishes a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed; and
   - (ii) the date by which the person must furnish a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed.
+
+(4B) Despite subsection (4)(b), for a registered person who is treated as supplying entertainment as described in subsection (4), the time of supply for that entertainment is treated as being 30 September 2010 if––
+
+- (a) the relevant expenditure or loss for the entertainment is incurred before 1 October 2010; and
+- (b) the registered person chooses to apply this section.
 
 (5) For the purpose of subsection (4), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under [section CW 17](../2007/97-income-tax-act-2007.md#DLM1513183), CW 17B, CW 17C, or [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of the Income Tax Act 2007.
 
@@ -2917,6 +2948,8 @@ Despite [section 21(1)](#DLM83898), a registered person is not treated as supply
 - Section 21I(3): substituted, by [section 68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 21I(4): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(4)(b): amended, on 1 October 2010, by [section 50(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(4B): inserted, on 1 October 2010, by [section 50(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by [section 712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178966) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 21I(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 21I(5): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -3795,7 +3828,7 @@ until the registered person complies with the requirement.
 
 within 15 working days following the day on which the return is received by the Commissioner.
 
-(6) If, but for this subsection, a registered person would be entitled to an amount as a refund under [section 19C(8)](#DLM83461) or [20(5)](#DLM83479) or [45](#DLM84560) or under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), or as a payment of interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under [section 173T](../1994/166-tax-administration-act-1994.md#DLM358313) of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
+(6) If, but for this subsection, a registered person would be entitled to an amount as a refund under [section 19C(8)](#DLM83461) or [20(5)](#DLM83479) or [45](#DLM84560) or [78B(5)(c)](#DLM85512) or under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), or as a payment of interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under [section 173T](../1994/166-tax-administration-act-1994.md#DLM358313) of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
 
 - (a) tax that is payable by the person:
 - (b) an amount that is payable by the person under another Inland Revenue Act.
@@ -3821,10 +3854,11 @@ within 15 working days following the day on which the return is received by the 
 - Subsection (4A) of the original section 46 was inserted, as from 1 August 1990, by section [12(4)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - In subsection (5) of the original section 46 the words “subject to subsections … this section,” were substituted, as from 1 August 1990, for the words “Subject to the proviso to subsection (1) and to subsections (2) and (3) of this section” (as inserted, as from 3 December 1985, by section [25(1)(d)](#DLM83995) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section [12(5)(a)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64). A proviso was omitted, as from 1 August 1990, by section [12(5)(b)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) of that Act.
 - Subsection (5A) of the original section 46 was inserted, as from 1 August 1990, by section [12(6)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (6) of the original section 46 item x was amended from 3 December 1985 by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 46(6): amended, on 1 October 2010, by [section 51](../2010/27-taxation-budget-measures-act-2010.md#DLM2981093) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - In subsection (6) of the original section 46 item x was substituted, as from 1 August 1990, for the original item x by section [12(7)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (6) proviso (as inserted from 3 December 1985 by section 25(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) was omitted, as from 1 August 1990, by section [12(8)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- In subsection (6) of the original section 46 item x was amended from 3 December 1985 by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6) item z, the expression “subsection (9)” was substituted, as from 3 December 1985, for the expression “subsection (8)” by section 25(1)(e) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Subsection (6) proviso (as inserted from 3 December 1985 by section 25(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) was omitted, as from 1 August 1990, by section [12(8)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Subsection (6A) of the original section 46 was inserted, as from 1 August 1990, by section [12(9)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213012) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - In subsection (8) of the original section 46 the reference to the Crown Bank Account was substituted, as from 1 July 1989, for a reference to the Consolidated Account by section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Subsection (9) of the original section 46 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 120(5) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of section 120 of that Act” for the words “subsection (8) of section 34A of the Income Tax Act 1976, and that rate shall have application for the same period as specified for the purposes of the said section 34A”.
@@ -4768,7 +4802,7 @@ For the purposes of this Act, all amounts of money shall be expressed in terms o
 - (a) a supply of goods and services is charged with, or exempted from, tax; or
 - (b) the rate of tax in relation to a supply of goods and services is increased or reduced.
 
-(2) Where an alteration in the law is made and a supplier has, at any time entered into any agreement or contract in respect of the supply of goods and services with a recipient, unless express provision for the exclusion of any such alteration in the law is contained in the agreement or contract, or where the alteration in the law has been taken into account, every such agreement or contract shall be deemed to be modified as follows:
+(2) Where an alteration in the law is made and a supplier has, at any time entered into any agreement or contract in respect of the supply of goods and services with a recipient, unless express provision for the exclusion of any such alteration in the law is contained in the agreement or contract, every such agreement or contract shall be deemed to be modified as follows:
 
 - (a) where the alteration in the law renders that supply liable to be charged with tax or increases the amount of any tax charged or chargeable in relation to that supply, the supplier may add to the agreed price in the said agreement or contract the amount of that tax or the increase of that tax; or
 - (b) where the alteration in the law renders that supply exempt from tax or reduces the amount of tax charged or chargeable in relation to that supply, the supplier or the recipient may deduct from the agreed price in the said agreement or contract the amount of that tax or the reduction of that tax:
@@ -4794,6 +4828,7 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 
 <details><summary>Amendment history</summary>
 
+- Section 78(2): amended, on 1 October 2010, by [section 52](../2010/27-taxation-budget-measures-act-2010.md#DLM2981094) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (2) was amended, as from 3 December 1985, by section 34(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “has, at any time” for the words “, being a registered person, has”.
 - Subsection (2) was amended, as from 3 December 1985, by section 34(1)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the word “where” for the words “it is clear from the terms of the agreement or contract that”.
 - Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -4950,9 +4985,7 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 (2) Where subsection (1)(b) of this section requires an adjustment to be made of the amount of tax payable by a registered person,—
 
 - (a) the calculation of the adjustment shall be recorded in a form prescribed by the Commissioner; and
-- (b) the registered person shall furnish that prescribed form to the Commissioner together with—
-  - (i) that person's [Part 1](#DLM81044) return furnished under [section 78A](#DLM85507) of this Act; or
-  - (ii) if the person is not required to furnish a [Part 1](#DLM81044) return, the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force.
+- (b) *\[Repealed\]*
 
 (2A) For the purposes of this section, the term **qualifying supply** means—
 
@@ -4997,15 +5030,16 @@ to the extent that—
 - (b) subtract the amount of the consideration payable to the registered person on qualifying supplies made by the registered person:
 - (c) multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with [section 2](#DLM81045) of this Act immediately before and immediately after the new rate of tax comes into force).
 
-(4) Where the amount of any adjustment calculated in accordance with this section is a positive amount, that amount shall, in relation to the registered person, be deemed to be output tax attributable to the taxable period for the return referred to in subsection (2)(b) of this section.
+(4) Where the amount of any adjustment calculated in accordance with this section is a positive amount, that amount shall, in relation to the registered person, be deemed to be output tax attributable to the taxable period for,––
+
+- (a) the person's part 1 return furnished under [section 78A](#DLM85507) of this Act; or
+- (b) the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force, if the person is not required to furnish a part 1 return.
 
 (5) Where the amount so calculated is a negative amount, that amount shall be a credit to the registered person, and—
 
 - (a) shall be set off against any amount of tax payable by the registered person in respect of any taxable period ending before the day on which the new rate of tax comes into force; and
 - (b) to the extent that it cannot be so set off, shall be set off against any amount of tax payable by the registered person in respect of the taxable period in which the new rate comes into force; and
-- (c) to the extent that it cannot be so set off, shall be carried forward to the next taxable period and set off against any amount of tax payable by the registered person in respect of that next taxable period, and so on,—
-
-but no such credit shall be refunded by the Commissioner.
+- (c) to the extent that it cannot be so set off, refunded to the person, subject to [section 46(6)](#DLM84577).
 
 (6) Subject to subsections (6A) and (6B) of this section, where a registered person who has made an adjustment pursuant to this section subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
@@ -5041,6 +5075,7 @@ that registered person shall, for the purposes of subsection (6) of this section
 - Subsection (1)(a) was amended, as from 1 April 1991, by section 6(1)(a) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words “basis; or” for the word “basis,—”
 - Subsection (1)(a)(iii) was inserted, , as from 1 April 1991, by section 6(1)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (2) was substituted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
+- Section 78B(2)(b): repealed, on 1 October 2010, by [section 53(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (2A) was inserted, as from 13 July 1989, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51).
 - Subsection (2A)(aa) was inserted, as from 1 April 1991, by section 6(2) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(2A)(aa)(ia): inserted, on 7 September 2010, by [section 194(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -5048,7 +5083,12 @@ that registered person shall, for the purposes of subsection (6) of this section
 - Section 78B(2A)(b): substituted, on 7 September 2010, by [section 194(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2A)(e): substituted, on 7 September 2010, by [section 194(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B): inserted, on 7 September 2010, by [section 194(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186468) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(4): amended, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (4) was amended, as from 13 July 1989, by section [22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 51) by substituting the expression “subsection (2)(b)” for the expression “subsection (1)(c)”.
+- Section 78B(4)(a): added, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)(b): added, on 1 October 2010, by [section 53(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5): amended, on 1 October 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5)(c): substituted, on 1 October 2010, by [section 53(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981095) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (6) was amended, as from 1 July 1989, by section 16(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “subject to … this section”.
 - Subsections (6A) and (6B) were inserted, as from 1 July 1989, by section 16(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (6A) was amended, as from 1 April 1991, by section 6(3)(a) and (b) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or section 19A” and “or a hybrid basis”.
@@ -5693,7 +5733,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 1 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5706,6 +5746,8 @@ This eprint has not been officialised. For more information about eprints and of
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 191–194](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465)
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 5](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109)
+
+Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 45–53](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 145–147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670)
 
