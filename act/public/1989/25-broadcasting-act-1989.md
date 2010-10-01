@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2008-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2008
+**Version as at:** 1 October 2010
 
 **Assent:** 27 May 1989
 
@@ -1868,7 +1868,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
   - (ii) relating solely to 1 named constituency candidate at an election; and
   - (iii) used or appearing to be used to promote or procure the election of the candidate; and
   - (iv) broadcast by the candidate or with the candidate's authority within the election period; or
-- (d) any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, the Chief Electoral Officer, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
+- (d) any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
 - (e) any non-partisan advertisement broadcast, as a community service, by the broadcaster.
 
 (2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
@@ -1887,6 +1887,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 - Section 70(2)(c)(ii): substituted, on 7 December 2004, by [section 6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 70(2)(c)(iv): amended, on 20 December 2007, by [section 8](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093335) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 70(2)(d): substituted, on 1 July 1996, by [section 18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2)(d): amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 70(2A): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 70(2B): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 70(4): added, on 7 December 2004, by [section 6(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
@@ -2506,11 +2507,12 @@ Nothing in [section 4(1)(d)](#DLM157413) applies in relation to an election prog
 
 #### 79D Returns to be available for public inspection
 
-The Electoral Commission must, not later than 3 working days after it receives a statement under [section 79C](#DLM158902), make the statement available for public inspection, without payment, at any time between 9 am and 4 pm, on any day on which the office of the Electoral Commission is open.
+The Electoral Commission must, not later than 3 working days after it receives a statement under [section 79C](#DLM158902), make the statement available for public inspection, without payment, at any time between 9 am and 5 pm, on any day on which the office of the Electoral Commission is open.
 
 <details><summary>Amendment history</summary>
 
 - Section 79D: inserted, on 7 December 2004, by [section 17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79D: amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -3106,9 +3108,9 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ### 1 General
 
-This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 14 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3118,7 +3120,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3146,6 +3148,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
 [Broadcasting Amendment Act 2008](../2008/3-broadcasting-amendment-act-2008.md#DLM1123200) (2008 No 3)
 
