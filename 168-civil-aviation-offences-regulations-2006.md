@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2006-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2006
+**Version as at:** 1 October 2010
 
 Dame Sian Elias, Administrator of the Government
 
@@ -192,8 +192,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 21.121(b) | Obligations on supplemental type certificate holder before transfer. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 21.123 | Responsibilities of supplemental type certificate holder. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 21.125 | Responsibilities of supplemental type certificate holder intending to make change. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 21.179(b) | Holder of revoked airworthiness certificate must surrender certificate. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 21.179(c) | Holder of suspended airworthiness certificate must produce certificate for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 21.179(d) | Holder of expired airworthiness certificate must surrender certificate. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 21.181 | Holder of certificate of registration for aircraft must transfer airworthiness certificate with aircraft. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 21.335(b) | Holder of invalid export airworthiness certificate must surrender certificate. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 21.339(a) | Restrictions on use of authorised release certificate for export. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 21.341 | Responsibilities of exporter granted export airworthiness certificate. | 1,250 | 7,500 | 500 | 3,000 |
@@ -215,55 +215,57 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 21.811 | Manufacturer of critical part must mark it as prescribed. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 21.813 | Manufacturer of replacement and modification materials, parts, and appliances must mark them as prescribed. | 1,250 | 7,500 | 500 | 3,000 |
 | **Part 39** | **Airworthiness directives** |  |  |  |  |
-| Rule 39.53 | Holder of aircraft certificate of registration must ensure compliance with airworthiness directives and requirements. | 5,000 | 30,000 |  |  |
+| Rule 39.51(a) | Operator of aircraft must not operate aircraft unless the operator complies with prescribed airworthiness directives or approved alternative means of compliance. | 5,000 | 30,000 |  |  |
+| Rule 39.51(b) | Person must notify Director regarding emergency airworthiness directive if not holding certificate of registration. | 2,500 | 15,000 |  |  |
 | **Part 43** | **General maintenance rules** |  |  |  |  |
 | Rule 43.5 | Prohibition on fraudulent or false entries in records and reports and reproduction or alteration of records or reports for fraudulent purpose. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 43.51(a) | Person may not perform maintenance without appropriate licence and rating, certificate, supervision, or authorisation. | 5,000 |  | 2,000 |  |
-| Rule 43.53(a)(1) | Person performing maintenance must be familiar with actions required. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(2) | Person performing maintenance must have adequate housing and facilities. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(3) | Person performing maintenance must use prescribed or acceptable methods. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(4) | Person performing maintenance must use specified materials. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(5) | Person performing maintenance must use necessary tools and apparatus. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(6) | Person performing maintenance must use recommended test or special equipment. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(7) | Person performing maintenance must ensure airworthiness requirements are met. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(8) | Person performing maintenance must do so in accordance with airworthiness limitations section. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(9) | Person performing maintenance in accordance with specified programme must carry out inspections. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(a)(10) | Person performing maintenance must ensure condition of aircraft or component satisfactory for release to service. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 43.53(a)(11) | Person performing maintenance must ensure aircraft or component complies with noise and emission requirements. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 43.53(b) | No person may maintain or release to service specified aircraft or components except as authorised by maintenance organisation certificate. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 43.53(c) | No person may perform specified kinds of maintenance or release aircraft or component to service except as authorised by maintenance organisation certificate. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 43.51(a) | Person must not perform maintenance on aircraft or component without appropriate licence and rating, certificate, supervision, or authorisation. | 5,000 |  | 2,000 |  |
+| Rule 43.51(e) | Person must not perform maintenance on prescribed special category aircraft unless trained and authorised by named principal provider of prescribed maintenance service. | 5,000 |  | 2,000 |  |
+| Rule 43.53(1) | Person performing maintenance on aircraft or component must be familiar with actions required for continued airworthiness of aircraft or component. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(2) | Person performing maintenance on aircraft or component must use adequate housing and facilities for prescribed purposes. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(3) | Person performing maintenance on aircraft or component must use prescribed or acceptable methods, techniques, and practices. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(4) | Person performing maintenance on aircraft or component must use specified materials, parts, and appliances. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(5) | Person performing maintenance on aircraft or component must use necessary tools and apparatus. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(6) | Person performing maintenance on aircraft or component must use recommended or equivalent test equipment. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(7) | Person performing maintenance on aircraft or component must use recommended special test equipment or equivalent test equipment acceptable to the Director. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(8) | Person performing maintenance on aircraft or component must ensure every applicable airworthiness requirement is met. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(9) | Person performing maintenance on aircraft or component must ensure condition of aircraft or component satisfactory for release-to-service. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 43.53(10) | Person performing maintenance on aircraft or component must ensure aircraft or component complies with applicable certification requirements for aircraft noise and engine emission. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 43.53(11) | Person must not perform maintenance on aircraft or component unless relieved from performing maintenance for specified periods. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 43.54(a) | Person must not perform maintenance on, or release-to-service, specified aircraft or components except under authority of maintenance organisation certificate. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 43.54(b) | Person must not perform specified types of maintenance except under authority of maintenance organisation certificate. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 43.55 | Responsibilities for recording of overhaul. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 43.57 | Responsibilities of person performing annual or 100-hour inspection. | 1,250 |  | 500 |  |
 | Rule 43.59 | Responsibilities of person inspecting radio station. | 1,250 |  | 500 |  |
 | Rule 43.61 | Responsibilities of person inspecting altimeter system. | 1,250 |  | 500 |  |
 | Rule 43.63 | Responsibilities of person inspecting SSR transponder. | 1,250 |  | 500 |  |
 | Rule 43.65 | Responsibilities of person inspecting emergency locator transmitter. | 1,250 |  | 500 |  |
 | Rule 43.67 | Requirements of person conducting non-destructive test. | 1,250 |  | 500 |  |
 | Rule 43.69 | Recording requirements of person performing maintenance. | 1,250 |  | 500 |  |
-| Rule 43.101(a) | Qualifications required by person certifying aircraft or component for release to service. | 5,000 |  | 2,000 |  |
-| Rule 43.103 | Requirements to be fulfilled before person certifies aircraft or component for release to service. | 5,000 |  | 2,000 |  |
+| Rule 43.101(a) | Person must not certify aircraft or component for release-to-service after maintenance without prescribed qualification. | 5,000 |  | 2,000 |  |
+| Rule 43.101(c) | Person must not certify aircraft or component for release-to-service after maintenance unless relieved from performing prescribed activities for specified periods. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 43.103 | Person must not certify aircraft or component for release-to-service after maintenance unless prescribed requirements are met. | 5,000 |  | 2,000 |  |
 | Rule 43.105(a) | Person certifying aircraft or component for release to service must make specified entries in logbook or other record. | 1,250 |  | 500 |  |
 | Rule 43.105(b) | Person certifying release to service of component not installed in or allocated to aircraft must use CAA form. | 625 |  | 250 |  |
 | Rule 43.107 | Responsibilities of person certifying aircraft or component for release to service that includes equipment permitted to be inoperative. | 1,250 |  | 500 |  |
-| Rule 43.109(1) | Responsibilities of person performing inspection: reporting discrepancies to owner or operator where aircraft not airworthy. | 1,250 |  | 500 |  |
-| Rule 43.109(2) | Responsibility of person performing inspection to record aircraft or component not fit for release to service. | 1,250 |  | 500 |  |
-| Rule 43.109(3) | Responsibilities of person performing inspection: recording of personal identification. | 1,250 |  | 500 |  |
-| Rule 43.113(a) | Person may not certify aircraft or component for release to service unless duplicate safety inspection performed. | 1,250 |  | 500 |  |
-| Rule 43.113(b) | Responsibilities of person certifying duplicate safety inspection: recording status of control system and personal identification. | 1,250 |  | 500 |  |
-| Rule 43.115 | Responsibilities of certifying person: ground running checks before release to service of reciprocating engine aircraft. | 2,500 |  | 1,000 |  |
-| Rule 43.117 | Responsibilities of certifying person: ground running checks before release to service of turbine engine powered aircraft. | 2,500 |  | 1,000 |  |
-| Rule 43.119 | Responsibilities of certifying person for completion of technical log. | 1,250 |  | 500 |  |
-| Rule 43.151(a) | Qualifications required by person performing annual review of airworthiness. | 1,250 |  | 500 |  |
-| Rule 43.153(a) | Requirements on person performing annual review of airworthiness. | 2,500 |  | 1,000 |  |
-| Rule 43.155 | Requirements on person performing and certifying annual review of airworthiness. | 5,000 |  | 2,000 |  |
+| Rule 43.109 | Responsibilities of person who does not certify aircraft or component for release-to-service because of uncleared defect. | 1,250 |  | 500 |  |
+| Rule 43.113(a) | Person must not certify aircraft or component for release-to-service unless requirements regarding duplicate safety inspection and rule 43.113(c) are met. | 1,250 |  | 500 |  |
+| Rule 43.113(c) | Person who carries out duplicate safety inspection must enter specified information in appropriate maintenance logbook. | 1,250 |  | 500 |  |
+| Rule 43.115(a) | Person must not certify aircraft for release-to-service after prescribed maintenance activities unless engine performance check performed. | 2,500 |  | 1,000 |  |
+| Rule 43.115(b) | Person who certifies aircraft for release-to-service after engine check to record specified information in appropriate maintenance logbook or worksheet. | 1,250 |  | 500 |  |
+| Rule 43.151(a) | Person must not perform review of airworthiness for aircraft unless person holds prescribed inspection authorisation. | 1,250 |  | 500 |  |
+| Rule 43.153(a) | Person performing prescribed review of airworthiness must, within 30 days before certifying completed review, carry out prescribed activities. | 2,500 |  | 1,000 |  |
+| Rule 43.153(c) | Person performing review of airworthiness must record defects in technical log and maintenance logbook. | 1,250 |  | 500 |  |
+| Rule 43.155 | Person who performs review of airworthiness must carry out prescribed tasks on completion of review. | 5,000 |  | 2,000 |  |
 | Rule 43.157 | Requirements on person performing annual review of airworthiness and finding discrepancies. | 2,500 |  | 1,000 |  |
 | Rule 43.203 | Qualifications required by person certifying aircraft or component after major modification or repair. | 1,250 |  | 500 |  |
-| Rule 43.205 | Person certifying conformity after major modification or repair must ensure it conforms to prescribed technical data. | 1,250 |  | 500 |  |
+| Rule 43.205 | Person certifying conformity of aircraft or aircraft component after major modification or repair must ensure modification or repair conforms to applicable technical data. | 1,250 |  | 500 |  |
 | Rule 43.207 | Person certifying conformity after major modification or repair must complete CAA form and provide holder of certificate of registration and Director with copy. | 1,250 |  | 500 |  |
+| Rule 43.303 | Person performing maintenance in accordance with maintenance programme on prescribed aircraft or component must perform prescribed tasks. | 2,500 |  | 1,000 |  |
+| Rule 43.307 | Person performing maintenance on prescribed aircraft must, on completion of maintenance, record prescribed information. | 1,250 |  | 500 |  |
 | **Part 47** | **Aircraft registration and marking** |  |  |  |  |
 | Rule 47.51 | Circumstances when person must register aircraft and hold valid certificate of registration from prescribed authority. | 5,000 | 30,000 |  |  |
 | Rule 47.57(b) | Holder of certificate of registration must submit information to, or notify, Director regarding change of possession. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 47.61(a) | Holder of certificate of registration must notify Director of any changed information that affects certificate of registration. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 47.61(a) | Holder of certificate of registration must notify Director of any change that affects currency of information contained in certificate or operator statement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 47.65(b) | Holder of suspended certificate of registration must produce certificate for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 47.65(c) | Holder of revoked certificate of registration must surrender certificate. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 47.67(a) | Holder of certificate of registration must notify Director if aware aircraft destroyed, lost, stolen, or permanently withdrawn from use, or application made for registration in another country. | 1,250 | 7,500 | 500 | 3,000 |
@@ -318,6 +320,9 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 61.307(c) | Holder of Category D, C, B or A flight instructor rating may not give IFR cross-country navigation instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.307(d) | Holder of Category C or B flight instructor rating may not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.307(e) | Holder of Category A flight instructor rating may not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.357(b) | Holder of a recreational pilot licence may not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
+| Rule 61.359 | Holder of recreational pilot licence must not exercise privileges of licence if licence holder is aware of or suspects change in medical condition. | 5,000 |  | 1,000 |  |
+| Rule 61.361 | Responsibility of recreational pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
 | Rule 61.557(a) | Holder of aerobatic flight rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.607(a) | Holder of glider tow rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | Rule 61.657(a) | Holder of parachute drop rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
@@ -391,15 +396,24 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.9(b) | No person may discharge firearm while on board aircraft except when provided in rules. | 5,000 |  |  |  |
 | Rule 91.9(h) | Operator must inform pilot-in-command about persons carrying firearms. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 91.11 | Person may not tamper or interfere with aircraft or its components or equipment, or with other equipment. | 10,000 | 50,000 |  |  |
-| Rule 91.101(a) | No person may operate aircraft unless it has airworthiness certificate and is airworthy. | 5,000 | 30,000 |  |  |
-| Rule 91.101(b) | Person operating aircraft must comply with operating limitations and requirement to display markings and placards. | 5,000 | 30,000 |  |  |
+| Rule 91.15(1) | Person must ensure that fuelling or defuelling of aircraft complies with applicable requirements of prescribed regulations. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.15(2) | Person must ensure aircraft is not refuelled or defuelled with Class 3.1A flammable liquid in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.15(3) | Person must ensure that aircraft is not refuelled or defuelled with Class 3.1C or Class 3.1D flammable liquid in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.101(a) | Person must not operate aircraft unless it has current airworthiness certificate and is airworthy, or operation is in accordance with prescribed special flight permit. | 5,000 | 30,000 |  |  |
+| Rule 91.101(b) | Person operating aircraft must comply with prescribed operating limitations and markings and placards. | 5,000 | 30,000 |  |  |
 | Rule 91.103 | No person may operate prescribed aircraft for flight instruction other than in prescribed situations. | 5,000 | 30,000 |  |  |
-| Rule 91.105(a) | No person may operate prescribed aircraft for carriage of passengers or goods for hire or reward. | 5,000 | 30,000 |  |  |
-| Rule 91.105(c) | No person may operate prescribed aircraft over congested area of city or town unless authorised by Director. | 5,000 | 30,000 |  |  |
-| Rule 91.105(d) | Person operating prescribed aircraft must advise persons carried of airworthiness certificate held. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 91.107(a) | No person may operate aircraft unless it is registered and identified in a prescribed way. | 5,000 | 30,000 |  |  |
+| Rule 91.105(a) | Person must not operate aircraft with special category airworthiness certificate for carriage of passengers or goods for hire or reward. | 5,000 | 30,000 |  |  |
+| Rule 91.105(c) | Person must not operate aircraft with special category airworthiness certificate over congested area of city or town unless authorised by Director in writing. | 5,000 | 30,000 |  |  |
+| Rule 91.105(d) | Person operating aircraft with special category airworthiness certificate must inform persons carried of prescribed placard warning. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.105(e) | Person must not operate aircraft with special category experimental airworthiness certificate for purposes other than those prescribed. | 5,000 | 30,000 |  |  |
+| Rule 91.105(f) | Person must not operate aircraft with special category exhibition airworthiness certificate except in accordance with operator statement, or for any of the prescribed purposes. | 5,000 | 30,000 |  |  |
+| Rule 91.105(g) | Person must not operate aircraft with special category amateur-built airworthiness certificate for any of the prescribed purposes. | 5,000 | 30,000 |  |  |
+| Rule 91.105(h) | Person must not operate aircraft with special category primary airworthiness certificate for any of the prescribed purposes. | 5,000 | 30,000 |  |  |
+| Rule 91.105(i) | Person must not operate aircraft with special category LSA airworthiness certificate for an agricultural aircraft operation. | 5,000 | 30,000 |  |  |
+| Rule 91.105(j) | Person must not operate aircraft with special category limited airworthiness certificate except in accordance with operator statement, or for any of the prescribed purposes. | 5,000 | 30,000 |  |  |
+| Rule 91.107(a) | Person must not operate aircraft unless it is registered and displays identification markings as prescribed. | 5,000 | 30,000 |  |  |
 | Rule 91.109 | No person may operate aircraft unless in compliance with specified limitations in aircraft flight manual. | 5,000 | 30,000 |  |  |
-| Rule 91.111 | No person may operate aircraft unless prescribed documents are carried. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.111 | Person must not operate aircraft unless prescribed documents are carried. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 91.112(a) | Responsibilities of aircraft operator: keeping accurate daily flight records. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 91.112(b) | Responsibilities of aircraft operator: retention of daily flight records. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 91.113 | No person may operate aircraft without minimum required flight crew members. | 5,000 | 30,000 |  |  |
@@ -477,6 +491,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.247(b) | Responsibilities of aircraft operator: use of Mode S transponder equipment. | 2,500 |  | 1,000 |  |
 | Rule 91.247(c) | Responsibilities of pilot-in-command to request ATC authorisation to operate aircraft without transponder. | 2,500 |  | 1,000 |  |
 | Rule 91.249(a) | Responsibilities of pilot-in-command: use of aircraft radiotelephony callsigns. | 2,500 |  | 1,000 |  |
+| Rule 91.251 | Person must not tamper with operation of prescribed time-in-service recorder. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 91.301(a) | Responsibilities of pilot-in-command operating aircraft under VFR. | 5,000 |  | 2,000 |  |
 | Rule 91.301(b) | Responsibilities of pilot-in-command: taking off and landing aircraft, or flying in vicinity of aerodrome, under VFR. | 5,000 |  | 2,000 |  |
 | Rule 91.305(a) | Responsibilities of pilot-in-command: fuel for aeroplane under VFR. | 5,000 |  | 2,000 |  |
@@ -514,33 +529,29 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.427(a)(1) | Responsibilities of pilot-in-command of aircraft operating under IFR to maintain listening watch on appropriate frequency. | 5,000 |  | 2,000 |  |
 | Rule 91.427(a)(2) | Responsibilities of pilot-in-command of aircraft operating under IFR to report to ATS at designated points. | 5,000 |  | 2,000 |  |
 | Rule 91.427(b) | Pilot-in-command of IFR flight under radar control must report passing reporting points specifically requested by ATC. | 5,000 |  | 2,000 |  |
-| Rule 91.429(a) | Responsibilities of pilot-in-command: radio communications failure of aircraft operating under IFR in VMC flight conditions. | 5,000 |  | 2,000 |  |
-| Rule 91.429(b) | Responsibilities of pilot-in-command: radio communications failure of aircraft operating under IFR in IMC or VMC flight conditions. | 5,000 |  | 2,000 |  |
+| Rule 91.429(a) | Responsibilities of pilot-in-command regarding radio communications failure when operating under IFR in VMC, or if VMC encountered after failure. | 5,000 |  | 2,000 |  |
+| Rule 91.429(b) | Responsibilities of pilot-in-command regarding radio communications failure when operating under IFR in IMC or VMC. | 5,000 |  | 2,000 |  |
 | Rule 91.431(a) | Responsibilities of pilot-in-command to notify ATS of malfunction of telecommunications facility while operating aircraft under IFR flight. | 2,500 |  | 1,000 |  |
 | Rule 91.501 | Responsibilities of aircraft operator: general instrument and equipment requirements. | 5,000 | 30,000 |  |  |
 | Rule 91.503 | Responsibilities of aircraft operator for location of instruments and equipment. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 91.529(a) | Responsibilities of aircraft operator for emergency locator transmitter. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.529(f) | Responsibility of holder of certificate of registration for New Zealand registered aircraft regarding coding and notifying details of ELT, EPIRB, and PLB. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 91.529(g) | Responsibility of person operating a foreign aircraft in New Zealand regarding coding of ELT. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 91.602(a) | Person must not operate aircraft unless requirements of prescribed rules are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.603 | Responsibilities of aircraft operator for general maintenance. | 5,000 | 30,000 |  |  |
-| Rule 91.605(a) | Responsibilities of aircraft operator: inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.607(a) | Responsibilities of aircraft operator for annual and 100-hours inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.609 | Responsibilities of aircraft operator for radio station tests and inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.611 | Responsibilities of aircraft operator: altimeter system and altitude reporting equipment tests and inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.613 | Responsibilities of aircraft operator: SSR transponder tests and inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.615 | Responsibilities of aircraft operator: emergency locator transmitter tests and inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.617(a) | No person may operate aircraft that has undergone maintenance except in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.617(b) | No person may operate aircraft where maintenance may have affected flight characteristics or operation unless prescribed checks carried out. | 5,000 | 30,000 |  |  |
-| Rule 91.619(a) | Responsibilities of aircraft operator for annual review of airworthiness. | 5,000 | 30,000 |  |  |
-| Rule 91.621(a) | Responsibilities of aircraft operator to maintain prescribed aircraft in accordance with maintenance programmes. | 5,000 | 30,000 |  |  |
-| Rule 91.625(a) | Operator must make required revisions to maintenance programme when requested by Director. | 5,000 | 30,000 |  |  |
-| Rule 91.625(b)(1) | Operator discontinuing approved maintenance programme must notify Director. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 91.625(b)(2) | Operator discontinuing approved maintenance programme must complete or reschedule inspections, or schedule inspections of new programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.627(a) | Responsibilities of aircraft operator: compiling and keeping maintenance records. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 91.629 | Responsibilities of aircraft operator for aircraft technical log. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 91.631 | Responsibilities of aircraft operator for retention of maintenance records. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 91.633 | Holder of certificate of registration for aircraft who transfers registration must also transfer specified maintenance records. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.605(a) | Responsibility of aircraft operator to maintain aircraft in accordance with prescribed maintenance programme or manufacturer's maintenance schedule. | 5,000 | 30,000 |  |  |
+| Rule 91.605(e) | Responsibility of aircraft operator to test, inspect, and calibrate instruments and equipment, replace and recharge batteries, and weigh aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.609 | Responsibilities of aircraft operator for changes to maintenance programme or maintenance schedule. | 5,000 | 30,000 |  |  |
+| Rule 91.613 | Responsibilities of person performing operational flight check. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.615 | Person must not operate aircraft unless prescribed requirements for annual review of airworthiness for aircraft are met. | 5,000 | 30,000 |  |  |
+| Rule 91.616 | Responsibilities of aircraft operator regarding maintenance logbooks. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.617 | Responsibilities of aircraft operator regarding compiling and keeping maintenance records. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 91.619 | Responsibilities of aircraft operator providing technical log for aircraft for recording of prescribed information. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.621 | Holder of New Zealand certificate of registration for aircraft who transfers possession of aircraft must also transfer prescribed maintenance records. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 91.623 | Responsibilities of aircraft operator for retention of maintenance records as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.701(a) | Responsibilities of pilot operating aircraft in aerobatic flight. | 2,500 |  | 1,000 |  |
-| Rule 91.701(b) | No pilot may operate aircraft in aerobatic flight below 3 000 feet except in prescribed circumstances. | 2,500 |  | 1,000 |  |
-| Rule 91.701(d) | No pilot may carry passengers in aerobatic flight unless pilot holds prescribed rating. | 5,000 |  |  |  |
+| Rule 91.701(b) | Pilot must not operate aircraft in aerobatic flight below 3 000 feet except in prescribed circumstances. | 2,500 |  | 1,000 |  |
+| Rule 91.701(d) | Pilot must not operate aircraft in aerobatic flight carrying a passenger unless pilot holds prescribed rating and conducts flight above prescribed height. | 5,000 |  |  |  |
 | Rule 91.703(a) | No person may conduct, and no person may operate aircraft in, aviation event unless organiser holds aviation event authorisation. | 4,000 | 25,000 | 1,500 | 8,000 |
 | Rule 91.703(d) | Responsibilities of pilot-in-command operating aircraft in aviation event. | 4,000 |  | 1,500 |  |
 | Rule 91.705(a) | Pilot performing parachute-drop operation must hold parachute-drop rating. | 5,000 |  | 2,000 |  |
@@ -557,8 +568,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.755(c) | Responsibilities of aircraft operator: special rules for foreign aircraft operating in New Zealand under IFR. | 5,000 | 30,000 |  |  |
 | Rule 91.803 | Responsibilities of aircraft operator: noise restrictions on operation of prescribed aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 91.805(a) | Responsibilities of aircraft operator: Director's approval for aircraft operating over Mach 0.92. | 5,000 | 30,000 |  |  |
-| Rule 91.805(b) | Responsibilities of aircraft operator when aircraft operating over Mach 0.92. | 5,000 | 30,000 |  |  |
-| Rule 91.805(c) | Responsibilities of pilot-in-command of aircraft operating over Mach 0.92. | 5,000 |  | 2,000 |  |
+| Rule 91.805(b) | Responsibilities of aircraft operator when aircraft is capable of operating over Mach 0.92. | 5,000 | 30,000 |  |  |
+| Rule 91.805(c) | Responsibilities of pilot-in-command when aircraft is capable of operating over Mach 0.92. | 5,000 |  | 2,000 |  |
 | Rule 91.807 | Responsibilities of aircraft operator: engine emission restrictions on turbojet- or turbofan-powered aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 92** | **Carriage of dangerous goods** |  |  |  |  |
 | Rule 92.7 | Person may not offer, accept, or carry dangerous goods by air except in accordance with Technical Instructions. | 4,000 | 25,000 | 1,000 | 6,000 |
@@ -619,9 +630,12 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 93.255 | Responsibilities of glider pilot-in-command on winch launch. | 1,250 |  | 500 |  |
 | *Subpart G* | *Ardmore Aerodrome* |  |  |  |  |
 | Rule 93.303(a) | Responsibilities of aircraft pilot-in-command: aerodrome circuit requirements where aircraft is not climbing or descending. | 1,250 |  | 500 |  |
-| Rule 93.303(c) | Responsibilities of helicopter pilot-in-command: circuit requirements for landing at or taking off from TALOs. | 1,250 |  | 500 |  |
-| Rule 93.305 | Responsibilities of helicopter pilot-in-command: restrictions on use of TALOs. | 1,250 |  | 500 |  |
+| Rule 93.303(b) | Responsibilities of helicopter pilot-in-command regarding circuit requirements for landing at or taking off from TLOFs. | 1,250 |  | 500 |  |
+| Rule 93.305 | Responsibilities of helicopter pilot-in-command: restrictions on use of TLOFs. | 1,250 |  | 500 |  |
 | Rule 93.307 | Responsibilities of aeroplane pilot-in-command to observe prescribed speeds. | 1,250 |  | 500 |  |
+| **Part 95** | **Instrument flight procedure registration** |  |  |  |  |
+| Rule 95.51(a)(1) | Person must not promulgate instrument flight procedures unless details are entered in New Zealand Air Navigation Register in accordance with Part 95. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 95.51(a)(2) | Person must not promulgate instrument flight procedures unless effective date has been notified in *Gazette* in accordance with rule 95.55. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 101** | **Gyrogliders and parasails; and unmanned balloons, kites, rockets, and model aircraft—operating rules** |  |  |  |  |
 | Rule 101.7(a) | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail within restricted area unless they have approval of prescribed administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.7(b) | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail within military operating area unless they have approval of prescribed administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -675,7 +689,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 101.263 | Responsibilities of person carried in gyroglider or parasail: safety equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.267 | No person may release towline of gyroglider or parasail in flight except in emergency. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.269 | Person operating gyroglider or parasail must do so in accordance with operating procedures recommended by manufacturer. | 1,250 | 7,500 | 500 | 3,000 |
-| **Part 103** | **Microlight aircraft— certification and operating rules** |  |  |  |  |
+| **Part 103** | **Microlight aircraft—operating rules** |  |  |  |  |
 | Rule 103.5(a) | Responsibilities of pilot of microlight aircraft to comply with microlight pilot requirements. | 1,250 |  | 500 |  |
 | Rule 103.5(b) | Pilot of microlight aircraft must comply with privileges and limitations of licence or certificate, and applicable ratings. | 1,250 |  | 500 |  |
 | Rule 103.7 | Responsibilities of microlight flight instructor to comply with flight instructor requirements. | 1,250 |  | 500 |  |
@@ -690,15 +704,15 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 103.157(a) | Responsibilities of microlight aircraft pilot: requirements for towing hang gliders. | 2,500 |  | 1,000 |  |
 | Rule 103.157(c) | Responsibilities of microlight aircraft pilot: limitations on towing hang gliders. | 5,000 |  | 2,000 |  |
 | Rule 103.159 | Responsibilities of microlight aircraft pilot: limitations on carriage of passengers. | 5,000 |  | 2,000 |  |
-| Rule 103.203(b) | No person may fly Class 2 microlight aircraft unless a flight permit or temporary flight permit is in force for that aircraft. | 5,000 |  | 2,000 |  |
-| Rule 103.207(c) | Pilot of Class 2 microlight aircraft must comply with limitations contained in temporary microlight flight permit. | 5,000 |  | 2,000 |  |
+| Rule 103.203(b) | Person must not fly Class 2 microlight aircraft unless prescribed flight permit or temporary flight permit is in force for that aircraft. | 5,000 |  | 2,000 |  |
+| Rule 103.207(d) | Pilot of prescribed Class 2 microlight aircraft must comply with operating limitations contained in temporary microlight flight permit. | 5,000 |  | 2,000 |  |
 | Rule 103.209 | Responsibilities of person operating microlight aircraft to ensure that where Class 2 microlight is modified, aircraft is reinspected and reassessed. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.215(a) | Operator of microlight aircraft must comply with prescribed instructions in applicable airworthiness directive issued by Director. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.215(b) | No person may fly microlight aircraft that does not comply with applicable airworthiness directive. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.217(a) | Microlight aircraft operator must ensure continuing airworthiness. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.217(b) | Microlight aircraft operator must ensure maintenance. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.217(c) | Person may not operate microlight aircraft without annual inspections. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 103.217(g) | Microlight operator may not permit unairworthy aircraft to be flown until it has been certified as airworthy. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 103.213 | Responsibilities of prescribed pilot-in-command of microlight aircraft to enter details of endurance testing in maintenance record. | 5,000 |  | 2,000 |  |
+| Rule 103.217(a) | Responsibilities of operator of microlight aircraft regarding maintenance, airworthiness directives, and defects. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 103.217(b) | Operator of microlight aircraft must ensure aircraft is maintained in accordance with manufacturer's or designer's maintenance requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 103.217(c) | Person must not operate microlight aircraft unless prescribed requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 103.217(e) | Responsibilities of person who performs prescribed annual inspection of microlight aircraft and finds aircraft airworthy. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 103.217(g) | Microlight operator must not permit aircraft to be flown until re-inspected and certified as airworthy as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 103.221(a) | Responsibilities of microlight aircraft operator: instrument and equipment requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 103.223 | Responsibilities of person operating microlight aircraft towing hang glider. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 104** | **Gliders—operating rules** |  |  |  |  |
@@ -763,15 +777,28 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 106.57 | Person may not fly hang glider at night. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 106.59 | Responsibilities of hang glider pilot: launch site. | 5,000 |  | 2,000 |  |
 | Rule 106.65 | Responsibilities of hang glider pilot: pilot identification number for two-way radio communications with ATS. | 2,500 |  | 1,000 |  |
+| **Part 109** | **Regulated air cargo agent—certification** |  |  |  |  |
+| Rule 109.5 | Person must not act as a regulated air cargo agent except under authority of and in accordance with regulated air cargo agent certificate. | 10,000 | 50,000 |  |  |
+| Rule 109.101(1) | Holder of regulated air cargo agent certificate must continue to meet prescribed requirements. | 10,000 | 50,000 |  |  |
+| Rule 109.101(2) | Holder of regulated air cargo agent certificate must comply with every procedure referred to in certificate holder's exposition. | 10,000 | 50,000 |  |  |
+| Rule 109.101(3) | Holder of regulated air cargo agent certificate must hold complete and current copy of exposition at prescribed locations. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 109.101(4) | Holder of regulated air cargo agent certificate must make each applicable part of exposition available to personnel. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 109.101(5) | Holder of regulated air cargo agent certificate must maintain register of known customers with current information for each known customer. | 5,000 | 30,000 | 1,000 | 5,000 |
+| Rule 109.101(6) | Holder of regulated air cargo agent certificate must suspend or remove name of known customer from register if requested in writing by Director. | 5,000 | 30,000 | 1,000 | 5,000 |
+| Rule 109.101(7) | Holder of regulated air cargo agent certificate must notify Director in writing of change of address for service, telephone number, and fax number within 28 days of change. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 109.101(8) | Holder of regulated air cargo agent certificate must ensure that person does not perform security control function unless appropriately authorised as prescribed. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 109.105 | Holder of regulated air cargo agent certificate must comply with prescribed requirements regarding changes to certificate holder's organisation. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 109.107 | Person must not issue declaration of security to air operator for consignment of cargo or mail except under prescribed circumstances. | 10,000 | 50,000 |  |  |
+| Rule 109.109 | Holder of regulated air cargo agent certificate must not permit person to enter, and person must not enter, access controlled area except under prescribed circumstances. | 10,000 | 50,000 |  |  |
 | **Part 119** | **Air operator—certification** |  |  |  |  |
 | Rule 119.5(b) | No person may perform air operation except under authority of and in accordance with air operator certificate. | 5,000 | 30,000 |  |  |
-| Rule 119.15(a) | Holder of air operator certificate must comply with operations specifications on certificate. | 5,000 | 30,000 |  |  |
 | Rule 119.17(c) | Holder of expired or revoked air operator certificate must surrender it to Director. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 119.17(d) | Holder of suspended air operator certificate must produce it to Director for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 119.19 | Holder of air operator certificate that terminates air operations must notify Director within 30 days. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 119.151(1) | Responsibilities of air operator certificate holder to meet standards and requirements for certification. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 119.151(2) | Responsibilities of air operator certificate holder to comply with exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 119.151 (3) | Responsibilities of air operator certificate holder to hold copy of its operations specifications and exposition at specified locations. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 119.151(a) | Holder of air operator certificate must comply with prescribed operations specifications. | 5,000 | 30,000 |  |  |
+| Rule 119.151(b)(1) | Holder of air operator certificate must continue to meet standards and comply with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 119.151(b)(2) | Holder of air operator certificate must comply with every procedure and programme detailed in exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 119.151(b)(3) | Holder of air operator certificate must hold copy of its operations specifications and exposition at specified locations. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 119.153(a) | Holder of airline air operator certificate must comply with applicable operating requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 119.153(b) | Holder of airline air operator certificate conducting SEIFR passenger operations must comply with applicable operating requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 119.153(c) | Holder of general aviation air operator certificate must comply with applicable operating requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -838,9 +865,6 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.87(b) | No unauthorised person may manipulate controls of aeroplane during air operation. | 5,000 |  | 2,000 |  |
 | Rule 121.89(a) | Each flight crew member must ensure prescribed cockpit voice recorder requirements are met. | 5,000 |  | 2,000 |  |
 | Rule 121.89(b) | Each flight crew member must ensure prescribed flight data recorder requirements are met. | 5,000 |  | 2,000 |  |
-| Rule 121.91(a) | Holder of air operator certificate must ensure aeroplanes are not refuelled or defuelled with Class 3(a) fuel in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.91(d) | Holder of air operator certificate must ensure fuelling does not take place in prescribed circumstances. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.93(a) | Person performing air operation must ensure that prescribed steps are taken where fuel is spilt. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.95(a) | Holder of air operator certificate must ensure action plans are developed to deal with in-air and on-ground emergencies. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.95(d) | Holder of air operator certificate must ensure appropriate staff are trained to deal with emergencies. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.97 | Holder of air operator certificate must restrict or suspend operations on becoming aware of hazard to safe operations. | 5,000 | 30,000 | 2,000 | 6,000 |
@@ -887,8 +911,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.365(b) | Holder of air operator certificate must ensure aeroplane has emergency medical kit if flight lasts more than 120 minutes. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.367 | Holder of air operator certificate must ensure aeroplanes are equipped with protective breathing equipment that meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.369 | Holder of air operator certificate must ensure aeroplane has public address system and crew member intercom system. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.371(a) | Holder of air operator certificate must ensure aeroplane is equipped with cockpit voice recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.373(a) | Holder of air operator certificate must ensure aeroplane is equipped with flight data recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.371 | Holder of air operator certificate must ensure aeroplane is equipped with cockpit voice recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.373 | Holder of air operator certificate must ensure aeroplane is equipped with flight data recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.375 | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with additional attitude indicator. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.377 | Holder of air operator certificate must ensure prescribed aeroplanes operating under IFR are equipped with weather radar. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.379(a) | Holder of air operator certificate must ensure prescribed turbine-powered aeroplanes are equipped with required GPWS. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -896,17 +920,11 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.381(b) | Holder of air operator certificate must ensure prescribed turbine-powered aeroplanes manufactured before required date are equipped with TAWS Class A. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.381(d) | Holder of air operator certificate must ensure prescribed piston-powered aeroplanes are equipped with TAWS Class B by required date. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.383(a) | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with ACAS II. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.403(b) | Holder of air operator certificate must have prescribed maintenance programme for each aeroplane. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.403(d) | Holder of air operator certificate must ensure maintenance is performed in accordance with maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.403(b) | Responsibilities of holder of air operator certificate regarding maintenance of every aeroplane operated under authority of certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.405 | Holder of air operator certificate must provide Director with monthly maintenance reliability report if condition monitored maintenance used. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.407 | Holder of air operator certificate must be certified to perform maintenance to prescribed level or contract out maintenance to certified organisation. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.409 | Holder of air operator certificate and maintenance contractor must ensure person who certifies release to service is fully informed about prescribed procedures and is competent to perform certification. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.411 | Holder of air operator certificate must only use prescribed person to certify release to service. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.413 | Holder of air operator certificate and maintenance contractor must ensure person who supervises maintenance is appropriately authorised. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.415 | Holder of air operator certificate and maintenance contractor must ensure person certifying release is relieved from duty for prescribed period. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.417(a) | Responsibilities of air operator certificate holder to ensure aeroplane maintenance review carried out and certified. | 5,000 | 30,000 | 2,000 | 6,000 |
-| Rule 121.417(b) | Responsibilities of air operator certificate holder for certifying that maintenance review for aeroplane has been carried out in the prescribed manner. | 5,000 | 30,000 | 2,000 | 6,000 |
-| Rule 121.417(d) | Responsibilities of air operator certificate holder to ensure maintenance review certified by authorised person in prescribed manner. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.415(a) | Holder of air operator certificate must ensure aeroplane is not operated under authority of certificate unless maintenance review for aeroplane has been carried out in previous 12 months and certified. | 5,000 | 30,000 | 2,000 | 6,000 |
+| Rule 121.415(b) | Responsibility of holder of air operator certificate to ensure that maintenance review for aeroplane has been carried out in the prescribed manner. | 5,000 | 30,000 | 2,000 | 6,000 |
+| Rule 121.415(d) | Responsibilities of holder of air operator certificate regarding person who carries out maintenance review for aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.503(a) | Holder of air operator certificate must ensure each crew member is currently qualified. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.503(b) | Holder of air operator certificate must assign crew operational and safety functions. | 1,250 | 15,000 | 1,000 | 6,000 |
 | Rule 121.503(c) | Holder of air operator certificate may not require crew to perform duties during critical phases of flight other than those required for safe operation of aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1012,8 +1030,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.7 | Persons performing air operations must conform with procedures in air operator's exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.11 | Responsibilities of air operator certificate holder: SEIFR passenger operations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.53(a) | Holder of air operator certificate must ensure aeroplane has current airworthiness certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.53(b) | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation meets certification requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.53(c) | Responsibilities of air operator certificate holder: propeller, engine, and accessory installation for SEIFR passenger operations. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.53(b)(1) | Holder of air operator certificate must ensure aeroplane operated on SEIFR passenger operation under authority of certificate is certificated as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.53(b)(2) | Holder of air operator certificate must ensure propeller model, engine model, and accessories installed on aeroplane operated on SEIFR passenger operation meet prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.54(a) | Responsibilities of air operator certificate holder to ensure proving flights and tests are performed on intended SEIFR passenger operations. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.55 | Holder of air operator certificate must ensure language requirements are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.57(a) | Holder of air operator certificate must ensure appropriate information is available to pilot-in-command. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1031,11 +1049,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.69(a) | No unauthorised person may manipulate flight controls of aeroplane during air operation. | 5,000 |  | 2,000 |  |
 | Rule 125.71(a) | Each flight crew member must ensure prescribed cockpit voice recorder requirements have been met. | 5,000 |  | 2,000 |  |
 | Rule 125.71(b) | Each flight crew member must ensure prescribed flight data recorder requirements have been met. | 5,000 |  | 2,000 |  |
-| Rule 125.72(a) | Responsibilities of air operator certificate holder: HUMS. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.72(b) | Responsibilities of pilot-in-command to record HUMS failure in technical log. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.73(a) | Holder of air operator certificate must ensure aeroplane is not refuelled or defuelled with Class 3(a) fuel in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.73(d) | Holder of air operator certificate must take reasonable care to ensure refuelling or defuelling does not take place where undue risk or hazard exists for any third party. | 5,000 | 30,000 |  |  |
-| Rule 125.75 | Responsibilities of person performing air operations: fuel spillage. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.72 | Holder of air operator certificate must not operate aeroplane on SEIFR passenger operation unless AEDRS operating requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.77(a) | Holder of air operator certificate must ensure aerodrome to be used in its operations meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.77(b) | Holder of air operator certificate must maintain register containing prescribed information if aerodromes used are not promulgated in NZAIP. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.77(c) | Holder of air operator certificate must ensure prescribed aeroplanes operating VFR do not use any place for landing or take-off unless runway and runway strip meet prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1046,8 +1060,9 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.87 | Responsibilities of person performing air operation over water. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.91(a) | Holder of air operator certificate must ensure action plans are developed to deal with in-air and on-ground emergencies and to minimise risk. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.91(d) | Holder of air operator certificate must ensure appropriate staff are trained to deal with emergencies. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.93(a) | Responsibilities of person performing SEIFR passenger operations to ensure operation does not commence if non-normal engine indication occurs. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.93(b) | Responsibilities of person performing SEIFR passenger operations if non-normal engine indication occurs during flight. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.93(a) | Holder of air operator certificate must not operate prescribed aeroplane on SEIFR passenger operation if non-normal AEDRS or engine indication occurs. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.93(b) | Responsibilities of pilot-in-command performing SEIFR passenger operation if non-normal engine indication occurs during flight. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.93(c) | Responsibility of pilot-in-command to record time and date of every AEDRS failure in technical log. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.95 | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation has prescribed area navigation system. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.153(a) | Person performing air operation must use meteorological information provided by authorised organisation. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.155(a) | Person performing air operation must ensure VFR flight does not begin unless current meteorological reports indicate prescribed VFR minima can be complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1093,28 +1108,25 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.361(d) | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation is equipped with prescribed systems and indicators. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.361(e) | Holder of air operator certificate must record detection of particle occurrence in technical log. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.363 | Holder of air operator certificate must ensure aeroplane is equipped with prescribed emergency equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.364 | Holder of air operator certificate must ensure that every aeroplane with 20 or more seats is equipped with protective breathing equipment that meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.365(a) | Holder of air operator certificate must ensure aeroplane with seating of 10 seats or more has public address system and crew member intercom system. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 125.367(a) | Holder of air operator certificate must ensure aeroplane with two or more flight crew members is equipped with cockpit voice recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.369(a) | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with flight data recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.371 | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with third presentation of attitude. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.373 | Holder of air operator certificate must ensure prescribed aeroplanes operating under IFR are equipped with weather radar. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.375 | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with ground proximity warning system. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.377 | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation is equipped with HUMS. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.377 | Holder of air operator certificate must ensure aeroplane conducting SEIFR passenger operation is equipped with AEDRS. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.379(a) | Holder of air operator certificate must ensure prescribed turbine-powered aeroplanes are equipped with TAWS Class A. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.379(b) | Holder of air operator certificate must ensure prescribed turbine-powered aeroplanes manufactured before prescribed date are equipped with TAWS Class A by required date. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.379(d) | Holder of air operator certificate must ensure prescribed aeroplanes are equipped with TAWS Class B. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.381(a) | Holder of air operator certificate must ensure prescribed turbine-powered aeroplanes are equipped with ACAS II by required date. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.381(b) | Holder of air operator certificate must ensure retention of ACAS or ACAS II for prescribed aeroplanes. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.403(b) | Holder of air operator certificate must have prescribed maintenance programmes. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.403(d) | Holder of air operator certificate must ensure maintenance is performed in accordance with maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.405 | Responsibilities of holder of air operator certificate: aeroplane maintenance. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.407 | Holder of air operator certificate and maintenance contractor must ensure person who certifies release to service is fully informed about prescribed procedures and is competent to perform certification. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.409 | Holder of air operator certificate must only use prescribed person to certify release to service. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.411 | Holder of air operator certificate and maintenance contractor must ensure each maintenance supervisor is appropriately authorised. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.413 | Holder of air operator certificate and maintenance contractor must ensure person certifying release is relieved from duty for the prescribed period. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 125.415(a) | Holder of air operator certificate must ensure maintenance review has been carried out in previous 12 months and review certified. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.415(b) | Responsibilities of air operator certificate holder when certifying maintenance review has been carried out in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 125.415(d) | Holder of air operator certificate must ensure maintenance review is certified by authorised person and contains prescribed statement. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.403(b) | Responsibility of holder of air operator certificate regarding maintenance of aeroplanes. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.405 | Holder of air operator certificate who utilises condition monitoring must provide Director with monthly maintenance reliability report. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 125.407(a) | Holder of air operator certificate must ensure maintenance programme for aeroplane required to be equipped with AEDRS includes prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 125.415(a) | Holder of air operator certificate must ensure maintenance review for aeroplane has been carried out in previous 12 months and review certified. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.415(b) | Responsibility of holder of air operator certificate to ensure that maintenance review for aeroplane has been carried out in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.415(d) | Responsibilities of holder of air operator certificate regarding person who carries out maintenance review of aeroplane. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.503(a) | Holder of air operator certificate must ensure flight crew comply with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.503(b) | Responsibilities of holder of air operator certificate: designation of flight crew. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 125.503(c) | Holder of air operator certificate must ensure flight crew members are assigned in writing functions they perform. | 1,250 | 7,500 | 500 | 3,000 |
@@ -1153,20 +1165,23 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 125.855(b) | Holder of air operator certificate must ensure copies of prescribed documents are available to each pilot. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 125.857(a) | Holder of air operator certificate must record for each air operation planned aspects and actual accomplishment of operation. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 125.859 | Holder of air operator certificate must ensure that prescribed documents are retained for 12 months. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 125.861 | Holder of air operator certificate that uses HUMS must control and coordinate information from it and keep accurate records. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 125.861 | Holder of air operator certificate who operates aeroplane required to be equipped with AEDRS must keep legible, accurate, permanent, and retrievable record of AEDRS analysis information. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 129** | **Foreign air transport operator—certification** |  |  |  |  |
 | Rule 129.5 | No person may perform foreign air transport operation without foreign air operator certificate. | 5,000 | 30,000 |  |  |
-| Rule 129.13 | Holder of foreign air operator certificate must comply with operations specifications on certificate. | 5,000 | 30,000 |  |  |
 | Rule 129.15(c) | Holder of expired or revoked foreign air operator certificate must surrender it to Director. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 129.15(d) | Holder of suspended foreign air operator certificate must produce it to Director for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 129.17 | Holder of foreign air operator certificate who terminates operations must notify Director. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 129.101 | Compliance requirements on holder of foreign air operator certificate. | 5,000 | 30,000 |  |  |
+| Rule 129.101(a) | Holder of foreign air operator certificate must comply with prescribed operations specifications. | 5,000 | 30,000 |  |  |
+| Rule 129.101(b) | Holder of foreign air operator certificate must comply with prescribed requirements. | 5,000 | 30,000 |  |  |
+| Rule 129.101(c) | Holder of foreign air operator certificate must make prescribed exposition available to Director. | 2,500 | 15,000 |  |  |
 | Rule 129.103(a) | Holder of foreign air operator certificate must ensure exposition up to date and accurate, and that amendments meet requirements. | 2,500 | 30,000 | 1,000 | 12,000 |
 | Rule 129.103(b) | Holder of foreign air operator certificate proposing to make certain changes must apply to and gain acceptance of Director. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 129.103(e) | Holder of foreign air operator certificate must comply with conditions imposed by Director. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 129.103(f) | Where changes to organisation require amendment to foreign air operator certificate, holder must forward certificate to Director. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 129.103(g) | Holder of foreign air operator certificate must make amendments to exposition considered necessary by Director. | 5,000 | 30,000 |  |  |
 | Rule 129.105 | Holder of foreign air operator certificate must ensure prescribed aircraft equipped with ACAS II. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 129.107 | Responsibility of holder of foreign air operator certificate conducting foreign air transport operation regarding use of runway within New Zealand to ensure provision of appropriate runway end safety area. | 10,000 | 50,000 | 2,000 | 12,000 |
+| Rule 129.109(b) | Responsibility of holder of foreign air operator certificate to equip aeroplane with emergency locator transmitter as prescribed. | 10,000 | 50,000 | 2,000 | 12,000 |
 | **Part 133** | **Helicopter external load operations** |  |  |  |  |
 | Rule 133.5(a) | Pilot-in-command performing helicopter external load operations must hold prescribed licence. | 5,000 |  | 2,000 |  |
 | Rule 133.51(b) | Pilot-in-command performing helicopter external load operations must conduct flight to allow external load to be released and emergency landing. | 5,000 |  | 2,000 |  |
@@ -1226,10 +1241,6 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.69(b) | Holder of air operator certificate must take reasonable care to ensure no unauthorised person manipulates flight controls during air operation. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.71(a) | Each flight crew member must ensure prescribed cockpit voice recorder requirements have been met. | 5,000 |  | 2,000 |  |
 | Rule 135.71(b) | Each flight crew member must ensure prescribed flight data recorder requirements have been met. | 5,000 |  | 2,000 |  |
-| Rule 135.73(a) | Person performing air operation must ensure aircraft is not refuelled or defuelled with Class 3(a) fuel in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.73(b) | Person performing air operation must ensure aircraft refuelling or defuelling does not take place in prescribed circumstances. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 135.73(c) | Holder of air operator certificate must take reasonable care to ensure refuelling or defuelling does not take place where undue risk or hazard exists for any third party. | 5,000 | 30,000 |  |  |
-| Rule 135.75 | Responsibilities of person performing air operation: fuel spillage. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.77(a) | Holder of air operator certificate must ensure aerodrome to be used in its operations meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.77(b) | Holder of air operator certificate must ensure heliport to be used meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.77(c) | Holder of air operator certificate must maintain register containing prescribed information if aerodromes used are not promulgated in NZAIP. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1282,7 +1293,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.305(a) | Holder of air operator certificate must ensure aircraft load limitations are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.305(b) | Pilot-in-command must assess prescribed information before taking-off on air operation. | 2,500 |  | 1,000 |  |
 | Rule 135.353(a) | Holder of air operator certificate must ensure air operation does not commence unless aircraft has required equipment and instruments. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.355 | Holder of air operator certificate must ensure aeroplane is equipped with shoulder harness or single diagonal shoulder belt for each flight crew seat. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.355 | Holder of air operator certificate must ensure aircraft operated under authority of certificate is equipped with shoulder harness or single diagonal shoulder belt for each flight crew member seat. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.357 | Holder of air operator certificate must ensure aircraft is equipped with powerplant instruments and reversible propeller indicators. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.359 | Holder of air operator certificate must ensure aircraft operated at night has landing light and light in each passenger compartment. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.361(a) | Holder of air operator certificate operating under IFR must ensure aircraft has prescribed instruments and spares. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1290,21 +1301,21 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.367(a) | Holder of air operator certificate must ensure prescribed helicopters are equipped with cockpit voice recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.369(a) | Holder of air operator certificate must ensure prescribed helicopters are equipped with flight data recorder. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.371 | Holder of air operator certificate must ensure prescribed aircraft are equipped with third presentation of attitude. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.402 | Holder of air operator certificate must comply with prescribed maintenance requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.403(b) | Holder of air operator certificate must have prescribed maintenance programmes. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.403(d) | Holder of air operator certificate must ensure maintenance is performed in accordance with maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.405 | Responsibilities of holder of air operator certificate: aircraft maintenance. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 135.407 | Holder of air operator certificate and maintenance contractor must ensure person who certifies release to service is fully informed about prescribed procedures and is competent to perform certification. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 135.409 | Holder of air operator certificate must only use prescribed person to certify release to service. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 135.411 | Holder of air operator certificate and maintenance contractor must ensure each maintenance supervisor is appropriately authorised. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 135.413 | Holder of air operator certificate and maintenance contractor must ensure person certifying release to service is relieved from duty for prescribed period. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 135.402(a) | Holder of air operator certificate must identify prescribed option for maintenance in maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.402(b) | Holder of general air operator certificate must under prescribed circumstances ensure aircraft has annual review of airworthiness. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.402(c) | Holder of air operator certificate must ensure maintenance on specified aircraft is performed by specified organisation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.402(d) | Holder of air operator certificate must ensure that maintenance on specified helicopter is performed by specified organisation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.403(b) | Holder of air operator certificate must ensure aircraft operated under authority of certificate is maintained in accordance with prescribed maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.405 | Holder of air operator certificate who utilises condition monitoring must provide Director with prescribed monthly reliability report. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.415(a) | Holder of air operator certificate must ensure maintenance review has been carried out in previous 12 months and review certified. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.415(b) | Responsibilities of air operator certificate holder for certifying that maintenance review has been carried out in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.415(d) | Holder of air operator certificate must ensure aircraft maintenance review is certified by authorised person and contains prescribed statement. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.415(b) | Responsibility of holder of air operator certificate to ensure that maintenance review has been carried out in prescribed manner. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.415(d) | Responsibility of holder of air operator certificate regarding person who carries out prescribed maintenance review of aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.503(a) | Holder of air operator certificate must ensure flight crew comply with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.503(b) | Responsibilities of holder of air operator certificate: designation of flight crew. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 135.505(a) | Holder of air operator certificate must ensure person acting as pilot-in-command has prescribed experience. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 135.511 | Holder of air operator certificate may not operate under IFR with one pilot except in prescribed circumstances. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 135.509 | Holder of air operator certificate must not designate person as pilot-in-command of aircraft performing air operation under IFR unless person has minimum required experience. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 135.511(a) | Holder of air operator certificate must not operate aircraft under IFR with 1 pilot unless prescribed requirements are met. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 135.511(b) | Holder of air operator certificate must not operate aircraft with 2 pilots unless prescribed requirements are met. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.553(a) | Holder of air operator certificate must establish training programme to ensure crew members are trained and competent. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.553(b) | Holder of air operator certificate must ensure crew members are trained in accordance with programme contained in exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.553(c) | Holder of air operator certificate must ensure training programme is controlled by certificate holder. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1312,6 +1323,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 135.557(a) | Holder of air operator certificate must ensure unqualified crew members complete initial training conducted in prescribed manner. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.559(a) | Holder of air operator certificate must ensure qualified crew members complete transition training if required. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.561 | Holder of air operator certificate must ensure crew members adequately trained, current, and proficient in duties. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 135.563 | Holder of air operator certificate must ensure that an abnormal, unusual, or emergency training manoeuvre is not performed during air operation while carrying passengers. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.565(a) | Holder of air operator certificate must establish flight crew training programme. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 135.565(d) | Training must be conducted by prescribed flight crew member instructor. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 135.565(e) | Holder of air operator certificate must accurately record and inform flight crew member of qualification gained. | 1,250 | 7,500 | 500 | 3,000 |
@@ -1344,9 +1356,9 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 137.157(d) | Holder of suspended agricultural aircraft operator certificate must produce certificate to Director for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 137.201 | Holder of agricultural aircraft operator certificate must maintain and retain prescribed records for prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 137.203 | Responsibilities of agricultural aircraft operator certificate holder on remote-base operations to appoint base pilot. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 137.205(a) | Responsibilities of agricultural aircraft operator certificate holder wishing to operate over congested area. | 4,000 | 25,000 |  |  |
-| Rule 137.205(b) | Responsibilities of pilot-in-command performing agricultural aircraft operation over congested area. | 4,000 |  | 2,000 |  |
-| Rule 137.205(c) | Holder of agricultural aircraft operator certificate must retain plan for operation over congested area for prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 137.205(a) | Responsibilities of holder of agricultural aircraft operator certificate intending to operate over congested area. | 4,000 | 25,000 |  |  |
+| Rule 137.205(c) | Responsibilities of pilot-in-command performing agricultural aircraft operation over congested area. | 4,000 |  | 2,000 |  |
+| Rule 137.205(d) | Holder of agricultural aircraft operator certificate must retain plan for agricultural aircraft operation over congested area for prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 137.207 | Holder of agricultural aircraft operator certificate must comply with prescribed personnel requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 137.209(1) | Holder of agricultural aircraft operator certificate must notify Director of changes to operations. | 4,000 | 25,000 | 2,000 | 12,000 |
 | Rule 137.209(2) | Holder of agricultural aircraft operator certificate must obtain Director's acceptance before changing key personnel. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1597,6 +1609,22 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 172.163(c) | Holder of air traffic service certificate must not hinder prescribed transitional arrangement. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 172.203 | No person may provide service that Director determines to be air traffic service except as authorised by air traffic service certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 172.209 | Holder of air traffic service certificate for service the Director determines to be air traffic service must provide service in accordance with conditions attached to certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| **Part 173** | **Instrument flight procedure organisations** |  |  |  |  |
+| Rule 173.5 | Person must not provide instrument flight procedure service for specified areas except under authority of prescribed certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.101(1) | Holder of instrument flight procedure service certificate must hold complete current copy of holder's exposition at holder's principal location. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 173.101(2) | Holder of instrument flight procedure service certificate must comply with every procedure and standard detailed in exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.101(3) | Holder of instrument flight procedure service certificate must make each applicable part of exposition available to personnel who require part to carry out their duties. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 173.101(4) | Holder of instrument flight procedure service certificate must continue to meet standards and comply with certification requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.101(5) | Holder of instrument flight procedure service certificate must notify Director of any change of prescribed details. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 173.103(a)(1) | Holder of instrument flight procedure service certificate must amend exposition to ensure it is current description of holder's organisation. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 173.103(a)(2) | Holder of instrument flight procedure service certificate must ensure that amendments to exposition meet applicable requirements of Part 173. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 173.103(a)(3) | Holder of instrument flight procedure service certificate must comply with amendment procedures contained in exposition. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 173.103(a)(4) | Holder of instrument flight procedure service certificate must provide Director with copy of each amendment made to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 173.103(a)(5) | Holder of instrument flight procedure service certificate must amend exposition as Director considers necessary in interests of aviation safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.103(b) | Holder of instrument flight procedure service certificate must notify Director and obtain Director's acceptance before, or as soon as practicable after, incorporating specified changes into exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.103(d) | Holder of instrument flight procedure service certificate must comply with any condition imposed by Director as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 173.103(e) | Holder of instrument flight procedure service certificate must forward his or her certificate to Director for endorsement of amendment if prescribed change requires amendment to certificate. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 173.105 | Holder of instrument flight procedure service certificate must notify Director in writing 90 days before discontinuing maintenance of instrument flight procedure. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 174** | **Aviation meteorological service organisations—certification** |  |  |  |  |
 | Rule 174.5 | No person may provide meteorological service except as authorised by meteorological service certificate. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 174.6 | Responsibilities of person providing basic weather report. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1649,6 +1677,103 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 175.109(f) | Holder of aeronautical information service certificate must comply with prescribed conditions for changes. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 175.109(g) | Holder of aeronautical information service certificate must forward certificate to Director for amendment where required. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 175.109(h) | Holder of aeronautical information service certificate must amend exposition as Director considers necessary in interests of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(3)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(6)(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(10)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(12)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(12)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(12)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(13)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(14)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(15)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(15)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(15)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(16)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(17)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(17)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(17)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+- Schedule 1: amended, on 1 October 2010, by [regulation 4(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
+
+</details>
 
 <a id="DLM390916"></a>
 
@@ -1924,26 +2049,6 @@ Pursuant to [section 65D(1)(a)(ii)](https://github.com/joshmcarthur/nz-legislati
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1673500"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2006, prescribe the breaches of the Civil Aviation Rules that are summary offences and the breaches of those rules that are infringement offences, and prescribe the fines and infringement fees in respect of those offences.
-
-[*Schedule 1*](#DLM390905) lists the provisions of the rules the breach of which constitutes an offence. A breach of any such provision constitutes a summary offence and any charge may be commenced by laying an information under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742). The maximum fine that may be imposed is set out in the third and fourth columns of [*Schedule 1*](#DLM390905).
-
-[*Schedule 1*](#DLM390905) also sets out those breaches of the rules that are infringement offences. If a person is alleged to have committed an infringement offence that person may either be proceeded against summarily for the alleged offence (by laying an information) or be served with an infringement notice. The infringement fee is set out in the fifth and sixth columns of [*Schedule 1*](#DLM390905).
-
-The regulations need to be read together with the relevant Civil Aviation Rules.
-
-An infringement notice must be in the form prescribed in [*Schedule 2*](#DLM390916).
-
-An unruly passenger infringement notice must be in the form prescribed in [*Schedule 3*](#DLM390925).
-
-A request or undertaking by a pilot-in-command with respect to an unruly passenger must be in the form prescribed in [*Schedule 4*](#DLM390937).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 June 2006.
@@ -1952,9 +2057,9 @@ Date of notification in *Gazette*: 29 June 2006.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 10 October 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1964,7 +2069,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1992,5 +2097,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Offences) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) (SR 2010/263)
 
 Civil Aviation (Offences) Amendment Regulations 2006 (SR 2006/243)
