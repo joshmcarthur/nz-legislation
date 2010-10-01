@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2010
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor General
 
@@ -368,7 +368,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 - (a) every person who gives the Customs advance notice of the matters in [section 21(1)(a)(v) and (vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (which relate to cargo for discharge within New Zealand (whether commercial or non-commercial) and commercial cargo not intended for discharge within New Zealand):
 - (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
-  - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $50.
+  - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $60.
 
 (2) The inward cargo transaction fee is,—
 
@@ -395,6 +395,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 <details><summary>Amendment history</summary>
 
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 
 </details>
 
@@ -587,7 +588,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 (1) An import entry transaction fee of $24.75 must be paid by every person who—
 
 - (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
+- (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $60 or more:
 - (c) lodges a document required by the chief executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
 - (d) gives security for goods that the chief executive is satisfied have been temporarily imported in accordance with [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
@@ -623,6 +624,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): substituted, on 1 July 2010, by [regulation 4(1)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(1)(b): amended, on 1 October 2010, by [regulation 5](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167618) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(5)(a): amended, on 1 July 2010, by [regulation 4(3)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(7): added, on 1 July 2010, by [regulation 4(4)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
@@ -3504,9 +3506,9 @@ is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter s
 
 #### 70 Minimum amount of duty collectable
 
-(1) The amount of duty below which duty need not be collected on any goods shall be $50.
+(1) The amount of duty below which duty need not be collected on any goods shall be $60.
 
-(2) The circumstances in which duty below $50 need not be collected are—
+(2) The circumstances in which duty below $60 need not be collected are—
 
 - (a) when goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
 - (b) when an entry for home consumption in respect of the importation of goods is made, or deemed to be made, or when no entry is required.
@@ -3520,6 +3522,8 @@ is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter s
 
 <details><summary>Amendment history</summary>
 
+- Regulation 70(1): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 70(2): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 70(3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
 - Regulation 70(3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
 
@@ -3893,8 +3897,9 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 **To** the New Zealand Customs Service at \[*place*\]
 
-- 1 Name of applicant:
-- Trading as \[*where applicable*\]:
+- (1) Name of applicant:
+
+  Trading as \[*where applicable*\]:
 
   |  |  |  |
   | --- | --- | --- |
@@ -3902,7 +3907,7 @@ in the circumstances set out in, and in accordance with the provisions of, those
   |  | *(b)* | *Partnership/Sole trader: full names of all persons involved and trading name if applicable.* |
   |  | *The Articles of Association are to be included with the application.* |  |
 
-- 2 **Application is hereby made for a Customs controlled area licence for the purposes of:**
+- (2) **Application is hereby made for a Customs controlled area licence for the purposes of:**
   - (a) the manufacture of goods specified in Part A of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
   - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods:
   - (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (including the holding of the goods while they are awaiting examination):
@@ -3919,23 +3924,23 @@ in the circumstances set out in, and in accordance with the provisions of, those
 | --- | --- |
 | *Note:* | *Delete the categories in (a) to (g) above that are not appropriate. Customs should be consulted if you are unsure which purpose is appropriate.* |
 
-- 3 Address of principal place of business of applicant:
-- 4 Address of other places at which the applicant carries on, or proposes to carry on business:
+- (3) Address of principal place of business of applicant:
+- (4) Address of other places at which the applicant carries on, or proposes to carry on business:
 
 |  |  |  |
 | --- | --- | --- |
 | *Note:* | *(a)* | *State full address, postal address, telephone number in each place of business.* |
 |  | *(b)* | *Indicate the nature of the business (or proposed business) at each place.* |
 
-- 5 Legal description of the area to be licensed:
+- (5) Legal description of the area to be licensed:
 
 |  |  |
 | --- | --- |
 | *Note:* | *A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where Customs controlled goods will be manufactured, stored, or examined. Full details should be provided of any buildings, including dimensions, windows, doors and the nature of construction.* |
 
-- 6 Specific activity to be undertaken in the area to be licensed and the hours of operation:
-- 7 Any particular security measures that will be applied to the area to be licensed:
-- 8 \[*Where applicable*\] details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs:
+- (6) Specific activity to be undertaken in the area to be licensed and the hours of operation:
+- (7) Any particular security measures that will be applied to the area to be licensed:
+- (8) \[*Where applicable*\] details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs:
 
 |  |  |
 | --- | --- |
@@ -3943,17 +3948,17 @@ in the circumstances set out in, and in accordance with the provisions of, those
 | • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(c) above, complete paragraphs 11, 12, and 14 below. |
 | • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(d) above, complete paragraphs 13 and 14 below. |
 
-- 9 Details of the type of excisable goods to be manufactured or stored in the area to be licensed:
+- (9) Details of the type of excisable goods to be manufactured or stored in the area to be licensed:
 
 |  |  |
 | --- | --- |
 | *Note:* | *Description of the goods to be in the same form as in Part A of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 in the case of goods manufactured in New Zealand, and Part B of that schedule in the case of imported goods.* |
 
-- 10 Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand:
-- 11 Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
-- 12 Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed:
-- 13 Estimate of passenger volumes over the next 3 years in respect of the area to be licensed:
-- 14 Contact person nominated by the applicant for the purpose of discussing this application:
+- (10) Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand:
+- (11) Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
+- (12) Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed:
+- (13) Estimate of passenger volumes over the next 3 years in respect of the area to be licensed:
+- (14) Contact person nominated by the applicant for the purpose of discussing this application:
 
 |  |  |
 | --- | --- |
@@ -4007,26 +4012,33 @@ at \[*place*\]
 
 Application is made for a CASE licence for the area specified in this application, for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
 
-- 1 Name of applicant:
-- Trading as \[*if applicable*\]:
-  - \[*Note*:
-    - (a) *Registered company—full registered name and company regulation number to be shown; and*
-    - (b) *Partnership/sole trader—full names of all persons involved and trading name if applicable.*\]
-- 2 Address of applicant's principal place of business:
-- 3 Addresses of other places at which the applicant carries on, or proposes to carry on, business:
-  - \[*Note:*
-    - (a) *State full address, postal address, and telephone number for each place of business; and*
-    - (b) *Indicate the nature of the business (or proposed business) at each place.*\]
-- 4 Legal description of area to be licensed as a CASE (Lot and DP number from Council area plan):
-  - \[*Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where goods subject to the control of the Customs will be stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors, and the nature of construction.*\]
-- 5 Specific activity to be undertaken in the area to be licensed and the hours of operation:
-- 6 Any particular security measures that will be applied to the area to be licensed:
-- 7 Details of procedures and records used to account for the consolidating, packaging, repacking, treating, or other handling and storage of goods subject to the control of the Customs \[*if applicable*\]:
-- 8 Details of any CASE licence that the applicant currently holds or has previously held:
-- 9 Details of any Customs-controlled area licence that the applicant currently holds or has previously held:
-- 10 Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
-- 11 Nature of cargo to be handled, and equipment for handling cargo in respect of the area to be licensed:
-- 12 Contact person nominated by the applicant for the purpose of discussing this application:
+- (1) Name of applicant:
+
+  Trading as \[*if applicable*\]:
+
+  \[*Note*:
+
+  - (a) *Registered company—full registered name and company regulation number to be shown; and*
+  - (b) *Partnership/sole trader—full names of all persons involved and trading name if applicable.*\]
+- (2) Address of applicant's principal place of business:
+- (3) Addresses of other places at which the applicant carries on, or proposes to carry on, business:
+
+  \[*Note:*
+
+  - (a) *State full address, postal address, and telephone number for each place of business; and*
+  - (b) *Indicate the nature of the business (or proposed business) at each place.*\]
+- (4) Legal description of area to be licensed as a CASE (Lot and DP number from Council area plan):
+
+  \[*Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where goods subject to the control of the Customs will be stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors, and the nature of construction.*\]
+
+- (5) Specific activity to be undertaken in the area to be licensed and the hours of operation:
+- (6) Any particular security measures that will be applied to the area to be licensed:
+- (7) Details of procedures and records used to account for the consolidating, packaging, repacking, treating, or other handling and storage of goods subject to the control of the Customs \[*if applicable*\]:
+- (8) Details of any CASE licence that the applicant currently holds or has previously held:
+- (9) Details of any Customs-controlled area licence that the applicant currently holds or has previously held:
+- (10) Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
+- (11) Nature of cargo to be handled, and equipment for handling cargo in respect of the area to be licensed:
+- (12) Contact person nominated by the applicant for the purpose of discussing this application:
 
 I, \[*name*\], declare that the particulars contained in this application are true and correct.
 
@@ -4285,19 +4297,22 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 ###### Individual crew declaration (sea) (New Zealand domiciled crew)
 
-- 1 **Declaration of goods**
+- (1) **Declaration of goods**
   - (a) On arrival of the ship at the first port in New Zealand this form must be completed by each New Zealand domiciled member of the crew, in readiness to be handed to the Customs officer. **The form is required in duplicate**. Each person must state opposite his or her name all the goods in his or her possession or custody, other than those goods covered in paragraph 2 below, **whether to be landed or not**:
   - (b) **All goods found in the ship and not shown on the form (except those goods exempted from declaration), may be liable to forfeiture and the owner or person in possession to prosecution**:
   - (c) All goods must be produced to Customs on request. **If in doubt about any article, declare it.**
-- 2 **Goods not required to be declared**
-- Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
-  - • are intended for your own use or wear; and
-  - • are not intended for any other person or persons or for gift, sale, or exchange.
-- 3 **Goods that must be declared**
+- (2) **Goods not required to be declared**
+
+  Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
+
+  - (•) are intended for your own use or wear; and
+  - (•) are not intended for any other person or persons or for gift, sale, or exchange.
+- (3) **Goods that must be declared**
   - (a) **All goods in your possession or custody** other than those covered by paragraph 2:
   - (b) Firearms and ammunition.
-- 4 **Landing of goods in New Zealand**
-- No goods shall be landed without the written authority of a Customs officer.
+- (4) **Landing of goods in New Zealand**
+
+  No goods shall be landed without the written authority of a Customs officer.
 
 |  |
 | --- |
@@ -4368,23 +4383,26 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 ###### Individual crew declaration (sea) (Non-New Zealand domiciled crew)
 
-- 1 **Declaration of goods**
+- (1) **Declaration of goods**
   - (a) On arrival of the ship at the first port in New Zealand, this form must be completed by the master, officers, and every member of the crew, in readiness to be handed to the Customs officer. **One copy only of the form is required.**
   - (b) **All goods found in the ship and not shown on the form (except those goods exempted from declaration) may be liable to forfeiture and the owner or person in possession to prosecution.**
   - (c) All goods must be produced to Customs on request, and will be liable to check at the point of departure for overseas. **If in doubt about any article, declare it.**
-- 2 **Goods not required to be declared**
+- (2) **Goods not required to be declared**
   - Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
-    - • are intended for your own use or wear; and
-    - • are not intended for any other person or persons or for gift, sale, or exchange.
-- 3 **Goods that must be declared**
+    - (•) are intended for your own use or wear; and
+    - (•) are not intended for any other person or persons or for gift, sale, or exchange.
+- (3) **Goods that must be declared**
   - (a) **All goods for landing in New Zealand:**
   - (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ$100.):
   - (c) All quantities of tobacco and alcohol products in your possession:
   - (d) Firearms and ammunition.
-- 4 **Landing of goods in New Zealand**
-- No goods shall be landed without the written authority of a Customs officer.
-- 5 **Placing of goods under seal**
-- The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent.
+- (4) **Landing of goods in New Zealand**
+
+  No goods shall be landed without the written authority of a Customs officer.
+
+- (5) **Placing of goods under seal**
+
+  The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent.
 
 |  |
 | --- |
@@ -4676,13 +4694,13 @@ Wellington
 
 I am satisfied on an application, in writing made on oath, that there are reasonable grounds to believe that there is in or on \[*specify place or thing*\] the following thing, namely:
 
-- \*(a) any thing that there are reasonable grounds to believe may be evidence of—
+- (\*(a) any thing that there are reasonable grounds to believe may be evidence of—
   - (i) the commission of an offence against \[*specify offence*\]; or
   - (ii) the unlawful exportation or importation of \[*specify goods*\]; or
-- \*(b) any thing that there are reasonable grounds to believe is intended to be used for the purpose of—
+- (\*(b) any thing that there are reasonable grounds to believe is intended to be used for the purpose of—
   - (i) committing an offence against \[*specify offence*\]; or
   - (ii) unlawfully exporting or importing \[*specify goods*\]; or
-- \*(c) any thing that is liable to seizure under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (\*(c) any thing that is liable to seizure under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
 |  |
 | --- |
@@ -4726,8 +4744,8 @@ This warrant relates to application \[*specify application number*\], made to me
 I am satisfied that the requirements of [section 38J(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act have been fulfilled, namely—
 
 - (a) that there are reasonable grounds to suspect that—
-  - \*(i) there is a risk or threat relevant to the purpose stated in [section 38B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-  - \*(ii) a relevant offence, as defined in [section 38J(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been (*or* is being) (*or* will be) committed; and
+  - (\*(i) there is a risk or threat relevant to the purpose stated in [section 38B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+  - (\*(ii) a relevant offence, as defined in [section 38J(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been (*or* is being) (*or* will be) committed; and
 
   |  |
   | --- |
@@ -4764,15 +4782,15 @@ Signature of District Court Judge:
 
 **Report on execution and results of emergency warrant**
 
-- 1 Emergency warrant granted on:
-- 2 Customs officer to whom warrant issued:
-- 3 Date and time of entry:
-- 4 Type of premises, place, or thing:
-- 5 Time spent on premises:
-- 6 Number, type, and purpose of assistants to person specified in warrant:
-- 7 Force was (*or* was not) required to effect entry:
-- 8 Owner/occupier was (*or* was not) present:
-- 9 Results of warrant execution:
+- (1) Emergency warrant granted on:
+- (2) Customs officer to whom warrant issued:
+- (3) Date and time of entry:
+- (4) Type of premises, place, or thing:
+- (5) Time spent on premises:
+- (6) Number, type, and purpose of assistants to person specified in warrant:
+- (7) Force was (*or* was not) required to effect entry:
+- (8) Owner/occupier was (*or* was not) present:
+- (9) Results of warrant execution:
 
 Reporting officer: \[*Signature*\]
 
@@ -12236,7 +12254,7 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 26 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12276,6 +12294,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167610) (SR 2010/254)
 
 [Customs and Excise Amendment Regulations (No 2) 2010](../2010/215-customs-and-excise-amendment-regulations-no-2-2010.md#DLM3097700) (SR 2010/215)
 
