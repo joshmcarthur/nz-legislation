@@ -10,7 +10,9 @@ gazetted: "2008-05-01"
 
 # Consumer Information Standards (Used Motor Vehicles) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2008-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2010
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 28th day of April 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 27(1)](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Consumer Affairs, makes the following regulations.
 
@@ -62,11 +70,6 @@ These regulations come into force on 1 July 2008.
 
 **sale** has the meaning set out in [section 6](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188116) of the Act
 
-**supplier** means—
-
-- (a) a motor vehicle trader who offers or displays for sale a used motor vehicle to which these regulations apply (whether or not as an agent for another person); or
-- (b) a person who offers or displays a used motor vehicle to which these regulations apply for sale through a car market operator
-
 **used motor vehicle**—
 
 - (a) means a motor vehicle that has, at any time before being offered or displayed for sale,—
@@ -79,16 +82,29 @@ These regulations come into force on 1 July 2008.
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **supplier**: revoked, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
 <a id="DLM1271223"></a>
 
 #### 4 Goods to which these regulations apply
 
-(1) These regulations apply to a used motor vehicle that is offered or displayed for sale by—
+(1) These regulations apply to a used motor vehicle that is offered or displayed for sale by a motor vehicle trader, whether or not the motor vehicle trader is acting—
 
-- (a) a motor vehicle trader (whether or not as an agent for another person); or
-- (b) a person through a car market operator.
+- (a) as an agent for another person; or
+- (b) through a car market operator.
 
-(2) Despite subclause (1), these regulations do not apply to a used motor vehicle that is offered or displayed for sale by a motor vehicle trader if it is offered or displayed for sale exclusively to other motor vehicle traders registered under the Act.
+(2) Despite subclause (1), these regulations do not apply to a used motor vehicle that is offered or displayed for sale by a motor vehicle trader if it is offered or displayed for sale exclusively to other motor vehicle traders registered under the Act or to licensed car wreckers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): substituted, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Regulation 4(2): amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM1271224"></a>
 
@@ -109,10 +125,16 @@ The requirements set out in [regulations 6](#DLM1271225) to 8 and in the [schedu
 
 (3) A consumer information notice must be attached to, or displayed in relation to, a used motor vehicle to which it relates from the time the motor vehicle is first offered or displayed for sale until the time it is sold.
 
-(4) A consumer information notice must be attached to, or displayed in relation to, a used motor vehicle to which it relates by—
+(4) The consumer information notice must be attached to, or displayed in relation to, the used motor vehicle to which it relates by the motor vehicle trader, whether or not the motor vehicle trader is acting—
 
-- (a) the motor vehicle trader who offers or displays that motor vehicle for sale (whether or not as an agent for another person); or
-- (b) the person who offers or displays that motor vehicle for sale through a car market operator.
+- (a) as an agent for another person; or
+- (b) through a car market operator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(4): substituted, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM1271226"></a>
 
@@ -128,7 +150,7 @@ The requirements set out in [regulations 6](#DLM1271225) to 8 and in the [schedu
 
 (2) The information typed or written upon a consumer information notice in accordance with subclause (1)(c) must be updated to reflect any change in that information as soon as practicable after that change occurs.
 
-(3) Any name, logo, mark, design, or other information relating to the supplier, or a trade association to which the supplier belongs, may be displayed along the top margin of a consumer information notice in a manner that does not detract from the contents of the consumer information notice.
+(3) Any name, logo, mark, design, or other information relating to the motor vehicle trader, or a trade association to which the motor vehicle trader belongs, may be displayed along the top margin of a consumer information notice in a manner that does not detract from the contents of the consumer information notice.
 
 (4) Subclause (1) overrides subclause (3).
 
@@ -136,6 +158,12 @@ The requirements set out in [regulations 6](#DLM1271225) to 8 and in the [schedu
 
 - (a) must be in a font size that is easily readable; and
 - (b) does not have to comply with subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3): amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM1271227"></a>
 
@@ -163,15 +191,33 @@ The [Consumer Information Standards (Used Motor Vehicles) Regulations 2003](http
 
 [Consumer Information Standards (Used Motor Vehicles) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/326-consumer-information-standards-used-motor-vehicles-regulations-2003.md)
 
+<a id="DLM3282005"></a>
+
+#### 10 Consumer information notices that refer to supplier
+
+For a period of 2 years from the date of commencement of the [Motor Vehicle Sales Amendment Act 2010](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061900), a consumer information notice is not to be treated as breaching these regulations solely on the ground that it refers to a “supplier” rather than to a “trader”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: added, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
+
 <a id="DLM1271229"></a>
 
 ## Schedule 1 Form of consumer information notice
 
 [r 7(1)(a)](#DLM1271226)
 
-![Image](112-consumer-information-standards-used-motor-vehicles-regulations-2008/consumersch1diagramav2.jpg)
+![Image](112-consumer-information-standards-used-motor-vehicles-regulations-2008/consumersch1g1.jpg)
 
-![Image](112-consumer-information-standards-used-motor-vehicles-regulations-2008/consumersch1diagrambv8.jpg)
+![Image](112-consumer-information-standards-used-motor-vehicles-regulations-2008/consumersch1g2.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 <a id="DLM1271232"></a>
 
@@ -183,21 +229,19 @@ A consumer information notice attached to, or displayed in relation to, a used m
 
 <a id="DLM1271233"></a>
 
-###### Supplier information
+###### Motor vehicle trader information
 
 <a id="DLM1271234"></a>
 
-###### Supplier's name, address, and contact information
+###### Motor vehicle trader's name, address, and contact information
 
-The supplier must state the supplier's name, address, and any other contact information the supplier may voluntarily choose to provide (for example, the supplier's telephone number or email address).
+The motor vehicle trader must state the motor vehicle trader's name, address, and any other contact information the motor vehicle trader may voluntarily choose to provide (for example, the motor vehicle trader's telephone number or email address).
 
 <a id="DLM1271235"></a>
 
 ###### Motor vehicle trader registration number
 
-If the supplier is a registered motor vehicle trader, the supplier must state the registration number or other unique identifier given to the supplier upon registration.
-
-If the supplier is not a registered motor vehicle trader, the supplier must leave the entry blank.
+The motor vehicle trader must state the registration number or other unique identifier given to the motor vehicle trader upon registration.
 
 <a id="DLM1271236"></a>
 
@@ -207,13 +251,13 @@ If the supplier is not a registered motor vehicle trader, the supplier must leav
 
 ###### Cash price
 
-The supplier must state the total cash price of the motor vehicle (including goods and services tax and any additional registration and licensing costs required in order to allow the motor vehicle to be used on the road), unless the motor vehicle is displayed for sale by auction or competitive tender.
+The motor vehicle trader must state the total cash price of the motor vehicle (including goods and services tax and any additional registration and licensing costs required in order to allow the motor vehicle to be used on the road), unless the motor vehicle is displayed for sale by auction or competitive tender.
 
-If the motor vehicle is displayed for sale by auction, the supplier must write the following statement on the consumer information notice in place of the cash price:
+If the motor vehicle is displayed for sale by auction, the motor vehicle trader must write the following statement on the consumer information notice in place of the cash price:
 
 “For sale by auction”.
 
-If the motor vehicle is displayed for sale by competitive tender, the supplier must write the following statement on the consumer information notice in place of the cash price:
+If the motor vehicle is displayed for sale by competitive tender, the motor vehicle trader must write the following statement on the consumer information notice in place of the cash price:
 
 “For sale by competitive tender”.
 
@@ -221,146 +265,146 @@ If the motor vehicle is displayed for sale by competitive tender, the supplier m
 
 ###### Security interest
 
-The supplier must indicate, by ticking the appropriate box, whether or not there is a security interest over the motor vehicle recorded on the personal property securities register (**PPSR**) established under the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not there is a security interest over the motor vehicle recorded on the personal property securities register (**PPSR**) established under the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
 
-The supplier's indication must be consistent with the information recorded about the motor vehicle on the PPSR.
+The motor vehicle trader's indication must be consistent with the information recorded about the motor vehicle on the PPSR.
 
 <a id="DLM1271240"></a>
 
 ###### Make and model
 
-The supplier must state the make and model of the motor vehicle as recorded on the motor vehicle register established under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (the **motor vehicle register**).
+The motor vehicle trader must state the make and model of the motor vehicle as recorded on the motor vehicle register established under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (the **motor vehicle register**).
 
 <a id="DLM1271242"></a>
 
 ###### Vehicle year
 
-The supplier must state the vehicle year of the motor vehicle as recorded on the motor vehicle register. For motor vehicles registered before 1 January 2007, vehicle year means the calendar year in which the motor vehicle was manufactured, or the model year of the motor vehicle as designated by the manufacturer, or the year in which the motor vehicle was first registered anywhere in the world. For motor vehicles registered after 1 January 2007, vehicle year means the year in which the motor vehicle was first registered anywhere in the world.
+The motor vehicle trader must state the vehicle year of the motor vehicle as recorded on the motor vehicle register. For motor vehicles registered before 1 January 2007, vehicle year means the calendar year in which the motor vehicle was manufactured, or the model year of the motor vehicle as designated by the manufacturer, or the year in which the motor vehicle was first registered anywhere in the world. For motor vehicles registered after 1 January 2007, vehicle year means the year in which the motor vehicle was first registered anywhere in the world.
 
 <a id="DLM1271243"></a>
 
 ###### Engine capacity
 
-The supplier must state the engine capacity of the motor vehicle as recorded on the motor vehicle register.
+The motor vehicle trader must state the engine capacity of the motor vehicle as recorded on the motor vehicle register.
 
 <a id="DLM1271244"></a>
 
 ###### Actual distance vehicle has travelled
 
-The supplier must write either the reading on the motor vehicle's odometer or, if the supplier has reason to believe that that reading may not be accurate, one of the following statements on the consumer information notice:
+The motor vehicle trader must write either the reading on the motor vehicle's odometer or, if the motor vehicle trader has reason to believe that that reading may not be accurate, one of the following statements on the consumer information notice:
 
-- “I \[*name of supplier*\] cannot accurately determine the actual distance this motor vehicle has travelled because the odometer reading may be inaccurate”; or
+- “I \[*name of motor vehicle trader*\] cannot accurately determine the actual distance this motor vehicle has travelled because the odometer reading may be inaccurate”; or
 - “This motor vehicle's odometer reading is inaccurate”.
 
 <a id="DLM1271245"></a>
 
 ###### Radio receiver capability
 
-The supplier must indicate, by ticking the appropriate box, whether the motor vehicle has a radio receiver capable of receiving broadcasts in the range of 88 to 108 MHz without the use of a band expander.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether the motor vehicle has a radio receiver capable of receiving broadcasts in the range of 88 to 108 MHz without the use of a band expander.
 
 <a id="DLM1271246"></a>
 
 ###### Vehicle identification number or chassis number
 
-If the vehicle identification number of the motor vehicle is recorded on the motor vehicle register, then the supplier must state the vehicle identification number as recorded on the motor vehicle register.
+If the vehicle identification number of the motor vehicle is recorded on the motor vehicle register, then the motor vehicle trader must state the vehicle identification number as recorded on the motor vehicle register.
 
-If this information is not recorded on the motor vehicle register but the chassis number of the motor vehicle is recorded on the motor vehicle register, then the supplier must state the chassis number as recorded on the motor vehicle register.
+If this information is not recorded on the motor vehicle register but the chassis number of the motor vehicle is recorded on the motor vehicle register, then the motor vehicle trader must state the chassis number as recorded on the motor vehicle register.
 
 <a id="DLM1271247"></a>
 
 ###### Warrant or certificate of fitness
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle has a current warrant or certificate of fitness (under Land Transport Rule 35001/1: Vehicle Standards Compliance 2002).
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle has a current warrant or certificate of fitness (under Land Transport Rule 35001/1: Vehicle Standards Compliance 2002).
 
 <a id="DLM1271248"></a>
 
 ###### Warrant or certificate of fitness expiry date
 
-If the motor vehicle has a current warrant or certificate of fitness, the supplier must state the expiry date of the warrant or certificate of fitness.
+If the motor vehicle has a current warrant or certificate of fitness, the motor vehicle trader must state the expiry date of the warrant or certificate of fitness.
 
 <a id="DLM1271249"></a>
 
 ###### Vehicle licence expiry date
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle has a current vehicle licence.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle has a current vehicle licence.
 
-The supplier must state the vehicle licence expiry date as recorded on the most recent licence (whether current or expired) issued under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+The motor vehicle trader must state the vehicle licence expiry date as recorded on the most recent licence (whether current or expired) issued under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 
-If the vehicle has never been issued with a licence, the supplier must leave the entry blank.
+If the vehicle has never been issued with a licence, the motor vehicle trader must leave the entry blank.
 
 <a id="DLM1271250"></a>
 
 ###### Registered vehicle
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle is currently registered as required by [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is currently registered as required by [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 
 <a id="DLM1271251"></a>
 
 ###### Registration plate number
 
-The supplier must state the number or distinguishing mark on the registration plate of the motor vehicle as recorded on the motor vehicle register.
+The motor vehicle trader must state the number or distinguishing mark on the registration plate of the motor vehicle as recorded on the motor vehicle register.
 
-If the motor vehicle is not registered, the supplier must state “not registered”.
+If the motor vehicle is not registered, the motor vehicle trader must state “not registered”.
 
 <a id="DLM1271252"></a>
 
 ###### Year first registered in New Zealand
 
-The supplier must state the year that the motor vehicle was first registered in New Zealand as recorded on the motor vehicle register.
+The motor vehicle trader must state the year that the motor vehicle was first registered in New Zealand as recorded on the motor vehicle register.
 
 <a id="DLM1271253"></a>
 
 ###### Re-registered vehicle
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle has been previously registered and then re-registered as recorded on the motor vehicle register.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle has been previously registered and then re-registered as recorded on the motor vehicle register.
 
 <a id="DLM1271254"></a>
 
 ###### Operating fuel type
 
-The supplier must state the operating fuel type of the motor vehicle as recorded on the motor vehicle register.
+The motor vehicle trader must state the operating fuel type of the motor vehicle as recorded on the motor vehicle register.
 
 <a id="DLM1271255"></a>
 
 ###### Road user charges apply
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle is subject to road user charges under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is subject to road user charges under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).
 
 <a id="DLM1271256"></a>
 
 ###### Outstanding road user charges
 
-The supplier must indicate, by ticking the appropriate box, whether or not there are any outstanding road user charges in relation to the motor vehicle.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not there are any outstanding road user charges in relation to the motor vehicle.
 
 <a id="DLM1271257"></a>
 
 ###### Information about used imported vehicles
 
-Suppliers of used imported motor vehicles must also state the following information:
+Motor vehicle traders of used imported motor vehicles must also state the following information:
 
 <a id="DLM1271258"></a>
 
 ###### Year first registered overseas
 
-The supplier must state the year the motor vehicle was first registered overseas as recorded on the motor vehicle register.
+The motor vehicle trader must state the year the motor vehicle was first registered overseas as recorded on the motor vehicle register.
 
 <a id="DLM1271259"></a>
 
 ###### Country where last registered
 
-The supplier must state the country where the motor vehicle was last registered prior to it being imported into New Zealand as recorded on the motor vehicle register.
+The motor vehicle trader must state the country where the motor vehicle was last registered prior to it being imported into New Zealand as recorded on the motor vehicle register.
 
 <a id="DLM1271260"></a>
 
 ###### Imported as damaged vehicle
 
-The supplier must indicate, by ticking the appropriate box, whether or not the motor vehicle is recorded on the motor vehicle register as being damaged at the time of importation.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is recorded on the motor vehicle register as being damaged at the time of importation.
 
 <a id="DLM1271261"></a>
 
 ###### Signing and dating consumer information notice
 
-If a motor vehicle trader is a party to, or acts as an agent for a party to, a contract for the sale of the motor vehicle, the consumer information notice must contain a space for that supplier to sign and date the consumer information notice beneath the following words:
+If a motor vehicle trader is a party to, or acts as an agent for a party to, a contract for the sale of the motor vehicle, the consumer information notice must contain a space for that motor vehicle trader to sign and date the consumer information notice beneath the following words:
 
 “I \[*name of trader*\] have supplied to the buyer a copy or electronic version of this notice, including a copy of the information on the back of this notice.”
 
@@ -368,30 +412,63 @@ The consumer information notice must contain a space for a buyer of a motor vehi
 
 “I \[*name of buyer*\] have received a copy or electronic version of this notice, including a copy of the information on the back of this notice.”
 
-Both the supplier and a buyer of a motor vehicle must sign and date the consumer information notice in order to provide written acknowledgement that the buyer has received a copy of the consumer information notice from the supplier. If the consumer information notice is displayed in relation to a motor vehicle in accordance with [regulation 6(2)](#DLM1271225), a form of written acknowledgement other than a signature may be used.
+Both the motor vehicle trader and a buyer of a motor vehicle must sign and date the consumer information notice in order to provide written acknowledgement that the buyer has received a copy of the consumer information notice from the motor vehicle trader. If the consumer information notice is displayed in relation to a motor vehicle in accordance with [regulation 6(2)](#DLM1271225), a form of written acknowledgement other than a signature may be used.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
-
-<a id="DLM1271263"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2008, prescribe, under [section 27(1)](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986, a consumer information standard in relation to used motor vehicles.
-
-The regulations apply to used motor vehicles that are offered or displayed for sale by motor vehicle traders or persons who are offering or displaying a motor vehicle for sale through a car market operator. However, the regulations do not apply to a used motor vehicle that is offered or displayed for sale by a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) exclusively to another registered motor vehicle trader.
-
-The consumer information standard prescribed by these regulations requires relevant used motor vehicles to display a consumer information notice setting out specified information in relation to the motor vehicle, and prescribes requirements in relation to the form and content of the notice, how the notice must be displayed, and who is to display the notice.
-
-It is an offence under [section 40](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 to supply, to offer to supply, or to advertise to supply goods in respect of which a consumer information standard has been prescribed unless that standard is complied with.
-
-In addition, the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438) provides for the granting of injunctions, and specifies other remedies that may be obtained, against persons who contravene [Part 2](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96958) of that Act.
-
-Offences are also set out in [sections 101](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188884) and [102](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188886) of the Motor Vehicle Sales Act 2003 in relation to the offer or display for sale of a used motor vehicle without attaching to that motor vehicle a notice containing the particulars set out in a consumer information standard that relates to that motor vehicle.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 May 2008.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Consumer Information Standards (Used Motor Vehicles) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Motor Vehicle Sales Amendment Act 2010 (2010 No 112): [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941)
