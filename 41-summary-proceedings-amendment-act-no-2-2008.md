@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Summary Proceedings Amendment Act (No 2) 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/41/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/41/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 October 2010
 
 **Assent:** 25 June 2008
 
@@ -167,7 +167,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 >
 > (1) This Part applies if the defendant is to be proceeded against by indictment.
 >
-> (2) All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a member of the police).
+> (2) All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a constable).
 >
 > (3) Subsection (2) is subject to sections 44 and 66.
 >
@@ -222,7 +222,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 >
 > #### 150 Issue of summons or warrant
 >
-> (1) When an information has been laid, any District Court Judge, Justice, or Community Magistrate, or the Registrar (not being a member of the police),—
+> (1) When an information has been laid, any District Court Judge, Justice, or Community Magistrate, or the Registrar (not being a constable),—
 >
 > - (a) may issue a summons to the defendant in the prescribed form; or
 > - (b) may issue a warrant, in the prescribed form, to arrest the defendant and bring him or her before a Court.
@@ -249,7 +249,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 >
 > #### 153 Service of summons on defendant
 >
-> Every summons to a defendant must be served on him or her by a member of the police, by—
+> Every summons to a defendant must be served on him or her by a constable, by—
 >
 > - (a) delivering the summons to the defendant personally; or
 > - (b) bringing it to the defendant's notice if he or she refuses to accept it.
@@ -677,11 +677,11 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 >
 > #### 182 Oral evidence of witness who resides at distance, is ill, or is departing New Zealand may be taken at any Court
 >
-> (1) If an oral evidence order is made, that order may permit or require the evidence of a witness to be taken before any District Court or District Court Registrar (not being a member of the police) if it is desirable to do so.
+> (1) If an oral evidence order is made, that order may permit or require the evidence of a witness to be taken before any District Court or District Court Registrar (not being a constable) if it is desirable to do so.
 >
 > (2) The provisions of this Part as to the taking of the evidence of witnesses at a committal hearing, as far as they are applicable and with the necessary modifications, apply with respect to any evidence taken under this section.
 >
-> (3) The oral evidence of any witness taken under this section —
+> (3) The oral evidence of any witness taken under this section—
 >
 > - (a) must be forwarded to the Registrar of the Court in which the committal hearing is to take place; and
 > - (b) has effect as if it were oral evidence taken at the committal hearing.
@@ -1024,7 +1024,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 >
 > - (a) must be in the prescribed form; and
 > - (b) has effect as if it were a summons to a witness issued out of the High Court or District Court, as the case may be; and
-> - (c) must be served personally, by an officer of the District Court or by any member of the police, on the person to whom it is addressed.
+> - (c) must be served personally, by an officer of the District Court or by any constable, on the person to whom it is addressed.
 >
 > (4) The service of a notice under subsection (1) may be proved in the High Court or District Court, as the case may be,—
 >
@@ -1160,7 +1160,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 > - (d) any barrister or solicitor engaged in the proceedings:
 > - (e) any officer of the Court:
 > - (f) any person who is for the time being responsible for recording the proceedings:
-> - (g) the member of the police in charge of the case:
+> - (g) the constable in charge of the case:
 > - (h) any accredited news media reporter:
 > - (i) any person whose presence is requested by the complainant:
 > - (j) any person expressly permitted by the Judge to be present.
@@ -1201,6 +1201,7 @@ The following section is inserted after [section 115DA](../1957/87-summary-proce
 
 - Section 12 (substituted section 158(2)(b)): amended, on 29 June 2009, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
 - Section 12 (inserted section 184Q): amended, on 29 June 2009, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
+- Section 12: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1694,10 +1695,6 @@ Section 54(2): omit “section 171(1)” and substitute “section 184T(2)”.
 
 Section 272(2) and (4): omit “the preliminary hearing of the charge” and substitute in each case “the committal process for the charge”.
 
-Section 274(2)(a): omit “preliminary hearing shall take place in accordance with Part 5 of the Summary Proceedings Act 1957, except that the hearing” and substitute “committal proceedings must take place in accordance with Part 5 of the Summary Proceedings Act 1957, except that the committal proceedings, (including the standard committal, or committal hearing (if required))”.
-
-Section 274(2)(a): add “or, in the case of a standard committal, by a Registrar”.
-
 Section 275(1): repeal and substitute:
 
 > (1) Where section 274 applies and the offence is not murder or manslaughter, if the Youth Court proposes to, or is to, commit the young person for trial for the offence, the Youth Court may give the young person an opportunity of forgoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge.
@@ -1867,6 +1864,12 @@ Section 74(7)(a)(ii): omit “section 147” and substitute “section 150”.
 
 Definition of **special patient** in section 2: omit “section 171(2)” and substitute “section 184T(3)”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1: amended, on 1 October 2010, by [section 16(2)(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+
+</details>
+
 <a id="DLM1380109"></a>
 
 ### Part 2 Regulations amended
@@ -1893,9 +1896,9 @@ Heading to regulation 13 and regulation 13: omit “preliminary” in both place
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Amendment Act (No 2) 2008. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Amendment Act (No 2) 2008. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1905,7 +1908,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1934,6 +1937,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 16(2)(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201)
+
 [Summary Proceedings Amendment Act (No 2) 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/128-summary-proceedings-amendment-act-no-2-2008-commencement-order-2009.md#DLM1986422) (SR 2009/128)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349)
 
 Evidence Act 2006 (2006 No 69): [section 215](../2006/69-evidence-act-2006.md#DLM394551)
