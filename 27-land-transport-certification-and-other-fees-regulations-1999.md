@@ -10,9 +10,9 @@ gazetted: "1999-02-04"
 
 # Land Transport (Certification and Other Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -119,7 +119,7 @@ The fee for determining whether or not a person applying to be a certifier is a 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: inserted, on 1 March 2002, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
+- Regulation 3A: inserted, on 1 March 2002 (applying on 1 April 2002 for low volume vehicle certifiers, and 1 August 2002 for certificate of fitness certifiers, entry (new) certifiers, entry (used) certifiers, heavy vehicle specialist certifiers, and repair certifiers), by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
 
 </details>
 
@@ -157,7 +157,7 @@ The hourly rate for the Agency conducting a spot review is $142.50.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3C: inserted, on 1 March 2002, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
+- Regulation 3C: inserted, on 1 March 2002 (applying on 1 April 2002 for low volume vehicle certifiers, and 1 August 2002 for certificate of fitness certifiers, entry (new) certifiers, entry (used) certifiers, heavy vehicle specialist certifiers, and repair certifiers), by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
 - Regulation 3C heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 3C: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -182,8 +182,8 @@ If a certifying organisation or certifier has lodged 2 or more different applica
 
 A certifier or certifying organisation must pay to the Agency, in respect of each record of certification issued, the following fee:
 
-- (a) $2.30 for a certificate of fitness; or
-- (b) $2.40 for an entry (new); or
+- (a) $2.40 for a certificate of fitness; or
+- (b) $2.50 for an entry (new); or
 - (c) $1.90 for an entry (used); or
 - (d) $38.75 for a low volume vehicle; or
 - (e) $6.40 for a heavy vehicle specialist; or
@@ -195,7 +195,9 @@ A certifier or certifying organisation must pay to the Agency, in respect of eac
 - Regulation 5: substituted, on 1 March 2002, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
 - Regulation 5: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 5(a): brought into force, on 1 August 2002, by [regulation 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
+- Regulation 5(a): amended, on 1 October 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/281-land-transport-certification-and-other-fees-amendment-regulations-no-2-2010.md) of the Land Transport (Certification and Other Fees) Amendment Regulations (No 2) 2010 (SR 2010/281).
 - Regulation 5(b): brought into force, on 1 August 2002, by [regulation 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
+- Regulation 5(b): amended, on 1 October 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/281-land-transport-certification-and-other-fees-amendment-regulations-no-2-2010.md) of the Land Transport (Certification and Other Fees) Amendment Regulations (No 2) 2010 (SR 2010/281).
 - Regulation 5(c): brought into force, on 1 August 2002, by [regulation 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
 - Regulation 5(d): brought into force, on 1 April 2002, by [regulation 2(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
 - Regulation 5(e): brought into force, on 1 August 2002, by [regulation 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2002 (SR 2002/8).
@@ -315,83 +317,13 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 4 February 1999.
 
-**Land Transport (Certification and Other Fees) Amendment Regulations 2002**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 29th day of January 2002
-
-Present: <br>The Right Hon Helen Clark presiding in Council
-
-Pursuant to sections 167, 168, and 218 of the Land Transport Act 1998, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
-
-**Regulations**
-
-<a id="DLM2775541"></a>
-
-#### 1 Title
-
-(1) These regulations are the [Land Transport (Certification and Other Fees) Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/8-land-transport-certification-and-other-fees-amendment-regulations-2002.md).
-
-(2) In these regulations, the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27) are called “the principal regulations”.
-
-<a id="DLM2775543"></a>
-
-#### 2 Commencement
-
-(1) Except as provided in subclauses (2) to (4), these regulations come into force on 1 March 2002.
-
-(2) The following regulations come into force on 1 April 2002:
-
-- (a) regulation 3(1)(c) of the principal regulations (as inserted by regulation 3 of these regulations); and
-- (b) regulation 3(2)(d) of the principal regulations (as inserted by regulation 3 of these regulations); and
-- (c) regulation 3B(d) of the principal regulations (as inserted by regulation 4 of these regulations); and
-- (d) regulation 5(d) of the principal regulations (as inserted by regulation 6 of these regulations).
-
-(3) The following regulations come into force on 1 August 2002:
-
-- (a) regulation 3(1)(a) and (b) of the principal regulations (as inserted by regulation 3 of these regulations); and
-- (b) regulation 3(2)(a) to (c), (e), and (f) of the principal regulations (as inserted by regulation 3 of these regulations); and
-- (c) regulation 3B(a) to (c), (e), and (f) of the principal regulations (as inserted by regulation 4 of these regulations); and
-- (d) regulation 5(a) to (c), (e), and (f) of the principal regulations (as inserted by regulation 6 of these regulations).
-
-(4) Regulations 3A and 3C of the principal regulations (as inserted by regulation 4 of these regulations) come into force on 1 March 2002, but do not apply until—
-
-- (a) 1 April 2002 for low volume vehicle certifiers:
-- (b) 1 August 2002 for the following certifiers:
-  - (i) certificate of fitness certifiers:
-  - (ii) entry (new) certifiers:
-  - (iii) entry (used) certifiers:
-  - (iv) heavy vehicle specialist certifiers:
-  - (v) repair certifiers.
-
-#### 5 Regulation 4 substituted
-
-(1) *Amendment(s) incorporated in the regulations*.
-
-(2) Despite subclause (1), regulation 4 of the principal regulations (as it read before 1 March 2002) continues to apply until—
-
-- (a) 1 April 2002 for low volume vehicle certifiers:
-- (b) 1 August 2002 for the following certifiers:
-  - (i) certificate of fitness certifiers:
-  - (ii) entry (new) certifiers:
-  - (iii) entry (used) certifiers:
-  - (iv) heavy vehicle specialist certifiers:
-  - (v) repair certifiers.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 31 January 2002.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -401,7 +333,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -429,6 +361,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Certification and Other Fees) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/281-land-transport-certification-and-other-fees-amendment-regulations-no-2-2010.md) (SR 2010/281)
 
 [Land Transport (Certification and Other Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/39-land-transport-certification-and-other-fees-amendment-regulations-2010.md) (SR 2010/39)
 
