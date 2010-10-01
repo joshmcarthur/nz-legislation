@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2010-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2010
+**Version as at:** 1 October 2010
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -487,7 +487,15 @@ Subject to [section 8](#DLM369050), every notice given pursuant to [section 6(2)
 - (a) applies in respect of a suspect who is a child or was a child at the time the offence in relation to which the request is made was committed; or
 - (b) makes a person of the kind referred to in paragraph (a) capable of consenting to the taking of a bodily sample in response to a request made under that section.
 
-(1A) However, a suspect who is a child or was a child at the time an offence in relation to which he or she may not be lawfully prosecuted (being an indictable offence other than murder or manslaughter) was committed, may consent to the taking of a buccal sample as a result of a [Part 2A](#DLM369225) request.
+(1A) However, a suspect may, in relation to an indictable offence, consent to the taking of a buccal sample as a result of a [Part 2A](#DLM369225) request if the suspect is a child, or was a child, at the time the offence is alleged to have been committed, and cannot lawfully be prosecuted in relation to the offence because it is not an offence of any of the following kinds:
+
+- (a) the offence of murder or manslaughter:
+- (b) an indictable offence (other than murder or manslaughter)—
+  - (i) that is alleged to have been committed when the suspect was aged 12 or 13 years; and
+  - (ii) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years:
+- (c) an indictable offence (other than murder or manslaughter)—
+  - (i) that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+  - (ii) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years.
 
 (2) Where a suspect request is made under [section 6](#DLM369042) to a suspect who is of or over the age of 14 years but under 17 years, that section and [section 7](#DLM369045) shall apply subject to the following modifications:
 
@@ -507,7 +515,7 @@ Subject to [section 8](#DLM369050), every notice given pursuant to [section 6(2)
 <details><summary>Amendment history</summary>
 
 - Section 8(1): substituted, on 15 April 2004, by [section 11(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221488) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 8(1A): inserted, on 15 April 2004, by [section 11(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221488) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 8(1A): substituted, on 1 October 2010, by [section 55(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 8(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)(b)(i): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -776,7 +784,14 @@ merely because such an order has previously been sought or made in respect of th
 (1) An application may be made in accordance with this section to a High Court Judge for an order requiring a suspect who is under the age of 17 years to give a bodily sample in any case where—
 
 - (a) there is good cause to suspect that the suspect has committed a relevant offence; and
-- (b) the suspect may lawfully be prosecuted for that offence (being an offence of murder or manslaughter in the case of a suspect who is a child or was a child at the time the offence was committed); and
+- (b) the suspect may lawfully be prosecuted for that offence (being, in the case of a suspect who is a child or was a child at the time the offence is alleged to have been committed,—
+  - (i) the offence of murder or manslaughter; or
+  - (ii) an offence (other than murder or manslaughter)—
+    - (A) that is alleged to have been committed when the suspect was aged 12 or 13 years; and
+    - (B) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+  - (iii) an offence (other than murder or manslaughter)—
+    - (A) that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+    - (B) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 - (c) in the case of a suspect who was of or over the age of 14 years at the time the offence in relation to which the application is made was committed,—
   - (i) a suspect request has been made to the suspect in respect of that offence, or a related offence; but
   - (ii) consent to the taking of a bodily sample in response to the request has been refused, either by the suspect or by a parent of the suspect, or both.
@@ -808,7 +823,7 @@ merely because such an order has previously been sought or made in respect of th
 
 - Section 18 heading: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 18(1)(b): amended, on 15 April 2004, by [section 15(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221493) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 18(1)(b): substituted, on 1 October 2010, by [section 55(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 18(1)(c): amended, on 15 April 2004, by [section 15(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221493) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)(c)(ii): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -890,7 +905,14 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 (1) On the hearing of an application for a juvenile compulsion order, a Judge may make an order requiring the respondent to give a bodily sample if the Judge is satisfied that—
 
 - (a) there is good cause to suspect that the respondent (being a person who is under the age of 17 years) has committed the relevant offence to which the application relates; and
-- (b) the respondent may lawfully be prosecuted for that offence (being an offence of murder or manslaughter in the case of a suspect who is a child or was a child at the time the offence was committed); and
+- (b) the respondent may lawfully be prosecuted for that offence (being, in the case of a suspect who is a child or was a child at the time the offence is alleged to have been committed,—
+  - (i) the offence of murder or manslaughter; or
+  - (ii) an offence (other than murder or manslaughter)—
+    - (A) that is alleged to have been committed when the respondent was aged 12 or 13 years; and
+    - (B) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+  - (iii) an offence (other than murder or manslaughter)—
+    - (A) that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+    - (B) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 - (c) where the respondent was of or over the age of 14 years at the time the offence in relation to which the application is made was committed,—
   - (i) a suspect request has been made to the respondent in respect of that offence, or a related offence; and
   - (ii) consent to the taking of a bodily sample in response to the request has been refused, either by the respondent or by a parent of the respondent, or both; and
@@ -928,7 +950,7 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 
 - Section 23 heading: amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 23(1)(b): amended, on 15 April 2004, by [section 16(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221494) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 23(1)(b): substituted, on 1 October 2010, by [section 55(4)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 23(1)(c): amended, on 15 April 2004, by [section 16(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221494) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)(c)(ii): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)(d): substituted, on 15 April 2004, by [section 16(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221494) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -1060,12 +1082,21 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 - (a) both the suspect and a parent of the suspect have consented to the taking of a buccal sample under [section 24G](#DLM369237); and
 - (b) the sample is taken in accordance with the procedures set out in [Part 4](#DLM369527).
 
-(2) Every reference in this Part to an indictable offence for which a suspect may not be lawfully prosecuted is a reference to an indictable offence other than murder or manslaughter.
+(2) Every reference in this Part to an indictable offence for which a suspect who is or was a child at the time the offence was committed may not be lawfully prosecuted is a reference to an indictable offence other than—
+
+- (a) the offence of murder or manslaughter; or
+- (b) an offence (other than murder or manslaughter)—
+  - (i) that is alleged to have been committed when the suspect was aged 12 or 13 years; and
+  - (ii) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+- (c) an offence (other than murder or manslaughter)—
+  - (i) that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+  - (ii) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 24C: inserted, on 15 April 2004, by [section 19](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221499) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 24C(2): substituted, on 1 October 2010, by [section 55(5)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -4033,7 +4064,7 @@ For the purposes of Part 3 of the principal Act, a conviction entered by any cou
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 6 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4073,6 +4104,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 55](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2009](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829200) (2009 No 46)
 
