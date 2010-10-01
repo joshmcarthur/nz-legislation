@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2007-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2007
+**Version as at:** 1 October 2010
 
 Dame Sian Elias, Administrator of the Government
 
@@ -197,8 +197,8 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The Corporation is liable to pay—
 
-- (a) $99.99 an hour for the treatment specified in item C1; and
-- (b) $78.41 an hour for the treatment specified in item C2.
+- (a) $102.21 an hour for the treatment specified in item C1; and
+- (b) $80.16 an hour for the treatment specified in item C2.
 
 (3) Despite [regulation 4(3)](#DLM236515), the Corporation is liable to pay only for treatment provided on a face-to-face basis.
 
@@ -206,8 +206,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(2)(a): amended, on 1 April 2006, by [regulation 4(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367598) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Regulation 9(2)(b): amended, on 1 April 2006, by [regulation 4(2)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367598) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
+- Regulation 9(2)(a): amended, on 1 October 2010, by [regulation 4(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236131) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 9(2)(b): amended, on 1 October 2010, by [regulation 4(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236131) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
 </details>
 
@@ -238,13 +238,19 @@ In these regulations, unless the context otherwise requires,—
 
 (2) If a claimant receives a treatment, the Corporation is liable to pay—
 
-- (a) $57.40 an hour for the use of a hyperbaric oxygen chamber; plus
+- (a) $58.67 an hour for the use of a hyperbaric oxygen chamber; plus
 - (b) the amount specified for the treatment.
 
 (3) For the purposes of subclause (2)(a),—
 
 - (a) the Corporation is liable to pay the appropriate proportion for the part of an hour during which a chamber is used; and
 - (b) [regulation 4](#DLM236515) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a): amended, on 1 October 2010, by [regulation 5](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236132) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+
+</details>
 
 <a id="DLM236528"></a>
 
@@ -277,8 +283,8 @@ In these regulations, unless the context otherwise requires,—
 (2) For each visit the Corporation is liable to pay—
 
 - (a) either—
-  - (i) $35.88, if the claimant is under 6 years old when the visit takes place; or
-  - (ii) $32.80, if the claimant is 6 years old or over when the visit takes place; plus
+  - (i) $36.67, if the claimant is under 6 years old when the visit takes place; or
+  - (ii) $33.53, if the claimant is 6 years old or over when the visit takes place; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay—
@@ -290,8 +296,8 @@ In these regulations, unless the context otherwise requires,—
 
 (5) If the practitioner travels to the claimant and the claimant receives emergency treatment, the Corporation is liable to pay—
 
-- (a) a travelling fee at the rate of 82 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)); plus
-- (b) $47.80 an hour if the Corporation is liable to pay a travelling fee under paragraph (a); plus
+- (a) a travelling fee at the rate of 84 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)); plus
+- (b) $48.86 an hour if the Corporation is liable to pay a travelling fee under paragraph (a); plus
 - (c) the amount payable under subclause (2).
 
 (6) The amount that the Corporation is liable to pay for treatment under this regulation includes a contribution to the cost of the practitioner using the most effective treatment materials available to the practitioner, having regard to the nature of the claimant's personal injury.
@@ -306,8 +312,10 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(b): amended, on 19 September 2004, by [regulation 5(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 13(2)(a)(i): amended, on 1 April 2006, by [regulation 5(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367599) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Regulation 13(2)(a)(ii): amended, on 1 April 2006, by [regulation 5(2)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367599) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
+- Regulation 13(2)(a)(i): amended, on 1 October 2010, by [regulation 6(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 13(2)(a)(ii): amended, on 1 October 2010, by [regulation 6(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 13(5)(a): amended, on 1 October 2010, by [regulation 6(3)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 13(5)(b): amended, on 1 October 2010, by [regulation 6(4)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236133) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
 </details>
 
@@ -322,7 +330,7 @@ In these regulations, unless the context otherwise requires,—
 
 (2) For each visit the Corporation is liable to pay—
 
-- (a) $15.38; plus
+- (a) $15.72; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay—
@@ -339,7 +347,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 14(1)(b): amended, on 19 September 2004, by [regulation 6](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287591) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 14(2)(a): amended, on 1 April 2006, by [regulation 6](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367900) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
+- Regulation 14(2)(a): amended, on 1 October 2010, by [regulation 7](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236134) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
 </details>
 
@@ -357,8 +365,8 @@ In these regulations, unless the context otherwise requires,—
 (2) For each combined visit the Corporation is liable to pay—
 
 - (a) either—
-  - (i) $38.95, if the claimant is under 6 years old when the visit takes place; or
-  - (ii) $35.88, if the claimant is 6 years old or over when the visit takes place; plus
+  - (i) $39.81, if the claimant is under 6 years old when the visit takes place; or
+  - (ii) $36.67, if the claimant is 6 years old or over when the visit takes place; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) If the claimant receives 2 or more treatments at the same combined visit, for different injuries, and the nurse and the medical practitioner worked together on each treatment, the Corporation is liable to pay—
@@ -389,8 +397,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 15 heading: amended, on 19 September 2004, by [regulation 7(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367901) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(a)(ii): amended, on 19 September 2004, by [regulation 7(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(b): amended, on 19 September 2004, by [regulation 7(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 15(2)(a)(i): amended, on 1 April 2006, by [regulation 7(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367901) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Regulation 15(2)(a)(ii): amended, on 1 April 2006, by [regulation 7(2)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367901) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
+- Regulation 15(2)(a)(i): amended, on 1 October 2010, by [regulation 8(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236135) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 15(2)(a)(ii): amended, on 1 October 2010, by [regulation 8(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236135) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 - Regulation 15(3): amended, on 19 September 2004, by [regulation 7(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(4): amended, on 19 September 2004, by [regulation 7(5)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(4)(b): amended, on 19 September 2004, by [regulation 7(5)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
@@ -415,19 +423,19 @@ In these regulations, unless the context otherwise requires,—
 (2) For the first visit that the claimant has, the Corporation is liable to pay—
 
 - (a) either—
-  - (i) $99.99, if the visit was with a specialist practising within any of the following recognised branches of medicine:
+  - (i) $102.21, if the visit was with a specialist practising within any of the following recognised branches of medicine:
     - (A) internal medicine:
     - (B) neurosurgery:
     - (C) occupational medicine:
     - (D) paediatrics:
     - (E) psychological medicine or psychiatry:
     - (F) rehabilitation medicine; or
-  - (ii) $78.41, if the visit was with a specialist practising within any other recognised branch of medicine; plus
+  - (ii) $80.16, if the visit was with a specialist practising within any other recognised branch of medicine; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (3) For each further visit that the claimant has with the specialist, in relation to the same injury, the Corporation is liable to pay—
 
-- (a) $39.21; plus
+- (a) $40.08; plus
 - (b) the amount specified for any treatment the claimant receives.
 
 (4) If the claimant receives 2 or more treatments at the same visit, the Corporation is liable to pay—
@@ -444,9 +452,9 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 16(1)(a)(i): amended, on 19 September 2004, by [regulation 8(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287593) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 16(1)(a)(ii): amended, on 19 September 2004, by [regulation 8(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287593) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 16(1)(b): amended, on 19 September 2004, by [regulation 8(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287593) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 16(2)(a)(i): amended, on 1 April 2006, by [regulation 8(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367902) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Regulation 16(2)(a)(ii): amended, on 1 April 2006, by [regulation 8(2)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367902) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Regulation 16(3)(a): amended, on 1 April 2006, by [regulation 8(3)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367902) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
+- Regulation 16(2)(a)(i): amended, on 1 October 2010, by [regulation 9(1)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236136) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 16(2)(a)(ii): amended, on 1 October 2010, by [regulation 9(2)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236136) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+- Regulation 16(3)(a): amended, on 1 October 2010, by [regulation 9(3)](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236136) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
 </details>
 
@@ -460,14 +468,14 @@ In these regulations, unless the context otherwise requires,—
 
 (3) If the Corporation receives a notice of election, the Corporation is liable to pay the lesser of—
 
-- (a) $61.57 an hour; or
+- (a) $62.94 an hour; or
 - (b) the rate per hour the provider would have charged the claimant for treating personal injuries of the kind suffered by the claimant.
 
 (4) The provider may revoke an election under subclause (2) by giving the Corporation a written notice of revocation, but may give another written notice of election only if the Corporation first gives written consent allowing the provider to make a re-election.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(3)(a): amended, on 1 April 2007, by [regulation 4](../2007/19-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM426174) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2007 (SR 2007/19).
+- Regulation 17(3)(a): amended, on 1 October 2010, by [regulation 10](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236137) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
 
 </details>
 
@@ -523,421 +531,416 @@ All amounts specified or referred to in these regulations are inclusive of goods
 
 [rr 6](#DLM236519), [7](#DLM236520), [9–17](#DLM236523)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: substituted, on 1 October 2010, by [regulation 11](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236119) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010 (SR 2010/329).
+
+</details>
+
 |  |  | **$** |
 | --- | --- | --- |
 | **Audiologists' costs** |  |  |
-| AA1 | Consultation | 19.15 |
-| AA2 | Pure-tone audiometry | 47.80 |
-| AA3 | Impedance tympanometry | 38.25 |
-| AA4 | Brain-stem evoked response (brain-damaged persons only) | 66.95 |
+| AA1 | Consultation | 19.57 |
+| AA2 | Pure-tone audiometry | 48.86 |
+| AA3 | Impedance tympanometry | 39.10 |
+| AA4 | Brain-stem evoked response (brain-damaged persons only) | 68.44 |
 | **Counsellors' costs** |  |  |
 | C1 | Consultation provided by a counsellor who is a specialist |  |
 | C2 | Consultation provided by a counsellor |  |
 | **Dentists' costs** |  |  |
 |  | ***Examination*** |  |
-| DE1 | Dental consultation, including examination | 62.53 |
-| DE2 | Periodic oral examination/review | 31.90 |
-| DE3 | Extended initial examination (complex cases relating to dental implants, orthodontics, and advanced restorative work)—including study models and photographs | 130.00 |
+| DE1 | Dental consultation, including examination | 63.92 |
+| DE2 | Periodic oral examination/review | 32.61 |
+| DE3 | Extended initial examination (complex cases relating to dental implants, orthodontics, and advanced restorative work)—including study models and photographs | 132.89 |
 |  | ***Radiological examination and interpretation*** |  |
-| DX1 | Periapical or bitewing film (each) | 12.00 |
-| DX2 | Occlusal (each) | 31.90 |
-| DX3 | Panorex | 35.00 |
-| DX4 | Other extra film (each) | 31.90 |
-| DX5 | Tomography | 148.30 |
-| DX6 | Lateral or antero-posterior head films | 67.00 |
-| DX7 | Sedation (age appropriate) | 90.00 |
+| DX1 | Periapical or bitewing film (each) | 12.27 |
+| DX2 | Occlusal (each) | 32.61 |
+| DX3 | Panorex | 35.78 |
+| DX4 | Other extra film (each) | 32.61 |
+| DX5 | Tomography | 151.59 |
+| DX6 | Lateral or antero-posterior head films | 68.49 |
+| DX7 | Sedation (age appropriate) | 92.00 |
 |  | ***Emergency temporary cover*** |  |
-| DT1 | Emergency temporary cover | 31.90 |
+| DT1 | Emergency temporary cover | 32.61 |
 |  | ***General oral surgery*** |  |
 |  | *Extractions* |  |
-| DG1 | Extraction of permanent or deciduous tooth per first tooth | 105.00 |
-| DG2 | Surgical removal of tooth or tooth fragment (root fracture) | 159.40 |
-| DG3 | Removal of unerupted tooth or teeth in fracture line | 278.90 |
-| DG4 | Extraction of subsequent permanent or deciduous tooth in same quadrant as for DG1 | 75.00 |
+| DG1 | Extraction of permanent or deciduous tooth per first tooth | 107.33 |
+| DG2 | Surgical removal of tooth or tooth fragment (root fracture) | 162.94 |
+| DG3 | Removal of unerupted tooth or teeth in fracture line | 285.10 |
+| DG4 | Extraction of subsequent permanent or deciduous tooth in same quadrant as for DG1 | 76.67 |
 |  | *Surgery* |  |
-| DG5 | Management of minor (less than 1 cm) or moderate (1 to 2 cms) lacerations by suturing per operative site | 159.40 |
-| DG6 | Management of serious (over 2 cms) lacerations by suturing site | 275.00 |
-| DG7 | Incision and drainage abscess cellulitis | 215.20 |
-| DG8 | Excision of traumatic mucous cyst | 262.00 |
-| DG9 | Removal of root from maxillary sinus | 294.90 |
-| DG10 | Splint application or removal (per tooth) | 66.70 |
-| DG11 | Cleaning of wound and removal of debris | 66.70 |
-| DG14 | Reduction of fractured alveolar process | 100.00 |
-| DG15 | Repositioning of displaced tooth (per tooth) | 50.00 |
-| DG16 | Replacing avulsed tooth | 50.00 |
-| DG17 | Occlusal adjustment (simple) | 33.30 |
-| DG18 | Removal of plates, wires, and screws | 416.70 |
-| DG19 | Jaw fractures non-surgical management | 143.40 |
-| DG20 | Jaw fractures simple and moderate (simple methods of fixation) | 326.80 |
-| DG21 | TMJ disorder conservative management | 143.40 |
-| DG22 | Minor surgical operations not otherwise covered by this schedule | 143.40 |
-| DG23 | Provision of bite splints | 240.00 |
+| DG5 | Management of minor (less than 1 cm) or moderate (1 to 2 cm) lacerations by suturing per operative site | 162.94 |
+| DG6 | Management of serious (over 2 cm) lacerations by suturing site | 281.11 |
+| DG7 | Incision and drainage abscess cellulitis | 219.98 |
+| DG8 | Excision of traumatic mucous cyst | 267.82 |
+| DG9 | Removal of root from maxillary sinus | 301.45 |
+| DG10 | Splint application or removal (per tooth) | 68.18 |
+| DG11 | Cleaning of wound and removal of debris | 68.18 |
+| DG14 | Reduction of fractured alveolar process | 102.22 |
+| DG15 | Repositioning of displaced tooth (per tooth) | 51.11 |
+| DG16 | Replacing avulsed tooth | 51.11 |
+| DG17 | Occlusal adjustment (simple) | 34.04 |
+| DG18 | Removal of plates, wires, and screws | 425.96 |
+| DG19 | Jaw fractures non-surgical management | 146.59 |
+| DG20 | Jaw fractures simple and moderate (simple methods of fixation) | 334.06 |
+| DG21 | TMJ disorder conservative management | 146.59 |
+| DG22 | Minor surgical operations not otherwise covered by this schedule | 146.59 |
+| DG23 | Provision of bite splints | 245.33 |
 |  | ***Restorative*** |  |
-| DR1 | Amalgam 1 surface filling (including 2 fillings on the one surface) | 70.00 |
-| DR2 | Amalgam 2 surface filling (approximo-occlusal) | 90.00 |
-| DR3 | Amalgam 3 surface filling (mesio-occlusal-distal) | 100.00 |
-| DR4 | Amalgam restoration (including 1 or more cusps) | 130.00 |
-| DR5 | Complex coronal reconstruction in amalgam | 145.00 |
-| DR6 | Non-metallic simple fillings | 62.20 |
-| DR7 | Non-metallic filling (more than 1 surface per tooth) | 123.00 |
-| DR8 | Rebonding tooth fragment | 94.10 |
+| DR1 | Amalgam 1 surface filling (including 2 fillings on the one surface) | 71.55 |
+| DR2 | Amalgam 2 surface filling (approximo-occlusal) | 92.00 |
+| DR3 | Amalgam 3 surface filling (mesio-occlusal-distal) | 102.22 |
+| DR4 | Amalgam restoration (including 1 or more cusps) | 132.89 |
+| DR5 | Complex coronal reconstruction in amalgam | 148.22 |
+| DR6 | Non-metallic simple fillings | 63.58 |
+| DR7 | Non-metallic filling (more than 1 surface per tooth) | 125.73 |
+| DR8 | Rebonding tooth fragment | 96.19 |
 |  | ***Prosthodontics*** |  |
-| DP1 | Partial denture (1 tooth) | 395.00 |
-| DP2 | Each additional tooth (all dentures) | 20.80 |
-| DP3 | Each clasp | 12.80 |
-| DP4 | Lingual bar | 22.30 |
-| DP5 | Metal framed partial denture (1 tooth) | 941.00 |
-| DP6 | Plastic flexible denture, eg, Valplast (1 tooth) | 487.50 |
-| DP7 | Transitional denture replacing missing tooth | 395.00 |
-| DP8 | Full upper or lower denture | 637.50 |
-| DP9 | Full upper and lower denture | 1,115.70 |
-| DP10 | Rebasing full upper or lower denture | 255.00 |
-| DP11 | Reline full denture | 175.00 |
-| DP12 | Reline partial denture | 175.00 |
-| DP13 | Repair (all types) | 57.40 |
+| DP1 | Partial denture (1 tooth) | 403.78 |
+| DP2 | Each additional tooth (all dentures) | 21.26 |
+| DP3 | Each clasp | 13.09 |
+| DP4 | Lingual bar | 22.79 |
+| DP5 | Metal framed partial denture (1 tooth) | 961.91 |
+| DP6 | Plastic flexible denture, eg, Valplast (1 tooth) | 498.33 |
+| DP7 | Transitional denture replacing missing tooth | 403.78 |
+| DP8 | Full upper or lower denture | 651.67 |
+| DP9 | Full upper and lower denture | 1,140.49 |
+| DP10 | Rebasing full upper or lower denture | 260.67 |
+| DP11 | Reline full denture | 178.89 |
+| DP12 | Reline partial denture | 178.89 |
+| DP13 | Repair (all types) | 58.67 |
 |  | ***Crown and bridge*** |  |
 |  | *Temporary structure* |  |
-| DC1 | Temporary crown | 90.00 |
-| DC2 | Temporary bridge (per unit) | 90.00 |
+| DC1 | Temporary crown | 92.00 |
+| DC2 | Temporary bridge (per unit) | 92.00 |
 |  | *Inlay/onlay* |  |
-| DC3 | Indirect gold inlay/onlay | 298.80 |
-| DC4 | Indirect resin inlay/onlay | 224.10 |
-| DC5 | Indirect porcelain inlay/onlay | 298.30 |
+| DC3 | Indirect gold inlay/onlay | 305.44 |
+| DC4 | Indirect resin inlay/onlay | 229.08 |
+| DC5 | Indirect porcelain inlay/onlay | 304.93 |
 |  | *Veneers* |  |
-| DC6 | Porcelain veneer | 675.80 |
-| DC7 | Composite resin veneer | 175.00 |
-| DC8 | Post (wrought or pre-formed) | 92.40 |
-| DC9 | Composite or glass ionomer core | 62.20 |
-| DC10 | Amalgam core | 62.20 |
-| DC11 | Cast post and core (metal or ceramic) | 200.00 |
+| DC6 | Porcelain veneer | 690.82 |
+| DC7 | Composite resin veneer | 178.89 |
+| DC8 | Post (wrought or pre-formed) | 94.45 |
+| DC9 | Composite or glass ionomer core | 63.58 |
+| DC10 | Amalgam core | 63.58 |
+| DC11 | Cast post and core (metal or ceramic) | 204.45 |
 |  | *Crowns* |  |
-| DC12 | Complex reconstruction in composite resin, direct | 175.00 |
-| DC13 | Stainless steel crown | 79.70 |
-| DC14 | Acrylic jacket crown | 382.50 |
-| DC15 | All ceramic crown | 800.00 |
-| DC16 | Porcelain fused to metal crown | 771.40 |
-| DC17 | Cast gold crown (full and three-quarters) | 730.00 |
+| DC12 | Complex reconstruction in composite resin, direct | 178.89 |
+| DC13 | Stainless steel crown | 81.47 |
+| DC14 | Acrylic jacket crown | 391.00 |
+| DC15 | All ceramic crown | 817.78 |
+| DC16 | Porcelain fused to metal crown | 788.54 |
+| DC17 | Cast gold crown (full and three-quarters) | 746.22 |
 |  | *Bridges* |  |
-| DC18 | Indirect composite bridge (per unit) | 235.90 |
-| DC19 | Maryland bridge (per unit) | 294.90 |
-| DC20 | Direct composite bridge (per unit) | 259.90 |
-| DC21 | All ceramic bridge (per unit) | 637.50 |
-| DC22 | Porcelain fused to metal bridge (per unit) | 637.50 |
-| DC23 | Gold bridge (per unit) | 637.50 |
+| DC18 | Indirect composite bridge (per unit) | 241.14 |
+| DC19 | Maryland bridge (per unit) | 301.45 |
+| DC20 | Direct composite bridge (per unit) | 265.67 |
+| DC21 | All ceramic bridge (per unit) | 651.67 |
+| DC22 | Porcelain fused to metal bridge (per unit) | 651.67 |
+| DC23 | Gold bridge (per unit) | 651.67 |
 |  | ***Miscellaneous*** |  |
-| DC24 | Stress breaker/precision attachment in bridge | 31.90 |
-| DC25 | Recementing crown/bridge/veneer/inlay | 31.90 |
+| DC24 | Stress breaker/precision attachment in bridge | 32.61 |
+| DC25 | Recementing crown/bridge/veneer/inlay | 32.61 |
 |  | ***Endodontics*** |  |
-| DN1 | Pulpotomy | 95.70 |
-| DN2 | Irrigation and dressing of root canal system | 95.70 |
-| DN3 | Complete preparation and obturation of root canal (per canal)—open or closed apex | 320.00 |
-| DN5 | Apicectomy and retrograde filling (per canal) | 300.00 |
-| DN6 | Removal of root filling (per canal) | 240.70 |
-| DN7 | Removal of post or post crown | 240.70 |
-| DN8 | Bleaching, 1 non-vital tooth (per treatment) | 150.00 |
-| DN9 | Pulp capping | 40.00 |
-| DN10 | Removal of a fractured post or instrument | 240.70 |
-| DN11 | Internal repair of perforation | 240.70 |
-| DN12 | Surgical repair of perforation | 240.70 |
-| DN13 | Negotiation of a calcified canal (can be used with item DN3) | 240.70 |
+| DN1 | Pulpotomy | 97.83 |
+| DN2 | Irrigation and dressing of root canal system | 97.83 |
+| DN3 | Complete preparation and obturation of root canal (per canal)—open or closed apex | 327.11 |
+| DN5 | Apicectomy and retrograde filling (per canal) | 306.67 |
+| DN6 | Removal of root filling (per canal) | 246.05 |
+| DN7 | Removal of post or post crown | 246.05 |
+| DN8 | Bleaching, 1 non-vital tooth (per treatment) | 153.33 |
+| DN9 | Pulp capping | 40.89 |
+| DN10 | Removal of a fractured post or instrument | 246.05 |
+| DN11 | Internal repair of perforation | 246.05 |
+| DN12 | Surgical repair of perforation | 246.05 |
+| DN13 | Negotiation of a calcified canal (can be used with item DN3) | 246.05 |
 |  | ***Periodontics*** |  |
-| DD1 | Gingivectomy (per tooth) | 148.30 |
-| DD2 | Surgical crown lengthening (per tooth) | 350.00 |
-| DD3 | Pericision (per tooth) | 95.70 |
-| DD4 | Surgical subgingival curettage (per tooth) | 95.70 |
-| DD5 | Frenectomy | 250.00 |
-| DD6 | Vestibuloplasty | 250.00 |
-| DD7 | Site preparation for dental implant | 350.00 |
-| DD8 | Placement of membrane | 375.00 |
-| DD9 | Substitute bone material | 150.00 |
+| DD1 | Gingivectomy (per tooth) | 151.59 |
+| DD2 | Surgical crown lengthening (per tooth) | 357.78 |
+| DD3 | Pericision (per tooth) | 97.83 |
+| DD4 | Surgical subgingival curettage (per tooth) | 97.83 |
+| DD5 | Frenectomy | 255.55 |
+| DD6 | Vestibuloplasty | 255.55 |
+| DD7 | Site preparation for dental implant | 357.78 |
+| DD8 | Placement of membrane | 383.33 |
+| DD9 | Substitute bone material | 153.33 |
 |  | ***Dental implants*** |  |
-| DM1 | Resilient linings (tooth or teeth) | 72.00 |
-| DM2 | Fixture head impressions and copings (per fixture) | 385.00 |
-| DM3 | Dental implant crown (per single unit) | 1,200.00 |
-| DM4 | Dental stent and guide (per fixture) | 130.00 |
-| DM5 | Definitive abutment (per fixture) | 385.00 |
-| DM6 | Temporary abutment (per fixture) | 48.00 |
-| DM7 | Repairs to abutments (per fixture) | 83.30 |
+| DM1 | Resilient linings (tooth or teeth) | 73.60 |
+| DM2 | Fixture head impressions and copings (per fixture) | 393.55 |
+| DM3 | Dental implant crown (per single unit) | 1,226.67 |
+| DM4 | Dental stent and guide (per fixture) | 132.89 |
+| DM5 | Definitive abutment (per fixture) | 393.55 |
+| DM6 | Temporary abutment (per fixture) | 49.07 |
+| DM7 | Repairs to abutments (per fixture) | 85.15 |
 |  | ***Claimants under 18 years old*** |  |
-| DY1 | Dental consultation, including examination | 64.58 |
-| DY2 | Periodic oral examination/review | 45.00 |
-| DY3 | Periapical or bitewing film (each) | 12.00 |
-| DY4 | Panorex | 35.00 |
-| DY5 | Sedation (age appropriate), covers IV and IM (not oral sedation) | 90.00 |
-| DY6 | Emergency temporary cover | 35.00 |
-| DY7 | Extraction permanent tooth or deciduous tooth (per tooth) | 105.00 |
-| DY8 | Surgical removal of tooth or root | 200.00 |
-| DY9 | Repositioning of displaced tooth (per tooth) | 60.00 |
-| DY10 | Replacing avulsed tooth | 60.00 |
-| DY11 | Non-metallic filling | 123.25 |
-| DY12 | Rebonding tooth fragment | 110.00 |
-| DY13 | Partial denture (1 tooth) | 395.00 |
-| DY14 | Temporary crown | 120.00 |
-| DY15 | Temporary bridge (per unit) | 120.00 |
-| DY16 | Complex reconstruction in composite resin, direct | 175.00 |
-| DY17 | Complete preparation and obturation of root canal per canal closed apex (either item DY17 or DY18 but not both) | 320.00 |
-| DY18 | Complete preparation and obturation of open apexed tooth per tooth (either DY18 or DY17 but not both) | 360.00 |
-| DY19 | Bleaching, 1 non-vital tooth (per treatment) | 180.00 |
-| DY20 | Pulp capping | 40.00 |
-| DY21 | Surgical decoronation | 420.00 |
+| DY1 | Dental consultation, including examination | 66.01 |
+| DY2 | Periodic oral examination/review | 46.00 |
+| DY3 | Periapical or bitewing film (each) | 12.27 |
+| DY4 | Panorex | 35.78 |
+| DY5 | Sedation (age appropriate), covers IV and IM (not oral sedation) | 92.00 |
+| DY6 | Emergency temporary cover | 35.78 |
+| DY7 | Extraction permanent tooth or deciduous tooth (per tooth) | 107.33 |
+| DY8 | Surgical removal of tooth or root | 204.45 |
+| DY9 | Repositioning of displaced tooth (per tooth) | 61.33 |
+| DY10 | Replacing avulsed tooth | 61.33 |
+| DY11 | Non-metallic filling | 125.99 |
+| DY12 | Rebonding tooth fragment | 112.45 |
+| DY13 | Partial denture (1 tooth) | 403.78 |
+| DY14 | Temporary crown | 122.67 |
+| DY15 | Temporary bridge (per unit) | 122.67 |
+| DY16 | Complex reconstruction in composite resin, direct | 178.89 |
+| DY17 | Complete preparation and obturation of root canal per canal closed apex (either item DY17 or DY18 but not both) | 327.11 |
+| DY18 | Complete preparation and obturation of open apexed tooth per tooth (either item DY18 or DY17 but not both) | 368.00 |
+| DY19 | Bleaching, 1 non-vital tooth (per treatment) | 184.00 |
+| DY20 | Pulp capping | 40.89 |
+| DY21 | Surgical decoronation | 429.33 |
 | **Hyperbaric oxygen treatment costs** |  |  |
-| H1 | Neurological assay before recompression | 95.65 |
-| H2 | Neurological assay after recompression | 86.05 |
-| H3 | In-chamber treatment supervision, per hour | 99.99 |
-| H4 | Out-of-chamber treatment supervision, per hour | 49.00 |
+| H1 | Neurological assay before recompression | 97.77 |
+| H2 | Neurological assay after recompression | 87.96 |
+| H3 | In-chamber treatment supervision, per hour | 102.21 |
+| H4 | Out-of-chamber treatment supervision, per hour | 50.09 |
 | **Medical practitioners' and nurses' costs** |  |  |
 |  | ***Burn/abrasion*** |  |
-| MB1 | Treatment of burn less than 4 cm² | 33.48 |
-| MB2 | Treatment of burn at a single site greater than 4 cm² | 65.92 |
-| MB3 | Treatment of significant abrasions less than 4 cm² at a single site | 33.49 |
-| MB4 | Treatment of significant abrasions greater than 4 cm² at a single site | 65.92 |
-| MB5 | Significant burns or abrasions (not including fractures) at multiple sites (greater than 4 cm²); necessary wound cleaning, preparation, and dressing | 96.04 |
+| MB1 | Treatment of burn less than 4 cm² | 34.22 |
+| MB2 | Treatment of burn at a single site greater than 4 cm² | 67.39 |
+| MB3 | Treatment of significant abrasions less than 4 cm² at a single site | 34.24 |
+| MB4 | Treatment of significant abrasions greater than 4 cm² at a single site | 67.39 |
+| MB5 | Significant burns or abrasions (not including fractures) at multiple sites (greater than 4 cm²); necessary wound cleaning, preparation, and dressing | 98.18 |
 |  | ***Dislocation*** |  |
-| MD1 | Dislocation of finger/toe with splint/strapping | 38.79 |
-| MD2 | Dislocation of thumb; closed reduction and immobilisation | 108.70 |
-| MD3 | Dislocation of elbow with radiological confirmation; closed reduction and immobilisation | 100.68 |
-| MD4 | Dislocation of shoulder; closed reduction and collar and cuff immobilisation | 72.51 |
-| MD5 | Dislocation of patella; closed reduction and cast immobilisation | 172.53 |
+| MD1 | Dislocation of finger/toe with splint/strapping | 39.65 |
+| MD2 | Dislocation of thumb; closed reduction and immobilisation | 111.11 |
+| MD3 | Dislocation of elbow with radiological confirmation; closed reduction and immobilisation | 102.91 |
+| MD4 | Dislocation of shoulder; closed reduction and collar and cuff immobilisation | 74.12 |
+| MD5 | Dislocation of patella; closed reduction and cast immobilisation | 176.36 |
 |  | ***Fracture*** |  |
-| MF1 | Fractured finger or toe (proximal, middle, or distal phalanx); closed reduction and immobilisation | 38.79 |
-| MF2 | Fractured finger or toe (proximal, middle, or distal phalanx); requiring local anaesthetic | 53.63 |
-| MF3 | Fractured metatarsal: closed reduction (not requiring cast); closed reduction, immobilisation by strapping | 38.79 |
-| MF4 | Fractured metacarpal(s) hand: with or without local anaesthetic; immobilisation by strapping | 53.63 |
-| MF5 | Fractured carpal bone, including scaphoid: treatment by cast immobilisation, not requiring reduction | 120.80 |
-| MF6 | Fractured tarsal or metatarsal bones (excluding calcaneum or talus): treatment by cast immobilisation | 172.53 |
-| MF7 | Fractured calcaneum or talus: treatment by cast immobilisation | 172.53 |
-| MF8 | Fractured clavicle | 72.51 |
-| MF9 | Fractured distal radius and ulna; cast immobilisation not requiring reduction | 120.80 |
-| MF10 | Fractured distal radius and ulna requiring closed reduction, involving regional or other form of anaesthesia | 144.44 |
-| MF11 | Fractured shaft radius and ulna: treatment by cast immobilisation | 120.80 |
-| MF12 | Fractured distal humerus (supracondylar or condylar): by cast immobilisation | 120.80 |
-| MF13 | Fractured proximal or shaft humerus: immobilisation by collar and cuff or U-slab | 73.26 |
-| MF14 | Fractured shaft tibia and/or fibula: treatment by cast immobilisation with reduction | 172.53 |
-| MF15 | Fractured distal tibia and/or fibula: treatment by cast immobilisation with reduction | 172.53 |
-| MF16 | Fractured fibula (without tibial fracture); immobilisation with soft tissue strapping | 73.26 |
+| MF1 | Fractured finger or toe (proximal, middle, or distal phalanx); closed reduction and immobilisation | 39.65 |
+| MF2 | Fractured finger or toe (proximal, middle, or distal phalanx); requiring local anaesthetic | 54.82 |
+| MF3 | Fractured metatarsal: closed reduction (not requiring cast); closed reduction, immobilisation by strapping | 39.65 |
+| MF4 | Fractured metacarpal(s) hand: with or without local anaesthetic; immobilisation by strapping | 54.82 |
+| MF5 | Fractured carpal bone, including scaphoid: treatment by cast immobilisation, not requiring reduction | 123.49 |
+| MF6 | Fractured tarsal or metatarsal bones (excluding calcaneum or talus): treatment by cast immobilisation | 176.36 |
+| MF7 | Fractured calcaneum or talus: treatment by cast immobilisation | 176.36 |
+| MF8 | Fractured clavicle | 74.12 |
+| MF9 | Fractured distal radius and ulna; cast immobilisation not requiring reduction | 123.49 |
+| MF10 | Fractured distal radius and ulna requiring closed reduction, involving regional or other form of anaesthesia | 147.65 |
+| MF11 | Fractured shaft radius and ulna: treatment by cast immobilisation | 123.49 |
+| MF12 | Fractured distal humerus (supracondylar or condylar): by cast immobilisation | 123.49 |
+| MF13 | Fractured proximal or shaft humerus: immobilisation by collar and cuff or U-slab | 74.89 |
+| MF14 | Fractured shaft tibia and/or fibula: treatment by cast immobilisation with reduction | 176.36 |
+| MF15 | Fractured distal tibia and/or fibula: treatment by cast immobilisation with reduction | 176.36 |
+| MF16 | Fractured fibula (without tibial fracture); immobilisation with soft tissue strapping | 74.89 |
 |  | ***Miscellaneous*** |  |
-| MM1 | Abscess or haematoma: drainage with incision (with or without local anaesthetic agent) | 30.21 |
-| MM2 | Insertion of IV line for administration of IV medications or electrolytes or transfusion (if provided under local or national guideline approved by the Corporation) | 60.42 |
-| MM3 | Nail, simple removal of | 24.19 |
-| MM4 | Nail, removal of or wedge resection; requiring the use of digital anaesthesia | 100.68 |
-| MM5 | Removal of embedded or impacted foreign body from cornea or conjunctiva (with use of topical anaesthetic); or from auditory canal or nasal passages: or from skin or subcutaneous tissue with incision: or from rectum or vagina | 32.54 |
-| MM6 | Pinch skin graft | 75.53 |
-| MM7 | Dental anaesthetic | 28.21 |
-| MM8 | Epistaxis: arrest during episode by nasal cavity packing with or without cautery | 44.61 |
+| MM1 | Abscess or haematoma: drainage with incision (with or without local anaesthetic agent) | 30.88 |
+| MM2 | Insertion of IV line for administration of IV medications or electrolytes or transfusion (if provided under local or national guideline approved by the Corporation) | 61.77 |
+| MM3 | Nail, simple removal of | 24.73 |
+| MM4 | Nail, removal of or wedge resection; requiring the use of digital anaesthesia | 102.91 |
+| MM5 | Removal of embedded or impacted foreign body from cornea or conjunctiva (with use of topical anaesthetic); or from auditory canal or nasal passages: or from skin or subcutaneous tissue with incision: or from rectum or vagina | 33.26 |
+| MM6 | Pinch skin graft | 77.21 |
+| MM7 | Dental anaesthetic | 28.84 |
+| MM8 | Epistaxis: arrest during episode by nasal cavity packing with or without cautery | 45.60 |
 |  | ***Open wound*** |  |
-| MW1 | Closure of open wounds less than 2 cm; any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 35.58 |
-| MW2 | Closure of open wound (or wounds) of skin and subcutaneous tissue or mucous membrane 2 cm to 7 cm long: any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 67.88 |
-| MW3 | Closure of open wound (or wounds) of skin and subcutaneous tissue or mucous membrane greater than 7 cm long: any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 89.82 |
-| MW4 | Amputation of digit, including use of anaesthetic, debridement of bone and soft tissue, and closure of wound | 100.68 |
+| MW1 | Closure of open wounds less than 2 cm; any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 36.37 |
+| MW2 | Closure of open wound (or wounds) of skin and subcutaneous tissue or mucous membrane 2 cm to 7 cm long: any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 69.39 |
+| MW3 | Closure of open wound (or wounds) of skin and subcutaneous tissue or mucous membrane greater than 7 cm long: any necessary care and treatment including cleaning and debriding, exploration, administration of anaesthetic, and dressing | 91.82 |
+| MW4 | Amputation of digit, including use of anaesthetic, debridement of bone and soft tissue, and closure of wound | 102.91 |
 |  | ***Soft tissue injury*** |  |
-| MT1 | Simple soft tissue injuries; management of simple sprain of wrist/ankle/knee/elbow or other soft tissue injury requiring crepe bandage or similar immobilisation not requiring formal strapping | 15.79 |
-| MT2 | Soft tissue injury (other than splinting of dislocated or fractured digit), unless specified elsewhere; application of plaster or padded splint or specific strapping within agreed guidelines (includes splinting of Achilles tendon injury and serious ankle sprains) | 73.26 |
-| MT3 | Aspiration of inflamed joint, tendon, bursa, or other subcutaneous tissue or space (with or without injection) | 35.55 |
-| MT4 | Extensor tendon, primary repair | 181.21 |
-| MT5 | Ruptured tendo Achilles: management by plaster immobilisation | 177.64 |
+| MT1 | Simple soft tissue injuries; management of simple sprain of wrist/ankle/knee/elbow or other soft tissue injury requiring crepe bandage or similar immobilisation not requiring formal strapping | 16.15 |
+| MT2 | Soft tissue injury (other than splinting of dislocated or fractured digit), unless specified elsewhere; application of plaster or padded splint or specific strapping within agreed guidelines (includes splinting of Achilles tendon injury and serious ankle sprains) | 74.89 |
+| MT3 | Aspiration of inflamed joint, tendon, bursa, or other subcutaneous tissue or space (with or without injection) | 36.34 |
+| MT4 | Extensor tendon, primary repair | 185.24 |
+| MT5 | Ruptured Achilles tendon: management by plaster immobilisation | 181.59 |
 | **Radiologists' costs** |  |  |
 |  | ***Extremities*** |  |
-| RA01 | Sternum | 62.92 |
-| RA02 | Sterno-clavicular joints | 71.90 |
-| RA03 | Clavicle | 53.93 |
-| RA04 | Acromio-clavicular joints | 53.93 |
-| RA05 | Scapula | 53.93 |
-| RA06 | Shoulder | 58.42 |
-| RA07 | Humerus | 58.42 |
-| RA08 | Elbow joint | 49.43 |
-| RA09 | Forearm | 49.43 |
-| RA10 | Hand and/or wrist joint | 49.43 |
-| RA11 | Wrist/hand for bone age | 49.43 |
-| RA15 | Upper limb (infant) | 58.42 |
-| RA21 | Sacro-iliac joints | 58.42 |
-| RA22 | Pelvis or both hips (one projection) | 58.42 |
-| RA25 | Hip joint (more than one projection) | 62.92 |
-| RA26 | Femur | 58.42 |
-| RA27 | Knee joint | 53.93 |
-| RA28 | Knee joint (and intercondylar/axial) | 62.92 |
-| RA29 | Tibia and fibula | 53.93 |
-| RA30 | Ankle joint | 58.42 |
-| RA32 | Foot | 53.93 |
-| RA35 | Long legs (hips to ankles—including measurement) | 67.41 |
-| RA40 | Lower limb (infant) | 62.92 |
+| RA01 | Sternum | 64.32 |
+| RA02 | Sterno-clavicular joints | 73.50 |
+| RA03 | Clavicle | 55.13 |
+| RA04 | Acromio-clavicular joints | 55.13 |
+| RA05 | Scapula | 55.13 |
+| RA06 | Shoulder | 59.72 |
+| RA07 | Humerus | 59.72 |
+| RA08 | Elbow joint | 50.53 |
+| RA09 | Forearm | 50.53 |
+| RA10 | Hand and/or wrist joint | 50.53 |
+| RA11 | Wrist/hand for bone age | 50.53 |
+| RA15 | Upper limb (infant) | 59.72 |
+| RA21 | Sacro-iliac joints | 59.72 |
+| RA22 | Pelvis or both hips (1 projection) | 59.72 |
+| RA25 | Hip joint (more than 1 projection) | 64.32 |
+| RA26 | Femur | 59.72 |
+| RA27 | Knee joint | 55.13 |
+| RA28 | Knee joint (and intercondylar/axial) | 64.32 |
+| RA29 | Tibia and fibula | 55.13 |
+| RA30 | Ankle joint | 59.72 |
+| RA32 | Foot | 55.13 |
+| RA35 | Long legs (hips to ankles—including measurement) | 68.91 |
+| RA40 | Lower limb (infant) | 64.32 |
 |  | ***Head, neck, and spine*** |  |
-| RB01 | Cervical spine | 67.41 |
-| RB02 | Thoracic spine | 62.92 |
-| RB03 | Lumbar spine including lumbosacral joint | 62.92 |
-| RB04 | Sacro-coccygeal spine | 58.42 |
-| RB08 | Spine; scoliosis views | 67.41 |
-| RB10 | Skull | 62.92 |
-| RB12 | Nasal bones | 53.93 |
-| RB13 | Facial bones | 58.42 |
-| RB14 | Optic foramina | 49.43 |
-| RB16 | Auditory canals (plain films only) | 62.92 |
-| RB21 | Nasal sinuses | 49.43 |
-| RB22 | Nasopharynx | 58.42 |
-| RB23 | Mastoids (bilateral) | 62.92 |
-| RB24 | Larynx and/or trachea | 53.93 |
-| RB31 | Upper teeth | 49.43 |
-| RB32 | Lower teeth | 49.43 |
-| RB33 | Mandible or OPG or lateral ceph | 67.41 |
-| RB34 | Temporo-mandibular joints | 67.41 |
-| RB35 | Salivary gland | 58.42 |
-| RB37 | Pharynx | 58.42 |
+| RB01 | Cervical spine | 68.91 |
+| RB02 | Thoracic spine | 64.32 |
+| RB03 | Lumbar spine including lumbosacral joint | 64.32 |
+| RB04 | Sacro-coccygeal spine | 59.72 |
+| RB08 | Spine; scoliosis views | 68.91 |
+| RB10 | Skull | 64.32 |
+| RB12 | Nasal bones | 55.13 |
+| RB13 | Facial bones | 59.72 |
+| RB14 | Optic foramina | 50.53 |
+| RB16 | Auditory canals (plain films only) | 64.32 |
+| RB21 | Nasal sinuses | 50.53 |
+| RB22 | Nasopharynx | 59.72 |
+| RB23 | Mastoids (bilateral) | 64.32 |
+| RB24 | Larynx and/or trachea | 55.13 |
+| RB31 | Upper teeth | 50.53 |
+| RB32 | Lower teeth | 50.53 |
+| RB33 | Mandible or OPG or lateral ceph | 68.91 |
+| RB34 | Temporo-mandibular joints | 68.91 |
+| RB35 | Salivary gland | 59.72 |
+| RB37 | Pharynx | 59.72 |
 |  | ***Chest, including breast*** |  |
-| RC05 | Thoracic inlet | 58.42 |
-| RC06 | Chest (1 view) | 58.42 |
-| RC07 | Chest (more than 1 view) | 58.42 |
-| RC08 | Chest and thoracic cage | 71.90 |
-| RC09 | Chest and both oblique views | 71.90 |
+| RC05 | Thoracic inlet | 59.72 |
+| RC06 | Chest (1 view) | 59.72 |
+| RC07 | Chest (more than 1 view) | 59.72 |
+| RC08 | Chest and thoracic cage | 73.50 |
+| RC09 | Chest and both oblique views | 73.50 |
 |  | ***Mammography*** |  |
-| RC31 | Screening mammogram | 98.87 |
-| RC32 | Recall mammogram | 134.82 |
-| RC35 | Problem mammogram bilateral | 197.74 |
-| RC36 | Problem mammogram unilateral | 130.33 |
-| RC40 | Needle localisation | 265.15 |
-| RC41 | Galactogram | 265.15 |
-| RC45 | Breast aspiration biopsy | 265.15 |
-| RC46 | Breast biopsy with stereotaxis | 265.15 |
+| RC31 | Screening mammogram | 101.06 |
+| RC32 | Recall mammogram | 137.82 |
+| RC35 | Problem mammogram bilateral | 202.14 |
+| RC36 | Problem mammogram unilateral | 133.23 |
+| RC40 | Needle localisation | 271.04 |
+| RC41 | Galactogram | 271.04 |
+| RC45 | Breast aspiration biopsy | 271.04 |
+| RC46 | Breast biopsy with stereotaxis | 271.04 |
 |  | ***GI, GU, and obstetrics—no contrast modifiers permitted*** |  |
 |  | *Radiology* |  |
-| RD01 | Abdomen (1 projection) | 58.42 |
-| RD02 | Abdomen (more than 1 projection) | 58.42 |
-| RD07 | Pelvimetry (1 view) | 58.42 |
-| RD08 | Pelvimetry (2 or more views) | 58.42 |
+| RD01 | Abdomen (1 projection) | 59.72 |
+| RD02 | Abdomen (more than 1 projection) | 59.72 |
+| RD07 | Pelvimetry (1 view) | 59.72 |
+| RD08 | Pelvimetry (2 or more views) | 59.72 |
 |  | *Screening* |  |
-| RD10 | Contrast swallow (oesophagus only) | 458.39 |
-| RD11 | Contrast study upper GI tract | 458.39 |
-| RD13 | Small bowel meal | 458.39 |
-| RD14 | Small bowel enema (enteroclysis) | 768.47 |
-| RD15 | Contrast enema | 458.39 |
-| RD20 | Dynamic proctogram | 458.39 |
-| RD30 | ERCP | 458.39 |
-| RD40 | IVP including plain film and tomos | 265.15 |
-| RD44 | Cystogram retrograde or antegrade | 458.39 |
-| RD45 | Urethrogram | 458.39 |
-| RD46 | Micturating cysto-urethrogram | 458.39 |
-| RD47 | Ascending urethrogram | 458.39 |
+| RD10 | Contrast swallow (oesophagus only) | 468.58 |
+| RD11 | Contrast study upper GI tract | 468.58 |
+| RD13 | Small bowel meal | 468.58 |
+| RD14 | Small bowel enema (enteroclysis) | 788.54 |
+| RD15 | Contrast enema | 468.58 |
+| RD20 | Dynamic proctogram | 468.58 |
+| RD30 | ERCP | 468.58 |
+| RD40 | IVP including plain film and tomos | 271.04 |
+| RD44 | Cystogram retrograde or antegrade | 468.58 |
+| RD45 | Urethrogram | 468.58 |
+| RD46 | Micturating cysto-urethrogram | 468.58 |
+| RD47 | Ascending urethrogram | 468.58 |
 |  | ***Special procedures*** |  |
-| RS42 | Tube injection | 265.15 |
-| RS43 | Dacrocystogram | 265.15 |
-| RS44 | Sialogram | 265.15 |
-| RS46 | Hysterosalpingogram | 458.39 |
-| RS61 | Myelogram cervical | 458.39 |
-| RS62 | Myelogram lumbar | 458.39 |
-| RS63 | Myelogram multilevel | 458.39 |
-| RS70 | Arthrogram | 265.15 |
-| RS71 | Arthrogram—upper limb | 265.15 |
-| RS73 | Arthrogram—lower limb | 265.15 |
+| RS42 | Tube injection | 271.04 |
+| RS43 | Dacrocystogram | 271.04 |
+| RS44 | Sialogram | 271.04 |
+| RS46 | Hysterosalpingogram | 468.58 |
+| RS61 | Myelogram cervical | 468.58 |
+| RS62 | Myelogram lumbar | 468.58 |
+| RS63 | Myelogram multilevel | 468.58 |
+| RS70 | Arthrogram | 271.04 |
+| RS71 | Arthrogram—upper limb | 271.04 |
+| RS73 | Arthrogram—lower limb | 271.04 |
 |  | ***Ultrasound*** |  |
 |  | *Abdomen and pelvis* |  |
-| RU01 | US abdomen | 139.31 |
-| RU02 | US abdomen and pelvis | 175.27 |
-| RU03 | US renal tracts | 130.33 |
-| RU04 | US abdominal aorta (without Doppler) | 130.33 |
-| RU06 | US pelvis (trans-abdominal only) | 130.33 |
+| RU01 | US abdomen | 142.40 |
+| RU02 | US abdomen and pelvis | 179.17 |
+| RU03 | US renal tracts | 133.23 |
+| RU04 | US abdominal aorta (without Doppler) | 133.23 |
+| RU06 | US pelvis (trans-abdominal only) | 133.23 |
 |  | *Infants* |  |
-| RU10 | US infant head | 130.33 |
-| RU11 | US infant pylorus | 130.33 |
-| RU12 | US infant heart | 247.17 |
-| RU13 | US infant hips | 130.33 |
-| RU19 | US infant miscellaneous | 130.33 |
+| RU10 | US infant head | 133.23 |
+| RU11 | US infant pylorus | 133.23 |
+| RU12 | US infant heart | 252.67 |
+| RU13 | US infant hips | 133.23 |
+| RU19 | US infant miscellaneous | 133.23 |
 |  | *Various* |  |
-| RU20 | US thyroid/neck | 130.33 |
-| RU21 | US scrotum and testis | 130.33 |
-| RU22 | US breast | 130.33 |
-| RU23 | US veins | 184.25 |
-| RU24 | US eye | 130.33 |
-| RU25 | US chest | 130.33 |
-| RU27 | US injection/aspiration | 260.65 |
-| RU28 | US additional region | 94.37 |
-| RU29 | US miscellaneous | 130.33 |
+| RU20 | US thyroid/neck | 133.23 |
+| RU21 | US scrotum and testis | 133.23 |
+| RU22 | US breast | 133.23 |
+| RU23 | US veins | 188.35 |
+| RU24 | US eye | 133.23 |
+| RU25 | US chest | 133.23 |
+| RU27 | US injection/aspiration | 266.44 |
+| RU28 | US additional region | 96.46 |
+| RU29 | US miscellaneous | 133.23 |
 |  | *Skeletal* |  |
-| RU30 | US shoulder | 184.25 |
-| RU31 | US musculoskeletal | 139.31 |
-| RU32 | US foreign body localisation | 103.36 |
-| RU39 | US skeletal miscellaneous | 139.31 |
+| RU30 | US shoulder | 188.35 |
+| RU31 | US musculoskeletal | 142.40 |
+| RU32 | US foreign body localisation | 105.66 |
+| RU39 | US skeletal miscellaneous | 142.40 |
 |  | *Intracavitary* |  |
-| RU40 | US prostate | 161.78 |
-| RU41 | US anus/rectum | 161.78 |
-| RU42 | US female pelvis (includes trans-vaginal and trans-abdominal, or trans-vaginal only) | 161.78 |
-| RU43 | US trans-oesophageal | 274.13 |
-| RU44 | US intraoperative | 274.13 |
-| RU49 | US intracavitary miscellaneous | 161.78 |
+| RU40 | US prostate | 165.37 |
+| RU41 | US anus/rectum | 165.37 |
+| RU42 | US female pelvis (includes trans-vaginal and trans-abdominal, or trans-vaginal only) | 165.37 |
+| RU43 | US trans-oesophageal | 280.22 |
+| RU44 | US intraoperative | 280.22 |
+| RU49 | US intracavitary miscellaneous | 165.37 |
 |  | *Vascular* |  |
-| RU51 | Duplex/Doppler of chest | 220.21 |
-| RU56 | Duplex/Doppler: additional limb (arterial or venous) | 175.27 |
+| RU51 | Duplex/Doppler of chest | 225.10 |
+| RU56 | Duplex/Doppler: additional limb (arterial or venous) | 179.17 |
 |  | *Pregnancy* |  |
-| RU60 | US routine pregnancy less than 28 weeks | 139.31 |
-| RU61 | US problem pregnancy | 175.27 |
-| RU62 | US pregnancy greater than 28 weeks | 175.27 |
-| RU64 | US with amniocentesis | 260.65 |
-| RU68 | US pregnancy—per extra foetus greater than 1 | 67.41 |
+| RU60 | US routine pregnancy less than 28 weeks | 142.40 |
+| RU61 | US problem pregnancy | 179.17 |
+| RU62 | US pregnancy greater than 28 weeks | 179.17 |
+| RU64 | US with amniocentesis | 266.44 |
+| RU68 | US pregnancy—per extra foetus greater than 1 | 68.91 |
 |  | ***Additional*** |  |
-| RX24 | X-ray additional region | 49.43 |
-| RX25 | Domicillary X-ray (in addition) | 94.37 |
+| RX24 | X-ray additional region | 50.53 |
+| RX25 | Domiciliary X-ray (in addition) | 96.46 |
 | **Specialists' costs** |  |  |
 |  | ***Repair recent wound*** |  |
-| SR1 | Not exceeding 7 cm, superficial | 143.45 |
-| SR2 | Not exceeding 7 cm, deeper tissue | 191.25 |
-| SR3 | Exceeding 7 cm, superficial | 239.10 |
-| SR4 | Exceeding 7 cm, deeper tissue | 286.90 |
+| SR1 | Not exceeding 7 cm, superficial | 146.64 |
+| SR2 | Not exceeding 7 cm, deeper tissue | 195.50 |
+| SR3 | Exceeding 7 cm, superficial | 244.41 |
+| SR4 | Exceeding 7 cm, deeper tissue | 293.27 |
 |  | ***Fractures (closed reduction)*** |  |
-| SF1 | Phlanges | 95.65 |
-| SF2 | Metacarpals. excluding Bennetts | 172.15 |
-| SF3 | Metatarsals | 133.90 |
-| SF4 | Bennetts | 248.65 |
-| SF5 | Carpal bones | 124.30 |
-| SF6 | Colles | 229.50 |
-| SF7 | Radius and ulna—shafts | 277.30 |
-| SF8 | Radius—head and neck | 248.65 |
-| SF9 | Humerus | 277.30 |
-| SF10 | Talus—neck | 258.20 |
-| SF11 | Calcaneus | 258.20 |
-| SF12 | Other tarsals | 162.60 |
-| SF13 | Ankle—fracture dislocation, Potts | 401.65 |
-| SF14 | Tibia and fibula—shaft | 459.00 |
-| SF15 | Tibia and fibula—upper end | 401.65 |
-| SF16 | Tibia and fibula—involving joint traction | 468.55 |
-| SF17 | Femur, any site, with/without traction | 707.65 |
+| SF1 | Phalanges | 97.77 |
+| SF2 | Metacarpals, excluding Bennetts | 175.97 |
+| SF3 | Metatarsals | 136.87 |
+| SF4 | Bennetts | 254.17 |
+| SF5 | Carpal bones | 127.06 |
+| SF6 | Colles | 234.60 |
+| SF7 | Radius and ulna—shafts | 283.46 |
+| SF8 | Radius—head and neck | 254.17 |
+| SF9 | Humerus | 283.46 |
+| SF10 | Talus—neck | 263.94 |
+| SF11 | Calcaneus | 263.94 |
+| SF12 | Other tarsals | 166.21 |
+| SF13 | Ankle—fracture dislocation, Potts | 410.57 |
+| SF14 | Tibia and fibula—shaft | 469.20 |
+| SF15 | Tibia and fibula—upper end | 410.57 |
+| SF16 | Tibia and fibula—involving joint traction | 478.96 |
+| SF17 | Femur, any site, with/without traction | 723.37 |
 |  | ***Haematoma, abscess, or other infection*** |  |
-| SH1 | Small—aspiration | 23.95 |
-| SH2 | Large—incision and drainage (local anaesthetic) | 114.15 |
-| SH3 | Large—incision and drainage (general anaesthetic) | 124.30 |
+| SH1 | Small—aspiration | 24.48 |
+| SH2 | Large—incision and drainage (local anaesthetic) | 116.69 |
+| SH3 | Large—incision and drainage (general anaesthetic) | 127.06 |
 |  | ***Foreign body, removal of*** |  |
-| SB1 | Under local anaesthetic | 90.90 |
-| SB2 | Under general anaesthetic | 200.80 |
-| SB3 | From cornea or scelera | 62.20 |
-| SB4 | From ear, other than by simple syringing | 95.65 |
-| SB5 | From muscle, tendon, or other deep tissue | 286.90 |
-| SB6 | From nose, other than by simple probing | 114.75 |
-| SB7 | From throat, additional fee | 95.65 |
+| SB1 | Under local anaesthetic | 92.92 |
+| SB2 | Under general anaesthetic | 205.26 |
+| SB3 | From cornea or sclera | 63.58 |
+| SB4 | From ear, other than by simple syringing | 97.77 |
+| SB5 | From muscle, tendon, or other deep tissue | 293.27 |
+| SB6 | From nose, other than by simple probing | 117.30 |
+| SB7 | From throat, additional fee | 97.77 |
 |  | ***Dislocations (closed reduction)*** |  |
-| SD1 | Elbow, wrist, thumb, and fingers with strapping/splint | 191.25 |
-| SD2 | Shoulder | 114.75 |
-| SD3 | Patella | 162.60 |
-| SD4 | Hip | 229.50 |
+| SD1 | Elbow, wrist, thumb, and fingers with strapping/splint | 195.50 |
+| SD2 | Shoulder | 117.30 |
+| SD3 | Patella | 166.21 |
+| SD4 | Hip | 234.60 |
 |  | ***Plaster*** |  |
-| SP1 | Upper limb—above elbow | 143.45 |
-| SP2 | Upper limb—below elbow | 124.30 |
-| SP3 | Lower limb—above knee | 172.15 |
-| SP4 | Lower limb—below knee | 143.45 |
+| SP1 | Upper limb—above elbow | 146.64 |
+| SP2 | Upper limb—below elbow | 127.06 |
+| SP3 | Lower limb—above knee | 175.97 |
+| SP4 | Lower limb—below knee | 146.64 |
 |  | ***Other*** |  |
-| SM1 | Aspiration of joint | 23.95 |
-| SM2 | Amputation of all or part of 1 digit | 210.40 |
-| SM3 | Extensor tendon, primary repair | 334.70 |
-| SM4 | Nail, simple removal of | 95.65 |
+| SM1 | Aspiration of joint | 24.48 |
+| SM2 | Amputation of all or part of 1 digit | 215.07 |
+| SM3 | Extensor tendon, primary repair | 342.14 |
+| SM4 | Nail, simple removal of | 97.77 |
 | **Specified treatment providers' costs** |  |  |
-| TMT | All treatment | 24.48 |
-| X-RAY | X-ray services provided by chiropractor (maximum of 2 films per claimant per personal injury) | 15.30<br>per film |
-
-<details><summary>Amendment history</summary>
-
-- Schedule: amended, on 1 April 2007, by [regulation 5](../2007/19-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM426175) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2007 (SR 2007/19).
-- Schedule: amended, on 1 April 2006, by [regulation 10](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367904) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006 (SR 2006/18).
-- Schedule: amended, on 1 April 2005, by [regulation 4](../2005/29-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM313946) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2005 (SR 2005/29).
-- Schedule: amended, on 1 April 2005, by [regulation 5](../2004/424-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM302169) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 2) 2004 (SR 2004/424).
-- Schedule: amended, on 19 September 2004, by [regulation 9(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287594) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Schedule: amended, on 19 September 2004, by [regulation 9(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287594) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-
-</details>
+| TMT | All treatment | 25.02 |
+| X-RAY | X-ray services provided by chiropractor (maximum of 2 films per claimant per personal injury) | 15.64 |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -949,7 +952,7 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 April 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -990,12 +993,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2007](../2007/19-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM426165) (SR 2007/19)
-
-[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2006](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367589) (SR 2006/18)
-
-[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2005](../2005/29-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM313938) (SR 2005/29)
-
-[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 2) 2004](../2004/424-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM302160) (SR 2004/424)
+[Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236124) (SR 2010/329)
 
 [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287577) (SR 2004/318)
