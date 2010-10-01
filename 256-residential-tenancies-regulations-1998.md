@@ -10,9 +10,9 @@ gazetted: "1998-09-03"
 
 # Residential Tenancies Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/256/en/2006-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/256/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2006
+**Version as at:** 1 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Building and Housing.
+
+<details><summary>Amendment history</summary>
+
+- Residential Tenancies Regulations 1998: revoked, on 1 October 2010, by [clause 3](../2010/257-residential-tenancies-regulations-revocation-order-2010.md#DLM3174506) of the Residential Tenancies Regulations Revocation Order 2010 (SR 2010/257).
+
+</details>
 
 Pursuant to [section 140](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM96419) of the Residential Tenancies Act 1986, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -694,7 +700,7 @@ Date of notification in *Gazette*: 3 September 1998.
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies Regulations 1998. The reprint incorporates all the amendments to the regulations as at 19 June 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Residential Tenancies Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2010 as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -734,5 +740,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Residential Tenancies Regulations Revocation Order 2010](../2010/257-residential-tenancies-regulations-revocation-order-2010.md#DLM3174500) (SR 2010/257)
 
 [Residential Tenancies Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/117-residential-tenancies-amendment-regulations-2006.md) (SR 2006/117)
