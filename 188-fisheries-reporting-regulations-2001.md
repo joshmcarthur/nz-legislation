@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 October 2010
 
 Silvia Cartwright, Governor-General
 
@@ -2080,6 +2080,11 @@ In this Part,—
 |  |  | 7, 8, 9 |  |  | BAR 7 |
 |  |  | 10 |  |  | BAR 10 |
 | Bigeye tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | BIG 1 |
+| Bladder kelp |  |  | 3G |  | KBB3G |
+|  |  |  | 3F |  | KBB3F |
+|  |  |  | 3B |  | KBB3B |
+|  |  |  | 4G |  | KBB4G |
+|  |  |  | 4F |  | KBB4F |
 | Blue cod |  | 1, 9 |  |  | BCO 1 |
 |  |  | 2 |  |  | BCO 2 |
 |  |  | 3 |  |  | BCO 3 |
@@ -2302,6 +2307,7 @@ In this Part,—
 |  |  | 2, 3, 4, 5, 6, 7, 8 |  |  | PAR 2 |
 |  |  | 9 |  |  | PAR 9 |
 |  |  | 10 |  |  | PAR 10 |
+| Patagonian toothfish |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | PTO1 |
 | Paua (footnote: See table 5 for area references.) |  |  | 1 |  | PAU 1 |
 |  |  |  | 2 |  | PAU 2 |
 |  |  |  | 3 |  | PAU 3 |
@@ -2594,6 +2600,7 @@ In this Part,—
 
 - Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2006, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Schedule 3 Part 1 table 1 Anchovy: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Bladder kelp: inserted, on 1 October 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
 - Schedule 3 Part 1 table 1 Blue (English) mackerel: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Schedule 3 Part 1 table 1 Blue shark: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Schedule 3 Part 1 table 1 Butterfish, greenbone: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
@@ -2616,6 +2623,7 @@ In this Part,—
 - Schedule 3 Part 1 table 1 Pacific bluefin tuna: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Schedule 3 Part 1 table 1 Paddle crab: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Schedule 3 Part 1 table 1 Parore: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Patagonian toothfish: inserted, on 1 October 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
 - Schedule 3 Part 1 table 1 Pilchard: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Schedule 3 Part 1 table 1 Pipi: substituted, on 1 October 2005, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 - Schedule 3 Part 1 table 1 Porae: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
@@ -3290,6 +3298,25 @@ The areas referred to by name in this table are the quota management areas descr
 
 </details>
 
+<a id="DLM3287301"></a>
+
+##### Table 24 Bladder kelp reference numbers for purposes of table 1
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Quota management area name** | **Quota management area** |  | **Physical condition** |  | **Fishstock code to be used** |
+| South-East (Coast) | 3 |  | Attached |  | 3G |
+|  |  |  | Free-floating |  | 3F |
+|  |  |  | Beach-cast |  | 3B |
+| South-East (Chatham Rise) | 4 |  | Attached |  | 4G |
+|  |  | Free-floating |  | 4F |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 table 24: added, on 1 October 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+
+</details>
+
 <a id="DLM63866"></a>
 
 ### Part 2 Species codes
@@ -3711,17 +3738,17 @@ The areas referred to by name in this table are the quota management areas descr
 | XFP | Individual | Birds | Fairy prion | *Pachyptila turtur* |
 | XFS | Individual | Birds | Flesh-footed shearwater | *Puffinus carneipes* |
 | XFL | Individual | Birds | Fluttering shearwater | *Puffinus gavia* |
-| XGF | Individual | Birds | Great-winged petrel | *Pterodroma macroptera* |
+| XGF | Individual | Birds | Great-winged (Grey-faced) petrel | *Pterodroma macroptera* |
 | XGP | Individual | Birds | Grey petrel | *Procellaria cinerea* |
 | XGB | Individual | Birds | Grey-backed storm petrel | *Garrodia nereis* |
 | XGM | Individual | Birds | Grey-headed albatross | *Thalassarche chrysostoma* |
 | XLM | Individual | Birds | Light-mantled sooty albatross | *Phoebetria palpebrata* |
 | XLB | Individual | Birds | Little blue penguin | *Eudyptula minor* |
-| XMB | Individual | Birds | Masked booby | *Sula dactylatra fullageri* |
+| XMB | Individual | Birds | Masked booby | *Sula dactylatra* |
 | XNP | Individual | Birds | Northern giant petrel | *Macronectes halli* |
 | XNR | Individual | Birds | Northern royal albatross | *Diomedea sanfordi* |
 | XPS | Individual | Birds | Pied shag | *Phalacrocorax varius* |
-| XRB | Individual | Birds | Red-billed gull | *Larus novaehollandiae scopulinus* |
+| XRB | Individual | Birds | Red-billed gull | *Larus scopulinus* |
 | XSA | Individual | Birds | Salvin's albatross | *Thalassarche salvini* |
 | XTS | Individual | Birds | Short-tailed shearwater | *Puffinus tenuirostris* |
 | XSY | Individual | Birds | Shy albatross | *Thalassarche cauta* |
@@ -3730,9 +3757,9 @@ The areas referred to by name in this table are the quota management areas descr
 | XSP | Individual | Birds | Southern giant petrel | *Macronectes giganteus* |
 | XRA | Individual | Birds | Southern royal albatross | *Diomedea epomophora* |
 | XPP | Individual | Birds | Spotted shag | *Phalacrocorax punctatus* |
-| XAS | Individual | Birds | Wandering albatross | *Diomedea exulans* |
+| XAS | Individual | Birds | Snowy (Wandering) albatross | *Diomedea exulans* |
 | XWP | Individual | Birds | Westland petrel | *Procellaria westlandica* |
-| XWB | Individual | Birds | White-bellied storm petrel | *Fregetta grallaria grallaria* |
+| XWB | Individual | Birds | White-bellied storm petrel | *Fregetta grallaria* |
 | XWM | Individual | Birds | White-capped albatross | *Thalassarche steadi* |
 | XWC | Individual | Birds | White-chinned petrel | *Procellaria aequinoctialis* |
 | XWF | Individual | Birds | White-faced storm petrel | *Pelagodroma marina* |
@@ -3761,6 +3788,16 @@ The areas referred to by name in this table are the quota management areas descr
 | LBT | Individual | Reptiles | Leatherback turtle | *Dermochelys coriacea* |
 | LHT | Individual | Reptiles | Loggerhead turtle | *Caretta caretta* |
 | YSS | Individual | Reptiles | Yellow-bellied sea snake | *Pelamis platurus* |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2A XGF: amended, on 1 October 2010, by [regulation 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2A XMB: amended, on 1 October 2010, by [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2A XRB: amended, on 1 October 2010, by [regulation 4(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2A XAS: amended, on 1 October 2010, by [regulation 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2A XWB: amended, on 1 October 2010, by [regulation 4(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+
+</details>
 
 <a id="DLM1650370"></a>
 
@@ -3807,6 +3844,21 @@ The areas referred to by name in this table are the quota management areas descr
 | SBG | Spotted black grouper | *Epinephelus daemelii* |
 | COB | Black corals | Antipatharia (Order) |
 | ERR | Red hydrocorals | *Errina* spp. |
+| ODO | Smalltooth sandtiger shark (deepwater nurse shark) | *Odontaspis ferox* |
+| WSH | Whale shark | *Rhincodon typus* |
+| RMB | Manta ray | *Manta birostris* |
+| MJA | Spine-tailed devil ray | *Mobula japanica* |
+| GGP | Giant grouper | *Epinephelus lanceolatus* |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2C ODO: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2C WSH: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2C RMB: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2C MJA: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+- Schedule 3 Part 2C GGP: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
+
+</details>
 
 <a id="DLM64807"></a>
 
@@ -4050,9 +4102,9 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4062,7 +4114,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4090,6 +4142,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Reporting) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) (SR 2010/296)
 
 [Fisheries (Reporting) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) (SR 2009/247)
 
