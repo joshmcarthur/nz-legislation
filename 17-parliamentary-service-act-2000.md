@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2008-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2008
+**Version as at:** 1 October 2010
 
 **Assent:** 27 June 2000
 
@@ -170,25 +170,25 @@ The principal duties of the Parliamentary Service are—
 (1) If a person vacates the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of a polling day but is a candidate in the general election concerned, [section 9C](#DLM1509603) applies to him or her at any time if (and only if) the time is between the close of the polling day and—
 
 - (a) in the case of a person who is a candidate for a seat in the House of Representatives representing an electoral district, the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district:
-- (b) in the case of a person whose name is specified in a party list, the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Chief Electoral Officer declares candidates to be elected in the election.
+- (b) in the case of a person whose name is specified in a party list, the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election.
 
 (2) If a candidate at a by-election is the former member of Parliament whose vacation of the seat concerned caused the by-election to be required, [section 9C](#DLM1509603) applies to him or her at any time if (and only if) the time is between the close of the polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district concerned.
 
 (3) If a candidate at a general election for a seat in the House of Representatives representing an electoral district did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
 
-- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that—
+- (a) the preliminary results made available by the Electoral Commission on polling day or the day after indicate that—
   - (i) he or she received more votes than any other candidate for the seat; or
   - (ii) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat; and
 - (b) the time is between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district.
 
 (4) If a candidate at a general election whose name is specified in a party list did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
 
-- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that the Chief Electoral Officer would under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 declare him or her to be elected in the election if the results of the official count were the same as those preliminary results; and
-- (b) the time is between the close of polling day and the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Chief Electoral Officer declares candidates to be elected in the election.
+- (a) the preliminary results made available by the Electoral Commission on polling day or the day after indicate that the Electoral Commission would under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 declare him or her to be elected in the election if the results of the official count were the same as those preliminary results; and
+- (b) the time is between the close of polling day and the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Electoral Commission declares candidates to be elected in the election.
 
 (5) If a candidate at a by-election is neither a member of Parliament nor the former member of Parliament whose vacation of the seat concerned caused the by-election to be required, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
 
-- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that—
+- (a) the preliminary results made available by the Electoral Commission on polling day or the day after indicate that—
   - (i) he or she received more votes than any other candidate for the seat; or
   - (ii) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat; and
 - (b) the time is between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district.
@@ -196,6 +196,11 @@ The principal duties of the Parliamentary Service are—
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 13 August 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) of the Parliamentary Service Amendment Act 2008 (2008 No 57).
+- Section 9A(1)(b): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 9A(3)(a): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 9A(4)(a): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 9A(4)(b): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 9A(5)(a): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
 
@@ -1223,9 +1228,9 @@ The Corporation must keep a record of all decisions made by the Corporation, but
 
 ### 1 General
 
-This is a reprint of the Parliamentary Service Act 2000. The reprint incorporates all the amendments to the Act as at 13 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Service Act 2000. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1235,7 +1240,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1263,6 +1268,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
 [Parliamentary Service Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) (2008 No 57)
 
