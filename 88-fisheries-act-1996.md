@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2010
+**Version as at:** 1 October 2010
 
 **Assent:** 13 August 1996
 
@@ -15570,7 +15570,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 | whelks (*Thais orbita, Lepsiella scobina scobina, Haustrum haustorium, Cominella adspersa, Cominella maculosa, Cominella glandiformis, Penion dilatatus, Struthiolaria papulosa*) |  | 1 to 10 |
 | *Seaweeds*: |  |  |
 | agar weed (*Pterocladia lucida*, *Pterocladia capillacea*) |  | 1 to 10 |
-| bladder kelp (*Macrocystis pyrifera*) |  | 1 to 10 |
+| bladder kelp (*Macrocystis pyrifera*) |  | 1, 2, 5 to 10 |
 | brown kelp (*Ecklonia radiata*) |  | 1 to 10 |
 | bull kelp (*Durvillea* spp.) |  | 1 to 10 |
 | gracilaria weed (*Gracilaria chilensis*) |  | 1 to 10 |
@@ -15580,6 +15580,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4C: amended, on 1 October 2010, by [clause 8](../../../secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md#DLM2433303) of the Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325).
 - Schedule 4C: amended, on 1 October 2006, by [clause 7(1)](../../../secondary-legislation/pco-drafted/2005/347-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM365608) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347).
 - Schedule 4C: amended, on 1 April 2006, by [clause 7(1)(b)](../../../secondary-legislation/pco-drafted/2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311599) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15).
 - Schedule 4C: amended, on 23 December 2005, by [clause 5(a)](../../../secondary-legislation/pco-drafted/2005/349-fisheries-stocks-determined-not-to-be-subject-to-quota-management-system-notice.md#DLM365637) of the Fisheries (Stocks Determined Not to be Subject to Quota Management System) Notice 2005 (SR 2005/349).
@@ -15666,6 +15667,8 @@ Packhorse rock lobster (*Jasus verreauxi*)
 
 Pale ghost shark (*Hydrolagus bemisi*)
 
+Patagonian toothfish (*Dissostichus eleginoides*)
+
 Pilchard (*Sardinops sagax*)
 
 Queen scallop (*Zygochlamys delicatula*)
@@ -15704,6 +15707,7 @@ White warehou (*Seriolella caerulea*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 October 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188918) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 5: amended, on 1 October 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/248-fisheries-schedule-5-order-2009.md#DLM2282510) of the Fisheries (Schedule 5) Order 2009 (SR 2009/248).
 - Schedule 5: amended, on 1 April 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426776) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
@@ -15783,6 +15787,7 @@ White warehou (*Seriolella caerulea*)
 
 | **Stock** | **Area** | **Requirements** |
 | --- | --- | --- |
+| Bladder kelp (*Macrocystis pyrifera*) | All New Zealand fisheries waters | A commercial fisher may return bladder kelp to the waters from which it was taken if it was taken as the inevitable consequence of the taking of other fish, aquatic life, or seaweed in accordance with a current fishing permit. |
 | Blue shark (*Prionace glauca*) | All New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken if—<br>- (a) that blue shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the blue shark is taken. |
 | Chatham Islands scallops (*Pecten novaezelandiae*) | Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Chatham Islands scallop fishery; or<br>- (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
 | Cockle (*Austrovenus stutchburyi*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any cockle to the waters from which it is taken if—<br>- (a) the cockle is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the cockle is taken. |
@@ -15797,6 +15802,7 @@ White warehou (*Seriolella caerulea*)
 | Mako shark (*Isurus oxyrinchus*) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken if—<br>- (a) that mako shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the mako shark is taken. |
 | Northern scallops (*Pecten novaezelandiae*) | Northland scallop fishery | A commercial fisher shall immediately return any Northland scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Northland scallop fishery; or<br>- (b) in any area in which the taking of northern scallops is, at the time, prohibited. |
 | Paddle crab (*Ovalipes catharus*) | All New Zealand fisheries waters | A commercial fisher may return any paddle crab to the waters from which it was taken if that paddle crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the paddle crab is taken. |
+| Patagonian toothfish (*Dissostichus eleginoides*) | All New Zealand fisheries waters | A commercial fisher may return any Patagonian toothfish to the waters from which it was taken if—<br>- (a) the Patagonian toothfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the Patagonian toothfish is taken; and<br>- (c) in the case of a trawl-caught Patagonian toothfish, it is released only in the presence of an observer. |
 | Pipi (*Paphies australis*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any pipi to the seabed from which it was taken if—<br>- (a) that pipi is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the pipi is taken. |
 | Porbeagle shark (*Lamna nasus*) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if—<br>- (a) that porbeagle shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
 | Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if—<br>- (a) that prawn killer is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the prawn killer is taken. |
@@ -15816,6 +15822,7 @@ White warehou (*Seriolella caerulea*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 October 2010, by [clause 5](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188906) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 6: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503403) of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
 - Schedule 6: amended, on 1 April 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151306) of the Fisheries (Schedule 6) Order 2008 (SR 2008/33).
 - Schedule 6: amended, on 1 April 2007, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426777) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
@@ -18058,7 +18065,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 20 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18099,9 +18106,13 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297)](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188912)
+
 Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): [section 6](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309)
 
 [Fisheries Amendment Act 2010](../2010/16-fisheries-amendment-act-2010.md#DLM2853221) (2010 No 16)
+
+Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): [clause 8](../../../secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md#DLM2433303)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
