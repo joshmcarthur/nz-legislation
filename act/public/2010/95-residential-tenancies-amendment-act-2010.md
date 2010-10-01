@@ -9,13 +9,19 @@ assent: "2010-07-22"
 
 # Residential Tenancies Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/95/en/2010-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/95-residential-tenancies-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/95/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2010
 
 **Assent:** 22 July 2010
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 <a id="DLM1990900"></a>
 
@@ -28,6 +34,12 @@ This Act is the Residential Tenancies Amendment Act 2010.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Residential Tenancies Amendment Act 2010 brought into force, on 1 October 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/258-residential-tenancies-amendment-act-2010-commencement-order-2010.md#DLM3168509) of the Residential Tenancies Amendment Act 2010 Commencement Order 2010 (SR 2010/258).
+
+</details>
 
 <a id="DLM2381101"></a>
 
@@ -61,13 +73,9 @@ OIC SR 2010/258 2010-10-01
 >
 > **letting agent**, in relation to a tenancy, means a person who, in the ordinary course of business, acts, or who holds himself or herself out to the public as ready to act, for reward as an agent in respect of the grant or assignment of tenancies, whether or not that person carries on any other business
 
-.
-
 (2) [Section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **boarding house**, **boarding house tenancy**, **boarding house tenancy agreement**, and **boarding room** have the meanings given to them in section 66B
-
-.
 
 (3) [Section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283) is amended by repealing the definitions of **address for service**, **chief executive**, **member of the landlord’s family**, **Minister**, **Officer of the Tribunal**, and **service tenancy** and substituting the following definitions in their appropriate alphabetical order:
 
@@ -93,8 +101,6 @@ OIC SR 2010/258 2010-10-01
 > - (a) any tenancy of that kind granted under or in accordance with any enactment; and
 > - (b) any tenancy of that kind granted by a company to an employee or contractor of an associated company (within the meaning of subsection (2)); and
 > - (c) any tenancy granted by the Armed Forces to any person subject to the Armed Forces Discipline Act 1971
-
-.
 
 (4) The definitions of **bailiff**, **ethnic or national origins**, **Ministry**, and **Tenancy Officer** in [section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283) are repealed.
 
@@ -128,8 +134,6 @@ OIC SR 2010/258 2010-10-01
 >   - (i) at a school hostel (being a hostel within the meaning of section 2 of the Education Act 1989); or
 >   - (ii) in accordance with the requirements of section 5B:
 
-.
-
 (2) [Section 5](../1986/120-residential-tenancies-act-1986.md#DLM95000) is amended by repealing paragraphs (k) and (l) and substituting the following paragraphs:
 
 > - (k) where the premises—
@@ -137,13 +141,9 @@ OIC SR 2010/258 2010-10-01
 >   - (ii) are subject to an agreement that has been entered into for the purpose of providing temporary or transient accommodation that continues to be provided under the agreement:
 > - (l) where the tenant occupies the premises under an occupation right agreement within the meaning of the Retirement Villages Act 2003:
 
-.
-
 (3) [Section 5](../1986/120-residential-tenancies-act-1986.md#DLM95000) is amended by repealing paragraph (n) and substituting the following paragraph:
 
 > - (n) where the premises, not being a boarding house, continue to be used, during the tenancy, principally as a place of residence by the landlord or the owner of the premises or by any member of the landlord’s or owner’s family:
-
-.
 
 (4) [Section 5](../1986/120-residential-tenancies-act-1986.md#DLM95000) is amended by repealing paragraph (s) and substituting the following paragraph:
 
@@ -152,16 +152,12 @@ OIC SR 2010/258 2010-10-01
 >   - (ii) is not entered into to provide accommodation for the sublandlord or to evade this Act or any of its provisions; and
 >   - (iii) expressly provides that the sublandlord will not personally occupy the premises:
 
-.
-
 (5) [Section 5](../1986/120-residential-tenancies-act-1986.md#DLM95000) is amended by inserting the following paragraphs after paragraph (t):
 
 > - (ta) where the tenant occupies, under a tenancy agreement, a cabin, caravan, vehicle, tent, or other building or structure that—
 >   - (i) is located in a camping-ground subject to regulations under the Health Act 1956; and
 >   - (ii) is intended for human habitation for periods not exceeding 50 days in any continuous term of occupancy:
 > - (tb) where temporary or transient accommodation is provided in a relocatable home under a tenancy agreement that has been entered into for the purpose of providing accommodation of that kind and that continues to be provided under the agreement:
-
-.
 
 (6) [Section 5](../1986/120-residential-tenancies-act-1986.md#DLM95000) is amended by adding the following subsections as subsections (2) and (3):
 
@@ -181,7 +177,7 @@ OIC SR 2010/258 2010-10-01
 
 #### 7 New section 5B inserted
 
-The following section is inserted after section 5A:
+The following section is inserted after [section 5A](../1986/120-residential-tenancies-act-1986.md#DLM1130100):
 
 > #### 5B Exempt student accommodation
 >
@@ -443,8 +439,6 @@ The following section is inserted after [section 18](../1986/120-residential-ten
 >   - (i) may not increase the rent during the term of the tenancy unless permitted by the provisions of the tenancy agreement to do so; and
 >   - (ii) may do so only in accordance with this section and any such provisions of the tenancy agreement; and
 
-.
-
 (4) [Section 24](../1986/120-residential-tenancies-act-1986.md#DLM95057) is amended by inserting the following subsection after subsection (1):
 
 > (1A) The provisions referred to in subsection (1)(g) may take the form of the provisions set out in Schedule 1.
@@ -558,8 +552,6 @@ The following section is inserted after [section 24](../1986/120-residential-ten
 
 > - (ab) cause or permit any interference with, or render inoperative, any means of escape from fire within the meaning of the Building Act 2004; or
 
-.
-
 (2) [Section 40(3)](../1986/120-residential-tenancies-act-1986.md#DLM95088) is amended by omitting “reside” in each place where it appears and substituting in each case “ordinarily reside”.
 
 (3) [Section 40](../1986/120-residential-tenancies-act-1986.md#DLM95088) is amended by inserting the following subsection after subsection (3):
@@ -612,13 +604,9 @@ The following section is inserted after [section 24](../1986/120-residential-ten
 
 > - (ca) if the premises do not have a reticulated water supply, provide adequate means for the collection and storage of water; and
 
-.
-
 (2) [Section 45(1)(d)](../1986/120-residential-tenancies-act-1986.md#DLM95099) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
 > - (ii) the tenant has given the landlord notice of the state of disrepair or made a reasonable attempt to do so; and
-
-.
 
 (3) [Section 45](../1986/120-residential-tenancies-act-1986.md#DLM95099) is amended by inserting the following subsection after subsection (1):
 
@@ -637,8 +625,6 @@ The following section is inserted after [section 24](../1986/120-residential-ten
 (2) [Section 48(2)](../1986/120-residential-tenancies-act-1986.md#DLM95504) is amended by inserting the following paragraph after paragraph (d):
 
 > - (da) for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
-
-.
 
 (3) [Section 48](../1986/120-residential-tenancies-act-1986.md#DLM95504) is amended by repealing subsection (3) and substituting the following subsections:
 
@@ -667,8 +653,6 @@ The following section is inserted after [section 24](../1986/120-residential-ten
 > - (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of sections 58(1)(d), (da), 59, or 59A apply, by giving notice in accordance with the applicable section:
 > - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with section 50A or 66W, as the case requires:
 
-.
-
 <a id="DLM2038606"></a>
 
 #### 32 New section 50A inserted
@@ -688,8 +672,6 @@ The following section is inserted after [section 50](../1986/120-residential-ten
 >
 > Residential Tenancies Act 1997 s 228 (Vic)
 
-.
-
 <a id="DLM1991319"></a>
 
 #### 33 Termination by notice
@@ -700,21 +682,15 @@ The following section is inserted after [section 50](../1986/120-residential-ten
 
 > - (a) where the owner of the premises requires the premises as the principal place of residence for the owner or any member of that owner’s family, 42 days:
 
-.
-
 (3) [Section 51(1)](../1986/120-residential-tenancies-act-1986.md#DLM95514) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) where the owner is required, under an unconditional agreement for the sale of the premises, to give the purchaser vacant possession, 42 days:
-
-.
 
 (4) [Section 51(2)](../1986/120-residential-tenancies-act-1986.md#DLM95514) is amended by omitting “and 53 of this Act” and substituting “to 53A, 59, and 59A”.
 
 (5) [Section 51(3)](../1986/120-residential-tenancies-act-1986.md#DLM95514) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) in any case where the tenant is given less than 90 days’ notice, set out the reasons for the termination; and
-
-.
 
 (6) [Section 51](../1986/120-residential-tenancies-act-1986.md#DLM95514) is amended by repealing subsection (6) and substituting the following subsection:
 
@@ -790,8 +766,6 @@ The following section is inserted after [section 53](../1986/120-residential-ten
 [Section 58(1)](../1986/120-residential-tenancies-act-1986.md#DLM95526) is amended by inserting the following paragraph after paragraph (d):
 
 > - (da) in the case of a fixed-term tenancy, the tenant has the same right to give notice terminating the tenancy as the tenant would have had if the tenancy had been a periodic tenancy:
-
-.
 
 <a id="DLM1991328"></a>
 
@@ -1501,21 +1475,15 @@ The following Part is inserted after [section 66](../1986/120-residential-tenanc
 
 > - (ab) to determine whether any premises are or are not, or were or were not at any material time, a boarding house as defined in section 66B:
 
-.
-
 (3) [Section 77(2)](../1986/120-residential-tenancies-act-1986.md#DLM95578) is amended by inserting the following paragraph after paragraph (k):
 
 > - (ka) to determine whether, and the extent to which, the guarantor of a tenant is liable to the landlord under the guarantee, and to order the guarantor to pay to the landlord any sum found to be payable under the guarantee:
-
-.
 
 (4) [Section 77(2)](../1986/120-residential-tenancies-act-1986.md#DLM95578) is amended by inserting the following paragraphs after paragraph (m):
 
 > - (ma) to make an order declaring a house rule of a boarding house unlawful, or requiring a landlord to apply a house rule in a particular manner, or to vary a house rule, or to set a house rule aside:
 > - (mb) to order the landlord to refrain from exercising the power under section 66R(2) to enter the boarding room of a tenant under a boarding house tenancy:
 > - (mc) to make orders under section 62B concerning goods left on the premises on the termination of a tenancy:
-
-.
 
 (5) [Section 77(2)(p)](../1986/120-residential-tenancies-act-1986.md#DLM95578) is amended by omitting “whole of the tenant’s interest” and substituting “rights of the tenant”.
 
@@ -1591,8 +1559,6 @@ The following section is inserted after [section 83](../1986/120-residential-ten
 (3) [Section 88(6)](../1986/120-residential-tenancies-act-1986.md#DLM95594) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) decline to seal the order, and direct the chief executive to refer the matter to a Tenancy Mediator for further consideration in accordance with any directions given by the Tenancy Adjudicator; or
-
-.
 
 <a id="DLM1991410"></a>
 
@@ -1884,8 +1850,6 @@ The following heading and sections are inserted after [section 112](../1986/120-
 
 > - (da) to supervise the operations of the office of the Tribunal and to work in close co-operation with the Registrar to ensure that disputes arising within the jurisdiction of the Tribunal are dealt with efficiently and expeditiously:
 
-.
-
 <a id="DLM1991450"></a>
 
 #### 81 Annual report
@@ -1927,8 +1891,6 @@ The following heading and sections are inserted after [section 112](../1986/120-
 
 > - (c) at the premises to which any address for service given by the tenant relates, by giving it to any person appearing to have attained the age of 16 years and to be residing at those premises; or
 
-.
-
 (3) [Section 136](../1986/120-residential-tenancies-act-1986.md#DLM96407) is amended by inserting the following subsection after subsection (2):
 
 > (2A) Section 91A overrides subsections (1) and (2) in relation to service on tenants in the circumstances set out in that section.
@@ -1954,8 +1916,6 @@ The following section is inserted after [section 136](../1986/120-residential-te
 
 > - (ea) prescribing specified databases for the purposes of section 112C(2):
 
-.
-
 <a id="DLM1991457"></a>
 
 #### 87 Section 141 repealed
@@ -1978,7 +1938,7 @@ The following section is inserted after [section 136](../1986/120-residential-te
 
 (1) In this Part,—
 
-**boarding house tenancy** has the same meaning as in section 66B of the principal Act
+**boarding house tenancy** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the principal Act
 
 **existing tenancy**, in relation to a provision of the principal Act amended, substituted, or inserted by this Act, means a tenancy (including a boarding house tenancy) that—
 
@@ -2007,9 +1967,9 @@ The following section is inserted after [section 136](../1986/120-residential-te
 
 (3) The following sections of the principal Act as inserted by this Act do not apply to existing tenancies:
 
-- (a) section 16B (which deems body corporate rules to be part of tenancy agreements):
-- (b) section 18A (which prohibits the requiring of certain securities):
-- (c) section 53A (which relates to the termination of certain student tenancies).
+- (a) [section 16B](../1986/120-residential-tenancies-act-1986.md#DLM3296202) (which deems body corporate rules to be part of tenancy agreements):
+- (b) [section 18A](../1986/120-residential-tenancies-act-1986.md#DLM3295058) (which prohibits the requiring of certain securities):
+- (c) [section 53A](../1986/120-residential-tenancies-act-1986.md#DLM3292155) (which relates to the termination of certain student tenancies).
 
 (4) This section overrides section 89.
 
@@ -2156,20 +2116,49 @@ Whenever a question arises whether an act or omission constitutes an unlawful ac
 > | 108(2A) | (Intentional breach of work order) | 3,000 |
 > | 137(2) | (Contracting to contravene or evade the provisions of this Act) | 1,000 |
 
-**Legislative history**
+**Notes**
 
-2009-05-13 Introduction (Bill 34–1)
+### 1 General
 
-2009-06-02 First reading and referral to Social Services Committee
+This is a reprint of the Residential Tenancies Amendment Act 2010. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-2009-09-25 Reported from Social Services Committee (Bill 34–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2010-04-22 Second reading
+### 2 Status of reprints
 
-2010-06-22 Committee of the whole House (Bill 34–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2010-07-20 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2010-07-22 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Department of Building and Housing.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Residential Tenancies Amendment Act 2010 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/258-residential-tenancies-amendment-act-2010-commencement-order-2010.md#DLM3168504) (SR 2010/258)
