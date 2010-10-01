@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2010-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2010
+**Version as at:** 1 October 2010
 
 Anand Satyanand, Governor-General
 
@@ -60,6 +60,8 @@ These regulations apply on and after 1 January 2008.
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
+**basal area** means the cross-sectional area of the stem of a tree measured over bark at a point that is 1.4 metres from ground level on the uphill side of the tree and expressed in square metres
+
 **class** means a class defined in the International Code of Botanical Nomenclature (Vienna Code) 2006
 
 **Douglas fir** means the forest species *Pseudotsuga menziesii*
@@ -74,7 +76,9 @@ These regulations apply on and after 1 January 2008.
 
 **pre-1990 forest land participant** means a person who is a participant under section [54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of the Act
 
-**regenerate** includes the commencement of growth as a result of a process other than planting
+**predominant forest species**, in relation to an area of forest land, means the particular forest species with the greatest total basal area
+
+**regenerate** means the commencement of growth of seedlings that are present as a result of a process other than planting
 
 **region** means a region specified in [Schedule 1](#DLM1633700)
 
@@ -107,18 +111,36 @@ These regulations apply on and after 1 January 2008.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **basal area**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **predominant forest species**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **regenerate**: substituted, on 1 October 2010, by [regulation 4(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 </details>
 
 <a id="DLM1633792"></a>
 
-#### 5 Rounding
+#### 5 Rounding rules
 
-If a participant is required under these regulations to collect information or calculate emissions or removals in relation to an area in hectares, the area must—
+(1) If a participant is required under these regulations to collect information or calculate emissions or removals in relation to an area in hectares, the area must include any fraction of a hectare rounded to 1 decimal place by—
 
-- (a) be rounded to the nearest whole hectare; or
-- (b) if the area consists of a whole number and half a hectare, be rounded up to the nearest whole hectare.
+- (a) expressing the area as a decimal number truncated to 2 decimal places; and
+- (b) if the number in the second decimal place—
+  - (i) is 5 or more, increasing the number in the first decimal place by 1; or
+  - (ii) is less than 5, leaving the number in the first decimal place unchanged.
+
+(2) For the purposes of calculating—
+
+- (a) total emissions for deforestation of pre-1990 forest land under regulation 15, the total emissions in tonnes of carbon dioxide must be rounded to the nearest whole tonne; or
+- (b) emissions or removals from a carbon accounting area under [regulation 20(1)](#DLM1633731), the emissions or removals must be rounded to the nearest whole tonne of carbon dioxide.
+
+(3) If the emissions or removals in tonnes of carbon dioxide consist of a whole number and half a tonne, the tonnage must be rounded up to the nearest whole tonne.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: substituted, on 1 October 2010, by [regulation 5](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048752) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1633793"></a>
 
@@ -312,14 +334,7 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
   - (ii) Douglas fir if the predominant forest species on the land is Douglas fir; or
   - (iii) exotic softwoods if the predominant forest species on the land is an exotic softwood; or
   - (iv) exotic hardwoods if the predominant forest species on the land is an exotic hardwood:
-- (d) the predominant forest species for the purposes of paragraph (c) is the forest species that constitutes the largest volume of timber:
-
-  **Example**
-
-  **Example**
-
-  A hectare of pre-1990 forest land contains 2 main forest species when cleared, 1 from exotic hardwoods, and 1 from exotic softwoods. The trees from the exotic hardwoods constitute the largest volume of timber. The forest type for the purpose of applying the tables in Schedule 4 is exotic hardwoods.
-
+- (d) *\[Revoked\]*
 - (e) if trees cleared from land are older than the last age on the table for that forest type, the age for those trees is the last age on the table:
 
   **Example**
@@ -328,17 +343,34 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 
   An area of forest land is cleared of 58-year-old exotic softwoods. The figure for carbon stock per hectare for 50-year-old trees (the last age on table 2 in Schedule 4) is to be used.
 
-- (f) if a hectare of forest land contains trees of mixed ages, the weighted average age of the trees of the forest type is to be taken as the age of the trees:
+- (f) if a hectare of forest land contains trees of mixed ages, the age of the trees is to be calculated as a weighted average by—
+  - (i) determining—
+    - (A) the total basal area of all the trees; and
+    - (B) the total basal area of the trees of each age group; and
+    - (C) the fraction of the total basal area of each age group with respect to the total basal area of all the trees (by dividing the value obtained under subsubparagraph (B) by the value obtained under subsubparagraph (A)); and
+  - (ii) for the trees of each age group, multiplying the age of the age group by the value obtained in subparagraph (i)(C); and
+  - (iii) adding together the results for all the age groups:
 
-  **Example**
+    **Example**
 
-  **Example**
+    **Example**
 
-  A participant clears a hectare of intermingled *Pinus radiata* in Otago of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years).
+    A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
 - (g) if, under paragraph (f),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
-  - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number.
+  - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
+- (h) if a hectare of forest land contains trees of both mixed species and mixed ages, the average age of the trees in that hectare—
+  - (i) is that of the predominant forest species; and
+  - (ii) is determined in the manner specified in paragraph (f) by using values of the basal area for the predominant forest species only.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(d): revoked, on 1 October 2010, by [regulation 6(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 16(f): substituted, on 1 October 2010, by [regulation 6(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 16(h): added, on 1 October 2010, by [regulation 6(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1634001"></a>
 
@@ -475,11 +507,17 @@ where—
 
 *C* is the figure for carbon stock per hectare in the above ground residual wood and below ground roots from cleared trees from table 3 or 4 in [Schedule 6](#DLM1633733) that reflects—<br>- (a) the forest type of the residual wood decaying on the sub-area; and<br>- (b) the age of the trees when cleared; and<br>- (c) where the forest type cleared was *Pinus radiata*, the region in which the sub-area is located
 
-*Y* is 10 minus the number of years up to 10 since the trees were cleared
+*Y* is 10 minus the number of years up to 10 since the trees were cleared (including the year in which the trees were cleared)
 
 *T<sub>2</sub>* is the carbon stock of the sub-area from above ground residual wood and below ground roots from any cleared trees, in tonnes of carbon dioxide.
 
 (4) Application of the tables in [Schedule 6](#DLM1633733) is subject to the rules in [regulation 22](#DLM1633702).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(3) formula item Y: amended, on 1 October 2010, by [regulation 7](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048755) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1633702"></a>
 
@@ -496,15 +534,15 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
   **Example**
 
-  A tree is planted at any time during 1995. An emissions return is submitted for the period 1 January 2008 to 31 December 2010. For the purposes of applying the tables in Schedule 6, the tree was 13 years old (2008 – 1995) at the start of the emissions return period and 16 years old (2011 – 1995) at the end of the period.
+  A tree is planted at any time during 1995. An emissions return is submitted for the period 1 January 2008 to 31 December 2010. For the purposes of applying the tables in Schedule 6, the tree was 13 years old (2008 − 1995) at the start of the emissions return period and 16 years old (2011 − 1995) at the end of the period.
 
-- (b) if a tree regenerates on land on which a forest species was cleared immediately prior to the regeneration, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
-
-  **Example**
+- (b) if a tree that is an exotic species regenerates on land from which a forest species has been cleared, and the regeneration occurs in the same calendar year as the clearing, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
 
   **Example**
 
-  An area of post-1989 forest land contains regenerating kanuka. The kanuka was last felled in 2008. For the purposes of determining the age of the trees under paragraph (a), the current kanuka is treated as having regenerated in 2009.
+  **Example**
+
+  An area of post-1989 forest land contains regenerating *Pinus radiata*. The *Pinus radiata* was last felled in 2008. For the purposes of determining the age of the trees under paragraph (a), the current *Pinus radiata* is treated as having regenerated in 2009.
 
 - (c) the forest type of a hectare of forest land is—
   - (i) *Pinus radiata* if the predominant forest species on the land is *Pinus radiata*; or
@@ -512,14 +550,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
   - (iii) exotic softwoods if the predominant forest species on the land is an exotic softwood; or
   - (iv) exotic hardwoods if the predominant forest species on the land is an exotic hardwood; or
   - (v) indigenous forest if the predominant forest species on the land is indigenous:
-- (d) the predominant forest species for the purposes of paragraph (c) is the forest species that constitutes the largest volume of timber:
-
-  **Example**
-
-  **Example**
-
-  A hectare of post-1989 forest land contains intermingled indigenous forest species and exotic softwoods (*Pinus contorta*). The forest species with the largest volume of timber is an indigenous forest species. The forest type for the purpose of applying the tables in Schedule 6 is indigenous forest.
-
+- (d) *\[Revoked\]*
 - (e) if the age of a tree calculated under paragraph (a) is older than the last age on the table for that forest type, the age for that tree is the last age on the table:
 
   **Example**
@@ -528,18 +559,40 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
   Exotic hardwoods in an area of post-1989 forest land are calculated to be 27 years old. The entry for 25-year-old trees (the last age on table 2 of Schedule 6) is to be used.
 
-- (f) if a hectare of forest land contains trees of mixed ages, the weighted average age of the trees of the forest type is to be taken as the age of the trees:
+- (f) if a hectare of forest land contains trees of mixed ages and paragraph (fa) does not apply, the age of the trees is to be calculated as a weighted average by—
+  - (i) determining—
+    - (A) the total basal area of all the trees; and
+    - (B) the total basal area of the trees of each age group; and
+    - (C) the fraction of the total basal area of each age group with respect to the total basal area of all the trees (by dividing the value obtained under subsubparagraph (B) by the value obtained under subsubparagraph (A)); and
+  - (ii) for the trees of each age group, multiplying the age of the age group by the value obtained in subparagraph (i)(C); and
+  - (iii) adding together the results for all the age groups:
 
-  **Example**
+    **Example**
 
-  **Example**
+    **Example**
 
-  A participant has a hectare of intermingled *Pinus radiata* of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years).
+    A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
+- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began:
 - (g) if, under paragraph (f),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
-- (h) if trees of an exotic forest species have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing.
+- (h) if trees of an exotic forest species have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing:
+- (i) if a hectare of forest land contains trees of both mixed species and mixed ages, the average age of the trees in that hectare—
+  - (i) is that of the predominant forest species; and
+  - (ii) is determined—
+    - (A) in the manner specified in paragraph (f) by using values of the basal area for the predominant forest species only; or
+    - (B) in the case of regenerating indigenous forest, in accordance with paragraph (fa).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(b): substituted, on 1 October 2010, by [regulation 8(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(d): revoked, on 1 October 2010, by [regulation 8(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(f): substituted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(fa): inserted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(i): added, on 1 October 2010, by [regulation 8(4)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 ### Tree weed exemptions
 
@@ -1034,11 +1087,19 @@ Signature:
 | **Document** | **Geospatial mapping information** |
 | --- | --- |
 | Application to be registered as a participant under section 57 of the Act in respect of an activity listed in Part 1 of Schedule 4 of the Act | Geospatial mapping information about each carbon accounting area in respect of which the applicant applies to be recorded as a participant |
-| Application to add a carbon accounting area under section 188(2) of the Act | Geospatial mapping information about each carbon accounting area the participant is applying to add |
-| Application to remove land from a carbon accounting area under section 188(2) of the Act | Geospatial mapping information about the remaining carbon accounting area |
-| Notice under section 188(2) of the Act that a person has ceased to carry out an activity listed in Part 1 of Schedule 4 of the Act in respect of part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area in respect of which the person has ceased to carry out the activity; and<br>- (b) the remainder of the carbon accounting area |
-| Notice under section 192(2) of the Act of—<br>- (a) transfer of post-1989 forest land, a registered forestry right, registered lease, or Crown conservation contract in relation to post-1989 forest land, if the transfer relates to part of a carbon accounting area; or<br>- (b) registration of a forestry right or lease over post-1989 forest land, or entry into a Crown conservation contract in relation to post-1989 forest land, if the forestry right or lease or Crown conservation contract relates to part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area transferred, or covered by the transferred forestry right, lease, or Crown conservation contract; or in respect of which a forestry right or lease is registered, or Crown conservation contract is entered into; and<br>- (b) the remainder of the carbon accounting area |
-| Notice under section 193 of the Act of expiry or termination of a registered forestry right, registered lease, or Crown conservation contract that relates to part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area in respect of which the registered forestry right, lease, or Crown conservation contract expired or was terminated; and<br>- (b) the remainder of the carbon accounting area |
+| Application to add a carbon accounting area under section 188(3) of the Act | Geospatial mapping information about each carbon accounting area the participant is applying to add |
+| Application to remove land from a carbon accounting area under section 188(3) of the Act | Geospatial mapping information about the remaining carbon accounting area |
+| Notice under section 188(3) of the Act that a person has ceased to carry out an activity listed in Part 1 of Schedule 4 of the Act in respect of part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area in respect of which the person has ceased to carry out the activity; and<br>- (b) the remainder of the carbon accounting area |
+| Notice under section 192(3) of the Act of—<br>- (a) transfer of post-1989 forest land, a registered forestry right, registered lease, or Crown conservation contract in relation to post-1989 forest land, if the transfer relates to part of a carbon accounting area; or<br>- (b) registration of a forestry right or lease over post-1989 forest land, or entry into a Crown conservation contract in relation to post-1989 forest land, if the forestry right or lease or Crown conservation contract relates to part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area transferred, or covered by the transferred forestry right, lease, or Crown conservation contract; or in respect of which a forestry right or lease is registered, or Crown conservation contract is entered into; and<br>- (b) the remainder of the carbon accounting area |
+| Notice under section 192(3) of the Act of expiry or termination of a registered forestry right, registered lease, or Crown conservation contract that relates to part of a carbon accounting area | Geospatial mapping information about each of—<br>- (a) the part of the carbon accounting area in respect of which the registered forestry right, lease, or Crown conservation contract expired or was terminated; and<br>- (b) the remainder of the carbon accounting area |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 1 October 2010, by [regulation 10(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048765) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Schedule 5: amended, on 1 October 2010, by [regulation 10(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048765) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Schedule 5: amended, on 1 October 2010, by [regulation 10(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048765) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1633733"></a>
 
@@ -1139,56 +1200,56 @@ Signature:
 
 | **Age (yrs)** | **Douglas fir** | **Exotic softwoods** | **Exotic hardwoods** | **Indigenous forest** |
 | --- | --- | --- | --- | --- |
-| 1 | 0.1 | 0.2 | 0.1 | 3 |
-| 2 | 0.1 | 1 | 3 | 6 |
-| 3 | 0.4 | 3 | 13 | 9 |
-| 4 | 1 | 12 | 34 | 12 |
-| 5 | 2 | 26 | 63 | 15 |
-| 6 | 4 | 45 | 98 | 18 |
-| 7 | 7 | 63 | 137 | 21 |
-| 8 | 20 | 77 | 176 | 24 |
-| 9 | 33 | 87 | 214 | 27 |
-| 10 | 50 | 95 | 251 | 30 |
-| 11 | 69 | 106 | 286 | 33 |
-| 12 | 90 | 118 | 320 | 36 |
-| 13 | 113 | 132 | 351 | 39 |
-| 14 | 138 | 147 | 381 | 42 |
-| 15 | 165 | 163 | 409 | 45 |
-| 16 | 193 | 180 | 435 | 48 |
-| 17 | 222 | 197 | 459 | 51 |
-| 18 | 253 | 214 | 483 | 54 |
-| 19 | 268 | 232 | 505 | 57 |
-| 20 | 286 | 249 | 526 | 60 |
-| 21 | 307 | 266 | 546 | 63 |
-| 22 | 331 | 283 | 565 | 66 |
-| 23 | 355 | 299 | 584 | 69 |
-| 24 | 382 | 315 | 601 | 72 |
-| 25 | 409 | 330 | 618 | 75 |
-| 26 | 436 | 344 |  | 78 |
-| 27 | 445 | 359 |  | 81 |
-| 28 | 468 | 373 |  | 84 |
-| 29 | 493 | 387 |  | 87 |
-| 30 | 518 | 400 |  | 90 |
-| 31 | 545 | 414 |  | 93 |
-| 32 | 572 | 427 |  | 96 |
-| 33 | 597 | 440 |  | 99 |
-| 34 | 625 | 452 |  | 102 |
-| 35 | 650 | 465 |  | 105 |
-| 36 | 679 | 477 |  | 108 |
-| 37 | 704 | 489 |  | 111 |
-| 38 | 730 | 501 |  | 114 |
-| 39 | 730 | 512 |  | 117 |
-| 40 | 751 | 524 |  | 120 |
-| 41 | 772 | 536 |  | 123 |
-| 42 | 794 | 547 |  | 126 |
-| 43 | 815 | 559 |  | 129 |
-| 44 | 836 | 570 |  | 132 |
-| 45 | 857 | 582 |  | 135 |
-| 46 | 878 | 593 |  | 138 |
-| 47 | 898 | 605 |  | 141 |
-| 48 | 918 | 617 |  | 144 |
-| 49 | 938 | 629 |  | 147 |
-| 50 | 957 | 641 |  | 150 |
+| 1 | 0.1 | 0.2 | 0.1 | 0.6 |
+| 2 | 0.1 | 1 | 3 | 1.2 |
+| 3 | 0.4 | 3 | 13 | 2.5 |
+| 4 | 1 | 12 | 34 | 4.6 |
+| 5 | 2 | 26 | 63 | 7.8 |
+| 6 | 4 | 45 | 98 | 12.1 |
+| 7 | 7 | 63 | 137 | 17.5 |
+| 8 | 20 | 77 | 176 | 24.0 |
+| 9 | 33 | 87 | 214 | 31.6 |
+| 10 | 50 | 95 | 251 | 40.2 |
+| 11 | 69 | 106 | 286 | 49.8 |
+| 12 | 90 | 118 | 320 | 60.3 |
+| 13 | 113 | 132 | 351 | 71.5 |
+| 14 | 138 | 147 | 381 | 83.3 |
+| 15 | 165 | 163 | 409 | 95.5 |
+| 16 | 193 | 180 | 435 | 108.1 |
+| 17 | 222 | 197 | 459 | 120.8 |
+| 18 | 253 | 214 | 483 | 133.6 |
+| 19 | 268 | 232 | 505 | 146.3 |
+| 20 | 286 | 249 | 526 | 158.7 |
+| 21 | 307 | 266 | 546 | 170.9 |
+| 22 | 331 | 283 | 565 | 182.6 |
+| 23 | 355 | 299 | 584 | 193.9 |
+| 24 | 382 | 315 | 601 | 204.7 |
+| 25 | 409 | 330 | 618 | 215.0 |
+| 26 | 436 | 344 |  | 224.6 |
+| 27 | 445 | 359 |  | 233.7 |
+| 28 | 468 | 373 |  | 242.2 |
+| 29 | 493 | 387 |  | 250.1 |
+| 30 | 518 | 400 |  | 257.5 |
+| 31 | 545 | 414 |  | 264.3 |
+| 32 | 572 | 427 |  | 270.6 |
+| 33 | 597 | 440 |  | 276.3 |
+| 34 | 625 | 452 |  | 281.6 |
+| 35 | 650 | 465 |  | 286.5 |
+| 36 | 679 | 477 |  | 290.9 |
+| 37 | 704 | 489 |  | 295.0 |
+| 38 | 730 | 501 |  | 298.7 |
+| 39 | 730 | 512 |  | 302.0 |
+| 40 | 751 | 524 |  | 305.1 |
+| 41 | 772 | 536 |  | 307.8 |
+| 42 | 794 | 547 |  | 310.4 |
+| 43 | 815 | 559 |  | 312.6 |
+| 44 | 836 | 570 |  | 314.7 |
+| 45 | 857 | 582 |  | 316.5 |
+| 46 | 878 | 593 |  | 318.2 |
+| 47 | 898 | 605 |  | 319.7 |
+| 48 | 918 | 617 |  | 321.1 |
+| 49 | 938 | 629 |  | 322.3 |
+| 50 | 957 | 641 |  | 323.4 |
 
 <a id="DLM1634050"></a>
 
@@ -1334,6 +1395,12 @@ Signature:
 | 49 | 421 | 289 |  |
 | 50 | 429 | 295 |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 2: amended, on 1 October 2010, by [regulation 11](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048731) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
 <a id="DLM3085923"></a>
 
 ## Schedule 7 Forest species that are tree weeds
@@ -1417,7 +1484,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 2 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1429,7 +1496,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
