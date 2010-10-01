@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2010
 
 Silvia Cartwright, Governor-General
 
@@ -162,7 +162,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
   - (i) travels more than 80 kilometres in 1 or more journeys within any calendar month; and
   - (ii) presents himself or herself for rehabilitation at the end of the journey or journeys or, having made the journey or journeys, is unable to present for a reason beyond his or her control; or
 - (c) the claimant—
-  - (i) spends more than $45 on scheduled surface public transport within any calendar month; and
+  - (i) spends more than $46 on scheduled surface public transport within any calendar month; and
   - (ii) presents himself or herself for rehabilitation at the end of the journey or, having made the journey, is unable to present for a reason beyond his or her control.
 
 (2) The Corporation is liable under subclause (1) to pay the cost of—
@@ -172,11 +172,17 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 (3) If the claimant is travelling to receive counselling provided by a person under the [Accident Insurance (“Counsellor”) Regulations 1999](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286697), the distance must be calculated on the basis of the claimant travelling to the nearest counsellor who meets the criteria set out in [regulation 4(1)(b)](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286712) of those regulations.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(c)(i): amended, on 1 October 2010, by [regulation 4](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236516) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+
+</details>
+
 <a id="DLM109355"></a>
 
 #### 8 Non-emergency transport by private motor vehicle
 
-(1) The Corporation is liable to pay 28 cents per kilometre towards the cost of non-emergency transport by private motor vehicle to rehabilitation, to the extent specified in subclause (2), if—
+(1) The Corporation is liable to pay 29 cents per kilometre towards the cost of non-emergency transport by private motor vehicle to rehabilitation, to the extent specified in subclause (2), if—
 
 - (a) the claimant—
   - (i) travels more than 20 kilometres from the starting point to the nearest place for rehabilitation within 14 days after suffering personal injury; and
@@ -191,6 +197,12 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 - (b) the return journey from that place if he or she makes a return journey.
 
 (3) If the claimant is travelling to receive counselling provided by a person under the [Accident Insurance (“Counsellor”) Regulations 1999](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286697), the distance must be calculated on the basis of the claimant travelling to the nearest counsellor who meets the criteria set out in [regulation 4(1)(b)](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286712) of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 1 October 2010, by [regulation 5](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236517) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+
+</details>
 
 <a id="DLM109356"></a>
 
@@ -223,7 +235,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 (1) In this regulation, **other transport** (such as a taxi, hire car, non-scheduled shuttle, or non-scheduled water taxi) means transport other than transport to which any of [regulations 7 to 10](#DLM109354) applies.
 
-(2) The Corporation is liable to pay 28 cents per kilometre towards the cost of other transport to rehabilitation, to the extent specified in subclause (3), if—
+(2) The Corporation is liable to pay 29 cents per kilometre towards the cost of other transport to rehabilitation, to the extent specified in subclause (3), if—
 
 - (a) the claimant—
   - (i) travels more than 20 kilometres from the starting point to the nearest place for rehabilitation within 14 days after suffering personal injury; and
@@ -232,7 +244,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
   - (i) travels more than 80 kilometres in 1 or more journeys within any calendar month; and
   - (ii) presents himself or herself for rehabilitation at the end of the journey or journeys or, having made the journey or journeys, is unable to present for a reason beyond his or her control; or
 - (c) the claimant—
-  - (i) spends more than $45 on other transport within any calendar month; and
+  - (i) spends more than $46 on other transport within any calendar month; and
   - (ii) presents himself or herself for rehabilitation at the end of the journey or, having made the journey, is unable to present for a reason beyond his or her control.
 
 (3) The Corporation is liable under subclause (2) to make the payment towards the cost of—
@@ -252,6 +264,13 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 - (b) the return journey from that place if he or she makes a return journey.
 
 (6) If the claimant is travelling to receive counselling provided by a person under the [Accident Insurance (“Counsellor”) Regulations 1999](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286697), the distance must be calculated on the basis of the claimant travelling to the nearest counsellor who meets the criteria set out in [regulation 4(1)(b)](../1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286712) of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2): amended, on 1 October 2010, by [regulation 6(1)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+- Regulation 11(2)(c)(i): amended, on 1 October 2010, by [regulation 6(2)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+
+</details>
 
 <a id="DLM109360"></a>
 
@@ -294,11 +313,17 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 #### 14 Accommodation costs
 
-(1) The Corporation is liable to pay $56.30 per night for the costs of accommodation at a place other than the premises where the rehabilitation is given if the circumstances described in subclause (2) exist.
+(1) The Corporation is liable to pay $57.55 per night for the costs of accommodation at a place other than the premises where the rehabilitation is given if the circumstances described in subclause (2) exist.
 
 (2) The circumstances are that it is necessary for the claimant, an escort required for a reason described in [regulation 12](#DLM109360) or a support person required for a reason described in [regulation 13](#DLM109361), or both the claimant and an escort or support person to stay away from home because of the transport services available to the claimant or the escort or support person.
 
 (3) The Corporation is liable to pay only the amount per night specified in subclause (1), no matter how many people require accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 1 October 2010, by [regulation 7](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236519) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+
+</details>
 
 ### Emergency overseas treatment and transport
 
@@ -380,7 +405,7 @@ Date of notification in *Gazette*: 14 February 2002.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -420,5 +445,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236509) (SR 2010/328)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(iii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
