@@ -10,9 +10,9 @@ gazetted: "2009-08-20"
 
 # Road User Charges (Rates) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/220/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/220/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2009
+**Version as at:** 1 October 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Transport..
+This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges (Rates) Order 2009: revoked, on 1 October 2010, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) of the Road User Charges (Rates) Order 2010 (SR 2010/243).
+
+</details>
 
 Pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -560,9 +566,9 @@ Date of notification in *Gazette*: 20 August 2009.
 
 ### 1 General
 
-This is a reprint of the Road User Charges (Rates) Order 2009. The reprint incorporates all the amendments to the order as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges (Rates) Order 2009. The reprint incorporates all the amendments to the order as at 1 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -600,5 +606,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges (Rates) Order 2010 (SR 2010/243): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md)
