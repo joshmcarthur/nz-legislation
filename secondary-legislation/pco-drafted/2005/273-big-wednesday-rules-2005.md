@@ -10,9 +10,9 @@ gazetted: "2005-09-29"
 
 # Big Wednesday Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2008-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2010-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2008
+**Version as at:** 3 October 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -134,7 +134,7 @@ In these rules, unless the context otherwise requires,—
 
 **mail order retailer** means a retailer appointed by the Commission as a mail order selling agent for Big Wednesday
 
-**maximum number of games** means the maximum number of games of Big Wednesday after which no further additions to the division 1 prize pool or the division 2 prize pool (as the case may be) may be made under [rule 24](#DLM353212) or [rule 25](#DLM353213)
+**maximum number of games** means, for each of division 1 and division 2, the maximum number of consecutive games determined by the Commission under [rule 23(1)(a)(ii)](#DLM353211)
 
 **multi-draw selection** means a selection for 2 or more consecutive games
 
@@ -179,7 +179,7 @@ In these rules, unless the context otherwise requires,—
 
 **terminal** means an online computer terminal installed by the Commission for the purpose of issuing tickets and entering, receiving, and processing Big Wednesday transactions
 
-**threshold amount** means the total available division 1 prize pool or division 2 prize pool (as the case may be) after which no further additions may be made
+**threshold amount** means, for each of division 1 and division 2, the amount determined by the Commission under [rule 23(1)(a)(i)](#DLM353211)
 
 **ticket** means a ticket that—
 
@@ -204,7 +204,9 @@ In these rules, unless the context otherwise requires,—
 
 - Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 - Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **maximum number of games**: substituted, on 3 October 2010, by [rule 4(1)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
 - Rule 3 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **threshold amount**: substituted, on 3 October 2010, by [rule 4(2)](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166107) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
 - Rule 3 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 
 </details>
@@ -577,50 +579,62 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) For the purposes of [rules 24](#DLM353212) and [25](#DLM353213), the Commission—
 
-- (a) must determine—
-  - (i) the threshold amount; and
-  - (ii) the maximum number of games:
+- (a) must determine for each of division 1 and division 2—
+  - (i) the maximum amount of the allocation of the prize pool (the **threshold amount**); and
+  - (ii) the maximum number of consecutive games for which a jackpot may occur (the **maximum number of games**):
 - (b) may nominate a specified Big Wednesday date for the division 1 prize pool or the division 2 prize pool (or both).
 
 (2) The Commission may revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division 1 or division 2 prize pool (or both) has been won or allocated under the determination being revoked.
 
 (3) The Commission must, as soon as reasonably practicable after making a determination or a nomination under subclause (1), give public notice of the determination or nomination in the manner that the Commission thinks fit.
 
+<details><summary>Amendment history</summary>
+
+- Rule 23(1)(a): substituted, on 3 October 2010, by [rule 5](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166114) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
+
+</details>
+
 <a id="DLM353212"></a>
 
 #### 24 Jackpots for division 1 prize pool
 
-(1) If, as a result of any drawing, there is no division 1 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 1 in that drawing will be added to the division 1 allocation in the next game (**jackpot**).
+(1) This rule applies if, as a result of any drawing, there is no division 1 winning selection for a game.
 
-(2) However, a jackpot may not occur—
+(2) The portion of the available prize pool for the game that was allocated to division 1 in that drawing must be added, subject to the restriction in subclause (3), to the division 1 allocation in the next game (**jackpot**).
 
-- (a) if the jackpot would result in the division 1 prize pool exceeding the threshold amount for division 1; or
-- (b) for more than the maximum number of games specified by the Commission.
+(3) A jackpot may not occur—
 
-(3) If there is no division 1 winning selection in a game, the division 1 prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
+- (a) if, as at the conclusion of the drawing referred to in subclause (1), the jackpot would result in the total of the division 1 allocation in the next game exceeding the threshold amount for division 1; or
+- (b) for more than the maximum number of games for division 1.
 
-- (a) the threshold amount for that game has been reached; or
-- (b) the threshold amount for the next game would be exceeded by jackpotting the unallocated division 1 prize pool for the current game.
+(4) If a jackpot may not occur because of subclause (3), the division 1 allocation must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
 
-(4) If there is no division 1 winning selection after the maximum number of games, and in the next game there is no division 1 winning selection, the total of the jackpot together with the division 1 prize pool for the current game must be added to the prize pool allocation for the next lowest division of that game with 1 or more winning selections.
+<details><summary>Amendment history</summary>
+
+- Rule 24: substituted, on 3 October 2010, by [rule 6](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166115) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
+
+</details>
 
 <a id="DLM353213"></a>
 
 #### 25 Jackpots for division 2 prize pool
 
-(1) If, as a result of any drawing, there is no division 2 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 2 in that drawing will be added to the division 2 allocation in the next game (**jackpot**).
+(1) This rule applies if, as a result of any drawing, there is no division 2 winning selection for a game.
 
-(2) However, a jackpot may not occur—
+(2) The portion of the available prize pool for the game that was allocated to division 2 in that drawing must be added, subject to the restriction in subclause (3), to the division 2 allocation in the next game (**jackpot**).
 
-- (a) if the jackpot would result in the division 2 prize pool exceeding the threshold amount for division 2; or
-- (b) for more than the maximum number of games specified by the Commission.
+(3) A jackpot may not occur—
 
-(3) If there is no division 2 winning selection in a game, the division 2 prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
+- (a) if, as at the conclusion of the drawing referred to in subclause (1), the jackpot would result in the total of the division 2 allocation in the next game exceeding the threshold amount for division 2; or
+- (b) for more than the maximum number of games for division 2.
 
-- (a) the threshold amount for that game has been reached; or
-- (b) the threshold amount for the next game would be exceeded by jackpotting the unallocated division 2 prize pool for the current game.
+(4) If a jackpot may not occur because of subclause (3), the division 2 allocation must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
 
-(4) If there is no division 2 winning selection after the maximum number of games, and in the next game there is no division 2 winning selection, the total of the jackpot together with the division 2 prize pool for the current game must be added to the prize pool allocation for the next lowest division of that game with 1 or more winning selections.
+<details><summary>Amendment history</summary>
+
+- Rule 25: substituted, on 3 October 2010, by [rule 7](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166117) of the Big Wednesday Amendment Rules 2010 (SR 2010/274).
+
+</details>
 
 <a id="DLM353214"></a>
 
@@ -1065,9 +1079,9 @@ Date of notification in *Gazette*: 29 September 2005.
 
 ### 1 General
 
-This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 28 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 3 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1077,7 +1091,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1105,5 +1119,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Big Wednesday Amendment Rules 2010](../2010/274-big-wednesday-amendment-rules-2010.md#DLM3166100) (SR 2010/274)
 
 [Big Wednesday Amendment Rules 2008](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221000) (SR 2008/81)
