@@ -10,7 +10,15 @@ gazetted: "2009-09-10"
 
 # Bullseye Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2009-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2010-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 October 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the New Zealand Lotteries Commission.
 
 Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the Minister of Internal Affairs approves the following rules, which were made by the New Zealand Lotteries Commission on 4 September 2009.
 
@@ -80,7 +88,7 @@ In these rules, unless the context otherwise requires,—
 
 **mail order retailer** means any retailer appointed by the Commission as a mail order selling agent for Bullseye
 
-**maximum number of games** means the maximum number of games after which no further additions to the division 1 prize pool may be made under [rule 23(2)](#DLM2322705)
+**maximum number of games** means the maximum number of consecutive games determined by the Commission under [rule 22(1)(a)(ii)](#DLM2329134)
 
 **multi-draw selection** means a selection for 2 or more consecutive games
 
@@ -119,7 +127,7 @@ In these rules, unless the context otherwise requires,—
 
 **terminal** means an online computer terminal installed by the Commission for the purpose of issuing tickets and entering, receiving, and processing Bullseye transactions
 
-**threshold amount**, in the case of the division 1 prize pool, means the total available division 1 prize pool after which no further additions may be made under [rule 23(2)](#DLM2322705)
+**threshold amount** means the amount determined by the Commission under [rule 22(1)(a)(i)](#DLM2329134)
 
 **ticket** means a ticket that—
 
@@ -132,6 +140,13 @@ In these rules, unless the context otherwise requires,—
 - (b) the amount of lottery duty payable by the Commission under the [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md#DLM398477) in respect of the game
 
 **winning number** means the number composed of 6 numerals between 0 to 9 (inclusive) and within the range of numbers 000000 to 999999 (inclusive) that is randomly drawn at a drawing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4 **maximum number of games**: substituted, on 3 October 2010, by [rule 4(1)](../2010/276-bullseye-amendment-rules-2010.md#DLM3166207) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+- Rule 4 **threshold amount**: substituted, on 3 October 2010, by [rule 4(2)](../2010/276-bullseye-amendment-rules-2010.md#DLM3166207) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+
+</details>
 
 <a id="DLM2329120"></a>
 
@@ -407,31 +422,40 @@ The winning number is 000001. Sam wins division 1 by selecting the number 000001
 (1) For the purposes of [rule 23](#DLM2322705), the Commission—
 
 - (a) must determine—
-  - (i) the threshold amount; and
-  - (ii) the maximum number of games; and
+  - (i) the maximum amount of the allocation of the prize pool for division 1 (the **threshold amount**); and
+  - (ii) the maximum number of consecutive games for which a jackpot may occur (the **maximum number of games**):
 - (b) may nominate a specified date for the division 1 prize pool.
 
 (2) The Commission may revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division 1 prize pool has been won or allocated under the determination being revoked.
 
 (3) The Commission must, as soon as is reasonably practicable after making a determination or a nomination under subclause (1), give public notice of the determination or nomination in the manner that the Commission thinks fit.
 
+<details><summary>Amendment history</summary>
+
+- Rule 22(1)(a): substituted, on 3 October 2010, by [rule 5](../2010/276-bullseye-amendment-rules-2010.md#DLM3166214) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+
+</details>
+
 <a id="DLM2322705"></a>
 
 #### 23 Jackpots for division 1 prize pool
 
-(1) If, as a result of any drawing, there is no division 1 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 1 in that drawing must be added, subject to the restriction in subclause (2), to the division 1 allocation in the next game (**jackpot**).
+(1) This rule applies if, as a result of any drawing, there is no division 1 winning selection for a game.
 
-(2) However, a jackpot may not occur—
+(2) The portion of the available prize pool for the game that was allocated to division 1 in that drawing must be added, subject to the restrictions in subclause (3), to the division 1 allocation for the next game (**jackpot**).
 
-- (a) if the jackpot would result in the division 1 prize pool exceeding the threshold amount for division 1; or
-- (b) for more than the maximum number of games specified by the Commission.
+(3) A jackpot may not occur—
 
-(3) If there is no division 1 winning selection in a game, the division 1 prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections if—
+- (a) if, as at the conclusion of the drawing referred to in subclause (1), the jackpot would result in the total of the division 1 allocation in the next game exceeding the threshold amount; or
+- (b) for more than the maximum number of games.
 
-- (a) the threshold amount for that game has been reached; or
-- (b) the threshold amount for the next game would be exceeded by jackpotting the unallocated division 1 prize pool for the current game.
+(4) If a jackpot may not occur because of subclause (3), the division 1 allocation must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
 
-(4) If there is no division 1 winning selection after the maximum number of games, and in the next game there is no division 1 winning selection, the total of the jackpot together with the division 1 prize pool for the current game must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections.
+<details><summary>Amendment history</summary>
+
+- Rule 23: substituted, on 3 October 2010, by [rule 6](../2010/276-bullseye-amendment-rules-2010.md#DLM3166215) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+
+</details>
 
 <a id="DLM2322902"></a>
 
@@ -461,13 +485,19 @@ The winning number is 000001. Sam wins division 1 by selecting the number 000001
 
 (1) This rule applies if—
 
-- (a) [rule 23(3)](#DLM2322705) or (4) or [24](#DLM2322902) applies; and
+- (a) [rule 23(2)](#DLM2322705) or [24](#DLM2322902) applies; and
 - (b) there is 1 or more than 1 winning selection in division 2 in that game.
 
 (2) The Commission must pay each player with a division 2 winning selection—
 
 - (a) the prize for division 2 in accordance with [rule 25](#DLM2322910); and
 - (b) an equal share of the reallocated division 1 jackpot.
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(1)(a): substituted, on 3 October 2010, by [rule 7](../2010/276-bullseye-amendment-rules-2010.md#DLM3166217) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+
+</details>
 
 ### Prize allocation
 
@@ -828,16 +858,53 @@ Dated at Wellington this 1st day of September 2009.
 
 Hon Nathan Guy,<br>Minister of Internal Affairs.
 
-<a id="DLM2329160"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 9 October 2009, provide for the conduct and operation by the New Zealand Lotteries Commission of a New Zealand lottery known as Bullseye, in accordance with [subpart 2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Gambling Act 2003.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 September 2009.
 
-These rules are administered by the New Zealand Lotteries Commission.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Bullseye Rules 2009. The reprint incorporates all the amendments to the rules as at 3 October 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Bullseye Amendment Rules 2010](../2010/276-bullseye-amendment-rules-2010.md#DLM3166200) (SR 2010/276)
