@@ -10,9 +10,9 @@ gazetted: "2001-01-11"
 
 # Lotto Rules 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2008-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2010-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2008
+**Version as at:** 3 October 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -292,12 +292,13 @@ The objective of a player in a game of lotto is to correctly select the winning 
 The cost of—
 
 - (a) a standard lotto selection is 60 cents:
-- (b) a lotto powerball selection is 50 cents:
+- (b) a lotto powerball selection is 60 cents:
 - (c) a lotto strike selection is $1.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8(a): amended, on 8 August 2004, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 8(b): amended, on 3 October 2010, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
 
@@ -804,15 +805,17 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 <a id="DLM19723"></a>
 
-#### 31A Allocation of division one prize pool of standard lotto
+#### 31A Commission may determine maximum allocation for division one
+
+(1) The Commission may determine the maximum amount that may be allocated to division one out of the prize pool for a game of standard lotto.
+
+(2) If, in a game of standard lotto, the allocation for division one under [rule 31(2)(a)](#DLM19716) exceeds the maximum allocation determined by the Commission under subclause (1) for that game, the Commission must set aside the amount of the excess from the allocation for division one and pay it into the prize reserve fund.
 
 <details><summary>Amendment history</summary>
 
-- Rule 31A: revoked, on 8 August 2004, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 31A: substituted, on 3 October 2010, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM19726"></a>
 
@@ -908,12 +911,12 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (2) The prize pool for a game of lotto powerball determined in accordance with [rule 32(1)](#DLM19738), less any amount set aside for the prize reserve fund under rule 32(2), must be allocated between the prize divisions as follows:
 
-- (a) division one, 83.4%:
-- (b) division two, 2.6%:
-- (c) division three, 2.6%:
-- (d) division four, 0.7%:
-- (e) division five, 5.4%:
-- (f) division six, 5.3%.
+- (a) division one, 85.74%:
+- (b) division two, 2.23%:
+- (c) division three, 2.23%:
+- (d) division four, 0.6%:
+- (e) division five, 4.64%:
+- (f) division six, 4.56%.
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
@@ -929,7 +932,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Rule 33(1)(b)(ii): substituted, on 8 August 2004, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(1)(d)(ii): substituted, on 8 August 2004, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(1)(f)(ii): amended, on 8 August 2004, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
-- Rule 33(2): substituted, on 28 October 2007, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 33(2): substituted, on 3 October 2010, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
 
@@ -980,7 +983,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 #### 36 Jackpots for standard lotto and lotto strike
 
-(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto or lotto strike, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in subclause (2), to the division one allocation in the next following game of standard lotto or lotto strike, as the case may be.
+(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto or lotto strike, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in [rule 31A](#DLM19723) and subclause (2), to the division one allocation in the next following game of standard lotto or lotto strike, as the case may be.
 
 (2) No jackpot may occur—
 
@@ -994,6 +997,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 <details><summary>Amendment history</summary>
 
 - Rule 36: substituted, on 8 August 2004, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 36(1): amended, on 3 October 2010, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
 
@@ -1003,9 +1007,9 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) For the purposes of [rules 36B](#DLM19759) and [36C](#DLM19763), the Commission—
 
-- (a) must determine—
-  - (i) the total available division one prize pool after which no further additions may be made under [rule 36B](#DLM19759) (the **threshold amount**); and
-  - (ii) the maximum number of games of lotto powerball after which no further additions to the division one prize pool may be made under [rule 36B](#DLM19759) (the **maximum number of lotto powerball games**):
+- (a) must determine for division one—
+  - (i) the maximum amount of the allocation of the prize pool (the **threshold amount**); and
+  - (ii) the maximum number of games of lotto powerball for which a jackpot may occur (the **maximum number of lotto powerball games**):
 - (b) may nominate a specified date on which, if there is no division one winning selection in the drawing of the lotto powerball game on that date, the total division one prize pool that may be won in that game must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections (the **specified lotto powerball date**).
 
 (2) The Commission may, from time to time, revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division one prize pool has been won or allocated under the determination being revoked.
@@ -1015,6 +1019,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 <details><summary>Amendment history</summary>
 
 - Rule 36A: inserted, on 1 July 2002, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/189-lotto-amendment-rules-2002.md) of the Lotto Amendment Rules 2002 (SR 2002/189).
+- Rule 36A(1)(a): substituted, on 3 October 2010, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
 
@@ -1022,26 +1027,20 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 #### 36B Jackpots for lotto powerball
 
-(1) If, as a result of any drawing, there is no division one winning selection for a game of lotto powerball, then the portion of the available prize pool for the game that was allocated to division one in that drawing will be added (**jackpotted**), subject to the restriction in subclause (2), to the division one allocation in the next following game of lotto powerball.
+(1) This rule applies if, as a result of any drawing, there is no division one winning selection for a game of lotto powerball.
 
-(2) No jackpot may occur—
+(2) The portion of the available prize pool for the game that was allocated to division one in that drawing must be added, subject to subclause (3), to the division one allocation in the next game (**jackpot**).
 
-- (a) if the jackpot would result in the division one prize pool exceeding the threshold amount; or
-- (b) for more than the maximum number of lotto powerball games.
+(3) A jackpot may not occur—
 
-(3) If there is no division one winning selection in a game of lotto powerball, the division one prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
+- (a) if, as at the conclusion of the drawing referred to in subclause (1), the jackpot would result in the division one allocation in the next game exceeding the threshold amount for division one; or
+- (b) for more than the maximum number of lotto powerball games for division one.
 
-- (a) the threshold amount for that game has been reached; or
-- (b) the threshold amount for the next following game would be exceeded by jackpotting the unallocated division one prize pool for the current game.
-
-(4) If there is no division one winning selection after the maximum number of lotto powerball games and in the next game there is no division one winning selection, the total of the jackpot together with the division one prize pool for the current game must be added to the prize pool allocation for the next lowest division of that game with 1 or more winning selections.
+(4) If a jackpot may not occur because of subclause (3), the division one allocation must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
 
 <details><summary>Amendment history</summary>
 
-- Rule 36B: inserted, on 1 July 2002, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/189-lotto-amendment-rules-2002.md) of the Lotto Amendment Rules 2002 (SR 2002/189).
-- Rule 36B(1): amended, on 27 October 2002, by [rule 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) of the Lotto Amendment Rules (No 2) 2002 (SR 2002/350).
-- Rule 36B(2): amended, on 27 October 2002, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) of the Lotto Amendment Rules (No 2) 2002 (SR 2002/350).
-- Rule 36B(2)(a): amended, on 27 October 2002, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) of the Lotto Amendment Rules (No 2) 2002 (SR 2002/350).
+- Rule 36B: substituted, on 3 October 2010, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
 
 </details>
 
@@ -1519,9 +1518,9 @@ Date of notification in *Gazette*: 11 January 2001
 
 ### 1 General
 
-This is a reprint of the Lotto Rules 2000. The reprint incorporates all the amendments to the rules as at 28 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lotto Rules 2000. The reprint incorporates all the amendments to the rules as at 3 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1531,7 +1530,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1559,6 +1558,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lotto Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) (SR 2010/275)
 
 [Lotto Amendment Rules 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) (SR 2008/79)
 
