@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Juries Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/40-juries-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/40-juries-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/40-juries-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/40/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/40-juries-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/40-juries-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/40-juries-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/40/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 4 October 2010
 
 **Assent:** 25 June 2008
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Juries Amendment Act 2008 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM1379200"></a>
 
@@ -40,6 +40,7 @@ This Act is the Juries Amendment Act 2008.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): section 19 brought into force, on 29 June 2009, by the [Juries Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md#DLM1986400) (SR 2009/129).
+- Section 2(2): sections 4, 11, and 12 brought into force, on 4 October 2010, by the [Juries Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/229-juries-amendment-act-2008-commencement-order-2010.md#DLM3124614) (SR 2010/229).
 
 </details>
 
@@ -673,7 +674,7 @@ OIC — SR 2009/129 2009-06-29
 
 ### 1 General
 
-This is a reprint of the Juries Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 4 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -713,6 +714,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Juries Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/229-juries-amendment-act-2008-commencement-order-2010.md#DLM3124614) (SR 2010/229)
 
 [Juries Amendment Act 2008 Amendment Act 2010](../2010/70-juries-amendment-act-2008-amendment-act-2010.md#DLM3042700) (2010 No 70)
 
