@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2004-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2004
+**Version as at:** 4 October 2010
 
 Paul Reeves, Governor-General
 
@@ -48,7 +48,10 @@ Pursuant to [section 35](../../../act/public/1981/23-juries-act-1981.md#DLM44843
 
 **the Act** means the [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md#DLM44098)
 
-**coextensive jury districts** means a jury district constituted under subsection (1) of [section 5](../../../act/public/1981/23-juries-act-1981.md#DLM44660) of the Act and a District Court jury district constituted under subsection (2) of that section, the 2 districts comprising the same area
+**coextensive jury districts** means 2 jury districts comprising the same area, and that are—
+
+- (a) a High Court jury district constituted under [section 5(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44660) of the Act; and
+- (b) a District Court jury district constituted under [section 5(2)](../../../act/public/1981/23-juries-act-1981.md#DLM44660) of the Act
 
 **jury list**, in relation to coextensive jury districts, includes a copy of the jury list for those districts.
 
@@ -56,6 +59,7 @@ Pursuant to [section 35](../../../act/public/1981/23-juries-act-1981.md#DLM44843
 
 <details><summary>Amendment history</summary>
 
+- Rule 2(1) **coextensive jury districts**: substituted, on 4 October 2010, by [rule 4](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126136) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 - Rule 2(1) **Secretary**: revoked, on 1 July 1995, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -134,15 +138,25 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 (3) Whenever the Registrar is required, under [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act, to compile a panel from the jury list, he or she must place all the numbered cards in a suitable container, and must then draw from the container, in a manner that ensures random selection, a sufficient number of cards to ensure enough jurors for the period in respect of which the panel is to be used.
 
+(3A) In determining, under subclause (3), what number of cards is sufficient to ensure enough jurors for the period in respect of which the panel is to be used, the Registrar must take into account the number of names (if any) included in the panel in accordance with subclause (6)(b).
+
+(3B) Despite subclause (3), if a numbered card is drawn from the container for the purposes of a panel compiled from the jury list, the Registrar must ensure that the card is not returned to the container and so cannot be drawn again for the purposes of any other panel compiled from that list.
+
 (4) As each card is drawn, the number on it must be recorded, and the card kept separate until sufficient cards have been drawn.
 
 (5) When sufficient cards have been drawn, the Registrar must record the names of persons corresponding to the numbers drawn.
 
-(6) The provisional panel is the list of names recorded, along with the address, occupation, and date of birth of each person whose name is on the list.
+(6) The provisional panel is—
+
+- (a) the list of names recorded under this rule, along with the address, occupation, and date of birth of each person whose name is on that list; and
+- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address, occupation, and date of birth of each person whose name is on that list.
 
 <details><summary>Amendment history</summary>
 
 - Rule 6: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Rule 6(3A): inserted, on 4 October 2010, by [rule 5(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 6(3B): inserted, on 4 October 2010, by [rule 5(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 6(6): substituted, on 4 October 2010, by [rule 5(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -152,15 +166,25 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 (1) In an electronic selection court, whenever the Registrar is required, under [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act, to compile a panel from the jury list, he or she must arrange for the electronic selection of a sufficient number of names from the list to ensure enough jurors for the period in respect of which the panel is to be used.
 
+(1A) In determining, under subclause (1), what number of names from the list is sufficient to ensure enough jurors for the period in respect of which the panel is to be used, the Registrar must take into account the number of names (if any) included in the panel in accordance with subclause (4)(b).
+
+(1B) Despite subclause (1), if there is an electronic selection of a name for the purposes of a panel compiled from the jury list, the Registrar must ensure that the name is excluded from the electronic selection of names for the purposes of any other panel compiled from that list.
+
 (2) The selection of names from the jury list must be made using a computer program that ensures random selection.
 
 (3) If for any reason electronic selection is impracticable, the procedure described in [rule 6](#DLM140687) may be used to select the names to go onto the provisional panel.
 
-(4) The provisional panel is the list of names selected, along with the address, occupation, and date of birth of each person whose name is on the list.
+(4) The provisional panel is—
+
+- (a) the list of names selected under this rule, along with the address, occupation, and date of birth of each person whose name is on that list; and
+- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address, occupation, and date of birth of each person whose name is on that list.
 
 <details><summary>Amendment history</summary>
 
 - Rule 7: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Rule 7(1A): inserted, on 4 October 2010, by [rule 6(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 7(1B): inserted, on 4 October 2010, by [rule 6(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 7(4): substituted, on 4 October 2010, by [rule 6(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -179,7 +203,7 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 <details><summary>Amendment history</summary>
 
 - Rule 8: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
-- Rule 8(3): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Rule 8(3): substituted, on 4 October 2010, by [rule 7](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126142) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -195,7 +219,13 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 *\[Revoked\]*
 
-### Attendance and excusal
+### Attendance, deferral, and excusal
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 4 October 2010, by [rule 8](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126143) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
 
 <a id="DLM141200"></a>
 
@@ -203,7 +233,7 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 (1) The Registrar shall summons each juror on the panel at least 10 clear days before the date on which the juror is required to attend the court.
 
-(2) Every such summons shall be in [form 1](#DLM141231) of Schedule 1.
+(2) Every such summons must be in [form 1](#DLM141231) of Schedule 1 unless it is a replacement jury summons issued in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act after a deferral of jury service, in which case it must be in [form 1A](#DLM3298257) of Schedule 1.
 
 (3) Service of a summons may be effected in any of the following ways:
 
@@ -215,34 +245,87 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 (5) Where service is effected by registered post, the summons shall, in the absence of evidence to the contrary, be deemed to have been served on the juror when the letter would have been delivered in the ordinary course of post; and in proving service it shall be sufficient to prove that the summons was properly addressed and posted.
 
+(6) Subclauses (1) and (3) to (5) apply to a replacement summons issued in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act after a period of deferral in the same way as they apply to any other summons issued under [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act.
+
+(7) Subclauses (3) to (5) apply to a written notice under [section 14C(1)(d)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act (that is, a written notice that a person is no longer liable to serve as a juror as a result of the summons in respect of which an application for deferral of jury service was made under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of the Act) in the same way as they apply to a summons issued under [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(2): substituted, on 4 October 2010, by [rule 9(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126144) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 10(6): added, on 4 October 2010, by [rule 9(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126144) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 10(7): added, on 4 October 2010, by [rule 9(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126144) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
+
 <a id="DLM141201"></a>
 
-#### 11 Excusal from jury service
+#### 11 Excusal from, or deferral of, jury service
 
-(1) Where any person summoned for jury service applies to the Registrar to be excused from service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act, the Registrar shall consider the matter and inform the applicant of the Registrar’s decision as soon as practicable.
+(1) The Registrar must consider the application promptly, and inform the applicant of the Registrar's decision as soon as practicable, if a person summoned for jury service applies to the Registrar to—
 
-(2) If the Registrar declines the application, the Registrar shall also inform the applicant of the applicant’s right of appeal against that decision under [section 15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+- (a) defer that person's jury service under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of the Act; or
+- (b) be excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
 
-(3) Where the applicant wishes to appeal, the applicant may—
+(2) Nothing in this rule limits or affects the Registrar's powers under [sections 14C(4)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) and [15(1B)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+
+(3) If the Registrar declines the application, the Registrar must inform the applicant promptly of the applicant's right of appeal against that decision under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act or, as the case requires, [section 15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+
+(4) If the applicant wishes to appeal, the applicant may—
 
 - (a) make oral submissions on the matter to a Judge; or
-- (b) require the Registrar to place a written application before a Judge, in which case the Registrar shall refer the document to a Judge as soon as practicable.
+- (b) require the Registrar to place a written application before a Judge, in which case the Registrar must refer the document to a Judge as soon as practicable.
 
-(4) When an appeal is determined, the Judge shall give or cause his or her decision to be given to the appellant in such manner as the Judge thinks fit.
+(5) When an appeal is determined, the Judge must give his or her decision, or cause his or her decision to be given, to the appellant promptly in any manner the Judge thinks fit.
 
-(5) Every person who is summoned for jury service shall, notwithstanding any application or appeal under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act and this rule, remain liable to attend at the appointed time unless informed by a Judge or the Registrar that he or she has been excused from jury service.
+(6) No summoned person's liability to attend at the appointed time, or liability to serve as a juror, is limited or affected by this rule or merely because the person has—
+
+- (a) made an application under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) or [15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act; or
+- (b) exercised a right of appeal under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) or [15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
 
 <a id="DLM141202"></a>
 
-#### 12 Registrar to keep record of jurors summoned or excused
+#### 12 Registrar to compile and keep record of jurors summoned
 
-The Registrar shall keep a record of the names of persons summoned for jury service, and of those excused from service, for a period of at least 2 years.
+(1) The Registrar must compile a record of every person summoned for jury service.
+
+(2) The record must include, for every person summoned for jury service,—
+
+- (a) the person's full name, address, occupation, and date of birth, and details of the summons:
+- (b) details, recorded in accordance with [section 14C(1)(a)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, of the exercise of the power under [section 14B(1)](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) to permit deferral of jury service in respect of the summons:
+- (c) details of any excusal from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act.
+
+(3) The Registrar must keep the record for at least 2 years after it was most recently compiled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 12: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
 
 <a id="DLM141203"></a>
 
 #### 13 Registrar to prepare jury cards
 
-The Registrar shall prepare a separate jury card in respect of each juror summoned for, and not excused from, jury service, and shall place the cards in a suitable receptacle, to be known as the principal ballot box.
+(1) This rule applies to a juror at any time if at that time the juror—
+
+- (a) has been summoned for jury service; and
+- (b) has not been permitted to defer his or her jury service under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of the Act; and
+- (c) has not been excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act; and
+- (d) has not had his or her summons discharged under [section 16AA](../../../act/public/1981/23-juries-act-1981.md#DLM44810) of the Act.
+
+(2) The Registrar must prepare a separate jury card in respect of each juror to whom this rule applies and place the cards in a suitable receptacle, to be known as the principal ballot box.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
 
 <a id="DLM141204"></a>
 
@@ -307,9 +390,18 @@ The jury cards balloted in accordance with [rule 15(1)](#DLM141206) or [rule 18(
 
 <a id="DLM141213"></a>
 
-#### 22 Swearing of jurors
+#### 22 Form and manner of juror's oath or affirmation
 
-The persons who constitute the jury shall be sworn in open court in [form 2](#DLM141233) of Schedule 1.
+The juror's oath (or affirmation) must be—
+
+- (a) in [form 2](#DLM141233) of Schedule 1; and
+- (b) taken (or made) in open court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 22: substituted, on 4 October 2010, by [rule 11](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126148) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
 
 <a id="DLM141214"></a>
 
@@ -321,12 +413,15 @@ The cards of the persons who constitute the jury shall be kept apart until the j
 
 #### 24 Prescription and supply of information to accompany jury summons
 
-Notwithstanding anything in [rule 10](#DLM141200), the Secretary for Justice, may from time to time prescribe such information as is considered necessary or desirable for the purposes of the Act and these rules to be printed on or delivered with every summons served under that rule; but the service of any such summons shall not be deemed ineffectual merely because any such information so prescribed was not printed on or delivered with the summons.
+(1) The chief executive of the Ministry of Justice may from time to time prescribe information necessary or desirable for the purposes of the Act and these rules to be printed on or delivered with every summons served under [rule 10](#DLM141200).
+
+(2) However, the service of a summons to be served under [rule 10](#DLM141200) must not be treated as ineffectual merely because any information so prescribed was not printed on or delivered with the summons.
+
+(3) This rule overrides [rule 10](#DLM141200).
 
 <details><summary>Amendment history</summary>
 
-- Rule 24: substituted, on 1 July 1995, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Rule 24: amended, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Rule 24: substituted, on 4 October 2010, by [rule 12](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126150) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -401,7 +496,7 @@ During any trial, the Registrar shall provide the jurors with such accommodation
   - (i) has to attend the court for more than 3 hours; and
   - (ii) has to attend after 9 pm.
 
-(3) In a particular case, the chief executive of the Ministry of Justice may increase a sum otherwise payable under subclause (1) or subclause (2) if satisfied that exceptional circumstances make it desirable to do so.
+(3) The chief executive of the Ministry of Justice may, if satisfied in a particular case that it is desirable to do so, increase a sum otherwise payable under subclause (1) or (2).
 
 (4) The following expenses are payable to a juror for travelling from home to attend the court when duly summoned, or returning home after attending the court when duly summoned:
 
@@ -431,6 +526,7 @@ During any trial, the Registrar shall provide the jurors with such accommodation
 <details><summary>Amendment history</summary>
 
 - Rule 28: substituted, on 13 September 2004, by [rule 3](../2004/233-jury-amendment-rules-2004.md#DLM276714) of the Jury Amendment Rules 2004 (SR 2004/233).
+- Rule 28(3): substituted, on 4 October 2010, by [rule 13](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126152) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -462,29 +558,67 @@ The fees fixed by these rules are inclusive of goods and services tax under the 
 
 ### 1 Jury summons
 
-[r 10(2)](#DLM141200)
+[r 10(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118)
 
-Date:
+[Section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801), Juries Act 1981
 
-###### To \[*name and address*\]
-
-###### **Jury summons**
+**To** \[*full name, address*\]
 
 Your name has been randomly selected from the jury list. You are therefore required to attend for jury service—
 
-- at: \[*name and address of court*\]
-- on: \[*day and date*\]
-- at: \[*time*\]
+**at** \[*name and address of court*\]
 
-and for the rest of that week, if required, at the same place and time.
+**on** \[*day and date*\]
 
-If you do not attend you may be liable to a fine under the [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md#DLM44098), unless you have been excused from attending.
+**at** \[*time*\].
 
-\_\_\_\_ <br>Registrar
+You must also attend for the rest of that week, if required, at the same place and time. If sworn to try a case that continues beyond the end of that week, you must continue to serve until the case is determined or you are discharged by the court.
+
+If you fail to attend as required, or refuse or neglect to serve, you may be liable under the [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md#DLM44098) to a fine of up to $1,000, or to arrest to secure your attendance. You may, however, apply to have this summons discharged, or to be permitted to defer your jury service, or to be excused from jury service.
+
+Date:
+
+Signature:
+
+(Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 1: substituted, on 30 July 2000, by [rule 4](../2000/100-jury-amendment-rules-2000.md#DLM5108) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Schedule 1 form 1: substituted, on 4 October 2010, by [rule 14](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126116) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+
+</details>
+
+<a id="DLM3298257"></a>
+
+### 1A Replacement jury summons
+
+[r 10(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118)
+
+[Sections 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) and [14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212), Juries Act 1981
+
+**To** \[*full name, address*\]
+
+On \[*date*\] you were summoned to attend for jury service because your name was randomly selected from the jury list. On \[*date*\], your attendance for jury service was deferred until a time within the period \[*state start and end dates of period specified under [section 14B(1)(b)](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of Act*\]. Your details were included in a later jury panel compiled at a time that has enabled you to be summoned for jury service within that period. You are therefore required to attend for jury service—
+
+**at** \[*name and address of court*\]
+
+**on** \[*day and date within that period*\]
+
+**at** \[*time*\].
+
+You must also attend for the rest of that week, if required, at the same place and time. If sworn to try a case that continues beyond the end of that week, you must continue to serve until the case is determined or you are discharged by the court.
+
+If you fail to attend as required, or refuse or neglect to serve, you may be liable under the [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md#DLM44098) to a fine of up to $1,000, or to arrest to secure your attendance. You may, however, apply to have this summons discharged, or to be excused from jury service.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1A: inserted, on 4 October 2010, by [rule 14](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126116) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
 
@@ -540,7 +674,7 @@ Date of notification in *Gazette*: 6 September 1990.
 
 ### 1 General
 
-This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 13 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 4 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -581,9 +715,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Jury Amendment Rules 2004](../2004/233-jury-amendment-rules-2004.md#DLM276707) (SR 2004/233)
+[Jury (Deferral of Jury Service) Amendment Rules 2010](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126129) (SR 2010/230)
 
-State Sector Amendment Act 2003 (2003 No 41): [sections 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+[Jury Amendment Rules 2004](../2004/233-jury-amendment-rules-2004.md#DLM276707) (SR 2004/233)
 
 [Jury Amendment Rules 2000](../2000/100-jury-amendment-rules-2000.md#DLM4992) (SR 2000/100)
 
