@@ -9,11 +9,23 @@ assent: "2001-09-26"
 
 # Juries Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/69-juries-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/69-juries-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/69-juries-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/69-juries-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/69/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2010
 
 **Assent:** 26 September 2001
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Justice and the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- Juries Amendment Act 2001: repealed, on 4 October 2010, by [section 4(5)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -72,8 +84,18 @@ Section [16A](../1981/23-juries-act-1981.md#DLM44812) of the principal Act is am
 
 (4) Nothing in this Act affects the validity of a summons that was issued under the principal Act before the commencement of this Act, and is intended to continue to have effect after that date.
 
-**Legislative history**
+**Notes**
 
-20 September 2001 Divided from Statutes Amendment Bill (Bill 97-2), third reading
+### 1 General
 
-26 September 2001 Royal assent
+This is an eprint of the Juries Amendment Act 2001. The eprint incorporates all the amendments to the Act as at 4 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2010.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Juries Amendment Act 2008 (2008 No 40): [section 4(5)](../2008/40-juries-amendment-act-2008.md#DLM1379214)
