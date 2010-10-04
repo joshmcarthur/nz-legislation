@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 4 October 2010
 
 **Assent:** 3 September 1981
 
@@ -112,20 +112,21 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 
 #### 5 Jury districts
 
-(1) For every city or town (in this section referred to as a **court town**) at which sittings of the High Court are held there shall be a jury district.
+(1) For every city or town (in this section referred to as a **court town**) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
 
 (2) For every city or town (in this section also referred to as a **court town**) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a **District Court jury district**).
 
-(3) Except as provided in subsections (3A) and (4), every jury district shall include all places within 30 kilometres by the most practicable route from the courthouse in the court town in which jury trials may be held.
+(3) Every jury district comprises every place that is within—
 
-(3A) The District Court jury district for Kaikohe includes all places within 45 kilometres by the most practicable route from the courthouse in Kaikohe.
+- (a) 45 km by the most practicable route from the courthouse in the court town in which jury trials may be held; and
+- (b) any boundary of the district that is declared by the Governor-General by a notice under subsection (4).
 
-(4) Where, by virtue of subsection (3), or subsection (3) and subsection (3A), any place would be in 2 or more District Court jury districts, the boundaries of each such district shall be declared by the Governor-General, by notice in the *Gazette* given on the advice of the Minister of the Crown who is responsible for the Ministry of Justice, in such a way as to ensure that—
+(3A) *\[Repealed\]*
 
-- (a) no place is included in 2 or more District Court jury districts; and
-- (b) no place included in a District Court jury district for a court town is,—
-  - (i) in the case of Kaikohe, more than 45 kilometres by the most practicable route from the courthouse in Kaikohe; and
-  - (ii) in the case of any other court town, more than 30 kilometres by the most practicable route from the courthouse in that town.
+(4) If, by virtue of subsection (3), a place would be in 2 or more jury districts (both or all of which are High Court jury districts, or both or all of which are District Court jury districts), the boundaries of each of those districts must be declared by the Governor-General, by notice in the *Gazette* given on the advice of the Minister of the Crown who is responsible for the Ministry of Justice, in such a way as to ensure that—
+
+- (a) no place is included in 2 or more jury districts; and
+- (b) no place included in a jury district for a court town is more than 45 km by the most practicable route from the courthouse in that town.
 
 (5) In considering what advice he should give for the purposes of subsection (4) in respect of any place to which that subsection applies, the Minister of the Crown who is responsible for the Ministry of Justice shall have regard to—
 
@@ -137,12 +138,10 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 
 <details><summary>Amendment history</summary>
 
-- Section 5(3): amended, on 1 January 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) of the Juries Amendment Act 2001 (2001 No 69).
-- Section 5(3A): inserted, on 1 January 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) of the Juries Amendment Act 2001 (2001 No 69).
-- Section 5(4): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 5(4): amended, on 1 January 2002, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) of the Juries Amendment Act 2001 (2001 No 69).
-- Section 5(4): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 5(4)(b): substituted, on 1 January 2002, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) of the Juries Amendment Act 2001 (2001 No 69).
+- Section 5(1): amended, on 4 October 2010, by [section 4(1AA)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3): substituted, on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3A): repealed, on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(4): substituted, on 4 October 2010, by [section 4(3)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -322,7 +321,7 @@ A jury list remains current until it is replaced by a new list provided by the C
 - (b) disqualified according to [section 7](#DLM44671); or
 - (c) not to serve on any jury according to [section 8](#DLM44673); or
 - (d) otherwise prevented or excused from serving on a jury by this Act or by order of a Judge; or
-- (da) an applicant for deferral of jury service, under section 14B, whose application has been accepted but who has not yet been issued with a replacement summons under section 14C(1)(d); or
+- (da) an applicant for deferral of jury service, under [section 14B](#DLM3297211), whose application has been accepted but who has not yet been issued with a replacement summons under [section 14C(1)(d)](#DLM3297212); or
 - (e) dead.
 
 (2) In exercising the power to amend the jury list, the Registrar may act on his or her own knowledge, or on such evidence as he or she considers satisfactory.
@@ -344,13 +343,24 @@ A jury list remains current until it is replaced by a new list provided by the C
 
 (3) Every person who is summoned for jury service shall be liable to serve until the end of the week for which that person was summoned.
 
-(4) Every juror who is sworn to try a case that continues beyond the end of the week for which the juror was summoned shall be bound to continue to serve until the determination of the case or until lawfully discharged by the court.
+(3A) Subsection (3) does not apply to a person who is summoned for jury service if—
+
+- (a) the Registrar has, following an application under [section 14B](#DLM3297211), permitted the person to defer that person's jury service and—
+  - (i) the person is summoned under a replacement summons issued under [section 14C(1)(c)](#DLM3297212) (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
+  - (ii) the Registrar has served on the person a written notice under [section 14C(1)(d)](#DLM3297212) (in which case the person is no longer liable to serve as a juror as a result of the summons in respect of which the application under [section 14B](#DLM3297211) was made); or
+- (b) the Registrar has, under [section 15](#DLM44805), excused the person from jury service; or
+- (c) a Judge has, under [section 16](#DLM44808), excused the person from jury service; or
+- (d) a Judge has, under [section 16AA](#DLM44810), discharged the summons of the person.
+
+(4) Despite subsections (3) and (3A), every juror who is sworn to try a case that continues beyond the end of the week for which the juror was summoned shall be bound to continue to serve until the determination of the case or until lawfully discharged by the court.
 
 1908 No 90 ss 63–69, 95, 96, 100, 112–114; 1925 No 19 s 3; 1951 No 39 s 4(3); 1960 No 115 s 3(1); 1963 No 141 s 6(1); 1976 No 48 ss 5, 6; 1977 No 32 [s 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): substituted, on 30 July 2000, by [section 8](../2000/2-juries-amendment-act-2000.md#DLM53432) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 13(3A): inserted, on 4 October 2010, by [section 11(2)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(4): amended, on 4 October 2010, by [section 11(3)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -422,17 +432,72 @@ A jury list remains current until it is replaced by a new list provided by the C
 
 </details>
 
+<a id="DLM3297211"></a>
+
+#### 14B Deferral of jury service
+
+(1) The Registrar may permit a person summoned to attend as a juror on an occasion to defer that person's attendance to serve as a juror to a time within a period that—
+
+- (a) starts at least 8 weeks, and ends no later than 1 year, after the date on which the person is required to attend under the summons; and
+- (b) is specified by the Registrar but lasts for at least 1 month; and
+- (c) the person has indicated would be a more convenient period for the commencement of any jury service of that person that may result from the person having been summoned to attend as a juror.
+
+(2) However, the Registrar may exercise that power—
+
+- (a) only in respect of a summons that is not a replacement summons under [section 14C(1)(d)](#DLM3297212); and
+- (b) only once for each summons of that kind; and
+- (c) only if satisfied, on a written application for the purpose made by or on behalf of that person, that, because of 1 or more matters specified in subsection (3), attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
+
+(3) The matters referred to in subsection (2)(c) (and in [section 15(1A)(a) and (c)](#DLM44805)) are—
+
+- (a) the nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business:
+- (b) that person's disability:
+- (c) that person's state of health, or family commitments, or other personal circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 14B: inserted, on 4 October 2010, by [section 11(1)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+<a id="DLM3297212"></a>
+
+#### 14C Further provisions relating to deferral of jury service
+
+(1) After accepting an application under [section 14B](#DLM3297211), the Registrar must—
+
+- (a) promptly record in some way the exercise of the power of deferral in respect of the summons in relation to which the application under [section 14B](#DLM3297211) was made; and
+- (b) promptly delete the person's details from the panel that was—
+  - (i) compiled under [section 13(1)](#DLM44801); and
+  - (ii) the basis of the issue of that summons; and
+- (c) if a later panel is compiled under [section 13(1)](#DLM44801) because jury trials are to be held in the court and that later panel is so compiled at a time that enables the person to be summoned for jury service at a time within the period specified for the person under [section 14B(1)(b)](#DLM3297211), ensure the person's details are included, in accordance with the jury rules, in that later panel and promptly issue under section 13(1), and on the basis of that later panel, a replacement summons that states a time within that period; and
+- (d) if satisfied that no jury trials are to be held in the court during the period specified for the person under [section 14B(1)(b)](#DLM3297211) and therefore that it is unnecessary to compile under [section 13(1)](#DLM44801) a later panel at a time that would enable the person to be summoned to attend for jury service at a time within that period, promptly serve on the person, in accordance with the jury rules, written notice that the person is no longer liable to serve as a juror as a result of the summons in relation to which the application under section 14B was made.
+
+(2) If the Registrar declines an application under [section 14B](#DLM3297211), the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
+
+(3) The acceptance of an application under [section 14B](#DLM3297211) in respect of a summons does not prevent an application under [section 15](#DLM44805) or [16](#DLM44808) in respect of a replacement summons under subsection (1)(d) of this section.
+
+(4) The Registrar may, if the Registrar thinks fit, treat an application under [section 14B](#DLM3297211) as if it were an application for excusal under [section 15(1)](#DLM44805) and, if the Registrar does so, the application must be determined accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 14C: inserted, on 4 October 2010, by [section 11(1)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
 <a id="DLM44805"></a>
 
 #### 15 Registrar may excuse from jury service
 
-(1) If the Registrar is satisfied, on written application made to him by or on behalf of any person summoned to attend as a juror on any occasion, that, because of—
+(1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion.
 
-- (a) the nature of that person’s occupation or business, or of any special and pressing commitment arising in the course of that person’s occupation or business; or
-- (aa) that person’s disability; or
-- (b) that person’s state of health, or family commitments, or other personal circumstances,—
+(1A) However, the Registrar may exercise that power only if satisfied, on a written application for the purpose made by or on behalf of that person, that,—
 
-attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, or to any other person, or to the general public, the Registrar may excuse that person from attending on that occasion.
+- (a) because of 1 or more matters specified in [section 14B(3)](#DLM3297211), attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public; and
+- (b) in the circumstances, a deferral of jury service under [section 14B](#DLM3297211) is not reasonably practicable; and
+- (c) because of 1 or more matters specified in [section 14B(3)](#DLM3297211), that person would not, if required to attend as a juror on that occasion, be able to perform a juror's duties satisfactorily.
+
+(1B) The Registrar may, if the Registrar thinks fit, treat an application under this section as if it were an application for deferral under [section 14B](#DLM3297211) and, if the Registrar does so, the application must be determined accordingly.
 
 (2) A person summoned to attend as a juror on any occasion shall, on application to the Registrar, be excused by the Registrar from attending on that occasion if that person—
 
@@ -441,17 +506,20 @@ attendance on that occasion would cause or result in undue hardship or serious i
 - (b) has served, or (having been summoned) has attended for service, as a juror at any time within the preceding period of 2 years; or
 - (c) has been excused from jury service for a period that has not yet expired.
 
-(3) In respect of any application under this section, the Registrar may require such evidence in support as he may reasonably think necessary to determine the application.
+(3) In respect of any application under this section, the Registrar may require such evidence in support as the Registrar may reasonably think necessary to determine the application.
 
-(4) If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which he is summoned to appear.
+(4) If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
 1908 No 90 s 96A; 1959 No 39 s 4(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1)(aa): inserted, on 30 July 2000, by [section 9(1)](../2000/2-juries-amendment-act-2000.md#DLM53433) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 15(1)(aa): amended, on 10 September 2008, by [section 5(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 15(1): substituted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1A): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1B): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2)(aa): inserted, on 30 July 2000, by [section 9(2)](../2000/2-juries-amendment-act-2000.md#DLM53433) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 15(3): amended, on 4 October 2010, by [section 12(3)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(4): amended, on 4 October 2010, by [section 12(4)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -461,13 +529,14 @@ attendance on that occasion would cause or result in undue hardship or serious i
 
 A Judge, on application made to him by or on behalf of any person summoned to attend as a juror on any occasion in the court in which the Judge sits, may excuse that person from attending on that occasion—
 
-- (a) on any ground on which the Registrar could have excused that person under [section 15](#DLM44805), whether or not the Registrar had declined to excuse that person under that section:
+- (a) on any ground on which the Registrar could have excused that person under [section 15](#DLM44805), whether or not the Registrar had declined to excuse that person under that section or to permit that person to defer jury service under [section 14B](#DLM3297211):
 - (b) where the panel has been compiled in respect of 1 trial only, if the Judge is satisfied that the person is personally concerned in the facts of the case, or is closely connected with one of the parties or with one of the prospective witnesses:
 - (c) if the Judge is satisfied that the person objects to jury service on grounds of conscience, whether or not of a religious character.
 
 <details><summary>Amendment history</summary>
 
 - Section 16(a): substituted, on 17 December 1985, by section 2 of the Juries Amendment Act 1985 (1985 No 181).
+- Section 16(a): amended, on 4 October 2010, by [section 11(4)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -505,15 +574,12 @@ A Judge, on application made to him by or on behalf of any person summoned to at
 
 (2) Where, in any case to which subsection (1) applies, the jurors have already been summoned, the Registrar shall issue fresh summonses unless the Judge considers that it would be impracticable to do so and instructs the Registrar accordingly.
 
-(3) No person is required to attend for jury service at the new venue if that venue is outside the jury district and is,—
-
-- (a) in the case of the District Court jury district for Kaikohe, more than 45 kilometres by the most practicable route from that person’s place of residence; or
-- (b) in the case of any other jury district, more than 30 kilometres by the most practicable route from that person’s place of residence.
+(3) No person is required to attend for jury service at the new venue if that venue is outside the jury district and is more than 45 km by the most practicable route from that person's place of residence.
 
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 17 December 1982, by section 2 of the Juries Amendment Act 1982 (1982 No 174).
-- Section 16A(3): substituted, on 1 January 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) of the Juries Amendment Act 2001 (2001 No 69).
+- Section 16A(3): substituted, on 4 October 2010, by [section 4(4)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -1056,7 +1122,10 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
   - (i) the form or forms to be used to summons jurors:
   - (ii) the method or methods of service of summonses:
   - (iii) the minimum period of notice that must be given in a summons:
-- (d) prescribing the method or methods by which a person who has been summoned can apply to be excused from attendance:
+- (d) prescribing the method or methods by which either or both of the following applications can be made:
+  - (i) an application under [section 14B](#DLM3297211) for deferral of jury service:
+  - (ii) an application under [section 15](#DLM44805) or [16](#DLM44808) to be excused from jury service:
+- (da) prescribing the method or methods of service for a written notice under [section 14C(1)(d)](#DLM3297212):
 - (e) requiring a record to be kept of all jurors who are summoned to attend the court; and prescribing the form and manner in which that record is to be compiled:
 - (f) prescribing the method, methods, or the specifications of the method, for selecting a jury:
 - (fa) prescribing the manner in which challenges are to be made and dealt with:
@@ -1083,7 +1152,8 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 - Section 35(1)(a): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(b): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(c): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(d): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(d): substituted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(da): inserted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(e): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(f): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(fa): inserted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
@@ -1220,15 +1290,38 @@ see section 2
 
 #### 1 Title
 
-This Act is the Juries Amendment Act 2008.
+This Act is the [Juries Amendment Act 2008](../2008/40-juries-amendment-act-2008.md#DLM1379202).
 
 <a id="DLM1782682"></a>
 
 #### 2 Commencement
 
-(1) This Act (except [sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248)) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
+(1) This Act (except sections 4, 11, 12, and 19) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
 
-(2) [Sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+(2) Sections 4, 11, 12, and 19 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 19 brought into force, on 29 June 2009, by the [Juries Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md#DLM1986400) (SR 2009/129).
+- Section 2(2): sections 4, 11, and 12 brought into force, on 4 October 2010, by the [Juries Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/229-juries-amendment-act-2008-commencement-order-2010.md#DLM3124614) (SR 2010/229).
+
+</details>
+
+<a id="DLM3298000"></a>
+
+#### 5 Transitional provision
+
+(1) For the following purposes the amendments made by section 4 must be treated as if they are in force on and after the date that is 6 months before the date (the **commencement**) on which section 4 came into force:
+
+- (a) the constitution of jury districts for use on and after the commencement:
+- (b) the preparation of new jury lists for use on and after the commencement.
+
+(2) Nothing in section 4 affects the validity of any of the following:
+
+- (a) a jury list or jury panel that was prepared and in use immediately before the commencement:
+- (b) the composition of any jury that was constituted before the commencement and continued to serve on or after that date:
+- (c) the composition of any jury that was constituted after the commencement from a jury list that was prepared and in use immediately before that date:
+- (d) a summons that was issued under the principal Act before the commencement, and is intended to continue to have effect on or after that date.
 
 <a id="DLM1782683"></a>
 
@@ -1236,15 +1329,15 @@ This Act is the Juries Amendment Act 2008.
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) This section and [16](../2008/40-juries-amendment-act-2008.md#DLM1379238) (amendments and repeals consequential on new [sections 22 to 22C](#DLM44822) substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
+(2) This section and 16 (amendments and repeals consequential on new sections 22 to 22C substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 4 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1254,7 +1347,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
