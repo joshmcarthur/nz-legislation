@@ -9,13 +9,17 @@ assent: "2000-02-29"
 
 # Juries Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/2-juries-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/2-juries-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/2-juries-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/2-juries-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/2-juries-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/2-juries-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/2/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2010
 
 **Assent:** 29 February 2000
 
-This Act is administered in the Ministry of Justice and the Department for Courts.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice and the Department for Courts.
 
 <a id="DLM53415"></a>
 
@@ -147,13 +151,17 @@ Section [13](../1981/23-juries-act-1981.md#DLM44801) of the principal Act is ame
 
 #### 9 Registrar may excuse from jury service
 
-(1) Section [15(1)](../1981/23-juries-act-1981.md#DLM44805) of the principal Act is amended by inserting, after paragraph [(a)](../1981/23-juries-act-1981.md#DLM44805), the following paragraph:
-
-> - (aa) that person's physical disability; or.
+(1) *\[Repealed\]*
 
 (2) Section [15(2)](../1981/23-juries-act-1981.md#DLM44805) of the principal Act is amended by inserting, after paragraph [(a)](../1981/23-juries-act-1981.md#DLM44805), the following paragraph:
 
 > - (aa) is of or over the age of 65; or.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): repealed, on 4 October 2010, by [section 12(2)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
 
 <a id="DLM53434"></a>
 
@@ -268,18 +276,18 @@ The following provisions are consequentially repealed:
 
 (3) The validity of a summons that is issued under the principal Act before the commencement of this Act, and is intended to continue to have effect after that date, is not affected by anything in this Act.
 
-**Legislative history**
+**Notes**
 
-27 November 1997 Introduction and first reading (Bill 94 - 1)
+### 1 General
 
-9 December 1997 Second reading and referral to Justice and Law Reform Committee
+This is an eprint of the Juries Amendment Act 2000. The eprint incorporates all the amendments to the Act as at 4 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-6 July 1998 Reported from Justice and Law Reform Committee (Bill 94 - 2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-30 July 1998 Consideration of report
+### 2 About this eprint
 
-22 February 2000 Committee of the whole House (Bill 94 - 3)
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-23 February 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-29 February 2000 Royal assent
+Juries Amendment Act 2008 (2008 No 40): [section 12(2)](../2008/40-juries-amendment-act-2008.md#DLM1379229)
