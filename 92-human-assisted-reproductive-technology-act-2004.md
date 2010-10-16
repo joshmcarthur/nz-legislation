@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2010-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 16 October 2010
 
 **Assent:** 21 November 2004
 
@@ -33,7 +33,7 @@ This Act is the Human Assisted Reproductive Technology Act 2004.
 
 #### 2 Commencement
 
-(1) Part 1, [subpart 1](#DLM319309) of Part 2, the provisions of [section 67](#DLM319397) (other than subsection (2)(c)(ii) to (v)), [sections 68 to 75](#DLM319398), the provisions of [section 76(1)](#DLM319807), [sections 77](#DLM319808), [79 to 85](#DLM319816), and [87](#DLM319830), and [Schedules 1](#DLM319832) and [2](#DLM319833) come into force on the day after the date on which this Act receives the Royal assent.
+(1) [Part 1](#DLM319246), [subpart 1](#DLM319309) of Part 2, the provisions of [section 67](#DLM319397) (other than subsection (2)(c)(ii) to (v)), [sections 68 to 75](#DLM319398), the provisions of [section 76(1)](#DLM319807), [sections 77](#DLM319808), [79 to 85](#DLM319816), and [87](#DLM319830), and [Schedules 1](#DLM319832) and [2](#DLM319833) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on the expiry of 9 months after the date on which it receives the Royal assent.
 
@@ -81,9 +81,9 @@ In this Act, unless the context otherwise requires,—
 **assisted reproductive procedure** or **procedure**—
 
 - (a) means a procedure performed for the purpose of assisting human reproduction that involves—
-  - (i) the creation of an in vitro human embryo; or
-  - (ii) the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
-  - (iii) the use of cells derived from an in vitro human embryo; or
+  - (i) the creation of an *in vitro* human embryo; or
+  - (ii) the storage, manipulation, or use of an *in vitro* human gamete or an *in vitro* human embryo; or
+  - (iii) the use of cells derived from an *in vitro* human embryo; or
   - (iv) the implantation into a human being of human gametes or human embryos; but
 - (b) does not include an established procedure
 
@@ -96,9 +96,9 @@ In this Act, unless the context otherwise requires,—
 
 **Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**donated cell** means the whole or part of an in vitro human gamete or other in vitro human cell that is donated for reproductive purposes
+**donated cell** means the whole or part of an *in vitro* human gamete or other *in vitro* human cell that is donated for reproductive purposes
 
-**donated embryo** means an in vitro human embryo that is donated for reproductive purposes
+**donated embryo** means an *in vitro* human embryo that is donated for reproductive purposes
 
 **donor** means a person from whose cells a donated embryo is formed or from whose body a donated cell is derived; and,—
 
@@ -209,7 +209,7 @@ This Act binds the Crown.
 
 (1) Every person commits an offence who takes an action described in [Schedule 1](#DLM319832).
 
-(2) Every person commits an offence who, knowing that an in vitro gamete, an in vitro embryo or an in vitro foetus, or an in vitro being has been formed by an action described in [Schedule 1](#DLM319832), imports into, or exports from, New Zealand that in vitro gamete, in vitro embryo, in vitro foetus, or in vitro being.
+(2) Every person commits an offence who, knowing that an *in vitro* gamete, an *in vitro* embryo or an *in vitro* foetus, or an *in vitro* being has been formed by an action described in [Schedule 1](#DLM319832), imports into, or exports from, New Zealand that *in vitro* gamete, *in vitro* embryo, *in vitro* foetus, or *in vitro* being.
 
 (3) Every person commits an offence who, knowing that a gamete, an embryo or foetus, or a being has been formed by an action described in [Schedule 1](#DLM319832), possesses, without reasonable excuse, that gamete, embryo, foetus, or being.
 
@@ -217,9 +217,9 @@ This Act binds the Crown.
 
 <a id="DLM319311"></a>
 
-#### 9 Duty to stop development of in vitro human or hybrid embryos
+#### 9 Duty to stop development of *in vitro* human or hybrid embryos
 
-(1) This section applies to an in vitro human embryo or an in vitro hybrid embryo that has been artificially formed (whether in New Zealand or elsewhere).
+(1) This section applies to an *in vitro* human embryo or an *in vitro* hybrid embryo that has been artificially formed (whether in New Zealand or elsewhere).
 
 (2) Every person commits an offence who, knowing that the embryo has been developing after the specified day, intentionally—
 
@@ -243,14 +243,147 @@ This Act binds the Crown.
 
 <a id="DLM319313"></a>
 
-#### 10 Human in vitro embryos and human in vitro gametes not to be stored for more than 10 years
+#### 10 Restriction and prohibition on further storage of human *in vitro* embryos and human *in vitro* gametes stored for applicable period (10 years and extensions)
 
-(1) No person may keep a human in vitro gamete or a human in vitro embryo (being an embryo whose development has been suspended) that has been stored for more than—
+(1) This section restricts then prohibits storage, manipulation, and use of a human *in vitro* gamete or a human *in vitro* embryo (being an embryo whose development has been suspended) that has been stored for the applicable period.
 
-- (a) a period of 10 years; or
-- (b) if the ethics committee has, before the expiry of that period of 10 years, approved a longer period in respect of the gamete or embryo, the longer period approved by the ethics committee.
+(2) For a 6-month period starting with the expiry of the applicable period, any person may store for disposal or dispose of, but no person may in any other way store, manipulate, or use, the gamete or embryo.
 
-(2) Every person commits an offence who contravenes this section and is liable on summary conviction to a fine not exceeding $20,000.
+(3) After that 6-month period, no person may for any purpose store, manipulate, or use the gamete or embryo.
+
+(4) **Applicable period**, in this section and [sections 10A to 10D](#DLM3314009), and in relation to the gamete or embryo, means—
+
+- (a) a period of 10 years starting when storage of the gamete or embryo began; or
+- (b) if the ethics committee has, under [section 10A](#DLM3314009), approved in respect of the gamete or embryo 1 or more extensions, means that 10-year period and all of those extensions.
+
+(5) In calculating, for the purposes only of this section, the period for which a human *in vitro* gamete or a human *in vitro* embryo has been stored, any storage of that gamete or embryo before 22 November 2004 must be disregarded.
+
+(6) In calculating, for the purposes only of this section, the period for which a human *in vitro* embryo has been stored, that period must be treated as including any storage on or after 22 November 2004 of the only stored, or the (or any one of the) longest stored, human *in vitro* gamete or gametes (if any) used in that embryo's creation.
+
+(7) In calculating, for the purposes only of this section, whether a gamete or embryo has been stored for the applicable period, storage of that gamete or embryo, or of a gamete used in creating that embryo, must be included even if it occurred outside New Zealand.
+
+(8) This section is not limited by, and does not limit, provisions of [subpart 2](#DLM319320) of this Part that apply to storage—
+
+- (a) of an *in vitro* human gamete or an *in vitro* human embryo; and
+- (b) that is, or is part of, any assisted reproductive procedure or human reproductive research.
+
+(9) Every person commits an offence who contravenes this section and is liable on summary conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by [section 5](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
+
+<a id="DLM3314009"></a>
+
+#### 10A Ethics committee may approve extensions
+
+(1) The ethics committee may from time to time, before the applicable period expires and on a written application for the purpose, approve in respect of the gamete or embryo 1 or more extensions to the applicable period.
+
+(2) An approval given under this section in respect of storage of the only stored, or the (or any one of the) longest stored, gamete or gametes used in the creation of an embryo also applies to any storage of that embryo.
+
+(3) [Sections 29](#DLM319339) and [30](#DLM319340) apply (without limitation) to, and to the giving, changing, or cancelling in accordance with [sections 10B to 10D](#DLM3314010) of, an approval under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 16 October 2010, by [section 6](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019502) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
+
+<a id="DLM3314010"></a>
+
+#### 10B Giving of approval under section 10A
+
+(1) The ethics committee may give an approval under [section 10A](#DLM3314009) (in this section and [sections 10C and 10D](#DLM3314012) called an **approval**) only if—
+
+- (a) the giving of approvals under [section 10A](#DLM3314009) is covered in relevant guidelines issued by the advisory committee; and
+- (b) the ethics committee is satisfied that the approval is consistent with relevant guidelines issued and relevant advice given by the advisory committee.
+
+(2) If relevant new information becomes available, the ethics committee may, for any reason that it considers appropriate, reconsider an application—
+
+- (a) for an approval; and
+- (b) that it has previously declined.
+
+(3) The ethics committee may give an approval subject to any conditions it thinks fit to impose.
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: inserted, on 16 October 2010, by [section 6](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019502) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
+
+<a id="DLM3314012"></a>
+
+#### 10C Changing of approval under section 10A
+
+(1) The ethics committee may change an approval only if—
+
+- (a) the changing of approvals under [section 10A](#DLM3314009) is covered in relevant guidelines issued by the advisory committee; and
+- (b) the ethics committee is satisfied that the changing of the approval is consistent with relevant guidelines issued and relevant advice given by the advisory committee.
+
+(2) The ethics committee may change an approval in 1 or more of the following respects:
+
+- (a) by varying a condition previously imposed on the approval:
+- (b) by revoking a condition previously imposed on the approval:
+- (c) by imposing 1 or more new conditions on the approval.
+
+(3) The ethics committee may change the approval on its own initiative only if it is satisfied that the change is necessary—
+
+- (a) to ensure consistency with this Act or relevant guidelines issued or relevant advice given by the advisory committee before or after the date on which the approval was given; or
+- (b) to correct an error or omission made by the ethics committee.
+
+(4) The ethics committee may not change the approval on its own initiative unless it has first—
+
+- (a) informed the person storing the gamete or embryo under the approval concerned why it is considering the change; and
+- (b) given that person a reasonable time to make written submissions and be heard on the question, either personally or by that person's representative; and
+- (c) considered any submissions made in that time.
+
+(5) The ethics committee may change the approval at the request of the person storing the gamete or embryo under the approval if it is satisfied that the change is consistent with relevant guidelines issued or relevant advice given by the advisory committee before or after the date on which the approval was given.
+
+<details><summary>Amendment history</summary>
+
+- Section 10C: inserted, on 16 October 2010, by [section 6](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019502) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
+
+<a id="DLM3314013"></a>
+
+#### 10D Cancellation of approval under section 10A
+
+(1) The ethics committee may cancel an approval only if—
+
+- (a) the cancellation of approvals under [section 10A](#DLM3314009) is covered in relevant guidelines issued by the advisory committee; and
+- (b) the ethics committee is satisfied that the cancellation is consistent with relevant guidelines issued and relevant advice given by the advisory committee.
+
+(2) The ethics committee may cancel an approval, in whole or in part, if it is satisfied—
+
+- (a) that 1 or more conditions stated in the approval have been breached; or
+- (b) that the storage of the gamete or embryo undertaken, or purportedly undertaken, under the approval—
+  - (i) is inconsistent with any relevant guidelines issued or any relevant advice given by the advisory committee on or before or after the date on which the approval was given; or
+  - (ii) is inconsistent with the description set out in the application in which the approval was sought; or
+  - (iii) breaches or has breached this Act; or
+- (c) that, since giving the approval, the ethics committee has become aware that the storage of the gamete or embryo to which the approval relates poses a serious risk to human health and safety.
+
+(3) The ethics committee may not cancel an approval under subsection (2) unless it has first—
+
+- (a) informed the person storing the gamete or embryo under the approval why it is considering cancelling the approval; and
+- (b) given that person a reasonable time to make written submissions and be heard on the question, either personally or by that person's representative; and
+- (c) considered any submissions made in that time; and
+- (d) informed the person storing the gamete or embryo under the approval of the forthcoming cancellation and of the date on which the cancellation is to take effect.
+
+(4) The ethics committee cancels an approval under this section by written notice given or sent to the person who is, or to any other person who appears to be in charge of, storing the gamete or embryo to which the approval relates.
+
+(5) A notice issued under subsection (4) takes effect according to its tenor and must—
+
+- (a) state the date on which it takes effect (not being a date earlier than the date of the notice); and
+- (b) if the cancellation relates to only part of the approval, identify the part to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 10D: inserted, on 16 October 2010, by [section 6](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019502) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
 
 <a id="DLM319314"></a>
 
@@ -258,7 +391,7 @@ This Act binds the Crown.
 
 (1) No person may, for reproductive purposes,—
 
-- (a) select an in vitro human embryo for implantation into a human being on the basis of the sex of the embryo; or
+- (a) select an *in vitro* human embryo for implantation into a human being on the basis of the sex of the embryo; or
 - (b) perform any procedure, or provide, prescribe, or administer any thing in order to ensure, or in order to increase the probability, that a human embryo will be of a particular sex.
 
 (2) Every person commits an offence who contravenes this section and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
@@ -304,7 +437,7 @@ This Act binds the Crown.
 - (a) to the provider concerned for any reasonable and necessary expenses incurred for any of the following purposes:
   - (i) collecting, storing, transporting, or using a human embryo or human gamete:
   - (ii) counselling 1 or more parties in relation to the surrogacy agreement:
-  - (iii) insemination or in vitro fertilisation:
+  - (iii) insemination or *in vitro* fertilisation:
   - (iv) ovulation or pregnancy tests; or
 - (b) to a legal adviser for independent legal advice to the woman who is, or who might become, pregnant under the surrogacy arrangement.
 
@@ -456,7 +589,7 @@ The person responsible for an activity approved by the ethics committee must ens
 
 - (a) that 1 or more conditions stated in the approval have been breached; or
 - (b) that the activity undertaken, or purportedly undertaken, under the approval—
-  - (i) is inconsistent with any relevant guidelines and advice issued by the advisory committee on or before or after the date on which the approval was given; or
+  - (i) is inconsistent with any relevant guidelines issued or relevant advice given by the advisory committee on or before or after the date on which the approval was given; or
   - (ii) is inconsistent with the description set out in the application in which the approval was sought; or
   - (iii) breaches or has breached this Act or regulations made under [section 76](#DLM319807); or
 - (c) that, since giving the approval, the ethics committee has become aware that the activity to which the approval relates poses a serious risk to human health and safety.
@@ -472,7 +605,7 @@ The person responsible for an activity approved by the ethics committee must ens
 
 (5) If the ethics committee cancels an approval, it may give directions on how the activity affected by the cancellation is to be stopped.
 
-(6) Directions under subsection (5) may, without limitation, relate to the preservation, custody, or disposal of in vitro human gametes, in vitro human embryos, or in vitro hybrid embryos.
+(6) Directions under subsection (5) may, without limitation, relate to the preservation, custody, or disposal of *in vitro* human gametes, *in vitro* human embryos, or *in vitro* hybrid embryos.
 
 (7) The ethics committee cancels an approval under this section by written notice given or sent to the person responsible for the activity to which the approval relates or to any other person who appears to be in charge of the activity.
 
@@ -480,6 +613,12 @@ The person responsible for an activity approved by the ethics committee must ens
 
 - (a) state the date on which it takes effect (not being a date earlier than the date of the notice); and
 - (b) if the cancellation relates to only part of the approval, identify the part to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(b)(i): amended, on 16 October 2010, by [section 7](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019508) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
 
 <a id="DLM319330"></a>
 
@@ -562,6 +701,7 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 (1) For the purposes of this Part, the ethics committee has the following functions:
 
+- (aa) to consider and determine applications for, and to give, change, and cancel in accordance with [sections 10B to 10D](#DLM3314010), approvals under [section 10A](#DLM3314009) for extensions to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
 - (a) to consider and determine applications for approvals for the performance of assisted reproductive procedures or the conduct of human reproductive research:
 - (b) to keep under review any approvals previously given and, without limitation, to monitor the progress of any assisted reproductive procedures performed or any human reproductive research conducted under current approvals:
 - (c) to liaise with the advisory committee on general and specific matters relating to assisted reproductive procedures and human reproductive research and, without limitation, to forward to the advisory committee reports received under [section 19(5)](#DLM319326) together with any comments or requests for advice that the ethics committee considers appropriate:
@@ -569,6 +709,12 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 - (e) any other functions that the Minister assigns to the committee by written notice.
 
 (2) For the purpose of assisting the ethics committee in the performance of its functions under this Part, the Director-General of Health must provide the committee with administrative support.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(aa): inserted, on 16 October 2010, by [section 8](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019509) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
 
 ### Duties of ethics committee in relation to advisory committee
 
@@ -666,7 +812,8 @@ The Minister must establish a committee to be known as the Advisory Committee on
 
 (1) The advisory committee has the following functions:
 
-- (a) to issue guidelines and advice to the ethics committee on any matter relating to any kind of assisted reproductive procedure or human reproductive research and to keep such guidelines and advice under review:
+- (aa) to issue guidelines and give advice to the ethics committee on the matters that the ethics committee must take into account in considering whether to give, change, or cancel in accordance with [sections 10B to 10D](#DLM3314010) an approval under [section 10A](#DLM3314009) for an extension to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
+- (a) to issue guidelines and give advice to the ethics committee on any matter relating to any kind of assisted reproductive procedure or human reproductive research and to keep such guidelines and advice under review:
 - (b) to provide the Minister with advice on aspects of, or issues arising out of, kinds of assisted reproductive procedure or human reproductive research and, without limitation, advice as to whether—
   - (i) this Act or another enactment should be amended to prohibit or provide for any kind of assisted reproductive procedure or human reproductive research:
   - (ii) on the basis of the information, assessment, advice, and ethical analysis required under [section 6(2)(a) to (d)](#DLM319306), any kind of procedure or treatment should be declared an established procedure:
@@ -683,6 +830,13 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (b) developments in human reproductive research.
 
 (3) For the purpose of assisting the advisory committee in the performance of its functions, the Director-General of Health must provide the committee with administrative support.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(aa): inserted, on 16 October 2010, by [section 9(1)](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398915) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(1)(a): amended, on 16 October 2010, by [section 9(2)](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398915) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
 
 ### Guidelines and advice
 
@@ -722,7 +876,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (d) human gametes derived from foetuses or deceased persons:
 - (e) hybrid embryos:
 - (f) requirements for informed consent:
-- (g) the import into, or export from, New Zealand of in vitro human gametes or in vitro human embryos.
+- (g) the import into, or export from, New Zealand of *in vitro* human gametes or *in vitro* human embryos.
 
 (2) In subsection (1)(e), **hybrid embryo** does not include a mixture of animal and human gametes that has been prepared for any diagnostic test.
 
@@ -737,7 +891,7 @@ The advisory committee must, within time frames agreed with the Minister, provid
 - (c) gametes derived from deceased persons:
 - (d) requirements for informed consent:
 - (e) selection of embryos using pre-implantation genetic analysis:
-- (f) the import into, or export from, New Zealand of in vitro donated cells or in vitro donated embryos.
+- (f) the import into, or export from, New Zealand of *in vitro* donated cells or *in vitro* donated embryos.
 
 <a id="DLM319354"></a>
 
@@ -1241,12 +1395,18 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
 
 - (a) whether a gamete, an embryo or a foetus, or being that has been formed by an action described in [Schedule 1](#DLM319832) is, in fact, located in the place:
 - (b) whether any assisted reproductive procedure or any human reproductive research is, in fact, performed or conducted in the place:
-- (c) whether the performance of any assisted reproductive procedure or the conduct of any human reproductive research—
+- (c) whether the performance of any assisted reproductive procedure or the conduct of any human reproductive research, or any storage of an *in vitro* human gamete or an *in vitro* human embryo and that is not, or is not part of, any assisted reproductive procedure or human reproductive research,—
   - (i) involves a contravention of any of [sections 8 to 13](#DLM319310):
   - (ii) involves a contravention of [section 26](#DLM319334):
   - (iii) complies with any regulations made under [section 76(1)](#DLM319807) that regulate any kind of assisted reproductive procedure or human reproductive research:
   - (iv) complies with the requirement to obtain the approval of the ethics committee for the performance of an assisted reproductive procedure or the conduct of human reproductive research:
   - (v) complies with any conditions included in an approval given by an ethics committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2)(c): amended, on 16 October 2010, by [section 10](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM3019510) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+
+</details>
 
 <a id="DLM319398"></a>
 
@@ -1263,8 +1423,8 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
   - (ii) in the case of a document or information stored otherwise than on paper, take any reasonable steps to reproduce, in usable form, any or all of the information in it:
 - (d) search for and seize—
   - (i) any equipment or device referred to in paragraph (b)(i):
-  - (ii) an in vitro gamete:
-  - (iii) an in vitro embryo or an in vitro foetus:
+  - (ii) an *in vitro* gamete:
+  - (iii) an *in vitro* embryo or an *in vitro* foetus:
   - (iv) a document or record (whether in electronic or other form):
 - (e) use any force for gaining entry to the place and for breaking open any article or thing that is in the place, being force that is reasonable in the circumstances and applied in a manner that is calculated to avoid adverse effects on any gametes, embryos, or foetuses:
 - (f) take photographs, and make drawings or other representations, of any item that may be seized under paragraph (d):
@@ -1403,8 +1563,8 @@ No authorised person, or a person requested to assist an authorised person, or a
 
 - (a) providing for the circumstances and the manner in which, and the conditions subject to which, any kind of assisted reproductive procedure may be performed or any kind of human reproductive research may be conducted, including, without limitation:
   - (i) prescribing requirements for informed consent in relation to the performance of assisted reproductive procedures or the conduct of human reproductive research, not being requirements that are inconsistent with this Act or the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079):
-  - (ii) providing for the use or destruction of in vitro gametes or in vitro embryos, in particular, without limitation, in cases where one party from whom such a gamete or embryo has been obtained or formed withdraws his or her consent to any course of action:
-  - (iii) prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of in vitro gametes or in vitro embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)) by persons from whom gametes are obtained overseas:
+  - (ii) providing for the use or destruction of *in vitro* gametes or *in vitro* embryos, in particular, without limitation, in cases where one party from whom such a gamete or embryo has been obtained or formed withdraws his or her consent to any course of action:
+  - (iii) prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of *in vitro* gametes or *in vitro* embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)) by persons from whom gametes are obtained overseas:
   - (iv) requiring any person approved under [section 20](#DLM319327) as the person responsible for an activity to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to that activity, and requiring that person to disclose, in the manner provided for by the regulations, that information to the advisory committee or any duly authorised representative of that committee or the Director-General of Health:
   - (v) requiring persons who perform, or who arrange for the performance of, established procedures or any class of health practitioner (within the meaning of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)) to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to established procedures, and requiring those persons and health practitioners to disclose, in the manner provided for by the regulations, that information to the advisory committee or to any duly authorised representative of that committee or to the Director-General of Health:
 - (b) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under paragraph (a) and the amounts of fines that may be imposed in respect of those offences, which fines must not exceed $20,000:
@@ -1460,9 +1620,13 @@ The Registrar-General may refuse to take any action under this Act for which a f
 
 #### 79 Director-General of Health to be advisory committee pending its establishment
 
-(1) Until the expiry of 9 months after the date on which this Act receives the Royal assent, the Director-General of Health is deemed to be the advisory committee for the purposes of this Act.
+<details><summary>Amendment history</summary>
 
-(2) This section expires, and is taken to be repealed on the date that is 9 months after the date on which this Act receives the Royal assent.
+- Section 79: repealed, on 21 August 2005, by section 79(2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM319817"></a>
 
@@ -1472,9 +1636,9 @@ The Registrar-General may refuse to take any action under this Act for which a f
 
 (2) In this section and in [sections 81](#DLM319819) and [82](#DLM319821), **fertility services** means services performed for the purpose of assisting human reproduction that involve—
 
-- (a) the creation of an in vitro human embryo; or
-- (b) the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
-- (c) the use of cells derived from an in vitro human embryo; or
+- (a) the creation of an *in vitro* human embryo; or
+- (b) the storage, manipulation, or use of an *in vitro* human gamete or an *in vitro* human embryo; or
+- (c) the use of cells derived from an *in vitro* human embryo; or
 - (d) the implantation in a human being of human gametes or human embryos.
 
 (3) Subsection (1) overrides [section 7](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120535) of the Health and Disability Services (Safety) Act 2001.
@@ -1665,9 +1829,9 @@ Conditions (if any) subject to which warrant issued:
 
 ### 1 General
 
-This is a reprint of the Human Assisted Reproductive Technology Act 2004. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Assisted Reproductive Technology Act 2004. The reprint incorporates all the amendments to the Act as at 16 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1677,7 +1841,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1706,10 +1870,14 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Human Assisted Reproductive Technology (Storage) Amendment Act 2010](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398900) (2010 No 117)
+
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Human Tissue Act 2008 (2008 No 28): [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309)
 
-Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63): [sections 4](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968343), [5](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968344)
+[Human Assisted Reproductive Technology Amendment Act 2007](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968336) (2007 No 63)
+
+Human Assisted Reproductive Technology Act 2004 (2004 No 92): [section 79](#DLM319816)
