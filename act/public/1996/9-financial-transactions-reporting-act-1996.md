@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2010-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 16 October 2010
 
 **Assent:** 1 April 1996
 
@@ -1074,182 +1074,95 @@ Nothing in this Part limits or affects any other enactment that requires any fin
 
 ## Part 5 Obligation to report imports and exports of cash
 
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+</details>
+
 <a id="DLM374143"></a>
 
 #### 37 Persons arriving in or leaving New Zealand must report cash
 
-(1) Every person who—
-
-- (a) arrives in New Zealand from another country or is leaving New Zealand; and
-- (b) has on his or her person, or in his or her accompanying baggage, or both, an amount of cash that, in total, exceeds the prescribed amount—
-
-shall make or cause to be made a report in accordance with this section.
-
-(2) Every report required by subsection (1)—
-
-- (a) shall be in writing in the prescribed form (if any); and
-- (b) shall contain the following details in relation to the cash to which the report relates:
-  - (i) the nature and amount of each type of cash:
-  - (ii) the total amount of the cash; and
-- (c) shall be signed by the person making the report or, as the case requires, on whose behalf the report is made; and
-- (d) shall be given to a Customs officer before the cash leaves the control of the Customs.
-
-(3) Where any person to whom subsection (1) applies is, by reason of age or disability, incapable of complying with the requirements of this section, it shall be the responsibility of the parent or guardian or other person for the time being having the care of that person to comply with those requirements on that person's behalf.
-
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(d): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 37: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374145"></a>
 
 #### 38 Power to search persons
 
-(1) Subject to this section, if any Customs officer has reasonable cause to suspect—
-
-- (a) that any person who arrives in New Zealand from another country or is leaving New Zealand has, on his or her person, or in his or her accompanying baggage, or both, any cash; and
-- (b) that a cash report is required to be made in respect of that cash; and
-- (c) either—
-  - (i) that a cash report has not been made in respect of that cash; or
-  - (ii) that a cash report made in respect of that cash is incomplete, incorrect, false, or misleading in any material respect,—
-
-the Customs officer may cause that person to be detained and searched, and reasonable force may be used against that person to effect such detention or search.
-
-(2) Any person detained pursuant to subsection (1) may, before being searched, demand to be taken before a Justice of the Peace or a Community Magistrate or a Customs officer nominated for the purpose by the chief executive of the New Zealand Customs Service.
-
-(3) The Justice of the Peace or Community Magistrate or Customs officer referred to in subsection (2) may order the person so detained to be searched, or may discharge the person without search.
-
-(4) The following provisions shall apply in respect of any search conducted pursuant to this section:
-
-- (a) the search shall not be conducted unless the person to be searched has first been informed of his or her right, under subsection (2), to be taken before a Customs officer referred to in subsection (2) or a Justice of the Peace or a Community Magistrate:
-- (b) the search shall be carried out only by a person of the same sex as the person to be searched:
-- (c) the search shall not be carried out in view of any person who is not of the same sex as the person to be searched:
-- (d) the search shall be conducted with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
-
-(5) Any Customs officer who searches a person pursuant to this section may have the assistance of such assistants as the officer thinks necessary.
-
-1966 No 19 s 213; 1985 No 131 s 2(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 38(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 38(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 38(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 38(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 38(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 38(4)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 38(4)(a): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 38(5): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 38: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374154"></a>
 
 #### 39 Power to search accompanying baggage
 
-(1) If any Customs officer has reasonable cause to suspect—
-
-- (a) that there is, in any baggage that is accompanying any person who arrives in New Zealand from another country or who is leaving New Zealand, any cash; and
-- (b) that a cash report is required to be made in respect of that cash; and
-- (c) either—
-  - (i) that a cash report has not been made in respect of that cash; or
-  - (ii) that a cash report made in respect of that cash is incomplete, incorrect, false, or misleading in any material respect,—
-
-that Customs officer may detain that person and search that baggage, and may for that purpose open any package carried by that person.
-
-(2) For the purposes of effecting the detention of any person, or the search of any baggage that is accompanying any person, pursuant to this section, a Customs officer may use reasonable force against that person.
-
-1966 No 19 s 214
-
 <details><summary>Amendment history</summary>
 
-- Section 39(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 39(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 39: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374157"></a>
 
 #### 40 Offences
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who,—
-
-- (a) in contravention of [section 37](#DLM374143), fails, without reasonable excuse, to make or cause to be made a cash report that satisfies the requirements of that section; or
-- (b) without reasonable excuse, makes or causes to be made a cash report knowing that it is false or misleading in any material respect.
-
-(2) Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 who, otherwise than by force, wilfully obstructs any Customs officer in the exercise or performance of any power or duty conferred or imposed on that officer by this Part.
-
-(3) It is a defence to a charge under this section against a person in relation to a failure to make or cause to be made a cash report to a Customs officer before cash leaves the control of the Customs if the defendant proves—
-
-- (a) that the failure was due to some emergency or to any other circumstances outside the reasonable control of the defendant; and
-- (b) that the defendant made or caused to be made a cash report in respect of that cash as soon as practicable after the obligation to make the report arose.
-
 <details><summary>Amendment history</summary>
 
-- Section 40(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 40(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 40: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374160"></a>
 
 #### 41 Chief executive of New Zealand Customs Service may deal with cash reporting offences
 
-(1) If, in any case to which [section 40(1)(a)](#DLM374157) applies, any person admits in writing that he or she has committed the offence, and requests that the offence be dealt with summarily by the chief executive of the New Zealand Customs Service, the chief executive may, at any time before an information has been laid in respect of the offence, accept from that person such sum, not exceeding $200, as the chief executive thinks just in the circumstances of the case, in full satisfaction of any fine to which the person would otherwise be liable under section 40.
-
-(2) If the chief executive accepts any sum pursuant to this section, the offender shall not be liable to be prosecuted for the offence in respect of which the payment was made.
-
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 41: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374162"></a>
 
 #### 42 Information to be forwarded to Commissioner
 
-(1) Where a cash report is made to a Customs officer, that officer shall, as soon as practicable, forward the report to the Commissioner.
-
-(2) Where, in the course of conducting a search pursuant to [section 38](#DLM374145) or [section 39](#DLM374154), a Customs officer discovers any cash in respect of which a cash report is required to be made but has not been made, that officer shall, as soon as practicable, report the details of the search, and of the cash discovered, to the Commissioner.
-
-(3) Every report made pursuant to subsection (2) shall be in such form as the Commissioner may from time to time determine after consultation with the chief executive of the New Zealand Customs Service.
-
-(4) The chief executive of the New Zealand Customs Service shall cause to be made and kept a record of each occasion on which a cash report is made to a Customs officer, together with details of the identity of the person making the report and the date on which the report is made, and shall ensure that such record is retained for a period of not less than 1 year after the date on which the cash report is made.
-
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 42(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 42(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 42(4): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 42: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374167"></a>
 
 #### 43 Application of Privacy Act 1993
 
-Any information contained in any report made to the Commissioner pursuant to [section 42](#DLM374162) shall be deemed, for the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and any code of practice issued pursuant to that Act, to be obtained by the Police only for the following purposes:
-
-- (a) the detection, investigation, and prosecution of—
-  - (i) money laundering offences; and
-  - (ii) any serious offence (within the meaning of [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
-- (b) the enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
-- (c) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
-- (d) any activity relating to the making of an instrument forfeiture order under [section 142N](../2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002:
-- (e) the administration of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
-
 <details><summary>Amendment history</summary>
 
-- Section 43(a)(ii): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 43(b): amended, on 1 December 2009, by [section 195(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451435) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 43(c): substituted, on 1 December 2009, by [section 195(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451435) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 43(d): substituted, on 1 December 2009, by [section 195(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451435) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 43(e): added, on 1 December 2009, by [section 195(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451435) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 43: repealed, on 16 October 2010, by [section 163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM374169"></a>
 
@@ -1562,7 +1475,7 @@ The Minister of Justice is not required to comply with [section 56(2)](#DLM37419
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 16 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1603,9 +1516,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(1), (2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [sections 161(1), (2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072), [163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140)
 
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 186–195](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451426)
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 186–194](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451426)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
