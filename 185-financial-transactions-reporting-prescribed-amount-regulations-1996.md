@@ -10,9 +10,9 @@ gazetted: "1996-07-04"
 
 # Financial Transactions Reporting (Prescribed Amount) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/185/en/1996-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/185/en/2010-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 1996
+**Version as at:** 16 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Financial Transactions Reporting (Prescribed Amount) Regulations 1996: revoked, on 16 October 2010, by [regulation 4](../2010/353-financial-transactions-reporting-prescribed-amount-regulations-2010.md#DLM3160407) of the Financial Transactions Reporting (Prescribed Amount) Regulations 2010 (SR 2010/353).
+
+</details>
 
 Pursuant to [section 56(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -48,18 +54,6 @@ The sum of $9,999.99 is the amount prescribed for the purposes of [Parts 2](http
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM216641"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 1996, prescribe $9,999.99 as the prescribed amount for the purposes of [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996.
-
-With respect to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act, where the amount of cash involved in a transaction or transactions exceeds $9,999.99, a financial institution must, in certain circumstances specified in that Part, verify the identity of the person conducting the transaction, and if applicable, the person on whose behalf the transaction is conducted.
-
-With respect to [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act, if a person arrives in or leaves New Zealand with over $9,999.99 in cash (whether in New Zealand dollars or the equivalent in any other currency), that person must make a cash report in respect of that cash to an officer of Customs.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 July 1996.
@@ -68,7 +62,7 @@ Date of notification in *Gazette*: 4 July 1996.
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting (Prescribed Amount) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 5 July 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting (Prescribed Amount) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 16 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -108,3 +102,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Transactions Reporting (Prescribed Amount) Regulations 2010 (SR 2010/353): [regulation 4](../2010/353-financial-transactions-reporting-prescribed-amount-regulations-2010.md#DLM3160407)
