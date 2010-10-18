@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2009-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2010-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2009
+**Version as at:** 18 October 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -315,11 +315,12 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 Every notice, application, or other document required by these regulations to be served under this Part or [Part 3](#DLM272211) must be served,—
 
-- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
+- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, Level 11, Asteron House, 55 Featherston Street, Wellington; or
 - (b) in the case of service on the disputant, by personally delivering the document to the disputant.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(a): amended, on 18 October 2010, by [regulation 4](../2010/252-taxation-review-authorities-amendment-regulations-2010.md#DLM3165707) of the Taxation Review Authorities Amendment Regulations 2010 (SR 2010/252).
 - Regulation 13(a): amended, on 23 May 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/126-taxation-review-authorities-amendment-regulations-no-2-2008.md) of the Taxation Review Authorities Amendment Regulations (No 2) 2008 (SR 2008/126).
 
 </details>
@@ -463,11 +464,12 @@ The parties to an appeal are the objector and the Commissioner.
 
 Every notice, case stated, application, or other document required under this Part to be served must be served,—
 
-- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
+- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, Level 11, Asteron House, 55 Featherston Street, Wellington; or
 - (b) in the case of service on the objector, by personally delivering the document to the objector.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 23(a): amended, on 18 October 2010, by [regulation 5](../2010/252-taxation-review-authorities-amendment-regulations-2010.md#DLM3165708) of the Taxation Review Authorities Amendment Regulations 2010 (SR 2010/252).
 - Regulation 23(a): amended, on 23 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/126-taxation-review-authorities-amendment-regulations-no-2-2008.md) of the Taxation Review Authorities Amendment Regulations (No 2) 2008 (SR 2008/126).
 
 </details>
@@ -755,7 +757,7 @@ This Act is the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004
 
 ### 1 General
 
-This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 26 March 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 18 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -795,6 +797,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Taxation Review Authorities Amendment Regulations 2010](../2010/252-taxation-review-authorities-amendment-regulations-2010.md#DLM3165700) (SR 2010/252)
 
 [Taxation Review Authorities Amendment Regulations 2009](../2009/31-taxation-review-authorities-amendment-regulations-2009.md#DLM1837800) (SR 2009/31)
 
