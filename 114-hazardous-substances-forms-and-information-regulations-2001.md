@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Forms and Information) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/114/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/114/en/2010-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 21 October 2010
 
 Silvia Cartwright, Governor-General
 
@@ -107,13 +107,17 @@ A search warrant issued under [section 119](../../../act/public/1996/30-hazardou
 
 <a id="DLM35345"></a>
 
-#### 8 Witness summons and compliance orders
+#### 8 Compliance orders
 
-(1) A summons to a witness to appear at a hearing under [section 61](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384400) of the Act relating to hazardous substances must be in [form 6](../1998/218-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md#DLM255874) of the Schedule of the Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Regulations 1998 (SR 1998/218).
+(1) A compliance order under [section 106](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384696) of the Act relating to hazardous substances must be in [form 7](../1998/218-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md#DLM255876) of the Schedule of the Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Regulations 1998.
 
-(2) A compliance order under [section 106](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384696) of the Act relating to hazardous substances must be in [form 7](../1998/218-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md#DLM255876) of the Schedule of those regulations.
+(2) This regulation is for the avoidance of doubt.
 
-(3) This regulation is for the avoidance of doubt.
+<details><summary>Amendment history</summary>
+
+- Regulation 8: substituted, on 21 October 2010, by [regulation 9(2)](../2010/326-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md#DLM3213712) of the Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Amendment Regulations 2010 (SR 2010/326).
+
+</details>
 
 <a id="DLM35346"></a>
 
@@ -127,7 +131,7 @@ A search warrant issued under [section 119](../../../act/public/1996/30-hazardou
 
 [Section 119](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384930), Hazardous Substances and New Organisms Act 1996
 
-To every constable
+**To** every constable
 
 *or* \[*full name*\], a constable or enforcement officer
 
@@ -179,9 +183,9 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Forms and Information) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Forms and Information) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 21 October 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -219,5 +223,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Amendment Regulations 2010 (SR 2010/326): [regulation 9](../2010/326-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md#DLM3213712)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
