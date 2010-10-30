@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 30 October 2010
 
 **Assent:** 24 October 1957
 
@@ -28,8 +28,6 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
 - In the Long Title the word “summary” was inserted by section 2 Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM310748"></a>
 
@@ -8658,9 +8656,9 @@ Section [6](#DLM311147)
 | 216I | Prohibition on possessing intimate visual recording in certain circumstances |
 | 216J | Prohibition on publishing, importing, exporting, or selling intimate visual recording |
 | *Part 10—Crimes against rights of property* |  |
-| 219, 223(a) to (c) | Theft or stealing |
-| 220, 223(a) to (c) | Theft by person in special relationship |
-| 221, 223(a) to (c) | Theft of animals |
+| 219, 223(a) to (d) | Theft or stealing |
+| 220, 223(a) to (d) | Theft by person in special relationship |
+| 221, 223(a) to (d) | Theft of animals |
 | 226 | Conversion of vehicle or other conveyance |
 | 227 | Being in possession of instrument for conversion |
 | 228 | Dishonestly taking or using document |
@@ -8672,10 +8670,10 @@ Section [6](#DLM311147)
 | 234 | Robbery |
 | 236(2) | Assault with intent to rob |
 | 239(2) | Demanding with intent to steal, etc |
-| 240, 241(a) and (b) | Obtaining by deception |
+| 240, 241(a) to (c) | Obtaining by deception |
 | 242 | False statement by promoter, etc |
 | 243 | Money laundering |
-| 246, 247(a) and (b) | Receiving |
+| 246, 247(a) to (c) | Receiving |
 | 249 | Accessing computer system for dishonest purpose |
 | 250 | Damaging or interfering with computer system |
 | 251 | Making, selling, or distributing, or possessing software for committing crime |
@@ -8704,6 +8702,9 @@ Section [6](#DLM311147)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 section 223: item amended, on 30 October 2010, by [section 4(a)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
+- Schedule 1 Part 1 section 241: item amended, on 30 October 2010, by [section 4(b)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
+- Schedule 1 Part 1 section 247: item amended, on 30 October 2010, by [section 4(c)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
 - Schedule 1 Part 1 section 98A: item inserted, on 26 June 2008, by [section 14(1)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 129A(2): item inserted, on 26 June 2008, by [section 14(2)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 132(2): item omitted, on 26 June 2008, by [section 14(2)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
@@ -9596,11 +9597,38 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 (2) Despite subsection (1), any motor vehicle seized under a warrant issued, before the commencement of this Act, under section 83(2)(a), 87(1)(a), or 88(3)(a) of the principal Act must be dealt with as if this Act (other than this subsection) had not been enacted.
 
+**Summary Proceedings Amendment Act (No 2) 2010**
+
+2010-10-29
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Summary Proceedings Amendment Act (No 2) 2010](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327100).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 5 Criminal process not to be held null or invalid
+
+(1) Nothing done in any court at any time on or after 26 June 2008 and before the date on which this Act comes into force in respect of an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 is a nullity or otherwise invalid only because, at the time it was done, section 223(d), 241(c), or 247(c) (as the case may be) was not referred to in Part 1 of Schedule 1 of the Summary Proceedings Act 1957.
+
+(2) Nothing done in any court at any time on or after 26 June 2008 and before the date on which this Act comes into force in respect of an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 is a nullity or otherwise invalid only because of the operation of section 4 of this Act.
+
+#### 6 Section 5 not to apply to certain legal proceedings
+
+Section 5 does not apply to the following legal proceedings:
+
+- (a) any appeal from the decision in *NZ Police v Selwen* (District Court, Hamilton, CRI 2010-019-003388, 21 June 2010, Marshall DCJ); or
+- (b) any other legal proceedings that expressly challenge the validity of a conviction for an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 on the ground that that provision was not referred to in Part 1 of Schedule 1 of the Summary Proceedings Act 1957 at the date of that conviction, if those proceedings were commenced, and contained that ground, before the date on which this Act receives the Royal assent.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 30 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9609,6 +9637,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Act (No 2) 2010](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327100) (2010 No 121)
 
 Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722)
 
