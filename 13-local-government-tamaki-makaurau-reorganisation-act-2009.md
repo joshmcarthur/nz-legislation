@@ -9,9 +9,9 @@ assent: "2009-05-23"
 
 # Local Government (Tamaki Makaurau Reorganisation) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2010-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2010-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2010
+**Version as at:** 31 October 2010
 
 **Assent:** 23 May 2009
 
@@ -2222,16 +2222,38 @@ A sign must be erected in a way that, in the opinion of an officer authorised by
 |  |  |
 | --- | --- |
 | **Terminating organisation** | **Receiving entity** |
+| Aotea Centre Board of Management | Regional Facilities Auckland Limited (in its capacity as trustee of Regional Facilities Auckland) |
+| ARTNL Britomart Limited | Auckland Transport |
+| Auckland Regional Holdings | Auckland Council |
 | Auckland Regional Transport Authority | Auckland Transport |
 | Auckland Regional Transport Network Limited | Auckland Transport |
+| Auckland Transport Infrastructure Limited | Auckland Waterfront Development Agency Limited |
+| Enterprise North Shore Trust | Auckland Tourism, Events and Economic Development Limited |
+| Manukau Building Consultants Limited | Auckland Council |
+| Manukau Enterprise and Employment Trust | Auckland Tourism, Events and Economic Development Limited |
+| Manukau Leisure Services Limited | Auckland Council |
 | Manukau Water Limited | Watercare Services Limited |
 | Metro Water Limited | Watercare Services Limited |
+| NSC Holdings Limited | Auckland Council |
+| Rodney Properties Limited | Auckland Council |
+| Sea + City Projects Limited | Auckland Waterfront Development Agency Limited |
+| TMPL (Flat Bush) Limited | Auckland Council |
+| Tomorrow's Manukau Properties Limited | Auckland Council |
+| Waitakere City Holdings Limited | Auckland Council |
+| Waitakere Enterprise Trust Board | Auckland Tourism, Events and Economic Development Limited |
+| Waitakere Properties Limited | Auckland Council |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 31 October 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) of the Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010  (SR 2010/359).
+
+</details>
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Act 2009. The reprint incorporates all the amendments to the Act as at 15 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Act 2009. The reprint incorporates all the amendments to the Act as at 31 October 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2271,6 +2293,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) (SR 2010/359)
 
 [Local Government (Tamaki Makaurau Reorganisation) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/35-local-government-tamaki-makaurau-reorganisation-amendment-act-2010.md) (2010 No 35)
 
