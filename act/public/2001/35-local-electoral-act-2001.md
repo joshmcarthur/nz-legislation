@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 November 2010
 
 **Assent:** 29 May 2001
 
@@ -3455,11 +3455,25 @@ The electoral officer must keep every return under [section 109](#DLM94759) in t
 - (g) exceed $50,000 if any local government area over which the election is held has a population smaller than 100 000 and larger than 79 999:
 - (h) exceed $55,000 if any local government area over which the election is held has a population smaller than 150 000 and larger than 99 999:
 - (i) exceed $60,000 if any local government area over which the election is held has a population smaller than 250 000 and larger than 149 999:
-- (j) exceed $70,000 if any local government area over which the election is held has a population of 250 000 or more.
+- (j) exceed $70,000 if any local government area over which the election is held has a population smaller than 1 000 000 and larger than 249 999:
+- (k) exceed the sum referred to in subsection (1A) if any local government area over which the election is held has a population of 1 000 000 or more.
+
+(1A) The sum is—
+
+- (a) $100,000 plus the amount prescribed under [section 139(1)(ha)](#DLM95311) for each elector; or
+- (b) $100,000 plus 50 cents for each elector, if no amount is prescribed under [section 139(1)(ha)](#DLM95311).
 
 (2) Despite subsection (1), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection (1) in respect of any one of the elections for which the person is a candidate.
 
 1993 No 87 [s 213(2)](../1993/87-electoral-act-1993.md#DLM310318)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1)(j): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 111(1)(k): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 111(1A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM94763"></a>
 
@@ -3971,6 +3985,7 @@ the electoral officer must report that matter to the Police together with the re
 - (f) prescribing standards, performance measures, procedures, and forms for the purposes of enrolment or the compilation and use of electoral rolls, authorising the creation and use of electoral rolls for the purpose of any specified class of election or poll or for any specified election or poll or any other specified purpose, and regulating the use of electoral rolls generally:
 - (g) prescribing deposits or fees to be paid under this Act or regulations made under this Act or authorising the imposition of reasonable charges for the performance of specified functions:
 - (h) prescribing standards, performance measures, procedures, and forms for the conduct of elections or polls, or any specified class of election or poll, or any specified election or poll, and regulating the conduct of those elections or polls:
+- (ha) prescribing the amount for each elector for the purposes of [section 111(1A)(a)](#DLM94762):
 - (i) regulating the conduct of electoral officers, deputy electoral officers, other electoral officials, scrutineers, candidates, voters, electors, and any other person, at elections or polls, or at any specified class of election or poll, or at any specified election or poll:
 - (j) prescribing forms required for the purposes of this Act or in connection with the enrolment of electors or in connection with any election or poll:
 - (k) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act:
@@ -3986,6 +4001,7 @@ the electoral officer must report that matter to the Police together with the re
 
 <details><summary>Amendment history</summary>
 
+- Section 139(1)(ha): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 139(1)(la): inserted, on 25 December 2002, by [section 45](../2002/85-local-electoral-amendment-act-2002.md#DLM181925) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -4678,9 +4694,9 @@ A determination that, immediately before the commencement of this section, was i
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4690,7 +4706,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4718,6 +4734,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
