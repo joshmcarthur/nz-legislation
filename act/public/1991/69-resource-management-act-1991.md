@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 1 November 2010
 
 **Assent:** 22 July 1991
 
@@ -2192,7 +2192,15 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (1) A local authority may transfer any 1 or more of its functions, powers, or duties under this Act, except this power of transfer, to another public authority in accordance with this section.
 
-(2) For the purposes of this section, **public authority** includes any local authority, iwi authority, board of a foreshore and seabed reserve, government department, statutory authority, and joint committee set up for the purposes of [section 80](#DLM233820).
+(2) For the purposes of this section, **public authority** includes—
+
+- (a) a local authority; and
+- (b) an iwi authority; and
+- (c) a board of a foreshore and seabed reserve; and
+- (d) a government department; and
+- (e) a statutory authority; and
+- (f) a joint committee set up for the purposes of section 80; and
+- (g) a local board (within the meaning of [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
 
 (3) *\[Repealed\]*
 
@@ -2218,7 +2226,7 @@ The Minister of Conservation shall have the following functions under this Act:
 <details><summary>Amendment history</summary>
 
 - Section 33(1): substituted, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 33(2): amended, on 17 January 2005, by [section 9](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320749) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 33(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(4)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2235,6 +2243,10 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (3) Subsection (2) does not prevent a local authority delegating to a community board power to do anything before a final decision on the approval of a plan or any change to a plan.
 
+(3A) The Auckland Council may delegate to any local board any of its functions, powers, or duties under this Act in respect of any matter of local significance to that board, other than the approval of a plan or any change to a plan.
+
+(3B) Subsection (3A) does not prevent the Auckland Council delegating to a local board power to do anything before a final decision on the approval of a plan or any change to a plan.
+
 (4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
@@ -2249,14 +2261,19 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (10) A delegation under this section does not affect the performance or exercise of any function, power, or duty by the local authority.
 
+(11) In subsections (3A) and (3B), **Auckland Council** and **local board** have the meanings given in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+
 <details><summary>Amendment history</summary>
 
 - Section 34(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(3): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(3B): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 34(4): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(5): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 34(6): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(11): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -23691,13 +23708,52 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (2) The proposed policy statement or plan or change must be determined as if the amendments made by this Act had not been made.
 
+**Local Government (Auckland Transitional Provisions) Act 2010**
+
+2010-06-14
+
+see section 2
+
+<a id="DLM3368300"></a>
+
+#### 1 Title
+
+This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
+
+<a id="DLM3368301"></a>
+
+#### 2 Commencement
+
+(1) Parts 1 and 3 (except section 113(2)) come into force on 1 November 2010.
+
+(2) Section 113(2) comes into force on 1 July 2012.
+
+(3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Savings, transitional provisions, and related matters (except employment)
+
+### Subpart 2 Savings and transitional provisions relating to Auckland Council and its subsidiaries
+
+### Other planning matters
+
+<a id="DLM3368306"></a>
+
+#### 81 Appeals against change or variation under Local Government (Auckland) Amendment Act 2004
+
+(1) This section applies to an appeal under the Resource Management Act 1991, lodged before the commencement of this section, against a change or variation to an Auckland planning document prepared and publicly notified under sections 39 and 40 of the Local Government (Auckland) Amendment Act 2004.
+
+(2) The appeal must be determined as if—
+
+- (a) sections 38 to 43 of the Local Government (Auckland) Amendment Act 2004 had not been repealed by this Act; and
+- (b) the Auckland Council had not adopted a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009 (so that section 80(2)(a) to (d) of this Act applies).
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -23707,7 +23763,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -23735,6 +23791,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60): [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010)
 
