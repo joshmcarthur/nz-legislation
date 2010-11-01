@@ -9,13 +9,17 @@ assent: "1914-11-02"
 
 # Auckland City and Auckland Harbour Board Empowering Act 1914
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/7-auckland-city-and-auckland-harbour-board-empowering-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/7/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 2 November 1914
 
-An Act to enable the Mayor, Councillors, and Citizens of the City of Auckland to acquire and deal with certain Lands in the City of Auckland for the Purpose of providing a New Traffic Outlet for the said City, to grant certain Leases, to consolidate certain Loans, to erect or retain certain Buildings on the Auckland Domain, and to take over certain Streets; and to enable the Auckland Harbour Board and the Trustees of the Kauri Point Park Reserve to exchange certain Land.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to enable the Mayor, Councillors, and Citizens of the City of Auckland to acquire and deal with certain Lands in the City of Auckland for the Purpose of providing a New Traffic Outlet for the said City, to grant certain Leases, to consolidate certain Loans, to erect or retain certain Buildings on the Auckland Domain, and to take over certain Streets; and to enable the Auckland Harbour Board and the Trustees of the Kauri Point Park Reserve to exchange certain Land.
 
 <a id="DLM39154"></a>
 
@@ -60,13 +64,13 @@ As regards any part or parts of the said lands acquired by the Council hereunder
 
 #### 6 Power to raise special loan of $100,000
 
-The Council is hereby authorized to raise by special order, without taking the steps described in sections eight to twelve of The Local Bodies Loans Act 1913, a special loan of not exceeding one hundred thousand dollars for the purposes of and in connection with the said proposal, and all the provisions of The Local Bodies Loans Act 1913, shall, *mutatis mutandis*, apply to the raising of such loan.
-
 <details><summary>Amendment history</summary>
 
-- The words “one hundred thousand dollars” were substituted, as from 10 July 1967, for the words “fifty thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 6: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM39161"></a>
 
@@ -85,62 +89,75 @@ The powers hereinbefore conferred are in addition to, and not in substitution fo
 
 #### 8 Agreement with JJ Craig (Limited)
 
-An agreement made the twenty-fourth day of February, nineteen hundred and fourteen, between JJ Craig (Limited) and the Council for the settlement of the claim for compensation by the said company against the Council (a copy of which agreement is set out in Schedule [2](#DLM39180) hereto) is hereby validated, and the Council is hereby empowered to grant and execute all such leases and other documents as may be required to effectuate the said agreement.
+<details><summary>Amendment history</summary>
+
+- Section 8: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM39165"></a>
 
 #### 9 Council empowered to raise separate sums as one loan of $274,000
 
-The Council is hereby authorized and empowered, instead of raising the separate loans hereinafter mentioned, to raise as one loan a sum not exceeding two hundred and seventy-four thousand dollars for the purposes hereinafter set out, and such loan may be raised under the provisions of The Local Authorities Loans Act 1956; and the provisions of the said Act shall, *mutatis mutandis*, apply to the raising of such loan in the same way as if the said sum had been authorized to be raised by the ratepayers as one loan. The said loan shall have a currency of twenty-one years from the date it is borrowed, and shall be secured on the general revenues of the City of Auckland, subject to the existing loans chargeable thereon; and the Council shall make provision for a sinking fund in respect of such loan of at least one-half per centum.
-
 <details><summary>Amendment history</summary>
 
-- The words “two hundred and seventy-four thousand dollars” were substituted, as from 10 July 1967, for the words “one hundred and thirty-seven thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- The reference to The Local Bodies Loans Act 1913 was repealed, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14). That Act was in turn repealed, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
+- Section 9: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM39168"></a>
 
 #### 10 Purposes for which loans raised
 
-The said loan shall be raised and applied for the purposes specified in the proposals for the various loans as follows:—
-
-- (a) Loan of fifty thousand dollars, being eight thousand dollars for extension and improvement of waterworks, five thousand dollar for the construction of swimming-baths, six thousand dollars for the payment of the late Parnell Borough Council's overdraft, thirty thousand dollars for the formation and improvement of streets, and one thousand dollars for the improvement of parks, all within that part of the City of Auckland lately comprising the Borough of Parnell, and the payment of the cost of raising the loan (including a proportionate part of the cost of obtaining this Act and raising the consolidated loan) authorized by the ratepayers of that part of the City of Auckland formerly comprising the Borough of Parnell on the ninth day of July, nineteen hundred and thirteen.
-- (b) Loan of one hundred and sixty thousand dollars for the execution of drainage-works in the City of Auckland, including particularly the following:—
-  - (i) The connection of existing sewers in the City of Auckland to the main and branch sewers of the Auckland and Suburban Drainage Board.
-  - (ii) The reticulation of the low-level areas of the City of Auckland to the proposed various pumping-stations of the Auckland and Suburban Drainage Board.
-  - (iii) To make provision for relaying and renewing existing and defective sewers in the City of Auckland.
-  - (iv) The payment of the cost of raising the loan (including a proportionate part of the cost of obtaining this Act and raising the consolidated loan) authorized by the ratepayers of the City of Auckland on the twenty-sixth day of March, nineteen hundred and fourteen.
-- (c) Loan of thirty thousand dollars for the acquisition and improvement of the late Mrs Gillies's property, being Subdivisions A, B, and C of Lot 5, and portions of Lots 1 and 4, Section 2, Suburbs of Auckland, containing nine and one-half acres, more or less, as a public park, and the payment of the cost of raising the loan (including a proportionate part of the cost of obtaining this Act and raising the consolidated loan) authorized by the ratepayers on the twenty-sixth day of March, nineteen hundred and fourteen.
-- (d) Loan of twenty-six thousand dollars for the erection of a municipal depot, including shops and offices, stores, sheds, house for stable foreman, and stables, in the City of Auckland, and the payment of the cost of raising the loan (including a proportionate part of the cost of obtaining this Act and raising the consolidated loan) authorized by the ratepayers on the twenty-sixth day of March, nineteen hundred and fourteen.
-- (e) Loan of eight thousand dollars for the extension of the Art Gallery in Coburg Street, in the City of Auckland, and the payment of the cost of raising the loan (including a proportionate part of the cost of obtaining this Act and raising the consolidated loan) authorized by the ratepayers on the twenty-sixth day of March, nineteen hundred and fourteen.
-
 <details><summary>Amendment history</summary>
 
-- The words “fifty thousand dollars”, “eight thousand dollars”, “five thousand dollars”, “six thousand dollars”, “thirty thousand dollars”, “one thousand dollars”, “one hundred and sixty thousand dollars”, “thirty thousand dollars”, “twenty-six thousand dollars”, and “eight thousand dollars” were substituted, as from 10 July 1967, for the words “twenty-five thousand pounds”, “four thousand pounds”, “two thousand five hundred pounds”, “three thousand pounds”, “fifteen thousand pounds”, “five hundred pounds”, “eighty thousand pounds”, “fifteen thousand pounds”, “thirteen thousand pounds” and “four thousand pounds” respectively pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 10: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM39170"></a>
 
 #### 11 The City of Auckland Consolidated Loan, 1914
 
-The said loan shall be known as, and may be raised under the name of, “The City of Auckland Consolidated Loan, nineteen hundred and fourteen”.
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM39171"></a>
 
 #### 12 Authority to erect a cadet drill-hall, etc
 
-Notwithstanding the provisions of The Auckland Domain Vesting Act 1893, or any other Act, it shall be lawful for the Council to erect, equip, and maintain upon some part of the Auckland Domain a building for the purposes of a cadet drill-hall and company rooms and purposes incidental thereto.
+Notwithstanding the provisions of The Auckland Domain Vesting Act 1893, or any other Act, it shall be lawful for the Auckland Council to erect, equip, and maintain upon some part of the Auckland Domain a building for the purposes of a cadet drill-hall and company rooms and purposes incidental thereto.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM39172"></a>
 
 #### 13 Council may hire or let building
 
-The Council may hire or let such building to any person or body for shows, exhibitions, meetings, and other purposes, and may make and, or, authorize any such person or body to make such charges for admission to or for the use of such building, or any part or parts thereof, as the Council shall deem proper; and the Council may prescribe and enforce the times and conditions when and subject to which any persons shall be allowed to enter or use the said building or any part or parts thereof:
+The Auckland Council may hire or let such building to any person or body for shows, exhibitions, meetings, and other purposes, and may make and, or, authorize any such person or body to make such charges for admission to or for the use of such building, or any part or parts thereof, as the Council shall deem proper; and the Council may prescribe and enforce the times and conditions when and subject to which any persons shall be allowed to enter or use the said building or any part or parts thereof:
 
 Provided that it shall not be lawful to make any charge for admission to the said building on more than thirty days in any year.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM39173"></a>
 
@@ -356,3 +373,19 @@ ALL that area of land comprising 68 acres 3 roods, more or less, being Section N
 ## Schedule 4
 
 ALL that area of land containing 48 acres, more or less, being Section No 157, in the Borough of Birkenhead, Parish of Takapuna; as the same is delineated on the plan deposited in the office of the Chief Surveyor, Auckland, numbered 17877 (blue), and thereon edged green.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland City and Auckland Harbour Board Empowering Act 1914. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
