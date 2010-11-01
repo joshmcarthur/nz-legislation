@@ -9,17 +9,29 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 November 2010
+
+**Former title:** Ministry of Energy (Abolition) Act 1989
 
 **Assent:** 19 December 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Act name: substituted, on 20 September 2007, by [section 5(1)(a)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968238) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
+
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -27,15 +39,13 @@ This Act is administered by the Ministry of Economic Development.
 
 </details>
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
-
 <a id="DLM194758"></a>
 
 #### 1 Title and commencement
 
 (1) This Act is the Energy (Fuels, Levies, and References) Act 1989.
 
-(2) Except as provided in section [3(4)](#DLM194765) of this Act, this Act shall come into force on the 2nd day of January 1990.
+(2) Except as provided in [section 3(4)](#DLM194765), this Act shall come into force on 2 January 1990.
 
 <details><summary>Amendment history</summary>
 
@@ -91,11 +101,11 @@ In this Act, unless the context otherwise requires,—
 
 #### 2 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-**Responsible department of State** means, subject to any enactment, any department of State that has, with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies
+**responsible department of State** means, subject to any enactment, any department of State that has, with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part applies
 
-**Responsible Minister of the Crown** means, subject to any enactment, any Minister of the Crown who has, under the authority of any warrant or with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies.
+**responsible Minister of the Crown** means, subject to any enactment, any Minister of the Crown who has, under the authority of any warrant or with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part applies.
 
 <a id="DLM194765"></a>
 
@@ -103,11 +113,15 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (1) The Ministry of Energy is hereby abolished.
 
-(2) The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is hereby amended by omitting from Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (as substituted by section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the [State Sector Amendment Act (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)) the words “Ministry of Energy”.
-
-(3) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is hereby amended by omitting from Schedule [1](../1975/9-ombudsmen-act-1975.md#DLM431204) the words “Ministry of Energy”.
+(2), (3) *Amendment(s) incorporated in the Act(s)*.
 
 (4) This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(4): this section brought into force, on 31 December 1990, by the [Ministry of Energy (Abolition) Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md#DLM143438) (SR 1990/355).
+
+</details>
 
 <a id="DLM194766"></a>
 
@@ -115,37 +129,37 @@ In this Part of this Act, unless the context otherwise requires,—
 
 Unless in any case the context otherwise requires, and subject to the provisions of this Act, in any enactment or in any regulations or in any instrument or document,—
 
-- (a) Every reference to the Minister of Energy shall be read as a reference to the responsible Minister of the Crown:
-- (b) Every reference to the Secretary of Energy shall be read as a reference to the chief executive of the responsible department of State:
-- (c) Every reference to the Ministry of Energy shall be read as a reference to the responsible department of State.
+- (a) every reference to the Minister of Energy shall be read as a reference to the responsible Minister of the Crown:
+- (b) every reference to the Secretary of Energy shall be read as a reference to the chief executive of the responsible department of State:
+- (c) every reference to the Ministry of Energy shall be read as a reference to the responsible department of State.
 
 <a id="DLM194767"></a>
 
 #### 5 Consequential amendments
 
-The enactments specified in Schedule [1](#DLM195059) to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 1](#DLM195059) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM194768"></a>
 
 #### 6 Repeals
 
-The enactments specified in Schedule [2](#DLM195086) to this Act are hereby repealed.
+The enactments specified in [Schedule 2](#DLM195086) are hereby repealed.
 
 <a id="DLM194769"></a>
 
 #### 7 Consequential amendments to regulations
 
-(1) The regulations specified in Schedule [3](#DLM195087) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The regulations specified in [Schedule 3](#DLM195087) are hereby amended in the manner indicated in that schedule.
 
-(2) The amendment by this section of the regulations specified in Schedule [3](#DLM195087) to this Act shall be without prejudice to any power of amending or revoking those regulations.
+(2) The amendment by this section of the regulations specified in [Schedule 3](#DLM195087) shall be without prejudice to any power of amending or revoking those regulations.
 
-(3) The Governor-General may from time to time, by Order in Council, consequentially revoke Schedule [3](#DLM195087) to this Act or any part of that Schedule.
+(3) The Governor-General may from time to time, by Order in Council, consequentially revoke [Schedule 3](#DLM195087) or any part of that schedule.
 
 <a id="DLM194770"></a>
 
 #### 8 Revocations
 
-The Orders specified in Schedule [4](#DLM195095) to this Act are hereby revoked.
+The orders specified in [Schedule 4](#DLM195095) are hereby revoked.
 
 ### Savings
 
@@ -153,16 +167,16 @@ The Orders specified in Schedule [4](#DLM195095) to this Act are hereby revoked.
 
 #### 9 Delegation of powers by Minister or Secretary
 
-Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
 <a id="DLM194773"></a>
 
 #### 10 Existing proceedings
 
-Where, before the commencement of section [3](#DLM194765) of this Act, the Ministry of Energy or any officer of the Ministry of Energy in relation to the conduct of the affairs of that Ministry, has—
+Where, before the commencement of [section 3](#DLM194765), the Ministry of Energy or any officer of the Ministry of Energy in relation to the conduct of the affairs of that Ministry, has—
 
-- (a) Become a party to any proceedings whatever; or
-- (b) Initiated any action under the authority of any statutory provision formerly administered by the Minister of Energy,—
+- (a) become a party to any proceedings whatever; or
+- (b) initiated any action under the authority of any statutory provision formerly administered by the Minister of Energy,—
 
 such action or proceedings may be continued, completed, and enforced by or against the responsible Minister.
 
@@ -175,6 +189,12 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 <a id="DLM194775"></a>
 
 ## Part 2 Function of Minister in relation to price control
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 1 November 2010, by [section 158](../2010/116-electricity-industry-act-2010.md#DLM2634598) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 <a id="DLM194776"></a>
 
@@ -192,24 +212,13 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 #### 13 Control of goods or services
 
-(1) The Minister shall exercise and perform, in relation to goods and services of the classes specified in subsection [(2)](#DLM194789) of this section, all the powers and duties conferred on the Minister of Commerce under sections [53](../1986/5-commerce-act-1986.md#DLM88438), [54](../1986/5-commerce-act-1986.md#DLM88440) and [56](../1986/5-commerce-act-1986.md#DLM88446) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
-
-(2) This section applies to goods of the following classes:
-
-- (a) Coal, coal products, electricity, gas, geothermal energy, petroleum, petroleum products, petroleum chemicals, and engine fuels:
-- (b) Any other goods being kinds, forms, or sources of energy, or products from sources of energy, that the Governor-General may from time to time, by Order in Council, declare to be goods to which this section applies:
-- (c) Any services relating to matters concerning energy that the Governor-General may from time to time, by Order in Council, declare to be services to which this section applies.
-
-1977 No 33 s 12; [1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [110(1)](../1986/5-commerce-act-1986.md#DLM89982)
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 May 2001, by section [27(5)](../2001/32-commerce-amendment-act-2001.md#DLM92713) Commerce Amendment Act 2001 (2001 No 32) by substituting the expression “sections 53, 54 and 56 of the Commerce Act 1986” for the expression “sections 53 and 54 of the Commerce Act 1986”. *See* section [26](../2001/32-commerce-amendment-act-2001.md#DLM92712) of that Act as to nothing in that Act: (a) enabling any proceedings to be brought that were barred before 26 May 2001; or (b) affecting any proceedings commenced before 26 May 2001.
-- The heading to section 13 was amended, as from 18 October 2004, by section [12(1)](../2004/82-commerce-amendment-act-no-2-2004.md#DLM315515) Commerce Amendment Act (No 2) 2004 (2004 No 82) by substituting the words “goods or services” for the word “prices”.
-- Subsection (1) was amended, as from 18 October 2004, by section [12(2)](../2004/82-commerce-amendment-act-no-2-2004.md#DLM315515) Commerce Amendment Act (No 2) 2004 (2004 No 82) by omitting the words “the prices of”.
-- Section 13(2)(a): amended, on 1 October 2008, by [section 6](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382727) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 13: repealed, on 1 November 2010, by [section 158](../2010/116-electricity-industry-act-2010.md#DLM2634598) of the Electricity Industry Act 2010 (2010 No 116).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM194793"></a>
 
@@ -219,17 +228,17 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 #### 14 Purpose of levies
 
-(1) Levies recovered under this Part, except levies recovered under section [24](#DLM195028), must be applied only for the purposes of meeting the reasonable costs and expenses of—
+(1) Levies recovered under this Part, except levies recovered under [section 24](#DLM195028), must be applied only for the purposes of meeting the reasonable costs and expenses of—
 
 - (a) the inspection, monitoring, and related services to which they relate and matters incidental to those services, being—
   - (i) services carried out by the Ministry under any Act or related arbitration services; or
   - (ii) services carried out by the Department of Building and Housing under any Act or related arbitration services; or
   - (iii) services carried out by the Department of Labour under any Act or related arbitration services; and
 - (b) the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry or by the Department of Labour; and
-- (c) the dissemination by the Ministry of information to assist consumers to choose, and alternate, between competing electricity retailers (as defined in section [2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)); and
+- (c) the dissemination by the Ministry of information to assist consumers to choose, and alternate, between competing electricity retailers (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992) or gas retailers (as defined in [section 2(1)](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992); and
 - (d) the recovery of those levies.
 
-(2) Levies recovered under section [24](#DLM195028) must be applied only for the purposes of meeting the reasonable costs and expenses of—
+(2) Levies recovered under [section 24](#DLM195028) must be applied only for the purposes of meeting the reasonable costs and expenses of—
 
 - (a) the inspection, monitoring, and related services to which they relate and matters incidental to those services, being services carried out by the Ministry under any Act or related arbitration services; and
 - (b) the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry; and
@@ -237,10 +246,8 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (aa) was inserted, as from 1 July 1998, by section [2](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427283) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68). *See* section [7](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427289) of that Act as to the validation of past expenditure of levy revenues. See section [8](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427290) of that Act as to payments into the Crown Bank Account.
-- Section 14 was substituted, as from 12 December 2000, by section [3](../2000/72-ministry-of-energy-abolition-amendment-act-2000.md#DLM77728) Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).
-- Paragraph (ba) was inserted, as from 8 August 2001, by section [3](../2001/43-ministry-of-energy-abolition-amendment-act-2001.md#DLM98374) Ministry of Energy (Abolition) Amendment Act 2001 (2001 No 43).
-- Section 14 was substituted, as from 5 December 2006, by section [4](../2006/73-ministry-of-energy-abolition-amendment-act-2006.md#DLM396773) Ministry of Energy (Abolition) Amendment Act 2006 (2006 No 73).
+- Section 14: substituted, on 5 December 2006, by [section 4](../2006/73-ministry-of-energy-abolition-amendment-act-2006.md#DLM396773) of the Ministry of Energy (Abolition) Amendment Act 2006 (2006 No 73).
+- Section 14(1)(c): amended, on 1 November 2010, by [section 159](../2010/116-electricity-industry-act-2010.md#DLM2634599) of the Electricity Industry Act 2010 (2010 No 116).
 
 </details>
 
@@ -250,9 +257,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 24 October 1997, by clause [3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277) by substituting the words “Solid Energy New Zealand Limited” for the words “Coal Corporation of New Zealand Limited”.
-- In subsection (5) the expression “$250” was substituted, as from 1 October 1991, for the expression “$1,500”, the expression “$16,500” was substituted, as from 1 October 1991, for the expression “$15,000”, and the expression “$22,000” was substituted, as from 1 October 1991, for the expression “$20,000”, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 15: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -264,8 +269,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- In subsection (4)(a) and (b) the expression “$6,600” was substituted, as from 1 October 1991, for the expression “$6,000”, and the expression “$16,500” was substituted, as from 1 October 1991, for the expression “$15,000” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 16: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -277,8 +281,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 17: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -290,8 +293,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- In subsection (4) the expression “$3,300” was substituted, as from 1 October 1991, for the expression “$3,000” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 18: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -303,7 +305,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 19: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -315,10 +317,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- In subsection (3) the words “owner to whom subsection (2) of this section applies” were substituted, as from 1 October 1991, for the word “user”, and the words “from which geothermal energy is used” were omitted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- In subsections (5), (6), and (8) the word “owner” was substituted, as from 1 October 1991, for the word “user” wherever it occurs, and in subsection (8) the word “owners” was substituted, as from 1 October 1991, for the word “users” in both places where it occurs, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 20: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -330,10 +329,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the words “owner of a pipeline” were substituted, as from 1 October 1991, for the words “holder of a pipeline authorisation” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- In subsection (3) the word “owner” was substituted, as from 1 October 1991, for the word “holder” and the words “pipeline authorisation … the pipeline” were substituted, as from 1 October 1991, for the word “authorisation” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (5) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 21: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -343,11 +339,11 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 #### 22 Electricity levies
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Electricity Act 1992 shall have the meanings so defined.
+(1) In this section, unless the context otherwise requires, expressions defined in the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) shall have the meanings so defined.
 
 (2) Not later than 30 days after the last days of March, June, September, and December in each year, every person or body who or which generates electricity for sale (including the Electricity Corporation of New Zealand Limited) shall supply the Secretary with a true and accurate return of all electricity sold from such generation during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section:
 
-Provided that any person or body who or which has sold from such generation less than 500 megawatt hours of electricity during any such period need not supply a return nor pay any levy.
+provided that any person or body who or which has sold from such generation less than 500 megawatt hours of electricity during any such period need not supply a return nor pay any levy.
 
 (3) The levy payable on all such electricity that has been sold during the said periods of 3 months shall be 2 cents for each complete 100 kilowatt hours of such electricity or such lesser amount for each complete 100 kilowatt hours as may be prescribed.
 
@@ -357,7 +353,7 @@ Provided that any person or body who or which has sold from such generation less
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the expression “Electricity Act 1992” was substituted, as from 18 December 1992, for the expression “Electricity Act 1968” by section [178(2)](../1992/122-electricity-act-1992.md#DLM284146) Electricity Act 1992 (1992 No 122).
+- Section 22(1): amended, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 
 </details>
 
@@ -371,12 +367,12 @@ Provided that any person or body who or which has sold from such generation less
 
 (3) Not later than 30 days after the last days of March, June, September, and December in each year—
 
-- (a) Every person or body who or which sells piped gas to a gas retailer (whether or not that gas retailer is also a gas wholesaler); and
-- (b) Every gas retailer who sells piped gas which is not subject to a levy pursuant to paragraph [(a)](#DLM195026) of this subsection—
+- (a) every person or body who or which sells piped gas to a gas retailer (whether or not that gas retailer is also a gas wholesaler); and
+- (b) every gas retailer who sells piped gas which is not subject to a levy pursuant to paragraph (a)—
 
 shall supply the Secretary with true and accurate returns of the energy content of all such gas that has been so sold during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section.
 
-(4) Notwithstanding anything in subsection [(3)](#DLM195026) of this section, any person or body who or which has sold, during any period referred to in that subsection in respect of which a levy would, apart from this subsection, be payable under this section by that person or body, less than 10,000 gigajoules of gas need not supply a return, nor pay any levy, in respect of that period.
+(4) Notwithstanding anything in subsection (3), any person or body who or which has sold, during any period referred to in that subsection in respect of which a levy would, apart from this subsection, be payable under this section by that person or body, less than 10 000 gigajoules of gas need not supply a return, nor pay any levy, in respect of that period.
 
 (5) The levy payable on all piped gas that has been so sold during the said periods of 3 months shall be 2 cents for each complete gigajoule or such lesser amount for each complete gigajoule as may be prescribed.
 
@@ -386,7 +382,7 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was substituted, as from 1 April 1993, by section [58(2)](../1992/124-gas-act-1992.md#DLM286566) Gas Act 1992 (1992 No 124).
+- Section 23: substituted, on 1 April 1993, by [section 58(2)](../1992/124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
 
 </details>
 
@@ -420,8 +416,6 @@ shall supply the Secretary with true and accurate returns of the energy content 
 - Section 24: substituted, on 1 October 2008, by [section 7](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382728) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 24(1)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 24(1)(b): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Subsection (3) was amended, as from 1 July 1998, by section [4](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427285) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by inserting the words “or such lesser amount for each complete litre as may be prescribed”.
-- Subsections (2) and (3) were substituted, and subsection (3A) was inserted, as from 1 January 2001, and with application in respect of the levy payable on petrol or diesel sold on or after that date, by section [4](../2000/72-ministry-of-energy-abolition-amendment-act-2000.md#DLM77730) Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).
 
 </details>
 
@@ -431,7 +425,7 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 25: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -443,8 +437,7 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 <details><summary>Amendment history</summary>
 
-- Section 25A was substituted, as from 28 September 1993, for the former section (as inserted by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69)) by section 2 Ministry of Energy (Abolition) Amendment Act 1993 (1993 No 140).
-- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+- Section 25A: repealed, on 1 July 1998, by [section 3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -454,12 +447,12 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 #### 26 Rebates
 
-(1) On the application of any person who has paid or is liable to pay any levy under this Part of this Act, the Secretary may grant a rebate in respect of the whole or any part of the levy to which the application relates.
+(1) On the application of any person who has paid or is liable to pay any levy under this Part, the Secretary may grant a rebate in respect of the whole or any part of the levy to which the application relates.
 
 (2) Before deciding to grant or not to grant a rebate under this section, the Secretary shall have regard to—
 
-- (a) Section [14](#DLM194794) of this Act; and
-- (b) The number of inspections of the operation concerned that were carried out during the period in respect of which the levy was paid or is payable.
+- (a) [section 14](#DLM194794); and
+- (b) the number of inspections of the operation concerned that were carried out during the period in respect of which the levy was paid or is payable.
 
 1977 No 33 s 15KC; 1989 No 28 s 9
 
@@ -467,13 +460,13 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 #### 27 Due dates for payment
 
-Every levy payable under any of the provisions of sections [22](#DLM195024), [23](#DLM195026), and [24](#DLM195028) of this Act shall be due and payable on the date specified in that behalf in the section under which the levy is payable.
+Every levy payable under any of the provisions of [sections 22](#DLM195024), [23](#DLM195026), and [24](#DLM195028) shall be due and payable on the date specified in that behalf in the section under which the levy is payable.
 
 1977 No 33 s 15M; 1989 No 28 s 10(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended, as from 1 July 1998, by section [5](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427286) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by substituting the expression “22, 23, and 24” for the expression “15 to 24”.
+- Section 27: amended, on 1 July 1998, by [section 5](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427286) of the Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
 </details>
 
@@ -481,15 +474,15 @@ Every levy payable under any of the provisions of sections [22](#DLM195024), [23
 
 #### 28 Penalty for late payment
 
-If any levy is not paid on or before the date on which it is payable, the person liable to pay it shall pay to the Secretary an additional amount equal to 10 percent of the unpaid amount.
+If any levy is not paid on or before the date on which it is payable, the person liable to pay it shall pay to the Secretary an additional amount equal to 10% of the unpaid amount.
 
-1977 No 33 S 15N; 1987 No 97 s 3(1)
+1977 No 33 s 15N; 1987 No 97 s 3(1)
 
 <a id="DLM195044"></a>
 
 #### 29 Recovery of levies
 
-All money payable to the Secretary under this Part of this Act shall be deemed to be payable to the Crown, and may be recovered from the person liable to pay it as a debt due to the Crown.
+All money payable to the Secretary under this Part shall be deemed to be payable to the Crown, and may be recovered from the person liable to pay it as a debt due to the Crown.
 
 1977 No 33 s 15O; 1987 No 97 s 3(1)
 
@@ -497,11 +490,11 @@ All money payable to the Secretary under this Part of this Act shall be deemed t
 
 #### 30 Payment into Departmental Bank Account
 
-All money received by the Secretary under this Part of this Act shall be paid into the Departmental Bank Account of the responsible department of State.
+All money received by the Secretary under this Part shall be paid into the Departmental Bank Account of the responsible department of State.
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 30: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -509,31 +502,31 @@ All money received by the Secretary under this Part of this Act shall be paid in
 
 #### 31 Power to inspect property, obtain information, and enter land
 
-(1) For the purpose of obtaining any information that may be required by the Secretary for the purposes of this Part of this Act, any person specifically or generally authorised in writing in that behalf by the Secretary may, from time to time—
+(1) For the purpose of obtaining any information that may be required by the Secretary for the purposes of this Part, any person specifically or generally authorised in writing in that behalf by the Secretary may, from time to time—
 
-- (a) Subject to subsection [(3)](#DLM195047) of this section, at any reasonable time enter any land, building, or place, other than a dwellinghouse:
-- (b) Inspect and examine any property and any books, accounts, vouchers, records, or documents:
-- (c) Require any person to produce any books, accounts, vouchers, records, or documents in that person's possession or under that person's control, and allow copies of or extracts from any such books, accounts, vouchers, records, or documents to be made or taken:
-- (d) Require any person to furnish any information or particulars that may be required by the Secretary.
+- (a) subject to subsection (3), at any reasonable time enter any land, building, or place, other than a dwellinghouse:
+- (b) inspect and examine any property and any books, accounts, vouchers, records, or documents:
+- (c) require any person to produce any books, accounts, vouchers, records, or documents in that person's possession or under that person's control, and allow copies of or extracts from any such books, accounts, vouchers, records, or documents to be made or taken:
+- (d) require any person to furnish any information or particulars that may be required by the Secretary.
 
 (2) Every such written authorisation shall contain—
 
-- (a) A reference to this section; and
-- (b) The full name of the authorised person; and
-- (c) A statement of the powers conferred on the authorised person by subsection [(1)](#DLM195047) of this section.
+- (a) a reference to this section; and
+- (b) the full name of the authorised person; and
+- (c) a statement of the powers conferred on the authorised person by subsection (1).
 
-(3) Every person exercising any power of entry under subsection [(1)](#DLM195047) of this section shall be in possession of the appropriate written authorisation, and evidence of identity, and shall produce them to the occupier of the land, building, or place—
+(3) Every person exercising any power of entry under subsection (1) shall be in possession of the appropriate written authorisation, and evidence of identity, and shall produce them to the occupier of the land, building, or place—
 
-- (a) If practicable, on first entering the land, building, or place; and
-- (b) Whenever subsequently reasonably required to do so by the occupier.
+- (a) if practicable, on first entering the land, building, or place; and
+- (b) whenever subsequently reasonably required to do so by the occupier.
 
 (4) Every person shall have the same privileges in relation to—
 
-- (a) The production to any authorised person of any books, accounts, vouchers, records, or documents; and
-- (b) The furnishing to any authorised person of any information or particulars; and
-- (c) The answering of questions put by any authorised person—
+- (a) the production to any authorised person of any books, accounts, vouchers, records, or documents; and
+- (b) the furnishing to any authorised person of any information or particulars; and
+- (c) the answering of questions put by any authorised person—
 
-under this section as witnesses have in Courts of law.
+under this section as witnesses have in courts of law.
 
 1977 No 33 s 15Q; 1987 No 97 s 3(1)
 
@@ -563,7 +556,7 @@ under this section as witnesses have in Courts of law.
 
 #### 33 Rates of levies, etc, may be prescribed
 
-(1) Without limiting the general power to make regulations conferred by section [35](#DLM195052) of this Act but subject to subsection [(2)](#DLM195049) of this section, regulations may be made under that section prescribing amounts or rates of levies, or formulas for calculating levies, lower than the amounts or rates set out in this Part of this Act.
+(1) Without limiting the general power to make regulations conferred by [section 35](#DLM195052) but subject to subsection (2) of this section, regulations may be made under that section prescribing amounts or rates of levies, or formulas for calculating levies, lower than the amounts or rates set out in this Part.
 
 (2) No such lower amount or rate, or formula, shall be prescribed unless the Minister has consulted those persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
@@ -573,7 +566,7 @@ under this section as witnesses have in Courts of law.
 
 #### 34 Amount of goods and services tax excluded
 
-It is hereby declared that the levies payable under this Part of this Act are exclusive of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+It is hereby declared that the levies payable under this Part are exclusive of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 1977 No 33 s 15T; 1989 No 28 s 12
 
@@ -597,6 +590,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660602"></a>
 
 #### 34B Outline of this Part
@@ -606,6 +601,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34B: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660603"></a>
 
@@ -617,6 +614,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660604"></a>
 
 #### 34D Interpretation
@@ -626,6 +625,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34D: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660644"></a>
 
@@ -637,6 +638,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660646"></a>
 
 #### 34F Definition of obligation engine fuel
@@ -646,6 +649,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34F: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660648"></a>
 
@@ -657,6 +662,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660650"></a>
 
 #### 34H Minister must recommend Order in Council under section 34G(2) providing qualifying biofuels must be sustainable biofuels
@@ -666,6 +673,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34H: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660651"></a>
 
@@ -677,6 +686,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660653"></a>
 
 #### 34J Governor-General may revise biofuel percentage
@@ -686,6 +697,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34J: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660654"></a>
 
@@ -697,6 +710,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660655"></a>
 
 #### 34L Obliged person’s required amount of qualifying biofuel
@@ -706,6 +721,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34L: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660656"></a>
 
@@ -717,6 +734,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660659"></a>
 
 #### 34N Required amount of qualifying biofuels may be divided into proportions or amounts by Order in Council
@@ -726,6 +745,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34N: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660660"></a>
 
@@ -737,6 +758,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660661"></a>
 
 #### 34P Exclusion for engine fuel exported from New Zealand
@@ -746,6 +769,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34P: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660664"></a>
 
@@ -757,6 +782,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660665"></a>
 
 #### 34R Surplus and shortfall
@@ -766,6 +793,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34R: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660667"></a>
 
@@ -777,6 +806,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660668"></a>
 
 #### 34T Entitlement agreements with biofuel owner who is not obliged person
@@ -787,6 +818,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660670"></a>
 
 #### 34U Entitlement agreements with biofuel owner who is obliged person
@@ -796,6 +829,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34U: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 ### Annual returns
 
@@ -815,6 +850,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660674"></a>
 
 #### 34W Auditing of annual returns
@@ -824,6 +861,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 34W: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 ### Civil penalty
 
@@ -843,6 +882,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660678"></a>
 
 #### 34Y Civil penalty for breaching section 34N(2)
@@ -853,15 +894,19 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1660680"></a>
 
-#### 34Z Definition of force majeure event
+#### 34Z Definition of *force majeure* event
 
 <details><summary>Amendment history</summary>
 
 - Section 34Z: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1660682"></a>
 
@@ -873,6 +918,8 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM195051"></a>
 
 ## Part 4 Miscellaneous provisions
@@ -883,16 +930,16 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Requiring specified classes of users or intending users of energy or of sources of energy to supply to the Secretary prescribed information as to—
-  - (i) The kinds, forms, and sources of energy used or to be used by them; and
-  - (ii) The purposes for which they are so used or to be used; and
-  - (iii) The means by which they are so used or to be used; and
-  - (iv) Changes or proposed changes in the kinds, forms, or sources of energy so used or to be used, or in the quantities so used or to be used:
-- (b) Prescribing standards or specifications for equipment used in the dispensing of engine fuel or refined petroleum products to consumers:
-- (c) Prescribing standards or specifications (including environmental or sustainability standards or specifications) to which engine fuel or refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
+- (a) requiring specified classes of users or intending users of energy or of sources of energy to supply to the Secretary prescribed information as to—
+  - (i) the kinds, forms, and sources of energy used or to be used by them; and
+  - (ii) the purposes for which they are so used or to be used; and
+  - (iii) the means by which they are so used or to be used; and
+  - (iv) changes or proposed changes in the kinds, forms, or sources of energy so used or to be used, or in the quantities so used or to be used:
+- (b) prescribing standards or specifications for equipment used in the dispensing of engine fuel or refined petroleum products to consumers:
+- (c) prescribing standards or specifications (including environmental or sustainability standards or specifications) to which engine fuel or refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
 - (d) requiring persons who sell engine fuel or refined petroleum products to consumers to display or provide information about the price, quality, sustainability, suitability, quantity, or nature of a class or classes of refined petroleum products or engine fuel:
 - (da) requiring persons who sell engine fuel to consumers not to promote or advertise that the engine fuel contains biofuel if the engine fuel comprises, by volume, a certain percentage of biofuel that is not more than 1%:
-- (e) Prescribing standards or specifications for fuel tank inlets on motor vehicles:
+- (e) prescribing standards or specifications for fuel tank inlets on motor vehicles:
 - (ea) providing for accreditation, certification, and verification for the purposes of regulations made under this Act:
 - (eb) *\[Repealed\]*
 - (ec) *\[Repealed\]*
@@ -901,21 +948,21 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - (ef) *\[Repealed\]*
 - (eg) prescribing the records that are required to be kept under [section 35B](#DLM1661015) and the length of time they must be kept:
 - (eh) prescribing the form of search warrants issued under [section 37A](#DLM1661056):
-- (f) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
-- (g) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
+- (g) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (1A) *\[Repealed\]*
 
-(2) The following may be incorporated by reference into a regulation made under subsection [(1)](#DLM195052):
+(2) The following may be incorporated by reference into a regulation made under subsection (1):
 
-- (a) Standards, procedures, or test methods of international organisations:
-- (b) Any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the regulation.
+- (a) standards, procedures, or test methods of international organisations:
+- (b) any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the regulation.
 
-(3) Any material incorporated in a regulation by reference under subsection [(2)](#DLM195052) is part of the regulation; and, unless otherwise provided in the regulations, every amendment made by the person or organisation originating the material is part of the regulation.
+(3) Any material incorporated in a regulation by reference under subsection (2) is part of the regulation; and, unless otherwise provided in the regulations, every amendment made by the person or organisation originating the material is part of the regulation.
 
-(4) The Secretary must make copies of all material and any amendments incorporated in regulations by reference under subsections [(2)](#DLM195052) and [(3)](#DLM195052) available for inspection, free of charge, at the head office of the Ministry.
+(4) The Secretary must make copies of all material and any amendments incorporated in regulations by reference under subsections (2) and (3) available for inspection, free of charge, at the head office of the Ministry.
 
-(5) Any material incorporated by reference has no effect until it is made available for inspection in accordance with subsection [(4)](#DLM195052).
+(5) Any material incorporated by reference has no effect until it is made available for inspection in accordance with subsection (4).
 
 1977 No 33 s 28
 
@@ -925,28 +972,23 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - Section 35(1)(c): amended, on 1 October 2008, by [section 10(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(c): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 35(1)(d): substituted, on 1 October 2008, by [section 10(2)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(d): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 35(1)(da): inserted, on 1 October 2008, by [section 10(2)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ea): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ea): amended, on 23 December 2008, by [section 5(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(eb): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(eb): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ec): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ec): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ed): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ed): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ee): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ee): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ef): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ef): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eg): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eh): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Paragraph (f) was amended, as from 28 July 1997, by section [2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50) by substituting the expression “$10,000” for the expression “$1,000”.
+- Section 35 (1)(f): amended, on 28 July 1997, by [section 2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
 - Section 35(1A): repealed, on 23 December 2008, by [section 5(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1A): inserted, on 1 October 2008, by [section 10(4)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(2): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(2): amended, on 23 December 2008, by [section 5(4)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(2): amended, on 1 October 2008, by [section 10(5)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Subsections (2) to (5) were inserted, as from 7 May 1999, by section [2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+- Section 35(3): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+- Section 35(4): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+- Section 35(5): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 
 </details>
 
@@ -1006,7 +1048,7 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 - (c) the extent to which records are being kept as required by [section 35B](#DLM1661015):
 - (d) the type, nature, or class of any engine fuel or goods capable of being used to make engine fuel:
 - (e) compliance with regulations made under this Act:
-- (f) the extent to which information supplied or published under section [36](#DLM195055) is correct and complete
+- (f) the extent to which information supplied or published under [section 36](#DLM195055) is correct and complete
 
 **person liable to be checked** means—
 
@@ -1104,7 +1146,6 @@ Every person commits an offence who,—
 
 - Section 36 heading: amended, on 20 September 2007, by [section 9(1)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 36(1): substituted, on 1 October 2008, by [section 12(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 36(1): amended, on 20 September 2007, by [section 9(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 36(1)(b): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1)(d): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1)(e): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
@@ -1125,9 +1166,9 @@ Every person commits an offence who,—
 
 (1) Every person commits an offence against this Act who, without sufficient reason (the proof whereof shall be on that person),—
 
-- (a) Fails to furnish, within the time specified in a notice given to that person under section [36(1)](#DLM195055)or (1A), the information or particulars required by that notice; or
-- (b) Furnishes, in response to a notice given to that person under section [36(1)](#DLM195055)or (1A), any information or particulars that to that person's knowledge is false or misleading in any material particular; or
-- (c) refuses or fails to furnish any information or particulars in the form and manner in which it is required by a notice under [36(1)](#DLM195055) or (1A).
+- (a) fails to furnish, within the time specified in a notice given to that person under [section 36(1) or (1A)](#DLM195055), the information or particulars required by that notice; or
+- (b) furnishes, in response to a notice given to that person under [section 36(1) or (1A)](#DLM195055), any information or particulars that to that person's knowledge is false or misleading in any material particular; or
+- (c) refuses or fails to furnish any information or particulars in the form and manner in which it is required by a notice under [section 36(1) or (1A)](#DLM195055).
 
 (2) Every person who commits an offence against subsection (1), [section 32](#DLM195048), [section 35A](#DLM1661014), or [section 35D](#DLM1661021) is liable on summary conviction,—
 
@@ -1158,7 +1199,7 @@ Every person commits an offence who,—
 
 (1) Any High Court Judge, District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of a District Court may issue a search warrant for any land, building, or place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that land, building, or place any thing that is evidence of 1 or more of the following:
 
-- (a) the commission of an offence under this Act by any person:
+- (a) the commission of an offence under this Act by any person.
 - (b) *\[Repealed\]*
 
 (2) The Judge, Community Magistrate, Justice, or Registrar may impose any reasonable conditions on the exercise of the warrant that he or she thinks fit.
@@ -1185,7 +1226,7 @@ Every person commits an offence who,—
 - (e) if necessary, to take copies of documents or extracts from documents that the warrant authorises the person who is executing the warrant to copy:
 - (f) if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
 
-(2) The powers in subsection (1) to enter and search the land, building, or place must not be exercised by a Ministry employee unless, when exercising the power, that employee is accompanied by a member of the police.
+(2) The powers in subsection (1) to enter and search the land, building, or place must not be exercised by a Ministry employee unless, when exercising the power, that employee is accompanied by a constable.
 
 (3) The person executing the search warrant may also seize any thing that he or she, or any person assisting him or her, finds in the course of executing the warrant, if the person executing the warrant has reasonable grounds to believe that a search warrant could be obtained to search for that thing.
 
@@ -1196,6 +1237,7 @@ Every person commits an offence who,—
 <details><summary>Amendment history</summary>
 
 - Section 37B: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1207,8 +1249,8 @@ A search warrant must—
 
 - (a) be in the prescribed form; and
 - (b) be directed to—
-  - (i) a member of the police by name; or
-  - (ii) any member of the police; or
+  - (i) a constable by name; or
+  - (ii) any constable; or
   - (iii) any Ministry employee authorised by the Secretary; and
 - (c) contain all of the following particulars:
   - (i) the land, building, or place that may be searched in accordance with the warrant; and
@@ -1221,6 +1263,8 @@ A search warrant must—
 <details><summary>Amendment history</summary>
 
 - Section 37C: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37C(b)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 37C(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 37C(c)(ii): amended, on 23 December 2008, by [section 11](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763928) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
@@ -1335,7 +1379,7 @@ The Secretary, or any person authorised by the Secretary for the purpose, may in
 
 (1) In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
 
-(2) Any member of the police may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
+(2) Any constable may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
 
 (3) An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
 
@@ -1354,6 +1398,7 @@ The Secretary, or any person authorised by the Secretary for the purpose, may in
 
 - Section 37J: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37J(1): amended, on 23 December 2008, by [section 12](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763929) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 37J(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1403,87 +1448,277 @@ Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this A
 
 ## Schedule 1 Enactments amended
 
-Section [5](#DLM194767)
+[s 5](#DLM194767)
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1925, No 38-The Electric Power Boards Act 1925 (Reprinted, 1976, Vol 4, p 3465) | By omitting from section 82(qa) (as inserted by section 8 of the Electric Power Boards Amendment Act 1979) the words **of Energy**. |
-|  |  |
-| 1945, No 41-The [Atomic Energy Act 1945](../1945/41-atomic-energy-act-1945.md#DLM239212) (RS Vol 1, p 189) | By repealing the definition of the term **Minister** in section [2](../1945/41-atomic-energy-act-1945.md#DLM239218) (as substituted by section 24 of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By inserting in section 2, after the definition of the term **Prescribed substance**, the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act |
-|  |  |
-| 1950, No 93-The Finance Act 1950 (RS Vol 11, p 387) | By repealing the definition of the term **Minister** in section 42(1) (as substituted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>. |
-|  |  |
-| 1963, No 23-The [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211) (RS Vol 16, p 389) | By repealing the definition of the term **Minister** in section [2](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348219) (as amended by section 18(3)(a) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By repealing section [4A(3)](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) (as amended by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)), and substituting the following subsection:<br>(3) Details of any departure from the operating guidelines shall be reported as soon as practicable to the Minister and the Minister of Conservation, and shall be included in the annual report of the department of State for the time being responsible for the administration of this Act made under section 30 of the State Sector Act 1988<br>.<br>By omitting from section [7](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348254) (as amended by section 18(3)(a) of the Ministry of Energy Act 1977) the words “of Energy”. |
-|  |  |
-| 1976, No 71-The [Energy Resources Levy Act 1976](../1976/71-energy-resources-levy-act-1976.md#DLM439694) | By repealing the definition of the term **Secretary** in section [2(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439800) (as inserted by section 20(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section s [36(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439941) and [37(1)(a)](../1976/71-energy-resources-levy-act-1976.md#DLM439944) (as amended in each case by section 20(1) of the Ministry of Energy Act 1977) the words “of Energy”. |
-| 1976, No 155-The [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509) | By repealing the definition of the term **Minister** in section [2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) (as substituted by section 25 of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown for the time being responsible for the administration of this Act<br>. |
-|  |  |
-| 1981, No 12-The [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) | By repealing the definition of the term **Minister** in section 2, and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By inserting in section 2, after the definition of the term **Production**, the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section [4(1)(f)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) the words “of Energy”. |
-|  |  |
-| 1987, No 88-The [Official Information Amendment Act 1987](../1987/8-official-information-amendment-act-1987.md#DLM101320) | By omitting so much of Schedule [3](../1987/8-official-information-amendment-act-1987.md#DLM101358) as relates to section 28(2) and (3) of the Ministry of Energy Act 1977. |
-| 1989, No 44-The [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808) | By omitting so much of Schedule [1](44-public-finance-act-1989.md#DLM163182) as relates to the Ministry of Energy Act 1977. |
+<a id="DLM2764414"></a>
 
-<details><summary>Amendment history</summary>
+#### Atomic Energy Act 1945 (1945 No 41) (RS Vol 1, p 189)
 
-- In this Schedule, items relating to the following Acts have been omitted:
-- Section 2(1) Electric Power Boards Act 1925 (1925 No 38), as from 8 August 1990, by section 12(2)(d) Electric Power Boards Amendment Act 1990 (1990 No 94).
-- The Electrical Supply Authorities Association Act 1930 (1930 No 42) by section 10 Electricity Supply Association Amendment Act 1987 (1987 No 137) (impliedly).
-- The Petroleum Act 1937 (1937 No 27), the Geothermal Energy Act 1953 (1953 No 102), the Construction Act 1959 (1959 No 32) (impliedly), the Mining Act 1971 (1971 No 25), the Coal Mines Act 1979 (1979 No 21), and the Quarries and Tunnels Act 1982 (1982 No 18), as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
-- Southland Electric Power Supply Act 1936, as from 30 June 1994, by section [36(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/111-southland-electricity-act-commencement-order-1994.md) [Southland Electricity Act Commencement Order 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/111-southland-electricity-act-commencement-order-1994.md) (SR 1994/111).
-- Sections 4, 4A and 4B Atomic Energy Act 1945 (1945 No 41) and the Iron and Steel Industry Act 1959 (1959 No 100), as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- The Electric Linemen Act 1959 (1959 No 46), the Electricity Act 1968 (1968 No 125), and the Electrical Registration Act 1979 (1979 No 139), as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
-- The Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69), as from 1 April 1993, by section 23(c) Plumbers, Gasfitters, and Drainlayers Amendment Act 1992 (1992 No 125).
-- The Gas Act 1982 (1982 No 18), as from 1 April 1993, by section [58(2)](../1992/124-gas-act-1992.md#DLM286566) Gas Act 1992 (1992 No 124).
+*Amendment(s) incorporated in the [Act(s)](../1945/41-atomic-energy-act-1945.md#DLM239212).*
 
-</details>
+<a id="DLM2824001"></a>
+
+#### Coal Mines Act 1979 (1979 No 21)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824002"></a>
+
+#### Construction Act 1959 (1959 No 32) (RS Vol 23, p 227)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824003"></a>
+
+#### Electric Linemen Act 1959 (1959 No 46) (Reprinted 1976, Vol 4, p 3445)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764413"></a>
+
+#### Electric Power Boards Act 1925 (1925 No 38) (Reprinted 1976, Vol 4, p 3465)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824004"></a>
+
+#### Electrical Registration Act 1979 (1979 No 139)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824005"></a>
+
+#### Electrical Supply Authorities Association Act 1930 (1930 No 42) (Reprinted 1976, Vol 5, p 3569)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824006"></a>
+
+#### Electricity Act 1968 (1968 No 125) (RS Vol 6, p 271)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764417"></a>
+
+#### Energy Resources Levy Act 1976 (1976 No 71)
+
+*Amendment(s) incorporated in the [Act(s)](../1976/71-energy-resources-levy-act-1976.md#DLM439694).*
+
+<a id="DLM2764415"></a>
+
+#### Finance Act 1950 (1950 No 93) (RS Vol 11, p 387)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824007"></a>
+
+#### Gas Act 1982 (1982 No 27)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824008"></a>
+
+#### Geothermal Energy Act 1953 (1953 No 102) (Reprinted 1975, Vol 3, p 2019)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764418"></a>
+
+#### International Energy Agreement Act 1976 (1976 No 155)
+
+*Amendment(s) incorporated in the [Act(s)](../1976/155-international-energy-agreement-act-1976.md#DLM440509).*
+
+<a id="DLM2824009"></a>
+
+#### Iron and Steel Industry Act 1959 (1959 No 100) (RS Vol 9, p 187)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764416"></a>
+
+#### Manapouri-Te Anau Development Act 1963 (1963 No 23) (RS Vol 16, p 389)
+
+*Amendment(s) incorporated in the [Act(s)](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211).*
+
+<a id="DLM2824010"></a>
+
+#### Mining Act 1971 (1971 No 25) (RS Vol 17, p 355)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764420"></a>
+
+#### Official Information Amendment Act 1987 (1987 No 88)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101358).*
+
+<a id="DLM2824011"></a>
+
+#### Petroleum Act 1937 (1937 No 27) (RS Vol 7, p 649)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764419"></a>
+
+#### Petroleum Demand Restraint Act 1981 (1981 No 12)
+
+*Amendment(s) incorporated in the [Act(s)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598).*
+
+<a id="DLM2824012"></a>
+
+#### Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2764421"></a>
+
+#### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101358).*
+
+<a id="DLM2824013"></a>
+
+#### Quarries and Tunnels Act 1982 (1982 No 18)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2824014"></a>
+
+#### Southland Electric Power Supply Act 1936 (1936 No 25) (RS Vol 11, p 381)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM195086"></a>
 
 ## Schedule 2 Repeals
 
-Section [6](#DLM194768)
+[s 6](#DLM194768)
 
-- 1977, No 33—The Ministry of Energy Act 1977. (RS Vol 21, p 517.)
-- 1981, No 78—The Ministry of Energy Amendment Act 1981. (RS Vol 21, p 553.)
-- 1983, No 81—The Ministry of Energy Amendment Act 1983. (RS Vol 21, p 553.)
-- 1985, No 196—The Ministry of Energy Amendment Act 1985. (RS Vol 21, p 554.)
-- 1987, No 97—The Ministry of Energy Amendment Act 1987. (RS Vol 21, p 554.)
-- 1988, No 134—The Ministry of Energy Amendment Act 1988.
-- 1989, No 28—The Ministry of Energy Amendment Act 1989
+<a id="DLM2764422"></a>
+
+#### Ministry of Energy Act 1977 (1977 No 33) (RS Vol 21, p 517)
+
+<a id="DLM2764423"></a>
+
+#### Ministry of Energy Amendment Act 1981 (1981 No 78) (RS Vol 21, p 553)
+
+<a id="DLM2764424"></a>
+
+#### Ministry of Energy Amendment Act 1983 (1983 No 81) (RS Vol 21, p 553)
+
+<a id="DLM2764425"></a>
+
+#### Ministry of Energy Amendment Act 1985 (1985 No 196) (RS Vol 21, p 554)
+
+<a id="DLM2764426"></a>
+
+#### Ministry of Energy Amendment Act 1987 (1987 No 97) (RS Vol 21, p 554)
+
+<a id="DLM2764427"></a>
+
+#### Ministry of Energy Amendment Act 1988 (1988 No 134)
+
+<a id="DLM2764428"></a>
+
+#### Ministry of Energy Amendment Act 1989 (1989 No 28)
 
 <a id="DLM195087"></a>
 
 ## Schedule 3 Consequential amendments to regulations
 
-Section 7(1)
+[s 7(1)](#DLM194769)
 
-| Title | Amendment |
-| --- | --- |
-| The [Geothermal Energy Regulations 1961](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15784) (SR 1961/124) | By revoking the definition in regulation [2(1)](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15790) of the term **Secretary**, and substituting the following definition:<br>**Secretary** means the chief executive of the department of State for the time being responsible for the administration of the Act<br>. |
-|  |  |
-| The Electrical Wiring Regulations 1976 (SR 1976/38) | By revoking the definition in regulation 2(1) of the term **Secretary**.<br>By omitting from regulations 5(2)(b) and 10(6) the words “Ministry of Energy”, and substituting in each case the word “Secretary” |
-|  |  |
-| The Ministry of Energy (Petroleum Products Specifications) Regulations 1988 (SR 1988/303) | By omitting from regulation 6(a) the words **of Energy**. |
+<a id="DLM2824015"></a>
 
-<details><summary>Amendment history</summary>
+#### Coal Mines (Electrical) Regulations 1980 (SR 1980/51)
 
-- In this Schedule, items relating to the following have been omitted:
-- The Coal Mines (Electrical) Regulations 1980 (SR 1980/51), the Coal Mines (Opencast Coal Mines) Regulations 1986 (SR 1986/277), the Mining (Safety) Regulations 1973 (SR 1973/82), the Quarries Regulations 1983 (SR 1983/39) (impliedly), and the Tunnels Regulations 1983 (SR 1983/40) (impliedly), as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
-- The Electrical Wiring Regulations 1976 (SR 1976/38), the Electrical Registration Regulations 1980 (SR 1980/225), and the Electrical Supply Regulations 1984 (SR 1984/167), as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
-- The Petroleum Regulations 1978 (SR 1978/255) and the Mining Regulations 1981 (SR 1981/347) (both impliedly), as from 1 October 1991, by sections [121](../1991/70-crown-minerals-act-1991.md#DLM247364) and [120(2)](../1991/70-crown-minerals-act-1991.md#DLM247363) respectively Crown Minerals Act 1991 (1991 No 70).
+*Amendment(s) incorporated in the regulations.*
 
-</details>
+<a id="DLM2824016"></a>
+
+#### Coal Mines (Opencast Coal Mines) Regulations 1986 (SR 1986/277)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824017"></a>
+
+#### Electrical Registration Regulations 1980 (SR 1980/225)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824018"></a>
+
+#### Electrical Supply Regulations 1984 (SR 1984/167)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2764430"></a>
+
+#### Electrical Wiring Regulations 1976 (SR 1976/38)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824020"></a>
+
+#### Electrical Wiring Regulations 1976, Amendment No 1 (SR 1976/184)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2764429"></a>
+
+#### Geothermal Energy Regulations 1961 (SR 1961/124)
+
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15784).*
+
+<a id="DLM2824021"></a>
+
+#### Mining Regulations 1981 (SR 1981/347)
+
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1981/347-mining-regulations-1981.md#DLM78955).*
+
+<a id="DLM2824022"></a>
+
+#### Mining (Safety) Regulations 1973 (SR 1973/82)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2764431"></a>
+
+#### Ministry of Energy (Petroleum Products Specifications) Regulations 1988 (SR 1988/303)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824023"></a>
+
+#### Petroleum Regulations 1978 (SR 1978/255)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824024"></a>
+
+#### Quarries Regulations 1983 (SR 1983/39)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2824025"></a>
+
+#### Tunnels Regulations 1983 (SR 1983/40)
+
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM195095"></a>
 
 ## Schedule 4 Orders revoked
 
-Section [8](#DLM194770)
+[s 8](#DLM194770)
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Ministry of Energy Act Commencement Order 1978 | 1978/66 |
-| The Ministry of Energy Act Commencement Order (No 2) 1978 | 1978/83 |
+<a id="DLM2764432"></a>
+
+#### Ministry of Energy Act Commencement Order 1978 (SR 1978/66)
+
+<a id="DLM2764433"></a>
+
+#### Ministry of Energy Act Commencement Order (No 2) 1978 (SR 1978/83)
 
 <a id="DLM1661616"></a>
 
@@ -1501,20 +1736,71 @@ Section [8](#DLM194770)
 
 ### 1 General
 
-This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Energy (Fuels, Levies, and References) Act 1989. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [sections 158](../2010/116-electricity-industry-act-2010.md#DLM2634598), [159](../2010/116-electricity-industry-act-2010.md#DLM2634599)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
 [Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763911) (2008 No 110)
 
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
 [Energy (Fuels, Levies, and References) Amendment Act 2008](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382700) (2008 No 60)
 
 [Energy (Fuels, Levies, and References) Amendment Act 2007](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968230) (2007 No 54)
+
+[Ministry of Energy (Abolition) Amendment Act 2006](../2006/73-ministry-of-energy-abolition-amendment-act-2006.md#DLM396766) (2006 No 73)
+
+[Ministry of Energy (Abolition) Amendment Act 1999](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24719) (1999 No 40)
+
+[Ministry of Energy (Abolition) Amendment Act 1998](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427276) (1998 No 68)
+
+[Ministry of Energy (Abolition) Amendment Act 1997](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410389) (1997 No 50)
+
+Gas Act 1992 (1992 No 124): [section 58(2)](../1992/124-gas-act-1992.md#DLM286566)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+[Ministry of Energy (Abolition) Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md#DLM143438) (SR 1990/355)
