@@ -9,9 +9,9 @@ assent: "1992-05-20"
 
 # Local Government Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/42-local-government-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/42/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/42-local-government-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/42/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 November 2010
 
 **Assent:** 20 May 1992
 
@@ -309,7 +309,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM261682"></a>
 
-#### 33 Repeal of Part [19A](../1974/66-local-government-act-1974.md#DLM419949)
+#### 33 Repeal of Part 19A
 
 (1) *\[Blank\]*
 
@@ -329,7 +329,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM261686"></a>
 
-#### 37 Repeal of Part [22](../1974/66-local-government-act-1974.md#DLM420739)
+#### 37 Repeal of Part 22
 
 (1) *\[Blank\]*
 
@@ -656,10 +656,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) *\[Blank\]*
 
-(2) Notwithstanding subsection [(1)](#DLM261841) of this section,—
+(2) *\[Repealed\]*
 
-- (a) Every person who is holding office at the date of the commencement of this section as a member of the Auckland Regional Council and every person who is elected as a member of the Auckland Regional Council after the commencement of this section and before the 10th day of October 1992 shall, unless he or she sooner vacates office under section [101ZB](../1974/66-local-government-act-1974.md#DLM417857) of the principal Act, vacate office when the members elected at the triennial general election to be held on the 10th day of October 1992 come into office; and
-- (b) Section [707E](../1974/66-local-government-act-1974.md#DLM424360) of the principal Act shall continue to apply in relation to every extraordinary vacancy in the membership of the Council under section [101ZB](../1974/66-local-government-act-1974.md#DLM417857) of the principal Act that occurs after the commencement of this section and before the 10th day of October 1992.
+<details><summary>Amendment history</summary>
+
+- Section 67(2): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM261842"></a>
 
@@ -764,11 +767,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 77 Auckland Centennial Memorial Park
 
-(1) The Auckland Regional Council shall continue to hold, for the purposes of a scenic park and as a memorial to commemorate the completion in the year nineteen hundred and forty of the first hundred years of settlement and progress in the Metropolitan District of Auckland, the land known as “the Auckland Centennial Memorial Park” and any other land acquired by the Council or its predecessors for the purposes of that park.
+<details><summary>Amendment history</summary>
 
-(2) The Auckland Regional Council shall continue to have the powers of the former Auckland Centennial Memorial Park Board under section 32(1) of the Auckland Centennial Memorial Park Act 1941.
+- Section 77: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(3) The Auckland Centennial Memorial Park Act 1941 is hereby amended by repealing sections 22 to 28 and sections 41 to 46 and 48 to 50 and 52 to 55 and 58 and 59.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM261859"></a>
 
@@ -911,37 +916,13 @@ Nothing in sections [81 to 86](#DLM261865) of this Act prevents the Canterbury R
 
 #### 89 Regional roads and motorways in Auckland
 
-(1) The Auckland Regional Council shall take all necessary steps pursuant to Part [22](../1974/66-local-government-act-1974.md#DLM420739) of the principal Act to complete the revocation, on or as soon as practicable after the 30th day of June 1992, of all existing regional roads in the Auckland Region, and for that purpose, Part [22](../1974/66-local-government-act-1974.md#DLM420739) of the principal Act shall continue in force notwithstanding its repeal by section [37](#DLM261686) of this Act.
-
-(2) New Zealand Transport Agency must take all necessary steps pursuant to the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) to resume on, or as soon as possible after, the 30th day of June 1992 responsibility for regional motorways in the Auckland Region and may delegate that responsibility in accordance with that Act.
-
-(3) When the Auckland Regional Council or New Zealand Transport Agency has completed all procedures necessary for the purposes of subsection [(1)](#DLM261888) of this section,—
-
-- (a) Any designation established upon its requirement or request in respect of a regional road, proposed regional road, or road improvement land shall transfer to the territorial authorities of the districts affected by the designation, and any such designation in respect of a regional motorway or proposed regional motorway shall transfer to either those territorial authorities or to New Zealand Transport Agency, as New Zealand Transport Agency may direct:
-- (b) Any portion of a regional road referred to in any declaration made by the Auckland Regional Authority or the Auckland Regional Council under section [371](../1974/66-local-government-act-1974.md#DLM420788) of the principal Act (which relates to limited access regional roads) shall be deemed to be a limited access road within the meaning of section [346](../1974/66-local-government-act-1974.md#DLM420636) of the principal Act.
-
-(4) Any body to which a designation is transferred by virtue of subsection [(3)(a)](#DLM261888) of this section has, and shall be deemed always to have had, power to accept, hold, maintain, and be responsible for that designation.
-
-(5) In this section, **specified date** means the date on which this section comes into force.
-
-(6) Unless, not later than one month after the specified date, all territorial authorities in the Auckland Region reach agreement on a basis for the allocation of assets and liabilities related to regional roads, road improvement land, and regional motorways, the allocation of those assets shall, to the extent to which it has not been so agreed, be deemed to be unresolved matters (except as they relate to the transfer of staff).
-
-(7) The Council shall, not later than 2 months after the specified date, refer all unresolved matters to the Local Government Commission, and section [97](#DLM261898) of this Act shall apply in respect of those matters as if those matters had been referred to the Commission under section [96(3)](#DLM261897) of this Act, and as if the date referred to in section [97(1)](#DLM261898) of this Act were the date 4 months after the specified date.
-
-(8) Subject to subsection [(9)](#DLM261888) of this section, where any land is to be transferred to a territorial authority or to New Zealand Transport Agency under this section, that land may be transferred pursuant to section [50(2)](../1981/35-public-works-act-1981.md#DLM46305) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), notwithstanding anything in subsection [(1)](../1981/35-public-works-act-1981.md#DLM46305) of that section.
-
-(9) Nothing in sections [40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall apply to the transfer of land pursuant to subsection [(8)](#DLM261888) of this section, but sections [40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act shall, after the transfer, apply to that land as if the transferee were a local authority and the land had not been so transferred.
-
-(10) This section shall come into force on the day on which this Act receives the Royal assent.
-
 <details><summary>Amendment history</summary>
 
-- Section 89(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 89(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 89(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 89(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM261890"></a>
 
@@ -1716,12 +1697,16 @@ Section [107(1)](#DLM262108)
 
 ### 1 General
 
-This is an eprint of the Local Government Amendment Act 1992. It incorporates all the amendments to the Local Government Amendment Act 1992 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Amendment Act 1992. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
