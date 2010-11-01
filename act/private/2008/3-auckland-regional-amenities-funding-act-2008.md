@@ -9,11 +9,17 @@ assent: "2008-08-29"
 
 # Auckland Regional Amenities Funding Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2008-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 29 August 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM1140003"></a>
 
@@ -33,9 +39,7 @@ assent: "2008-08-29"
 
 (7) The existing statutory frameworks for regional funding of the Auckland War Memorial Museum and the Museum of Transport and Technology provide a model for the funding of the organisations:
 
-(8) Territorial authorities funding the organisations should have a formal role, through the Electoral College, in the decisions on funding:
-
-The Parliament of New Zealand therefore enacts as follows:
+(8) Territorial authorities funding the organisations should have a formal role, through the Electoral College, in the decisions on funding.
 
 <a id="DLM1140006"></a>
 
@@ -62,7 +66,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) contribute to the well-being of the region; and
 - (b) contribute towards making Auckland a vibrant and attractive place to live in and visit.
 
-(2) The second purpose is to ensure that all the territorial authorities in the Auckland region are part of the mechanism and so contribute towards the funding of the specified amenities.
+(2) The second purpose is to ensure that the Auckland Council is part of the mechanism and so contributes towards the funding of the specified amenities.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140010"></a>
 
@@ -70,24 +80,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 In this Act, unless the context otherwise requires,—
 
-**adjusted revenue from rates** means the revenue from rates of a contributing authority multiplied by the differential factor shown opposite the contributing authority’s name in [Schedule 3](#DLM1140124)
-
 **advisory officer** means the advisory officer appointed under [clause 12 of Schedule 4](#DLM1140138)
 
 **Amenities Board** means the Amenities Board established by [section 11](#DLM1140060)
 
 **assessment criteria** means the assessment criteria in [section 14(1)](#DLM1140065)
 
-**Auckland region** means the region of the Auckland Regional Council
+**Auckland Council** means the local authority established by [section 6(1)](../../public/2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009
 
-**contributing authority** means a territorial authority listed in the first column of [Schedule 3](#DLM1140124)
-
-**district** means,—
-
-- (a) for the Franklin District Council, that part of the district within the Auckland region; and
-- (b) for every other contributing authority, the district of the contributing authority
-
-**Electoral College** means the Electoral College of territorial authority representatives established by [section 13(1)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83612) of the Auckland War Memorial Museum Act 1996
+**Auckland region** means the district of the Auckland Council
 
 **establishment day** means the day 28 days after this Act comes into force
 
@@ -117,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the part of the revenue from any general rate set under [section 13](../../public/2002/6-local-government-rating-act-2002.md#DLM132218) of that Act that is to be applied to the provision of water supply or wastewater services; and
 - (b) any targeted rate for the provision of water or wastewater services set under [section 16](../../public/2002/6-local-government-rating-act-2002.md#DLM132224) of that Act; and
 - (c) any targeted rate for water supply set under [section 19](../../public/2002/6-local-government-rating-act-2002.md#DLM132231) of that Act; and
-- (d) in the case of the Franklin District Council, any rate set in respect of land outside the Auckland region
+- (d) *\[Repealed\]*
 
 **second financial year** means the financial year after the first financial year
 
@@ -128,6 +129,18 @@ In this Act, unless the context otherwise requires,—
 - (c) does not include an organisation described in paragraph (a) or (b) that is the subject of a notice under [section 19(6)](#DLM1140071) that has come into force under [section 20(3)](#DLM1140072)
 
 **third financial year** means the financial year after the second financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **adjusted revenue from rates**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland Council**: inserted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland region**: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **contributing authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **district**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Electoral College**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **revenue from rates** paragraph (d): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140051"></a>
 
@@ -157,21 +170,31 @@ This Act establishes the Auckland Regional Amenities Funding Board.
 
 (1) The Funding Board has 10 members.
 
-(2) The Electoral College appoints 6 members.
+(2) The Auckland Council appoints 6 members.
 
 (3) The Amenities Board appoints 4 members.
 
-(4) One of the members appointed by the Electoral College must be a person who, in the opinion of the Electoral College, is appropriate to represent the interests of Māori in the Auckland region.
+(4) One of the members appointed by the Auckland Council must be a person who, in the opinion of the Auckland Council, is appropriate to represent the interests of Māori in the Auckland region.
 
 (5) The members must be persons who have the management skills, experience, and professional judgment necessary to do the Funding Board’s functions, in the opinion of those appointing them.
 
 (6) The following persons must not be appointed as members:
 
-- (a) a person who is currently an elected or appointed member of a contributing authority; or
-- (b) the chief executive of a contributing authority; or
-- (c) an employee of a contributing authority; or
+- (a) a person who is currently an elected or appointed member of the Auckland Council; or
+- (b) the chief executive of the Auckland Council; or
+- (c) an employee of the Auckland Council; or
 - (d) a current board member of a specified amenity; or
 - (e) a current officer or employee of a specified amenity.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7(6)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7(6)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7(6)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140056"></a>
 
@@ -250,7 +273,7 @@ This Act establishes the Amenities Board.
 
 #### 14 Assessment criteria
 
-(1) The assessment criteria that the Funding Board and the Electoral College apply under [sections 17 to 19](#DLM1140069) are as follows:
+(1) The assessment criteria that the Funding Board and the Auckland Council apply under [sections 17 to 19](#DLM1140069) are as follows:
 
 - (a) whether funding the organisation meets the purposes of this Act; and
 - (b) whether the organisation provides its facilities or services to residents of and visitors to the Auckland region; and
@@ -259,20 +282,34 @@ This Act establishes the Amenities Board.
 - (e) whether, according to independent market research, the residents of the Auckland region perceive the organisation as a regional one; and
 - (f) whether the organisation has proper governance and management structures; and
 - (g) whether the organisation has structures for ensuring that any funding provided to it under this Act is used predominantly for the organisation’s facilities or services; and
-- (h) whether the organisation has operated within a properly prepared budget, annual business plan, and long-term plan over the 5 years immediately before the date on which the Funding Board or the Electoral College applies this criterion; and
-- (i) whether the organisation has audited financial accounts covering the 5 years immediately before the date on which the Funding Board or the Electoral College applies this criterion; and
+- (h) whether the organisation has operated within a properly prepared budget, annual business plan, and long-term plan over the 5 years immediately before the date on which the Funding Board or the Auckland Council applies this criterion; and
+- (i) whether the organisation has audited financial accounts covering the 5 years immediately before the date on which the Funding Board or the Auckland Council applies this criterion; and
 - (j) whether the organisation is a registered charitable entity under the Charities Act 2005.
 
 (2) The Funding Board must monitor the specified amenities’ compliance with the assessment criteria.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 14(1)(h): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 14(1)(i): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140066"></a>
 
 #### 15 Discretion in application of assessment criteria
 
-The Funding Board and the Electoral College each has an absolute discretion in deciding—
+The Funding Board and the Auckland Council each has an absolute discretion in deciding—
 
 - (a) whether or not an organisation satisfies an assessment criterion; and
 - (b) the extent to which an organisation satisfies an assessment criterion.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### Procedure
 
@@ -280,32 +317,41 @@ The Funding Board and the Electoral College each has an absolute discretion in d
 
 #### 16 Organisation applies to be specified amenity
 
-(1) The Electoral College may invite organisations to apply to be a specified amenity.
+(1) The Auckland Council may invite organisations to apply to be a specified amenity.
 
 (2) The invitation must be given by public notice.
 
 (3) The public notice may require that applications be made only—
 
 - (a) by a particular type of arts, educational, rescue, or community organisation; or
-- (b) on terms that the Electoral College considers appropriate.
+- (b) on terms that the Auckland Council considers appropriate.
 
 (4) An application must—
 
-- (a) be in the form that the Electoral College specifies in the notice; and
-- (b) contain, or be accompanied by, any information that the Electoral College specifies in the notice.
+- (a) be in the form that the Auckland Council specifies in the notice; and
+- (b) contain, or be accompanied by, any information that the Auckland Council specifies in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16(3)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16(4)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16(4)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140069"></a>
 
 #### 17 Funding Board assesses application
 
-(1) The Funding Board must assess every application that the Electoral College receives under [section 16](#DLM1140068).
+(1) The Funding Board must assess every application that the Auckland Council receives under [section 16](#DLM1140068).
 
 (2) The Funding Board’s procedure for doing its assessments—
 
 - (a) must be determined by it; and
 - (b) may include hearing an applicant in person.
 
-(3) The Funding Board must give the Electoral College, in writing or electronically,—
+(3) The Funding Board must give the Auckland Council, in writing or electronically,—
 
 - (a) its assessment of whether an applicant satisfies—
   - (i) the requirements in the public notice, if there were any; and
@@ -313,20 +359,34 @@ The Funding Board and the Electoral College each has an absolute discretion in d
 - (b) its recommendation on whether the applicant should or should not be a specified amenity; and
 - (c) its reasons for its assessment and recommendation.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 17(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140070"></a>
 
-#### 18 Electoral College decides whether organisation to be specified amenity
+#### 18 Auckland Council decides whether organisation to be specified amenity
 
-The Electoral College must—
+The Auckland Council must—
 
 - (a) receive the Funding Board’s assessment and recommendation under [section 17](#DLM1140069); and
 - (b) apply the assessment criteria; and
 - (c) decide whether an applicant is to be a specified amenity; and
 - (d) if an applicant is to be a specified amenity, give a notice as described in [section 20](#DLM1140072).
 
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140071"></a>
 
-#### 19 Electoral College decides whether organisation to be suspended or cease to be specified amenity
+#### 19 Auckland Council decides whether organisation to be suspended or cease to be specified amenity
 
 (1) This section applies if the Funding Board considers that a specified amenity no longer satisfies 1 or more of the assessment criteria.
 
@@ -334,36 +394,48 @@ The Electoral College must—
 
 (3) The Funding Board must provide an opportunity for the amenity to be heard in relation to any notice before deciding that the amenity should be suspended or cease to be a specified amenity.
 
-(4) If the specified amenity does not satisfy the criterion or criteria within the period specified by the Funding Board, the Funding Board may give the Electoral College, in writing or electronically,—
+(4) If the specified amenity does not satisfy the criterion or criteria within the period specified by the Funding Board, the Funding Board may give the Auckland Council, in writing or electronically,—
 
 - (a) its recommendation on whether the specified amenity should be suspended from being or cease to be a specified amenity; and
 - (b) its reasons for its recommendation.
 
-(5) The Electoral College must—
+(5) The Auckland Council must—
 
 - (a) receive the Funding Board’s recommendation; and
 - (b) apply the assessment criteria; and
 - (c) decide whether the specified amenity should be suspended from being or cease to be a specified amenity.
 
-(6) If the Electoral College decides that a specified amenity listed in [Schedule 1](#DLM1140121) should cease to be a specified amenity, the following provisions apply:
+(6) If the Auckland Council decides that a specified amenity listed in [Schedule 1](#DLM1140121) should cease to be a specified amenity, the following provisions apply:
 
-- (a) the Electoral College must request the Minister of Local Government to recommend to the Governor-General the making of an Order in Council amending Schedule 1 by removing the name of the amenity; and
+- (a) the Auckland Council must request the Minister of Local Government to recommend to the Governor-General the making of an Order in Council amending Schedule 1 by removing the name of the amenity; and
 - (b) on receiving the request, the Minister may make the recommendation; and
 - (c) on receiving the recommendation, the Governor-General may make the Order in Council; and
-- (d) on the making of the Order in Council, the Electoral College must give notice as described in [section 20](#DLM1140072) that the amenity is no longer a specified amenity.
+- (d) on the making of the Order in Council, the Auckland Council must give notice as described in [section 20](#DLM1140072) that the amenity is no longer a specified amenity.
 
-(7) If the Electoral College decides that a specified amenity not listed in [Schedule 1](#DLM1140121) should cease to be a specified amenity, it must give notice as described in [section 20](#DLM1140072) that the amenity is no longer a specified amenity.
+(7) If the Auckland Council decides that a specified amenity not listed in [Schedule 1](#DLM1140121) should cease to be a specified amenity, it must give notice as described in [section 20](#DLM1140072) that the amenity is no longer a specified amenity.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(6): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(6)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(6)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(7): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140072"></a>
 
 #### 20 Notices
 
-(1) The Electoral College gives a notice under [section 18](#DLM1140070) or [19](#DLM1140071) by publishing it in the *Gazette*.
+(1) The Auckland Council gives a notice under [section 18](#DLM1140070) or [19](#DLM1140071) by publishing it in the *Gazette*.
 
-(2) The Electoral College must—
+(2) The Auckland Council must—
 
 - (a) notify the notice; and
-- (b) send a copy of the notice to each of the contributing authorities and the Amenities Board; and
+- (b) send a copy of the notice to  the Amenities Board; and
 - (c) make copies of the notice available for inspection by members of the public free of charge.
 
 (3) A notice given under [section 18](#DLM1140070) or [19](#DLM1140071) comes into force—
@@ -375,6 +447,14 @@ The Electoral College must—
 
 (5) A notice given under [section 18](#DLM1140070) or [19](#DLM1140071) is a regulation for the purposes of the Interpretation Act 1999, the Acts and Regulations Publication Act 1989, and the Regulations (Disallowance) Act 1989.
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(2)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140073"></a>
 
 ### Subpart 3 Funding process
@@ -385,26 +465,37 @@ The Electoral College must—
 
 #### 21 Funding principles
 
-(1) The funding principles to which the Funding Board and the Electoral College must have regard under [sections 24](#DLM1140079) and [28](#DLM1140084) are as follows:
+(1) The funding principles to which the Funding Board and the Auckland Council must have regard under [sections 24](#DLM1140079) and [28](#DLM1140084) are as follows:
 
 - (a) the primary purpose of the funding is to contribute to the expenses that the specified amenity must incur to provide its facilities or services; and
 - (b) funding is not available for capital expenditure; and
 - (c) funding is not available for any part of facilities or services that the specified amenity provides outside the Auckland region; and
-- (d) funding is not available for facilities or services that at any time in the 5 years immediately before the date on which the Funding Board or the Electoral College applies this paragraph have been provided funding by—
+- (d) funding is not available for facilities or services that at any time in the 5 years immediately before the date on which the Funding Board or the Auckland Council applies this paragraph have been provided funding by—
   - (i) a Crown entity, as defined in [section 7(1)](../../public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
   - (ii) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
 - (e) funding for the retention and preservation of a specified amenity’s library or collection takes priority over the amenity’s other expenses; and
 - (f) funding is available only if the specified amenity has made all reasonable endeavours to maximise its funding from other available funding sources; and
-- (g) total funding for all specified amenities assessed for a financial year must not exceed the maximum total levy for that year under [section 34](#DLM1140097); and
-- (h) any other funding principle that the Electoral College publicly notifies under subsection (3).
+- (g) total funding for all specified amenities assessed for a financial year must not exceed the maximum levy for that year under [section 34](#DLM1140097); and
+- (h) any other funding principle that the Auckland Council publicly notifies under subsection (3).
 
-(2) The Funding Board may recommend to the Electoral College that it add funding principles to those in subsection (1).
+(2) The Funding Board may recommend to the Auckland Council that it add funding principles to those in subsection (1).
 
-(3) The Electoral College—
+(3) The Auckland Council—
 
 - (a) may receive a recommendation from the Funding Board; and
 - (b) with or without a recommendation, may add funding principles; and
 - (c) must give public notice of the added funding principles.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(1)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(1)(g): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(1)(h): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### Funding applications
 
@@ -491,28 +582,45 @@ The Electoral College must—
 - (e) the maximum amount of remuneration payable by the Funding Board to its members; and
 - (f) the maximum amount of remuneration payable by the Funding Board to its advisory officer; and
 - (g) the maximum amount of the Board’s reasonable administrative costs; and
-- (h) the total levy that the Funding Board proposes, which may not exceed the maximum total levy calculated under [section 34](#DLM1140097); and
-- (i) any other information that is necessary to enable an informed assessment of the total levy that the Funding Board proposes.
+- (h) the  levy that the Funding Board proposes, which may not exceed the maximum  levy calculated under [section 34](#DLM1140097); and
+- (i) any other information that is necessary to enable an informed assessment of the  levy that the Funding Board proposes.
 
 (3) The draft funding plan must state the matters—
 
 - (a) in particular terms for the financial year to which the plan relates; and
 - (b) in general terms for each of the following 2 financial years.
 
-(4) The Funding Board must include in the draft funding plan an explanation of any significant changes between the total levy it proposes and the levy specified in the plan adopted for the immediately preceding financial year.
+(4) The Funding Board must include in the draft funding plan an explanation of any significant changes between the  levy it proposes and the levy specified in the plan adopted for the immediately preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2)(h): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 25(2)(i): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 25(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140082"></a>
 
-#### 26 Funding Board and Electoral College confer over draft funding plan
+#### 26 Funding Board and Auckland Council confer over draft funding plan
 
-(1) The chairpersons of the Funding Board and the Electoral College must decide jointly—
+(1) The chairperson of the Funding Board and a person appointed by the Auckland Council for the purpose must decide jointly—
 
-- (a) whether a meeting of the Electoral College is to be held to consider—
+- (a) whether a meeting of the Auckland Council is to be held to consider—
   - (i) the matter of the total levy that the Board proposes in its draft funding plan; or
   - (ii) any other matter in the plan; and
 - (b) if a meeting is to be held, whether it is to be held jointly with the Board or separately from it.
 
-(2) Every meeting of the Electoral College to consider a matter must be held before the draft funding plan is published under [section 27(1)(a)](#DLM1140083).
+(2) Every meeting of the Auckland Council to consider a matter must be held before the draft funding plan is published under [section 27(1)(a)](#DLM1140083).
+
+<details><summary>Amendment history</summary>
+
+- Section 26 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 26(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 26(1)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 26(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140083"></a>
 
@@ -521,14 +629,11 @@ The Electoral College must—
 (1) When the Funding Board is satisfied with its draft funding plan, it must, as soon as is practicable,—
 
 - (a) publicly notify it; and
-- (b) send it to the Electoral College, the specified amenities, and the contributing authorities.
+- (b) send it to the Auckland Council and the specified amenities.
 
-(2) The Electoral College, a specified amenity, or any other person may make a written or electronic submission to the Funding Board on any matter in the draft funding plan within 1 month after the day on which the plan is publicly notified.
+(2) The Auckland Council, a specified amenity, or any other person may make a written or electronic submission to the Funding Board on any matter in the draft funding plan within 1 month after the day on which the plan is publicly notified.
 
-(3) A contributing authority—
-
-- (a) may make a written or electronic submission to the Funding Board on any matter in the draft funding plan within 1 month after the day on which the draft plan is publicly notified; and
-- (b) must send a copy of the submission to the Electoral College.
+(3) *\[Repealed\]*
 
 (4) The Funding Board must give a reasonable opportunity to every person who makes a submission to appear and be heard on the submission.
 
@@ -538,41 +643,72 @@ The Electoral College must—
 
 - (a) consider the submissions; and
 - (b) make any modifications to the draft funding plan that the Board considers appropriate in light of the submissions; and
-- (c) refer the plan to the Electoral College; and
-- (d) request the Electoral College’s approval of the Board’s recommendation on the total levy.
+- (c) refer the plan to the Auckland Council; and
+- (d) request the Auckland Council's approval of the Board’s recommendation on the  levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(3): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(6)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(6)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140084"></a>
 
-#### 28 Electoral College considers funding plan
+#### 28 Auckland Council considers funding plan
 
-The Electoral College must—
+The Auckland Council must—
 
-- (a) consider the Funding Board’s recommendation on the total levy; and
-- (b) decide whether or not to approve the recommended total levy, having regard to the funding principles; and
+- (a) consider the Funding Board’s recommendation on the  levy; and
+- (b) decide whether or not to approve the recommended  levy, having regard to the funding principles; and
 - (c) advise the Funding Board of its decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 28 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 28: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 28(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 28(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140085"></a>
 
-#### 29 If Electoral College does not approve levy
+#### 29 If Auckland Council does not approve levy
 
-(1) This section applies if the Electoral College decides not to approve the recommended total levy under [section 28(b)](#DLM1140084).
+(1) This section applies if the Auckland Council decides not to approve the recommended  levy under [section 28(b)](#DLM1140084).
 
 (2) The dispute must be referred to an independent arbitrator.
 
 (3) The arbitrator must be appointed by—
 
-- (a) the Electoral College and the Funding Board jointly; or
+- (a) the Auckland Council and the Funding Board jointly; or
 - (b) if they are unable to agree on the appointment, the Local Government Commission.
 
 (4) The arbitrator must—
 
-- (a) take into account the submissions of the Funding Board and the Electoral College; and
+- (a) take into account the submissions of the Funding Board and the Auckland Council; and
 - (b) take into account the Funding Board’s duties; and
-- (c) decide on the total levy, which may not exceed the maximum total levy calculated under [section 34](#DLM1140097).
+- (c) decide on the  levy, which may not exceed the maximum  levy calculated under [section 34](#DLM1140097).
 
-(5) The total levy that the arbitrator decides on is the total levy to be used by the Funding Board for the purpose of fixing the individual levies under [section 35](#DLM1140103).
+(5) The  levy that the arbitrator decides on is the  levy to be used by the Funding Board.
 
-(6) The Funding Board must reconsider its draft funding plan and the amount of funding it provisionally decided to provide to each specified amenity to take account of the total levy that the arbitrator decides on.
+(6) The Funding Board must reconsider its draft funding plan and the amount of funding it provisionally decided to provide to each specified amenity to take account of the  levy that the arbitrator decides on.
+
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(3)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(4)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(4)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(6): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140086"></a>
 
@@ -589,142 +725,136 @@ The Electoral College must—
 
 - (a) make a copy available for public inspection; and
 - (b) give public notice that a copy is available for public inspection; and
-- (c) send a copy to each contributing authority and each specified amenity.
+- (c) send a copy to the Auckland Council and each specified amenity.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### First financial year
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140088"></a>
 
 #### 31 Individual payments for first financial year
 
-(1) The Funding Board must pay each specified amenity the amount shown opposite the amenity’s name in [Schedule 2](#DLM1140122) for the first financial year.
+<details><summary>Amendment history</summary>
 
-(2) However, the Funding Board must not pay the amount to Auckland Zoo unless [section 43](#DLM1140114) applies before 1 July in the first financial year.
+- Section 31: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(3) The Funding Board must be paid $300,000 for its administrative costs for the first financial year.
+</details>
 
-(4) [Sections 22 to 30](#DLM1140077) do not apply in respect of the first financial year.
+*\[Repealed\]*
 
 <a id="DLM1140089"></a>
 
 #### 32 Individual levies for first financial year
 
-(1) The Funding Board must calculate the individual levy of each contributing authority for the first financial year using the formula—
+<details><summary>Amendment history</summary>
 
-|  |  |  |
-| --- | --- | --- |
-| adjusted revenue | \_\_\_\_ × | total amount |
-| total adjusted revenue |  |  |
+- Section 32: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(2) The items in the formula are defined in subsections (3) to (5).
+</details>
 
-(3) **Adjusted revenue** means the adjusted revenue from rates of the contributing authority in the previous financial year.
-
-(4) **Total adjusted revenue** means the total adjusted revenue from rates of all contributing authorities in the previous financial year.
-
-(5) **Total amount** means the total amount to be paid under [section 31(1) to (3)](#DLM1140088).
+*\[Repealed\]*
 
 <a id="DLM1140095"></a>
 
 #### 33 Contributing authorities pay levies for first financial year
 
-(1) This section applies to the individual levy of each contributing authority for the first financial year.
+<details><summary>Amendment history</summary>
 
-(2) The contributing authority must pay the amount of the levy—
+- Section 33: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-- (a) out of its general revenues; and
-- (b) to the Funding Board; and
-- (c) on the next 1 July after the commencement of this Act.
+</details>
+
+*\[Repealed\]*
 
 ### Funding levies
 
 <a id="DLM1140097"></a>
 
-#### 34 Maximum individual and total levies for financial years after first financial year
+#### 34 Maximum levy for financial years after first financial year
 
-(1) The Funding Board must calculate the maximum individual levy of each contributing authority for each financial year after the first financial year using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| adjusted revenue | × | maximum total levy of contributing authorities |
-| total adjusted revenue |  |  |
-
-(2) The items in the formula are defined in subsections (3) to (5).
-
-(3) **Adjusted revenue** means the adjusted revenue from rates of the contributing authority in the previous financial year.
-
-(4) **Total adjusted revenue** means the total adjusted revenue from rates of all contributing authorities in the previous financial year.
-
-(5) **Maximum total levy of contributing authorities** is,—
+(1) The maximum levy is,—
 
 - (a) for the second financial year,—
   - (i) if [section 43](#DLM1140114) applies as at the specified date, $16 million; or
-  - (ii) if section 43 does not apply as at the specified date, $12 million; and
+  - (ii) if [section 43](#DLM1140114) does not apply as at the specified date, $12 million; and
 - (b) for the third financial year,—
-  - (i) if section 43 applies as at the specified date, $19 million; or
-  - (ii) if section 43 does not apply as at the specified date, $15 million; and
-- (c) for the fourth financial year and each following financial year, the amount equal to 2% of the total adjusted revenue from rates of all the contributing authorities in the previous financial year.
+  - (i) if [section 43](#DLM1140114) applies as at the specified date, $19 million; or
+  - (ii) if [section 43](#DLM1140114) does not apply as at the specified date, $15 million; and
+- (c) for the fourth financial year and each following financial year, the amount equal to 2% of the revenue from rates of the Auckland Council in the previous financial year.
 
-(6) In subsection (5), **specified date** means 30 November in the year immediately before the financial year for which the maximum total levy is being calculated.
+(2) In subsection (1), **specified date** means 30 November in the year immediately before the financial year for which the maximum levy is being calculated.
 
-(7) For each financial year after the first financial year, the individual levy of each contributing authority must bear the same proportion to the total of the individual levies of all the contributing authorities as the maximum individual levy of that contributing authority bears to the maximum total levy of the contributing authorities.
+<details><summary>Amendment history</summary>
+
+- Section 34: substituted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140103"></a>
 
-#### 35 Funding Board resolves to fix individual levies
+#### 35 Funding Board resolves to fix levy
 
-(1) This section applies when the Funding Board has the following for a financial year after the first financial year:
+(1) This section applies when the Funding Board has the following for a financial year after the second financial year:
 
 - (a) either—
-  - (i) the Electoral College’s approval of the total levy; or
-  - (ii) the arbitrator’s decision on the total levy; and
+  - (i) the Auckland Council's approval of the  levy; or
+  - (ii) the arbitrator’s decision on the  levy; and
 - (b) an adopted funding plan.
 
-(2) The Funding Board must—
-
-- (a) fix the amounts of the individual levies of each contributing authority by way of resolution; and
-- (b) send a copy of the resolution to each contributing authority.
+(2) The Funding Board must send written notice of the levy to the Auckland Council.
 
 (3) The Funding Board must comply with subsection (2) on or before 30 April before the financial year for which the levy is imposed.
 
+<details><summary>Amendment history</summary>
+
+- Section 35 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 35(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 35(1)(a)(i): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 35(1)(a)(ii): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 35(2): substituted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140104"></a>
 
-#### 36 Contributing authorities pay levies for financial years after first financial year
+#### 36 Auckland Council to pay levy for financial years after second financial year
 
-(1) This section applies to the individual levy of each contributing authority fixed in the resolution of the Funding Board under [section 35(2)](#DLM1140103).
+(1) This section applies to the levy notified under [section 35(2)](#DLM1140103).
 
-(2) The contributing authority must pay the amount of the levy—
+(2) The Auckland Council must pay the amount of the levy—
 
 - (a) out of its general revenues; and
 - (b) to the Funding Board; and
-- (c) on the next 1 July after the resolution.
+- (c) on the next 1 July after the notification.
+
+<details><summary>Amendment history</summary>
+
+- Section 36: substituted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140105"></a>
 
 #### 37 If contributing authority’s district changes
 
-(1) If a contributing authority's district changes because an Order in Council gives effect to a reorganisation scheme,—
+<details><summary>Amendment history</summary>
 
-- (a) the area that was previously subject to a levy under this Act continues to be subject to a levy; and
-- (b) the previously applicable differential factor continues to apply for the purpose of calculating the adjusted revenue from rates in respect of the land in that area.
+- Section 37: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(2) However, subsection (1) does not apply if any of subsections (3) to (6) applies.
+</details>
 
-(3) If a result of the Order in Council is that a contributing authority absorbs an area from another contributing authority, the Funding Board—
-
-- (a) must apply the differential factor applicable to the absorbing contributing authority to the area absorbed; and
-- (b) must do so for the year after the absorption and all later years.
-
-(4) If a result of the Order in Council is that part only of the district of a local authority is levied, the Funding Board must not take any account of that result.
-
-(5) The Funding Board is not authorised by subsection (3) or (4) to impose a levy on an area that is outside the contributing authorities’ districts when this Act comes into force.
-
-(6) The Local Government Commission may—
-
-- (a) review the effect of subsections (3) and (4) on the territorial authorities involved; and
-- (b) if the Commission considers it appropriate, make a decision that—
-  - (i) has an effect different from the effect that the subsections have; and
-  - (ii) applies for the period that the Commission considers appropriate.
+*\[Repealed\]*
 
 ### Funding payments
 
@@ -793,13 +923,26 @@ The Electoral College must—
 
 - (a) make a copy available for public inspection; and
 - (b) give public notice that a copy is available for public inspection; and
-- (c) send a copy to each contributing authority and the Amenities Board.
+- (c) send a copy to the Auckland Council and the Amenities Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140111"></a>
 
-#### 41 Contributing authority’s annual report
+#### 41 Auckland Council's annual report
 
-Every contributing authority must include information about its dealings with, and payments to, the Funding Board in its annual report under [section 98](../../public/2002/84-local-government-act-2002.md#DLM172354) of the Local Government Act 2002.
+The Auckland Council must include information about its dealings with, and payments to, the Funding Board in its annual report under [section 98](../../public/2002/84-local-government-act-2002.md#DLM172354) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 41 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 41: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140112"></a>
 
@@ -816,19 +959,25 @@ Every contributing authority must include information about its dealings with, a
 - (a) a central government agency; and
 - (b) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-(3) The specified amenity may not receive funding from a contributing authority for expenses that have been or are being funded under this Act.
+(3) The specified amenity may not receive funding from the Auckland Council for expenses that have been or are being funded under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140114"></a>
 
 #### 43 Auckland Zoo
 
-(1) In this section, **Auckland Zoo** means the Auckland City Council undertaking known as the Auckland Zoo or the Auckland Zoological Park.
+(1) In this section, **Auckland Zoo** means the Auckland  Council undertaking known as the Auckland Zoo or the Auckland Zoological Park.
 
 (2) This section applies if the Auckland Zoo—
 
 - (a) is established as a legal entity that—
   - (i) carries out the functions of the Auckland Zoo; and
-  - (ii) is separate from the Auckland City Council; and
+  - (ii) is separate from the Auckland  Council; and
 - (b) is registered as a charitable entity under the Charities Act 2005.
 
 (3) On the date on which the Auckland Zoo is both established and registered, the zoo—
@@ -836,77 +985,70 @@ Every contributing authority must include information about its dealings with, a
 - (a) is treated as if it were listed in [Schedule 1](#DLM1140121); and
 - (b) is subject to this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 43(2)(a)(ii): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140116"></a>
 
 ### Subpart 6 Transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140117"></a>
 
 #### 44 Funding Board: first appointments
 
-(1) As soon as is practicable after this Act comes into force,—
+<details><summary>Amendment history</summary>
 
-- (a) the Electoral College must meet and appoint members of the Funding Board under [section 7(2)](#DLM1140055); and
-- (b) the Amenities Board must meet and appoint members of the Funding Board under section 7(3).
+- Section 44: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(2) The following provisions apply to the first members appointed to the Funding Board:
+</details>
 
-- (a) of the 6 members appointed under [section 7(2)](#DLM1140055), 4 hold office for a term of 2 years and 2 for a term of 3 years; and
-- (b) of the 4 members appointed under section 7(3), 2 hold office for a term of 2 years and 2 for a term of 3 years; and
-- (c) whether a member holds office for a term of 2 years or 3 years must be determined by lot, unless the members agree on a different method.
-
-(3) The term of office of a Funding Board member to whom subsection (2) applies ends on the 30 May—
-
-- (a) in the second year after the member is appointed if the member’s term is 2 years; and
-- (b) in the third year after the member is appointed if the member’s term is 3 years.
-
-(4) If the Funding Board does not have at least 6 members by the establishment day, the Board must not do any function or duty, or exercise any power, under this Act.
-
-(5) [Clause 4(6) of Schedule 4](#DLM1140130) applies to—
-
-- (a) the first Funding Board appointed after the establishment day with 10 members; and
-- (b) every later Board.
+*\[Repealed\]*
 
 <a id="DLM1140118"></a>
 
 #### 45 Funding Board: first actions
 
-(1) The chairperson of the Electoral College must call the first meeting of the Funding Board as soon as is practicable after the establishment day.
+<details><summary>Amendment history</summary>
 
-(2) The chairperson of the Electoral College must chair the first meeting until the Funding Board’s members elect a chairperson.
+- Section 45: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(3) At its first meeting, the Funding Board must—
+</details>
 
-- (a) elect 1 of the 6 members appointed by the Electoral College under [section 7(2)](#DLM1140055) as chairperson; and
-- (b) elect any member as deputy chairperson.
-
-(4) The Funding Board must, as soon as is practicable, adopt appropriate procedural rules to govern its operations and the conduct of its meetings.
-
-(5) [Section 25(4)](#DLM1140081) does not apply to the first draft funding plan that the Funding Board prepares.
+*\[Repealed\]*
 
 <a id="DLM1140119"></a>
 
 #### 46 Amenities Board: first actions
 
-(1) The first appointments to the Amenities Board must be made before the establishment day.
+<details><summary>Amendment history</summary>
 
-(2) The first meeting of the Amenities Board must be held as soon as is practicable after this Act comes into force to appoint members of the Funding Board under [section 7(3)](#DLM1140055).
+- Section 46: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(3) The first meeting may be called by any of the Amenities Board’s members.
+</details>
 
-(4) At its first meeting, the Amenities Board must elect one of its members as chairperson.
+*\[Repealed\]*
 
 <a id="DLM1140120"></a>
 
 #### 47 Termination of contracts or agreements between specified amenities and contributing authorities
 
-(1) This section applies to a contract or agreement that—
+<details><summary>Amendment history</summary>
 
-- (a) is made between a specified amenity and a contributing authority; and
-- (b) is made for the purpose of funding the specified amenity; and
-- (c) is in force on 1 July of the first financial year after this Act comes into force in which funding is to be received by the specified amenity under this Act.
+- Section 47: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(2) The contract or agreement is terminated on the 1 July described in subsection (1)(c).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1140121"></a>
 
@@ -940,19 +1082,11 @@ Watersafe Auckland Incorporated
 
 [s 31](#DLM1140088)
 
-| **Specified amenity** | **Amount of funding** |
-| --- | --- |
-| Auckland Observatory and Planetarium Trust Board | $500,000 |
-| Auckland Philharmonia | $1,500,000 |
-| Auckland Regional Rescue Helicopter <br>Trust | $1,500,000 |
-| Auckland Theatre Company Limited | $800,000 |
-| Auckland Zoo | $4,000,000 |
-| Coastguard Northern Region Incorporated | $500,000 |
-| New Zealand National Maritime Museum Trust Board | $1,000,000 |
-| New Zealand Opera Limited | $500,000 |
-| Surf Life Saving Northern Region Incorporated | $700,000 |
-| The Auckland Festival Trust | $1,200,000 |
-| Watersafe Auckland Incorporated | $500,000 |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140124"></a>
 
@@ -960,15 +1094,11 @@ Watersafe Auckland Incorporated
 
 [s 4](#DLM1140010)
 
-| **Territorial authority** | **Differential factor** |
-| --- | --- |
-| Auckland City Council | 1.0 |
-| Franklin District Council | 0.6 |
-| Manukau City Council | 1.0 |
-| North Shore City Council | 1.0 |
-| Papakura District Council | 1.0 |
-| Rodney District Council | 0.6 |
-| Waitakere City Council | 1.0 |
+<details><summary>Amendment history</summary>
+
+- Schedule 3: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140126"></a>
 
@@ -990,11 +1120,18 @@ Watersafe Auckland Incorporated
 
 (1) In doing the functions and duties, and exercising the powers, of the Funding Board, the members must act independently of—
 
-- (a) the body that appointed them; and
-- (b) the contributing authorities; and
+- (a) the Amenities Board; and
+- (b) the Auckland Council; and
 - (c) the specified amenities.
 
 (2) In doing the functions and duties, and exercising the powers, of the Funding Board, the member referred to in [section 7(4)](#DLM1140055) must represent the interests of Māori in the Auckland region.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(1)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 2(1)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140129"></a>
 
@@ -1014,7 +1151,7 @@ Funding Board members are not personally liable for acts done or defaults made�
 
 (1) Every Funding Board member is appointed for a term of 3 years starting on the day after the date on which the previous term ends.
 
-(2) Subclause (1) does not apply to members appointed under [section 44](#DLM1140117) or [clause 6(3)](#DLM1140132).
+(2) Subclause (1) does not apply to members appointed under [clause 6(3)](#DLM1140132).
 
 (3) Every member is eligible for reappointment.
 
@@ -1030,6 +1167,12 @@ Funding Board members are not personally liable for acts done or defaults made�
 - (b) his or her successor is appointed.
 
 (6) The Funding Board’s functions, duties, and powers are not affected by a vacancy in its membership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140131"></a>
 
@@ -1048,9 +1191,9 @@ Funding Board members are not personally liable for acts done or defaults made�
 - (a) the member dies; or
 - (b) the member resigns his or her office on terms that do not permit his or her continuing to hold office; or
 - (c) the member is absent without leave from 2 consecutive Funding Board meetings; or
-- (d) the member becomes an elected or appointed member of a contributing authority; or
-- (e) the member becomes the chief executive of a contributing authority; or
-- (f) the member becomes an employee of a contributing authority; or
+- (d) the member becomes an elected or appointed member of the Auckland Council; or
+- (e) the member becomes the chief executive of the Auckland Council; or
+- (f) the member becomes an employee of the Auckland Council; or
 - (g) the member becomes a board member of a specified amenity; or
 - (h) the member becomes an employee of a specified amenity; or
 - (i) the member is declared bankrupt; or
@@ -1068,13 +1211,21 @@ Funding Board members are not personally liable for acts done or defaults made�
 
 (4) If an extraordinary vacancy occurs within 6 months before the date fixed for the next appointment to the office that has been vacated, the appointing body may decide not to fill the vacancy.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6(1)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 6(1)(e): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 6(1)(f): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1140133"></a>
 
 #### 7 Chairperson and deputy chairperson
 
 (1) The Funding Board must annually—
 
-- (a) elect 1 of the 6 members appointed by the Electoral College under section 7(2) as chairperson; and
+- (a) elect 1 of the 6 members appointed by the Auckland Council under section 7(2) as chairperson; and
 - (b) elect any member as deputy chairperson.
 
 (2) The chairperson and deputy chairperson may stand for re-election.
@@ -1088,6 +1239,12 @@ Funding Board members are not personally liable for acts done or defaults made�
 
 - (a) is absent; or
 - (b) is unable to act for any other reason.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7(1)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140134"></a>
 
@@ -1113,18 +1270,28 @@ The Funding Board may regulate its own proceedings on matters not specifically d
 
 #### 10 Remuneration
 
-(1) The Electoral College must decide how much to pay each member of the Funding Board after considering a recommendation from the Funding Board.
+(1) The Auckland Council must decide how much to pay each member of the Funding Board after considering a recommendation from the Funding Board.
 
-(2) The Electoral College must decide to pay an amount that is appropriate having regard to—
+(2) The Auckland Council must decide to pay an amount that is appropriate having regard to—
 
 - (a) the public purpose of the Board's functions; and
 - (b) the extent of public funding of the Board's operations.
 
-(3) The Electoral College must not determine a rate of pay for a Funding Board member in a financial year greater than that specified for the payment of a member in the funding plan adopted for the year.
+(3) The Auckland Council must not determine a rate of pay for a Funding Board member in a financial year greater than that specified for the payment of a member in the funding plan adopted for the year.
 
-(4) The Funding Board must recommend to the Electoral College how much a member of the Board should be paid in a financial year having regard to the matters in subsections (2) and (3).
+(4) The Funding Board must recommend to the Auckland Council how much a member of the Board should be paid in a financial year having regard to the matters in subsections (2) and (3).
 
-(5) The Funding Board must pay its members the amount determined by the Electoral College.
+(5) The Funding Board must pay its members the amount determined by the Auckland Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 10(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 10(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 10(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 10(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 4 clause 10(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140137"></a>
 
@@ -1141,7 +1308,7 @@ The Funding Board may liaise, consult, and, if it considers necessary, enter int
 
 (1) The Funding Board may appoint an advisory officer to assist it in doing its functions.
 
-(2) However, if the Electoral College requires it, the advisory officer must be a person seconded for service from one of the contributing authorities.
+(2) However, if the Auckland Council requires it, the advisory officer must be a person seconded for service from the Auckland Council.
 
 (3) The advisory officer is responsible to the Funding Board for—
 
@@ -1150,6 +1317,12 @@ The Funding Board may liaise, consult, and, if it considers necessary, enter int
 - (c) providing services and advice to Board members; and
 - (d) ensuring the effective, efficient, and economic management of the Board’s operations and planning; and
 - (e) doing any other functions that the Board delegates to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 12(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1140139"></a>
 
@@ -1162,14 +1335,49 @@ The Funding Board may liaise, consult, and, if it considers necessary, enter int
 - (a) has and may do all the Auditor-General’s functions and duties under the Public Audit Act 2001; and
 - (b) has and may exercise all the Auditor-General’s powers under the Public Audit Act 2001.
 
-**Legislative history**
+**Notes**
 
-2007-09-04 Introduction (Bill 151–1)
+### 1 General
 
-2007-09-19 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Auckland Regional Amenities Funding Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-2008-08-05 Reported from Local Government and Environment Committee (Bill 151–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2008-08-27 Second reading, third reading
+### 2 Status of reprints
 
-2008-08-29 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
