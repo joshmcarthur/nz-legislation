@@ -9,17 +9,19 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 30 March 1988
+
+**Commencement:** see section 1(2)
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Office of the State Services Commission.
+This Act is administered by the Office of the State Services Commission.
 
 An Act—
 
@@ -34,9 +36,9 @@ An Act—
 
 <details><summary>Amendment history</summary>
 
-- Long Title paragraph (b): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Long Title paragraph (d): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Long Title paragraph (g): amended, on 25 January 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Title paragraph (b): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Title paragraph (d): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Title paragraph (g): amended, on 25 January 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
 
@@ -46,7 +48,7 @@ An Act—
 
 (1) This Act may be cited as the State Sector Act 1988.
 
-(2) This Act shall come into force on the 1st day of April 1988.
+(2) This Act shall come into force on 1 April 1988.
 
 <a id="DLM129117"></a>
 
@@ -2020,9 +2022,9 @@ any of the Commissioner's powers under [section 74](#DLM129787) of this Act.
 
 #### 74C Negotiation of conditions of employment for employees of tertiary education institutions
 
-(1) For the period beginning with the commencement of this section and ending with the close of the 31st day of December 1991, the Commissioner shall be responsible for negotiating under the Employment Contracts Act 1991 collective employment contracts that cover or that are proposed to cover any group of employees in any tertiary education institution. The negotiations conducted by the Commissioner under this subsection shall be conducted in consultation with the representatives of the employer or employers who will be bound by the proposed collective employment contracts, which representatives shall be employers, or organisations of employers, of persons employed in a tertiary education institution.
+(1) For the period beginning with the commencement of this section and ending with the close of 31 December 1991, the Commissioner shall be responsible for negotiating under the Employment Contracts Act 1991 collective employment contracts that cover or that are proposed to cover any group of employees in any tertiary education institution. The negotiations conducted by the Commissioner under this subsection shall be conducted in consultation with the representatives of the employer or employers who will be bound by the proposed collective employment contracts, which representatives shall be employers, or organisations of employers, of persons employed in a tertiary education institution.
 
-(2) On and after the 1st day of January 1992, the chief executive of each tertiary education institution shall be responsible either—
+(2) On and after 1 January 1992, the chief executive of each tertiary education institution shall be responsible either—
 
 - (a) individually; or
 - (b) jointly through any organisation of employers of persons employed in any tertiary education institution—
@@ -2854,7 +2856,7 @@ Every person who, at the commencement of this Act, holds any position in the Pub
 
 #### 94 Identical conditions of employment in respect of State services
 
-(1) The terms and conditions of employment of every person who, at the commencement of this Act, holds any position in the State services shall, on the 1st day of April 1988 (and thereafter until varied) be identical with the terms and conditions of that person's employment in the State services immediately before the 1st day of April 1988.
+(1) The terms and conditions of employment of every person who, at the commencement of this Act, holds any position in the State services shall, on 1 April 1988 (and thereafter until varied) be identical with the terms and conditions of that person's employment in the State services immediately before 1 April 1988.
 
 (2) Notwithstanding anything in subsection (1) of this section, no provision of any repealed Act that is inconsistent with any express provision of this Act shall, by virtue of that subsection, continue to have effect.
 
@@ -2862,7 +2864,7 @@ Every person who, at the commencement of this Act, holds any position in the Pub
 
 #### 95 Awards and agreements
 
-Every award and every agreement relating to the terms and conditions of employment of employees in the State services which was in force immediately before the commencement of this Act shall continue in force after the commencement of the 1st day of April 1988 notwithstanding any of the other provisions of this Act. Any such award or agreement shall have effect according to its tenor.
+Every award and every agreement relating to the terms and conditions of employment of employees in the State services which was in force immediately before the commencement of this Act shall continue in force after the commencement of 1 April 1988 notwithstanding any of the other provisions of this Act. Any such award or agreement shall have effect according to its tenor.
 
 <a id="DLM130386"></a>
 
@@ -2874,27 +2876,27 @@ Every award and every agreement relating to the terms and conditions of employme
 - (b) shall be deemed to be an award or an agreement registered under Part 7 of the Labour Relations Act 1987; but
 - (c) the rates of remuneration included in a determination or order deemed by this subsection to be an award or an agreement registered under Part 7 of the Labour Relations Act 1987 shall be paid rates.
 
-(2) An award or an agreement fixing the terms and conditions of employment of the employees of any Department may be delivered to the Arbitration Commission for registration under Part 7 of the Labour Relations Act 1987 at any time before the close of the 30th day of June 1988.
+(2) An award or an agreement fixing the terms and conditions of employment of the employees of any Department may be delivered to the Arbitration Commission for registration under Part 7 of the Labour Relations Act 1987 at any time before the close of 30 June 1988.
 
-(3) Except as provided in subsection (6) of this section, where an award or agreement fixing the terms and conditions of employment of employees of the State services has not been delivered to the Arbitration Commission for registration before the close of the 30th day of June 1988, no award or agreement fixing conditions of employment of those employees may be registered until after the expiry date of the determination or order deemed to be an award or agreement under subsection (1) of this section.
+(3) Except as provided in subsection (6) of this section, where an award or agreement fixing the terms and conditions of employment of employees of the State services has not been delivered to the Arbitration Commission for registration before the close of 30 June 1988, no award or agreement fixing conditions of employment of those employees may be registered until after the expiry date of the determination or order deemed to be an award or agreement under subsection (1) of this section.
 
-(4) Where any dispute arises between the parties over any matters to be incorporated into the award or agreement that will supersede a determination that is deemed by this section to be an award or agreement, either party may, before the close of the 30th day of June 1988, invoke the disputes procedure set out in Schedule 6 to the Labour Relations Act 1987.
+(4) Where any dispute arises between the parties over any matters to be incorporated into the award or agreement that will supersede a determination that is deemed by this section to be an award or agreement, either party may, before the close of 30 June 1988, invoke the disputes procedure set out in Schedule 6 to the Labour Relations Act 1987.
 
 (5) In making a decision on the dispute, the disputes committee or the Labour Court shall determine—
 
 - (a) whether the matter or matters in dispute are identical terms or conditions of employment to which [section 94](#DLM130384) of this Act applies; and
 - (b) if so, whether they should be incorporated in the proposed award or agreement.
 
-(6) Where, as at the close of the 30th day of June 1988, the only matters not settled in relation to the completion of an award or agreement are matters that have been referred to a disputes committee under subsection (4) of this section, that award or agreement may, notwithstanding any of the other provisions of this section, be delivered to the Arbitration Commission for registration forthwith upon the decision of the disputes committee or the Labour Court being advised to the parties.
+(6) Where, as at the close of 30 June 1988, the only matters not settled in relation to the completion of an award or agreement are matters that have been referred to a disputes committee under subsection (4) of this section, that award or agreement may, notwithstanding any of the other provisions of this section, be delivered to the Arbitration Commission for registration forthwith upon the decision of the disputes committee or the Labour Court being advised to the parties.
 
-(7) Except as provided in subsection (8) of this section, every award or agreement registered by the Arbitration Commission under this section shall come into force on the 1st day of July 1988.
+(7) Except as provided in subsection (8) of this section, every award or agreement registered by the Arbitration Commission under this section shall come into force on 1 July 1988.
 
-(8) The Commission may make an adjustment, with effect from the commencement of the 1st day of April 1988, to the salaries of any person or group of persons who, at the commencement of this Act,—
+(8) The Commission may make an adjustment, with effect from the commencement of 1 April 1988, to the salaries of any person or group of persons who, at the commencement of this Act,—
 
 - (a) held positions to which [section 12(1)(a)](../1977/110-higher-salaries-commission-act-1977.md#DLM15697) of the Higher Salaries Commission Act 1977 applied; or
-- (b) belonged to a group or class of employees whose salary scale had been the subject of an adjustment that took effect on the 10th day of November 1987 but who have not received an adjustment of at least 7 percent to their salaries as a result of that adjustment.
+- (b) belonged to a group or class of employees whose salary scale had been the subject of an adjustment that took effect on 10 November 1987 but who have not received an adjustment of at least 7% to their salaries as a result of that adjustment.
 
-(9) Any such adjustment made by the Commission under subsection (8) of this section shall be incorporated into the award or agreement that is to come into force on the 1st day of July 1988.
+(9) Any such adjustment made by the Commission under subsection (8) of this section shall be incorporated into the award or agreement that is to come into force on 1 July 1988.
 
 (10) Except where there is only one employer involved, every document registered under this section shall be an award.
 
@@ -2904,8 +2906,8 @@ Every award and every agreement relating to the terms and conditions of employme
 
 Every determination or order deemed to be registered under Part 7 of the Labour Relations Act 1987 by [section 96](#DLM130386) of this Act shall be deemed to include—
 
-- (a) with effect from the commencement of the 1st day of April 1988, the clauses set out in Schedule 6 to that Act (which clauses relate to disputes of rights); and
-- (b) with effect from the commencement of the 1st day of July 1988, the clauses set out in Schedule 7 to that Act (which clauses relate to settlement of personal grievances).
+- (a) with effect from the commencement of 1 April 1988, the clauses set out in Schedule 6 of that Act (which clauses relate to disputes of rights); and
+- (b) with effect from the commencement of 1 July 1988, the clauses set out in Schedule 7 of that Act (which clauses relate to settlement of personal grievances).
 
 <a id="DLM130388"></a>
 
@@ -2930,13 +2932,13 @@ shall be deemed to include an expiry date which shall be the first date upon whi
 
 #### 100 Recognition of service organisations as unions
 
-Every organisation recognised immediately before the commencement of this Act as a service organisation under the State Services Conditions of Employment Act 1977 shall be deemed to be registered under the Labour Relations Act 1987 as a union of workers with the coverage recognised under the State Services Conditions of Employment Act 1977 on the 31st day of March 1988, notwithstanding that it may have fewer than 1,000 financial members, and section 30 of the Labour Relations Act 1987 shall apply to each such organisation accordingly.
+Every organisation recognised immediately before the commencement of this Act as a service organisation under the State Services Conditions of Employment Act 1977 shall be deemed to be registered under the Labour Relations Act 1987 as a union of workers with the coverage recognised under the State Services Conditions of Employment Act 1977 on 31 March 1988, notwithstanding that it may have fewer than 1,000 financial members, and section 30 of the Labour Relations Act 1987 shall apply to each such organisation accordingly.
 
 <a id="DLM130391"></a>
 
 #### 101 Union rules
 
-(1) Every union that is deemed to be registered under the Labour Relations Act 1987 by [section 100](#DLM130390) of this Act shall, within the period of 12 months beginning on the 1st day of April 1988, amend its rules so as to ensure that they comply with the requirements as to rules of unions contained in that Act, and any amendment made to the rules after the date of commencement of this Act shall so comply.
+(1) Every union that is deemed to be registered under the Labour Relations Act 1987 by [section 100](#DLM130390) of this Act shall, within the period of 12 months beginning on 1 April 1988, amend its rules so as to ensure that they comply with the requirements as to rules of unions contained in that Act, and any amendment made to the rules after the date of commencement of this Act shall so comply.
 
 (2) If, at the end of the period of 12 months specified in subsection (1) of this section, the Registrar of Unions is satisfied that any rule or rules of any union or employers organisation do not comply with the requirements of the Labour Relations Act 1987, the Registrar may amend the rule or rules so as to ensure that it or they comply with those requirements, but any union or organisation affected by such an amendment may appeal to the Labour Court against the Registrar's decision to amend or against any part of that decision.
 
@@ -2948,7 +2950,7 @@ Every organisation recognised immediately before the commencement of this Act as
 
 #### 102 Deferring operation of sections of the Labour Relations Act 1987
 
-Sections 49 and 52 of the Labour Relations Act 1987 shall not, until the 1st day of April 1989, apply in respect of any organisation that has been deemed to be a union by [section 100](#DLM130390) of this Act.
+Sections 49 and 52 of the Labour Relations Act 1987 shall not, until 1 April 1989, apply in respect of any organisation that has been deemed to be a union by [section 100](#DLM130390) of this Act.
 
 <a id="DLM130393"></a>
 
@@ -2961,7 +2963,7 @@ Sections 49 and 52 of the Labour Relations Act 1987 shall not, until the 1st day
 
 (2) The provisions of the Labour Relations Act 1987 relating to union membership clauses shall apply in respect of the insertion of any union membership clause in any award or agreement after the commencement of this Act, including the replacement of any membership clause to which subsection (1) of this section applies.
 
-(3) Every service organisation that is deemed to be a union by [section 100](#DLM130390) of this Act shall, for a period of 12 months beginning on the 1st day of April 1988, have exclusive and unchangeable coverage of the persons in respect of whom it was recognised under the State Services Conditions of Employment Act 1977 immediately before the commencement of this Act.
+(3) Every service organisation that is deemed to be a union by [section 100](#DLM130390) of this Act shall, for a period of 12 months beginning on 1 April 1988, have exclusive and unchangeable coverage of the persons in respect of whom it was recognised under the State Services Conditions of Employment Act 1977 immediately before the commencement of this Act.
 
 <a id="DLM130394"></a>
 
@@ -2973,7 +2975,7 @@ All matters and proceedings commenced under or in accordance with the State Serv
 
 #### 105 Rights of employees of Public Service
 
-Notwithstanding the repeal of the State Services Act 1962, the provisions of sections 45 to 47, 55 to 59, and 70A and of Part 4 (other than the provisions of section 64(1)(a)) of that Act shall, until the close of the 30th day of June 1988, continue to apply to employees in the Public Service as if this Act had not been passed.
+Notwithstanding the repeal of the State Services Act 1962, the provisions of sections 45 to 47, 55 to 59, and 70A and of Part 4 (other than the provisions of section 64(1)(a)) of that Act shall, until the close of 30 June 1988, continue to apply to employees in the Public Service as if this Act had not been passed.
 
 <a id="DLM130396"></a>
 
@@ -2996,7 +2998,7 @@ shall continue to apply for the purposes of this Act only to the extent that the
 
 #### 107 Grading reviews of employees of Public Service
 
-(1) Notwithstanding anything in this Act, if, immediately before the 1st day of July 1988, any person has lodged an application under section 45 of the State Services Act 1962 for a review of the grading of the position that that person occupied, the provisions of that Act, so far as they are applicable to such an application and any rights of review or rights of appeal flowing therefrom, shall continue to apply to that application and to any such rights of review and appeal as if the State Services Act 1962 had not been repealed by this Act.
+(1) Notwithstanding anything in this Act, if, immediately before 1 July 1988, any person has lodged an application under section 45 of the State Services Act 1962 for a review of the grading of the position that that person occupied, the provisions of that Act, so far as they are applicable to such an application and any rights of review or rights of appeal flowing therefrom, shall continue to apply to that application and to any such rights of review and appeal as if the State Services Act 1962 had not been repealed by this Act.
 
 (2) The decision on any application for review shall be implemented by the chief executive of the Department affected in the same manner as if the State Services Act 1962 were still in force and as if that chief executive were the Commission.
 
@@ -3004,9 +3006,9 @@ shall continue to apply for the purposes of this Act only to the extent that the
 
 #### 108 Appeal rights of employees of Public Service
 
-(1) Notwithstanding anything in this Act if, immediately before the 1st day of July 1988, an appeal under section 57 or section 64 of the State Services Act 1962 is pending or if there is a right to such an appeal, either to the State Services Commission or to the Public Service Appeal Board, the provisions of that Act, so far as they are applicable, shall continue to apply to that appeal as if the State Services Act 1962 had not been repealed.
+(1) Notwithstanding anything in this Act if, immediately before 1 July 1988, an appeal under section 57 or section 64 of the State Services Act 1962 is pending or if there is a right to such an appeal, either to the State Services Commission or to the Public Service Appeal Board, the provisions of that Act, so far as they are applicable, shall continue to apply to that appeal as if the State Services Act 1962 had not been repealed.
 
-(2) Notwithstanding anything in this Act, if, immediately before the 1st day of April 1988,—
+(2) Notwithstanding anything in this Act, if, immediately before 1 April 1988,—
 
 - (a) an appeal under section 64(1)(a) of the State Services Act 1962 is pending; or
 - (b) there is a right to such an appeal,—
@@ -3064,7 +3066,7 @@ Without limiting the provisions of the Acts Interpretation Act 1924, it is hereb
 
 ## Schedule 1 Departments of the Public Service
 
-Sections 2(1), [27](#DLM129505)
+ss 2(1), [27](#DLM129505)
 
 <details><summary>Amendment history</summary>
 
@@ -3099,6 +3101,7 @@ Sections 2(1), [27](#DLM129505)
 - New Zealand Customs Service.
 - Department of the Prime Minister and Cabinet.
 - Ministry of Research, Science, and Technology.
+- Ministry of Science and Innovation
 - Serious Fraud Office.
 - Ministry of Social Development.
 - State Services Commission.
@@ -3109,6 +3112,7 @@ Sections 2(1), [27](#DLM129505)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 November 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) of the State Sector (Ministry of Science and Innovation) Order 2010 (SR 2010/247).
 - Schedule 1: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894855) of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
 - Schedule 1 New Zealand Food Safety Authority: inserted, on 1 July 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/163-state-sector-new-zealand-food-safety-authority-order-2007.md) of the State Sector (New Zealand Food Safety Authority) Order 2007 (SR 2007/163).
 - Schedule 1 Department of Child, Youth and Family Services: repealed, on 1 July 2006, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/128-state-sector-department-of-child-youth-and-family-services-order-2006.md) of the State Sector (Department of Child, Youth and Family Services) Order 2006 (SR 2006/128).
@@ -3121,7 +3125,7 @@ Sections 2(1), [27](#DLM129505)
 - Schedule 1 Ministry of Youth Affairs: repealed, on 1 October 2003, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/240-state-sector-ministry-of-youth-affairs-order-2003.md) of the State Sector (Ministry of Youth Affairs) Order 2003 (SR 2003/240).
 - Schedule 1 National Library Department: repealed, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19).
 - Schedule 1 National Library of New Zealand Te Puna Matauranga o Aotearoa: inserted, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19).
-- Schedule 1 Government Communiciations Security Bureau: inserted, on 2 April 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Schedule 1 Government Communications Security Bureau: inserted, on 2 April 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Schedule 1 Department of Social Welfare: repealed, on 1 October 2001, by [section 7(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Department of Work and Income: repealed, on 1 October 2001, by [section 7(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Ministry of Social Development: inserted, on 1 October 2001, by [section 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -3180,7 +3184,7 @@ Sections 2(1), [27](#DLM129505)
 
 ## Schedule 3 Procedure for conciliation and arbitration
 
-[Section 69](#DLM129770)
+[s 69](#DLM129770)
 
 <details><summary>Amendment history</summary>
 
@@ -3192,7 +3196,7 @@ Sections 2(1), [27](#DLM129505)
 
 ## Schedule 4 Final offer arbitration
 
-[Section 71(4)](#DLM129776)
+[s 71(4)](#DLM129776)
 
 <details><summary>Amendment history</summary>
 
@@ -3204,7 +3208,7 @@ Sections 2(1), [27](#DLM129505)
 
 ## Schedule 5 Enactments amended
 
-[Section 87](#DLM130374)
+[s 87](#DLM130374)
 
 <details><summary>Amendment history</summary>
 
@@ -3370,7 +3374,7 @@ By repealing paragraph (a) of [section 15(4)](https://github.com/joshmcarthur/nz
 
 ## Schedule 6 Enactments repealed
 
-[Section 88(1)](#DLM130375)
+[s 88(1)](#DLM130375)
 
 <a id="DLM2783656"></a>
 
@@ -3484,7 +3488,7 @@ Section 3(1)
 
 ## Schedule 7 Regulations and orders revoked
 
-[Section 89](#DLM130376)
+[s 89](#DLM130376)
 
 <a id="DLM2783682"></a>
 
@@ -3594,7 +3598,7 @@ Section 3(1)
 
 ### 1 General
 
-This is an eprint of the State Sector Act 1988. The eprint incorporates all the amendments to the Act as at 1 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the State Sector Act 1988. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3603,6 +3607,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[State Sector (Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) (SR 2010/247)
 
 [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894849) (SR 2010/93)
 
