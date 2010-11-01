@@ -9,9 +9,9 @@ assent: "1998-07-08"
 
 # Electricity Industry Reform Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 November 2010
 
 **Assent:** 8 July 1998
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Industry Reform Act 1998: repealed, on 1 November 2010, by [section 165](../2010/116-electricity-industry-act-2010.md#DLM2634627) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 An Act to reform the electricity industry
 
@@ -2410,7 +2416,7 @@ This Act comes into force on the 28th day after the date on which it receives th
 
 ### 1 General
 
-This is a reprint of the Electricity Industry Reform Act 1998. The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Industry Reform Act 1998. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2450,6 +2456,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 165](../2010/116-electricity-industry-act-2010.md#DLM2634627)
 
 [Electricity Industry Reform Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md) (2008 No 71)
 
