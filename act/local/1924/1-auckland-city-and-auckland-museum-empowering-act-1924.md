@@ -9,9 +9,15 @@ assent: "1924-09-22"
 
 # Auckland City and Auckland Museum Empowering Act 1924
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1924/1-auckland-city-and-auckland-museum-empowering-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/1/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 22 September 1924
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to empower the Corporation of the City of Auckland to use certain Reserves for Waterworks Purposes; to consolidate certain Loans; to give the said Corporation certain Powers in relation to Public Works and Expenditure; to authorize the said Corporation and other Bodies to contribute to the Cost of a Road along the Foreshore of the Harbour at Auckland, and to empower it to subsidize the Erection of the Auckland War Memorial Museum and Institute and the Maintenance thereof.
 
@@ -47,69 +53,88 @@ Provided that in the event of the lands not being required at any time for these
 
 #### 3 Corporation authorized to raise consolidated loan
 
-The Corporation is hereby authorized and empowered to borrow under the Local Authorities Loans Act 1956, but without taking the steps required by sections eight to twelve thereof, a sum not exceeding one million six hundred and ninety-four thousand dollars as a consolidated loan, upon the security of a special rate of three and thirteen twenty-fourths cents in the dollar upon the annual value of all rateable property in the City of Auckland; such loan to be repayable at such time or times, not being less than ten years nor more than thirty-three years from the date or dates of the raising thereof, as the Corporation may determine; and provision shall be made for a sinking fund of not less than one per centum per annum.
-
 <details><summary>Amendment history</summary>
 
-- The words “one million six hundred and ninety-four thousand dollars” and the words “three and thirteen twenty-fourths cents in the dollar” were substituted, as from 10 July 1967, for the words “eight hundred and forty-seven thousand pounds” and the words “eightpence-halfpenny in the pound” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- The Local Bodies Loans Act 1913 was substituted, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14). That Act was in turn repealed, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
+- Section 3: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM43617"></a>
 
 #### 4 Allocation of loan
 
-Such sum shall be allocated and expended exclusively for the respective purposes specified in the first column of Schedule [2](#DLM43644) hereto. The amount to be allocated and expended for each particular purpose shall not exceed the amount set opposite to the definition of that purpose in the last column of the said Schedule, as the case may be:
+<details><summary>Amendment history</summary>
 
-Provided that the Corporation may pay out of the said loan such commissions, costs, charges, and expenses (including a proper proportion of the costs of and incidental to obtaining this Act) as have been actually incurred in connection with the authorization and raising of such loan.
+- Section 4: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM43618"></a>
 
 #### 5 Powers of Corporation in raising loan
 
-The Corporation shall, in the raising and expenditure of the said loan, have all the powers conferred upon a local body by the Local Authorities Loan Act 1956, and its amendments, in the same way as if the said loan had been raised under the said Act:
+<details><summary>Amendment history</summary>
 
-Provided that the Council may make successive issues of portions of the said loan, and may make the debentures for different issues at different rates of interest and to fall due at different times.
+- Section 5: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM43619"></a>
 
 #### 6 Corporation authorized to consolidate loans
 
-The Corporation may from time to time consolidate any two or more special loans which it may be authorized to raise, and for which the special rate as security for such loans has been made over the same area, and raise and issue the same as a consolidated loan; and in such case the Corporation may also consolidate the special rates to be pledged as security for such loans, and secure all such loans on such one consolidated special rate. The provisions of section [five](#DLM43618) hereof shall apply to any such consolidated loan.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM43620"></a>
 
 #### 7 Corporation authorized to lend to local bodies
 
-The Corporation may from time to time lend to the local bodies mentioned in this section, and such local bodies may borrow from the Corporation by way of special loan, without further authority than this Act, such respective sums of money (not exceeding in all the sum of fifty thousand dollars), and upon such terms and conditions as the Corporation may think fit, for the purpose of enabling such local bodies to contribute towards the cost of the formation, concreting, and improving of a main arterial highway within the districts of the said local bodies, namely: The Avondale Borough Council, the New Lynn Town Board, the Waitemata County Council, the Glen Eden Town Board, the Henderson Town Board.
-
 <details><summary>Amendment history</summary>
 
-- The words “fifty thousand dollars” were substituted, as from 10 July 1967, for the words “twenty-five thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 7: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM43622"></a>
 
-#### 8 Extended powers of Corporation in relation to streets and public works
+#### 8 Extended powers of Auckland Council in relation to streets and public works
 
-(1) When for the purpose of laying out any new street, or in order to divert, extend, widen, or improve any existing street, or to construct or carry out any other public work approved by the Governor-General the Corporation deems it expedient to acquire more land in the vicinity of the proposed or existing street or of the said public work than is required for such purpose, the Corporation may take, purchase, or otherwise acquire such land as if it were required for such public work, and in the manner provided by the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426).
+(1) When for the purpose of laying out any new street, or in order to divert, extend, widen, or improve any existing street, or to construct or carry out any other public work approved by the Governor-General the Auckland Council deems it expedient to acquire more land in the vicinity of the proposed or existing street or of the said public work than is required for such purpose, the Auckland Council may take, purchase, or otherwise acquire such land as if it were required for such public work, and in the manner provided by the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426).
 
-(2) As regards any such lands so acquired by the Corporation and not required for the purpose for which the same were acquired, the Corporation shall have the following powers:—
+(2) As regards any such lands so acquired by the Auckland Council and not required for the purpose for which the same were acquired, the Auckland Council shall have the following powers:—
 
 - (a) Power from time to time by resolution to close any portion of the additional lands taken for a public street or highway but not actually required for such street or highway:
-- (b) Power to lease or otherwise deal with such lands in the same manner and to the same extent as if such lands were general or ordinary endowment lands of the Corporation:
+- (b) Power to lease or otherwise deal with such lands in the same manner and to the same extent as if such lands were general or ordinary endowment lands of the Auckland Council:
 - (c) Power to sell the said lands as a whole or in portions, either for cash or on terms:
-- (d) Power to exchange any of the said lands for any other lands or interest in lands required by the Corporation for the purpose of any public work, with power to pay or receive any money as equality of exchange:
-- (e) Power to sell, in terms of section one hundred and ninety-one of the Municipal Corporations Act 1920, or grant leases of or easements over any portion or portions of the said lands, at such price or rent and upon such terms and conditions as the Council shall think fit, in full or partial payment or settlement of any claim for compensation that may be made by any person in respect of the taking of any of the lands above mentioned or the exercise by the Corporation of any of its powers hereunder.
+- (d) Power to exchange any of the said lands for any other lands or interest in lands required by the Auckland Council for the purpose of any public work, with power to pay or receive any money as equality of exchange:
+- (e) Power to sell, in terms of section one hundred and ninety-one of the Municipal Corporations Act 1920, or grant leases of or easements over any portion or portions of the said lands, at such price or rent and upon such terms and conditions as the Auckland Council shall think fit, in full or partial payment or settlement of any claim for compensation that may be made by any person in respect of the taking of any of the lands above mentioned or the exercise by the Auckland Council of any of its powers hereunder.
 - (f) Power to do all things necessary or incidental to the full and efficient exercise of any of the aforesaid powers.
 
-(3) The powers conferred on the Corporation by paragraphs [(c)](#DLM43622), [(d)](#DLM43622), and [(e)](#DLM43622) of the preceding subsection shall only be exercised upon a certificate by a competent valuer appointed by the Corporation that the proposed sale, exchange, or lease is being effected on a fair and proper basis of value.
+(3) The powers conferred on the Auckland Council by paragraphs [(c)](#DLM43622), [(d)](#DLM43622), and [(e)](#DLM43622) of the preceding subsection shall only be exercised upon a certificate by a competent valuer appointed by the Auckland Council that the proposed sale, exchange, or lease is being effected on a fair and proper basis of value.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Works Act 1928 was substituted for a reference to the Public Works Act 1908. The reference to the Public Works Act 1981 was then substituted for a reference to the Public Works Act 1928 pursuant to section [248](../../public/1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981.
+- Section 8 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(2)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(2)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(2)(e): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 8(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -117,13 +142,26 @@ The Corporation may from time to time lend to the local bodies mentioned in this
 
 #### 9 Acquisition of property belonging to local authorities or public bodies
 
-In any case where the Corporation desires to acquire for or in connection with any public work any property belonging to the Auckland Harbour Board, whether under the provisions of this or any other Act, it shall be lawful for such Harbour Board to agree with the Corporation as to the amount of compensation (if any) which shall be paid by the Corporation, and in any such case such Harbour Board may execute such assurances or dedications as may be requisite.
+<details><summary>Amendment history</summary>
+
+- Section 9: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM43625"></a>
 
-#### 10 Corporation authorized to use proceeds from sale of land
+#### 10 Auckland Council authorized to use proceeds from sale of land
 
-Notwithstanding anything contained in the Municipal Corporations Act or any other Act, it shall be lawful for the Corporation to use the proceeds from the sale of any land now or hereafter vested in it in the acquisition of any real or personal property which it may be authorized by this Act or any other Act to acquire, or for any other lawful purpose on capital account.
+Notwithstanding anything contained in the Municipal Corporations Act or any other Act, it shall be lawful for the Auckland Council to use the proceeds from the sale of any land now or hereafter vested in it in the acquisition of any real or personal property which it may be authorized by this Act or any other Act to acquire, or for any other lawful purpose on capital account.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM43626"></a>
 
@@ -142,25 +180,38 @@ The powers hereinbefore conferred are in addition to and not in substitution for
 
 #### 12 Contribution to foreshore road
 
-The Corporation and any other local authority or public body may, out of their general funds respectively, contribute such sum or sums of money as may from time to time be agreed upon for or towards the cost of the construction, improvement, or maintenance of a road or street proposed to be formed along the foreshore of the Waitemata Harbour alongside or as part of the embankment proposed to be made for the railway along the said foreshore, as shown on a plan of such railway deposited in the Survey Office at Auckland as Number 21189, or in such other position on the said foreshore as may be determined by the local bodies contributing to the cost thereof. Such road if and when constructed shall be vested in the Corporation in the same manner as if it were a street wholly within the City of Auckland, and any agreement made by the Corporation with any other body or Corporation for contribution towards the cost of the construction, improvement, or maintenance of the said road or street may be duly enforced by the Corporation.
+The Auckland Council and any other local authority or public body may, out of their general funds respectively, contribute such sum or sums of money as may from time to time be agreed upon for or towards the cost of the construction, improvement, or maintenance of a road or street proposed to be formed along the foreshore of the Waitemata Harbour alongside or as part of the embankment proposed to be made for the railway along the said foreshore, as shown on a plan of such railway deposited in the Survey Office at Auckland as Number 21189, or in such other position on the said foreshore as may be determined by the local bodies contributing to the cost thereof. Such road if and when constructed shall be vested in the Auckland Council in the same manner as if it were a street wholly within  Auckland, and any agreement made by the Auckland Council with any other body or Corporation for contribution towards the cost of the construction, improvement, or maintenance of the said road or street may be duly enforced by the Auckland Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM43630"></a>
 
 #### 13 Contributing bodies may raise loans
 
-The Corporation and other local authorities respectively may, by special order, from time to time raise as a special loan or loans, under the Local Authorities Loans Act 1956, but without taking the steps required by sections eight to twelve thereof, any sum or sums of money which may be or become payable by the Corporation or the said local authorities or public bodies respectively for or towards the cost of the construction or improvement of the road or street mentioned in the last preceding section hereof.
-
 <details><summary>Amendment history</summary>
 
-- A reference to the Local Government Loans Act 1926 was substituted, as from 1 October 1926, for a reference to the Local Bodies Loans Act 1913 pursuant to section 126(1) Local Bodies Loans Act 1926 (1926 No 14). That reference was in turn substituted, as from 1 April 1957, by a reference to the Local Authorities Loans Act 1956 pursuant to section 135(1) Local Authorities Loans Act 1956) (1956 No 63.
+- Section 13: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM43632"></a>
 
-#### 14 Corporation authorized to provide social rooms for use of its staff
+#### 14 Auckland Council to provide social rooms for use of its staff
 
-It shall be and shall be deemed to have been lawful for the Corporation to expend moneys in the provision, furnishing, equipment, and maintenance of a staff or social room or rooms, either in buildings owned by the Corporation or elsewhere, for the use of persons employed by it.
+It shall be and shall be deemed to have been lawful for the Auckland Council to expend moneys in the provision, furnishing, equipment, and maintenance of a staff or social room or rooms, either in buildings owned by the Auckland Council or elsewhere, for the use of persons employed by it.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 14: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM43633"></a>
 
@@ -272,3 +323,19 @@ It shall be and shall be deemed to have been lawful for the Corporation to expen
 - The Decimal currency references in this Schedule were substituted for the previous references, as from 10 July 1967, pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland City and Auckland Museum Empowering Act 1924. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2010.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
