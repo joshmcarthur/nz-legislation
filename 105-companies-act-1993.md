@@ -9,17 +9,19 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 28 September 1993
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to reform the law relating to companies, and, in particular,—
 
@@ -35,7 +37,7 @@ An Act to reform the law relating to companies, and, in particular,—
 
 (1) This Act may be cited as the Companies Act 1993.
 
-(2) This Act shall come into force on the 1 July 1994.
+(2) This Act shall come into force on 1 July 1994.
 
 <a id="DLM319575"></a>
 
@@ -49,49 +51,37 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **accounting period**, in relation to a company, means a year ending on a balance date of the company and, if as a result of the date of the registration of the company or a change of the balance date of the company, the period ending on that date is longer or shorter than a year, that longer or shorter period is an accounting period
 
-**address for service** in relation to a company, means the company's address for service adopted in accordance with [section 192](#DLM320868) of this Act
+**address for service** in relation to a company, means the company's address for service adopted in accordance with [section 192](#DLM320868)
 
-**annual meeting** means a meeting required to be held by [section 120](#DLM320614) of this Act
+**annual meeting** means a meeting required to be held by [section 120](#DLM320614)
 
 **annual report**—
 
 - (a) means a report prepared under [section 208](#DLM321105); and
 - (b) does not include a concise annual report
 
-<details><summary>Amendment history</summary>
-
-- annual report: this definition was inserted, as from 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-
-</details>
-
 **balance date** has the meaning set out in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**board** and **board of directors** have the meanings set out in [section 127](#DLM320639) of this Act
+**board** and **board of directors** have the meanings set out in [section 127](#DLM320639)
 
-**charge** includes a right or interest in relation to property owned by a company, by virtue of which a creditor of the company is entitled to claim payment in priority to creditors entitled to be paid under [section 313](#DLM322809) of this Act; but does not include a charge under a charging order issued by a court in favour of a judgment creditor
+**charge** includes a right or interest in relation to property owned by a company, by virtue of which a creditor of the company is entitled to claim payment in priority to creditors entitled to be paid under [section 313](#DLM322809); but does not include a charge under a charging order issued by a court in favour of a judgment creditor
 
-**class** has the meaning set out in [section 116](#DLM320603) of this Act
+**class** has the meaning set out in [section 116](#DLM320603)
 
 **company** means—
 
-- (a) a company registered under [Part 2](#DLM320106) of this Act:
+- (a) a company registered under [Part 2](#DLM320106):
 - (b) a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md)
 
 **concise annual report**, in relation to a company and an accounting period, means a report on the affairs of the company during that period that is prepared in accordance with the requirements prescribed in regulations made under this Act
 
-<details><summary>Amendment history</summary>
+**constitution** means a document referred to in [section 29](#DLM320134)
 
-- concise annual report: this definition was inserted, as from 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-
-</details>
-
-**constitution** means a document referred to in [section 29](#DLM320134) of this Act
-
-**Court** means the High Court of New Zealand
+**court** means the High Court of New Zealand
 
 **designated settlement system** has the meaning set out in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989
 
-**director** has the meaning set out in [section 126](#DLM320630) of this Act
+**director** has the meaning set out in [section 126](#DLM320630)
 
 **distribution**, in relation to a distribution by a company to a shareholder, means—
 
@@ -100,12 +90,12 @@ An Act to reform the law relating to companies, and, in particular,—
 
 in relation to shares held by that shareholder, and whether by means of a purchase of property, the redemption or other acquisition of shares, a distribution of indebtedness, or by some other means
 
-**dividend** has the meaning set out in [section 53](#DLM320173) of this Act
+**dividend** has the meaning set out in [section 53](#DLM320173)
 
 **document** means a document in any form; and includes—
 
 - (a) any writing on any material; and
-- (b) information recorded or stored by means of a tape-recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
+- (b) information recorded or stored by means of a tape recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
 - (c) a book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced
 
@@ -114,12 +104,11 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 - (a) a shareholder; and
 - (b) a person upon whom the constitution confers any of the rights and powers of a shareholder
 
-**exempt company** has the meaning set out in [section 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+**exempt company** has the meaning set out in [section 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 <details><summary>Amendment history</summary>
 
-- Exempt company: this definition was inserted, as from 2 September 1996, by section 2 Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Exempt company: this definition was substituted, as from 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [section 4(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of that Act as to the application of this amendment in relation to accounting periods.
+-
 
 </details>
 
@@ -131,27 +120,27 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **group of companies** has the meaning set out in section 2 of the Financial Reporting Act 1993
 
-**holding company** has the meaning set out in [section 5](#DLM319999) of this Act
+**holding company** has the meaning set out in [section 5](#DLM319999)
 
-**interested**, in relation to a director, has the meaning set out in [section 139](#DLM320671) of this Act
+**interest group** has the meaning set out in [section 116](#DLM320603)
 
-**interest group** has the meaning set out in [section 116](#DLM320603) of this Act
+**interested**, in relation to a director, has the meaning set out in [section 139](#DLM320671)
 
-**interests register** means the register kept under [section 189(1)(c)](#DLM320862) of this Act
+**interests register** means the register kept under [section 189(1)(c)](#DLM320862)
 
-**major transaction** has the meaning set out in [section 129(2)](#DLM320644) of this Act
+**major transaction** has the meaning set out in [section 129(2)](#DLM320644)
 
-**New Zealand register** means the register of companies incorporated in New Zealand kept pursuant to [section 360(1)(a)](#DLM323203) of this Act
+**New Zealand register** means the register of companies incorporated in New Zealand kept pursuant to [section 360(1)(a)](#DLM323203)
 
-**ordinary resolution** has the meaning set out in [section 105(2)](#DLM320482) of this Act
+**ordinary resolution** has the meaning set out in [section 105(2)](#DLM320482)
 
 **overseas company** means a body corporate that is incorporated outside New Zealand
 
-**overseas register** means the register of bodies corporate that are incorporated outside New Zealand kept pursuant to [section 360(1)(b)](#DLM323203) of this Act
+**overseas register** means the register of bodies corporate that are incorporated outside New Zealand kept pursuant to [section 360(1)(b)](#DLM323203)
 
 **personal representative**, in relation to an individual, means the executor, administrator or trustee of the estate of that individual
 
-**pre-emptive rights** means the rights conferred on shareholders under [section 45](#DLM320160) of this Act
+**pre-emptive rights** means the rights conferred on shareholders under [section 45](#DLM320160)
 
 **prescribed form** means a form prescribed by regulations made under this Act that contains, or has attached to it, such information or documents as those regulations may require
 
@@ -159,60 +148,53 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **receiver** has the same meaning as in [section 2(1)](122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993
 
-**records** means the documents required to be kept by a company under section [189(1)](#DLM320862) of this Act
+**records** means the documents required to be kept by a company under [section 189(1)](#DLM320862)
 
-**redeemable** has the meaning set out in [section 68](#DLM320409) of this Act
+**redeemable** has the meaning set out in [section 68](#DLM320409)
 
-**registered office** has the meaning set out in [section 186](#DLM320858) of this Act
+**registered office** has the meaning set out in [section 186](#DLM320858)
 
-**Registrar** means the Registrar of Companies appointed in accordance with [section 357(1)](#DLM323200) of this Act
+**Registrar** means the Registrar of Companies appointed in accordance with [section 357(1)](#DLM323200)
 
-**related company** has the meaning set out in subsection (3) of this section
+**related company** has the meaning set out in subsection (3)
 
 **relative**, in relation to any person, means—
 
 - (a) any parent, child, brother, or sister of that person; or
 - (b) any spouse, civil union partner, or de facto partner of that person; or
 - (ba) any parent, child, brother, or sister of a spouse, civil union partner, or de facto partner of that person; or
-- (c) A nominee or trustee for any of those persons
+- (c) a nominee or trustee for any of those persons
 
-<details><summary>Amendment history</summary>
-
-- Relative: paragraphs (a) and (b) of this definition were substituted, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Relative: paragraph (ba) of this definition was inserted, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
-**relevant interest** has the meaning set out in [section 146](#DLM320681) of this Act
+**relevant interest** has the meaning set out in [section 146](#DLM320681)
 
 **secured creditor**, in relation to a company, means a person entitled to a charge on or over property owned by that company
 
 **securities** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**share** has the meaning set out in [section 35](#DLM320142) of this Act
+**share** has the meaning set out in [section 35](#DLM320142)
 
-**shareholder** has the meaning set out in [section 96](#DLM320461) of this Act
+**share register** means the share register required to be kept under [section 87](#DLM320447)
 
-**share register** means the share register required to be kept under [section 87](#DLM320447) of this Act
+**shareholder** has the meaning set out in [section 96](#DLM320461)
 
-**solvency test** has the meaning set out in [section 4](#DLM319998) of this Act
+**solvency test** has the meaning set out in [section 4](#DLM319998)
 
-**special meeting** means a meeting called in accordance with [section 121](#DLM320618) of this Act
+**special meeting** means a meeting called in accordance with [section 121](#DLM320618)
 
 **special resolution** means a resolution approved by a majority of 75% or, if a higher majority is required by the constitution, that higher majority, of the votes of those shareholders entitled to vote and voting on the question
 
 **spouse**, in relation to a person (**A**), includes a person with whom A has a de facto relationship (whether that person is of the same or a different sex) and a civil union partner
 
-**subsidiary** has the meaning set out in [section 5](#DLM319999) of this Act
+**subsidiary** has the meaning set out in [section 5](#DLM319999)
 
-**surplus assets** means the assets of a company remaining after the payment of creditors' claims and available for distribution in accordance with [section 313](#DLM322809) of this Act prior to its removal from the New Zealand register
+**surplus assets** means the assets of a company remaining after the payment of creditors' claims and available for distribution in accordance with [section 313](#DLM322809) prior to its removal from the New Zealand register
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
-- (b) a day in the period commencing with the 25 December in any year and ending with the 2 January in the following year; and
-- (c) if the 1 January in any year falls on a Friday, the following Monday; and
-- (d) if the 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
+- (c) if 1 January in any year falls on a Friday, the following Monday; and
+- (d) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
 
 (2) Where,—
 
@@ -231,19 +213,25 @@ the document may be delivered or that thing may be done to that District Registr
 
 and **related company** has a corresponding meaning.
 
-(4) For the purposes of subsection (3) of this section, a company within the meaning of section 2 of the Companies Act 1955 is related to another company if, were it a company within the meaning of subsection (1) of this section, it would be related to that other company.
+(4) For the purposes of subsection (3), a company within the meaning of section 2 of the Companies Act 1955 is related to another company if, were it a company within the meaning of subsection (1) of this section, it would be related to that other company.
 
-(5) A reference in this Act to an address means,—
+(5) A reference in this Act to an **address** means,—
 
 - (a) in relation to an individual, the full address of the place where that person usually lives:
 - (b) in relation to a body corporate, its registered office or, if it does not have a registered office, its principal place of business.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **exempt company**: substituted, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 2(1) **spouse**: inserted, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (3)(b) was amended, as from 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the expression “capital,” for the word “capital”.
+- Section 2(1) **relative** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **relative** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **relative** paragraph (ba): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **spouse**: substituted, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -289,14 +277,14 @@ and **related company** has a corresponding meaning.
 - (a) the company is able to pay its debts as they become due in the normal course of business; and
 - (b) the value of the company's assets is greater than the value of its liabilities, including contingent liabilities.
 
-(2) Without limiting [sections 52](#DLM320170) and [55(3)](#DLM320175) of this Act, in determining for the purposes of this Act (other than [sections 221](#DLM321145) and [222](#DLM321146) which relate to amalgamations) whether the value of a company's assets is greater than the value of its liabilities, including contingent liabilities, the directors—
+(2) Without limiting [sections 52](#DLM320170) and [55(3)](#DLM320175), in determining for the purposes of this Act (other than [sections 221](#DLM321145) and [222](#DLM321146) which relate to amalgamations) whether the value of a company's assets is greater than the value of its liabilities, including contingent liabilities, the directors—
 
 - (a) must have regard to—
   - (i) the most recent financial statements of the company that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
   - (ii) all other circumstances that the directors know or ought to know affect, or may affect, the value of the company's assets and the value of the company's liabilities, including its contingent liabilities:
 - (b) may rely on valuations of assets or estimates of liabilities that are reasonable in the circumstances.
 
-(3) Without limiting [sections 221](#DLM321145) and [222](#DLM321146) of this Act, in determining for the purposes of those sections whether the value of the amalgamated company's assets will be greater than the value of its liabilities, including contingent liabilities, the directors of each amalgamating company—
+(3) Without limiting [sections 221](#DLM321145) and [222](#DLM321146), in determining for the purposes of those sections whether the value of the amalgamated company's assets will be greater than the value of its liabilities, including contingent liabilities, the directors of each amalgamating company—
 
 - (a) must have regard to—
   - (i) financial statements that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and that are prepared as if the amalgamation had become effective; and
@@ -312,7 +300,7 @@ and **related company** has a corresponding meaning.
 
 #### 5 Meaning of holding company and subsidiary
 
-(1) For the purposes of this Act, a company is a subsidiary of another company if, but only if,—
+(1) For the purposes of this Act, a company is a **subsidiary** of another company if, but only if,—
 
 - (a) that other company—
   - (i) controls the composition of the board of the company; or
@@ -321,28 +309,28 @@ and **related company** has a corresponding meaning.
   - (iv) is entitled to receive more than one-half of every dividend paid on shares issued by the company, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital; or
 - (b) the company is a subsidiary of a company that is that other company's subsidiary.
 
-(2) For the purposes of this Act, a company is another company's holding company, if, but only if, that other company is its subsidiary.
+(2) For the purposes of this Act, a company is another company's **holding company**, if, but only if, that other company is its subsidiary.
 
-(3) In this section and [sections 7](#DLM320102) and [8](#DLM320104) of this Act, the expression **company** includes a body corporate.
+(3) In this section and [sections 7](#DLM320102) and [8](#DLM320104), the expression **company** includes a body corporate.
 
-Corporations Act 1989 (Aust) s 46
+Corporations Act 1989 s 46 (Aust)
 
 <a id="DLM320101"></a>
 
 #### 6 Extended meaning of subsidiary
 
-For the purposes of this Act, a company within the meaning of section 2 of the Companies Act 1955 is a subsidiary of another company if, were it a company within the meaning of [section 2](#DLM319576) of this Act, it would be a subsidiary of that other company.
+For the purposes of this Act, a company within the meaning of section 2 of the Companies Act 1955 is a **subsidiary** of another company if, were it a company within the meaning of [section 2](#DLM319576) of this Act, it would be a subsidiary of that other company.
 
 <a id="DLM320102"></a>
 
 #### 7 Control defined
 
-For the purposes of [section 5](#DLM319999) of this Act, without limiting the circumstances in which the composition of a company's board is to be taken to be controlled by another company, the composition of the board is to be taken to be so controlled if the other company, by exercising a power exercisable (whether with or without the consent or concurrence of any other person) by it, can appoint or remove all the directors of the company, or such number of directors as together hold a majority of the voting rights at meetings of the board of the company, and for this purpose, the other company is to be taken as having power to make such an appointment if—
+For the purposes of [section 5](#DLM319999), without limiting the circumstances in which the composition of a company's board is to be taken to be controlled by another company, the composition of the board is to be taken to be so **controlled** if the other company, by exercising a power exercisable (whether with or without the consent or concurrence of any other person) by it, can appoint or remove all the directors of the company, or such number of directors as together hold a majority of the voting rights at meetings of the board of the company, and for this purpose, the other company is to be taken as having power to make such an appointment if—
 
 - (a) a person cannot be appointed as a director of the company without the exercise by the other company of such a power in the person's favour; or
 - (b) a person's appointment as a director of the company follows necessarily from the person being a director or other officer of the other company.
 
-Corporations Act 1989 (Aust) s 47
+Corporations Act 1989 s 47 (Aust)
 
 <a id="DLM320104"></a>
 
@@ -351,18 +339,18 @@ Corporations Act 1989 (Aust) s 47
 In determining whether a company is a subsidiary of another company,—
 
 - (a) shares held or a power exercisable by that other company in a fiduciary capacity are not to be treated as held or exercisable by it:
-- (b) subject to paragraphs (c) and (d) of this section, shares held or a power exercisable—
+- (b) subject to paragraphs (c) and (d), shares held or a power exercisable—
   - (i) by a person as a nominee for that other company, except where that other company is concerned only in a fiduciary capacity; or
   - (ii) by, or by a nominee for, a subsidiary of that other company, not being a subsidiary which is concerned only in a fiduciary capacity,—
 
   are to be treated as held or exercisable by that other company:
 
 - (c) shares held or a power exercisable by a person under the provisions of debentures of the company or of a trust deed for securing an issue of debentures shall be disregarded:
-- (d) shares held or a power exercisable by, or by a nominee for, that other company or its subsidiary (not being held or exercisable in the manner described in paragraph (c) of this section) are not to be treated as held or exercisable by that other company if—
+- (d) shares held or a power exercisable by, or by a nominee for, that other company or its subsidiary (not being held or exercisable in the manner described in paragraph (c)) are not to be treated as held or exercisable by that other company if—
   - (i) the ordinary business of that other company or its subsidiary, as the case may be, includes the lending of money; and
   - (ii) the shares are held or the power is exercisable by way of security only for the purposes of a transaction entered into in the ordinary course of that business.
 
-Corporations Act 1989 (Aust) s 48
+Corporations Act 1989 s 48 (Aust)
 
 <a id="DLM320105"></a>
 
@@ -408,9 +396,9 @@ Any person may, either alone or together with another person, apply for registra
   - (i) a document in the prescribed form signed by every person named as a shareholder, or by an agent of that person authorised in writing, containing his or her consent to being a shareholder and to taking the class and number of shares specified in the document; and
   - (ii) if the document has been signed by an agent, the instrument authorising the agent to sign it; and
 - (e) accompanied by a notice reserving a name for the proposed company; and
-- (f) if the proposed company is to have a constitution, accompanied by a document certified by at least one applicant as the company's constitution.
+- (f) if the proposed company is to have a constitution, accompanied by a document certified by at least 1 applicant as the company's constitution.
 
-(2) Without limiting subsection (1) of this section, the application must state—
+(2) Without limiting subsection (1), the application must state—
 
 - (a) the full name and address of each applicant; and
 - (b) the full name and residential address of every director of the proposed company; and
@@ -431,7 +419,7 @@ As soon as the Registrar receives a properly completed application for registrat
 
 #### 14 Certificate of incorporation
 
-A certificate of incorporation of a company issued under [section 13](#DLM320112) of this Act is conclusive evidence that—
+A certificate of incorporation of a company issued under [section 13](#DLM320112) is conclusive evidence that—
 
 - (a) all the requirements of this Act as to registration have been complied with; and
 - (b) on and from the date of incorporation stated in the certificate, the company is incorporated under this Act.
@@ -455,7 +443,7 @@ A company is a legal entity in its own right separate from its shareholders and 
 (1) Subject to this Act, any other enactment, and the general law, a company has, both within and outside New Zealand,—
 
 - (a) full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
-- (b) for the purposes of paragraph (a) of this subsection, full rights, powers, and privileges.
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
 
 (2) The constitution of a company may contain a provision relating to the capacity, rights, powers, or privileges of the company only if the provision restricts the capacity of the company or those rights, powers, and privileges.
 
@@ -467,12 +455,12 @@ A company is a legal entity in its own right separate from its shareholders and 
 
 (1) No act of a company and no transfer of property to or by a company is invalid merely because the company did not have the capacity, the right, or the power to do the act or to transfer or take a transfer of the property.
 
-(2) Subsection (1) of this section does not limit—
+(2) Subsection (1) does not limit—
 
-- (a) [section 164](#DLM320823) of this Act (which relates to injunctions to restrain conduct by a company that would contravene its constitution); or
-- (b) [section 165](#DLM320825) of this Act (which relates to derivative actions by directors and shareholders); or
-- (c) [section 169](#DLM320830) of this Act (which relates to actions by shareholders of a company against the directors); or
-- (d) [section 170](#DLM320831) of this Act (which relates to actions by shareholders to require the directors of a company to take action under the constitution or this Act).
+- (a) [section 164](#DLM320823) (which relates to injunctions to restrain conduct by a company that would contravene its constitution); or
+- (b) [section 165](#DLM320825) (which relates to derivative actions by directors and shareholders); or
+- (c) [section 169](#DLM320830) (which relates to actions by shareholders of a company against the directors); or
+- (d) [section 170](#DLM320831) (which relates to actions by shareholders to require the directors of a company to take action under the constitution or this Act).
 
 (3) The fact that an act is not, or would not be, in the best interests of a company does not affect the capacity of the company to do the act.
 
@@ -485,7 +473,7 @@ A company is a legal entity in its own right separate from its shareholders and 
 (1) A company or a guarantor of an obligation of a company may not assert against a person dealing with the company or with a person who has acquired property, rights, or interests from the company that—
 
 - (a) this Act or the constitution of the company has not been complied with:
-- (b) a person named as a director of the company in the most recent notice received by the Registrar under [section 159](#DLM320802) of this Act—
+- (b) a person named as a director of the company in the most recent notice received by the Registrar under [section 159](#DLM320802)—
   - (i) is not a director of a company; or
   - (ii) has not been duly appointed; or
   - (iii) does not have authority to exercise a power which a director of a company carrying on business of the kind carried on by the company customarily has authority to exercise:
@@ -495,9 +483,9 @@ A company is a legal entity in its own right separate from its shareholders and 
 - (d) a person held out by the company as a director, employee, or agent of the company with authority to exercise a power which a director, employee, or agent of a company carrying on business of the kind carried on by the company does not customarily have authority to exercise, does not have authority to exercise that power:
 - (e) a document issued on behalf of a company by a director, employee, or agent of the company with actual or usual authority to issue the document is not valid or not genuine—
 
-unless the person has, or ought to have, by virtue of his or her position with or relationship to the company, knowledge of the matters referred to in any of paragraphs (a), (b), (c), (d), or (e), as the case may be, of this subsection.
+unless the person has, or ought to have, by virtue of his or her position with or relationship to the company, knowledge of the matters referred to in any of paragraphs (a), (b), (c), (d), or (e), as the case may be.
 
-(2) Subsection (1) of this section applies even though a person of the kind referred to in paragraphs (b) to (e) of that subsection acts fraudulently or forges a document that appears to have been signed on behalf of the company, unless the person dealing with the company or with a person who has acquired property, rights, or interests from the company has actual knowledge of the fraud or forgery.
+(2) Subsection (1) applies even though a person of the kind referred to in paragraphs (b) to (e) of that subsection acts fraudulently or forges a document that appears to have been signed on behalf of the company, unless the person dealing with the company or with a person who has acquired property, rights, or interests from the company has actual knowledge of the fraud or forgery.
 
 1955 No 63 ss 18C, 18D; 1985 No 80 s 2
 
@@ -526,7 +514,7 @@ The Registrar must not register a company under a name or register a change of t
 
 #### 21 Name of company if liability of shareholders limited
 
-The registered name of a company must end with the word “Limited” or the words “Tapui (Limited)” if the liability of the shareholders of the company is limited.
+The registered name of a company must end with the word “Limited” or the words “Tāpui (Limited)” if the liability of the shareholders of the company is limited.
 
 <a id="DLM320125"></a>
 
@@ -548,7 +536,7 @@ The registered name of a company must end with the word “Limited” or the wor
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 1 July 1994, by section 2 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “, unless the reservation is sooner revoked by the Registrar,”.
+- Section 23(3)(b): amended, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -571,7 +559,7 @@ The registered name of a company must end with the word “Limited” or the wor
 
 (4) A change of name of a company—
 
-- (a) takes effect from the date of the certificate issued under subsection (3) of this section; and
+- (a) takes effect from the date of the certificate issued under subsection (3); and
 - (b) does not affect rights or obligations of the company, or legal proceedings by or against the company, and legal proceedings that might have been continued or commenced against the company under its former name may be continued or commenced against it under its new name.
 
 <a id="DLM320128"></a>
@@ -580,9 +568,9 @@ The registered name of a company must end with the word “Limited” or the wor
 
 (1) If the Registrar believes on reasonable grounds that the name under which a company is registered should not have been reserved, the Registrar may serve written notice on the company to change its name by a date specified in the notice, being a date not less than 20 working days after the date on which the notice is served.
 
-(2) If the company does not change its name within the period specified in the notice, the Registrar may enter on the New Zealand register a new name for the company selected by the Registrar, being a name under which the company may be registered under this Part of this Act.
+(2) If the company does not change its name within the period specified in the notice, the Registrar may enter on the New Zealand register a new name for the company selected by the Registrar, being a name under which the company may be registered under this Part.
 
-(3) If the Registrar registers a new name under subsection (2) of this section, the Registrar must issue a certificate of incorporation for the company recording the new name of the company, and [section 23(4)](#DLM320127) of this Act applies in relation to the registration of the new name as if the name of the company had been changed under that section.
+(3) If the Registrar registers a new name under subsection (2), the Registrar must issue a certificate of incorporation for the company recording the new name of the company, and [section 23(4)](#DLM320127) applies in relation to the registration of the new name as if the name of the company had been changed under that section.
 
 <a id="DLM320129"></a>
 
@@ -601,19 +589,19 @@ The registered name of a company must end with the word “Limited” or the wor
 every person who issued or signed the document is liable to the same extent as the company if the company fails to discharge the obligation unless—
 
 - (c) the person who issued or signed the document proves that the person in whose favour the obligation was incurred was aware at the time the document was issued or signed that the obligation was incurred by the company; or
-- (d) the Court is satisfied that it would not be just and equitable for the person who issued or signed the document to be so liable.
+- (d) the court is satisfied that it would not be just and equitable for the person who issued or signed the document to be so liable.
 
-(3) For the purposes of subsections (1) and (2) of this section and of [section 180](#DLM320845) of this Act (which relates to the manner in which a company may enter into contracts and other obligations), a company may use a generally recognised abbreviation of a word or words in its name if it is not misleading to do so.
+(3) For the purposes of subsections (1) and (2) and of [section 180](#DLM320845) (which relates to the manner in which a company may enter into contracts and other obligations), a company may use a generally recognised abbreviation of a word or words in its name if it is not misleading to do so.
 
 (4) If, within the period of 12 months immediately preceding the giving by a company of any public notice, the name of the company was changed, the company must ensure that the notice states—
 
 - (a) that the name of the company was changed in that period; and
 - (b) the former name or names of the company.
 
-(5) If a company fails to comply with subsection (1) or subsection (4) of this section,—
+(5) If a company fails to comply with subsection (1) or subsection (4),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM320130"></a>
 
@@ -643,15 +631,15 @@ If a company does not have a constitution, the company, the board, each director
 
 The constitution of a company, if it has one, is,—
 
-- (a) in the case of a company registered under [Part 2](#DLM320106) of this Act, a document certified by the applicant for registration of the company as the company's constitution; or
+- (a) in the case of a company registered under [Part 2](#DLM320106), a document certified by the applicant for registration of the company as the company's constitution; or
 - (b) in the case of an existing company that is reregistered pursuant to the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), a document certified by the applicant for reregistration as the company's constitution; or
-- (c) a document that is adopted by the company as its constitution under [section 32](#DLM320138) of this Act; or
-- (d) a document described in [section 33](#DLM320139) of this Act; or
-- (e) a document described in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of this section as altered by the company under [section 32](#DLM320138) of this Act or varied by the Court under [section 34](#DLM320140) of this Act.
+- (c) a document that is adopted by the company as its constitution under [section 32](#DLM320138); or
+- (d) a document described in [section 33](#DLM320139); or
+- (e) a document described in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) as altered by the company under [section 32](#DLM320138)  or varied by the court under [section 34](#DLM320140).
 
 <details><summary>Amendment history</summary>
 
-- Section 29(c) was amended, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “under section 32 of this Act”.
+- Section 29(c): amended, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -659,7 +647,7 @@ The constitution of a company, if it has one, is,—
 
 #### 30 Contents of constitution
 
-Subject to [section 16(2)](#DLM320117) of this Act, the constitution of a company may contain—
+Subject to [section 16(2)](#DLM320117), the constitution of a company may contain—
 
 - (a) matters contemplated by this Act for inclusion in the constitution of a company:
 - (b) such other matters as the company wishes to include in its constitution.
@@ -683,37 +671,37 @@ in accordance with its terms.
 
 (1) The shareholders of a company that does not have a constitution may, by special resolution, adopt a constitution for the company.
 
-(2) Without limiting [section 117](#DLM320609) of this Act (which relates to an alteration of shareholders' rights) and [section 174](#DLM320835) of this Act (which relates to the right of a shareholder to apply to the Court for relief in cases of prejudice), but subject to [section 57](#DLM320177) of this Act (which relates to the reduction of shareholders' liability), the shareholders of a company may, by special resolution, alter or revoke the constitution of the company.
+(2) Without limiting [section 117](#DLM320609) (which relates to an alteration of shareholders' rights) and [section 174](#DLM320835) (which relates to the right of a shareholder to apply to the court for relief in cases of prejudice), but subject to [section 57](#DLM320177) (which relates to the reduction of shareholders' liability), the shareholders of a company may, by special resolution, alter or revoke the constitution of the company.
 
 (3) Within 10 working days of the adoption of a constitution by a company, or the alteration or revocation of the constitution of a company, as the case may be, the board must ensure that a notice in the prescribed form of the adoption of the constitution or of the alteration or revocation of the constitution is delivered to the Registrar for registration.
 
-(4) If the board of a company fails to comply with subsection (3) of this section, every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(4) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320139"></a>
 
 #### 33 New form of constitution
 
-(1) A company may, from time to time, deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (e) of section 29 of this Act, together with all amendments to it.
+(1) A company may, from time to time, deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (e) of [section 29](#DLM320139), together with all amendments to it.
 
-(2) The Registrar may, if the Registrar considers that by reason of the number of amendments to a company's constitution it would be desirable for the constitution to be contained in a single document, by notice in writing, require a company to deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of section 29 of this Act, together with all amendments to it.
+(2) The Registrar may, if the Registrar considers that by reason of the number of amendments to a company's constitution it would be desirable for the constitution to be contained in a single document, by notice in writing, require a company to deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 29](#DLM320139), together with all amendments to it.
 
-(3) Within 20 working days of receipt by a company of a notice under subsection (2) of this section, the board must ensure that the document required by that subsection is received by the Registrar for registration.
+(3) Within 20 working days of receipt by a company of a notice under subsection (2), the board must ensure that the document required by that subsection is received by the Registrar for registration.
 
-(4) The board must ensure that a document delivered to the Registrar under this section is accompanied by a certificate signed by a person authorised by the board that the document complies with subsection (1) or subsection (2), as the case may be, of this section.
+(4) The board must ensure that a document delivered to the Registrar under this section is accompanied by a certificate signed by a person authorised by the board that the document complies with subsection (1) or subsection (2), as the case may be.
 
-(5) As soon as the Registrar receives a document certified in accordance with subsection (4) of this section, the Registrar must register the document.
+(5) As soon as the Registrar receives a document certified in accordance with subsection (4), the Registrar must register the document.
 
-(6) If the board of a company fails to comply with subsection (3) or subsection (4) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(6) If the board of a company fails to comply with subsection (3) or subsection (4), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320140"></a>
 
 #### 34 Court may alter constitution
 
-(1) The Court may, on the application of a director or shareholder of a company, if it is satisfied that it is not practicable to alter the constitution of the company using the procedure set out in this Act or in the constitution itself, make an order altering the constitution of a company on such terms and conditions that it thinks fit.
+(1) The court may, on the application of a director or shareholder of a company, if it is satisfied that it is not practicable to alter the constitution of the company using the procedure set out in this Act or in the constitution itself, make an order altering the constitution of a company on such terms and conditions that it thinks fit.
 
-(2) The applicant for the order must ensure that a copy of an order made under subsection (1) of this section, together with a copy of the constitution as altered, is delivered to the Registrar for registration within 10 working days.
+(2) The applicant for the order must ensure that a copy of an order made under subsection (1), together with a copy of the constitution as altered, is delivered to the Registrar for registration within 10 working days.
 
-(3) A person who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(3) A person who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <a id="DLM320141"></a>
 
@@ -735,25 +723,25 @@ A share in a company is personal property.
 
 #### 36 Rights and powers attaching to shares
 
-(1) Subject to subsection (2) of this section, a share in a company confers on the holder—
+(1) Subject to subsection (2), a share in a company confers on the holder—
 
-- (a) the right to one vote on a poll at a meeting of the company on any resolution, including any resolution to—
+- (a) the right to 1 vote on a poll at a meeting of the company on any resolution, including any resolution to—
   - (i) appoint or remove a director or auditor:
   - (ii) adopt a constitution:
   - (iii) alter the company's constitution, if it has one:
   - (iv) approve a major transaction:
-  - (v) approve an amalgamation of the company under [section 221](#DLM321145) of this Act:
+  - (v) approve an amalgamation of the company under [section 221](#DLM321145):
   - (vi) put the company into liquidation:
 - (b) the right to an equal share in dividends authorised by the board:
 - (c) the right to an equal share in the distribution of the surplus assets of the company.
 
-(2) Subject to [section 53](#DLM320173) of this Act, the rights specified in subsection (1) of this section may be negated, altered, or added to by the constitution of the company or in accordance with the terms on which the share is issued under [section 41(b)](#DLM320154) or [section 42](#DLM320156) or [section 44](#DLM320159) or [section 107(2)](#DLM320484), as the case may be, of this Act.
+(2) Subject to [section 53](#DLM320173), the rights specified in subsection (1) may be negated, altered, or added to by the constitution of the company or in accordance with the terms on which the share is issued under [section 41(b)](#DLM320154) or [section 42](#DLM320156) or [section 44](#DLM320159) or [section 107(2)](#DLM320484), as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 1994, by section 4 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “or section 44, as the case may be,”.
-- Subsection (2) was amended, as from 30 June 1997, by [section 3](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409541) Companies Act 1993 Amendment Act 1997 (1997 No 27) by inserting the words “section 41(b) or”.
-- Subsection (2) was further amended, as from 3 May 2001, by [section 3](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90177) Companies Act 1993 Amendment Act 2001 (2001 No 18) by inserting the expression “or section 107(2)”.
+- Section 36(2): amended, on 3 May 2001, by [section 3](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90177) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 36(2): amended, on 30 June 1997, by [section 2](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409540) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 36(2): amended, on 1 July 1994, by section 4 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -763,16 +751,16 @@ A share in a company is personal property.
 
 (1) Subject to the constitution of the company, different classes of shares may be issued in a company.
 
-(2) Without limiting subsection (1) of this section, shares in a company may—
+(2) Without limiting subsection (1), shares in a company may—
 
-- (a) be redeemable within the meaning of [section 68](#DLM320409) of this Act; or
+- (a) be redeemable within the meaning of [section 68](#DLM320409); or
 - (b) confer preferential rights to distributions of capital or income; or
 - (c) confer special, limited, or conditional voting rights; or
 - (d) not confer voting rights.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was substituted, as from 1 July 1994, by section 5 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 37(2)(a): substituted, on 1 July 1994, by section 5 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -782,7 +770,7 @@ A share in a company is personal property.
 
 (1) A share must not have a nominal or par value.
 
-(2) Nothing in subsection (1) of this section prevents the issue by a company of a redeemable share.
+(2) Nothing in subsection (1) prevents the issue by a company of a redeemable share.
 
 <a id="DLM320150"></a>
 
@@ -790,7 +778,7 @@ A share in a company is personal property.
 
 (1) Subject to any limitation or restriction on the transfer of shares in the constitution, a share in a company is transferable.
 
-(2) A share is transferred by entry in the share register in accordance with [section 84](#DLM320442) of this Act.
+(2) A share is transferred by entry in the share register in accordance with [section 84](#DLM320442).
 
 (3) The personal representative of a deceased shareholder may transfer a share even though the personal representative is not a shareholder at the time of transfer.
 
@@ -810,7 +798,7 @@ A contract or deed under which a company is or may be required to issue shares, 
 
 <details><summary>Amendment history</summary>
 
-- Section 40 was substituted, as from 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 40: substituted, on 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -827,7 +815,7 @@ A company must,—
 
 <details><summary>Amendment history</summary>
 
-- Section 41(b) was amended, as from 1 July 1994, by section 6 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the word “share” for the word “shares”, in the second place where that word occurs.
+- Section 41(b): amended, on 1 July 1994, by section 6 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -841,13 +829,13 @@ Subject to this Act and the constitution of the company, the board of a company 
 
 #### 43 Notice of share issue
 
-(1) The board of a company must deliver to the Registrar for registration, within 10 working days of the issue of shares under [section 41(b)](#DLM320154) or [section 42](#DLM320156) or [section 107(2)](#DLM320484) of this Act, a notice in the prescribed form of the issue of the shares by the company.
+(1) The board of a company must deliver to the Registrar for registration, within 10 working days of the issue of shares under [section 41(b)](#DLM320154) or [section 42](#DLM320156) or [section 107(2)](#DLM320484), a notice in the prescribed form of the issue of the shares by the company.
 
-(2) If the board of a company fails to comply with subsection (1) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(2) If the board of a company fails to comply with subsection (1), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 1997, by [section 3](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409541) Companies Act 1993 Amendment Act 1997 (1997 No 27) by inserting the words “or section 107(2)”.
+- Section 43(1): amended, on 30 June 1997, by [section 3](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409541) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -855,17 +843,17 @@ Subject to this Act and the constitution of the company, the board of a company 
 
 #### 44 Shareholder approval for issue of shares
 
-(1) Notwithstanding [section 42](#DLM320156) of this Act, if shares cannot be issued by reason of any limitation or restriction in the company's constitution, the board may issue shares if the board obtains the approval for the issue in the same manner as approval is required for an alteration to the constitution that would permit such an issue.
+(1) Notwithstanding [section 42](#DLM320156), if shares cannot be issued by reason of any limitation or restriction in the company's constitution, the board may issue shares if the board obtains the approval for the issue in the same manner as approval is required for an alteration to the constitution that would permit such an issue.
 
-(2) Subject to the terms of the approval, the shares may be issued at any time, to any person, and in any number the Board thinks fit.
+(2) Subject to the terms of the approval, the shares may be issued at any time, to any person, and in any number the board thinks fit.
 
-(3) Within 10 working days of approval being given under subsection (1) of this section, the board must ensure that notice of that approval in the prescribed form is delivered to the Registrar for registration.
+(3) Within 10 working days of approval being given under subsection (1), the board must ensure that notice of that approval in the prescribed form is delivered to the Registrar for registration.
 
-(4) Nothing in this section affects the need to obtain the approval of an interest group in accordance with [section 117](#DLM320609) of this Act (which relates to the alteration of shareholders' rights) if the issue of shares affects the rights of that interest group.
+(4) Nothing in this section affects the need to obtain the approval of an interest group in accordance with [section 117](#DLM320609) (which relates to the alteration of shareholders' rights) if the issue of shares affects the rights of that interest group.
 
 (5) A failure to comply with this section does not affect the validity of an issue of shares.
 
-(6) If the board of a company fails to comply with subsection (3) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(6) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320160"></a>
 
@@ -873,7 +861,7 @@ Subject to this Act and the constitution of the company, the board of a company 
 
 (1) Shares issued or proposed to be issued by a company that rank or would rank as to voting or distribution rights, or both, equally with or prior to shares already issued by the company must be offered for acquisition to the holders of the shares already issued in a manner and on terms that would, if accepted, maintain the existing voting or distribution rights, or both, of those holders.
 
-(2) An offer under subsection (1) of this section must remain open for acceptance for a reasonable time.
+(2) An offer under subsection (1) must remain open for acceptance for a reasonable time.
 
 (3) The constitution of a company may negate, limit, or modify the requirements of this section.
 
@@ -890,11 +878,11 @@ The consideration for which a share is issued may take any form and may be cash,
 A shareholder is not liable to pay or provide any consideration in respect of an issue of shares under [section 41(a)](#DLM320154) unless—
 
 - (a) the constitution of the company specifies the consideration to be paid or provided for those shares; or
-- (b) the shareholder is liable to pay or provide consideration for those shares pursuant to either a pre-incorporation contract (within the meaning of section 182) or a contract entered into after the registration of the company.
+- (b) the shareholder is liable to pay or provide consideration for those shares pursuant to either a pre-incorporation contract (within the meaning of [section 182](#DLM320850)) or a contract entered into after the registration of the company.
 
 <details><summary>Amendment history</summary>
 
-- Section 46A was inserted, as from 30 June 1997, by [section 4](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409542) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 46A: inserted, on 30 June 1997, by [section 4](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409542) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -902,18 +890,18 @@ A shareholder is not liable to pay or provide any consideration in respect of an
 
 #### 47 Consideration to be decided by board
 
-(1) Before the board of a company issues shares under [section 42](#DLM320156) or [section 44](#DLM320159) of this Act, the board must—
+(1) Before the board of a company issues shares under [section 42](#DLM320156) or [section 44](#DLM320159), the board must—
 
 - (a) decide the consideration for which the shares will be issued and the terms on which they will be issued; and
 - (b) if the shares are to be issued other than for cash, determine the reasonable present cash value of the consideration for the issue; and
 - (c) resolve that, in its opinion, the consideration for and terms of the issue are fair and reasonable to the company and to all existing shareholders; and
 - (d) if the shares are to be issued other than for cash, resolve that, in its opinion, the present cash value of the consideration to be provided for the issue of the shares is not less than the amount to be credited for the issue of the shares.
 
-(2) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate—
+(2) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate—
 
 - (a) stating the consideration for, and the terms of, the issue; and
 - (b) describing the consideration in sufficient detail to identify it; and
-- (c) where a present cash value has been determined in accordance with subsection (1)(b) of this section, stating that value and the basis for assessing it; and
+- (c) where a present cash value has been determined in accordance with subsection (1)(b), stating that value and the basis for assessing it; and
 - (d) stating that, in their opinion, the consideration for and terms of issue are fair and reasonable to the company and to all existing shareholders; and
 - (e) if the shares are to be issued other than for cash stating that, in their opinion, the present cash value of the consideration to be provided for the issue of the shares is not less than the amount to be credited for the issue of the shares.
 
@@ -924,7 +912,7 @@ A shareholder is not liable to pay or provide any consideration in respect of an
   - (i) fair and reasonable to the company and to all existing shareholders; and
   - (ii) not less than the amount to be credited in respect of the shares.
 
-(4) The directors who vote in favour of a resolution under subsection (3) of this section must sign a certificate—
+(4) The directors who vote in favour of a resolution under subsection (3) must sign a certificate—
 
 - (a) describing the consideration in sufficient detail to identify it; and
 - (b) stating—
@@ -932,24 +920,24 @@ A shareholder is not liable to pay or provide any consideration in respect of an
   - (ii) that the present cash value of the consideration is fair and reasonable to the company and to all existing shareholders; and
   - (iii) that the present cash value of the consideration is not less than the amount to be credited in respect of the shares.
 
-(5) The Board must deliver a copy of a certificate that complies with subsection (2) or subsection (4) of this section to the Registrar for registration within 10 working days after it is given.
+(5) The board must deliver a copy of a certificate that complies with subsection (2) or subsection (4) to the Registrar for registration within 10 working days after it is given.
 
 (6) For the purposes of this section, shares that are or are to be credited as paid up, whether wholly or partly, as part of an arrangement that involves the transfer of property or the provision of services and an exchange of cash or cheques or other negotiable instruments, whether simultaneously or not, must be treated as paid up other than in cash to the value of the property or services.
 
-(7) A director who fails to comply with subsection (2) or subsection (4) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(7) A director who fails to comply with subsection (2) or subsection (4) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 (8) Nothing in this section applies to the issue of shares in a company on—
 
 - (a) the conversion of any convertible securities; or
 - (b) the exercise of any option to acquire shares in the company.
 
-(9) If the board of a company fails to comply with subsection (5) of this section, every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(9) If the board of a company fails to comply with subsection (5), every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320165"></a>
 
 #### 48 Exceptions to section 47
 
-[Section 47](#DLM320164) of this Act does not apply to—
+[Section 47](#DLM320164) does not apply to—
 
 - (a) the issue of shares that are fully paid up from the reserves of the company to all shareholders of the same class in proportion to the number of shares held by each shareholder:
 - (b) the consolidation and division of the shares or any class of shares in the company in proportion to those shares or the shares in that class:
@@ -966,21 +954,21 @@ A shareholder is not liable to pay or provide any consideration in respect of an
 - (c) resolve that, in its opinion, the consideration for and terms of the issue of the convertible securities or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
 - (d) if the shares are to be issued other than for cash, resolve that, in its opinion, the present cash value of the consideration to be provided is not less than the amount to be credited for the issue of the shares.
 
-(2) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate—
+(2) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate—
 
 - (a) stating the consideration for, and the terms of, the issue of the convertible securities or options, and, in either case, the shares; and
 - (b) describing the consideration in sufficient detail to identify it; and
-- (c) where a present cash value has been determined in accordance with subsection (1)(b) of this section, stating that value and the basis for assessing it; and
+- (c) where a present cash value has been determined in accordance with subsection (1)(b), stating that value and the basis for assessing it; and
 - (d) stating that, in their opinion, the consideration for and terms of issue of the convertible securities or options, and, in either case, the shares are fair and reasonable to the company and to all existing shareholders; and
 - (e) if the shares are to be issued other than for cash, stating that, in their opinion, the present cash value of the consideration to be provided is not less than the amount to be credited for the issue of the shares.
 
-(3) The Board must deliver a copy of a certificate that complies with subsection (2) of this section to the Registrar for registration within 10 working days after it is given.
+(3) The board must deliver a copy of a certificate that complies with subsection (2) to the Registrar for registration within 10 working days after it is given.
 
 (4) For the purposes of this section, shares that are to be credited as paid up, whether wholly or partly, as part of an arrangement that involves the transfer of property or the provision of services and an exchange of cash or cheques or other negotiable instruments, whether simultaneously or not, must be treated as paid up other than in cash to the value of the property or services.
 
-(5) A director who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(5) A director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(6) If the Board of a company fails to comply with subsection (3) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(6) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320167"></a>
 
@@ -1005,24 +993,24 @@ A share is issued when the name of the holder is entered on the share register.
 
 #### 52 Board may authorise distributions
 
-(1) The board of a company that is satisfied on reasonable grounds that the company will, immediately after the distribution, satisfy the solvency test may, subject to [section 53](#DLM320173) of this Act and the constitution of the company, authorise a distribution by the company at a time, and of an amount, and to any shareholders it thinks fit.
+(1) The board of a company that is satisfied on reasonable grounds that the company will, immediately after the distribution, satisfy the solvency test may, subject to [section 53](#DLM320173) and the constitution of the company, authorise a distribution by the company at a time, and of an amount, and to any shareholders it thinks fit.
 
 (2) The directors who vote in favour of a distribution must sign a certificate stating that, in their opinion, the company will, immediately after the distribution, satisfy the solvency test and the grounds for that opinion.
 
 (3) If, after a distribution is authorised and before it is made, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the distribution is made, satisfy the solvency test, any distribution made by the company is deemed not to have been authorised.
 
-(4) In applying the solvency test for the purposes of this section and [section 56](#DLM320176) of this Act,—
+(4) In applying the solvency test for the purposes of this section and [section 56](#DLM320176),—
 
 - (a) **debts** includes fixed preferential returns on shares ranking ahead of those in respect of which a distribution is made (except where that fixed preferential return is expressed in the constitution as being subject to the power of the directors to make distributions), but does not include debts arising by reason of the authorisation; and
-- (b) **liabilities** includes the amount that would be required, if the company were to be removed from the New Zealand register after the distribution, to repay all fixed preferential amounts payable by the company to shareholders, at that time, or on earlier redemption (except where such fixed preferential amounts are expressed in the constitution as being subject to the power of directors to make distributions); but, subject to paragraph (a) of this subsection, does not include dividends payable in the future.
+- (b) **liabilities** includes the amount that would be required, if the company were to be removed from the New Zealand register after the distribution, to repay all fixed preferential amounts payable by the company to shareholders, at that time, or on earlier redemption (except where such fixed preferential amounts are expressed in the constitution as being subject to the power of directors to make distributions); but, subject to paragraph (a), does not include dividends payable in the future.
 
-(5) Every director who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(5) Every director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <a id="DLM320173"></a>
 
 #### 53 Dividends
 
-(1) A dividend is a distribution other than a distribution to which [section 59](#DLM320181) or [section 76](#DLM320421) of this Act applies.
+(1) A dividend is a distribution other than a distribution to which [section 59](#DLM320181) or [section 76](#DLM320421) applies.
 
 (2) The board of a company must not authorise a dividend—
 
@@ -1031,7 +1019,7 @@ A share is issued when the name of the holder is entered on the share register.
 
 unless the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a portfolio tax rate entity, as a result of [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
 
-(3) Notwithstanding subsection (2) of this section, a shareholder may waive his or her entitlement to receive a dividend by notice in writing to the company signed by or on behalf of the shareholder.
+(3) Notwithstanding subsection (2), a shareholder may waive his or her entitlement to receive a dividend by notice in writing to the company signed by or on behalf of the shareholder.
 
 <details><summary>Amendment history</summary>
 
@@ -1050,7 +1038,7 @@ Subject to the constitution of the company, the board of a company may issue sha
 - (b) if all shareholders elected to receive the shares in lieu of the proposed dividend, relative voting or distribution rights, or both, would be maintained; and
 - (c) the shareholders to whom the right is offered are afforded a reasonable opportunity of accepting it; and
 - (d) the shares issued to each shareholder are issued on the same terms and subject to the same rights as the shares issued to all shareholders in that class who agree to receive the shares; and
-- (e) the provisions of [section 47](#DLM320164) of this Act are complied with by the board.
+- (e) the provisions of [section 47](#DLM320164) are complied with by the board.
 
 <a id="DLM320175"></a>
 
@@ -1058,21 +1046,21 @@ Subject to the constitution of the company, the board of a company may issue sha
 
 (1) The board of a company may resolve that the company offer shareholders discounts in respect of some or all of the goods sold or services provided by the company.
 
-(2) The board may approve a discount scheme under subsection (1) of this section only if it has previously resolved that the proposed discounts are—
+(2) The board may approve a discount scheme under subsection (1) only if it has previously resolved that the proposed discounts are—
 
 - (a) fair and reasonable to the company and to all shareholders; and
 - (b) to be available to all shareholders or all shareholders of the same class on the same terms.
 
 (3) A discount scheme may not be approved or continued by the board unless it is satisfied on reasonable grounds that the company satisfies the solvency test.
 
-(4) Subject to subsection (5) of this section, a discount accepted by a shareholder under a discount scheme approved under this section is not a distribution for the purposes of this Act.
+(4) Subject to subsection (5), a discount accepted by a shareholder under a discount scheme approved under this section is not a distribution for the purposes of this Act.
 
 (5) Where—
 
 - (a) a discount is accepted by a shareholder under a scheme approved or continued by the board; and
 - (b) at the time the scheme was approved or the discount was offered, the board ceased to be satisfied on reasonable grounds that the company would satisfy the solvency test,—
 
-the provisions of [section 56](#DLM320176) of this Act shall apply in relation to the discount with such modifications as may be necessary as if the discount were a distribution that is deemed not to have been authorised.
+the provisions of [section 56](#DLM320176) shall apply in relation to the discount with such modifications as may be necessary as if the discount were a distribution that is deemed not to have been authorised.
 
 <a id="DLM320176"></a>
 
@@ -1086,8 +1074,8 @@ the provisions of [section 56](#DLM320176) of this Act shall apply in relation t
 
 (2) If, in relation to a distribution made to shareholders,—
 
-- (a) the procedure set out in [section 52](#DLM320170) or [section 70](#DLM320412) or [section 77](#DLM320423) of this Act, as the case may be, has not been followed; or
-- (b) reasonable grounds for believing that the company would satisfy the solvency test in accordance with [section 52](#DLM320170) or [section 70](#DLM320412) or [section 77](#DLM320423) of this Act, as the case may be, did not exist at the time the certificate was signed,—
+- (a) the procedure set out in [section 52](#DLM320170) or [section 70](#DLM320412) or [section 77](#DLM320423), as the case may be, has not been followed; or
+- (b) reasonable grounds for believing that the company would satisfy the solvency test in accordance with [section 52](#DLM320170) or [section 70](#DLM320412) or [section 77](#DLM320423), as the case may be, did not exist at the time the certificate was signed,—
 
 a director who—
 
@@ -1096,16 +1084,16 @@ a director who—
 
 is personally liable to the company to repay to the company so much of the distribution as is not able to be recovered from shareholders.
 
-(3) If, by virtue of [section 52(3)](#DLM320170) or [section 70(3)](#DLM320412) or [section 77(3)](#DLM320423) of this Act, as the case may be, a distribution is deemed not to have been authorised, a director who—
+(3) If, by virtue of [section 52(3)](#DLM320170) or [section 70(3)](#DLM320412) or [section 77(3)](#DLM320423), as the case may be, a distribution is deemed not to have been authorised, a director who—
 
 - (a) ceased after authorisation but before the making of the distribution to be satisfied on reasonable grounds for believing that the company would satisfy the solvency test immediately after the distribution is made; and
 - (b) failed to take reasonable steps to prevent the distribution being made,—
 
 is personally liable to the company to repay to the company so much of the distribution as is not able to be recovered from shareholders.
 
-(4) If, by virtue of [section 55(5)](#DLM320175) of this Act, a distribution is deemed not to have been authorised, a director who failed to take reasonable steps to prevent the distribution being made is personally liable to the company to repay to the company so much of the distribution as is not able to be recovered from shareholders.
+(4) If, by virtue of [section 55(5)](#DLM320175), a distribution is deemed not to have been authorised, a director who failed to take reasonable steps to prevent the distribution being made is personally liable to the company to repay to the company so much of the distribution as is not able to be recovered from shareholders.
 
-(5) If, in an action brought against a director or shareholder under this section, the Court is satisfied that the company could, by making a distribution of a lesser amount, have satisfied the solvency test, the Court may—
+(5) If, in an action brought against a director or shareholder under this section, the court is satisfied that the company could, by making a distribution of a lesser amount, have satisfied the solvency test, the court may—
 
 - (a) permit the shareholder to retain; or
 - (b) relieve the director from liability in respect of—
@@ -1116,19 +1104,19 @@ an amount equal to the value of any distribution that could properly have been m
 
 #### 57 Reduction of shareholder liability a distribution
 
-(1) If a company proposes to alter its constitution, or to acquire shares issued by it, or redeem shares under [section 69](#DLM320411) of this Act, as the case may be, in a manner which would cancel or reduce the liability of a shareholder to the company in relation to a share held prior to that alteration, acquisition, or redemption, the proposed cancellation or reduction of liability is to be treated,—
+(1) If a company proposes to alter its constitution, or to acquire shares issued by it, or redeem shares under [section 69](#DLM320411), as the case may be, in a manner which would cancel or reduce the liability of a shareholder to the company in relation to a share held prior to that alteration, acquisition, or redemption, the proposed cancellation or reduction of liability is to be treated,—
 
-- (a) for the purposes of [section 52](#DLM320170) of this Act, as if it were a distribution; and
-- (b) for the purposes of subsections (2) and (3) of [section 53](#DLM320173) of this Act, as if it were a dividend.
+- (a) for the purposes of [section 52](#DLM320170), as if it were a distribution; and
+- (b) for the purposes of subsections (2) and (3) of [section 53](#DLM320173), as if it were a dividend.
 
-(2) If a company has altered its constitution, or acquired shares, or redeemed shares under [section 69](#DLM320411) of this Act, as the case may be, in a manner which cancels or reduces the liability of a shareholder to the company in relation to a share held prior to that alteration, acquisition, or redemption, that cancellation or reduction of liability is to be treated for the purposes of [section 56](#DLM320176) of this Act as a distribution of the amount by which that liability was reduced.
+(2) If a company has altered its constitution, or acquired shares, or redeemed shares under [section 69](#DLM320411), as the case may be, in a manner which cancels or reduces the liability of a shareholder to the company in relation to a share held prior to that alteration, acquisition, or redemption, that cancellation or reduction of liability is to be treated for the purposes of [section 56](#DLM320176) as a distribution of the amount by which that liability was reduced.
 
 (3) If the liability of a shareholder of an amalgamating company to that company in relation to a share held before the amalgamation is—
 
 - (a) greater than the liability of that shareholder to the amalgamated company in relation to a share or shares into which that share is converted; or
 - (b) cancelled by the cancellation of that share in the amalgamation,—
 
-the reduction of liability effected by the amalgamation is to be treated for the purposes of [section 56(1) and (5)](#DLM320176) of this Act as a distribution by the amalgamated company to that shareholder, whether or not that shareholder becomes a shareholder of the amalgamated company of the amount by which that liability was reduced.
+the reduction of liability effected by the amalgamation is to be treated for the purposes of [section 56(1) and (5)](#DLM320176) as a distribution by the amalgamated company to that shareholder, whether or not that shareholder becomes a shareholder of the amalgamated company of the amount by which that liability was reduced.
 
 ### Company may acquire its own shares
 
@@ -1142,13 +1130,13 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 (3) Within 10 working days of the purchase or acquisition of the shares, the board of the company must ensure that notice in the prescribed form of the purchase or acquisition is delivered to the Registrar for registration.
 
-(4) If the board of a company fails to comply with subsection (3) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(4) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 17 September 2008, by [section 4](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036524) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Section 58(2): amended, on 17 September 2008, by [section 4](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036524) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
-- Subsection (2) was amended, as from 1 July 1994, by section 7 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the word “immediately”.
+- Section 58(2): amended, on 1 July 1994, by section 7 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1156,18 +1144,18 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 #### 59 Acquisition of company's own shares
 
-(1) Subject to [section 52](#DLM320170) of this Act, a company may purchase or otherwise acquire shares issued by it if it is expressly permitted to do so by its constitution.
+(1) Subject to [section 52](#DLM320170), a company may purchase or otherwise acquire shares issued by it if it is expressly permitted to do so by its constitution.
 
-(2) The purchase or acquisition of the shares must be made in accordance with [section 60](#DLM320183) or [section 63](#DLM320188) or [section 65](#DLM320193) of this Act.
+(2) The purchase or acquisition of the shares must be made in accordance with [section 60](#DLM320183) or [section 63](#DLM320188) or [section 65](#DLM320193).
 
-(3) Nothing in this section or in [sections 60 to 67](#DLM320183) of this Act limits or affects—
+(3) Nothing in this section or in [sections 60 to 67](#DLM320183) limits or affects—
 
-- (a) an order of the Court that requires a company to purchase or acquire its own shares; or
-- (b) [sections 110](#DLM320496) and [118](#DLM320611) of this Act (which relate to the right of a shareholder to require a company to purchase shares).
+- (a) an order of the court that requires a company to purchase or acquire its own shares; or
+- (b) [sections 110](#DLM320496) and [118](#DLM320611) (which relate to the right of a shareholder to require a company to purchase shares).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was substituted, as from 1 July 1994, by section 8 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 59(3)(b): substituted, on 1 July 1994, by section 8 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1182,14 +1170,14 @@ the reduction of liability effected by the amalgamation is to be treated for the
   - (ii) affords a reasonable opportunity to accept the offer; or
 - (b) an offer to 1 or more shareholders to acquire shares—
   - (i) to which all shareholders have consented in writing; or
-  - (ii) that is expressly permitted by the constitution, and is made in accordance with the procedure set out in [section 61](#DLM320184) of this Act.
+  - (ii) that is expressly permitted by the constitution, and is made in accordance with the procedure set out in [section 61](#DLM320184).
 
-(2) Where an offer is made in accordance with subsection (1)(a) of this section,—
+(2) Where an offer is made in accordance with subsection (1)(a),—
 
 - (a) the offer may also permit the company to acquire additional shares from a shareholder to the extent that another shareholder does not accept the offer or accepts the offer only in part; and
 - (b) if the number of additional shares exceeds the number of shares that the company is entitled to acquire, the number of additional shares shall be reduced rateably.
 
-(3) The board may make an offer under subsection (1) of this section only if it has previously resolved—
+(3) The board may make an offer under subsection (1) only if it has previously resolved—
 
 - (a) that the acquisition in question is in the best interests of the company; and
 - (b) that the terms of the offer and the consideration offered for the shares are fair and reasonable to the company; and
@@ -1199,9 +1187,9 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 (4) The resolution must set out in full the reasons for the director's conclusions.
 
-(5) The directors who vote in favour of a resolution required by subsection (3) of this section must sign a certificate as to the matters set out in that subsection, and may combine it with the certificate required by [section 52](#DLM320170) of this Act and any certificate required under [section 61](#DLM320184) of this Act.
+(5) The directors who vote in favour of a resolution required by subsection (3) must sign a certificate as to the matters set out in that subsection, and may combine it with the certificate required by [section 52](#DLM320170) and any certificate required under [section 61](#DLM320184).
 
-(6) The board of a company must not make an offer under subsection (1) of this section if, after the passing of a resolution under subsection (3) of this section and before the making of the offer to acquire the shares,—
+(6) The board of a company must not make an offer under subsection (1) if, after the passing of a resolution under subsection (3) and before the making of the offer to acquire the shares,—
 
 - (a) the board ceases to be satisfied that the acquisition in question is in the best interests of the company; or
 - (b) the board ceases to be satisfied that the terms of the offer and the consideration offered for the shares are fair and reasonable to the company; or
@@ -1209,27 +1197,27 @@ the reduction of liability effected by the amalgamation is to be treated for the
   - (i) which is material to an assessment of the value of the shares; or
   - (ii) as a result of which the terms of the offer and consideration offered for the shares would be unfair to shareholders accepting the offer.
 
-(7) Every director who fails to comply with subsection (5) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(7) Every director who fails to comply with subsection (5) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <a id="DLM320184"></a>
 
 #### 61 Special offers to acquire shares
 
-(1) The board may make an offer under [section 60(1)(b)(ii)](#DLM320183) of this Act only if it has previously resolved—
+(1) The board may make an offer under [section 60(1)(b)(ii)](#DLM320183) only if it has previously resolved—
 
 - (a) that the acquisition is of benefit to the remaining shareholders; and
 - (b) that the terms of the offer and the consideration offered for the shares are fair and reasonable to the remaining shareholders.
 
 (2) The resolution must set out in full the reasons for the directors' conclusions.
 
-(3) The directors who vote in favour of a resolution required by subsection [(1)](#DLM320184) of this section must sign a certificate as to the matters set out in that subsection.
+(3) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate as to the matters set out in that subsection.
 
-(4) A board must not make an offer under [section 60(1)(b)(ii)](#DLM320183) of this Act if, after the passing of a resolution under subsection (1) of this section and before the making of the offer to acquire the shares, the board ceases to be satisfied that—
+(4) A board must not make an offer under [section 60(1)(b)(ii)](#DLM320183) if, after the passing of a resolution under subsection (1) of this section and before the making of the offer to acquire the shares, the board ceases to be satisfied that—
 
 - (a) the acquisition is of benefit to the remaining shareholders; or
 - (b) the terms of the offer and the consideration offered for the shares are fair and reasonable to the remaining shareholders.
 
-(5) Before an offer is made pursuant to a resolution under subsection (1) of this section, the company must send to each shareholder a disclosure document that complies with [section 62](#DLM320187) of this Act.
+(5) Before an offer is made pursuant to a resolution under subsection (1), the company must send to each shareholder a disclosure document that complies with [section 62](#DLM320187).
 
 (6) The offer must be made not less than 10 working days and not more than 12 months after the disclosure document has been sent to each shareholder.
 
@@ -1238,22 +1226,21 @@ the reduction of liability effected by the amalgamation is to be treated for the
 - (a) the company is a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988); and
 - (b) the offer is to acquire fewer of the shares quoted on the registered exchange's securities market than is the minimum holding of shares in the company determined by that exchange.
 
-(8) A shareholder or the company may apply to the Court for an order restraining the proposed acquisition on the grounds that—
+(8) A shareholder or the company may apply to the court for an order restraining the proposed acquisition on the grounds that—
 
 - (a) it is not in the best interests of the company and of benefit to remaining shareholders; or
 - (b) the terms of the offer and the consideration offered for the shares are not fair and reasonable to the company and remaining shareholders.
 
-(9) Every director who fails to comply with subsection (3) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(9) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(10) If a company fails to comply with subsection (5) of this section,—
+(10) If a company fails to comply with subsection (5),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (7) was amended, as from 1 July 1994, by section 9 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the words “minimum holding” for the words “marketable parcel”.
-- Subsection (7) was substituted, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 61(7): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 61(7)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
@@ -1262,19 +1249,19 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 #### 62 Disclosure document
 
-For the purposes of [section 61](#DLM320184) of this Act, a disclosure document is a document that sets out—
+For the purposes of [section 61](#DLM320184), a disclosure document is a document that sets out—
 
 - (a) the nature and terms of the offer, and if made to specified shareholders, to whom it will be made; and
 - (b) the nature and extent of any relevant interest of any director of the company in any shares the subject of the offer; and
-- (c) the text of the resolution required by [section 61](#DLM320184) of this Act, together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed acquisition.
+- (c) the text of the resolution required by [section 61](#DLM320184), together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed acquisition.
 
 <a id="DLM320188"></a>
 
 #### 63 Stock exchange acquisitions subject to prior notice to shareholders
 
-(1) The board of a company may make offers on on 1 or more stock exchanges to all shareholders to acquire shares only if it has previously resolved—
+(1) The board of a company may make offers on 1 or more stock exchanges to all shareholders to acquire shares only if it has previously resolved—
 
-- (a) to acquire, by means of offers on on 1 or more stock exchanges to all shareholders, not more than a specified number of shares; and
+- (a) to acquire, by means of offers on 1 or more stock exchanges to all shareholders, not more than a specified number of shares; and
 - (b) that the acquisition is in the best interests of the company and its shareholders; and
 - (c) that the terms of the offer and the consideration offered for the shares are fair and reasonable to the company and its shareholders; and
 - (d) that it is not aware of any information that will not be disclosed to shareholders—
@@ -1283,13 +1270,13 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 (2) The resolution must set out in full the reasons for the directors' conclusions.
 
-(3) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate as to the matters set out in that subsection and may combine it with the certificate required by [section 52](#DLM320170) of this Act.
+(3) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate as to the matters set out in that subsection and may combine it with the certificate required by [section 52](#DLM320170).
 
-(3A) Offers may be made under subsection (1) of this section by any director or employee of the company who is authorised to do so by the resolution of the board under that subsection.
+(3A) Offers may be made under subsection (1) by any director or employee of the company who is authorised to do so by the resolution of the board under that subsection.
 
-(4) An offer must not be made under subsection (1) of this section if the number of shares to be acquired together with any shares already acquired would exceed the maximum number of shares the board has resolved to acquire under that subsection.
+(4) An offer must not be made under subsection (1) if the number of shares to be acquired together with any shares already acquired would exceed the maximum number of shares the board has resolved to acquire under that subsection.
 
-(5) An offer must not be made under subsection (1) of this section if, after the passing of a resolution under that subsection and before the making of the offer to acquire the shares,—
+(5) An offer must not be made under subsection (1) if, after the passing of a resolution under that subsection and before the making of the offer to acquire the shares,—
 
 - (a) the board ceases to be satisfied that the acquisition is in the best interests of the company and its shareholders; or
 - (b) the board ceases to be satisfied that the terms of the offer and the consideration offered for the shares are fair and reasonable to the company and its shareholders; or
@@ -1297,24 +1284,26 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
   - (i) which is material to an assessment of the value of the shares; or
   - (ii) as a result of which the terms of the offer and consideration offered for the shares would be unfair to shareholders accepting the offer.
 
-(6) Before an offer is made pursuant to a resolution under subsection (1) of this section, the company must send to each shareholder a disclosure document that complies with [section 64](#DLM320192) of this Act.
+(6) Before an offer is made pursuant to a resolution under subsection (1), the company must send to each shareholder a disclosure document that complies with [section 64](#DLM320192).
 
 (7) The offer must be made not less than 10 working days and not more than 12 months after the disclosure document has been sent to each shareholder.
 
-(8) A shareholder or the company may apply to the Court for an order restraining the proposed acquisition on the grounds that—
+(8) A shareholder or the company may apply to the court for an order restraining the proposed acquisition on the grounds that—
 
 - (a) it is not in the best interests of the company or the shareholders; or
 - (b) the terms of the offer and, if it is disclosed, the consideration offered for the shares are not fair and reasonable to the company or the shareholders.
 
-(9) Every director who fails to comply with subsection (3) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(9) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(10) If the board of a company fails to comply with subsection (5) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+(10) If the board of a company fails to comply with subsection (5), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1994, by section 10(1) Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the words “on 1 or more stock exchanges” for the words “a stock exchange”, in two places. It would appear that the word “on” which appears before the substituted words should also have been omitted by the amendment provision.
-- Subsection (3A) was inserted, as from 1 July 1994, by section 10(2) Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsections (4) and (5) were amended, as from 1 July 1994, by section 10(3) and (4) Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the words “An offer must not be made” for the words “A board must not make an offer”.
+- Section 63(1): amended, on 1 July 1994, by section 10(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 63(1)(a): amended, on 1 July 1994, by section 10(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 63(3A): inserted, on 1 July 1994, by section 10(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 63(4): amended, on 1 July 1994, by section 10(3) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 63(5): amended, on 1 July 1994, by section 10(4) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1322,14 +1311,14 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 64 Disclosure document
 
-(1) For the purposes of [section 63](#DLM320188) of this Act, a disclosure document is a document that sets out—
+(1) For the purposes of [section 63](#DLM320188), a disclosure document is a document that sets out—
 
-- (a) the maximum number of shares that the board has resolved to acquire under [section 63(1)](#DLM320188) of this Act; and
+- (a) the maximum number of shares that the board has resolved to acquire under [section 63(1)](#DLM320188); and
 - (b) the nature and terms of the offer; and
 - (c) the nature and extent of any relevant interest of any director of the company in any shares that may be acquired; and
-- (d) the text of the resolution required by [section 63(1)](#DLM320188) of this Act, together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed acquisition.
+- (d) the text of the resolution required by [section 63(1)](#DLM320188), together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed acquisition.
 
-(2) Nothing in subsection (1) of this section requires the disclosure of the consideration the board proposes to offer to acquire the shares.
+(2) Nothing in subsection (1) requires the disclosure of the consideration the board proposes to offer to acquire the shares.
 
 <a id="DLM320193"></a>
 
@@ -1352,19 +1341,21 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 - (c) the consideration paid or payable for the shares acquired:
 - (d) if known to the company, the identity of the seller and, if the seller was not the beneficial owner, the beneficial owner.
 
-(2A) Within 3 months after the shares are acquired, the company must send to each shareholder a notice containing the particulars referred to in subsection (2) of this section.
+(2A) Within 3 months after the shares are acquired, the company must send to each shareholder a notice containing the particulars referred to in subsection (2).
 
-(2B) Acquisitions may be made under subsection (1) of this section by any director or employee of the company who is authorised to do so by the resolution of the board under that subsection.
+(2B) Acquisitions may be made under subsection (1) by any director or employee of the company who is authorised to do so by the resolution of the board under that subsection.
 
-(3) If a company fails to comply with subsection (2) or subsection (2A) of this section,—
+(3) If a company fails to comply with subsection (2) or subsection (2A),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, and subsections (2A) and (2B) were inserted, as from 1 July 1994, by section 11(1) Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (3) was amended, as from 1 July 1994, by section 11(2) Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “or subsection (2A)”.
+- Section 65(2): substituted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(2A): inserted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(2B): inserted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(3): amended, on 1 July 1994, by section 11(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1372,18 +1363,18 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 66 Cancellation of shares repurchased
 
-(1) Subject to [sections 67A to 67C](#DLM320401) of this Act, shares that are acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) are deemed to be cancelled immediately on acquisition.
+(1) Subject to [sections 67A to 67C](#DLM320401), shares that are acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) are deemed to be cancelled immediately on acquisition.
 
-(2) Shares are acquired for the purposes of subsection (1) of this section on the date on which the company would, apart from this section, become entitled to exercise the rights attached to the shares.
+(2) Shares are acquired for the purposes of subsection (1) on the date on which the company would, apart from this section, become entitled to exercise the rights attached to the shares.
 
 (3) On the cancellation of a share under this section,—
 
 - (a) the rights and privileges attached to that share expire; but
-- (b) the share may be reissued in accordance with this Part of this Act.
+- (b) the share may be reissued in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 1994, by section 2 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Section 66(1): substituted, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
 - Section 66(1): amended, on 17 September 2008, by [section 5](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036525) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
@@ -1392,17 +1383,17 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 67 Enforceability of contract to repurchase shares
 
-(1) A contract with a company providing for the acquisition by the company of its shares is specifically enforceable against the company except to the extent that the company would, by performance, be unable to satisfy the solvency test in accordance with [section 52](#DLM320170) of this Act.
+(1) A contract with a company providing for the acquisition by the company of its shares is specifically enforceable against the company except to the extent that the company would, by performance, be unable to satisfy the solvency test in accordance with [section 52](#DLM320170).
 
-(2) The company has the burden of proving that performance of the contract would result in the company being unable to satisfy the solvency test in accordance with [section 52](#DLM320170) of this Act.
+(2) The company has the burden of proving that performance of the contract would result in the company being unable to satisfy the solvency test in accordance with [section 52](#DLM320170).
 
-(3) Until the company has fully performed a contract referred to in subsection (1) of this section, the other party to the contract retains the status of a claimant entitled to be paid as soon as the company is lawfully able to do so or, prior to the removal of the company from the New Zealand register, to be ranked subordinate to the rights of creditors but in priority to the other shareholders.
+(3) Until the company has fully performed a contract referred to in subsection (1), the other party to the contract retains the status of a claimant entitled to be paid as soon as the company is lawfully able to do so or, prior to the removal of the company from the New Zealand register, to be ranked subordinate to the rights of creditors but in priority to the other shareholders.
 
 ### Treasury stock
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67C and the preceding heading were inserted, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Heading: inserted, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
 
 </details>
 
@@ -1410,19 +1401,19 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 67A Company may hold its own shares
 
-(1) Shares acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) shall not be deemed to be cancelled under [section 66(1)](#DLM320196) of this Act if—
+(1) Shares acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) shall not be deemed to be cancelled under [section 66(1)](#DLM320196) if—
 
 - (a) the constitution of the company expressly permits the company to hold its own shares; and
 - (b) the board of the company resolves that the shares concerned shall not be cancelled on acquisition; and
-- (c) the number of shares acquired, when aggregated with shares of the same class held by the company pursuant to this section at the time of the acquisition, does not exceed 5% of the shares of that class previously issued by the company, excluding shares previously deemed to be cancelled under [section 66(1)](#DLM320196) of this Act.
+- (c) the number of shares acquired, when aggregated with shares of the same class held by the company pursuant to this section at the time of the acquisition, does not exceed 5% of the shares of that class previously issued by the company, excluding shares previously deemed to be cancelled under [section 66(1)](#DLM320196).
 
 (2) Shares acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) that, pursuant to this section, are not deemed to be cancelled shall be held by the company in itself.
 
-(3) A share that a company holds in itself under subsection (2) of this section may be cancelled by the board of the company resolving that the share is cancelled; and the share shall be deemed to be cancelled on the making of such a resolution.
+(3) A share that a company holds in itself under subsection (2) may be cancelled by the board of the company resolving that the share is cancelled; and the share shall be deemed to be cancelled on the making of such a resolution.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67C and the preceding heading were inserted, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Section 67A: inserted, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
 - Section 67A(1): amended, on 17 September 2008, by [section 6](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036526) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Section 67A(2): amended, on 17 September 2008, by [section 6](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036526) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
@@ -1432,16 +1423,16 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 67B Rights and obligations of shares company holds in itself suspended
 
-(1) The rights and obligations attaching to a share that a company holds in itself pursuant to [section 67A](#DLM320401) of this Act shall not be exercised by or against a company while it holds the share.
+(1) The rights and obligations attaching to a share that a company holds in itself pursuant to [section 67A](#DLM320401) shall not be exercised by or against a company while it holds the share.
 
-(2) Without limiting subsection (1) of this section, while a company holds a share in itself pursuant to [section 67A](#DLM320401) of this Act, the company shall not—
+(2) Without limiting subsection (1), while a company holds a share in itself pursuant to [section 67A](#DLM320401), the company shall not—
 
 - (a) exercise any voting rights attaching to the share; or
 - (b) make or receive any distribution authorised or payable in respect of the share.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67C and the preceding heading were inserted, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Section 67B: inserted, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
 
 </details>
 
@@ -1449,18 +1440,18 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 67C Reissue of shares company holds in itself
 
-(1) Subject to subsection (2) of this section, [section 47](#DLM320164) of this Act shall apply to the transfer of a share held by a company in itself as if the transfer were the issue of the share under [section 42](#DLM320156) or [section 44](#DLM320159) of this Act.
+(1) Subject to subsection (2), [section 47](#DLM320164) shall apply to the transfer of a share held by a company in itself as if the transfer were the issue of the share under [section 42](#DLM320156) or [section 44](#DLM320159).
 
-(2) [Section 47(2)](#DLM320164) of this Act shall not apply to the transfer of a share held by a company in itself if the share is transferred by means of a system that is approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991.
+(2) [Section 47(2)](#DLM320164) shall not apply to the transfer of a share held by a company in itself if the share is transferred by means of a system that is approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991.
 
-(3) Subject to subsection (1) of this section, the transfer of a share by a company in itself shall not be subject to any provisions in this Act or the company's constitution relating to the issue of shares, except to the extent the company's constitution expressly applies those provisions.
+(3) Subject to subsection (1), the transfer of a share by a company in itself shall not be subject to any provisions in this Act or the company's constitution relating to the issue of shares, except to the extent the company's constitution expressly applies those provisions.
 
 (4) A company shall not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share where the company has received notice in writing of a takeover offer made under the takeovers code in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508) or, in the case of a company that is a party to a listing agreement with a stock exchange, where the exchange makes a public release to the sharemarket that a takeover offer for more than 20% of the company's shares is to be made.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67C and the preceding heading were inserted, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
-- Subsection (4) was amended, as from 25 October 2006, by [section 30(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384843) Takeovers Amendment Act 2006 (2006 No 48) by substituting the words “a takeover offer made under the takeovers code in force under the Takeovers Act 1993” for the words “a takeover scheme under section 4 of the Companies Amendment Act 1963”. *See* [sections 31](../2006/48-takeovers-amendment-act-2006.md#DLM384845) and [32](../2006/48-takeovers-amendment-act-2006.md#DLM384846) of that Act for the transitional provisions.
+- Section 67C: inserted, on 1 July 1994, by section 3 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
+- Section 67C(4): amended, on 25 October 2006, by [section 30(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384843) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1470,7 +1461,7 @@ For the purposes of [section 61](#DLM320184) of this Act, a disclosure document 
 
 #### 68 Meaning of redeemable
 
-For the purposes of this Act, a share is redeemable if—
+For the purposes of this Act, a share is **redeemable** if—
 
 - (a) the constitution of the company makes provision for the company to issue redeemable shares; and
 - (b) the constitution or the terms of issue of the share makes provision for the redemption of that share by the company—
@@ -1486,7 +1477,7 @@ For the purposes of this Act, a share is redeemable if—
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was substituted, as from 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) Companies Amendment Act 1998 (1998 No 31).
+- Section 68: substituted, on 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -1499,7 +1490,7 @@ For the purposes of this Act, a share is redeemable if—
 - (a) the option is exercised in relation to all shareholders of the same class and in a manner that will leave unaffected relative voting and distribution rights; or
 - (b) the option is exercised in relation to 1 or more shareholders and—
   - (i) all shareholders have consented in writing; or
-  - (ii) the option is expressly permitted by the constitution and is exercised in accordance with the procedure set out in [section 71](#DLM320413) of this Act.
+  - (ii) the option is expressly permitted by the constitution and is exercised in accordance with the procedure set out in [section 71](#DLM320413).
 
 (2) A company must not exercise an option to redeem shares unless, before the exercise of the option, the board of the company has resolved—
 
@@ -1508,82 +1499,82 @@ For the purposes of this Act, a share is redeemable if—
 
 (3) The resolution must set out in full the grounds for the director's conclusions.
 
-(4) The directors who vote in favour of a resolution required by subsection (2) of this section must sign a certificate as to the matters set out in that subsection and may combine it with the certificate required by [section 70](#DLM320412) of this Act and any certificate required by [section 71](#DLM320413) of this Act.
+(4) The directors who vote in favour of a resolution required by subsection (2) must sign a certificate as to the matters set out in that subsection and may combine it with the certificate required by [section 70](#DLM320412) and any certificate required by [section 71](#DLM320413).
 
-(5) A company must not exercise an option to redeem shares under subsection (1) of this section if, after the passing of a resolution under that subsection and before the exercise of the option to redeem the shares, the board ceases to be satisfied that—
+(5) A company must not exercise an option to redeem shares under subsection (1) if, after the passing of a resolution under that subsection and before the exercise of the option to redeem the shares, the board ceases to be satisfied that—
 
 - (a) the redemption of the shares is in the best interests of the company; or
 - (b) the consideration for the exercise of the option is fair and reasonable to the company.
 
-(6) Every director who fails to comply with subsection (4) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(6) Every director who fails to comply with subsection (4) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <a id="DLM320412"></a>
 
 #### 70 Company must satisfy solvency test
 
-(1) A company must not exercise an option to redeem a share unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the share is redeemed, satisfy the solvency test in accordance with [section 52](#DLM320170) of this Act.
+(1) A company must not exercise an option to redeem a share unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the share is redeemed, satisfy the solvency test in accordance with [section 52](#DLM320170).
 
 (2) The directors who vote in favour of exercising the option must sign a certificate stating that, in their opinion, the company will, immediately after the share is redeemed, satisfy the solvency test and the grounds for that opinion.
 
-(3) If, after a resolution is passed under subsection (1) of this section and before the option is exercised, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the share is redeemed, satisfy the solvency test in accordance with [section 52](#DLM320170) of this Act, any redemption of the share is deemed not to have been authorised for the purpose of that section.
+(3) If, after a resolution is passed under subsection (1) and before the option is exercised, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the share is redeemed, satisfy the solvency test in accordance with [section 52](#DLM320170), any redemption of the share is deemed not to have been authorised for the purpose of that section.
 
-(4) Every director who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(4) Every director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(5) The provisions of [section 56](#DLM320176) of this Act apply in relation to the redemption of a share at the option of the company with such modifications as may be necessary.
+(5) The provisions of [section 56](#DLM320176) apply in relation to the redemption of a share at the option of the company with such modifications as may be necessary.
 
 <a id="DLM320413"></a>
 
 #### 71 Special redemption of shares
 
-(1) A company may exercise an option to redeem shares under [section 69(1)(b)(ii)](#DLM320411) of this Act only if the board has previously resolved—
+(1) A company may exercise an option to redeem shares under [section 69(1)(b)(ii)](#DLM320411) only if the board has previously resolved—
 
 - (a) that the redemption of the shares is of benefit to the remaining shareholders; and
 - (b) that the consideration for the redemption of the shares is fair and reasonable to the remaining shareholders.
 
 (2) The resolution must set out in full the grounds for the directors' conclusions.
 
-(3) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate as to the matters set out in that subsection.
+(3) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate as to the matters set out in that subsection.
 
-(4) A company must not exercise an option to redeem shares under [section 69(1)(b)(ii)](#DLM320411) of this Act if, after the passing of a resolution under subsection (1) of this section and before the option is exercised, the board ceases to be satisfied that—
+(4) A company must not exercise an option to redeem shares under [section 69(1)(b)(ii)](#DLM320411) if, after the passing of a resolution under subsection (1) and before the option is exercised, the board ceases to be satisfied that—
 
 - (a) the redemption of the shares is of benefit to the remaining shareholders; or
 - (b) the consideration for the redemption of the shares is fair and reasonable to the remaining shareholders.
 
-(5) Before the option is exercised pursuant to a resolution under subsection (1) of this section, the company must send to each shareholder a disclosure document that complies with [section 72](#DLM320414) of this Act.
+(5) Before the option is exercised pursuant to a resolution under subsection (1), the company must send to each shareholder a disclosure document that complies with [section 72](#DLM320414).
 
 (6) The option must be exercised not less than 10 and not more than 30 working days after the disclosure document has been sent to each shareholder.
 
-(7) A shareholder or the company may apply to the Court for an order restraining the proposed exercise of the option on the grounds that—
+(7) A shareholder or the company may apply to the court for an order restraining the proposed exercise of the option on the grounds that—
 
 - (a) it is not in the best interests of the company or of benefit to remaining shareholders; or
 - (b) the consideration for the redemption is not fair or reasonable to the company or remaining shareholders.
 
-(8) Every director who fails to comply with subsection (3) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(8) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(9) If a company fails to comply with subsection (5) of this section,—
+(9) If a company fails to comply with subsection (5),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM320414"></a>
 
 #### 72 Disclosure document
 
-For the purposes of [section 71](#DLM320413) of this Act, a disclosure document is a document that sets out—
+For the purposes of [section 71](#DLM320413), a **disclosure document** is a document that sets out—
 
 - (a) the nature and terms of the redemption of the shares, and if the option to redeem the shares is to be exercised in relation to specified shareholders, the names of those shareholders; and
-- (b) the text of the resolution required by [section 71](#DLM320413) of this Act, together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed redemption.
+- (b) the text of the resolution required by [section 71](#DLM320413), together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed redemption.
 
 <a id="DLM320415"></a>
 
 #### 73 Cancellation of shares redeemed
 
-(1) Shares that are redeemed by a company pursuant to [section 69](#DLM320411) of this Act are deemed to be cancelled immediately on redemption.
+(1) Shares that are redeemed by a company pursuant to [section 69](#DLM320411) are deemed to be cancelled immediately on redemption.
 
 (2) On the cancellation of a share under this section,—
 
 - (a) the rights and privileges attached to that share expire; but
-- (b) the share may be reissued in accordance with this Part of this Act.
+- (b) the share may be reissued in accordance with this Part.
 
 <a id="DLM320416"></a>
 
@@ -1597,12 +1588,12 @@ For the purposes of [section 71](#DLM320413) of this Act, a disclosure document 
 
 (2) A redemption under this section—
 
-- (a) is not a distribution for the purposes of [sections 52](#DLM320170) and [53](#DLM320173) of this Act; but
-- (b) is deemed to be a distribution for the purposes of subsections (1) and (5) of [section 56](#DLM320176) of this Act.
+- (a) is not a distribution for the purposes of [sections 52](#DLM320170) and [53](#DLM320173); but
+- (b) is deemed to be a distribution for the purposes of subsections (1) and (5) of [section 56](#DLM320176).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended, as from 15 April 2004, by [section 4](../2004/24-companies-amendment-act-no-2-2004.md#DLM244127) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the word “consideration” for the word “sum”.
+- Section 74(1)(c): amended, on 15 April 2004, by [section 4](../2004/24-companies-amendment-act-no-2-2004.md#DLM244127) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -1618,12 +1609,12 @@ For the purposes of [section 71](#DLM320413) of this Act, a disclosure document 
 
 (2) A redemption under this section—
 
-- (a) is not a distribution for the purposes of [sections 52](#DLM320170) and [53](#DLM320173) of this Act; but
-- (b) is deemed to be a distribution for the purposes of subsections (1) and (5) of [section 56](#DLM320176) of this Act.
+- (a) is not a distribution for the purposes of [sections 52](#DLM320170) and [53](#DLM320173); but
+- (b) is deemed to be a distribution for the purposes of subsections (1) and (5) of [section 56](#DLM320176).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended, as from 30 June 1997, by [section 5](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409543) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the word “consideration” for the word “sum”.
+- Section 75(1)(c): amended, on 30 June 1997, by [section 5](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409543) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -1633,13 +1624,13 @@ For the purposes of [section 71](#DLM320413) of this Act, a disclosure document 
 
 #### 76 Financial assistance
 
-(1) A company may give financial assistance to a person for the purpose of, or in connection with, the purchase of a share issued or to be issued by the company, or by its holding company, whether directly or indirectly, only if the financial assistance is given in accordance with subsection (2) of this section; and—
+(1) A company may give financial assistance to a person for the purpose of, or in connection with, the purchase of a share issued or to be issued by the company, or by its holding company, whether directly or indirectly, only if the financial assistance is given in accordance with subsection (2); and—
 
 - (a) all shareholders have consented in writing to the giving of the assistance; or
-- (b) the procedure set out in [section 78](#DLM320432) of this Act is followed; or
-- (c) the financial assistance is given in accordance with [section 80](#DLM320434) of this Act.
+- (b) the procedure set out in [section 78](#DLM320432) is followed; or
+- (c) the financial assistance is given in accordance with [section 80](#DLM320434).
 
-(2) A company may give financial assistance under subsection (1) of this section if the board has previously resolved that—
+(2) A company may give financial assistance under subsection (1) if the board has previously resolved that—
 
 - (a) the company should provide the assistance; and
 - (b) giving the assistance is in the best interests of the company; and
@@ -1647,55 +1638,45 @@ For the purposes of [section 71](#DLM320413) of this Act, a disclosure document 
 
 (3) The resolution must set out in full the grounds for the directors' conclusions.
 
-(4) The directors who vote in favour of a resolution under subsection (2) of this section must sign a certificate as to the matters set out in that subsection and may combine that certificate with the certificate required under [section 77](#DLM320423) of this Act and any certificate required under [section 78](#DLM320432) of this Act.
+(4) The directors who vote in favour of a resolution under subsection (2) must sign a certificate as to the matters set out in that subsection and may combine that certificate with the certificate required under [section 77](#DLM320423) and any certificate required under [section 78](#DLM320432).
 
-(5) A company must not give financial assistance under subsection (1) of this section if, after the passing of a resolution under subsection (2) of this section and before the assistance is given, the board ceases to be satisfied that—
+(5) A company must not give financial assistance under subsection (1) if, after the passing of a resolution under subsection (2) and before the assistance is given, the board ceases to be satisfied that—
 
 - (a) the giving of the assistance is in the best interests of the company; or
 - (b) the terms and conditions under which the assistance is proposed are fair and reasonable to the company.
 
 (6) For the purposes of this section, **financial assistance** includes a loan, a guarantee, and the provision of a security.
 
-(7) Every director who fails to comply with subsection (4) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(7) Every director who fails to comply with subsection (4) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <a id="DLM320423"></a>
 
 #### 77 Company must satisfy solvency test
 
-(1) A company must not give any financial assistance under [section 76](#DLM320421) of this Act unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the giving of the financial assistance, satisfy the solvency test.
+(1) A company must not give any financial assistance under [section 76](#DLM320421) unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the giving of the financial assistance, satisfy the solvency test.
 
 (2) The directors who vote in favour of the giving of the financial assistance must sign a certificate stating that, in their opinion, the company will, immediately after the financial assistance is given, satisfy the solvency test and the grounds for that opinion.
 
-(3) If, after a resolution is passed under subsection (1) of this section and before the financial assistance is given, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the financial assistance is given, satisfy the solvency test, any financial assistance given by the company is deemed not to have been authorised.
+(3) If, after a resolution is passed under subsection (1) and before the financial assistance is given, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the financial assistance is given, satisfy the solvency test, any financial assistance given by the company is deemed not to have been authorised.
 
-(4) Every director of a company who fails to comply with subsection (2) of this section commits an offence and is liable to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(4) Every director of a company who fails to comply with subsection (2) commits an offence and is liable to the penalty set out in [section 373(1)](#DLM323231).
 
-(5) The provisions of [section 56](#DLM320176) of this Act apply in relation to the giving of financial assistance by a company with such modifications as may be necessary.
+(5) The provisions of [section 56](#DLM320176) apply in relation to the giving of financial assistance by a company with such modifications as may be necessary.
 
 (6) In applying the solvency test for the purposes of this section,—
 
-**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484) of this Act in the form of loans; and
+**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484) in the form of loans; and
+
+**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421) or [107(1)(e)](#DLM320484).
+
+(7) Nothing in subsection (6) limits or affects the application of [section 4(4)](#DLM319998).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) assets: this term was amended, as from 15 April 2004, by [section 5(a)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “or section 107(1)(e)” after the expression “section 76”.
-
-</details>
-
-**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421) or [107(1)(e)](#DLM320484) of this Act.
-
-<details><summary>Amendment history</summary>
-
-- Subsection (6) liabilities: this term was amended, as from 15 April 2004, by [section 5(b)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “or section 107(1)(e)” after the expression “section 76”.
-
-</details>
-
-(7) Nothing in subsection (6) of this section limits or affects the application of [section 4(4)](#DLM319998) of this Act.
-
-<details><summary>Amendment history</summary>
-
-- Subsection (6) was substituted, as from 1 July 1994, by section 12 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (7) was inserted, as from 1 July 1994, by section 12 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 77(6): substituted, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 77(6) **assets**: amended, on 15 April 2004, by [section 5(a)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 77(6) **liabilities**: amended, on 15 April 2004, by [section 5(b)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 77(7): added, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1703,51 +1684,51 @@ For the purposes of [section 71](#DLM320413) of this Act, a disclosure document 
 
 #### 78 Special financial assistance
 
-(1) Financial assistance may be given under [section 76(1)(b)](#DLM320421) of this Act only if the Board has previously resolved—
+(1) Financial assistance may be given under [section 76(1)(b)](#DLM320421) only if the board has previously resolved—
 
 - (a) that giving the assistance in question is of benefit to those shareholders not receiving the assistance; and
 - (b) that the terms and conditions under which the assistance is given are fair and reasonable to those shareholders not receiving the assistance.
 
 (2) The resolution must set out in full the reasons for the directors' conclusions.
 
-(3) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate as to the matters set out in that subsection.
+(3) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate as to the matters set out in that subsection.
 
-(4) A company must not give financial assistance under [section 76(1)(b)](#DLM320421) of this Act if, after the passing of a resolution under subsection (1) of this section and before the financial assistance is given, the board ceases to be satisfied that—
+(4) A company must not give financial assistance under [section 76(1)(b)](#DLM320421) if, after the passing of a resolution under subsection (1) and before the financial assistance is given, the board ceases to be satisfied that—
 
 - (a) the giving of the financial assistance is of benefit to those shareholders not receiving the assistance; or
 - (b) the terms and conditions under which the assistance is given are fair and reasonable to those shareholders not receiving it.
 
-(5) Before the financial assistance is given under [section 76(1)(b)](#DLM320421) of this Act, the company must send to each shareholder a disclosure document that complies with [section 79](#DLM320433) of this Act.
+(5) Before the financial assistance is given under [section 76(1)(b)](#DLM320421), the company must send to each shareholder a disclosure document that complies with [section 79](#DLM320433).
 
 (6) The assistance may be given not less than 10 working days and not more than 12 months after the disclosure document has been sent to each shareholder.
 
-(7) A shareholder or the company may apply to the Court for an order restraining the proposed assistance being given on the ground that—
+(7) A shareholder or the company may apply to the court for an order restraining the proposed assistance being given on the ground that—
 
 - (a) it is not in the best interests of the company and of benefit to those shareholders not receiving the assistance; or
 - (b) the terms and conditions under which the assistance is to be given are not fair and reasonable to the company and to those shareholders not receiving the assistance.
 
-(8) Every director who fails to comply with subsection (3) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(8) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-(9) If a company fails to comply with subsection (5) of this section,—
+(9) If a company fails to comply with subsection (5),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM320433"></a>
 
 #### 79 Disclosure document
 
-For the purposes of [section 78](#DLM320432) of this Act, a disclosure document is a document that sets out—
+For the purposes of [section 78](#DLM320432), a disclosure document is a document that sets out—
 
 - (a) the nature and terms of the financial assistance to be given, and to whom it will be given; and
 - (b) if the financial assistance is to be given to a nominee for another person, the name of that other person; and
-- (c) the text of the resolution required by [section 78(1)](#DLM320432) of this Act, together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed transaction.
+- (c) the text of the resolution required by [section 78(1)](#DLM320432), together with such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed transaction.
 
 <a id="DLM320434"></a>
 
 #### 80 Financial assistance not exceeding 5% of shareholders' funds
 
-(1) Financial assistance may be given under [section 76(1)(c)](#DLM320421) of this Act, only if—
+(1) Financial assistance may be given under [section 76(1)(c)](#DLM320421), only if—
 
 - (a) the amount of the financial assistance, together with any other financial assistance given by the company pursuant to this paragraph, repayment of which remains outstanding, would not exceed 5% of the aggregate of amounts received by the company in respect of the issue of shares and reserves as disclosed in the most recent financial statements of the company that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, and the company receives fair value in connection with the assistance; and
 - (b) within 10 working days of providing the financial assistance, the company sends to each shareholder a notice containing the following particulars:
@@ -1756,16 +1737,16 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
   - (iii) the identity of the person receiving the financial assistance and, if that person is not the beneficial owner of the shares in respect of which the financial assistance has been provided, the identity of that beneficial owner:
   - (iv) the nature and, if quantifiable, the amount of the financial assistance.
 
-(2) If a company fails to comply with subsection (1)(b) of this section,—
+(2) If a company fails to comply with subsection (1)(b),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM320435"></a>
 
 #### 81 Enforceability of transactions
 
-(1) Failure to comply with [section 76](#DLM320421) or [section 78](#DLM320432) or [section 79](#DLM320433) or [section 80](#DLM320434) of this Act does not affect the validity of a transaction.
+(1) Failure to comply with [section 76](#DLM320421) or [section 78](#DLM320432) or [section 79](#DLM320433) or [section 80](#DLM320434) does not affect the validity of a transaction.
 
 (2) This section does not affect a liability of a director or any other person for breach of a duty, or as a constructive trustee, or otherwise.
 
@@ -1783,12 +1764,12 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
 
 (4) Where a company that holds shares in another company becomes a subsidiary of that other company—
 
-- (a) the company may, notwithstanding subsection (1) of this section, continue to hold those shares; but
+- (a) the company may, notwithstanding subsection (1), continue to hold those shares; but
 - (b) the exercise of any voting rights attaching to those shares shall be of no effect.
 
 (5) Where a company on reregistration under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) held shares in another company and was a subsidiary of that other company,—
 
-- (a) the company may, notwithstanding subsection (1) of this section, continue to hold those shares; but
+- (a) the company may, notwithstanding subsection (1), continue to hold those shares; but
 - (b) the exercise of any voting rights attaching to those shares shall be of no effect.
 
 (6) Nothing in this section prevents a subsidiary holding shares in its holding company in its capacity as a personal representative or a trustee unless the holding company or another subsidiary has a beneficial interest under the trust other than an interest that arises by way of security for the purposes of a transaction made in the ordinary course of the business of lending money.
@@ -1818,14 +1799,14 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
 
 (4) The statement must state in a prominent place that it is not evidence of title to the shares or of the matters set out in it.
 
-(5) If a company fails to comply with subsection (1) of this section,—
+(5) If a company fails to comply with subsection (1),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalties set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalties set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(d) was substituted, as from 30 June 1997, by [section 6](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409544) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 83(2)(d): substituted, on 30 June 1997, by [section 6](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409544) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -1840,11 +1821,11 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
 (2) For the purpose of transferring shares, a form of transfer signed by the present holder of the shares or by his or her personal representative must be delivered to—
 
 - (a) the company; or
-- (b) an agent of the company who maintains the share register under [section 87(3)](#DLM320447) of this Act.
+- (b) an agent of the company who maintains the share register under [section 87(3)](#DLM320447).
 
 (3) The form of transfer must be signed by the transferee if registration as holder of the shares imposes a liability to the company on the transferee.
 
-(4) On receipt of a form of transfer in accordance with subsection (2) and, if applicable, subsection (3) of this section, the company must forthwith enter or cause to be entered the name of the transferee on the share register as holder of the shares, unless—
+(4) On receipt of a form of transfer in accordance with subsection (2) and, if applicable, subsection (3), the company must forthwith enter or cause to be entered the name of the transferee on the share register as holder of the shares, unless—
 
 - (a) the board resolves within 30 working days of receipt of the transfer to refuse or delay the registration of the transfer, and the resolution sets out in full the reasons for doing so; and
 - (b) notice of the resolution, including those reasons, is sent to the transferor and to the transferee within 5 working days of the resolution being passed by the board; and
@@ -1852,10 +1833,10 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
 
 (5) Subject to the constitution of a company, the board may refuse or delay the registration of a transfer of shares if the holder of the shares has failed to pay to the company an amount due in respect of those shares, whether by way of consideration for the issue of the shares or in respect of sums payable by the holder of the shares in accordance with the constitution.
 
-(6) If a company fails to comply with subsection (4) of this section,—
+(6) If a company fails to comply with subsection (4),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM320443"></a>
 
@@ -1875,14 +1856,14 @@ For the purposes of [section 78](#DLM320432) of this Act, a disclosure document 
 - (b) notice of the resolution, including those reasons, is sent to the transferor and to the transferee within 5 working days of the resolution being passed by the board; and
 - (c) this Act or the constitution of the company expressly permits the board to refuse or delay registration for the reasons stated.
 
-(2) Subject to subsections (1) and (1A) of this section, if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated settlement system, or under a system approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991,—
+(2) Subject to subsections (1) and (1A), if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated settlement system, or under a system approved under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991,—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was substituted, as from 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 85(1)(c): substituted, on 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 85(1A): inserted, on 24 November 2009, by [section 17(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(a)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(b)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -1915,14 +1896,14 @@ Shares in a company may pass by operation of law notwithstanding the constitutio
   - (ii) repurchase or redemption of shares from; or
   - (iii) transfer of shares by or to—
 
-each shareholder within the last 10 years, and in relation to the transfer, the name of the person to or from whom the shares were transferred.
+  each shareholder within the last 10 years, and in relation to the transfer, the name of the person to or from whom the shares were transferred.
 
 (3) An agent may maintain the share register of the company.
 
-(4) If a company fails to comply with subsection (1) or subsection (2) of this section,—
+(4) If a company fails to comply with subsection (1) or subsection (2),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320448"></a>
 
@@ -1943,16 +1924,16 @@ each shareholder within the last 10 years, and in relation to the transfer, the 
 - (a) if the share register is not divided into 2 or more registers, the share register:
 - (b) if the share register is divided into 2 or more registers, the register described as the principal register in the last notice sent to the Registrar.
 
-(5) If a company fails to comply with subsection (2) or subsection (3) of this section,—
+(5) If a company fails to comply with subsection (2) or subsection (3),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM320450"></a>
 
 #### 89 Share register as evidence of legal title
 
-(1) Subject to [section 91](#DLM320452) of this Act, the entry of the name of a person in the share register as holder of a share is prima facie evidence that legal title to the share vests in that person.
+(1) Subject to [section 91](#DLM320452), the entry of the name of a person in the share register as holder of a share is prima facie evidence that legal title to the share vests in that person.
 
 (2) A company may treat the registered holder of a share as the only person entitled to—
 
@@ -1965,27 +1946,27 @@ each shareholder within the last 10 years, and in relation to the transfer, the 
 
 #### 90 Directors' duty to supervise share register
 
-(1) It is the duty of each director to take reasonable steps to ensure that the share register is properly kept and that share transfers are promptly entered on it in accordance with [section 84](#DLM320442) of this Act.
+(1) It is the duty of each director to take reasonable steps to ensure that the share register is properly kept and that share transfers are promptly entered on it in accordance with [section 84](#DLM320442).
 
-(2) A director who fails to comply with subsection (1) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(2) A director who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <a id="DLM320452"></a>
 
-#### 91 Power of Court to rectify share register
+#### 91 Power of court to rectify share register
 
-(1) If the name of a person is wrongly entered in, or omitted from, the share register of a company, the person aggrieved, or a shareholder, may apply to the Court—
+(1) If the name of a person is wrongly entered in, or omitted from, the share register of a company, the person aggrieved, or a shareholder, may apply to the court—
 
 - (a) for rectification of the share register; or
 - (b) for compensation for loss sustained; or
 - (c) for both rectification and compensation.
 
-(2) On an application under this section the Court may order—
+(2) On an application under this section the court may order—
 
 - (a) rectification of the register; or
 - (b) payment of compensation by the company or a director of the company for any loss sustained; or
 - (c) rectification and payment of compensation.
 
-(3) On an application under this section, the Court may decide—
+(3) On an application under this section, the court may decide—
 
 - (a) a question relating to the entitlement of a person who is a party to the application to have his or her name entered in, or omitted from, the register; and
 - (b) a question necessary or expedient to be decided for rectification of the register.
@@ -2000,9 +1981,9 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 #### 93 Personal representative may be registered
 
-(1) Notwithstanding [section 92](#DLM320453) of this Act, a personal representative of a deceased person whose name is registered in a share register of a company as the holder of a share in that company is entitled to be registered as the holder of that share as personal representative.
+(1) Notwithstanding [section 92](#DLM320453), a personal representative of a deceased person whose name is registered in a share register of a company as the holder of a share in that company is entitled to be registered as the holder of that share as personal representative.
 
-(2) Notwithstanding [section 92](#DLM320453) of this Act, a personal representative of a deceased person beneficially entitled to a share in a company, being a share registered in a share register of that company, is with the consent of the company and the registered holder of that share, entitled to be registered as the holder of that share as personal representative.
+(2) Notwithstanding [section 92](#DLM320453), a personal representative of a deceased person beneficially entitled to a share in a company, being a share registered in a share register of that company, is with the consent of the company and the registered holder of that share, entitled to be registered as the holder of that share as personal representative.
 
 (3) The registration of a trustee, executor, or administrator pursuant to this section does not constitute notice of a trust.
 
@@ -2010,9 +1991,9 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 #### 94 Assignee of bankrupt may be registered
 
-(1) Notwithstanding [section 92](#DLM320453) of this Act, the Assignee of the property of a bankrupt registered in a share register of a company as the holder of a share in that company is entitled to be registered as the holder of that share as the Assignee of the property of the bankrupt.
+(1) Notwithstanding [section 92](#DLM320453), the assignee of the property of a bankrupt registered in a share register of a company as the holder of a share in that company is entitled to be registered as the holder of that share as the assignee of the property of the bankrupt.
 
-(2) Notwithstanding [section 92](#DLM320453) of this Act, the Assignee of the property of a bankrupt beneficially entitled to a share in a company, being a share registered in a register of that company, is, with the consent of the company and the registered holder of that share, entitled to be registered as the holder of that share as the Assignee of the property of the bankrupt.
+(2) Notwithstanding [section 92](#DLM320453), the assignee of the property of a bankrupt beneficially entitled to a share in a company, being a share registered in a register of that company, is, with the consent of the company and the registered holder of that share, entitled to be registered as the holder of that share as the assignee of the property of the bankrupt.
 
 ### Share certificates
 
@@ -2020,7 +2001,7 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 #### 95 Share certificates
 
-(1) Subject to subsection (2) of this section, a company whose shares are subject to a listing agreement with a stock exchange must, within 20 working days after the issue, or registration of a transfer, of shares in the company, as the case may be, send a share certificate to every holder of those shares stating—
+(1) Subject to subsection (2), a company whose shares are subject to a listing agreement with a stock exchange must, within 20 working days after the issue, or registration of a transfer, of shares in the company, as the case may be, send a share certificate to every holder of those shares stating—
 
 - (a) the name of the company; and
 - (b) the class of shares held by that person; and
@@ -2028,9 +2009,9 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 (2) Nothing in subsections (1) or (5) applies in relation to a company the shares in which can be transferred in accordance with the rules of a designated settlement system, or under a system authorised or approved under the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md), that does not require a share certificate for the transfer of shares.
 
-(3) A shareholder in a company, not being a company to which subsection (1) or subsection (2) of this section applies, may apply to the company for a certificate relating to some or all of the shareholder's shares in the company.
+(3) A shareholder in a company, not being a company to which subsection (1) or subsection (2) applies, may apply to the company for a certificate relating to some or all of the shareholder's shares in the company.
 
-(4) On receipt of an application for a share certificate under subsection (3) of this section, the company must, within 20 working days after receiving the application,—
+(4) On receipt of an application for a share certificate under subsection (3), the company must, within 20 working days after receiving the application,—
 
 - (a) if the application relates to some but not all of the shares, separate the shares shown in the register as owned by the applicant into separate parcels; one parcel being the shares to which the share certificate relates, and the other parcel being any remaining shares; and
 - (b) in all cases send to the shareholder a certificate stating—
@@ -2038,21 +2019,21 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
   - (ii) the class of shares held by the shareholder; and
   - (iii) the number of shares held by the shareholder to which the certificate relates.
 
-(5) Notwithstanding [section 84](#DLM320442) of this Act, where a share certificate has been issued, a transfer of the shares to which it relates must not be registered by the company unless the form of transfer required by that section is accompanied by the share certificate relating to the share, or by evidence as to its loss or destruction and, if required, an indemnity in a form required by the board.
+(5) Notwithstanding [section 84](#DLM320442), where a share certificate has been issued, a transfer of the shares to which it relates must not be registered by the company unless the form of transfer required by that section is accompanied by the share certificate relating to the share, or by evidence as to its loss or destruction and, if required, an indemnity in a form required by the board.
 
-(6) Subject to subsection (1) of this section, where shares to which a share certificate relates are to be transferred, and the share certificate is sent to the company to enable the registration of the transfer, the share certificate must be cancelled and no further share certificate issued except at the request of the transferee.
+(6) Subject to subsection (1), where shares to which a share certificate relates are to be transferred, and the share certificate is sent to the company to enable the registration of the transfer, the share certificate must be cancelled and no further share certificate issued except at the request of the transferee.
 
 (6A) Nothing in this section (except subsection (2)) limits or affects [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
-(7) If a company fails to comply with subsection (1) or subsection (4) of this section,—
+(7) If a company fails to comply with subsection (1) or subsection (4),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
 - Section 95(2): substituted, on 24 November 2009, by [section 18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Subsection (6A) was inserted, as from 1 July 1994, by section 13 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 95(6A): inserted, on 1 July 1994, by section 13 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -2160,9 +2141,9 @@ In this Act, the term **shareholder**, in relation to a company, means—
 
 - (a) any amount unpaid on a share held by the shareholder:
 - (b) any liability expressly provided for in the constitution of the company:
-- (c) any liability under [sections 131 to 137](#DLM320657) of this Act that arises by reason of [section 126(2)](#DLM320630) of this Act:
-- (d) any liability to repay a distribution received by the shareholder to the extent that the distribution is recoverable under [section 56](#DLM320176) of this Act:
-- (e) any liability under [section 100](#DLM320474) of this Act.
+- (c) any liability under [sections 131 to 137](#DLM320657) that arises by reason of [section 126(2)](#DLM320630):
+- (d) any liability to repay a distribution received by the shareholder to the extent that the distribution is recoverable under [section 56](#DLM320176):
+- (e) any liability under [section 100](#DLM320474).
 
 (3) Nothing in this section affects the liability of a shareholder to a company under a contract, including a contract for the issue of shares, or for any tort, or breach of a fiduciary duty, or other actionable wrong committed by the shareholder.
 
@@ -2170,36 +2151,36 @@ In this Act, the term **shareholder**, in relation to a company, means—
 
 #### 98 Liability of former shareholders
 
-(1) A former shareholder who ceased to be a shareholder during the specified period is liable to the company in respect of any amount unpaid on the shares held by that former shareholder or any liability provided for in the constitution of the company for which that former shareholder was liable to the company if the Court is satisfied that the shareholders of the company are unable to discharge any liability—
+(1) A former shareholder who ceased to be a shareholder during the specified period is liable to the company in respect of any amount unpaid on the shares held by that former shareholder or any liability provided for in the constitution of the company for which that former shareholder was liable to the company if the court is satisfied that the shareholders of the company are unable to discharge any liability—
 
 - (a) for any amount unpaid on shares held by them; or
 - (b) expressly provided for in the constitution of the company.
 
-(2) A former shareholder is not liable under subsection (1) of this section for any debt or liability of the company contracted after ceasing to be a shareholder.
+(2) A former shareholder is not liable under subsection (1) for any debt or liability of the company contracted after ceasing to be a shareholder.
 
-(3) Subsections (1) and (2) of this section apply, with such modifications as may be necessary, in relation to an existing company that has become reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) and as if the reference to a former shareholder included a reference to a person who was a member of the company before the reregistration of the company.
+(3) Subsections (1) and (2) apply, with such modifications as may be necessary, in relation to an existing company that has become reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) and as if the reference to a former shareholder included a reference to a person who was a member of the company before the reregistration of the company.
 
 (4) Where a person ceased to be a shareholder of a company before the liability of the shareholders of the company ceased to be limited and became unlimited and that person has not since become a shareholder of the company, that person is liable to the company only to the same extent as if the liability of the shareholders had remained limited.
 
-(5) Subsection (4) of this section applies, with such modifications as may be necessary, in relation to an existing company that has become reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), whether or not the liability of the shareholders ceased to be limited before, on, or after the reregistration of the company and as if the reference to a person who was a shareholder included a reference to a person who was a member of the company before reregistration.
+(5) Subsection (4) applies, with such modifications as may be necessary, in relation to an existing company that has become reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), whether or not the liability of the shareholders ceased to be limited before, on, or after the reregistration of the company and as if the reference to a person who was a shareholder included a reference to a person who was a member of the company before reregistration.
 
-(6) For the purposes of subsection (1) of this section, **specified period** means—
+(6) For the purposes of subsection (1), **specified period** means—
 
 - (a) a period of 1 year before the date of commencement of the liquidation of the company together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that has been put into liquidation by the Court, the period of 1 year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order was made; and
+- (b) in the case of a company that has been put into liquidation by the court, the period of 1 year before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 1 year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 1 year before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6)(a) was substituted, as from 26 April 1999, by [section 2(1)](../1999/19-companies-amendment-act-1999.md#DLM22769) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (6)(b) was amended, as from 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) Companies Amendment Act 1998 (1998 No 31) by adding the expression “; and”.
-- Subsection (6)(b) was further amended, as from 26 April 1999, by [section 2(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22769) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (6)(c) was inserted, as from 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (6)(c) was amended, as from 26 April 1999, by [section 2(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22769) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 98(6)(a): substituted, on 26 April 1999, by [section 2(1)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 98(6)(b): amended, on 26 April 1999, by [section 2(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 98(6)(b): amended, on 3 June 1998, by [section 3](../1998/31-companies-amendment-act-1998.md#DLM426272) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 98(6)(c): added, on 3 June 1998, by [section 3](../1998/31-companies-amendment-act-1998.md#DLM426272) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 98(6)(c): amended, on 26 April 1999, by [section 2(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -2217,16 +2198,16 @@ In this Act, the term **shareholder**, in relation to a company, means—
 - (c) the company is, at the commencement of its liquidation, subject to liabilities incurred prior to the alteration of the constitution, repurchase or redemption of the share, amalgamation, reregistration, or change of registration, as the case may be; and
 - (d) the assets of the company are not sufficient to discharge those liabilities in full,—
 
-that person is liable to the company for the amount specified in subsection (2) of this section.
+that person is liable to the company for the amount specified in subsection (2).
 
-(2) A person is liable under subsection (1) of this section for the lesser of—
+(2) A person is liable under subsection (1) for the lesser of—
 
 - (a) the amount by which the liability in respect of that share was reduced:
 - (b) the amount required to be contributed in respect of each such share in order to discharge those liabilities.
 
-(3) The liability of a person under subsection (1) of this section is reduced by an amount received by that person as a distribution under [section 57](#DLM320177) of this Act and recovered from that person by the company.
+(3) The liability of a person under subsection (1) is reduced by an amount received by that person as a distribution under [section 57](#DLM320177) and recovered from that person by the company.
 
-(4) The amount received by a person as a distribution under [section 57](#DLM320177) of this Act is reduced by any amount recovered from that person pursuant to subsection (1) of this section.
+(4) The amount received by a person as a distribution under [section 57](#DLM320177) is reduced by any amount recovered from that person pursuant to subsection (1).
 
 (5) For the purposes of this section,—
 
@@ -2280,7 +2261,7 @@ unless the shareholder agrees in writing to be bound by the alteration either be
 
 </details>
 
-### Powers of Shareholders
+### Powers of shareholders
 
 <a id="DLM320481"></a>
 
@@ -2288,13 +2269,13 @@ unless the shareholder agrees in writing to be bound by the alteration either be
 
 (1) Powers reserved to the shareholders of a company by this Act may be exercised only—
 
-- (a) at a meeting of shareholders pursuant to [section 120](#DLM320614) or [section 121](#DLM320618) of this Act; or
-- (b) by a resolution in lieu of a meeting pursuant to [section 122](#DLM320619) of this Act.
+- (a) at a meeting of shareholders pursuant to [section 120](#DLM320614) or [section 121](#DLM320618); or
+- (b) by a resolution in lieu of a meeting pursuant to [section 122](#DLM320619).
 
 (2) Powers reserved to the shareholders of a company by the constitution of the company may, subject to the constitution, be exercised—
 
-- (a) at a meeting of shareholders pursuant to [section 120](#DLM320614) or [section 121](#DLM320618) of this Act; or
-- (b) by a resolution in lieu of a meeting pursuant to [section 122](#DLM320619) of this Act.
+- (a) at a meeting of shareholders pursuant to [section 120](#DLM320614) or [section 121](#DLM320618); or
+- (b) by a resolution in lieu of a meeting pursuant to [section 122](#DLM320619).
 
 <a id="DLM320482"></a>
 
@@ -2312,31 +2293,31 @@ unless the shareholder agrees in writing to be bound by the alteration either be
 
 - (a) adopt a constitution or, if it has one, alter or revoke the company's constitution:
 - (b) approve a major transaction:
-- (c) approve an amalgamation of the company under [section 221](#DLM321145) of this Act:
+- (c) approve an amalgamation of the company under [section 221](#DLM321145):
 - (d) put the company into liquidation,—
 
 the power must be exercised by special resolution.
 
-(2) A special resolution pursuant to paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) of this section can be rescinded only by a special resolution.
+(2) A special resolution pursuant to paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) can be rescinded only by a special resolution.
 
-(3) A special resolution pursuant to paragraph (d) of subsection (1) of this section cannot be rescinded in any circumstances.
+(3) A special resolution pursuant to paragraph (d) of subsection (1) cannot be rescinded in any circumstances.
 
 <a id="DLM320484"></a>
 
 #### 107 Unanimous assent to certain types of action
 
-(1) Notwithstanding [section 52](#DLM320170) but subject to [section 108](#DLM320486) of this Act, if all entitled persons have agreed or concur,—
+(1) Notwithstanding [section 52](#DLM320170) but subject to [section 108](#DLM320486), if all entitled persons have agreed or concur,—
 
-- (a) a dividend may be authorised otherwise than in accordance with [section 53](#DLM320173) of this Act:
-- (b) a discount scheme may be approved otherwise than in accordance with [section 55](#DLM320175) of this Act:
-- (c) shares in a company may be acquired otherwise than in accordance with [sections 59 to 65](#DLM320181) of this Act:
-- (d) shares in a company may be redeemed otherwise than in accordance with [sections 69 to 72](#DLM320411) of this Act:
-- (e) financial assistance may be given for the purpose of, or in connection with, the purchase of shares otherwise than in accordance with [sections 76 to 80](#DLM320421) of this Act:
-- (f) any of the matters referred to in [section 161(1)](#DLM320805) of this Act may be authorised otherwise than in accordance with that section.
+- (a) a dividend may be authorised otherwise than in accordance with [section 53](#DLM320173):
+- (b) a discount scheme may be approved otherwise than in accordance with [section 55](#DLM320175):
+- (c) shares in a company may be acquired otherwise than in accordance with [sections 59 to 65](#DLM320181):
+- (d) shares in a company may be redeemed otherwise than in accordance with [sections 69 to 72](#DLM320411):
+- (e) financial assistance may be given for the purpose of, or in connection with, the purchase of shares otherwise than in accordance with [sections 76 to 80](#DLM320421):
+- (f) any of the matters referred to in [section 161(1)](#DLM320805) may be authorised otherwise than in accordance with that section.
 
-(2) If all entitled persons have agreed or concur, shares may be issued otherwise than in accordance with [section 42](#DLM320156) or [section 44](#DLM320159) or [section 45](#DLM320160) of this Act.
+(2) If all entitled persons have agreed or concur, shares may be issued otherwise than in accordance with [section 42](#DLM320156) or [section 44](#DLM320159) or [section 45](#DLM320160).
 
-(3) If all entitled persons have agreed to or concur in a company entering into a transaction in which a director is interested, nothing in [sections 140](#DLM320673) and [141](#DLM320676) of this Act shall apply in relation to that transaction.
+(3) If all entitled persons have agreed to or concur in a company entering into a transaction in which a director is interested, nothing in [sections 140](#DLM320673) and [141](#DLM320676) shall apply in relation to that transaction.
 
 (4) For the purposes of this section, no agreement or concurrence of the entitled persons is valid or enforceable unless the agreement or concurrence is in writing.
 
@@ -2345,15 +2326,15 @@ the power must be exercised by special resolution.
 - (a) a separate agreement to, or concurrence in, the particular exercise of the power referred to; or
 - (b) an agreement to, or concurrence in, the exercise of the power generally or from time to time.
 
-(6) An entitled person may at any time, by notice in writing to the company, withdraw from any agreement or concurrence referred to in subsection (5)(b) of this section and any such notice shall have effect accordingly.
+(6) An entitled person may at any time, by notice in writing to the company, withdraw from any agreement or concurrence referred to in subsection (5)(b) and any such notice shall have effect accordingly.
 
-(7) Where a power is exercised pursuant to an agreement or concurrence referred to in subsection (5)(b) of this section, the board of the company must, within 10 working days of the exercise of the power, send to every entitled person a notice in writing containing details of the exercise of the power.
+(7) Where a power is exercised pursuant to an agreement or concurrence referred to in subsection (5)(b), the board of the company must, within 10 working days of the exercise of the power, send to every entitled person a notice in writing containing details of the exercise of the power.
 
-(8) If the board of a company fails to comply with subsection (7) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+(8) If the board of a company fails to comply with subsection (7), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended, as from 3 May 2001, by [section 7](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90182) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the expression “59” for the expression “58”.
+- Section 107(1)(c): amended, on 3 May 2001, by [section 7](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90182) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -2361,28 +2342,28 @@ the power must be exercised by special resolution.
 
 #### 108 Company to satisfy solvency test
 
-(1) A power referred to in subsection (1) of section 107 of this Act must not be exercised unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the exercise of the power, satisfy the solvency test.
+(1) A power referred to in subsection (1) of section 107 must not be exercised unless the board of the company is satisfied on reasonable grounds that the company will, immediately after the exercise of the power, satisfy the solvency test.
 
 (2) The directors who vote in favour of the exercise of the power must sign a certificate stating that, in their opinion, the company will, after the exercise of the power, satisfy the solvency test.
 
-(3) If, after a resolution is passed under subsection (1) of this section and before the power is exercised, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the power is exercised, satisfy the solvency test, any exercise of the power is deemed not to have been authorised.
+(3) If, after a resolution is passed under subsection (1) and before the power is exercised, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the power is exercised, satisfy the solvency test, any exercise of the power is deemed not to have been authorised.
 
-(4) The provisions of [section 56](#DLM320176) of this Act apply in relation to the exercise of a power referred to in subsection (1) of [section 107](#DLM320484) of this Act, with such modifications as may be necessary.
+(4) The provisions of [section 56](#DLM320176) apply in relation to the exercise of a power referred to in subsection (1) of [section 107](#DLM320484), with such modifications as may be necessary.
 
-(5) In applying the solvency test for the purposes of [section 107(1)(e)](#DLM320484) of this Act,—
+(5) In applying the solvency test for the purposes of [section 107(1)(e)](#DLM320484),—
 
 - (a) **assets** excludes all amounts of financial assistance given by the company at any time under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484) in the form of loans; and
 - (b) **liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484).
 
 (5A) Nothing in subsection (5) limits or affects the application of [section 4(4)](#DLM319998).
 
-(6) Every director who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(6) Every director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5)(a) was amended, as from 15 April 2004, by [section 6(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244129) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “under section 76 or section 107(1)(e)” after the words “at any time”.
-- Subsection (5)(b) was amended, as from 15 April 2004, by [section 6(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244129) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the words “financial assistance under section 76 or section 107(1)(e)” for the words “the financial assistance”.
-- Subsection (5A) was inserted, as from 30 June 1997, by [section 7](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409545) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 108(5)(a): amended, on 15 April 2004, by [section 6(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244129) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 108(5)(b): amended, on 15 April 2004, by [section 6(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244129) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 108(5A): inserted, on 30 June 1997, by [section 7](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409545) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -2396,12 +2377,12 @@ the power must be exercised by special resolution.
 
 (2A) The provisions of [Schedule 1](#DLM323288) govern proceedings at a meeting of shareholders at which a resolution under this section is passed except to the extent that the constitution of the company provides for matters that are expressed in that schedule to be subject to the constitution of the company.
 
-(3) Unless the constitution provides that the resolution is binding, a resolution passed pursuant to subsection (2) of this section is not binding on the board.
+(3) Unless the constitution provides that the resolution is binding, a resolution passed pursuant to subsection (2) is not binding on the board.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 15 April 2004, by [section 7(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244130) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the words “subsections (2A) and (3)” for the words “subsection (3) of this section”.
-- Subsection (2A) was inserted, as from 15 April 2004, by [section 7(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244130) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 109(2): amended, on 15 April 2004, by [section 7(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244130) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 109(2A): inserted, on 15 April 2004, by [section 7(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244130) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -2414,31 +2395,31 @@ the power must be exercised by special resolution.
 Where—
 
 - (a) a shareholder is entitled to vote on the exercise of 1 or more of the powers set out in—
-  - (i) [section 106(1)(a)](#DLM320483) of this Act, and the proposed alteration imposes or removes a restriction on the activities of the company; or
-  - (ii) [section 106(1)(b) or (c)](#DLM320483) of this Act; and
-- (b) the shareholders resolved, pursuant to [section 106](#DLM320483) of this Act, to exercise the power; and
+  - (i) [section 106(1)(a)](#DLM320483), and the proposed alteration imposes or removes a restriction on the activities of the company; or
+  - (ii) [section 106(1)(b) or (c)](#DLM320483); and
+- (b) the shareholders resolved, pursuant to [section 106](#DLM320483), to exercise the power; and
 - (c) the shareholder cast all the votes attached to shares registered in the shareholder's name and having the same beneficial owner against the exercise of the power; or
-- (d) where the resolution to exercise the power was passed under [section 122](#DLM320619) of this Act, the shareholder did not sign the resolution,—
+- (d) where the resolution to exercise the power was passed under [section 122](#DLM320619), the shareholder did not sign the resolution,—
 
-that shareholder is entitled to require the company to purchase those shares in accordance with [section 111](#DLM320497) of this Act.
+that shareholder is entitled to require the company to purchase those shares in accordance with [section 111](#DLM320497).
 
 <a id="DLM320497"></a>
 
 #### 111 Notice requiring purchase
 
-(1) A shareholder of a company who is entitled to require the company to purchase shares by virtue of [section 110](#DLM320496) or [section 118](#DLM320611) of this Act may,—
+(1) A shareholder of a company who is entitled to require the company to purchase shares by virtue of [section 110](#DLM320496) or [section 118](#DLM320611) may,—
 
 - (a) within 10 working days of the passing of the resolution at a meeting of shareholders; or
-- (b) where the resolution was passed under [section 122](#DLM320619) of this Act, before the expiration of 10 working days after the date on which notice of the passing of the resolution is given to the shareholder,—
+- (b) where the resolution was passed under [section 122](#DLM320619), before the expiration of 10 working days after the date on which notice of the passing of the resolution is given to the shareholder,—
 
 give a written notice to the company requiring the company to purchase those shares.
 
-(2) Within 20 working days of receiving a notice under subsection (1) of this section, the board must—
+(2) Within 20 working days of receiving a notice under subsection (1), the board must—
 
 - (a) agree to the purchase of the shares by the company; or
 - (b) arrange for some other person to agree to purchase the shares; or
-- (c) apply to the Court for an order under [section 114](#DLM320600) or [section 115](#DLM320601) of this Act; or
-- (d) arrange, before taking the action concerned, for the resolution to be rescinded in accordance with [section 106](#DLM320483) of this Act or decide in the appropriate manner not to take the action concerned, as the case may be; and
+- (c) apply to the court for an order under [section 114](#DLM320600) or [section 115](#DLM320601); or
+- (d) arrange, before taking the action concerned, for the resolution to be rescinded in accordance with [section 106](#DLM320483) or decide in the appropriate manner not to take the action concerned, as the case may be; and
 - (e) give written notice to the shareholder of the board's decision under this subsection.
 
 <a id="DLM320498"></a>
@@ -2501,7 +2482,7 @@ give a written notice to the company requiring the company to purchase those sha
 
 (6) A submission to arbitration under this section is an arbitration agreement for the purposes of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276), and the provisions of that Act apply accordingly.
 
-(7) [Clause 6](../1996/99-arbitration-act-1996.md#DLM405768) of Schedule 2 of the Arbitration Act 1996 may not be excluded from the arbitration agreement, and the term ‘costs and expenses of an arbitration’ in that clause includes, where a balance is owing to the shareholder,—
+(7) [Clause 6](../1996/99-arbitration-act-1996.md#DLM405768) of Schedule 2 of the Arbitration Act 1996 may not be excluded from the arbitration agreement, and the term **costs and expenses of an arbitration** in that clause includes, where a balance is owing to the shareholder,—
 
 - (a) the reasonable legal costs of the shareholder on a solicitor-and-client basis; and
 - (b) the reasonable costs of expert witnesses.
@@ -2549,7 +2530,7 @@ give a written notice to the company requiring the company to purchase those sha
 
 #### 113 Purchase of shares by third party
 
-(1) [Sections 112 to 112C](#DLM320498) apply to the purchase of shares by a person with whom the company has entered into an arrangement for purchase in accordance with [section 111(2)(b)](#DLM320497) of this Act subject to such modifications as may be necessary, and, in particular, as if references in that section to the board and the company were references to that person.
+(1) [Sections 112 to 112C](#DLM320498) apply to the purchase of shares by a person with whom the company has entered into an arrangement for purchase in accordance with [section 111(2)(b)](#DLM320497) subject to such modifications as may be necessary, and, in particular, as if references in that section to the board and the company were references to that person.
 
 (2) Every holder of shares that are to be purchased in accordance with the arrangement is indemnified by the company in respect of loss suffered by reason of the failure by the person who has agreed to purchase the shares to purchase them at the price nominated or fixed by arbitration, as the case may be.
 
@@ -2563,20 +2544,20 @@ give a written notice to the company requiring the company to purchase those sha
 
 #### 114 Court may grant exemption
 
-(1) A company to which a notice has been given under [section 111](#DLM320497) of this Act may apply to the Court for an order exempting it from the obligation to purchase the shares to which the notice relates on the grounds that—
+(1) A company to which a notice has been given under [section 111](#DLM320497) may apply to the court for an order exempting it from the obligation to purchase the shares to which the notice relates on the grounds that—
 
 - (a) the purchase would be disproportionately damaging to the company; or
 - (b) the company cannot reasonably be required to finance the purchase; or
 - (c) it would not be just and equitable to require the company to purchase the shares.
 
-(2) On an application under this section, the Court may make an order exempting the company from the obligation to purchase the shares, and may make any other order it thinks fit, including an order—
+(2) On an application under this section, the court may make an order exempting the company from the obligation to purchase the shares, and may make any other order it thinks fit, including an order—
 
 - (a) setting aside a resolution of the shareholders:
 - (b) directing the company to take, or refrain from taking, any action specified in the order:
 - (c) requiring the company to pay compensation to the shareholders affected:
 - (d) that the company be put into liquidation.
 
-(3) The Court shall not make an order under subsection (2) of this section on either of the grounds set out in paragraph (a) or paragraph (b) of subsection (1) of this section unless it is satisfied that the company has made reasonable efforts to arrange for another person to purchase the shares in accordance with [section 111(2)(b)](#DLM320497) of this Act.
+(3) The court shall not make an order under subsection (2) on either of the grounds set out in paragraph (a) or paragraph (b) of subsection (1) unless it is satisfied that the company has made reasonable efforts to arrange for another person to purchase the shares in accordance with [section 111(2)(b)](#DLM320497).
 
 <a id="DLM320601"></a>
 
@@ -2584,22 +2565,22 @@ give a written notice to the company requiring the company to purchase those sha
 
 (1) If—
 
-- (a) a notice is given to a company under [section 111](#DLM320497) of this Act; and
+- (a) a notice is given to a company under [section 111](#DLM320497); and
 - (b) the board has resolved that the purchase by the company of the shares to which the notice relates would result in it failing to satisfy the solvency test; and
-- (c) the company has, having made reasonable efforts to do so, been unable to arrange for the shares to be purchased by another person in accordance with [section 111(2)(b)](#DLM320497) of this Act,—
+- (c) the company has, having made reasonable efforts to do so, been unable to arrange for the shares to be purchased by another person in accordance with [section 111(2)(b)](#DLM320497),—
 
-the company must apply to the Court for an order exempting it from the obligation to purchase the shares.
+the company must apply to the court for an order exempting it from the obligation to purchase the shares.
 
-(2) The Court may, on an application under subsection (1) of this section, if it is satisfied that—
+(2) The court may, on an application under subsection (1), if it is satisfied that—
 
 - (a) the purchase of the shares would result in the company failing to satisfy the solvency test; and
-- (b) the company has made reasonable efforts to arrange for the shares to be purchased by another person in accordance with [section 111(2)(b)](#DLM320497) of this Act,—
+- (b) the company has made reasonable efforts to arrange for the shares to be purchased by another person in accordance with [section 111(2)(b)](#DLM320497),—
 
 make—
 
 - (c) an order exempting the company from the obligation to purchase the shares:
 - (d) an order suspending the obligation to purchase the shares:
-- (e) such other order as it thinks fit, including any order referred to in section [114(2)](#DLM320600) of this Act.
+- (e) such other order as it thinks fit, including any order referred to in [section 114(2)](#DLM320600).
 
 ### Interest groups
 
@@ -2615,9 +2596,9 @@ make—
 
 - (a) whose affected rights are identical; and
 - (b) whose rights are affected by the action or proposal in the same way; and
-- (c) subject to subsection (2)(b) of this section, who comprise the holders of 1 or more classes of shares in the company.
+- (c) subject to subsection (2)(b), who comprise the holders of 1 or more classes of shares in the company.
 
-(2) For the purposes of this Act and the definition of the term **interest group**,—
+(2) For the purposes of this Act and the definition of the term interest group,—
 
 - (a) 1 or more interest groups may exist in relation to any action or proposal; and
 - (b) if—
@@ -2632,21 +2613,21 @@ make—
 
 (1) A company must not take action that affects the rights attached to shares unless that action has been approved by a special resolution of each interest group.
 
-(2) For the purposes of subsection (1) of this section, the rights attached to a share include—
+(2) For the purposes of subsection (1), the rights attached to a share include—
 
 - (a) the rights, privileges, limitations, and conditions attached to the share by this Act or the constitution, including voting rights and rights to distributions:
-- (b) pre-emptive rights arising under [section 45](#DLM320160) of this Act:
+- (b) pre-emptive rights arising under [section 45](#DLM320160):
 - (c) the right to have the procedure set out in this section, and any further procedure required by the constitution for the amendment or alteration of rights, observed by the company:
 - (d) the right that a procedure required by the constitution for the amendment or alteration of rights not be amended or altered.
 
-(3) For the purposes of subsection (1) of this section, the issue of further shares ranking equally with, or in priority to, existing shares, whether as to voting rights or distributions, is deemed to be action affecting the rights attached to the existing shares, unless—
+(3) For the purposes of subsection (1), the issue of further shares ranking equally with, or in priority to, existing shares, whether as to voting rights or distributions, is deemed to be action affecting the rights attached to the existing shares, unless—
 
 - (a) the constitution of the company expressly permits the issue of further shares ranking equally with, or in priority to, those shares; or
-- (b) the issue is made in accordance with the pre-emptive rights of shareholders under [section 45](#DLM320160) of this Act or under the constitution of the company.
+- (b) the issue is made in accordance with the pre-emptive rights of shareholders under [section 45](#DLM320160) or under the constitution of the company.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 1 July 1994, by section 14 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “or under the constitution of the company”.
+- Section 117(3)(b): amended, on 1 July 1994, by section 14 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -2656,18 +2637,18 @@ make—
 
 Where—
 
-- (a) an interest group has, under [section 117](#DLM320609) of this Act, approved, by special resolution, the taking of action that affects the rights attached to shares; and
+- (a) an interest group has, under [section 117](#DLM320609), approved, by special resolution, the taking of action that affects the rights attached to shares; and
 - (b) the company becomes entitled to take the action; and
 - (c) a shareholder who was a member of the interest group cast all the votes attached to the shares registered in that shareholder's name and having the same beneficial owner against approving the action; or
-- (d) where the resolution approving the taking of the action was passed under [section 122](#DLM320619) of this Act, a shareholder who was a member of the interest group did not sign the resolution,—
+- (d) where the resolution approving the taking of the action was passed under [section 122](#DLM320619), a shareholder who was a member of the interest group did not sign the resolution,—
 
-that shareholder is entitled to require the company to purchase those shares in accordance with [section 111](#DLM320497) of this Act.
+that shareholder is entitled to require the company to purchase those shares in accordance with [section 111](#DLM320497).
 
 <a id="DLM320612"></a>
 
 #### 119 Actions not invalid
 
-The taking of action by a company affecting the rights attached to shares is not invalid by reason only that the action was not approved in accordance with [section 117](#DLM320609) of this Act.
+The taking of action by a company affecting the rights attached to shares is not invalid by reason only that the action was not approved in accordance with [section 117](#DLM320609).
 
 ### Meetings of shareholders
 
@@ -2675,12 +2656,12 @@ The taking of action by a company affecting the rights attached to shares is not
 
 #### 120 Annual meeting of shareholders
 
-(1) Subject to subsections (2) and (3) of this section, the board of a company must call an annual meeting of shareholders to be held—
+(1) Subject to subsections (2) and (3), the board of a company must call an annual meeting of shareholders to be held—
 
 - (a) *\[Repealed\]*
 - (b) either—
   - (i) in the case of an exempt company, if all the shareholders of the company agree, not later than 10 months after the balance date of the company; or
-  - (ii) in the case of a company, not being a company to which subparagraph (i) of this paragraph applies, not later than 6 months after the balance date of the company; and
+  - (ii) in the case of a company, not being a company to which subparagraph (i) applies, not later than 6 months after the balance date of the company; and
 - (c) not later than 15 months after the previous annual meeting.
 
 (2) A company, not being a company that is reregistered under this Act, does not have to hold its first annual meeting in the calendar year of its registration but must hold that meeting within 18 months of its registration.
@@ -2691,9 +2672,8 @@ The taking of action by a company affecting the rights attached to shares is not
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (2) was substituted, and subsection (2A) was inserted, as from 1 July 1994, by section 15 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 120 was substituted, as from 2 September 1996, by section 3 Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Subsection (1)(a) was repealed, as from 3 June 1998, by [section 4](../1998/31-companies-amendment-act-1998.md#DLM426273) Companies Amendment Act 1998 (1998 No 31).
+- Section 120: substituted, on 2 September 1996, by section 3(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 120(1)(a): repealed, on 3 June 1998, by [section 4](../1998/31-companies-amendment-act-1998.md#DLM426273) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -2722,36 +2702,36 @@ whichever is the greater, of the shareholders who would be entitled to vote on t
 (2) A resolution in writing that—
 
 - (a) relates to a matter that is required by this Act or by the constitution to be decided at a meeting of the shareholders of a company; and
-- (b) is signed by the shareholders specified in subsection (3) of this section—
+- (b) is signed by the shareholders specified in subsection (3)—
 
 is made in accordance with this Act or the constitution of the company.
 
-(3) For the purposes of subsection (2)(b) of this section, the shareholders are,—
+(3) For the purposes of subsection (2)(b), the shareholders are,—
 
-- (a) in the case of a resolution under [section 196(2)](#DLM320877) of this Act, all the shareholders who are entitled to vote on the resolution:
-- (b) in any other case, the shareholders referred to in subsection (1) of this section.
+- (a) in the case of a resolution under [section 196(2)](#DLM320877), all the shareholders who are entitled to vote on the resolution:
+- (b) in any other case, the shareholders referred to in subsection (1).
 
 (3A) Any resolution in writing under this section may consist of 1 or more documents in similar form (including letters, telegrams, cables, facsimiles, telex messages, electronic mail, or other similar means of communication) each signed or assented to by or on behalf of 1 or more of the shareholders specified in subsection (3).
 
-(4) It shall not be necessary for a company to hold an annual meeting of shareholders under [section 120](#DLM320614) of this Act if everything required to be done at that meeting (by resolution or otherwise) is done by resolution in accordance with subsections (2) and (3) of this section.
+(4) It shall not be necessary for a company to hold an annual meeting of shareholders under [section 120](#DLM320614) if everything required to be done at that meeting (by resolution or otherwise) is done by resolution in accordance with subsections (2) and (3).
 
 (5) Within 5 working days of a resolution being passed under this section, the company must send to every shareholder who did not sign the resolution or on whose behalf the resolution was not signed,—
 
 - (a) a copy of the resolution; and
 - (b) if the resolution was a special resolution required by [section 106(1)(a) or (b)](#DLM320483), a statement setting out the rights of shareholders under [section 110](#DLM320496).
 
-(6) A resolution may be signed under subsection (1) or subsection (2) of this section without any prior notice being given to shareholders.
+(6) A resolution may be signed under subsection (1) or subsection (2) without any prior notice being given to shareholders.
 
-(7) If a company fails to comply with subsection (5) of this section,—
+(7) If a company fails to comply with subsection (5),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act:
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231):
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 30 June 1997, by [section 8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (3A) was inserted, as from 30 June 1997, by [section 8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (3A) was amended, as from 3 May 2001, by [section 8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the words “Any resolution in writing under this section” for the words “For the purposes of subsection (2), any such resolution”.
+- Section 122(1): substituted, on 30 June 1997, by [section 8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 122(3A): inserted, on 30 June 1997, by [section 8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 122(3A): amended, on 3 May 2001, by [section 8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 122(5): substituted, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
@@ -2760,22 +2740,22 @@ is made in accordance with this Act or the constitution of the company.
 
 #### 123 Court may call meeting of shareholders
 
-(1) If the Court is satisfied that—
+(1) If the court is satisfied that—
 
 - (a) it is impracticable to call or conduct a meeting of shareholders in the manner prescribed by this Act or the constitution; or
 - (b) it is in the interests of a company that a meeting of shareholders be held,—
 
-the Court may order a meeting of shareholders to be held or conducted in such manner as the Court directs.
+the court may order a meeting of shareholders to be held or conducted in such manner as the court directs.
 
-(2) Application to the Court may be made by a director, or a shareholder, or a creditor of the company.
+(2) Application to the court may be made by a director, or a shareholder, or a creditor of the company.
 
-(3) The Court may make the order on such terms as to the costs of conducting the meeting and as to security for those costs as the Court thinks fit.
+(3) The court may make the order on such terms as to the costs of conducting the meeting and as to security for those costs as the court thinks fit.
 
 <a id="DLM320624"></a>
 
 #### 124 Proceedings at meetings
 
-The provisions of [Schedule 1](#DLM323288) to this Act govern proceedings at meetings of shareholders of a company except to the extent that the constitution of the company makes provision for the matters that are expressed in that Schedule to be subject to the constitution of the company.
+The provisions of [Schedule 1](#DLM323288) govern proceedings at meetings of shareholders of a company except to the extent that the constitution of the company makes provision for the matters that are expressed in that schedule to be subject to the constitution of the company.
 
 ### Ascertaining shareholders
 
@@ -2786,7 +2766,7 @@ The provisions of [Schedule 1](#DLM323288) to this Act govern proceedings at mee
 (1) The shareholders who are—
 
 - (a) entitled to receive distributions; or
-- (b) entitled to exercise pre-emptive rights to acquire shares in accordance with section [45](#DLM320160) of this Act; or
+- (b) entitled to exercise pre-emptive rights to acquire shares in accordance with [section 45](#DLM320160); or
 - (c) entitled to exercise any other right or receive any other benefit under this Act or the constitution or pursuant to the terms of issue of shares—
 
 are,—
@@ -2794,19 +2774,19 @@ are,—
 - (d) if the board fixes a date for the purpose, those shareholders whose names are registered in the share register on that date:
 - (e) if the board does not fix a date for the purpose, those shareholders whose names are registered in the share register on the day on which the board or the shareholders, as the case may be, pass the resolution concerned.
 
-(2) A date must not be fixed under subsection (1) of this section that precedes by more than 20 working days the date on which the proposed action will be taken.
+(2) A date must not be fixed under subsection (1) that precedes by more than 20 working days the date on which the proposed action will be taken.
 
 (3) The shareholders who are entitled to receive notice of a meeting of shareholders are,—
 
 - (a) if the board fixes a date for the purpose, those shareholders whose names are registered in the share register on that date:
 - (b) if the board does not fix a date for the purpose, those shareholders whose names are registered in the share register at the close of business on the day immediately preceding the day on which the notice is given.
 
-(4) A date must not be fixed under subsection (3) of this section that precedes by more than 30 working days or less than 10 working days the date on which the meeting is to be held.
+(4) A date must not be fixed under subsection (3) that precedes by more than 30 working days or less than 10 working days the date on which the meeting is to be held.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was substituted, as from 30 June 1997, by [section 9(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (1)(e) was substituted, as from 30 June 1997, by [section 9(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 125(1)(c): substituted, on 30 June 1997, by [section 9(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 125(1)(e): substituted, on 30 June 1997, by [section 9(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -2822,36 +2802,36 @@ are,—
 
 - (a) a person occupying the position of director of the company by whatever name called; and
 - (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
-  - (i) a person in accordance with whose directions or instructions a person referred to in paragraph (a) of this subsection may be required or is accustomed to act; and
+  - (i) a person in accordance with whose directions or instructions a person referred to in paragraph (a) may be required or is accustomed to act; and
   - (ii) a person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act; and
   - (iii) a person who exercises or who is entitled to exercise or who controls or who is entitled to control the exercise of powers which, apart from the constitution of the company, would fall to be exercised by the board; and
 - (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
-- (d) for the purposes of [sections 145 to 149](#DLM320680), and clause [clause 3(4)(b)](#DLM323554) of Schedule 7 of this Act, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) of this subsection may be required or is accustomed to act in respect of his or her duties and powers as a director.
+- (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
 
 (1A) In this Act, **director**, in relation to a company, does not include a receiver.
 
-(2) If the constitution of a company confers a power on shareholders which would otherwise fall to be exercised by the board, any shareholder who exercises that power or who takes part in deciding whether to exercise that power is deemed, in relation to the exercise of the power or any consideration concerning its exercise, to be a director for the purposes of [sections 131 to 138](#DLM320657) of this Act.
+(2) If the constitution of a company confers a power on shareholders which would otherwise fall to be exercised by the board, any shareholder who exercises that power or who takes part in deciding whether to exercise that power is deemed, in relation to the exercise of the power or any consideration concerning its exercise, to be a director for the purposes of [sections 131 to 138](#DLM320657).
 
 (3) If the constitution of a company requires a director or the board to exercise or refrain from exercising a power in accordance with a decision or direction of shareholders, any shareholder who takes part in—
 
 - (a) the making of any decision that the power should or should not be exercised; or
 - (b) the making of any decision whether to give a direction,—
 
-as the case may be, is deemed, in relation to making any such decision, to be a director for the purposes of [sections 131 to 138](#DLM320657) of this Act.
+as the case may be, is deemed, in relation to making any such decision, to be a director for the purposes of [sections 131 to 138](#DLM320657).
 
-(4) Paragraphs (b) to (d) of subsection (1) of this section do not include a person to the extent that the person acts only in a professional capacity.
+(4) Paragraphs (b) to (d) of subsection (1) do not include a person to the extent that the person acts only in a professional capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 126(1)(b): amended, on 1 November 2007, by [section 36(1)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (1)(b) was amended, as from 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the expression “301, 383, and 385” for the expression “and 301 of this Act”.
-- Subsection (1)(b) was amended, as from 29 May 2004, by [section 3(1)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by substituting the words “385, and clause 12(ab) of Schedule 7” for the expression “and 385”.
+- Section 126(1)(b): amended, on 29 May 2004, by [section 3(1)](../2004/10-companies-amendment-act-2004.md#DLM240257) of the Companies Amendment Act 2004 (2004 No 10).
+- Section 126(1)(b): amended, on 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 126(1)(c): amended, on 1 November 2007, by [section 36(2)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (1)(c) was amended, as from 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the expression “301, 383, and 385” for the expression “and 301 of this Act”.
-- Subsection (1)(c) was amended, as from 29 May 2004, by [section 3(2)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by substituting the words “385, and clause 12(ab) of Schedule 7” for the expression “and 385”.
+- Section 126(1)(c): amended, on 29 May 2004, by [section 3(2)](../2004/10-companies-amendment-act-2004.md#DLM240257) of the Companies Amendment Act 2004 (2004 No 10).
+- Section 126(1)(c): amended, on 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 126(1)(d): amended, on 1 November 2007, by [section 36(3)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (1)(d) was amended, as from 29 May 2004, by [section 3(3)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by inserting the words “, and clause 12(ab) of Schedule 7” after the expression “149”.
-- Subsection (1A) was inserted, as from 1 July 1994, by section 16 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 126(1)(d): amended, on 29 May 2004, by [section 3(3)](../2004/10-companies-amendment-act-2004.md#DLM240257) of the Companies Amendment Act 2004 (2004 No 10).
+- Section 126(1A): inserted, on 1 July 1994, by section 16 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -2862,7 +2842,7 @@ as the case may be, is deemed, in relation to making any such decision, to be a 
 In this Act, the terms **board** and **board of directors**, in relation to a company, mean—
 
 - (a) directors of the company who number not less than the required quorum acting together as a board of directors; or
-- (b) if the company has only one director, that director.
+- (b) if the company has only 1 director, that director.
 
 ### Powers of management
 
@@ -2874,7 +2854,7 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 (2) The board of a company has all the powers necessary for managing, and for directing and supervising the management of, the business and affairs of the company.
 
-(3) Subsections (1) and (2) of this section are subject to any modifications, exceptions, or limitations contained in this Act or in the company's constitution.
+(3) Subsections (1) and (2) are subject to any modifications, exceptions, or limitations contained in this Act or in the company's constitution.
 
 <a id="DLM320644"></a>
 
@@ -2895,16 +2875,9 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 - (b) the disposition of, or an agreement to dispose of, whether contingent or not, assets of the company the value of which is more than half the value of the company's assets before the disposition; or
 - (c) a transaction that has or is likely to have the effect of the company acquiring rights or interests or incurring obligations or liabilities, including contingent liabilities, the value of which is more than half the value of the company's assets before the transaction.
 
-<details><summary>Amendment history</summary>
+(2A) Nothing in paragraph (b) or paragraph (c) of the definition of the term major transaction in subsection (2) applies by reason only of the company giving, or entering into an agreement to give, a charge secured over assets of the company the value of which is more than half the value of the company's assets for the purpose of securing the repayment of money or the performance of an obligation.
 
-- Subsection (2) Major transaction: substituted, as from 1 July 1994, by section 17(1) Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (2) major transaction: paragraph (c) of this definition was amended, as from 15 April 2004, by [section 8(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244131) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “, including contingent liabilities,” after the word “liabilities”.
-
-</details>
-
-(2A) Nothing in paragraph (b) or paragraph (c) of the definition of the term **major transaction** in subsection (2) of this section applies by reason only of the company giving, or entering into an agreement to give, a charge secured over assets of the company the value of which is more than half the value of the company's assets for the purpose of securing the repayment of money or the performance of an obligation.
-
-(2B) In assessing the value of any contingent liability for the purposes of paragraph (c) of the definition of **major transaction** in subsection (2), the directors—
+(2B) In assessing the value of any contingent liability for the purposes of paragraph (c) of the definition of major transaction in subsection (2), the directors—
 
 - (a) must have regard to all circumstances that the directors know, or ought to know, affect, or may affect, the value of the contingent liability; and
 - (b) may rely on estimates of the contingent liability that are reasonable in the circumstances; and
@@ -2916,10 +2889,12 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2A) was inserted, as from 1 July 1994, by section 17(2) Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (2A) was amended, as from 30 June 1997, by [section 10](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409548) Companies Act 1993 Amendment Act 1997 (1997 No 27) by omitting the word “floating”.
-- Subsection (2A) was amended, as from 3 May 2001, by [section 9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) Companies Act 1993 Amendment Act 2001 (2001 No 18) by inserting the words “paragraph (b) or”.
-- Subsection (2B) was inserted, as from 15 April 2004, by [section 8(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244131) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 129(2) **major transaction**: substituted, on 1 July 1994, by section 17(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 129(2) **major transaction** paragraph (c): amended, on 15 April 2004, by [section 8(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244131) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 129(2A): inserted, on 1 July 1994, by section 17(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 129(2A): amended, on 3 May 2001, by [section 10](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90185) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 129(2A): amended, on 30 June 1997, by [section 10](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409548) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 129(2B): inserted, on 15 April 2004, by [section 8(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244131) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -2927,9 +2902,9 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 #### 130 Delegation of powers
 
-(1) Subject to any restrictions in the constitution of the company, the board of a company may delegate to a committee of directors, a director or employee of the company, or any other person, any 1 or more of its powers other than its powers under any of the sections of this Act set out in [Schedule 2](#DLM323508) to this Act.
+(1) Subject to any restrictions in the constitution of the company, the board of a company may delegate to a committee of directors, a director or employee of the company, or any other person, any 1 or more of its powers other than its powers under any of the sections of this Act set out in [Schedule 2](#DLM323508).
 
-(2) A board that delegates a power under subsection (1) of this section is responsible for the exercise of the power by the delegate as if the power had been exercised by the board, unless the board—
+(2) A board that delegates a power under subsection (1) is responsible for the exercise of the power by the delegate as if the power had been exercised by the board, unless the board—
 
 - (a) believed on reasonable grounds at all times before the exercise of the power that the delegate would exercise the power in conformity with the duties imposed on directors of the company by this Act and the company's constitution; and
 - (b) has monitored, by means of reasonable methods properly used, the exercise of the power by the delegate.
@@ -2950,7 +2925,7 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 30 June 1997, by [section 11](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409549) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “that is carrying” for the words “incorporated to carry”.
+- Section 131(4): amended, on 30 June 1997, by [section 11](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409549) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -2958,13 +2933,13 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 #### 132 Exercise of powers in relation to employees
 
-(1) Nothing in [section 131](#DLM320657) of this Act limits the power of a director to make provision for the benefit of employees of the company in connection with the company ceasing to carry on the whole or part of its business.
+(1) Nothing in [section 131](#DLM320657) limits the power of a director to make provision for the benefit of employees of the company in connection with the company ceasing to carry on the whole or part of its business.
 
-(2) In subsection (1) of this section,—
+(2) In subsection (1),—
 
-**employees** includes former employees and the dependants of employees or former employees; but does not include an employee or former employee who is or was a director of the company
+**company** includes a subsidiary of a company
 
-**company** includes a subsidiary of a company.
+**employees** includes former employees and the dependants of employees or former employees; but does not include an employee or former employee who is or was a director of the company.
 
 <a id="DLM320664"></a>
 
@@ -3007,13 +2982,13 @@ A director of a company, when exercising powers or performing duties as a direct
 
 #### 138 Use of information and advice
 
-(1) Subject to subsection (2) of this section, a director of a company, when exercising powers or performing duties as a director, may rely on reports, statements, and financial data and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
+(1) Subject to subsection (2), a director of a company, when exercising powers or performing duties as a director, may rely on reports, statements, and financial data and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
 
 - (a) an employee of the company whom the director believes on reasonable grounds to be reliable and competent in relation to the matters concerned:
 - (b) a professional adviser or expert in relation to matters which the director believes on reasonable grounds to be within the person's professional or expert competence:
 - (c) any other director or committee of directors upon which the director did not serve in relation to matters within the director's or committee's designated authority.
 
-(2) Subsection (1) of this section applies to a director only if the director—
+(2) Subsection (1) applies to a director only if the director—
 
 - (a) acts in good faith; and
 - (b) makes proper inquiry where the need for inquiry is indicated by the circumstances; and
@@ -3025,7 +3000,7 @@ A director of a company, when exercising powers or performing duties as a direct
 
 #### 139 Meaning of interested
 
-(1) Subject to subsection (2) of this section, for the purposes of this Act, a director of a company is interested in a transaction to which the company is a party if, and only if, the director—
+(1) Subject to subsection (2), for the purposes of this Act, a director of a company is **interested** in a transaction to which the company is a party if, and only if, the director—
 
 - (a) is a party to, or will or may derive a material financial benefit from, the transaction; or
 - (b) has a material financial interest in another party to the transaction; or
@@ -3036,11 +3011,11 @@ A director of a company, when exercising powers or performing duties as a direct
 - (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or person who will or may derive a material financial benefit from, the transaction; or
 - (e) is otherwise directly or indirectly materially interested in the transaction.
 
-(2) For the purposes of this Act, a director of a company is not interested in a transaction to which the company is a party if the transaction comprises only the giving by the company of security to a third party which has no connection with the director, at the request of the third party, in respect of a debt or obligation of the company for which the director or another person has personally assumed responsibility in whole or in part under a guarantee, indemnity, or by the deposit of a security.
+(2) For the purposes of this Act, a director of a company is **not interested** in a transaction to which the company is a party if the transaction comprises only the giving by the company of security to a third party which has no connection with the director, at the request of the third party, in respect of a debt or obligation of the company for which the director or another person has personally assumed responsibility in whole or in part under a guarantee, indemnity, or by the deposit of a security.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(d) was amended, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse, civil union partner, or de facto partner” for the words “or spouse”.
+- Section 139(1)(d): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -3048,7 +3023,7 @@ A director of a company, when exercising powers or performing duties as a direct
 
 #### 140 Disclosure of interest
 
-(1) A director of a company must, forthwith after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the company, cause to be entered in the interests register, and, if the company has more than one director, disclose to the board of the company—
+(1) A director of a company must, forthwith after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the company, cause to be entered in the interests register, and, if the company has more than 1 director, disclose to the board of the company—
 
 - (a) if the monetary value of the director's interest is able to be quantified, the nature and monetary value of that interest; or
 - (b) if the monetary value of the director's interest cannot be quantified, the nature and extent of that interest.
@@ -3058,18 +3033,18 @@ A director of a company, when exercising powers or performing duties as a direct
 - (a) the transaction or proposed transaction is between the director and the company; and
 - (b) the transaction or proposed transaction is or is to be entered into in the ordinary course of the company's business and on usual terms and conditions.
 
-(2) For the purposes of subsection (1) of this section, a general notice entered in the interests register and, if the company has more than 1 director, disclosed to the board to the effect that a director is a shareholder, director, officer or trustee of another named company or other person and is to be regarded as interested in any transaction which may, after the date of the entry or disclosure, be entered into with that company or person, is a sufficient disclosure of interest in relation to that transaction.
+(2) For the purposes of subsection (1), a general notice entered in the interests register and, if the company has more than 1 director, disclosed to the board to the effect that a director is a shareholder, director, officer or trustee of another named company or other person and is to be regarded as interested in any transaction which may, after the date of the entry or disclosure, be entered into with that company or person, is a sufficient disclosure of interest in relation to that transaction.
 
-(3) A failure by a director to comply with subsection (1) of this section does not affect the validity of a transaction entered into by the company or the director.
+(3) A failure by a director to comply with subsection (1) does not affect the validity of a transaction entered into by the company or the director.
 
-(4) Every director who fails to comply with subsection (1) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(4) Every director who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 1955 No 63 s 199
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 30 June 1997, by [section 12](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409550) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (2) was amended, as from 3 May 2001, by [section 11](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90186) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the words “and, if the company has more than 1 director,” for the word “or” where it first appeared.
+- Section 140(1A): inserted, on 30 June 1997, by [section 12](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409550) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 140(2): amended, on 3 May 2001, by [section 11](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90186) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -3081,7 +3056,7 @@ A director of a company, when exercising powers or performing duties as a direct
 
 (2) A transaction cannot be avoided if the company receives fair value under it.
 
-(3) For the purposes of subsection (2) of this section, the question whether a company receives fair value under a transaction is to be determined on the basis of the information known to the company and to the interested director at the time the transaction is entered into.
+(3) For the purposes of subsection (2), the question whether a company receives fair value under a transaction is to be determined on the basis of the information known to the company and to the interested director at the time the transaction is entered into.
 
 (4) If a transaction is entered into by the company in the ordinary course of its business and on usual terms and conditions, the company is presumed to receive fair value under the transaction.
 
@@ -3096,20 +3071,20 @@ A director of a company, when exercising powers or performing duties as a direct
 
 #### 142 Effect on third parties
 
-The avoidance of a transaction under [section 141](#DLM320676) of this Act does not affect the title or interest of a person in or to property which that person has acquired if the property was acquired—
+The avoidance of a transaction under [section 141](#DLM320676) does not affect the title or interest of a person in or to property which that person has acquired if the property was acquired—
 
 - (a) from a person other than the company; and
 - (b) for valuable consideration; and
-- (c) without knowledge of the circumstances of the transaction under which the person referred to in paragraph (a) of this section acquired the property from the company.
+- (c) without knowledge of the circumstances of the transaction under which the person referred to in paragraph (a) acquired the property from the company.
 
 <a id="DLM320678"></a>
 
 #### 143 Application of sections 140 and 141 in certain cases
 
-Nothing in [section 140](#DLM320673) and [section 141](#DLM320676) of this Act applies in relation to—
+Nothing in [section 140](#DLM320673) and [section 141](#DLM320676) applies in relation to—
 
-- (a) remuneration or any other benefit given to a director in accordance with [section 161](#DLM320805) of this Act; or
-- (b) an indemnity given or insurance provided in accordance with [section 162](#DLM320806) of this Act.
+- (a) remuneration or any other benefit given to a director in accordance with [section 161](#DLM320805); or
+- (b) an indemnity given or insurance provided in accordance with [section 162](#DLM320806).
 
 <a id="DLM320679"></a>
 
@@ -3132,8 +3107,8 @@ as if the director were not interested in the transaction.
 
 - (a) for the purposes of the company; or
 - (b) as required by law; or
-- (c) in accordance with subsection (2) or subsection (3) of this section; or
-- (d) in complying with [section 140](#DLM320673) of this Act.
+- (c) in accordance with subsection (2) or subsection (3); or
+- (d) in complying with [section 140](#DLM320673).
 
 (2) A director of a company may, unless prohibited by the board, disclose information to—
 
@@ -3150,7 +3125,7 @@ as if the director were not interested in the transaction.
 
 #### 146 Meaning of relevant interest
 
-(1) For the purposes of [section 148](#DLM320685) of this Act, a director of a company has a relevant interest in a share issued by a company (whether or not the director is registered in the share register as the holder of it) if the director—
+(1) For the purposes of [section 148](#DLM320685), a director of a company has a **relevant interest** in a share issued by a company (whether or not the director is registered in the share register as the holder of it) if the director—
 
 - (a) is a beneficial owner of the share; or
 - (b) has the power to exercise any right to vote attached to the share; or
@@ -3163,7 +3138,7 @@ as if the director were not interested in the transaction.
   - (iii) may at any time have the power to acquire or dispose of, the share; or
   - (iv) may at any time have the power to control the acquisition or disposition of the share by another person.
 
-(2) Where a person would, if that person were a director of the company, have a relevant interest in a share by virtue of subsection (1) of this section and—
+(2) Where a person would, if that person were a director of the company, have a relevant interest in a share by virtue of subsection (1) and—
 
 - (a) that person or its directors are accustomed or under an obligation, whether legally enforceable or not, to act in accordance with the directions, instructions, or wishes of a director of the company in relation to—
   - (i) the exercise of the right to vote attached to the share; or
@@ -3177,7 +3152,7 @@ as if the director were not interested in the transaction.
 
 that director has a relevant interest in the share.
 
-(3) A person who has, or may have, a power referred to in any of paragraphs (b) to (f) of subsection (1) of this section, has a relevant interest in a share regardless of whether the power—
+(3) A person who has, or may have, a power referred to in any of paragraphs (b) to (f) of subsection (1), has a relevant interest in a share regardless of whether the power—
 
 - (a) is expressed or implied:
 - (b) is direct or indirect:
@@ -3188,13 +3163,13 @@ that director has a relevant interest in the share.
 - (g) is exercisable only on the fulfilment of a condition:
 - (h) is exercisable alone or jointly with another person or persons.
 
-(4) A power referred to in subsection (1) of this section exercisable jointly with another person or persons is deemed to be exercisable by either or any of those persons.
+(4) A power referred to in subsection (1) exercisable jointly with another person or persons is deemed to be exercisable by either or any of those persons.
 
 (5) A reference to a power includes a reference to a power that arises from, or is capable of being exercised as the result of, a breach of any trust, agreement, arrangement, or understanding, or any of them, whether or not it is legally enforceable.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 30 June 1997, by [section 13](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409551) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “would, if that person were a director of the company, have” for the words “(whether or not a director of the company) has”.
+- Section 146(2): amended, on 30 June 1997, by [section 13](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409551) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -3202,21 +3177,21 @@ that director has a relevant interest in the share.
 
 #### 147 Relevant interests to be disregarded in certain cases
 
-(1) For the purposes of [section 148](#DLM320685) of this Act, no account shall be taken of a relevant interest of a person in a share if—
+(1) For the purposes of [section 148](#DLM320685), no account shall be taken of a relevant interest of a person in a share if—
 
 - (a) the ordinary business of the person who has the relevant interest consists of, or includes, the lending of money or the provision of financial services, or both, and that person has the relevant interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of that person; or
 - (b) that person has the relevant interest by reason only of acting for another person to acquire or dispose of that share on behalf of the other person in the ordinary course of business of a sharebroker and that person is a person authorised to undertake trading activities on a stock exchange; or
-- (c) that person has the relevant interest solely by reason of being appointed as a proxy to vote at a particular meeting of members, or of a class of members, of the company and the instrument of that person's appointment is produced before the start of the meeting in accordance with [clause 6(4)](#DLM323297) of Schedule 1 to this Act or by a time specified in the company's constitution, as the case may be; or
+- (c) that person has the relevant interest solely by reason of being appointed as a proxy to vote at a particular meeting of members, or of a class of members, of the company and the instrument of that person's appointment is produced before the start of the meeting in accordance with [clause 6(4)](#DLM323297) of Schedule 1 or by a time specified in the company's constitution, as the case may be; or
 - (d) that person—
   - (i) is a trustee corporation or a nominee company; and
   - (ii) has the relevant interest by reason only of acting for another person in the ordinary course of business of that trustee corporation or nominee company; or
 - (e) the person has the relevant interest by reason only that the person is a bare trustee of a trust to which the share is subject.
 
-(2) For the purposes of subsection (1)(e) of this section, a trustee may be a bare trustee notwithstanding that he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
+(2) For the purposes of subsection (1)(e), a trustee may be a bare trustee notwithstanding that he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “person authorised to undertake trading activities on” for the words “member of”.
+- Section 147(1)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -3227,7 +3202,7 @@ that director has a relevant interest in the share.
 (1) A director of a company that has become registered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) and who has a relevant interest in any shares issued by the company must, forthwith after the reregistration of the company,—
 
 - (a) disclose to the board the number and class of shares in which the relevant interest is held and the nature of the relevant interest; and
-- (b) ensure that the particulars disclosed to the board under paragraph (a) of this subsection are entered in the interests register.
+- (b) ensure that the particulars disclosed to the board under paragraph (a) are entered in the interests register.
 
 (2) A director of a company who acquires or disposes of a relevant interest in shares issued by the company must, forthwith after the acquisition or disposition,—
 
@@ -3236,7 +3211,7 @@ that director has a relevant interest in the share.
   - (ii) the nature of the relevant interest; and
   - (iii) the consideration paid or received; and
   - (iv) the date of the acquisition or disposition; and
-- (b) ensure that the particulars disclosed to the board under paragraph (a) of this subsection are entered in the interests register.
+- (b) ensure that the particulars disclosed to the board under paragraph (a) are entered in the interests register.
 
 <a id="DLM320686"></a>
 
@@ -3247,13 +3222,13 @@ that director has a relevant interest in the share.
 - (a) in the case of an acquisition, the consideration given for the acquisition is not less than the fair value of the shares or securities; or
 - (b) in the case of a disposition, the consideration received for the disposition is not more than the fair value of the shares or securities.
 
-(2) For the purposes of subsection (1) of this section, the fair value of shares or securities is to be determined on the basis of all information known to the director or publicly available at the time.
+(2) For the purposes of subsection (1), the fair value of shares or securities is to be determined on the basis of all information known to the director or publicly available at the time.
 
-(3) Subsection (1) of this section does not apply in relation to a share or security that is acquired or disposed of by a director only as a nominee for the company or a related company.
+(3) Subsection (1) does not apply in relation to a share or security that is acquired or disposed of by a director only as a nominee for the company or a related company.
 
-(4) Where a director acquires shares or securities in contravention of subsection (1)(a) of this section, the director is liable to the person from whom the shares or securities were acquired for the amount by which the fair value of the shares or securities exceeds the amount paid by the director.
+(4) Where a director acquires shares or securities in contravention of subsection (1)(a), the director is liable to the person from whom the shares or securities were acquired for the amount by which the fair value of the shares or securities exceeds the amount paid by the director.
 
-(5) Where a director disposes of shares or securities in contravention of subsection (1)(b) of this section, the director is liable to the person to whom the shares or securities were disposed of for the amount by which the consideration received by the director exceeds the fair value of the shares or securities.
+(5) Where a director disposes of shares or securities in contravention of subsection (1)(b), the director is liable to the person to whom the shares or securities were disposed of for the amount by which the consideration received by the director exceeds the fair value of the shares or securities.
 
 (6) Nothing in this section applies in relation to a company to which [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 applies.
 
@@ -3269,13 +3244,13 @@ that director has a relevant interest in the share.
 
 #### 150 Number of directors
 
-A company must have at least one director.
+A company must have at least 1 director.
 
 <a id="DLM320690"></a>
 
 #### 151 Qualifications of directors
 
-(1) A natural person who is not disqualified by subsection (2) of this section may be appointed as a director of a company.
+(1) A natural person who is not disqualified by subsection (2) may be appointed as a director of a company.
 
 (2) The following persons are disqualified from being appointed or holding office as a director of a company:
 
@@ -3284,7 +3259,7 @@ A company must have at least one director.
 - (ba) a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
 - (c) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section 199K or section 199L of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
 - (d) a person who is prohibited from being an officer or promoter of or being concerned or taking part in the management of a company under section 199N of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
-- (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259) of this Act:
+- (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
   - (i) being a director of an overseas company:
@@ -3299,9 +3274,9 @@ A company must have at least one director.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(ba) was inserted, as from 1 July 1994, by section 18 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (2)(ea) was inserted, as from 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
-- Subsection (2)(eb) was inserted, as from 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108). *See* [section 5(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of that Act relating to, immediately before the commencement of this amendment, a person who is a director of a company and is subject to an order or notice of a kind referred to in the new paragraph (eb).
+- Section 151(2)(ba): inserted, on 1 July 1994, by section 18 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 151(2)(eb): inserted, on 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -3313,7 +3288,7 @@ A person must not be appointed a director of a company unless he or she has cons
 
 <details><summary>Amendment history</summary>
 
-- Section 152 was amended, as from 1 July 1994, by section 19 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituted the words “consented in writing” for the words “, in the prescribed form, consented”.
+- Section 152: amended, on 1 July 1994, by section 19 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -3334,9 +3309,9 @@ A person must not be appointed a director of a company unless he or she has cons
 - (a) there are no directors of a company, or the number of directors is less than the quorum required for a meeting of the board; and
 - (b) it is not possible or practicable to appoint directors in accordance with the company's constitution,—
 
-a shareholder or creditor of the company may apply to the Court to appoint 1 or more persons as directors of the company, and the Court may make an appointment if it considers that it is in the interests of the company to do so.
+a shareholder or creditor of the company may apply to the court to appoint 1 or more persons as directors of the company, and the court may make an appointment if it considers that it is in the interests of the company to do so.
 
-(2) An appointment may be made on such terms and conditions as the Court thinks fit.
+(2) An appointment may be made on such terms and conditions as the court thinks fit.
 
 <a id="DLM320698"></a>
 
@@ -3344,14 +3319,14 @@ a shareholder or creditor of the company may apply to the Court to appoint 1 or 
 
 (1) Subject to the constitution of the company, the shareholders of a company may vote on a resolution to appoint a director of the company only if—
 
-- (a) the resolution is for the appointment of one director; or
+- (a) the resolution is for the appointment of 1 director; or
 - (b) the resolution is a single resolution for the appointment of 2 or more persons as directors of the company and a separate resolution that it be so voted on has first been passed without a vote being cast against it.
 
-(2) A resolution moved in contravention of subsection (1) of this section is void even though the moving of it was not objected to at the time.
+(2) A resolution moved in contravention of subsection (1) is void even though the moving of it was not objected to at the time.
 
-(3) Subsection (2) of this section does not limit the operation of [section 158](#DLM320801) of this Act.
+(3) Subsection (2) does not limit the operation of [section 158](#DLM320801).
 
-(4) No provision for the automatic reappointment of retiring directors in default of another appointment applies on the passing of a resolution in contravention of subsection (1) of this section.
+(4) No provision for the automatic reappointment of retiring directors in default of another appointment applies on the passing of a resolution in contravention of subsection (1).
 
 (5) Nothing in this section prevents the election of 2 or more directors by ballot or poll.
 
@@ -3369,9 +3344,9 @@ a shareholder or creditor of the company may apply to the Court to appoint 1 or 
 
 (1) The office of director of a company is vacated if the person holding that office—
 
-- (a) resigns in accordance with subsection (2) of this section; or
+- (a) resigns in accordance with subsection (2); or
 - (b) is removed from office in accordance with this Act or the constitution of the company; or
-- (c) becomes disqualified from being a director pursuant to [section 151](#DLM320690) of this Act; or
+- (c) becomes disqualified from being a director pursuant to [section 151](#DLM320690); or
 - (d) dies; or
 - (e) otherwise vacates office in accordance with the constitution of the company.
 
@@ -3399,16 +3374,16 @@ The acts of a person as a director are valid even though—
 
 is delivered to the Registrar for registration.
 
-(2) A notice under subsection (1) of this section must—
+(2) A notice under subsection (1) must—
 
 - (a) specify the date of the change; and
 - (b) include the full name and residential address of every person who is a director of the company from the date of the notice; and
-- (c) in the case of the appointment of a new director, have attached the form of consent and certificate required pursuant to [section 152](#DLM320694) of this Act; and
+- (c) in the case of the appointment of a new director, have attached the form of consent and certificate required pursuant to [section 152](#DLM320694); and
 - (d) be delivered to the Registrar within 20 working days of—
   - (i) the change occurring, in the case of the appointment or resignation of a director; or
   - (ii) the company first becoming aware of the change, in the case of the death of a director or a change in the name or residential address of a director.
 
-(3) If the board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(3) If the board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 ### Miscellaneous provisions relating to directors
 
@@ -3416,7 +3391,7 @@ is delivered to the Registrar for registration.
 
 #### 160 Proceedings of board
 
-Subject to the constitution of a company, the provisions set out in [Schedule 3](#DLM323510) to this Act govern the proceedings of the board of a company.
+Subject to the constitution of a company, the provisions set out in [Schedule 3](#DLM323510) govern the proceedings of the board of a company.
 
 <a id="DLM320805"></a>
 
@@ -3428,27 +3403,27 @@ Subject to the constitution of a company, the provisions set out in [Schedule 3]
 - (b) the payment by the company to a director or former director of compensation for loss of office:
 - (c) the making of loans by the company to a director:
 - (d) the giving of guarantees by the company for debts incurred by a director:
-- (e) the entering into of a contract to do any of the things set out in paragraphs (a), (b), (c), and (d) of this subsection,—
+- (e) the entering into of a contract to do any of the things set out in paragraphs (a), (b), (c), and (d),—
 
 if the board is satisfied that to do so is fair to the company.
 
 (2) The board must ensure that forthwith after authorising the making of the payment or the provision of the benefit or the making of the loan or the giving of the guarantee or the entering into of the contract, as the case may be, particulars of the payment or benefit or loan or guarantee or contract are entered in the interests register.
 
-(3) The payment of remuneration or the giving of any other benefit to a director in accordance with a contract authorised under subsection (1) of this section need not be separately authorised under that subsection.
+(3) The payment of remuneration or the giving of any other benefit to a director in accordance with a contract authorised under subsection (1) need not be separately authorised under that subsection.
 
-(4) Directors who vote in favour of authorising a payment, benefit, loan, guarantee, or contract under subsection (1) of this section must sign a certificate stating that, in their opinion, the making of the payment or the provision of the benefit, or the making of the loan, or the giving of the guarantee, or the entering into of the contract is fair to the company, and the grounds for that opinion.
+(4) Directors who vote in favour of authorising a payment, benefit, loan, guarantee, or contract under subsection (1) must sign a certificate stating that, in their opinion, the making of the payment or the provision of the benefit, or the making of the loan, or the giving of the guarantee, or the entering into of the contract is fair to the company, and the grounds for that opinion.
 
-(5) Where a payment is made or other benefit provided or a guarantee is given to which subsection (1) of this section applies and either—
+(5) Where a payment is made or other benefit provided or a guarantee is given to which subsection (1) applies and either—
 
-- (a) the provisions of subsections (1) and (4) of this section have not been complied with; or
-- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (4) of this section,—
+- (a) the provisions of subsections (1) and (4) have not been complied with; or
+- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (4),—
 
 the director or former director to whom the payment is made or the benefit is provided, or in respect of whom the guarantee is given, as the case may be, is personally liable to the company for the amount of the payment, or the monetary value of the benefit, or any amount paid by the company under the guarantee, except to the extent to which he or she proves that the payment or benefit or guarantee was fair to the company at the time it was made, provided, or given.
 
-(6) Where a loan is made to which subsection (1) of this section applies and either—
+(6) Where a loan is made to which subsection (1) applies and either—
 
-- (a) the provisions of subsections (1) and (4) of this section have not been complied with; or
-- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (4) of this section,—
+- (a) the provisions of subsections (1) and (4) have not been complied with; or
+- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (4),—
 
 the loan becomes immediately repayable to the company by the director, notwithstanding the terms of any agreement relating to the giving of the loan, except to the extent to which he or she proves that the loan was fair to the company at the time it was given.
 
@@ -3473,7 +3448,7 @@ the loan becomes immediately repayable to the company by the director, notwithst
 - (a) liability to any person other than the company or a related company for any act or omission in his or her capacity as a director or employee; or
 - (b) costs incurred by that director or employee in defending or settling any claim or proceeding relating to any such liability,—
 
-not being criminal liability or liability in respect of a breach, in the case of a director, of the duty specified in [section 131](#DLM320657) of this Act or, in the case of an employee, of any fiduciary duty owed to the company or related company.
+not being criminal liability or liability in respect of a breach, in the case of a director, of the duty specified in [section 131](#DLM320657) or, in the case of an employee, of any fiduciary duty owed to the company or related company.
 
 (5) A company may, if expressly authorised by its constitution and with the prior approval of the board, effect insurance for a director or employee of the company or a related company in respect of—
 
@@ -3483,14 +3458,14 @@ not being criminal liability or liability in respect of a breach, in the case of
   - (i) that have been brought against the director or employee in relation to any act or omission in his or her capacity as a director or employee; and
   - (ii) in which he or she is acquitted.
 
-(6) The directors who vote in favour of authorising the effecting of insurance under subsection (5) of this section must sign a certificate stating that, in their opinion, the cost of effecting the insurance is fair to the company.
+(6) The directors who vote in favour of authorising the effecting of insurance under subsection (5) must sign a certificate stating that, in their opinion, the cost of effecting the insurance is fair to the company.
 
 (7) The board of a company must ensure that particulars of any indemnity given to, or insurance effected for, any director or employee of the company or a related company are forthwith entered in the interests register.
 
 (8) Where insurance is effected for a director or employee of a company or a related company and—
 
-- (a) the provisions of either subsection (5) or subsection (6) of this section have not been complied with; or
-- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (6) of this section,—
+- (a) the provisions of either subsection (5) or subsection (6) have not been complied with; or
+- (b) reasonable grounds did not exist for the opinion set out in the certificate given under subsection (6),—
 
 the director or employee is personally liable to the company for the cost of effecting the insurance except to the extent that he or she proves that it was fair to the company at the time the insurance was effected.
 
@@ -3506,7 +3481,7 @@ the director or employee is personally liable to the company for the cost of eff
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5)(c) was substituted, as from 3 June 1998, by [section 5](../1998/31-companies-amendment-act-1998.md#DLM426274) Companies Amendment Act 1998 (1998 No 31).
+- Section 162(5)(c): substituted, on 3 June 1998, by [section 5](../1998/31-companies-amendment-act-1998.md#DLM426274) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -3518,7 +3493,7 @@ the director or employee is personally liable to the company for the cost of eff
 
 #### 163 Interpretation
 
-In this Part of this Act, unless the context otherwise requires, the terms **entitled person**, **former shareholder**, and **shareholder** include a reference to a personal representative of an entitled person, former shareholder, or shareholder and a person to whom shares of any of those persons have passed by operation of law.
+In this Part, unless the context otherwise requires, the terms **entitled person**, **former shareholder**, and **shareholder** include a reference to a personal representative of an entitled person, former shareholder, or shareholder and a person to whom shares of any of those persons have passed by operation of law.
 
 ### Injunctions
 
@@ -3526,7 +3501,7 @@ In this Part of this Act, unless the context otherwise requires, the terms **ent
 
 #### 164 Injunctions
 
-(1) The Court may, on an application under this section, make an order restraining a company that, or a director of a company who, proposes to engage in conduct that would contravene the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) from engaging in that conduct.
+(1) The court may, on an application under this section, make an order restraining a company that, or a director of a company who, proposes to engage in conduct that would contravene the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) from engaging in that conduct.
 
 (2) An application may be made by—
 
@@ -3534,11 +3509,11 @@ In this Part of this Act, unless the context otherwise requires, the terms **ent
 - (b) a director or shareholder of the company; or
 - (c) an entitled person.
 
-(3) If the Court makes an order under subsection (1) of this section, it may also grant such consequential relief as it thinks fit.
+(3) If the court makes an order under subsection (1), it may also grant such consequential relief as it thinks fit.
 
 (4) An order may not be made under this section in relation to conduct or a course of conduct that has been completed.
 
-(5) The Court may, at any time before the final determination of an application under subsection (1) of this section, make, as an interim order, any order that it is empowered to make under that subsection.
+(5) The court may, at any time before the final determination of an application under subsection (1), make, as an interim order, any order that it is empowered to make under that subsection.
 
 ### Derivative actions
 
@@ -3546,19 +3521,19 @@ In this Part of this Act, unless the context otherwise requires, the terms **ent
 
 #### 165 Derivative actions
 
-(1) Subject to subsection (3) of this section, the Court may, on the application of a shareholder or director of a company, grant leave to that shareholder or director to—
+(1) Subject to subsection (3), the court may, on the application of a shareholder or director of a company, grant leave to that shareholder or director to—
 
 - (a) bring proceedings in the name and on behalf of the company or any related company; or
 - (b) intervene in proceedings to which the company or any related company is a party for the purpose of continuing, defending, or discontinuing the proceedings on behalf of the company or related company, as the case may be.
 
-(2) Without limiting subsection (1) of this section, in determining whether to grant leave under that subsection, the Court shall have regard to—
+(2) Without limiting subsection (1), in determining whether to grant leave under that subsection, the court shall have regard to—
 
 - (a) the likelihood of the proceedings succeeding:
 - (b) the costs of the proceedings in relation to the relief likely to be obtained:
 - (c) any action already taken by the company or related company to obtain relief:
 - (d) the interests of the company or related company in the proceedings being commenced, continued, defended, or discontinued, as the case may be.
 
-(3) Leave to bring proceedings or intervene in proceedings may be granted under subsection (1) of this section, only if the Court is satisfied that either—
+(3) Leave to bring proceedings or intervene in proceedings may be granted under subsection (1), only if the court is satisfied that either—
 
 - (a) the company or related company does not intend to bring, diligently continue or defend, or discontinue the proceedings, as the case may be; or
 - (b) it is in the interests of the company or related company that the conduct of the proceedings should not be left to the directors or to the determination of the shareholders as a whole.
@@ -3568,7 +3543,7 @@ In this Part of this Act, unless the context otherwise requires, the terms **ent
 (5) The company or related company—
 
 - (a) may appear and be heard; and
-- (b) must inform the Court, whether or not it intends to bring, continue, defend, or discontinue the proceedings, as the case may be.
+- (b) must inform the court, whether or not it intends to bring, continue, defend, or discontinue the proceedings, as the case may be.
 
 (6) Except as provided in this section, a shareholder is not entitled to bring or intervene in any proceedings in the name of, or on behalf of, a company or a related company.
 
@@ -3576,13 +3551,13 @@ In this Part of this Act, unless the context otherwise requires, the terms **ent
 
 #### 166 Costs of derivative action to be met by company
 
-The Court shall, on the application of the shareholder or director to whom leave was granted under [section 165](#DLM320825) of this Act to bring or intervene in the proceedings, order that the whole or part of the reasonable costs of bringing or intervening in the proceedings, including any costs relating to any settlement, compromise, or discontinuance approved under [section 168](#DLM320828) of this Act, must be met by the company unless the Court considers that it would be unjust or inequitable for the company to bear those costs.
+The court shall, on the application of the shareholder or director to whom leave was granted under [section 165](#DLM320825) to bring or intervene in the proceedings, order that the whole or part of the reasonable costs of bringing or intervening in the proceedings, including any costs relating to any settlement, compromise, or discontinuance approved under [section 168](#DLM320828), must be met by the company unless the court considers that it would be unjust or inequitable for the company to bear those costs.
 
 <a id="DLM320827"></a>
 
-#### 167 Powers of Court where leave granted
+#### 167 Powers of court where leave granted
 
-The Court may, at any time, make any order it thinks fit in relation to proceedings brought by a shareholder or a director or in which a shareholder or director intervenes, as the case may be, with leave of the Court under [section 165](#DLM320825) of this Act, and without limiting the generality of this section may—
+The court may, at any time, make any order it thinks fit in relation to proceedings brought by a shareholder or a director or in which a shareholder or director intervenes, as the case may be, with leave of the court under [section 165](#DLM320825), and without limiting the generality of this section may—
 
 - (a) make an order authorising the shareholder or any other person to control the conduct of the proceedings:
 - (b) give directions for the conduct of the proceedings:
@@ -3593,7 +3568,7 @@ The Court may, at any time, make any order it thinks fit in relation to proceedi
 
 #### 168 Compromise, settlement, or withdrawal of derivative action
 
-No proceedings brought by a shareholder or a director or in which a shareholder or a director intervenes, as the case may be, with leave of the Court under [section 165](#DLM320825) of this Act, may be settled or compromised or discontinued without the approval of the Court.
+No proceedings brought by a shareholder or a director or in which a shareholder or a director intervenes, as the case may be, with leave of the court under [section 165](#DLM320825), may be settled or compromised or discontinued without the approval of the court.
 
 ### Personal actions by shareholders
 
@@ -3603,22 +3578,22 @@ No proceedings brought by a shareholder or a director or in which a shareholder 
 
 (1) A shareholder or former shareholder may bring an action against a director for breach of a duty owed to him or her as a shareholder.
 
-(2) An action may not be brought under subsection (1) of this section to recover any loss in the form of a reduction in the value of shares in the company or a failure of the shares to increase in value by reason only of a loss suffered, or a gain forgone, by the company.
+(2) An action may not be brought under subsection (1) to recover any loss in the form of a reduction in the value of shares in the company or a failure of the shares to increase in value by reason only of a loss suffered, or a gain forgone, by the company.
 
-(3) Without limiting subsection (1) of this section, the duties of directors set out in—
+(3) Without limiting subsection (1), the duties of directors set out in—
 
-- (a) [section 90](#DLM320451) of this Act (which relates to the duty to supervise the share register); and
-- (b) [section 140](#DLM320673) of this Act (which relates to the duty to disclose interests); and
-- (c) [section 148](#DLM320685) of this Act (which relates to the duty to disclose share dealings)—
+- (a) [section 90](#DLM320451) (which relates to the duty to supervise the share register); and
+- (b) [section 140](#DLM320673) (which relates to the duty to disclose interests); and
+- (c) [section 148](#DLM320685) (which relates to the duty to disclose share dealings)—
 
 are duties owed to shareholders, while the duties of directors set out in—
 
-- (d) [section 131](#DLM320657) of this Act (which relates to the duty of directors to act in good faith and in the best interests of the company); and
-- (e) [section 133](#DLM320664) of this Act (which relates to the duty to exercise powers for a proper purpose); and
-- (f) [section 135](#DLM320666) of this Act (which relates to reckless trading); and
-- (g) [section 136](#DLM320667) of this Act (which relates to the duty not to agree to a company incurring certain obligations); and
-- (h) [section 137](#DLM320668) of this Act (which relates to a director's duty of care); and
-- (i) [section 145](#DLM320680) of this Act (which relates to the use of company information)—
+- (d) [section 131](#DLM320657) (which relates to the duty of directors to act in good faith and in the best interests of the company); and
+- (e) [section 133](#DLM320664) (which relates to the duty to exercise powers for a proper purpose); and
+- (f) [section 135](#DLM320666) (which relates to reckless trading); and
+- (g) [section 136](#DLM320667) (which relates to the duty not to agree to a company incurring certain obligations); and
+- (h) [section 137](#DLM320668) (which relates to a director's duty of care); and
+- (i) [section 145](#DLM320680) (which relates to the use of company information)—
 
 are duties owed to the company and not to shareholders.
 
@@ -3626,7 +3601,7 @@ are duties owed to the company and not to shareholders.
 
 #### 170 Actions by shareholders to require directors to act
 
-Notwithstanding [section 169](#DLM320830) of this Act, the Court may, on the application of a shareholder of a company, if it is satisfied it is just and equitable to do so, make an order requiring a director of the company to take any action that is required to be taken by the directors under the constitution of the company or this Act or the Financial Reporting Act 1993 and, on making the order, the Court may grant such other consequential relief as it thinks fit.
+Notwithstanding [section 169](#DLM320830), the court may, on the application of a shareholder of a company, if it is satisfied it is just and equitable to do so, make an order requiring a director of the company to take any action that is required to be taken by the directors under the constitution of the company or this Act or the Financial Reporting Act 1993 and, on making the order, the court may grant such other consequential relief as it thinks fit.
 
 <a id="DLM320832"></a>
 
@@ -3638,13 +3613,13 @@ A shareholder of a company may bring an action against the company for breach of
 
 #### 172 Actions by shareholders to require company to act
 
-Notwithstanding [section 171](#DLM320832) of this Act, the Court may, on the application of a shareholder of a company, if it is satisfied that it is just and equitable to do so, make an order requiring the board of the company to take any action that is required to be taken by the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and, on making the order, the Court may grant such other consequential relief as it thinks fit.
+Notwithstanding [section 171](#DLM320832), the court may, on the application of a shareholder of a company, if it is satisfied that it is just and equitable to do so, make an order requiring the board of the company to take any action that is required to be taken by the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and, on making the order, the court may grant such other consequential relief as it thinks fit.
 
 <a id="DLM320834"></a>
 
 #### 173 Representative actions
 
-Where a shareholder of a company brings proceedings against the company or a director, and other shareholders have the same or substantially the same interest in relation to the subject-matter of the proceedings, the Court may appoint that shareholder to represent all or some of the shareholders having the same or substantially the same interest, and may, for that purpose, make such order as it thinks fit including, without limiting the generality of this section, an order—
+Where a shareholder of a company brings proceedings against the company or a director, and other shareholders have the same or substantially the same interest in relation to the subject matter of the proceedings, the court may appoint that shareholder to represent all or some of the shareholders having the same or substantially the same interest, and may, for that purpose, make such order as it thinks fit including, without limiting the generality of this section, an order—
 
 - (a) as to the control and conduct of the proceedings:
 - (b) as to the costs of the proceedings:
@@ -3654,9 +3629,9 @@ Where a shareholder of a company brings proceedings against the company or a dir
 
 #### 174 Prejudiced shareholders
 
-(1) A shareholder or former shareholder of a company, or any other entitled person, who considers that the affairs of a company have been, or are being, or are likely to be, conducted in a manner that is, or any act or acts of the company have been, or are, or are likely to be, oppressive, unfairly discriminatory, or unfairly prejudicial to him or her in that capacity or in any other capacity, may apply to the Court for an order under this section.
+(1) A shareholder or former shareholder of a company, or any other entitled person, who considers that the affairs of a company have been, or are being, or are likely to be, conducted in a manner that is, or any act or acts of the company have been, or are, or are likely to be, oppressive, unfairly discriminatory, or unfairly prejudicial to him or her in that capacity or in any other capacity, may apply to the court for an order under this section.
 
-(2) If, on an application under this section, the Court considers that it is just and equitable to do so, it may make such order as it thinks fit including, without limiting the generality of this subsection, an order—
+(2) If, on an application under this section, the court considers that it is just and equitable to do so, it may make such order as it thinks fit including, without limiting the generality of this subsection, an order—
 
 - (a) requiring the company or any other person to acquire the shareholder's shares; or
 - (b) requiring the company or any other person to pay compensation to a person; or
@@ -3667,13 +3642,13 @@ Where a shareholder of a company brings proceedings against the company or a dir
 - (g) putting the company into liquidation; or
 - (h) setting aside action taken by the company or the board in breach of this Act or the constitution of the company.
 
-(3) No order may be made against the company or any other person under subsection (2) of this section unless the company or that person is a party to the proceedings in which the application is made.
+(3) No order may be made against the company or any other person under subsection (2) unless the company or that person is a party to the proceedings in which the application is made.
 
 <a id="DLM320836"></a>
 
 #### 175 Certain conduct deemed prejudicial
 
-(1) Failure to comply with any of the following sections of this Act is conduct which is unfairly prejudicial for the purposes of [section 174](#DLM320835) of this Act:
+(1) Failure to comply with any of the following sections of this Act is conduct which is unfairly prejudicial for the purposes of [section 174](#DLM320835):
 
 - (a) [section 45](#DLM320160) (which relates to pre-emptive rights to the issue of shares):
 - (b) [section 47](#DLM320164) (which relates to the consideration for which shares are issued):
@@ -3688,19 +3663,19 @@ Where a shareholder of a company brings proceedings against the company or a dir
 - (k) [section 117](#DLM320609) (which relates to the alteration of shareholder rights):
 - (l) [section 129](#DLM320644) (which relates to major transactions).
 
-(2) The signing by the directors of a company of a certificate required by this Act without reasonable grounds existing for an opinion set out in it is conduct that is unfairly prejudicial for the purposes of [section 174](#DLM320835) of this Act.
+(2) The signing by the directors of a company of a certificate required by this Act without reasonable grounds existing for an opinion set out in it is conduct that is unfairly prejudicial for the purposes of [section 174](#DLM320835).
 
 <a id="DLM320837"></a>
 
 #### 176 Alteration to constitution
 
-(1) Notwithstanding anything in this Act, but subject to the order, where the Court makes an order under [section 174](#DLM320835) of this Act altering or adding to the constitution of a company, the constitution must not, to the extent that it has been altered or added to by the Court, again be altered or added to without the leave of the Court.
+(1) Notwithstanding anything in this Act, but subject to the order, where the court makes an order under [section 174](#DLM320835) altering or adding to the constitution of a company, the constitution must not, to the extent that it has been altered or added to by the court, again be altered or added to without the leave of the court.
 
-(2) Any alteration or addition to the constitution of a company made by an order under [section 174](#DLM320835) of this Act has the same effect as if it had been made by the shareholders of the company pursuant to [section 32](#DLM320138) of this Act and the provisions of this Act shall apply to the constitution as altered or added to.
+(2) Any alteration or addition to the constitution of a company made by an order under [section 174](#DLM320835) has the same effect as if it had been made by the shareholders of the company pursuant to [section 32](#DLM320138) and the provisions of this Act shall apply to the constitution as altered or added to.
 
-(3) Within 10 working days of the making of an order under [section 174](#DLM320835) of this Act altering or adding to the constitution of a company, the board of the company must ensure that a copy of the order and the constitution as altered or added to is delivered to the Registrar for registration.
+(3) Within 10 working days of the making of an order under [section 174](#DLM320835)  altering or adding to the constitution of a company, the board of the company must ensure that a copy of the order and the constitution as altered or added to is delivered to the Registrar for registration.
 
-(4) If the board of a company fails to comply with subsection (3) of this section, every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(4) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235).
 
 ### Ratification
 
@@ -3710,9 +3685,9 @@ Where a shareholder of a company brings proceedings against the company or a dir
 
 (1) The purported exercise by a director or the board of a company of a power vested in the shareholders or any other person may be ratified or approved by those shareholders or that person in the same manner in which the power may be exercised.
 
-(2) The purported exercise of a power that is ratified under subsection (1) of this section is deemed to be, and always to have been, a proper and valid exercise of that power.
+(2) The purported exercise of a power that is ratified under subsection (1) is deemed to be, and always to have been, a proper and valid exercise of that power.
 
-(3) The ratification or approval under this section of the purported exercise of a power by a director or the board does not prevent the Court from exercising a power which might, apart from the ratification or approval, be exercised in relation to the action of the director or the board.
+(3) The ratification or approval under this section of the purported exercise of a power by a director or the board does not prevent the court from exercising a power which might, apart from the ratification or approval, be exercised in relation to the action of the director or the board.
 
 (4) Nothing in this section limits or affects any rule of law relating to the ratification or approval by the shareholders or any other person of any act or omission of a director or the board of a company.
 
@@ -3726,7 +3701,7 @@ Where a shareholder of a company brings proceedings against the company or a dir
 
 (2) The request must specify the information sought in sufficient detail to enable it to be identified.
 
-(3) Within 10 working days of receiving a request under subsection (1) of this section, the company must either—
+(3) Within 10 working days of receiving a request under subsection (1), the company must either—
 
 - (a) provide the information; or
 - (b) agree to provide the information within a specified period; or
@@ -3744,46 +3719,46 @@ Where a shareholder of a company brings proceedings against the company or a dir
 - (a) that the shareholder will pay the charge; or
 - (b) that the shareholder considers the charge to be unreasonable.
 
-(6) The Court may, on the application of a person who has made a request for information, if it is satisfied that—
+(6) The court may, on the application of a person who has made a request for information, if it is satisfied that—
 
 - (a) the period specified for providing the information is unreasonable; or
 - (b) the charge set by the company is unreasonable,—
 
-as the case may be, make an order requiring the company to supply the information within such time or on payment of such charge as the Court thinks fit.
+as the case may be, make an order requiring the company to supply the information within such time or on payment of such charge as the court thinks fit.
 
-(7) The Court may, on the application of a person who has made a request for information, if it is satisfied that—
+(7) The court may, on the application of a person who has made a request for information, if it is satisfied that—
 
 - (a) the company does not have sufficient reason to refuse to supply the information; or
 - (b) the company has sufficient reason to refuse to supply the information but that other reasons exist that outweigh the refusal,—
 
-the Court may make an order requiring the company to supply the information.
+the court may make an order requiring the company to supply the information.
 
-(8) Where the Court makes an order under subsection (7) of this section, it may specify the use that may be made of the information and the persons to whom it may be disclosed.
+(8) Where the court makes an order under subsection (7), it may specify the use that may be made of the information and the persons to whom it may be disclosed.
 
-(9) On an application for an order under this section, the Court may make such order for the payment of costs as it thinks fit.
+(9) On an application for an order under this section, the court may make such order for the payment of costs as it thinks fit.
 
 <a id="DLM320842"></a>
 
 #### 179 Investigation of records
 
-(1) The Court may, on the application of a shareholder or creditor of a company, make an order authorising a person named in the order at a time specified in the order, to inspect and to make copies of, or take extracts from, the records or other documents of the company, or such of the records or documents of the company as are specified in the order, and may make such ancillary order as it thinks fit, including an order that the accounts of the company be audited by that person.
+(1) The court may, on the application of a shareholder or creditor of a company, make an order authorising a person named in the order at a time specified in the order, to inspect and to make copies of, or take extracts from, the records or other documents of the company, or such of the records or documents of the company as are specified in the order, and may make such ancillary order as it thinks fit, including an order that the accounts of the company be audited by that person.
 
-(2) The Court may make an order under subsection (1) of this section only if it is satisfied that—
+(2) The court may make an order under subsection (1) only if it is satisfied that—
 
 - (a) in making the application, the shareholder or creditor is acting in good faith and that the inspection is proposed to be made for a proper purpose; and
 - (b) the person to be appointed is a proper person for the task.
 
-(3) A person appointed by the Court under subsection (1) of this section must diligently carry out the inspection and, having done so, must make a full report to the Court.
+(3) A person appointed by the court under subsection (1) must diligently carry out the inspection and, having done so, must make a full report to the court.
 
-(4) On receiving the report of an inspector, the Court may make such order in relation to the disclosure and use that may be made of records and information obtained as it thinks fit.
+(4) On receiving the report of an inspector, the court may make such order in relation to the disclosure and use that may be made of records and information obtained as it thinks fit.
 
-(5) An order made under subsection (4) of this section may be varied from time to time.
+(5) An order made under subsection (4) may be varied from time to time.
 
-(6) The reasonable costs of the inspection must be met by the company unless the Court orders otherwise.
+(6) The reasonable costs of the inspection must be met by the company unless the court orders otherwise.
 
-(7) A person may only disclose or make use of information or records obtained under this section in accordance with an order made under subsection (4) or subsection (5) of this section.
+(7) A person may only disclose or make use of information or records obtained under this section in accordance with an order made under subsection (4) or subsection (5).
 
-(8) A person who discloses or makes use of information or records obtained under this section other than in accordance with an order made under subsection (4) or subsection (5) of this section commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(8) A person who discloses or makes use of information or records obtained under this section other than in accordance with an order made under subsection (4) or subsection (5) commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <a id="DLM320843"></a>
 
@@ -3799,23 +3774,22 @@ the Court may make an order requiring the company to supply the information.
 
 - (a) an obligation which, if entered into by a natural person, would, by law, be required to be by deed, may be entered into on behalf of the company in writing signed under the name of the company by—
   - (i) 2 or more directors of the company; or
-  - (ii) if there is only one director, by that director whose signature must be witnessed; or
+  - (ii) if there is only 1 director, by that director whose signature must be witnessed; or
   - (iii) if the constitution of the company so provides, a director, or other person or class of persons whose signature or signatures must be witnessed; or
-  - (iv) 1 or more attorneys appointed by the company in accordance with [section 181](#DLM320848) of this Act:
+  - (iv) 1 or more attorneys appointed by the company in accordance with [section 181](#DLM320848):
 - (b) an obligation which, if entered into by a natural person, is, by law, required to be in writing, may be entered into on behalf of the company in writing by a person acting under the company's express or implied authority:
 - (c) an obligation which, if entered into by a natural person, is not, by law, required to be in writing, may be entered into on behalf of the company in writing or orally by a person acting under the company's express or implied authority.
 
 (1A) A company may, in addition to complying with subsection (1), affix its common seal, if it has one, to the contract or document containing the enforceable obligation.
 
-(2) Subsection (1) of this section applies to a contract or other obligation—
+(2) Subsection (1) applies to a contract or other obligation—
 
 - (a) whether or not that contract or obligation was entered into in New Zealand; and
 - (b) whether or not the law governing the contract or obligation is the law of New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 July 1994, by section 20 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (1A) was substituted, as from 30 June 1997, by [section 14](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409552) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 180(1A): substituted, on 30 June 1997, by [section 14](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409552) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -3823,7 +3797,7 @@ the Court may make an order requiring the company to supply the information.
 
 #### 181 Attorneys
 
-(1) Subject to its constitution, a company may, by an instrument in writing executed in accordance with [section 180(1)(a)](#DLM320845) of this Act, appoint a person as its attorney either generally or in relation to a specified matter.
+(1) Subject to its constitution, a company may, by an instrument in writing executed in accordance with [section 180(1)(a)](#DLM320845), appoint a person as its attorney either generally or in relation to a specified matter.
 
 (2) An act of the attorney in accordance with the instrument binds the company.
 
@@ -3841,7 +3815,7 @@ the Court may make an order requiring the company to supply the information.
 
 #### 182 Pre-incorporation contracts may be ratified
 
-(1) In this section and in [sections 183 to 185](#DLM320852) of this Act, the term **pre-incorporation contract** means—
+(1) In this section and in [sections 183 to 185](#DLM320852), the term **pre-incorporation contract** means—
 
 - (a) a contract purporting to be made by a company before its incorporation; or
 - (b) a contract made by a person on behalf of a company before and in contemplation of its incorporation.
@@ -3850,9 +3824,9 @@ the Court may make an order requiring the company to supply the information.
 
 (3) A contract that is ratified is as valid and enforceable as if the company had been a party to the contract when it was made.
 
-(4) A pre-incorporation contract may be ratified by a company in the same manner as a contract may be entered into on behalf of a company under [section 180](#DLM320845) of this Act.
+(4) A pre-incorporation contract may be ratified by a company in the same manner as a contract may be entered into on behalf of a company under [section 180](#DLM320845).
 
-(5) Notwithstanding the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md), if a pre-incorporation contract has not been ratified by a company, or validated by the Court under [section 184](#DLM320853) of this Act, the company may not enforce it or take the benefit of it.
+(5) Notwithstanding the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md), if a pre-incorporation contract has not been ratified by a company, or validated by the court under [section 184](#DLM320853), the company may not enforce it or take the benefit of it.
 
 1955 No 63 s 42A(1)–(3); 1983 No 53 s 15
 
@@ -3865,9 +3839,9 @@ the Court may make an order requiring the company to supply the information.
 - (a) that the company will be incorporated within such period as may be specified in the contract, or if no period is specified, then within a reasonable time after the making of the contract; and
 - (b) that the company will ratify the contract within such period as may be specified in the contract, or if no period is specified, then within a reasonable time after the incorporation of the company.
 
-(2) The amount of damages recoverable in an action for breach of a warranty implied by subsection (1) of this section is the same as the amount of damages that would be recoverable in an action against the company for damages for breach by the company of the unperformed obligations under the contract if the contract had been ratified and cancelled.
+(2) The amount of damages recoverable in an action for breach of a warranty implied by subsection (1) is the same as the amount of damages that would be recoverable in an action against the company for damages for breach by the company of the unperformed obligations under the contract if the contract had been ratified and cancelled.
 
-(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850) of this Act), the liability of a person under subsection (1) of this section (including any liability under an order made by the Court for the payment of damages) is discharged.
+(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850) ), the liability of a person under subsection (1) (including any liability under an order made by the court for the payment of damages) is discharged.
 
 1955 No 63 s 42A(4), (5), (8); 1983 No 53 s 15
 
@@ -3875,13 +3849,13 @@ the Court may make an order requiring the company to supply the information.
 
 #### 184 Failure to ratify
 
-(1) A party to a pre-incorporation contract that has not been ratified by the company after its incorporation may apply to the Court for an order—
+(1) A party to a pre-incorporation contract that has not been ratified by the company after its incorporation may apply to the court for an order—
 
 - (a) directing the company to return property, whether real or personal, acquired under the contract to that party; or
 - (b) for any other relief in favour of that party relating to that property; or
 - (c) validating the contract whether in whole or in part.
 
-(2) The Court may, if it considers it just and equitable to do so, make any order or grant any relief it thinks fit and may do so whether or not an order has been made under [section 183(2)](#DLM320852) of this Act.
+(2) The court may, if it considers it just and equitable to do so, make any order or grant any relief it thinks fit and may do so whether or not an order has been made under [section 183(2)](#DLM320852).
 
 1955 No 63 s 42A(6); 1983 No 53 s 15
 
@@ -3889,7 +3863,7 @@ the Court may make an order requiring the company to supply the information.
 
 #### 185 Breach of pre-incorporation contract
 
-In proceedings against a company for breach of a pre-incorporation contract which has been ratified by the company, the Court may, on the application of the company, any other party to the proceedings, or of its own motion, make such order for the payment of damages or other relief as the Court considers just and equitable, in addition to or in substitution for any order which may be made against the company, against a person by whom the contract was made.
+In proceedings against a company for breach of a pre-incorporation contract which has been ratified by the company, the court may, on the application of the company, any other party to the proceedings, or of its own motion, make such order for the payment of damages or other relief as the court considers just and equitable, in addition to or in substitution for any order which may be made against the company, against a person by whom the contract was made.
 
 1955 No 63 s 42A(7); 1983 No 53 s 15
 
@@ -3897,17 +3871,17 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 #### 185A Jurisdiction of District Courts
 
-(1) A District Court shall have jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850) of this Act in any case where—
+(1) A District Court shall have jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850)  in any case where—
 
-- (a) the occasion for the exercise of the power arises in the course of civil proceedings properly before the Court; or
+- (a) the occasion for the exercise of the power arises in the course of civil proceedings properly before the court; or
 - (b) the amount of the claim or the value of the property or relief claimed or in issue is not more than $200,000; or
 - (c) the parties agree, in accordance with [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that a District Court shall have jurisdiction to determine the proceedings.
 
-(2) For the purposes of [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, an application made to a District Court under any of [sections 182 to 185](#DLM320850) of this Act shall be deemed to be a proceeding.
+(2) For the purposes of [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, an application made to a District Court under any of [sections 182 to 185](#DLM320850) shall be deemed to be a proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Section 185A was inserted, as from 1 July 1994, by section 21 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 185A: inserted, on 1 July 1994, by section 21 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -3919,7 +3893,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 (1) A company must always have a registered office in New Zealand.
 
-(2) Subject to [section 187](#DLM320859) of this Act, the registered office of a company at a particular time is the place that is described as its registered office in the New Zealand register at that time.
+(2) Subject to [section 187](#DLM320859), the registered office of a company at a particular time is the place that is described as its registered office in the New Zealand register at that time.
 
 (3) The description of the registered office must—
 
@@ -3935,7 +3909,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 #### 187 Change of registered office
 
-(1) Subject to the company's constitution and to subsection (3) of this section, the board of a company may change the registered office of the company at any time.
+(1) Subject to the company's constitution and to subsection (3), the board of a company may change the registered office of the company at any time.
 
 (2) Notice in the prescribed form of the change must be given to the Registrar for registration.
 
@@ -3955,7 +3929,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 - (a) state that the company is required to change its registered office by a date stated in the notice, not being a date that is earlier than 20 working days after the date of the notice:
 - (b) state the reasons for requiring the change:
-- (c) state that the company has the right to appeal to the Court under [section 370](#DLM323226) of this Act:
+- (c) state that the company has the right to appeal to the court under [section 370](#DLM323226):
 - (d) be dated and signed by the Registrar.
 
 (4) A copy of the notice must also be sent to each director of the company.
@@ -3963,9 +3937,9 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 (5) The company must change its registered office—
 
 - (a) by the date stated in the notice; or
-- (b) if it appeals to the Court and the appeal is dismissed, within 5 working days after the decision of the Court.
+- (b) if it appeals to the court and the appeal is dismissed, within 5 working days after the decision of the court.
 
-(6) If a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+(6) If a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 1955 No 63 s 115A; 1975 No 137 s 12
 
@@ -3975,7 +3949,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 #### 189 Company records
 
-(1) Subject to subsection (3) of this section and to [section 88](#DLM320448) and [section 195](#DLM320875) of this Act, a company must keep the following documents at its registered office:
+(1) Subject to subsection (3) and to [section 88](#DLM320448) and [section 195](#DLM320875), a company must keep the following documents at its registered office:
 
 - (a) the constitution of the company:
 - (b) minutes of all meetings and resolutions of shareholders within the last 7 years:
@@ -3983,26 +3957,32 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - (d) minutes of all meetings and resolutions of directors and directors' committees within the last 7 years:
 - (e) certificates given by directors under this Act within the last 7 years:
 - (f) the full names and addresses of the current directors:
-- (g) copies of all written communications to all shareholders or all holders of the same class of shares during the last 7 years, including annual reports made under [section 208](#DLM321105) of this Act:
+- (g) copies of all written communications to all shareholders or all holders of the same class of shares during the last 7 years, including annual reports made under [section 208](#DLM321105):
 - (h) copies of all financial statements and group financial statements required to be completed by this Act or the Financial Reporting Act 1993 for the last 7 completed accounting periods of the company:
-- (i) the accounting records required by [section 194](#DLM320874) of this Act for the current accounting period and for the last 7 completed accounting periods of the company:
+- (i) the accounting records required by [section 194](#DLM320874)  for the current accounting period and for the last 7 completed accounting periods of the company:
 - (j) the share register.
 
-(2) The references in paragraphs (b), (d), (e), and (g) of subsection (1) of this section to 7 years and the references in paragraphs (h) and (i) of that subsection to 7 completed accounting periods include such lesser periods as the Registrar may approve by notice in writing to the company.
+(2) The references in paragraphs (b), (d), (e), and (g) of subsection (1) to 7 years and the references in paragraphs (h) and (i) of that subsection to 7 completed accounting periods include such lesser periods as the Registrar may approve by notice in writing to the company.
 
-(3) The records referred to in paragraphs (a) to (i) of subsection (1) of this section may be kept at a place in New Zealand, notice of which is given to the Registrar in accordance with subsection (4) of this section.
+(3) The records referred to in paragraphs (a) to (i) of subsection (1) may be kept at a place in New Zealand, notice of which is given to the Registrar in accordance with subsection (4).
 
 (4) If any records are not kept at the registered office of the company, or the place at which they are kept is changed, the company must ensure that within 10 working days of their first being kept elsewhere or moved, as the case may be, notice is given to the Registrar for registration of the places where the records are kept.
 
-(5) If a company fails to comply with subsection (1) or subsection (4) of this section,—
+(5) If a company fails to comply with subsection (1) or subsection (4),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act:
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231):
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b), (d), (e), (g), (h) and (i) and subsection (2) were amended, as from 1 July 1994, by section 22(1) and (2) Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “7” for the expression “10”.
-- Subsection (3) was amended, as from 1 July 1994, by section 22(3) Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “(i)” for the expression “(h)”.
+- Section 189(1)(b): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(d): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(e): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(g): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(h): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(i): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(2): amended, on 1 July 1994, by section 22(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(3): amended, on 1 July 1994, by section 22(3) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -4020,21 +4000,21 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - (a) prevent the records being falsified; and
 - (b) detect any falsification of them.
 
-(3) If the board fails to comply with subsection (2) of this section, every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(3) If the board fails to comply with subsection (2), every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
-1955 No 63 s 459(2); 1980 No 7 (4)
+1955 No 63 s 459(2); 1980 No 7(4)
 
 <a id="DLM320866"></a>
 
 #### 191 Inspection of records by directors
 
-(1) Subject to subsection (2) of this section, every director of a company is entitled, on giving reasonable notice, to inspect the records of the company—
+(1) Subject to subsection (2), every director of a company is entitled, on giving reasonable notice, to inspect the records of the company—
 
 - (a) in written form; and
 - (b) without charge; and
 - (c) at a reasonable time specified by the director.
 
-(2) The Court may, on application by the company, if it is satisfied that—
+(2) The court may, on application by the company, if it is satisfied that—
 
 - (a) it would not be in the company's interests for a director to inspect the records; or
 - (b) the proposed inspection is for a purpose that is not properly connected with the director's duties,—
@@ -4065,7 +4045,7 @@ direct that the records need not be made available for inspection or limit the i
 
 #### 193 Change of address for service
 
-(1) Subject to the company's constitution and to subsection (3) of this section, the board of a company may change the address for service of the company at any time.
+(1) Subject to the company's constitution and to subsection (3), the board of a company may change the address for service of the company at any time.
 
 (2) Notice in the prescribed form of the change must be given to the Registrar for registration.
 
@@ -4081,7 +4061,7 @@ direct that the records need not be made available for inspection or limit the i
 
 <details><summary>Amendment history</summary>
 
-- Section 193A was inserted, as from 15 April 2004, by [section 9](../2004/24-companies-amendment-act-no-2-2004.md#DLM244132) Building Societies Amendment Act 2004 (2004 No 24).
+- Section 193A: inserted, on 15 April 2004, by [section 9](../2004/24-companies-amendment-act-no-2-2004.md#DLM244132) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -4102,7 +4082,7 @@ direct that the records need not be made available for inspection or limit the i
 - (c) will enable the directors to ensure that the financial statements of the company comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and any group financial statements comply with [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
 - (d) will enable the financial statements of the company to be readily and properly audited.
 
-(2) Without limiting subsection (1) of this section, the accounting records must contain—
+(2) Without limiting subsection (1), the accounting records must contain—
 
 - (a) entries of money received and spent each day and the matters to which it relates:
 - (b) a record of the assets and liabilities of the company:
@@ -4116,7 +4096,7 @@ direct that the records need not be made available for inspection or limit the i
 - (a) in written form and in English; or
 - (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
-(4) If the board of a company fails to comply with the requirements of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(4) If the board of a company fails to comply with the requirements of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 s 151(1), (2), (4), (6), (7); 1980 No 43 s 7(1)
 
@@ -4136,14 +4116,14 @@ direct that the records need not be made available for inspection or limit the i
 
 - (b) notice of the place where—
   - (i) the accounting records; and
-  - (ii) the accounts and returns required under paragraph (a) of this subsection—
+  - (ii) the accounts and returns required under paragraph (a)—
 
   are kept, must be given to the Registrar.
 
-(3) If a company fails to comply with subsection (2) of this section,—
+(3) If a company fails to comply with subsection (2),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act:
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231):
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 s 151; 1980 No 43 s 7(1)
 
@@ -4175,17 +4155,17 @@ direct that the records need not be made available for inspection or limit the i
 
 (5) If—
 
-- (a) at an annual meeting of a company no auditor is appointed or reappointed and no resolution has been passed pursuant to subsection (2) of this section; or
-- (b) a casual vacancy in the office of auditor is not filled within one month of the vacancy occurring,—
+- (a) at an annual meeting of a company no auditor is appointed or reappointed and no resolution has been passed pursuant to subsection (2); or
+- (b) a casual vacancy in the office of auditor is not filled within 1 month of the vacancy occurring,—
 
 the Registrar may appoint an auditor.
 
-(6) A company must, within 5 working days of the power becoming exercisable, give written notice to the Registrar of the fact that the Registrar is entitled to appoint an auditor under subsection (5) of this section.
+(6) A company must, within 5 working days of the power becoming exercisable, give written notice to the Registrar of the fact that the Registrar is entitled to appoint an auditor under subsection (5).
 
-(7) If a company fails to comply with subsection (6) of this section,—
+(7) If a company fails to comply with subsection (6),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 (8) *\[Repealed\]*
 
@@ -4193,10 +4173,11 @@ the Registrar may appoint an auditor.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
-- Subsection (2) was substituted, as from 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 196(1A): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 196(2): substituted, on 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 196(3): substituted, on 20 April 2010, by [section 4(1)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
-- Subsections (3A) and (3B) were inserted, as from 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) Building Societies Amendment Act 2004 (2004 No 24).
+- Section 196(3A): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 196(3B): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 196(8): repealed, on 20 April 2010, by [section 4(2)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
 
 </details>
@@ -4209,7 +4190,7 @@ If, by virtue of [section 10A](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Section 196A was inserted, as from 18 June 2007, by [section 6](../2006/62-companies-amendment-act-no-2-2006.md#DLM392159) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 196A: inserted, on 18 June 2007, by [section 6](../2006/62-companies-amendment-act-no-2-2006.md#DLM392159) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4221,12 +4202,12 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 - (a) if the auditor is appointed at a meeting of the company, by the company at the meeting or in such manner as the company determines at the meeting:
 - (b) if the auditor is appointed by the directors, by the directors:
-- (c) if the auditor is appointed by the Registrar, by the Registrar.
+- (c) if the auditor is appointed by the Registrar, by the Registrar:
 - (d) if the auditor is the Auditor-General, in accordance with the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was inserted, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Section 197(d): added, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -4236,7 +4217,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 (1) A partnership may be appointed by the firm name to be the auditor of a company if all or some of the partners are persons who are qualified to be appointed as auditors of the company.
 
-(2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, notwithstanding [section 199](#DLM320887) of this Act, to be the appointment of all the persons who are partners in the firm from time to time.
+(2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, notwithstanding [section 199](#DLM320887), to be the appointment of all the persons who are partners in the firm from time to time.
 
 (3) Where a partnership that includes persons who are not qualified to be appointed as auditors of a company is appointed as auditor of a company, the persons who are not qualified to be appointed as auditors must not act as auditors of the company.
 
@@ -4252,9 +4233,9 @@ The fees and expenses of an auditor of a company shall be fixed,—
 - (b) *\[Repealed\]*
 - (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
   - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this section by the Registrar; and
-  - (ii) the person is eligible to act as an auditor in the country, state, or territory in which the association is constituted; or
-- (d) the person, not being a person to whom paragraph (c) of this subsection applies, is—
-  - (i) eligible to act as an auditor in a country, state, or territory outside New Zealand; and
+  - (ii) the person is eligible to act as an auditor in the country, State, or territory in which the association is constituted; or
+- (d) the person, not being a person to whom paragraph (c) applies, is—
+  - (i) eligible to act as an auditor in a country, State, or territory outside New Zealand; and
   - (ii) approved for the time being for the purposes of this section by the Registrar by notice in the *Gazette*.
 
 (2) None of the following persons may be appointed or act as auditor of a company:
@@ -4263,18 +4244,16 @@ The fees and expenses of an auditor of a company shall be fixed,—
 - (b) a person who is a partner, or in the employment, of a director or employee of the company:
 - (c) a liquidator or a person who is a receiver in respect of the property of the company:
 - (d) a body corporate:
-- (e) a person who, by virtue of paragraph (a) or paragraph (b) of this subsection, may not be appointed or act as auditor of a related company.
+- (e) a person who, by virtue of paragraph (a) or paragraph (b), may not be appointed or act as auditor of a related company.
 
 1955 No 63 s 165
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 16 September 1996, by section 4 Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Subsection (1)(a) was substituted, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 199(1): substituted, on 16 September 1996, by section 4(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 199(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 199(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Subsection (1)(b) was repealed, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
-- The original subsection (1)(c) was substituted, as from 1 July 1994, by section 24 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- The original subsection (1)(c) was further substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 199(1)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -4282,11 +4261,11 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 #### 200 Automatic reappointment
 
-(1) An auditor of a company, other than an auditor appointed under [section 201(1)](#DLM320894) of this Act, is automatically reappointed at an annual meeting of the company unless—
+(1) An auditor of a company, other than an auditor appointed under [section 201(1)](#DLM320894), is automatically reappointed at an annual meeting of the company unless—
 
 - (a) the auditor is not qualified for appointment; or
 - (b) the company passes a resolution at the meeting appointing another person to replace him or her as auditor; or
-- (c) the company passes a resolution under [section 196(2)](#DLM320877) of this Act that no auditor be appointed; or
+- (c) the company passes a resolution under [section 196(2)](#DLM320877)  that no auditor be appointed; or
 - (d) the auditor has given notice to the company that he or she does not wish to be reappointed.
 
 (2) An auditor is not automatically reappointed if the person who it is proposed will replace him or her dies, or is, or becomes incapable of, or disqualified from, appointment.
@@ -4299,11 +4278,11 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 (1) The first auditor of a company may be appointed by the directors of the company before the first annual meeting, and, if so appointed, holds office until the conclusion of that meeting.
 
-(2) If the directors do not appoint an auditor under subsection (1) of this section, the company must appoint the first auditor at a meeting of the company.
+(2) If the directors do not appoint an auditor under subsection (1), the company must appoint the first auditor at a meeting of the company.
 
 (3) Neither the directors nor the company need appoint an auditor in accordance with this section if a unanimous resolution is passed by the company that no auditor be appointed. Such a resolution ceases to have effect at the commencement of the first annual meeting.
 
-(4) Nothing in subsection (3) of this section applies to a company referred to in [section 196(3)](#DLM320877) of this Act.
+(4) Nothing in subsection (3) applies to a company referred to in [section 196(3)](#DLM320877).
 
 1955 No 63 s 163(4)
 
@@ -4333,8 +4312,8 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 203 was amended, as from 15 April 2004, by [section 11(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “or resigning”.
-- Subsection (1) was substituted, as from 15 April 2004, by [section 11(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 203 heading: amended, on 15 April 2004, by [section 11(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 203(1): substituted, on 15 April 2004, by [section 11(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -4342,7 +4321,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 #### 204 Auditor to avoid conflict of interest
 
-An auditor of a company must ensure, in carrying out the duties of an auditor under this Part of this Act, that his or her judgment is not impaired by reason of any relationship with or interest in the company or any of its subsidiaries.
+An auditor of a company must ensure, in carrying out the duties of an auditor under this Part, that his or her judgment is not impaired by reason of any relationship with or interest in the company or any of its subsidiaries.
 
 <a id="DLM321100"></a>
 
@@ -4362,11 +4341,11 @@ An auditor of a company must ensure, in carrying out the duties of an auditor un
 
 (2) An auditor of a company is entitled to require from a director or employee of the company such information and explanations as he or she thinks necessary for the performance of his or her duties as auditor.
 
-(3) If the board of a company fails to comply with subsection (1) of this section, every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(3) If the board of a company fails to comply with subsection (1), every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
-(4) A director or employee who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(4) A director or employee who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
-(5) It is a defence to an employee charged with an offence against subsection (4) of this section if he or she proves that—
+(5) It is a defence to an employee charged with an offence against subsection (4) if he or she proves that—
 
 - (a) he or she did not have the information required in his or her possession or under his or her control; or
 - (b) by reason of the position occupied by him or her or the duties assigned to him or her, he or she was unable to give the explanations required,—
@@ -4385,7 +4364,7 @@ as the case may be.
 - (b) receives the notices and communications that a shareholder is entitled to receive relating to a meeting of shareholders; and
 - (c) may be heard at a meeting of shareholders which he or she attends on any part of the business of the meeting which concerns him or her as auditor.
 
-(2) If the board of a company fails to comply with subsection (1) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(2) If the board of a company fails to comply with subsection (1), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 s 166(4)
 
@@ -4399,15 +4378,15 @@ as the case may be.
 
 #### 208 Obligation to prepare annual report
 
-(1) Subject to subsection (2) of this section, the board of every company must, within 5 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
+(1) Subject to subsection (2), the board of every company must, within 5 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
 
-(2) The board of an exempt company to which [section 120(1)(b)(i)](#DLM320614) of this Act applies, must, within 9 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
+(2) The board of an exempt company to which [section 120(1)(b)(i)](#DLM320614)  applies, must, within 9 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
 
-(3) If the board of a company fails to comply with subsection (1) or subsection (2) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(3) If the board of a company fails to comply with subsection (1) or subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Section 208 was substituted, as from 2 September 1996, by section 5 Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 208: substituted, on 2 September 1996, by section 5 of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
 
 </details>
 
@@ -4453,9 +4432,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 April 2004, by [section 12(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244136) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting “Subject to section 212” for “Subject to subsection (2) of this section”.
-- Subsection (2) was repealed, as from 15 April 2004, by [section 12(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244136) Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 209 was substituted, as from 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 209: substituted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4482,7 +4459,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Sections 209A and 209B were inserted, as from 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 209A: inserted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4504,7 +4481,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Sections 209A and 209B were inserted, as from 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 209B: inserted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4514,8 +4491,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 210 was substituted, as from 15 April 2004, by [section 13](../2004/24-companies-amendment-act-no-2-2004.md#DLM244137) Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 210 was repealed, as from 18 June 2007, by [section 8](../2006/62-companies-amendment-act-no-2-2006.md#DLM392165) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 210: repealed, on 18 June 2007, by [section 8](../2006/62-companies-amendment-act-no-2-2006.md#DLM392165) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4525,13 +4501,13 @@ as the case may be.
 
 #### 211 Contents of annual report
 
-(1) Every annual report for a company must be in writing and be dated and, subject to subsection (3) of this section, must—
+(1) Every annual report for a company must be in writing and be dated and, subject to subsection (3), must—
 
 - (a) describe, so far as the board believes is material for the shareholders to have an appreciation of the state of the company's affairs and will not be harmful to the business of the company or of any of its subsidiaries, any change during the accounting period in—
   - (i) the nature of the business of the company or any of its subsidiaries; or
   - (ii) the classes of business in which the company has an interest, whether as a shareholder of another company or otherwise; and
 - (b) include financial statements for the accounting period completed and signed in accordance with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and any group financial statements for the accounting period completed and signed in accordance with [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
-- (c) where an auditor's report is required under [Part 11](#DLM320872) of this Act in relation to the financial statements or group financial statements, as the case may be, included in the report, include that auditor's report; and
+- (c) where an auditor's report is required under [Part 11](#DLM320872)  in relation to the financial statements or group financial statements, as the case may be, included in the report, include that auditor's report; and
 - (d) *\[Repealed\]*
 - (e) state particulars of entries in the interests register made during the accounting period; and
 - (f) state, in respect of each director or former director of the company, the total of the remuneration and the value of other benefits received by that director or former director from the company during the accounting period; and
@@ -4539,9 +4515,9 @@ as the case may be.
 - (h) state the total amount of donations made by the company during the accounting period; and
 - (i) state the names of the persons holding office as directors of the company as at the end of the accounting period and the names of any persons who ceased to hold office as directors of the company during the accounting period; and
 - (j) state the amounts payable by the company to the person or firm holding office as auditor of the company as audit fees and, as a separate item, fees payable by the company for other services provided by that person or firm; and
-- (k) be signed on behalf of the board by 2 directors of the company or, if the company has only one director, by that director.
+- (k) be signed on behalf of the board by 2 directors of the company or, if the company has only 1 director, by that director.
 
-(2) A company that is required to include group financial statements in its annual report must include, in relation to its subsidiaries, the information specified in paragraphs (e) to (j) of subsection (1) of this section.
+(2) A company that is required to include group financial statements in its annual report must include, in relation to its subsidiaries, the information specified in paragraphs (e) to (j) of subsection (1).
 
 (3) The annual report of a company need not comply with any of paragraphs (a), and (e) to (j) of subsection (1), and subsection (2) if all shareholders agree that the report need not do so.
 
@@ -4549,18 +4525,19 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1994, by section 25 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “(3)” for the expression “(2)”.
-- Subsection (1)(d) was repealed, as from 3 June 1998, by [section 6(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426275) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (1)(f) was amended, as from 3 June 1998, by [section 6(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426275) Companies Amendment Act 1998 (1998 No 31) by inserting the words “from the company”.
-- Subsection (1)(h) was amended, as from 3 June 1998, by [section 6(1)(c)](../1998/31-companies-amendment-act-1998.md#DLM426275) Companies Amendment Act 1998 (1998 No 31) by omitting the words “and any subsidiary”.
-- Subsection (2) was amended, as from 3 June 1998, by [section 6(2)](../1998/31-companies-amendment-act-1998.md#DLM426275) Companies Amendment Act 1998 (1998 No 31) by substituting the expression “(e)” for the expression “(d)”.
-- Subsection (3) was substituted, and subsection (4) was inserted, as from 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) Companies Amendment Act 1998 (1998 No 31).
+- Section 211(1): amended, on 1 July 1994, by section 25 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 211(1)(d): repealed, on 3 June 1998, by [section 6(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(1)(f): amended, on 3 June 1998, by [section 6(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(1)(h): amended, on 3 June 1998, by [section 6(1)(c)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(2): amended, on 3 June 1998, by [section 6(2)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(3): substituted, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(4): added, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
 <a id="DLM321125"></a>
 
-#### 211A Obligations to prepare and make available annual reports or financial statements do not apply to nonactive companies
+#### 211A Obligations to prepare and make available annual reports or financial statements do not apply to non-active companies
 
 If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the directors of a company are not required to comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act in respect of an accounting period, the board of the company is not required to—
 
@@ -4569,7 +4546,7 @@ If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <details><summary>Amendment history</summary>
 
-- Section 211A was inserted, as from 18 June 2007, by [section 9](../2006/62-companies-amendment-act-no-2-2006.md#DLM392166) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 211A: inserted, on 18 June 2007, by [section 9](../2006/62-companies-amendment-act-no-2-2006.md#DLM392166) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4586,8 +4563,8 @@ If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <details><summary>Amendment history</summary>
 
-- Section 212 was amended, as from 18 June 2007, by [section 10(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) Companies Amendment Act (No 2) 2006 (2006 No 62) by substituting “A” for “Subject to section 210, a”. *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Subsection (2) was inserted, as from 18 June 2007, by [section 10(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 212: amended, on 18 June 2007, by [section 10(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 212(2): added, on 18 June 2007, by [section 10(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4601,17 +4578,17 @@ Subject to the constitution of a company, the failure to send an annual report, 
 
 #### 214 Annual return
 
-(1) The board of a company must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the company for the purpose, an annual return in the prescribed form or in a form the use of which by the company has been approved by the Registrar pursuant to subsection (8) of this section, or as near to it as circumstances allow, and containing as much of the information specified in [Schedule 4](#DLM323519) to this Act as is prescribed.
+(1) The board of a company must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the company for the purpose, an annual return in the prescribed form or in a form the use of which by the company has been approved by the Registrar pursuant to subsection (8), or as near to it as circumstances allow, and containing as much of the information specified in [Schedule 4](#DLM323519) as is prescribed.
 
 (2) The annual return must be dated as at a day within the month during which the return is required to be delivered to the Registrar and the information required to be contained in it must be compiled as at that date.
 
 (3) The annual return must be signed by a director of the company or by a solicitor or chartered accountant authorised for that purpose.
 
-(4) On registration of a company under [Part 2](#DLM320106) of this Act, the Registrar must allocate a month to the company for the purposes of this section.
+(4) On registration of a company under [Part 2](#DLM320106), the Registrar must allocate a month to the company for the purposes of this section.
 
-(5) The Registrar may, by written notice to a company, alter the month allocated to the company under subsection (4) of this section.
+(5) The Registrar may, by written notice to a company, alter the month allocated to the company under subsection (4).
 
-(6) Notwithstanding subsection (1) of this section,—
+(6) Notwithstanding subsection (1),—
 
 - (a) a company need not make an annual return in the calendar year of its registration:
 - (b) a subsidiary may, with the written approval of the Registrar, make an annual return during the month allocated to its holding company instead of during the month allocated to it.
@@ -4620,9 +4597,9 @@ Subject to the constitution of a company, the failure to send an annual report, 
 
 (8) The Registrar may, on the application of any person, approve the use, by such company or companies as the Registrar may specify, of a form of annual return different from that prescribed, and may at any time, revoke, in whole or in part, any such approval.
 
-(9) An annual return in a form approved under subsection (8) of this section must contain all the prescribed information.
+(9) An annual return in a form approved under subsection (8) must contain all the prescribed information.
 
-(10) If the board of a company fails to comply with subsection (1) or subsection (2) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(10) If the board of a company fails to comply with subsection (1) or subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 ss 130, 131, 132; 1975 No 137 s 13; 1982 No 152 ss 8, 9, 10
 
@@ -4640,7 +4617,7 @@ that is different from the address of the registered office, the address for ser
 
 <details><summary>Amendment history</summary>
 
-- Section 214A was inserted, as from 3 June 1998, by [section 7](../1998/31-companies-amendment-act-1998.md#DLM426276) Companies Amendment Act 1998 (1998 No 31).
+- Section 214A: inserted, on 3 June 1998, by [section 7](../1998/31-companies-amendment-act-1998.md#DLM426276) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -4650,7 +4627,7 @@ that is different from the address of the registered office, the address for ser
 
 #### 215 Public inspection of company records
 
-(1) A company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139) of this Act by a person who serves written notice of intention to inspect on the company:
+(1) A company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139)  by a person who serves written notice of intention to inspect on the company:
 
 - (a) the certificate of incorporation or registration of the company:
 - (b) the constitution of the company, if it has one:
@@ -4658,30 +4635,30 @@ that is different from the address of the registered office, the address for ser
 - (d) the full names and residential addresses of the directors:
 - (e) the registered office and address for service of the company.
 
-(2) If a company fails to comply with subsection (1) of this section,—
+(2) If a company fails to comply with subsection (1),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM321137"></a>
 
 #### 216 Inspection of company records by shareholders
 
-(1) In addition to the records available for public inspection, a company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139) of this Act by a shareholder of the company, or by a person authorised in writing by a shareholder for the purpose, who serves written notice of intention to inspect on the company:
+(1) In addition to the records available for public inspection, a company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139)  by a shareholder of the company, or by a person authorised in writing by a shareholder for the purpose, who serves written notice of intention to inspect on the company:
 
 - (a) minutes of all meetings and resolutions of shareholders:
 - (b) copies of written communications to all shareholders or to all holders of a class of shares during the preceding 10 years, including annual reports, financial statements, summary financial statements (if any), and group financial statements:
 - (c) certificates given by directors under this Act:
 - (d) the interests register of the company.
 
-(2) If a company fails to comply with subsection (1) of this section,—
+(2) If a company fails to comply with subsection (1),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of a company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of a company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 15 April 2004, by [section 14](../2004/24-companies-amendment-act-no-2-2004.md#DLM244139) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “summary financial statements (if any),” after the words “financial statements,”.
+- Section 216(1)(b): amended, on 15 April 2004, by [section 14](../2004/24-companies-amendment-act-no-2-2004.md#DLM244139) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -4689,7 +4666,7 @@ that is different from the address of the registered office, the address for ser
 
 #### 217 Manner of inspection
 
-(1) Documents which may be inspected under [section 215](#DLM321136) or [section 216](#DLM321137) of this Act must be available for inspection at the place at which the company's records are kept between the hours of 9.00 am and 5.00 pm on each working day during the inspection period.
+(1) Documents which may be inspected under [section 215](#DLM321136) or [section 216](#DLM321137) must be available for inspection at the place at which the company's records are kept between the hours of 9 am and 5 pm on each working day during the inspection period.
 
 (2) In this section, the term **inspection period** means the period commencing on the third working day after the day on which notice of intention to inspect is served on the company by the person or shareholder concerned and ending with the eighth working day after the day of service.
 
@@ -4697,15 +4674,15 @@ that is different from the address of the registered office, the address for ser
 
 #### 218 Copies of documents
 
-(1) A person may require a copy of, or extract from, a document which is available for inspection by him or her under [section 215](#DLM321136) or [section 216](#DLM321137) of this Act to be sent to him or her—
+(1) A person may require a copy of, or extract from, a document which is available for inspection by him or her under [section 215](#DLM321136) or [section 216](#DLM321137) to be sent to him or her—
 
 - (a) within 5 working days after he or she has made a request in writing for the copy or extract; and
 - (b) if he or she has paid a reasonable copying and administration fee prescribed by the company.
 
-(2) If a company fails to provide a copy of, or extract from, a document in accordance with a request under subsection (1) of this section,—
+(2) If a company fails to provide a copy of, or extract from, a document in accordance with a request under subsection (1),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
 
 <a id="DLM321142"></a>
 
@@ -4729,10 +4706,10 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 - (d) the address for service of the amalgamated company:
 - (e) the share structure of the amalgamated company, specifying—
   - (i) the number of shares of the company:
-  - (ii) the rights, privileges, limitations, and conditions attached to each share of the company, if different from those set out in [section 36](#DLM320143) of this Act:
+  - (ii) the rights, privileges, limitations, and conditions attached to each share of the company, if different from those set out in [section 36](#DLM320143):
 - (f) the manner in which the shares of each amalgamating company are to be converted into shares of the amalgamated company:
 - (g) if shares of an amalgamating company are not to be converted into shares of the amalgamated company, the consideration that the holders of those shares are to receive instead of shares of the amalgamated company:
-- (h) any payment to be made to a shareholder or director of an amalgamating company, other than a payment of the kind described in paragraph (g) of this subsection:
+- (h) any payment to be made to a shareholder or director of an amalgamating company, other than a payment of the kind described in paragraph (g):
 - (i) details of any arrangement necessary to complete the amalgamation and to provide for the subsequent management and operation of the amalgamated company.
 
 (2) An amalgamation proposal may specify the date on which the amalgamation is intended to become effective.
@@ -4751,7 +4728,7 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 - (a) in its opinion the amalgamation is in the best interest of the company; and
 - (b) it is satisfied on reasonable grounds that the amalgamated company will, immediately after the amalgamation becomes effective, satisfy the solvency test.
 
-(2) The directors who vote in favour of a resolution required by subsection (1) of this section must sign a certificate stating that, in their opinion, the conditions set out in that subsection are satisfied, and the grounds for that opinion.
+(2) The directors who vote in favour of a resolution required by subsection (1) must sign a certificate stating that, in their opinion, the conditions set out in that subsection are satisfied, and the grounds for that opinion.
 
 (3) The board of each amalgamating company must send to each shareholder of the company, not less than 20 working days before the amalgamation is proposed to take effect,—
 
@@ -4759,7 +4736,7 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 - (b) copies of the certificates given by the directors of each board:
 - (c) a summary of the principal provisions of the constitution of the amalgamated company, if it has one:
 - (d) a statement that a copy of the constitution of the amalgamated company will be supplied to any shareholder who requests it:
-- (e) a statement setting out the rights of shareholders under [section 110](#DLM320496) of this Act:
+- (e) a statement setting out the rights of shareholders under [section 110](#DLM320496):
 - (f) a statement of any material interests of the directors in the proposal, whether in that capacity or otherwise:
 - (g) such further information and explanation as may be necessary to enable a reasonable shareholder to understand the nature and implications for the company and its shareholders of the proposed amalgamation.
 
@@ -4772,16 +4749,16 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 
 (5) The amalgamation proposal must be approved—
 
-- (a) by the shareholders of each amalgamating company, in accordance with [section 106](#DLM320483) of this Act; and
+- (a) by the shareholders of each amalgamating company, in accordance with [section 106](#DLM320483); and
 - (b) if a provision in the amalgamation proposal would, if contained in an amendment to an amalgamating company's constitution or otherwise proposed in relation to that company, require the approval of an interest group, by a special resolution of that interest group.
 
-(6) A director who fails to comply with subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(6) A director who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <a id="DLM321146"></a>
 
 #### 222 Short form amalgamation
 
-(1) A company and 1 or more other companies that is or that are directly or indirectly wholly owned by it may amalgamate and continue as 1 company (being the company first referred to) without complying with [section 220](#DLM321144) and [section 221](#DLM321145) of this Act if—
+(1) A company and 1 or more other companies that is or that are directly or indirectly wholly owned by it may amalgamate and continue as 1 company (being the company first referred to) without complying with [section 220](#DLM321144) and [section 221](#DLM321145) if—
 
 - (a) the amalgamation is approved by a resolution of the board of each amalgamating company; and
 - (b) each resolution provides that—
@@ -4790,11 +4767,11 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
   - (iii) the board is satisfied on reasonable grounds that the amalgamated company will, immediately after the amalgamation becomes effective, satisfy the solvency test; and
   - (iv) the person or persons named in the resolution will be the director or directors of the amalgamated company.
 
-(2) Two or more companies, each of which is directly or indirectly wholly owned by the same person, may amalgamate and continue as 1 company without complying with [section 220](#DLM321144) or [section 221](#DLM321145) of this Act if—
+(2) Two or more companies, each of which is directly or indirectly wholly owned by the same person, may amalgamate and continue as 1 company without complying with [section 220](#DLM321144) or [section 221](#DLM321145) if—
 
 - (a) the amalgamation is approved by a resolution of the board of each amalgamating company; and
 - (b) each resolution provides that—
-  - (i) the shares of all but one of the amalgamating companies will be cancelled without payment or other consideration; and
+  - (i) the shares of all but 1 of the amalgamating companies will be cancelled without payment or other consideration; and
   - (ii) the constitution of the amalgamated company, if it has one, will be the same as the constitution of the amalgamating company whose shares are not cancelled, if it has one; and
   - (iii) the board is satisfied on reasonable grounds that the amalgamated company will, immediately after the amalgamation becomes effective, satisfy the solvency test; and
   - (iv) the person or persons named in the resolution will be the director or directors of the amalgamated company.
@@ -4803,16 +4780,18 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 
 (4) The resolutions approving an amalgamation under this section, taken together, shall be deemed to constitute an amalgamation proposal that has been approved.
 
-(5) The directors who vote in favour of a resolution required by subsection (1) or subsection (2) of this section, as the case may be, must sign a certificate stating that, in their opinion, the condition set out in subsection (1)(b)(iii) or subsection (2)(b)(iii) is satisfied, and the grounds for that opinion.
+(5) The directors who vote in favour of a resolution required by subsection (1) or subsection (2), as the case may be, must sign a certificate stating that, in their opinion, the condition set out in subsection (1)(b)(iii) or subsection (2)(b)(iii) is satisfied, and the grounds for that opinion.
 
-(6) A director who fails to comply with subsection (5) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(6) A director who fails to comply with subsection (5) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b)(iii) was amended by inserting the expression “; and”, and subsection (1)(b)(iv) was inserted, as from 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (2) was amended, as from 3 June 1998, by [section 8](../1998/31-companies-amendment-act-1998.md#DLM426277) Companies Amendment Act 1998 (1998 No 31) by substituting the word “person” for the word “company”.
-- Subsection (2)(b)(iii) was amended by inserting the expression “; and”, and subsection (2)(b)(iv) was inserted, as from 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (5) was amended, as from 30 June 1997, by [section 16(3)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “condition set out in subsection (1)(b)(iii) or subsection (2)(b)(iii) is” for the words “conditions set out in subsection (1) or subsection (2) are”.
+- Section 222(1)(b)(iii): amended, on 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(1)(b)(iv): added, on 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(2): amended, on 3 June 1998, by [section 8](../1998/31-companies-amendment-act-1998.md#DLM426277) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 222(2)(b)(iii): amended, on 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(2)(b)(iv): added, on 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(5): amended, on 30 June 1997, by [section 16(3)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -4823,7 +4802,7 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 For the purpose of effecting an amalgamation the following documents must be delivered to the Registrar for registration:
 
 - (a) the approved amalgamation proposal; and
-- (b) any certificates required under [section 221(2)](#DLM321145) or [section 222(5)](#DLM321146) of this Act; and
+- (b) any certificates required under [section 221(2)](#DLM321145) or [section 222(5)](#DLM321146); and
 - (c) a certificate signed by the board of each amalgamating company stating that the amalgamation has been approved in accordance with this Act and the constitution of the company, if it has one; and
 - (d) if the amalgamated company is a new company or the amalgamation proposal provides for a change of the name of the amalgamated company, a copy of the notice reserving the name of the company; and
 - (e) a certificate signed by the board, or proposed board, of the amalgamated company stating that, where the proportion of the claims of creditors of the amalgamated company in relation to the value of the assets of the company is greater than the proportion of the claims of creditors of an amalgamating company in relation to the value of the assets of that amalgamating company, no creditor will be prejudiced by that fact; and
@@ -4833,7 +4812,7 @@ For the purpose of effecting an amalgamation the following documents must be del
 
 #### 224 Certificate of amalgamation
 
-(1) Forthwith after receipt of the documents required under [section 223](#DLM321151) of this Act, the Registrar must,—
+(1) Forthwith after receipt of the documents required under [section 223](#DLM321151), the Registrar must,—
 
 - (a) if the amalgamated company is the same as one of the amalgamating companies, issue a certificate of amalgamation; or
 - (b) if the amalgamated company is a new company,—
@@ -4844,8 +4823,8 @@ For the purpose of effecting an amalgamation the following documents must be del
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 July 1994, by section 26(1) Companies Act 1993 Amendment Act 1994 (1994 No 6) by omitting the words “in the prescribed form”.
-- Subsection (1)(b)(ii) was substituted, as from 1 July 1994, by section 26(2) Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 224(1)(a): amended, on 1 July 1994, by section 26(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 224(1)(b)(ii): substituted, on 1 July 1994, by section 26(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -4874,33 +4853,33 @@ On the date shown in a certificate of amalgamation,—
 
 - (a) executed or purporting to be executed by the amalgamated company; and
 - (b) relating to any property held immediately before the amalgamation by an amalgamating company; and
-- (c) stating that that property has become the property of the amalgamated company by virtue of this Part of this Act—
+- (c) stating that that property has become the property of the amalgamated company by virtue of this Part—
 
 shall, in the absence of evidence to the contrary, be sufficient evidence that the property has become the property of the amalgamated company.
 
-(3) Without limiting subsection (1) or subsection (2) of this section, where any security issued by any person or any rights or interests in property of any person become, by virtue of this Part of this Act, the property of an amalgamated company, that person, on presentation of a certificate signed on behalf of the board of the amalgamated company, stating that that security or any such rights or interests have, by virtue of this Part of this Act, become the property of the amalgamated company, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register the amalgamated company as the holder of that security or as the person entitled to such rights or interests, as the case may be.
+(3) Without limiting subsection (1) or subsection (2), where any security issued by any person or any rights or interests in property of any person become, by virtue of this Part, the property of an amalgamated company, that person, on presentation of a certificate signed on behalf of the board of the amalgamated company, stating that that security or any such rights or interests have, by virtue of this Part, become the property of the amalgamated company, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register the amalgamated company as the holder of that security or as the person entitled to such rights or interests, as the case may be.
 
-(4) In subsection (3) of this section, **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(4) In subsection (3), **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
-(5) Except as provided in this section, nothing in this Part of this Act derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(5) Except as provided in this section, nothing in this Part derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 225A was inserted, as from 1 July 1994, by section 27 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 225A: inserted, on 1 July 1994, by section 27 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
 <a id="DLM321159"></a>
 
-#### 226 Powers of Court in other cases
+#### 226 Powers of court in other cases
 
-(1) If the Court is satisfied that giving effect to an amalgamation proposal would unfairly prejudice a shareholder or creditor of an amalgamating company or a person to whom an amalgamating company is under an obligation, it may, on the application, made at any time before the date on which the amalgamation becomes effective, of that person, make any order it thinks fit in relation to the proposal, and may, without limiting the generality of this subsection, make an order—
+(1) If the court is satisfied that giving effect to an amalgamation proposal would unfairly prejudice a shareholder or creditor of an amalgamating company or a person to whom an amalgamating company is under an obligation, it may, on the application, made at any time before the date on which the amalgamation becomes effective, of that person, make any order it thinks fit in relation to the proposal, and may, without limiting the generality of this subsection, make an order—
 
 - (a) directing that effect must not be given to the proposal:
 - (b) modifying the proposal in such manner as may be specified in the order:
 - (c) directing the company or its board to reconsider the proposal or any part of it.
 
-(2) An order may be made under subsection (1) of this section on such conditions as the Court thinks fit.
+(2) An order may be made under subsection (1) on such conditions as the court thinks fit.
 
 <a id="DLM321160"></a>
 
@@ -4910,7 +4889,7 @@ shall, in the absence of evidence to the contrary, be sufficient evidence that t
 
 #### 227 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **company** includes an overseas company registered under [Part 18](#DLM322860)
 
@@ -4922,20 +4901,15 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **creditor** includes—
 
-- (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) of this Act that a debt is owing to that person by the company; and
+- (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and
 - (b) a secured creditor
 
-<details><summary>Amendment history</summary>
-
-- Creditor: this definition was substituted, as from 1 July 1994, by section 28 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-
-</details>
-
-**proponent** means a person referred to in [section 228](#DLM321171) of this Act who proposed a compromise in accordance with this Part.
+**proponent** means a person referred to in [section 228](#DLM321171) who proposed a compromise in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 227 **company**: inserted, on 1 November 2007, by [section 5](../2006/56-companies-amendment-act-2006.md#DLM387959) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 227 **creditor**: substituted, on 1 July 1994, by section 28 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -4943,14 +4917,14 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 228 Compromise proposal
 
-(1) Any of the following persons may propose a compromise under this Part of this Act if that person has reason to believe that a company is or will be unable to pay its debts within the meaning of [section 287](#DLM321967) of this Act—
+(1) Any of the following persons may propose a compromise under this Part if that person has reason to believe that a company is or will be unable to pay its debts within the meaning of [section 287](#DLM321967)—
 
 - (a) the board of directors of the company:
 - (b) a receiver appointed in relation to the whole or substantially the whole of the assets and undertaking of the company:
 - (c) a liquidator of the company:
-- (d) with the leave of the Court, any creditor or shareholder of the company.
+- (d) with the leave of the court, any creditor or shareholder of the company.
 
-(2) Where the Court grants leave to a creditor or shareholder under subsection (1)(d) of this section, the Court may make an order directing the company to supply to the creditor or shareholder, within such time as may be specified, a list of the names and addresses of the company's creditors showing the amounts owed to each of them or such other information as may be specified to enable the creditor or shareholder to propose a compromise.
+(2) Where the court grants leave to a creditor or shareholder under subsection (1)(d), the court may make an order directing the company to supply to the creditor or shareholder, within such time as may be specified, a list of the names and addresses of the company's creditors showing the amounts owed to each of them or such other information as may be specified to enable the creditor or shareholder to propose a compromise.
 
 <a id="DLM321172"></a>
 
@@ -4963,31 +4937,31 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (2) The proponent must give to each known creditor, the company, any receiver or liquidator, and deliver to the Registrar for registration,—
 
-- (a) notice in accordance with [Schedule 5](#DLM323523) to this Act of the intention to hold a meeting of creditors, or any 2 or more classes of creditors, for the purpose of voting on the resolution; and
+- (a) notice in accordance with [Schedule 5](#DLM323523) of the intention to hold a meeting of creditors, or any 2 or more classes of creditors, for the purpose of voting on the resolution; and
 - (b) a statement—
   - (i) containing the name and address of the proponent and the capacity in which the proponent is acting; and
   - (ii) containing the address and telephone number to which inquiries may be directed during normal business hours; and
   - (iii) setting out the terms of the proposed compromise and the reasons for it; and
   - (iv) setting out the reasonably foreseeable consequences for creditors of the company of the compromise being approved; and
   - (v) setting out the extent of any interest of a director in the proposed compromise; and
-  - (vi) explaining that the proposed compromise and any amendment to it proposed at a meeting of creditors or any classes of creditors will be binding on all creditors, or on all creditors of that class, if approved in accordance with [section 230](#DLM321173) of this Act; and
+  - (vi) explaining that the proposed compromise and any amendment to it proposed at a meeting of creditors or any classes of creditors will be binding on all creditors, or on all creditors of that class, if approved in accordance with [section 230](#DLM321173); and
   - (vii) containing details of any procedure proposed as part of the proposed compromise for varying the compromise following its approval; and
-- (c) a copy of the list or lists of creditors referred to in subsection (1) of this section.
+- (c) a copy of the list or lists of creditors referred to in subsection (1).
 
 <a id="DLM321173"></a>
 
 #### 230 Effect of compromise
 
-(1) A compromise, including any amendment proposed at the meeting, is approved by creditors, or a class of creditors, if, at a meeting of creditors or that class of creditors conducted in accordance with [Schedule 5](#DLM323523) to this Act, the compromise, including any amendment, is adopted in accordance with [clause 5](#DLM323294) of that Schedule.
+(1) A compromise, including any amendment proposed at the meeting, is approved by creditors, or a class of creditors, if, at a meeting of creditors or that class of creditors conducted in accordance with [Schedule 5](#DLM323523), the compromise, including any amendment, is adopted in accordance with [clause 5](#DLM323294) of that schedule.
 
-(2) A compromise, including any amendment, approved by creditors or a class of creditors of a company in accordance with this Part of this Act is binding on the company and on—
+(2) A compromise, including any amendment, approved by creditors or a class of creditors of a company in accordance with this Part is binding on the company and on—
 
 - (a) all creditors; or
-- (b) if there is more than one class of creditors, on all creditors of that class—
+- (b) if there is more than 1 class of creditors, on all creditors of that class—
 
-to whom notice of the proposal was given under [section 229](#DLM321172) of this Act.
+to whom notice of the proposal was given under [section 229](#DLM321172).
 
-(3) If a resolution proposing a compromise, including any amendment, is put to the vote of more than one class of creditors, it is to be presumed, unless the contrary is expressly stated in the resolution, that the approval of the compromise, including any amendment, by each class is conditional on the approval of the compromise, including any amendment, by every other class voting on the resolution.
+(3) If a resolution proposing a compromise, including any amendment, is put to the vote of more than 1 class of creditors, it is to be presumed, unless the contrary is expressly stated in the resolution, that the approval of the compromise, including any amendment, by each class is conditional on the approval of the compromise, including any amendment, by every other class voting on the resolution.
 
 (4) The proponent must give written notice of the result of the voting to each known creditor, the company, any receiver or liquidator, and the Registrar.
 
@@ -4995,92 +4969,92 @@ to whom notice of the proposal was given under [section 229](#DLM321172) of this
 
 #### 231 Variation of compromise
 
-(1) A compromise approved under [section 230](#DLM321173) of this Act may be varied either—
+(1) A compromise approved under [section 230](#DLM321173) may be varied either—
 
 - (a) in accordance with any procedure for variation incorporated in the compromise as approved; or
-- (b) by the approval of a variation of the compromise in accordance with this Part of this Act which, for that purpose, shall apply with such modifications as may be necessary as if any proposed variation were a proposed compromise.
+- (b) by the approval of a variation of the compromise in accordance with this Part which, for that purpose, shall apply with such modifications as may be necessary as if any proposed variation were a proposed compromise.
 
-(2) The provisions of this Part of this Act shall apply to any compromise that is varied in accordance with this section.
+(2) The provisions of this Part shall apply to any compromise that is varied in accordance with this section.
 
 <a id="DLM321175"></a>
 
-#### 232 Powers of Court
+#### 232 Powers of court
 
-(1) On the application of the proponent or the company, the Court may—
+(1) On the application of the proponent or the company, the court may—
 
-- (a) give directions in relation to a procedural requirement imposed by this Part of this Act, or waive or vary any such requirement, if satisfied that it would be just to do so; or
+- (a) give directions in relation to a procedural requirement imposed by this Part, or waive or vary any such requirement, if satisfied that it would be just to do so; or
 - (b) order that, during a period specified in the order, beginning not earlier than the date on which notice was given of the proposed compromise and ending not later than 10 working days after the date on which notice was given of the result of the voting on it,—
   - (i) proceedings in relation to a debt owing by the company be stayed; or
   - (ii) a creditor refrain from taking any other measure to enforce payment of a debt owing by the company.
 
-(2) Nothing in subsection (1)(b) of this section affects the right of a secured creditor during that period to take possession of, realise, or otherwise deal with, property of the company over which that creditor has a charge.
+(2) Nothing in subsection (1)(b) affects the right of a secured creditor during that period to take possession of, realise, or otherwise deal with, property of the company over which that creditor has a charge.
 
-(3) If the Court is satisfied, on the application of a creditor of a company who was entitled to vote on a compromise that—
+(3) If the court is satisfied, on the application of a creditor of a company who was entitled to vote on a compromise that—
 
-- (a) insufficient notice of the meeting or of the matter required to be notified under [section 229](#DLM321172) of this Act was given to that creditor; or
+- (a) insufficient notice of the meeting or of the matter required to be notified under [section 229](#DLM321172) was given to that creditor; or
 - (b) there was some other material irregularity in obtaining approval of the compromise; or
 - (c) in the case of a creditor who voted against the compromise, the compromise is unfairly prejudicial to that creditor, or to the class of creditors to which that creditor belongs,—
 
-the Court may order that the creditor is not bound by the compromise or make such other order as it thinks fit.
+the court may order that the creditor is not bound by the compromise or make such other order as it thinks fit.
 
-(4) An application under subsection (3) of this section must be made not later than 10 working days after the date on which notice of the result of the voting was given to the creditor.
+(4) An application under subsection (3) must be made not later than 10 working days after the date on which notice of the result of the voting was given to the creditor.
 
 <a id="DLM321176"></a>
 
 #### 233 Effect of compromise in liquidation of company
 
-(1) Where a compromise is approved under [section 230](#DLM321173) of this Act, the Court may, on the application of—
+(1) Where a compromise is approved under [section 230](#DLM321173), the court may, on the application of—
 
 - (a) the company; or
 - (b) a receiver appointed in relation to property of the company; or
-- (c) with the leave of the Court, any creditor or shareholder of the company,—
+- (c) with the leave of the court, any creditor or shareholder of the company,—
 
-make such order as the Court thinks fit with respect to the extent, if any, to which the compromise will, if the company is put into liquidation, continue in effect and be binding on the liquidator of the company.
+make such order as the court thinks fit with respect to the extent, if any, to which the compromise will, if the company is put into liquidation, continue in effect and be binding on the liquidator of the company.
 
-(2) Where a compromise is approved under [section 230](#DLM321173) of this Act and the company is subsequently put into liquidation, the Court may, on the application of—
+(2) Where a compromise is approved under [section 230](#DLM321173) and the company is subsequently put into liquidation, the court may, on the application of—
 
 - (a) the liquidator; or
 - (b) a receiver appointed in relation to property of the company; or
-- (c) with the leave of the Court, any creditor or shareholder of the company,—
+- (c) with the leave of the court, any creditor or shareholder of the company,—
 
-make such order as the Court thinks fit with respect to the extent, if any, to which the compromise will continue in effect and be binding on the liquidator of the company.
+make such order as the court thinks fit with respect to the extent, if any, to which the compromise will continue in effect and be binding on the liquidator of the company.
 
 <a id="DLM321177"></a>
 
 #### 234 Costs of compromise
 
-Unless the Court orders otherwise, the costs incurred in organising and conducting a meeting of creditors for the purpose of voting on a proposed compromise—
+Unless the court orders otherwise, the costs incurred in organising and conducting a meeting of creditors for the purpose of voting on a proposed compromise—
 
 - (a) must be met by the company; or
 - (b) if incurred by a receiver or a liquidator, are a cost of the receivership or liquidation; or
-- (c) if incurred by any other person, are a debt due to that person by the company and, if the company is put into liquidation, are payable in the order of priority specified in [Schedule 7](#DLM323545) to this Act.
+- (c) if incurred by any other person, are a debt due to that person by the company and, if the company is put into liquidation, are payable in the order of priority specified in [Schedule 7](#DLM323545).
 
 <a id="DLM321178"></a>
 
-## Part 15 Approval of arrangements, amalgamations, and compromises by Court
+## Part 15 Approval of arrangements, amalgamations, and compromises by court
 
 <a id="DLM321179"></a>
 
 #### 235 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **arrangement** includes a reorganisation of the share capital of a company by the consolidation of shares of different classes, or by the division of shares into shares of different classes, or by both those methods
 
 **company** means—
 
-- (a) a company within the meaning of [section 2](#DLM319576) of this Act:
+- (a) a company within the meaning of [section 2](#DLM319576):
 - (b) an overseas company that is registered on the overseas register:
 - (c) an association that may be put into liquidation under [section 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
 
 **creditor** includes—
 
-- (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) of this Act that a debt is owing to that person by the company; and
+- (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and
 - (b) a secured creditor.
 
 <details><summary>Amendment history</summary>
 
-- Creditor: this definition was substituted, as from 1 July 1994, by section 29 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 235 **creditor**: substituted, on 1 July 1994, by section 29 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -5088,53 +5062,53 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 236 Approval of arrangements, amalgamations, and compromises
 
-(1) Notwithstanding the provisions of this Act or the constitution of a company, the Court may, on the application of a company or any shareholder or creditor of a company, order that an arrangement or amalgamation or compromise shall be binding on the company and on such other persons or classes of persons as the Court may specify and any such order may be made on such terms and conditions as the Court thinks fit.
+(1) Notwithstanding the provisions of this Act or the constitution of a company, the court may, on the application of a company or any shareholder or creditor of a company, order that an arrangement or amalgamation or compromise shall be binding on the company and on such other persons or classes of persons as the court may specify and any such order may be made on such terms and conditions as the court thinks fit.
 
-(2) Before making an order under subsection (1) of this section, the Court may, on the application of the company or any shareholder or creditor or other person who appears to the Court to be interested, or of its own motion, make any 1 or more of the following orders:
+(2) Before making an order under subsection (1), the court may, on the application of the company or any shareholder or creditor or other person who appears to the court to be interested, or of its own motion, make any 1 or more of the following orders:
 
-- (a) an order that notice of the application, together with such information relating to it as the Court thinks fit, be given in such form and in such manner and to such persons or classes of persons as the Court may specify:
-- (b) an order directing the holding of a meeting or meetings of shareholders or any class of shareholders or creditors or any class of creditors of a company to consider and, if thought fit, to approve, in such manner as the Court may specify, the proposed arrangement or amalgamation or compromise and, for that purpose, may determine the shareholders or creditors that constitute a class of shareholders or creditors of a company:
-- (c) an order requiring that a report on the proposed arrangement or amalgamation or compromise be prepared for the Court by a person specified by the Court and, if the Court thinks fit, be supplied to the shareholders or any class of shareholders or creditors or any class of creditors of a company or to any other person who appears to the Court to be interested:
+- (a) an order that notice of the application, together with such information relating to it as the court thinks fit, be given in such form and in such manner and to such persons or classes of persons as the court may specify:
+- (b) an order directing the holding of a meeting or meetings of shareholders or any class of shareholders or creditors or any class of creditors of a company to consider and, if thought fit, to approve, in such manner as the court may specify, the proposed arrangement or amalgamation or compromise and, for that purpose, may determine the shareholders or creditors that constitute a class of shareholders or creditors of a company:
+- (c) an order requiring that a report on the proposed arrangement or amalgamation or compromise be prepared for the court by a person specified by the court and, if the court thinks fit, be supplied to the shareholders or any class of shareholders or creditors or any class of creditors of a company or to any other person who appears to the court to be interested:
 - (d) an order as to the payment of the costs incurred in the preparation of any such report:
 - (e) an order specifying the persons who shall be entitled to appear and be heard on the application to approve the arrangement or amalgamation or compromise.
 
 (3) An order made under this section has effect on and from the date specified in the order.
 
-(4) Within 10 working days of an order being made by the Court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
+(4) Within 10 working days of an order being made by the court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
 
-(5) If the board of a company fails to comply with subsection (4) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(5) If the board of a company fails to comply with subsection (4), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM321188"></a>
 
 #### 237 Court may make additional orders
 
-(1) Without limiting [section 236](#DLM321187) of this Act, the Court may, for the purpose of giving effect to any arrangement or amalgamation or compromise approved under that section, either by the order approving the arrangement or amalgamation or compromise, or by any subsequent order, provide for, and prescribe terms and conditions relating to,—
+(1) Without limiting [section 236](#DLM321187), the court may, for the purpose of giving effect to any arrangement or amalgamation or compromise approved under that section, either by the order approving the arrangement or amalgamation or compromise, or by any subsequent order, provide for, and prescribe terms and conditions relating to,—
 
 - (a) the transfer or vesting of real or personal property, assets, rights, powers, interests, liabilities, contracts, and engagements:
 - (b) the issue of shares, securities, or policies of any kind:
 - (c) the continuation of legal proceedings:
 - (d) the liquidation of any company:
-- (e) the provisions to be made for persons who voted against the arrangement or amalgamation or compromise at any meeting called in accordance with any order made under subsection (2)(b) of that section or who appeared before the Court in opposition to the application to approve the arrangement or amalgamation or compromise:
+- (e) the provisions to be made for persons who voted against the arrangement or amalgamation or compromise at any meeting called in accordance with any order made under subsection (2)(b) of that section or who appeared before the court in opposition to the application to approve the arrangement or amalgamation or compromise:
 - (f) such other matters that are necessary or desirable to give effect to the arrangement or amalgamation or compromise.
 
-(2) Within 10 working days of an order being made by the Court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
+(2) Within 10 working days of an order being made by the court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
 
-(3) If the board of a company fails to comply with subsection (2) of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+(3) If the board of a company fails to comply with subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM321189"></a>
 
 #### 238 Parts 13 and 14 not affected
 
-The Court may—
+The court may—
 
-- (a) approve an amalgamation under [section 236](#DLM321187) of this Act even though the amalgamation could be effected under [Part 13](#DLM321142) of this Act:
-- (b) approve a compromise under [section 236](#DLM321187) of this Act even though the compromise could be approved under [Part 14](#DLM321160) of this Act.
+- (a) approve an amalgamation under [section 236](#DLM321187) even though the amalgamation could be effected under [Part 13](#DLM321142):
+- (b) approve a compromise under [section 236](#DLM321187) even though the compromise could be approved under [Part 14](#DLM321160).
 
 <a id="DLM321190"></a>
 
 #### 239 Application of section 233
 
-The provisions of [section 233](#DLM321176) of this Act shall apply with such modifications as may be necessary in relation to any compromise approved under [section 236](#DLM321187) of this Act.
+The provisions of [section 233](#DLM321176) shall apply with such modifications as may be necessary in relation to any compromise approved under [section 236](#DLM321187).
 
 <a id="DLM321191"></a>
 
@@ -5165,7 +5139,7 @@ The objects of this Part are to provide for the business, property, and affairs 
 - (a) maximises the chances of the company, or as much as possible of its business, continuing in existence; or
 - (b) if it is not possible for the company or its business to continue in existence, results in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company.
 
-Corporations Act 2001 (Australia) s 435A
+Corporations Act 2001 s 435A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5229,7 +5203,7 @@ In this Part, unless the context otherwise requires,—
 
 The administration of a company begins when an administrator is appointed under this Part.
 
-Corporations Act 2001 (Australia), s 435C(1)
+Corporations Act 2001 s 435C(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5249,14 +5223,14 @@ Corporations Act 2001 (Australia), s 435C(1)
 
 (2) However, the administration of a company may also end in the following instances:
 
-- (a) if the Court orders that the administration end, for example because the Court is satisfied that the company is solvent, the administration ends on the date specified in the order or, if no date is specified, when the order is made; or
+- (a) if the court orders that the administration end, for example because the court is satisfied that the company is solvent, the administration ends on the date specified in the order or, if no date is specified, when the order is made; or
 - (b) if the convening period expires without the watershed meeting having been convened or without an application having been made to extend the convening period, the administration ends at the end of that period; or
 - (c) if an application has been made to extend the convening period, which has expired after the application was made, the administration ends when the application is refused or otherwise disposed of without the convening period being extended; or
 - (d) if the watershed meeting ends without a resolution that the company execute a deed of company arrangement, the administration ends at the end of that meeting; or
 - (e) if the company fails to execute a proposed deed of company arrangement within the time allowed by [section 239ACO](#DLM321597) or [239ACP](#DLM321598), the administration ends when that time expires; or
-- (f) if the Court appoints a liquidator or an interim liquidator, the administration ends at the time when the order is made.
+- (f) if the court appoints a liquidator or an interim liquidator, the administration ends at the time when the order is made.
 
-Corporations Act 2001 (Australia) s 435C(2), (3)
+Corporations Act 2001 s 435C(2), (3) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5280,7 +5254,7 @@ Corporations Act 2001 (Australia) s 435C(2), (3)
 
 (1) A natural person who is not disqualified under subsection (2) may be appointed an administrator of a company.
 
-(2) Unless the Court orders otherwise, a person is disqualified from appointment as an administrator if that person—
+(2) Unless the court orders otherwise, a person is disqualified from appointment as an administrator if that person—
 
 - (a) is disqualified under [section 280(1)](#DLM321952) from being appointed or acting as a liquidator of the company; or
 - (b) is prohibited from being an administrator by an order made under [section 239ADV](#DLM321634).
@@ -5297,7 +5271,7 @@ Corporations Act 2001 (Australia) s 435C(2), (3)
 
 A person must not be appointed the administrator of a company unless that person has consented in writing and has not withdrawn the consent at the time of appointment.
 
-Corporations Act 2001 (Australia) s 448A
+Corporations Act 2001 s 448A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5315,15 +5289,15 @@ Corporations Act 2001 (Australia) s 448A
 - (b) if the company is in liquidation, the liquidator (*see* [section 239J](#DLM321503)); or
 - (c) if an interim liquidator has been appointed, the interim liquidator (*see* [section 239J](#DLM321503)); or
 - (d) a secured creditor holding a charge over the whole, or substantially the whole, of the company's property (*see* [section 239K](#DLM321504)); or
-- (e) the Court (*see* [section 239L](#DLM321505)).
+- (e) the court (*see* [section 239L](#DLM321505)).
 
 (2) If the company is already in administration, an administrator may be appointed only by—
 
-- (a) the Court; or
+- (a) the court; or
 - (b) the creditors, as a replacement administrator for an administrator that the creditors have removed; or
 - (c) the appointor of the first administrator, if that administrator has died, resigned, or become disqualified.
 
-Corporations Act 2001 (Australia) s 436D
+Corporations Act 2001 s 436D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5344,11 +5318,11 @@ Corporations Act 2001 (Australia) s 436D
 
 (3) The company must not appoint an administrator if the company is already in liquidation.
 
-(4) If an application has been filed for the appointment of a liquidator of the company by the Court under [section 241(2)(c)](#DLM321678), the company may only appoint an administrator if the administrator is appointed within 10 working days after service on the company of the application.
+(4) If an application has been filed for the appointment of a liquidator of the company by the court under [section 241(2)(c)](#DLM321678), the company may only appoint an administrator if the administrator is appointed within 10 working days after service on the company of the application.
 
 (5) Subsection (4) does not apply once the application has been finally disposed of.
 
-Corporations Act 2001 (Australia) s 436A
+Corporations Act 2001 s 436A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5366,14 +5340,14 @@ Corporations Act 2001 (Australia) s 436A
 
 (3) The liquidator or interim liquidator may appoint himself or herself administrator if he or she first obtains—
 
-- (a) the permission of the Court; or
+- (a) the permission of the court; or
 - (b) in the case of a liquidator but not an interim liquidator, the approval of the company's creditors in the form of a resolution passed at a meeting of the creditors.
 
 (4) A liquidator or interim liquidator must not appoint as administrator a person who is the liquidator's or interim liquidator's business or professional partner, employer, or employee, unless the appointment has been approved by the company's creditors in the form of a resolution passed at a creditors' meeting.
 
-(5) An administrator who is appointed to a company already in liquidation may apply to the Court for an order under [section 250](#DLM321699) terminating the liquidation.
+(5) An administrator who is appointed to a company already in liquidation may apply to the court for an order under [section 250](#DLM321699) terminating the liquidation.
 
-Corporations Act 2001 (Australia) s 436B
+Corporations Act 2001 s 436B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5391,7 +5365,7 @@ Corporations Act 2001 (Australia) s 436B
 
 (3) A secured creditor must not appoint an administrator if the company is already in liquidation.
 
-Corporations Act 2001 (Australia) s 436C
+Corporations Act 2001 s 436C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5401,13 +5375,13 @@ Corporations Act 2001 (Australia) s 436C
 
 <a id="DLM321505"></a>
 
-#### 239L Appointment by Court
+#### 239L Appointment by court
 
-(1) The Court may appoint an administrator on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar.
+(1) The court may appoint an administrator on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar.
 
-(2) The Court may appoint an administrator if—
+(2) The court may appoint an administrator if—
 
-- (a) the Court is satisfied that the company is or may become insolvent and that an administration is likely to result in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company; or
+- (a) the court is satisfied that the company is or may become insolvent and that an administration is likely to result in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company; or
 - (b) it is just and equitable to do so.
 
 <details><summary>Amendment history</summary>
@@ -5422,9 +5396,9 @@ Corporations Act 2001 (Australia) s 436C
 
 (1) The appointment of an administrator must not be revoked.
 
-(2) This does not apply to removal by the Court or by the creditors.
+(2) This does not apply to removal by the court or by the creditors.
 
-Corporations Act 2001 (Australia) s 449A
+Corporations Act 2001 s 449A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5440,10 +5414,10 @@ Corporations Act 2001 (Australia) s 449A
 
 (2) If 2 or more persons are appointed administrators of a company,—
 
-- (a) an administrator's function or power may be performed or exercised by any 1 of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
+- (a) an administrator's function or power may be performed or exercised by any one of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
 - (b) a reference in this Act to an administrator or the administrator refers to whichever 1 or more of the administrators the case requires.
 
-Corporations Act 2001 (Australia) s 451A
+Corporations Act 2001 s 451A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5457,9 +5431,9 @@ Corporations Act 2001 (Australia) s 451A
 
 (1) The administrator is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as administrator.
 
-(2) The Court may, on the application of the administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the administrator's remuneration at a level that is reasonable in the circumstances.
+(2) The court may, on the application of the administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the administrator's remuneration at a level that is reasonable in the circumstances.
 
-(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the Court.
+(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the court.
 
 1993 No 105 ss 276(1), 284(1)(e)
 
@@ -5488,9 +5462,9 @@ The office of administrator is vacant if the administrator—
 - (a) resigns; or
 - (b) dies; or
 - (c) becomes disqualified from appointment as an administrator (*see* [section 239F(2)](#DLM321199)); or
-- (d) is removed by the Court.
+- (d) is removed by the court.
 
-Corporations Act 2001 (Australia) s 449C(1)
+Corporations Act 2001 s 449C(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5509,7 +5483,7 @@ Corporations Act 2001 (Australia) s 449C(1)
 - (a) give written notice of the resignation to as many of the company's creditors as practicable; and
 - (b) advertise the resignation in accordance with [section 3(1)(b)](#DLM319997).
 
-Corporations Act 2001 (Australia) s 449C(1)(c)
+Corporations Act 2001 s 449C(1)(c) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5523,7 +5497,7 @@ Corporations Act 2001 (Australia) s 449C(1)(c)
 
 (1) The administrator may be removed—
 
-- (a) by the Court, on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar; or
+- (a) by the court, on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar; or
 - (b) by a resolution of creditors passed at the first creditors' meeting; or
 - (c) by a resolution of creditors at a meeting convened under [section 239T(1)](#DLM321514) to consider whether to remove a replacement administrator.
 
@@ -5534,7 +5508,7 @@ Corporations Act 2001 (Australia) s 449C(1)(c)
   - (i) a signed, written consent to act as administrator; and
   - (ii) an interests statement.
 
-Corporations Act 2001 (Australia) ss 436E(4), 449B
+Corporations Act 2001 ss 436E(4), 449B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5554,7 +5528,7 @@ Corporations Act 2001 (Australia) ss 436E(4), 449B
 
 (2) The appointment of a replacement administrator by a company must be made by a resolution of the board of the company.
 
-Corporations Act 2001 (Australia) s 449C
+Corporations Act 2001 s 449C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5566,7 +5540,7 @@ Corporations Act 2001 (Australia) s 449C
 
 #### 239T Creditors must consider appointment of replacement administrator
 
-(1) A replacement administrator, unless appointed by the Court or by the creditors under [section 239R(1)(b)](#DLM321512), must convene a meeting of the creditors at which the creditors may vote to remove the replacement administrator and appoint another person in his or her place.
+(1) A replacement administrator, unless appointed by the court or by the creditors under [section 239R(1)(b)](#DLM321512), must convene a meeting of the creditors at which the creditors may vote to remove the replacement administrator and appoint another person in his or her place.
 
 (2) The meeting must be held not more than 5 working days after the date on which the replacement administrator is appointed.
 
@@ -5577,7 +5551,7 @@ Corporations Act 2001 (Australia) s 449C
 
 (4) The replacement administrator must take the steps in subsection (3) not less than 2 working days before the meeting.
 
-Corporations Act 2001 (Australia) s 449C(4), (5)
+Corporations Act 2001 s 449C(4), (5) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5606,7 +5580,7 @@ While a company is in administration, the administrator—
 - (c) may terminate or dispose of all or part of that business, and may dispose of any of that property; and
 - (d) may perform any function, and exercise any power, that the company or any of its officers could perform or exercise if the company were not in administration.
 
-Corporations Act 2001 (Australia) s 437A(1)
+Corporations Act 2001 s 437A(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5643,7 +5617,7 @@ Corporations Act 2001 (Australia) s 437A(1)
 
 The administrator of a company, when performing a function or exercising a power in that capacity, is the company's agent.
 
-Corporations Act 2001 (Australia) s 437B
+Corporations Act 2001 s 437B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5662,7 +5636,7 @@ Corporations Act 2001 (Australia) s 437B
 - (a) with the prior, written approval of the administrator; or
 - (b) as expressly permitted by this Part.
 
-Corporations Act 2001 (Australia) s 437C
+Corporations Act 2001 s 437C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5683,7 +5657,7 @@ Corporations Act 2001 (Australia) s 437C
 
 (3) The administrator is personally liable for payment of wages or salary that, during the administration of the company, accrue under a contract of employment with the company that was entered into before the administrator's appointment, unless the administrator has lawfully given notice of the termination of the contract within 14 days of appointment.
 
-(4) The Court may, on the administrator's application, extend the period of 14 days in subsection (3) within which notice of termination must be given, and may extend it on the terms and conditions, if any, that the Court thinks appropriate.
+(4) The court may, on the administrator's application, extend the period of 14 days in subsection (3) within which notice of termination must be given, and may extend it on the terms and conditions, if any, that the court thinks appropriate.
 
 (5) From the date of the appointment of the administrator, the duty of good faith set out in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 continues to apply between each employee of the company and his or her employer (who may be the administrator if the administrator has adopted the employment agreement under subsection (2)).
 
@@ -5701,9 +5675,9 @@ Corporations Act 2001 (Australia) s 437C
 
 - (a) by the administrator, on the company's behalf; or
 - (b) with the administrator's prior written consent; or
-- (c) under an order of the Court.
+- (c) under an order of the court.
 
-(2) The Court may validate a transaction or dealing that is void under subsection (1).
+(2) The court may validate a transaction or dealing that is void under subsection (1).
 
 (3) Subsection (1) does not apply to a payment made by a registered bank—
 
@@ -5718,7 +5692,7 @@ Corporations Act 2001 (Australia) s 437C
   - (i) by act or omission; or
   - (ii) directly or indirectly.
 
-Corporations Act 2001 (Australia) s 437D
+Corporations Act 2001 s 437D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5730,9 +5704,9 @@ Corporations Act 2001 (Australia) s 437D
 
 #### 239AA Company officer's liability for compensation for void transaction or dealing
 
-The Court may order a director or officer of a company who is convicted of an offence under [section 239Z(4)](#DLM321521) to compensate any person, including the company, who has suffered loss as a result of the act or omission constituting the offence.
+The court may order a director or officer of a company who is convicted of an offence under [section 239Z(4)](#DLM321521) to compensate any person, including the company, who has suffered loss as a result of the act or omission constituting the offence.
 
-Corporations Act 2001 (Australia) s 437E(1)
+Corporations Act 2001 s 437E(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5748,12 +5722,12 @@ Corporations Act 2001 (Australia) s 437E(1)
 
 (2) However, the administrator may consent to the transfer of a share in a company in administration if the administrator is satisfied that the transfer is in the best interests of the company's creditors.
 
-(3) Also, despite subsection (1), the Court may make an order—
+(3) Also, despite subsection (1), the court may make an order—
 
 - (a) for the transfer of a share in a company in administration, but only after the administrator has been asked to consent to the transfer and has refused or failed to respond in a reasonable time; or
 - (b) altering the rights and liabilities of a shareholder in a company in administration.
 
-Corporations Act 2001 (Australia) s 437F
+Corporations Act 2001 s 437F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5767,7 +5741,7 @@ Corporations Act 2001 (Australia) s 437F
 
 (1) The appointment of an administrator to a company in liquidation suspends the liquidation, including the powers of the liquidator to act on the company's behalf, but does not remove the liquidator from office.
 
-(2) The liquidator may apply to the Court for any orders that may be necessary in relation to the suspension of the liquidation.
+(2) The liquidator may apply to the court for any orders that may be necessary in relation to the suspension of the liquidation.
 
 (3) In this section, **liquidator** includes a liquidator or interim liquidator appointed before the administration began.
 
@@ -5811,7 +5785,7 @@ As soon as practicable after the administration of a company begins, the adminis
   - (ii) whether it would be in the creditors' interests for the administration to end:
   - (iii) whether it would be in the creditors' interests for a liquidator to be appointed.
 
-Corporations Act 2001 (Australia) s 438A
+Corporations Act 2001 s 438A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5832,7 +5806,7 @@ Corporations Act 2001 (Australia) s 438A
 - (a) at the first creditors' meeting; or
 - (b) if the administrator has extended the time for compliance by the directors, at the watershed meeting.
 
-Corporations Act 2001 (Australia) s 438B(2)
+Corporations Act 2001 s 438B(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5858,7 +5832,7 @@ Corporations Act 2001 (Australia) s 438B(2)
 
 The administrator may lodge a report with the Registrar specifying any matter that, in his or her opinion, should be brought to the Registrar's notice.
 
-Corporations Act 2001 (Australia) s 438D(2)
+Corporations Act 2001 s 438D(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5889,9 +5863,9 @@ Corporations Act 2001 (Australia) s 438D(2)
 - (b) access to documents; and
 - (c) facilities for inspecting and copying documents.
 
-(3) In any case where the Court is satisfied that the administrator should make a report under subsection (1) and has not done so, the Court may, on the application of an interested person, direct the administrator to make a report.
+(3) In any case where the court is satisfied that the administrator should make a report under subsection (1) and has not done so, the court may, on the application of an interested person, direct the administrator to make a report.
 
-Corporations Act 2001 (Australia) s 438D
+Corporations Act 2001 s 438D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5940,7 +5914,7 @@ The administrator must call—
 
 (4) For the purposes of voting at a creditors' meeting, the administrator may estimate the amount of a creditor's claim that is for any reason uncertain.
 
-(5) On the application of the administrator, or of a creditor who is aggrieved by an estimate made by the administrator, the Court must determine the amount of the claim as it sees fit.
+(5) On the application of the administrator, or of a creditor who is aggrieved by an estimate made by the administrator, the court must determine the amount of the claim as it sees fit.
 
 <details><summary>Amendment history</summary>
 
@@ -5979,9 +5953,9 @@ The administrator must call—
 
 <a id="DLM321536"></a>
 
-#### 239AM Power of Court where outcome of voting at creditors' meeting determined by related entity
+#### 239AM Power of court where outcome of voting at creditors' meeting determined by related entity
 
-(1) This section applies if the Court is satisfied that—
+(1) This section applies if the court is satisfied that—
 
 - (a) a resolution at a creditors' meeting under this Part was passed, defeated, or required to be decided by a casting vote; and
 - (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
@@ -5992,12 +5966,12 @@ The administrator must call—
     - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
     - (C) any other related matter.
 
-(2) The Court may, on the application of a creditor or the administrator,—
+(2) The court may, on the application of a creditor or the administrator,—
 
 - (a) order that the resolution be set aside:
 - (b) order that a new meeting be held to consider and vote on the resolution:
 - (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
-- (d) make any other orders that the Court thinks necessary.
+- (d) make any other orders that the court thinks necessary.
 
 (3) In this section,—
 
@@ -6020,7 +5994,7 @@ The administrator must call—
 - (k) a company one of whose directors is also a director of the company in administration; or
 - (l) a trustee of a trust under which a person (**A**) is a beneficiary, if A is a related entity of the company in administration under this subsection.
 
-Corporations Act 2001 (Australia) s 600A
+Corporations Act 2001 s 600A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6049,7 +6023,7 @@ Corporations Act 2001 (Australia) s 600A
 
 (2) The meeting must be held within 8 working days after the date on which the administration began.
 
-Corporations Act 2001 (Australia) s 436E(1), (2)
+Corporations Act 2001 s 436E(1), (2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6068,7 +6042,7 @@ Corporations Act 2001 (Australia) s 436E(1), (2)
 
 (2) The administrator must take the steps in subsection (1) not less than 5 working days before the meeting.
 
-Corporations Act 2001 (Australia) s 436E(3)
+Corporations Act 2001 s 436E(3) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6103,7 +6077,7 @@ Corporations Act 2001 (Australia) s 436E(3)
 
 (2) The committee must not give directions to the administrator, but the administrator must report to the committee about matters relating to the administration as and when the committee reasonably requires.
 
-Corporations Act 2001 (Australia) s 436F
+Corporations Act 2001 s 436F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6121,7 +6095,7 @@ A person may be a member of the creditors' committee only if he or she is—
 - (b) the agent of a creditor under a general power of attorney; or
 - (c) authorised in writing by a creditor to be a member.
 
-Corporations Act 2001 (Australia) s 436G
+Corporations Act 2001 s 436G (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6159,7 +6133,7 @@ The watershed meeting is the meeting of creditors called by the administrator to
 
 (2) The **convening period** is the period of 20 working days after the date on which the administrator is appointed, and includes any period for which it is extended under subsection (3).
 
-(3) The Court may, on the administrator's application, extend the convening period.
+(3) The court may, on the administrator's application, extend the convening period.
 
 (4) The application to extend may be made before or after the convening period has expired.
 
@@ -6191,7 +6165,7 @@ The watershed meeting is the meeting of creditors called by the administrator to
   - (iii) whether it would be in the creditors' interests for the company to be placed in liquidation; and
 - (c) if a deed of company arrangement is proposed, a statement setting out the details of the proposed deed.
 
-Corporations Act 2001 (Australia) s 439A(3), (4)
+Corporations Act 2001 s 439A(3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6205,7 +6179,7 @@ Corporations Act 2001 (Australia) s 439A(3), (4)
 
 The watershed meeting must be held within 5 working days after the end of the convening period or extended convening period, as the case may be.
 
-Corporations Act 2001 (Australia) s 439A(2)
+Corporations Act 2001 s 439A(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6250,7 +6224,7 @@ The administrator and the directors of the company under administration must, be
 
 #### 239AY Court may order that pooled property owners are separate class
 
-(1) On the application of the administrator, the Court may order that, for the limited purposes of this section only, pooled property owners are a separate class.
+(1) On the application of the administrator, the court may order that, for the limited purposes of this section only, pooled property owners are a separate class.
 
 (2) In this section—
 
@@ -6262,7 +6236,7 @@ The administrator and the directors of the company under administration must, be
 
 (3) Each pooled property owner is bound by the deed of company arrangement as if that person had voted in favour of the resolution at the watershed meeting if—
 
-- (a) the Court has ordered that the pooled property owners are a separate class; and
+- (a) the court has ordered that the pooled property owners are a separate class; and
 - (b) at the watershed meeting the creditors (including the pooled property owners) approved the resolution; and
 - (c) the requisite majority of the pooled property owners were included in the creditors who voted in favour of the resolution.
 
@@ -6282,9 +6256,9 @@ The administrator and the directors of the company under administration must, be
 
 (1) The watershed meeting may be adjourned, but only to a day that is not more than 30 working days after the first day on which the meeting was held.
 
-(2) However, the Court may, on the administrator's application, order that the meeting be adjourned for more than 30 working days.
+(2) However, the court may, on the administrator's application, order that the meeting be adjourned for more than 30 working days.
 
-Corporations Act 2001 (Australia) s 439B(2)
+Corporations Act 2001 s 439B(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6302,7 +6276,7 @@ At the watershed meeting, the creditors may—
 - (b) resolve that the administration should end; or
 - (c) unless the company is already in liquidation, by resolution appoint a liquidator.
 
-Corporations Act 2001 (Australia) s 439C
+Corporations Act 2001 s 439C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6344,9 +6318,9 @@ Corporations Act 2001 (Australia) s 439C
 Subject to [subpart 10](#DLM321563), a person must not, during the administration of a company, enforce a charge over the property of the company, except—
 
 - (a) with the administrator's written consent; or
-- (b) with the permission of the Court.
+- (b) with the permission of the court.
 
-Corporations Act 2001 (Australia) s 440B
+Corporations Act 2001 s 440B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6361,9 +6335,9 @@ Corporations Act 2001 (Australia) s 440B
 During the administration of a company, the owner or lessor of property that was used or occupied by, or is in the possession of, the company must not take possession of the property or otherwise recover it, except—
 
 - (a) with the administrator's written consent; or
-- (b) with the permission of the Court.
+- (b) with the permission of the court.
 
-Corporations Act 2001 (Australia) s 440C
+Corporations Act 2001 s 440C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6378,9 +6352,9 @@ Corporations Act 2001 (Australia) s 440C
 During the administration of a company, a proceeding in a court against the company or in relation to any of its property must not be begun or continued, except—
 
 - (a) with the administrator's written consent; or
-- (b) with the permission of the Court and in accordance with the terms that the Court imposes.
+- (b) with the permission of the court and in accordance with the terms that the court imposes.
 
-Corporations Act 2001 (Australia) s 440D
+Corporations Act 2001 s 440D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6394,7 +6368,7 @@ Corporations Act 2001 (Australia) s 440D
 
 An administrator is not liable in damages for a refusal to give an approval or consent for the purposes of this subpart.
 
-Corporations Act 2001 (Australia) s 440E
+Corporations Act 2001 s 440E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6406,9 +6380,9 @@ Corporations Act 2001 (Australia) s 440E
 
 #### 239ABG Enforcement process halted
 
-During the administration of a company, an enforcement process in relation to the company's property must not be begun or continued except with the permission of the Court and in accordance with the terms that the Court imposes.
+During the administration of a company, an enforcement process in relation to the company's property must not be begun or continued except with the permission of the court and in accordance with the terms that the court imposes.
 
-Corporations Act 2001 (Australia) s 440F
+Corporations Act 2001 s 440F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6447,7 +6421,7 @@ Corporations Act 2001 (Australia) s 440F
 
 (8) A person who buys property in good faith under a sale under an execution process obtains a good title to the property as against the company and the administrator, despite anything else in this section.
 
-Corporations Act 2001 (Australia) s 440G
+Corporations Act 2001 s 440G (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6465,7 +6439,7 @@ Corporations Act 2001 (Australia) s 440G
 
 (3) An application that is taken because of subsection (2) to be pending constitutes a *lis pendens*.
 
-Corporations Act 2001 (Australia) s 440H
+Corporations Act 2001 s 440H (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6477,14 +6451,14 @@ Corporations Act 2001 (Australia) s 440H
 
 #### 239ABJ Administration not to trigger enforcement of guarantee of liability of director or relative
 
-(1) During the administration of a company, except with the Court's permission and in accordance with the terms that the Court may impose, a guarantee of a liability of the company must not be enforced against—
+(1) During the administration of a company, except with the court's permission and in accordance with the terms that the court may impose, a guarantee of a liability of the company must not be enforced against—
 
 - (a) a director of the company; or
 - (b) that person's spouse or relative.
 
 (2) In this section, **liability** means a debt, liability, or other obligation.
 
-Corporations Act 2001 (Australia) s 440J(1)
+Corporations Act 2001 s 440J(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6555,7 +6529,7 @@ In this subpart, unless the context otherwise requires,—
 
 (4) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects property of the company and is entered into by the secured creditor or a receiver or person of a kind referred to in subsection (3)(b) in the performance or exercise of a function or power as that secured creditor, receiver, or person, as the case may be.
 
-Corporations Act 2001 (Australia) s 441A
+Corporations Act 2001 s 441A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6582,7 +6556,7 @@ Corporations Act 2001 (Australia) s 441A
 - (a) in the exercise of a power of the secured creditor as secured creditor; or
 - (b) in the performance or exercise of a function or power of the receiver or other person.
 
-Corporations Act 2001 (Australia) s 441B
+Corporations Act 2001 s 441B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6603,7 +6577,7 @@ Corporations Act 2001 (Australia) s 441B
 - (a) in the exercise of a power of the secured creditor as secured creditor; or
 - (b) in the performance or exercise of a function or power of the receiver or other person.
 
-Corporations Act 2001 (Australia) s 441C
+Corporations Act 2001 s 441C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6622,16 +6596,16 @@ Corporations Act 2001 (Australia) s 441C
   - (ii) the company is in administration when the secured creditor, receiver, or other person does that act, or an administrator is later appointed to the company:
 - (b) does not apply in a case where [section 239ABL](#DLM321565) applies.
 
-(2) On an application by the administrator, the Court may order the secured creditor, receiver, or other person not to perform specified functions or exercise specified powers, except as permitted by the order.
+(2) On an application by the administrator, the court may order the secured creditor, receiver, or other person not to perform specified functions or exercise specified powers, except as permitted by the order.
 
-(3) The Court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the secured creditor's interests.
+(3) The court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the secured creditor's interests.
 
 (4) An order—
 
 - (a) may be made only, and has effect only, during the administration; and
 - (b) has effect despite [section 239ABM](#DLM321566) and [239ABN](#DLM321567).
 
-Corporations Act 2001 (Australia) s 441D
+Corporations Act 2001 s 441D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6645,7 +6619,7 @@ Corporations Act 2001 (Australia) s 441D
 
 [Section 239ABC](#DLM321555) does not prevent a person from giving a notice under the provisions of a security agreement.
 
-Corporations Act 2001 (Australia) s 441E
+Corporations Act 2001 s 441E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6666,7 +6640,7 @@ Corporations Act 2001 (Australia) s 441E
 
 (3) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects the property and is entered into in the performance or exercise of a function or power of the receiver or other person.
 
-Corporations Act 2001 (Australia) s 441F
+Corporations Act 2001 s 441F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6682,7 +6656,7 @@ Corporations Act 2001 (Australia) s 441F
 
 (2) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects perishable property and is entered into for the purpose of enforcing a right of the owner or lessor of the property to take possession of the property or otherwise recover it.
 
-Corporations Act 2001 (Australia) s 441G
+Corporations Act 2001 s 441G (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6701,16 +6675,16 @@ Corporations Act 2001 (Australia) s 441G
   - (ii) exercises any other power in relation to the property; and
 - (b) the company is in administration when the person does so, or an administrator is later appointed to the company.
 
-(2) On an application by the administrator, the Court may order the person not to perform specified functions, or exercise specified powers, in relation to the property, except as permitted by the order.
+(2) On an application by the administrator, the court may order the person not to perform specified functions, or exercise specified powers, in relation to the property, except as permitted by the order.
 
-(3) The Court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the interests of the owner or lessor.
+(3) The court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the interests of the owner or lessor.
 
 (4) An order—
 
 - (a) may be made only, and has effect only, during the administration; and
 - (b) has effect despite [sections 239ABQ](#DLM321570) and [239ABR](#DLM321571).
 
-Corporations Act 2001 (Australia) s 441H
+Corporations Act 2001 s 441H (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6724,7 +6698,7 @@ Corporations Act 2001 (Australia) s 441H
 
 Nothing in [section 239ABD](#DLM321556) prevents a person from giving a notice to a company under an agreement relating to property that is used or occupied by, or is in the possession of, the company.
 
-Corporations Act 2001 (Australia) s 441J
+Corporations Act 2001 s 441J (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6748,7 +6722,7 @@ Corporations Act 2001 (Australia) s 441J
 
 A liquidator may be appointed to a company in administration—
 
-- (a) by the Court, on an application for the appointment of a liquidator under [section 241(2)(c)](#DLM321678); or
+- (a) by the court, on an application for the appointment of a liquidator under [section 241(2)(c)](#DLM321678); or
 - (b) by resolution of the creditors at the watershed meeting or at a meeting convened under [section 239ADF](#DLM321616) to consider the termination of the deed of company arrangement.
 
 <details><summary>Amendment history</summary>
@@ -6761,9 +6735,9 @@ A liquidator may be appointed to a company in administration—
 
 #### 239ABV Court may adjourn application for liquidation
 
-The Court may adjourn an application under [section 241(2)(c)](#DLM321678) for the appointment of a liquidator of a company in administration if the Court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than be placed in liquidation.
+The court may adjourn an application under [section 241(2)(c)](#DLM321678) for the appointment of a liquidator of a company in administration if the court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than be placed in liquidation.
 
-Corporations Act 2001 (Australia) s 440A(2)
+Corporations Act 2001 s 440A(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6775,9 +6749,9 @@ Corporations Act 2001 (Australia) s 440A(2)
 
 #### 239ABW Court must not appoint interim liquidator if administration in creditors' interests
 
-The Court must not appoint an interim liquidator of a company in administration if the Court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than have an interim liquidator appointed.
+The court must not appoint an interim liquidator of a company in administration if the court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than have an interim liquidator appointed.
 
-Corporations Act 2001 (Australia) s 440A(3)
+Corporations Act 2001 s 440A(3) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6840,7 +6814,7 @@ In the case of the appointment of a liquidator to a company in administration by
 
 A payment made, transaction entered into, or any other act or thing done, in good faith, by or with the consent of the administrator of a company in administration, must not be set aside in a liquidation of the company.
 
-Corporations Act 2001 (Australia) s 451C(b)
+Corporations Act 2001 s 451C(b) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6881,7 +6855,7 @@ Corporations Act 2001 (Australia) s 451C(b)
 
 The administrator of the company is the deed administrator, unless the creditors at the watershed meeting by resolution appoint someone else to be the deed administrator.
 
-Corporations Act 2001 (Australia) s 444A(2)
+Corporations Act 2001 s 444A(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6895,7 +6869,7 @@ Corporations Act 2001 (Australia) s 444A(2)
 
 (1) A natural person who is not disqualified under subsection (2) may be appointed deed administrator.
 
-(2) Unless the Court orders otherwise, a person is disqualified from appointment as a deed administrator if that person is—
+(2) Unless the court orders otherwise, a person is disqualified from appointment as a deed administrator if that person is—
 
 - (a) disqualified under [section 280(1)](#DLM321952) from acting as a liquidator of the company; or
 - (b) prohibited from being a deed administrator by an order made under [section 239ADV](#DLM321634).
@@ -6912,7 +6886,7 @@ Corporations Act 2001 (Australia) s 444A(2)
 
 A person must not be appointed deed administrator unless that person has consented in writing and has not withdrawn the consent at the time when the deed of company arrangement is executed.
 
-Corporations Act 2001 (Australia) s 448A
+Corporations Act 2001 s 448A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6924,9 +6898,9 @@ Corporations Act 2001 (Australia) s 448A
 
 #### 239ACF Appointment of deed administrator must not be revoked
 
-Except in the case of removal by the Court, the appointment of the deed administrator must not be revoked.
+Except in the case of removal by the court, the appointment of the deed administrator must not be revoked.
 
-Corporations Act 2001 (Australia) s 449A
+Corporations Act 2001 s 449A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6942,10 +6916,10 @@ Corporations Act 2001 (Australia) s 449A
 
 (2) If 2 or more persons are appointed deed administrators jointly,—
 
-- (a) a deed administrator's function or power may be performed or exercised by any 1 of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
+- (a) a deed administrator's function or power may be performed or exercised by any one of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
 - (b) a reference in this Act to a deed administrator or the deed administrator refers to whichever 1 or more of the deed administrators the case requires.
 
-Corporations Act 2001 (Australia) s 451B
+Corporations Act 2001 s 451B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6961,7 +6935,7 @@ The office of the deed administrator is vacant if the deed administrator—
 
 - (a) resigns; or
 - (b) becomes disqualified from appointment as a deed administrator (*see* [section 239ACD(2)](#DLM321585)); or
-- (c) is removed by the Court.
+- (c) is removed by the court.
 
 <details><summary>Amendment history</summary>
 
@@ -6985,12 +6959,12 @@ The deed administrator may resign by giving written notice to the company.
 
 #### 239ACJ Removal of deed administrator
 
-(1) The Court may—
+(1) The court may—
 
 - (a) remove the deed administrator, and appoint a person in his or her place; or
 - (b) appoint a new deed administrator, if the deed of company arrangement has not yet terminated but for some reason no deed administrator is acting.
 
-(2) The Court may make an order under subsection (1) on the application of a creditor of the company, a shareholder, the liquidator (if the company is in liquidation), or the Registrar.
+(2) The court may make an order under subsection (1) on the application of a creditor of the company, a shareholder, the liquidator (if the company is in liquidation), or the Registrar.
 
 <details><summary>Amendment history</summary>
 
@@ -7004,9 +6978,9 @@ The deed administrator may resign by giving written notice to the company.
 
 (1) The deed administrator is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as deed administrator.
 
-(2) The Court may, on the application of the deed administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the deed administrator's remuneration at a level that is reasonable in the circumstances.
+(2) The court may, on the application of the deed administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the deed administrator's remuneration at a level that is reasonable in the circumstances.
 
-(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the Court.
+(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the court.
 
 1993 No 105 ss 276(1), 284(1)(e)
 
@@ -7023,9 +6997,9 @@ The deed administrator may resign by giving written notice to the company.
 (1) The deed administrator may sell existing shares in the company—
 
 - (a) with the consent of the shareholder in question; or
-- (b) if the shareholder does not consent, with the permission of the Court given on an application of the deed administrator.
+- (b) if the shareholder does not consent, with the permission of the court given on an application of the deed administrator.
 
-(2) The shareholder concerned, a creditor, or the Registrar may oppose an application by the administrator for the Court's permission.
+(2) The shareholder concerned, a creditor, or the Registrar may oppose an application by the administrator for the court's permission.
 
 <details><summary>Amendment history</summary>
 
@@ -7049,7 +7023,7 @@ The deed administrator may resign by giving written notice to the company.
 
 This subpart applies when the creditors, at the watershed meeting, have resolved that the company execute a deed of company arrangement.
 
-Corporations Act 2001 (Australia) s 444A(1)
+Corporations Act 2001 s 444A(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7077,7 +7051,7 @@ Corporations Act 2001 (Australia) s 444A(1)
 
 (3) The document is treated as including any prescribed provisions, except those prescribed provisions that the document expressly excludes.
 
-Corporations Act 2001 (Australia) s 444A(3)–(5)
+Corporations Act 2001 s 444A(3)–(5) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7094,13 +7068,13 @@ Corporations Act 2001 (Australia) s 444A(3)–(5)
 (2) The deadline for the execution of the deed by the company and the deed administrator is—
 
 - (a) 15 working days after the watershed meeting has approved it; or
-- (b) the further time that the Court allows, if the deed administrator has applied to the Court for an extension before the end of the initial period of 15 working days after approval.
+- (b) the further time that the court allows, if the deed administrator has applied to the court for an extension before the end of the initial period of 15 working days after approval.
 
 (3) The company may not execute the deed unless the board of the company has, by resolution, authorised the deed to be executed by the company or on its behalf.
 
 (4) Subsection (3) has effect despite [section 239X](#DLM321519), but does not limit the functions and powers of the administrator of the company.
 
-Corporations Act 2001 (Australia) s 444B
+Corporations Act 2001 s 444B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7118,9 +7092,9 @@ Corporations Act 2001 (Australia) s 444B
 - (b) the creditors have a period of 3 working days (called in this section the **inspection period**) after the end of the preparation period in which to inspect and comment on the deed; and
 - (c) the company and the deed administrator must execute the deed within 2 working days (called in this section the **execution period**) after the end of the inspection period.
 
-(2) The Court may extend the preparation period by up to 10 working days, on an application by the administrator, but only if the application is made within the original preparation period.
+(2) The court may extend the preparation period by up to 10 working days, on an application by the administrator, but only if the application is made within the original preparation period.
 
-(3) The Court may extend the execution period by up to 2 working days, on an application by the administrator, but only if the application is made within the original execution period.
+(3) The court may extend the execution period by up to 2 working days, on an application by the administrator, but only if the application is made within the original execution period.
 
 <details><summary>Amendment history</summary>
 
@@ -7139,10 +7113,10 @@ Corporations Act 2001 (Australia) s 444B
 
 (2) In the interim period, in so far as a person would be bound by the deed if it had already been executed, that person—
 
-- (a) must not do anything inconsistent with the deed, except with the permission of the Court; and
+- (a) must not do anything inconsistent with the deed, except with the permission of the court; and
 - (b) must not take a step that is prohibited under [section 239ACU](#DLM321603).
 
-Corporations Act 2001 (Australia) s 444C
+Corporations Act 2001 s 444C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7176,7 +7150,7 @@ A deed of company arrangement binds—
 - (c) the company's directors, officers, and shareholders; and
 - (d) the deed administrator.
 
-Corporations Act 2001 (Australia) s 444G
+Corporations Act 2001 s 444G (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7193,14 +7167,14 @@ Corporations Act 2001 (Australia) s 444G
 (2) This section does not prevent a secured creditor from enforcing or otherwise dealing with the charge, except so far as—
 
 - (a) the deed provides otherwise in relation to a secured creditor who at the watershed meeting voted in favour of the resolution as a result of which the company executed the deed; or
-- (b) the Court orders otherwise under [section 239ACV(1)(a)](#DLM321604).
+- (b) the court orders otherwise under [section 239ACV(1)(a)](#DLM321604).
 
 (3) This section does not affect a right that an owner or lessor of property has in relation to that property, except so far as—
 
 - (a) the deed provides otherwise in relation to an owner or lessor of property who at the watershed meeting voted in favour of the resolution as a result of which the company executed the deed; or
-- (b) the Court orders otherwise under [section 239ACV(1)(b)](#DLM321604).
+- (b) the court orders otherwise under [section 239ACV(1)(b)](#DLM321604).
 
-Corporations Act 2001 (Australia) s 444D
+Corporations Act 2001 s 444D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7214,13 +7188,13 @@ Corporations Act 2001 (Australia) s 444D
 
 (1) A person who is bound by a deed of company arrangement must not, while the deed is in force,—
 
-- (a) apply, or continue with an application, to the Court for the appointment of a liquidator of the company:
-- (b) except with the Court's permission, begin or continue a proceeding against the company or in relation to any of its property:
-- (c) except with the Court's permission, begin or continue an enforcement process against the company's property.
+- (a) apply, or continue with an application, to the court for the appointment of a liquidator of the company:
+- (b) except with the court's permission, begin or continue a proceeding against the company or in relation to any of its property:
+- (c) except with the court's permission, begin or continue an enforcement process against the company's property.
 
 (2) In this section, **property** includes property used or occupied by the company, or in its possession.
 
-Corporations Act 2001 (Australia) s 444E
+Corporations Act 2001 s 444E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7232,12 +7206,12 @@ Corporations Act 2001 (Australia) s 444E
 
 #### 239ACV Court may restrain creditors and others from enforcing charge or recovering property
 
-(1) The Court may, at any time after creditors have resolved at the watershed meeting that a deed of company arrangement be executed, order that, except as permitted by the order,—
+(1) The court may, at any time after creditors have resolved at the watershed meeting that a deed of company arrangement be executed, order that, except as permitted by the order,—
 
 - (a) a secured creditor must not enforce or otherwise deal with the charge; or
 - (b) the owner or lessor of property that is used or occupied by the company or is in the company's possession must not take possession of the property or otherwise recover it.
 
-(2) The Court may make the order only if—
+(2) The court may make the order only if—
 
 - (a) it is satisfied that achieving the purposes of the deed would be materially adversely affected if the order was not made; and
 - (b) having regard to the terms of the deed and the order, and any other relevant matter, it is satisfied that the interests of the person affected by the order, that is the creditor, property owner, or lessor, will be adequately protected.
@@ -7247,9 +7221,9 @@ Corporations Act 2001 (Australia) s 444E
 - (a) if the deed has not yet been executed, by the administrator; or
 - (b) if the deed has been executed, by the deed administrator.
 
-(4) The Court's order may be made subject to conditions.
+(4) The court's order may be made subject to conditions.
 
-Corporations Act 2001 (Australia) s 444F
+Corporations Act 2001 s 444F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7271,7 +7245,7 @@ Corporations Act 2001 (Australia) s 444F
 - (a) a guarantor of the debt; or
 - (b) a person who has indemnified the creditor concerned against default by the company in relation to the debt.
 
-Corporations Act 2001 (Australia) s 444H
+Corporations Act 2001 s 444H (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7283,7 +7257,7 @@ Corporations Act 2001 (Australia) s 444H
 
 #### 239ACX Court may rule on validity of deed
 
-(1) The Court may rule on the validity of a deed of company arrangement if there is doubt, on a specific ground, whether a deed of company arrangement—
+(1) The court may rule on the validity of a deed of company arrangement if there is doubt, on a specific ground, whether a deed of company arrangement—
 
 - (a) was entered into in accordance with this Part; or
 - (b) complies with this Part.
@@ -7296,14 +7270,14 @@ Corporations Act 2001 (Australia) s 444H
 
 (3) On an application under this section,—
 
-- (a) the Court may declare the deed void or not void:
-- (b) if the deed is void for contravention of a provision of this Part, the Court may validate the deed, or any part of it, provided the Court is satisfied that—
+- (a) the court may declare the deed void or not void:
+- (b) if the deed is void for contravention of a provision of this Part, the court may validate the deed, or any part of it, provided the court is satisfied that—
   - (i) the provision was substantially complied with; and
   - (ii) no injustice will result for anyone bound by the deed if the contravention is disregarded.
 
-(4) The Court may, if it declares that a provision of the deed is void, vary the deed, but only if the deed administrator consents.
+(4) The court may, if it declares that a provision of the deed is void, vary the deed, but only if the deed administrator consents.
 
-Corporations Act 2001 (Australia) s 445G
+Corporations Act 2001 s 445G (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7350,7 +7324,7 @@ In this subpart, unless the context otherwise requires, **administrator** includ
 - (a) for each period, the administrator's receipts and payments; and
 - (b) for each period except the first, the aggregates of the administrator's receipts and payments since the day on which the administrator was appointed.
 
-Corporations Act 2001 (Australia) s 432(1), (1A)(a), (b)
+Corporations Act 2001 s 432(1), (1A)(a), (b) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7374,7 +7348,7 @@ Corporations Act 2001 (Australia) s 432(1), (1A)(a), (b)
 
 The creditors may vary a deed of company arrangement by a resolution passed at a meeting convened under [section 239ADF](#DLM321616), but the variation must not be materially different from the proposed variation set out in the notice of the meeting.
 
-Corporations Act 2001 (Australia) s 445A
+Corporations Act 2001 s 445A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7386,14 +7360,14 @@ Corporations Act 2001 (Australia) s 445A
 
 #### 239ADB Court may cancel creditors' variation
 
-(1) A creditor of a company in administration may apply to the Court for an order cancelling the variation of the deed of company arrangement by the creditors.
+(1) A creditor of a company in administration may apply to the court for an order cancelling the variation of the deed of company arrangement by the creditors.
 
-(2) On the application, the Court may, if it is just and equitable to do so,—
+(2) On the application, the court may, if it is just and equitable to do so,—
 
 - (a) cancel or confirm the variation, wholly or in part, on specified conditions (if any); and
-- (b) make any other orders that the Court thinks appropriate.
+- (b) make any other orders that the court thinks appropriate.
 
-Corporations Act 2001 (Australia) s 445B
+Corporations Act 2001 s 445B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7407,11 +7381,11 @@ Corporations Act 2001 (Australia) s 445B
 
 A deed of company arrangement may be terminated—
 
-- (a) by the Court under [section 239ADD](#DLM321614); or
+- (a) by the court under [section 239ADD](#DLM321614); or
 - (b) by a resolution of the creditors under [section 239ADE](#DLM321615); or
 - (c) automatically, if the deed specifies circumstances in which the deed will terminate, and those circumstances occur.
 
-Corporations Act 2001 (Australia) s 445C
+Corporations Act 2001 s 445C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7421,16 +7395,16 @@ Corporations Act 2001 (Australia) s 445C
 
 <a id="DLM321614"></a>
 
-#### 239ADD Termination by Court
+#### 239ADD Termination by court
 
-(1) The Court may terminate a deed of company arrangement on the application of—
+(1) The court may terminate a deed of company arrangement on the application of—
 
 - (a) the company; or
 - (b) a creditor; or
 - (c) the deed administrator; or
 - (d) any other interested person.
 
-(2) The Court may terminate a deed of company arrangement if it is satisfied that—
+(2) The court may terminate a deed of company arrangement if it is satisfied that—
 
 - (a) an information breach has occurred; or
 - (b) there has been a material contravention of the deed by a person bound by it; or
@@ -7440,7 +7414,7 @@ Corporations Act 2001 (Australia) s 445C
   - (ii) contrary to the interests of the company as a whole; or
 - (e) the deed should be terminated for some other reason.
 
-(3) The Court must not terminate the deed without first taking into account the rights of third parties.
+(3) The court must not terminate the deed without first taking into account the rights of third parties.
 
 (4) In this section, an **information breach** has occurred if—
 
@@ -7450,7 +7424,7 @@ Corporations Act 2001 (Australia) s 445C
 - (b) there was an omission from the report or statement referred to in paragraph (a)(ii); and
 - (c) the information or the omission, as the case may be, can reasonably have been expected to be material to the creditors in deciding whether to vote in favour of the resolution that the company execute the deed of company arrangement.
 
-Corporations Act 2001 (Australia) s 445D
+Corporations Act 2001 s 445D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7466,7 +7440,7 @@ Corporations Act 2001 (Australia) s 445D
 
 (2) The creditors may also appoint a liquidator if the notice of the meeting sets out a proposed resolution that a liquidator be appointed to the company.
 
-Corporations Act 2001 (Australia) s 445E
+Corporations Act 2001 s 445E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7496,7 +7470,7 @@ Corporations Act 2001 (Australia) s 445E
 
 (6) The meeting may be adjourned from time to time.
 
-Corporations Act 2001 (Australia) s 445F
+Corporations Act 2001 s 445F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7520,7 +7494,7 @@ Corporations Act 2001 (Australia) s 445F
 
 The administrator is not liable for the debts of the company except as provided in this subpart and in [section 239Y](#DLM321520).
 
-Corporations Act 2001 (Australia) s 443C
+Corporations Act 2001 s 443C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7541,7 +7515,7 @@ Corporations Act 2001 (Australia) s 443C
 
 (2) Subsection (1) has effect despite any agreement to the contrary, but without prejudice to the administrator's rights against the company or anyone else.
 
-Corporations Act 2001 (Australia) s 443A
+Corporations Act 2001 s 443A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7578,7 +7552,7 @@ Corporations Act 2001 (Australia) s 443A
 
 (4) This section does not affect the liability of the company for rent and other payments due under the agreement.
 
-Corporations Act 2001 (Australia) s 443B(1), (2), (7), (9)
+Corporations Act 2001 s 443B(1), (2), (7), (9) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7610,7 +7584,7 @@ Corporations Act 2001 (Australia) s 443B(1), (2), (7), (9)
 
 (5) A non-use notice does not affect the company's liability for rent and other payments.
 
-Corporations Act 2001 (Australia) s 443B(3)–(6)
+Corporations Act 2001 s 443B(3)–(6) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7622,9 +7596,9 @@ Corporations Act 2001 (Australia) s 443B(3)–(6)
 
 #### 239ADK Court may exempt administrator from liability for rent
 
-The Court may exempt an administrator from liability for rent and other payments under [section 239ADI](#DLM321620), but the Court's order does not affect the company's liability.
+The court may exempt an administrator from liability for rent and other payments under [section 239ADI](#DLM321620), but the court's order does not affect the company's liability.
 
-Corporations Act 2001 (Australia) s 443B(8)
+Corporations Act 2001 s 443B(8) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7641,7 +7615,7 @@ The administrator is indemnified out of the company's property for—
 - (a) a personal liability incurred in the due performance of his or her duties, but not a personal liability incurred in bad faith or negligently; and
 - (b) the remuneration to which the administrator is entitled under [section 239O](#DLM321508).
 
-Corporations Act 2001 (Australia) s 443D
+Corporations Act 2001 s 443D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7658,7 +7632,7 @@ Subject to [section 312](#DLM322807), the administrator's right of indemnity und
 - (a) all the company's unsecured debts; and
 - (b) debts of the company secured by a charge of the kind described in [clause 2(1)(b)](#DLM323547) of Schedule 7.
 
-Corporations Act 2001 (Australia) s 443E
+Corporations Act 2001 s 443E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7674,7 +7648,7 @@ Corporations Act 2001 (Australia) s 443E
 
 (2) A lien under subsection (1) has priority over a charge to the same extent as the right of indemnity has priority over debts secured by the relevant charge.
 
-Corporations Act 2001 (Australia) s 443F
+Corporations Act 2001 s 443F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7684,7 +7658,7 @@ Corporations Act 2001 (Australia) s 443F
 
 <a id="DLM321626"></a>
 
-### Subpart 17 Powers of Court
+### Subpart 17 Powers of court
 
 <details><summary>Amendment history</summary>
 
@@ -7696,17 +7670,17 @@ Corporations Act 2001 (Australia) s 443F
 
 #### 239ADO Court's general power
 
-(1) The Court may make any order that it thinks appropriate about how this Part is to operate in relation to a particular company.
+(1) The court may make any order that it thinks appropriate about how this Part is to operate in relation to a particular company.
 
-(2) For example, the Court may terminate the administration under subsection (1) if the Court is satisfied that the administration should end—
+(2) For example, the court may terminate the administration under subsection (1) if the court is satisfied that the administration should end—
 
 - (a) because the company is solvent; or
 - (b) because the provisions of this Part are being abused; or
 - (c) for some other reason.
 
-(3) The Court's order may be made subject to conditions.
+(3) The court's order may be made subject to conditions.
 
-(4) The Court may make an order under this section on the application of—
+(4) The court may make an order under this section on the application of—
 
 - (a) the company or a shareholder of the company; or
 - (b) a creditor of the company; or
@@ -7715,7 +7689,7 @@ Corporations Act 2001 (Australia) s 443F
 - (e) the Registrar; or
 - (f) any other interested person.
 
-Corporations Act 2001 (Australia) s 447A
+Corporations Act 2001 s 447A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7727,13 +7701,13 @@ Corporations Act 2001 (Australia) s 447A
 
 #### 239ADP Orders to protect creditors during administration
 
-(1) On the application of the Registrar, the Court may make any order that it thinks necessary to protect the interests of the company's creditors while the company is in administration.
+(1) On the application of the Registrar, the court may make any order that it thinks necessary to protect the interests of the company's creditors while the company is in administration.
 
-(2) On the application of a creditor of a company, the Court may make any order that it thinks necessary to protect the interests of that creditor while the company is in administration.
+(2) On the application of a creditor of a company, the court may make any order that it thinks necessary to protect the interests of that creditor while the company is in administration.
 
 (3) An order may be made subject to conditions.
 
-Corporations Act 2001 (Australia) s 447B
+Corporations Act 2001 s 447B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7745,15 +7719,15 @@ Corporations Act 2001 (Australia) s 447B
 
 #### 239ADQ Court may rule on validity of administrator's appointment
 
-(1) If there is doubt, on a specific ground, as to the validity of the appointment of a person as administrator or deed administrator, any of the following persons may apply to the Court for a ruling on the validity of the appointment:
+(1) If there is doubt, on a specific ground, as to the validity of the appointment of a person as administrator or deed administrator, any of the following persons may apply to the court for a ruling on the validity of the appointment:
 
 - (a) the person appointed; or
 - (b) the company in question; or
 - (c) any of the company's creditors.
 
-(2) In ruling that the appointment is invalid, the Court is not limited to the grounds specified in the application.
+(2) In ruling that the appointment is invalid, the court is not limited to the grounds specified in the application.
 
-Corporations Act 2001 (Australia) s 447C
+Corporations Act 2001 s 447C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7765,11 +7739,11 @@ Corporations Act 2001 (Australia) s 447C
 
 #### 239ADR Administrator may seek directions
 
-(1) The administrator or the deed administrator may apply to the Court for directions in relation to the performance or exercise of any of the administrator's functions and powers.
+(1) The administrator or the deed administrator may apply to the court for directions in relation to the performance or exercise of any of the administrator's functions and powers.
 
-(2) The deed administrator may apply to the Court for directions in relation to the operation of, or giving effect to, the deed.
+(2) The deed administrator may apply to the court for directions in relation to the operation of, or giving effect to, the deed.
 
-Corporations Act 2001 (Australia) s 447D
+Corporations Act 2001 s 447D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7781,7 +7755,7 @@ Corporations Act 2001 (Australia) s 447D
 
 #### 239ADS Court may supervise administrator or deed administrator
 
-(1) The Court may make any order it thinks just if it is satisfied that—
+(1) The court may make any order it thinks just if it is satisfied that—
 
 - (a) the administrator's or the deed administrator's management of the company's business, property, or affairs is prejudicial to the interests of some or all of the company's creditors or shareholders; or
 - (b) the administrator's or deed administrator's conduct or proposed conduct has been or is or will be prejudicial to those interests.
@@ -7791,7 +7765,7 @@ Corporations Act 2001 (Australia) s 447D
 - (a) a creditor or shareholder of the company in question; or
 - (b) the Registrar.
 
-Corporations Act 2001 (Australia) s 447E(1)
+Corporations Act 2001 s 447E(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7803,7 +7777,7 @@ Corporations Act 2001 (Australia) s 447E(1)
 
 #### 239ADT Court may order administrator or deed administrator to remedy default
 
-(1) The Court may order an administrator or deed administrator to remedy his or her default.
+(1) The court may order an administrator or deed administrator to remedy his or her default.
 
 (2) Examples of default include the following:
 
@@ -7828,7 +7802,7 @@ Corporations Act 2001 (Australia) s 447E(1)
 
 #### 239ADU Court's power when office of administrator or deed administrator vacant, etc
 
-(1) The Court may make any order it thinks just if it is satisfied that,—
+(1) The court may make any order it thinks just if it is satisfied that,—
 
 - (a) in the case of a company in administration, the office of the administrator is vacant or no administrator is acting; or
 - (b) in the case of a deed of company arrangement that is still in force, the office of the deed administrator is vacant or no deed administrator is acting.
@@ -7839,7 +7813,7 @@ Corporations Act 2001 (Australia) s 447E(1)
 - (b) if the company is in liquidation, the liquidator; or
 - (c) the Registrar.
 
-Corporations Act 2001 (Australia) s 447E(2)
+Corporations Act 2001 s 447E(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7851,13 +7825,13 @@ Corporations Act 2001 (Australia) s 447E(2)
 
 #### 239ADV Prohibition order
 
-(1) The Court must make a prohibition order in relation to a person if it is shown to the satisfaction of the Court that that person is unfit to act as administrator or deed administrator by reason of persistent failures to comply or the seriousness of a failure to comply.
+(1) The court must make a prohibition order in relation to a person if it is shown to the satisfaction of the court that that person is unfit to act as administrator or deed administrator by reason of persistent failures to comply or the seriousness of a failure to comply.
 
-(2) The period of the order is a matter for the discretion of the Court and the Court may make a prohibition period for an indefinite period.
+(2) The period of the order is a matter for the discretion of the court and the court may make a prohibition period for an indefinite period.
 
 (3) A person to whom a prohibition order applies must not act as an administrator or deed administrator in a current or other administration.
 
-(4) The Court may make an order under this section in relation to a past or current administrator or deed administrator of a company in administration on the application of—
+(4) The court may make an order under this section in relation to a past or current administrator or deed administrator of a company in administration on the application of—
 
 - (a) the company or a shareholder of the company; or
 - (b) a creditor of the company; or
@@ -7868,7 +7842,7 @@ Corporations Act 2001 (Australia) s 447E(2)
 (5) In this section, **failure to comply** means a failure of an administrator or deed administrator to comply with a relevant duty arising—
 
 - (a) under this or any other enactment or law or rules of court; or
-- (b) under any order or direction of the Court made under this subpart.
+- (b) under any order or direction of the court made under this subpart.
 
 (6) In subsection (5), **relevant duty** includes the duty of a person in his or her capacity as liquidator of a company.
 
@@ -7894,7 +7868,7 @@ Corporations Act 2001 (Australia) s 447E(2)
 
 #### 239ADW Administrator must give notice of appointment
 
-(1) An administrator appointed by the company under [section 239I](#DLM321502), by the liquidator or interim liquidator under [section 239J](#DLM321503), by a secured creditor under [section 239K](#DLM321504), by the Court under [section 239L](#DLM321505), or by the creditors under [section 239R(2)(a)](#DLM321512) must,—
+(1) An administrator appointed by the company under [section 239I](#DLM321502), by the liquidator or interim liquidator under [section 239J](#DLM321503), by a secured creditor under [section 239K](#DLM321504), by the court under [section 239L](#DLM321505), or by the creditors under [section 239R(2)(a)](#DLM321512) must,—
 
 - (a) before the end of the next working day after appointment, lodge a notice of the appointment with the Registrar; and
 - (b) not later than 3 working days after appointment, advertise the appointment in accordance with [section 3(1)(b)](#DLM319997); and
@@ -7905,7 +7879,7 @@ Corporations Act 2001 (Australia) s 447E(2)
 
 (2) The administrator need not give notice under subsection (1) to the person who appointed him or her.
 
-Corporations Act 2001 (Australia) s 450A(1), (3), (4)
+Corporations Act 2001 s 450A(1), (3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7919,7 +7893,7 @@ Corporations Act 2001 (Australia) s 450A(1), (3), (4)
 
 A secured creditor who appoints an administrator under [section 239K](#DLM321504) must give written notice of the appointment to the company as soon as practicable and in any event before the end of the next working day.
 
-Corporations Act 2001 (Australia) s 450A(2)
+Corporations Act 2001 s 450A(2) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7937,7 +7911,7 @@ As soon as practicable after a deed of company arrangement is executed, the deed
 - (b) advertise the execution of the deed in accordance with [section 3(1)(b)](#DLM319997); and
 - (c) file a copy of the deed with the Registrar.
 
-Corporations Act 2001 (Australia) s 450B
+Corporations Act 2001 s 450B (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7954,7 +7928,7 @@ If a company does not meet the deadline under [section 239ACO](#DLM321597) or [2
 - (a) cause a notice of the failure to execute the deed to be advertised in accordance with [section 3(1)(b)](#DLM319997); and
 - (b) file a copy of the notice with the Registrar.
 
-Corporations Act 2001 (Australia) s 450C
+Corporations Act 2001 s 450C (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7972,7 +7946,7 @@ If the creditors terminate the deed of company arrangement, the deed administrat
 - (b) advertise the termination in accordance with [section 3(1)(b)](#DLM319997); and
 - (c) file a copy of the notice with the Registrar.
 
-Corporations Act 2001 (Australia) s 450D
+Corporations Act 2001 s 450D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -7989,11 +7963,11 @@ Corporations Act 2001 (Australia) s 450D
 - (a) for as long as the company is in administration, the words “administrator appointed”; and
 - (b) for as a long as a deed of company arrangement is in force, the words “subject to deed of company arrangement”.
 
-(2) The Court may, on an application by the company, exempt the company from the requirement in subsection (1)(b).
+(2) The court may, on an application by the company, exempt the company from the requirement in subsection (1)(b).
 
 (3) A company that fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
-Corporations Act 2001 (Australia) s 450E
+Corporations Act 2001 s 450E (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -8019,9 +7993,9 @@ Corporations Act 2001 (Australia) s 450E
 
 #### 239AED Effect of contravention of this subpart
 
-A contravention of this subpart does not affect the validity of anything done or omitted under this Part, except so far as the Court orders otherwise.
+A contravention of this subpart does not affect the validity of anything done or omitted under this Part, except so far as the court orders otherwise.
 
-Corporations Act 2001 (Australia) s 450F
+Corporations Act 2001 s 450F (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -8045,7 +8019,7 @@ Corporations Act 2001 (Australia) s 450F
 
 A payment made, transaction entered into, or any other act or thing done, in good faith, by or with the consent of the administrator of a company in administration is valid and effective for the purposes of this Act.
 
-Corporations Act 2001 (Australia) s 451C(a)
+Corporations Act 2001 s 451C(a) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -8059,7 +8033,7 @@ Corporations Act 2001 (Australia) s 451C(a)
 
 If there is a time before which, or a period during which, an act for any purpose may or must be done, and this Act prevents the act from being done in time, then the time or period in question is extended by the period during which this Act prevents the act from being done in time.
 
-Corporations Act 2001 (Australia) s 451D
+Corporations Act 2001 s 451D (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -8285,11 +8259,11 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 #### 239AER Court may order single administration for related companies in administration
 
-(1) If 2 or more related companies are in administration, the Court may, if it is satisfied that it is just and equitable, order that the administration in respect of each company must proceed together as if they were 1 company to the extent that the Court orders and subject to the terms and conditions that the Court imposes.
+(1) If 2 or more related companies are in administration, the court may, if it is satisfied that it is just and equitable, order that the administration in respect of each company must proceed together as if they were 1 company to the extent that the court orders and subject to the terms and conditions that the court imposes.
 
 (2) An application under subsection (1) may be made by the administrator or a creditor of any of the companies in administration.
 
-(3) Notwithstanding anything in this Part, the Court may, on first making the order and otherwise from time to time, make any other order, or give any direction to facilitate giving effect to an order, under subsection (1) as it sees fit.
+(3) Notwithstanding anything in this Part, the court may, on first making the order and otherwise from time to time, make any other order, or give any direction to facilitate giving effect to an order, under subsection (1) as it sees fit.
 
 (4) The fact that creditors of the company in administration relied on the fact that another company was, or is, related to it is not a ground for making an order under this section.
 
@@ -8305,7 +8279,7 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 #### 239AES Notice that application filed must be given to administrators and creditors
 
-(1) Unless the Court orders otherwise, an applicant for an order under [section 239AER](#DLM321660) must give notice that the application has been filed to—
+(1) Unless the court orders otherwise, an applicant for an order under [section 239AER](#DLM321660) must give notice that the application has been filed to—
 
 - (a) the administrator of each company in administration; and
 - (b) each creditor of each company in administration.
@@ -8328,13 +8302,13 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 #### 239AET Guidelines for single administration order
 
-In deciding whether it is just and equitable to make an order under [section 239AER](#DLM321660), the Court must have regard to the following criteria:
+In deciding whether it is just and equitable to make an order under [section 239AER](#DLM321660), the court must have regard to the following criteria:
 
 - (a) the extent to which any of the companies took part in the management of any of the other companies in the proposed pool:
 - (b) the conduct of any of the companies towards the creditors of any of the other companies in the proposed pool:
 - (c) the extent to which the circumstances that gave rise to any of the companies in the proposed pool being placed in administration are attributable to the actions of any of the other companies:
 - (d) the extent to which the businesses of the companies in the proposed pool have been combined:
-- (e) any other matters that the Court thinks fit.
+- (e) any other matters that the court thinks fit.
 
 1993 No 105 s 272(2)
 
@@ -8348,18 +8322,18 @@ In deciding whether it is just and equitable to make an order under [section 239
 
 #### 239AEU Court may order that related company in administration be added to existing pool
 
-(1) The Court may order that a company in administration that is related to the companies in an existing pool be added to the pool for the purposes of administration.
+(1) The court may order that a company in administration that is related to the companies in an existing pool be added to the pool for the purposes of administration.
 
 (2) An application under subsection (1) may be made by—
 
 - (a) the administrator or any creditor of the company; or
 - (b) the administrator or any creditors of the pool.
 
-(3) The Court may make the order if it is satisfied that it is just and equitable to do so having regard to any 1 or more of the criteria in [section 239AET](#DLM321662).
+(3) The court may make the order if it is satisfied that it is just and equitable to do so having regard to any 1 or more of the criteria in [section 239AET](#DLM321662).
 
 (4) [Sections 239AER](#DLM321660) and [239AES](#DLM321661) apply with all necessary modifications to an application under this section.
 
-(5) The Court must not make the order unless the pool administrator consents.
+(5) The court must not make the order unless the pool administrator consents.
 
 <details><summary>Amendment history</summary>
 
@@ -8373,7 +8347,7 @@ In deciding whether it is just and equitable to make an order under [section 239
 
 (1) The provisions of this Part in relation to creditors' meetings apply except that, subject to subsection (2), a creditor of a pool company may only vote on a matter related to the pool company of which that person is a creditor.
 
-(2) If separate voting by creditors is impracticable (because, for example, the affairs of the pool companies are intermingled), the Court may, on the application of the pool administrator, give directions as to how voting at a creditors' meeting must proceed.
+(2) If separate voting by creditors is impracticable (because, for example, the affairs of the pool companies are intermingled), the court may, on the application of the pool administrator, give directions as to how voting at a creditors' meeting must proceed.
 
 <details><summary>Amendment history</summary>
 
@@ -8405,27 +8379,22 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 (1) In this Act, unless the context otherwise requires,—
 
-**creditor** means a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) of this Act that a debt is owing to that person by the company; and includes a secured creditor only—
+**creditor** means a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and includes a secured creditor only—
 
-- (a) for the purposes of [sections 241(2)(c)](#DLM321678), [247](#DLM321696), [250](#DLM321699), and [289](#DLM321970) of this Act; or
-- (b) to the extent of the amount of any debt owing to the secured creditor in respect of which the secured creditor claims under [section 305](#DLM322329) of this Act as an unsecured creditor
+- (a) for the purposes of [sections 241(2)(c)](#DLM321678), [247](#DLM321696), [250](#DLM321699), and [289](#DLM321970); or
+- (b) to the extent of the amount of any debt owing to the secured creditor in respect of which the secured creditor claims under [section 305](#DLM322329) as an unsecured creditor
 
-<details><summary>Amendment history</summary>
-
-- Creditor: this definition was substituted, as from 1 July 1994, by section 30 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-
-</details>
-
-**liquidation committee** means a liquidation committee appointed under section [314](#DLM322811) of this Act
+**liquidation committee** means a liquidation committee appointed under [section 314](#DLM322811)
 
 **Official Assignee** means an Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006
 
-**statutory demand** has the meaning set out in [section 289](#DLM321970) of this Act.
+**statutory demand** has the meaning set out in [section 289](#DLM321970).
 
 (2) For the purposes of this Act, the power to appoint a liquidator of a company includes the power to appoint 2 or more persons as liquidators of a company.
 
 <details><summary>Amendment history</summary>
 
+- Section 240(1) **creditor**: substituted, on 1 July 1994, by section 30 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 240(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
@@ -8440,7 +8409,7 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 - (a) special resolution of those shareholders entitled to vote and voting on the question; or
 - (b) the board of the company on the occurrence of an event specified in the constitution; or
-- (c) the Court, on the application of—
+- (c) the court, on the application of—
   - (i) the company; or
   - (ii) a director; or
   - (iii) a shareholder or other entitled person; or
@@ -8451,16 +8420,16 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 (3) An Official Assignee may be appointed liquidator of a company only—
 
-- (a) if the special resolution passed in accordance with paragraph (a) of subsection (2) of this section is passed by reason of the Official Assignee exercising voting rights attaching to shares in the company of—
+- (a) if the special resolution passed in accordance with paragraph (a) of subsection (2) is passed by reason of the Official Assignee exercising voting rights attaching to shares in the company of—
   - (i) a person who has been adjudged bankrupt; or
   - (ii) another company of which the Official Assignee is liquidator; or
-- (b) by the Court.
+- (b) by the court.
 
-(4) The Court may appoint a liquidator if it is satisfied that—
+(4) The court may appoint a liquidator if it is satisfied that—
 
 - (a) the company is unable to pay its debts; or
 - (b) the company or the board has persistently or seriously failed to comply with this Act; or
-- (c) the company does not comply with [section 10](#DLM320108) of this Act; or
+- (c) the company does not comply with [section 10](#DLM320108); or
 - (d) it is just and equitable that the company be put into liquidation.
 
 (5) The liquidation of a company commences on the date on which, and at the time at which, the liquidator is appointed.
@@ -8468,19 +8437,19 @@ For the purposes of the single administration of a pool, the pool companies may 
 <details><summary>Amendment history</summary>
 
 - Section 241(2): substituted, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (5) was substituted, as from 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) Companies Amendment Act 1999 (1999 No 19).
+- Section 241(5): substituted, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
 <a id="DLM321680"></a>
 
-#### 241AA Restriction on appointment of liquidator by shareholders or board after application filed for Court appointment
+#### 241AA Restriction on appointment of liquidator by shareholders or board after application filed for court appointment
 
-(1) This section applies if an application has been filed for the appointment of a liquidator of a company by the Court under [section 241(2)(c)](#DLM321678).
+(1) This section applies if an application has been filed for the appointment of a liquidator of a company by the court under [section 241(2)(c)](#DLM321678).
 
 (2) A liquidator of the company may only be appointed under [section 241(2)(a) or (b)](#DLM321678) if the liquidator is appointed within 10 working days after service on the company of the application.
 
-(3) If a liquidator is appointed under [section 241(2)(a) or (b)](#DLM321678), the creditor who filed the application referred to in subsection (1) may apply to the Court under [section 283(4)](#DLM321957) for the review of his or her appointment as if the words “successor to a liquidator” in section 283(4) read “liquidator”.
+(3) If a liquidator is appointed under [section 241(2)(a) or (b)](#DLM321678), the creditor who filed the application referred to in subsection (1) may apply to the court under [section 283(4)](#DLM321957) for the review of his or her appointment as if the words “successor to a liquidator” in section 283(4) read “liquidator”.
 
 (4) Subsection (2) does not apply once the application has been finally disposed of.
 
@@ -8498,14 +8467,14 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 - (a) a liquidator is appointed under [section 241(2)(a)](#DLM321678), the shareholders must record in the special resolution appointing the liquidator the date on which, and the time at which, the special resolution was passed; or
 - (b) a liquidator is appointed under [section 241(2)(b)](#DLM321678), the board of the company must record in the instrument appointing the liquidator the date on which, and the time at which, the liquidator was appointed; or
-- (c) a liquidator is appointed under [section 241(2)(c)](#DLM321678), the Court must record in the order appointing the liquidator the date on which, and the time at which, the order was made.
+- (c) a liquidator is appointed under [section 241(2)(c)](#DLM321678), the court must record in the order appointing the liquidator the date on which, and the time at which, the order was made.
 - (d) a liquidator is appointed under [section 241(2)(d)](#DLM321678), the creditors must record in the resolution appointing the liquidator the date on which, and the time at which, the resolution was passed.
 
 (2) If any question arises as to whether on the date on which a liquidator was appointed an act was done or a transaction was entered into or effected before or after the time at which the liquidator was appointed, that act or transaction is, in the absence of proof to the contrary, deemed to have been done or entered into or effected, as the case may be, after that time.
 
 <details><summary>Amendment history</summary>
 
-- Section 241A was inserted, as from 26 April 1999, by [section 4](../1999/19-companies-amendment-act-1999.md#DLM22771) Companies Amendment Act 1999 (1999 No 19).
+- Section 241A: inserted, on 26 April 1999, by [section 4](../1999/19-companies-amendment-act-1999.md#DLM22771) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 241A(1)(d): added, on 1 November 2007, by [section 8](../2006/56-companies-amendment-act-2006.md#DLM389208) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -8514,17 +8483,17 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 #### 242 Liquidators to act jointly unless otherwise stated
 
-Where 2 or more persons are appointed as liquidators of a company, those persons must act jointly unless the special resolution of shareholders or the resolution of the board of the company or the order of the Court appointing the liquidators states that the liquidators may exercise their powers individually.
+Where 2 or more persons are appointed as liquidators of a company, those persons must act jointly unless the special resolution of shareholders or the resolution of the board of the company or the order of the court appointing the liquidators states that the liquidators may exercise their powers individually.
 
 <a id="DLM321684"></a>
 
 #### 243 Liquidator to summon meeting of creditors
 
-(1) Subject to [section 245](#DLM321692) of this Act and to subsection (8) of this section, the liquidator of a company must call a meeting of the creditors of the company for the purpose,—
+(1) Subject to [section 245](#DLM321692) and to subsection (8), the liquidator of a company must call a meeting of the creditors of the company for the purpose,—
 
-- (a) in the case of a liquidator appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act, of resolving whether to confirm the appointment of that liquidator or to appoint another liquidator in place of the liquidator so appointed:
-- (b) in the case of a liquidator appointed pursuant to paragraph (c) of subsection (2) of [section 241](#DLM321678) of this Act, of resolving whether to confirm the appointment of that liquidator or to make an application to the Court for the appointment of a liquidator in place of the liquidator so appointed:
-- (c) in either case, of determining whether to pass a resolution for the purposes of [section 258(1)(b)](#DLM321915) of this Act.
+- (a) in the case of a liquidator appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), of resolving whether to confirm the appointment of that liquidator or to appoint another liquidator in place of the liquidator so appointed:
+- (b) in the case of a liquidator appointed pursuant to paragraph (c) of subsection (2) of [section 241](#DLM321678), of resolving whether to confirm the appointment of that liquidator or to make an application to the court for the appointment of a liquidator in place of the liquidator so appointed:
+- (c) in either case, of determining whether to pass a resolution for the purposes of [section 258(1)(b)](#DLM321915).
 
 (1A) If the appointment of a liquidator under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678) is not confirmed at a meeting of creditors and another liquidator is not appointed in place of that liquidator, the appointment of the liquidator under paragraph (a) or paragraph (b) of section 241(2) continues until another liquidator is appointed.
 
@@ -8537,34 +8506,34 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 (4) Except if subsection (2)(b) applies, a meeting of creditors must be held,—
 
-- (a) in the case of a liquidator appointed under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act, within 10 working days of the liquidator's appointment; or
-- (b) in the case of a liquidator appointed under paragraph (c) of subsection (2) of [section 241](#DLM321678) of this Act, within 30 working days of the liquidator's appointment; or
-- (c) in either case, within such longer period as the Court may allow.
+- (a) in the case of a liquidator appointed under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), within 10 working days of the liquidator's appointment; or
+- (b) in the case of a liquidator appointed under paragraph (c) of subsection (2) of [section 241](#DLM321678), within 30 working days of the liquidator's appointment; or
+- (c) in either case, within such longer period as the court may allow.
 
 (4A) If subsection (2)(b) applies, a meeting of creditors must be held within 15 working days after the liquidator receives a notice under [section 245(1)(b)(iii)](#DLM321692) requiring a meeting of creditors to be called.
 
-(5) Every meeting of creditors must be held in accordance with [Schedule 5](#DLM323523) to this Act.
+(5) Every meeting of creditors must be held in accordance with [Schedule 5](#DLM323523).
 
-(6) If at a meeting of creditors it is resolved to appoint a person as liquidator of the company in place of the liquidator appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act, the person who it is resolved to appoint as liquidator shall, subject to [section 282](#DLM321956) of this Act, be the liquidator of the company.
+(6) If at a meeting of creditors it is resolved to appoint a person as liquidator of the company in place of the liquidator appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), the person who it is resolved to appoint as liquidator shall, subject to [section 282](#DLM321956), be the liquidator of the company.
 
-(7) If at a meeting of creditors it is resolved to apply to the Court for the appointment of a person as liquidator in place of the liquidator appointed pursuant to paragraph (c) of subsection (2) of [section 241](#DLM321678) of this Act, the liquidator of the company must forthwith apply to the Court for the appointment of that person as liquidator and the Court may, if it thinks fit, appoint that person as the liquidator of the company.
+(7) If at a meeting of creditors it is resolved to apply to the court for the appointment of a person as liquidator in place of the liquidator appointed pursuant to paragraph (c) of subsection (2) of [section 241](#DLM321678), the liquidator of the company must forthwith apply to the court for the appointment of that person as liquidator and the court may, if it thinks fit, appoint that person as the liquidator of the company.
 
-(8) Nothing in this section applies to the liquidator of a company appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act if, within 20 working days before the appointment of the liquidator, the board of the company resolved that the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of that subsection, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration.
+(8) Nothing in this section applies to the liquidator of a company appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) if, within 20 working days before the appointment of the liquidator, the board of the company resolved that the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of that subsection, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration.
 
-(9) The directors who vote in favour of such a resolution must sign a certificate stating that, in their opinion, the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act, as the case may be, be able to pay its debts, and the grounds for that opinion.
+(9) The directors who vote in favour of such a resolution must sign a certificate stating that, in their opinion, the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), as the case may be, be able to pay its debts, and the grounds for that opinion.
 
-(10) Every director who fails to comply with subsection (9) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231) of this Act.
+(10) Every director who fails to comply with subsection (9) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 (11) Except for subsection (5), this section does not apply if the liquidator is appointed under [section 241(2)(d)](#DLM321678).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 3 June 1998, by [section 9(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by inserting the words “to confirm the appointment of that liquidator or”.
-- Subsection (1)(b) was amended, as from 3 June 1998, by [section 9(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by inserting the words “to confirm the appointment of that liquidator or”.
-- Subsection (1A) was inserted, as from 3 June 1998, by [section 9(2)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31).
+- Section 243(1)(a): amended, on 3 June 1998, by [section 9(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 243(1)(b): amended, on 3 June 1998, by [section 9(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 243(1A): inserted, on 3 June 1998, by [section 9(2)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(2): substituted, on 1 November 2007, by [section 16](../2006/56-companies-amendment-act-2006.md#DLM389219) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (4) was amended, as from 3 June 1998, by [section 9(4)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by substituting the words “Except if subsection (2)(b) applies,” for the words “Subject to subsection (2)(b) of this section”.
-- Subsection (4A) was inserted, as from 3 June 1998, by [section 9(5)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31).
+- Section 243(4): amended, on 3 June 1998, by [section 9(4)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 243(4A): inserted, on 3 June 1998, by [section 9(5)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(11): added, on 1 November 2007, by [section 9](../2006/56-companies-amendment-act-2006.md#DLM389209) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -8573,18 +8542,18 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 #### 244 Liquidator to summon meeting of creditors in other cases
 
-Subject to [section 245](#DLM321692) of this Act, the liquidator of a company who was not, by reason of [section 243(8)](#DLM321684) of this Act, required to call a meeting of creditors of the company must,—
+Subject to [section 245](#DLM321692), the liquidator of a company who was not, by reason of [section 243(8)](#DLM321684), required to call a meeting of creditors of the company must,—
 
-- (a) if the liquidator is satisfied that the directors who voted in favour of a resolution referred to in that subsection did not have reasonable grounds to believe that the company would, on the appointment of a liquidator under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act, be able to pay its debts; or
+- (a) if the liquidator is satisfied that the directors who voted in favour of a resolution referred to in that subsection did not have reasonable grounds to believe that the company would, on the appointment of a liquidator under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), be able to pay its debts; or
 - (b) if the liquidator is satisfied that the company is not able to pay its debts,—
 
-forthwith call a meeting of the creditors of the company for the purpose specified in paragraph (a) or paragraph (b) of subsection (1) of [section 243](#DLM321684) of this Act, as the case may be; and the provisions of that section shall apply accordingly with such modifications as may be necessary.
+forthwith call a meeting of the creditors of the company for the purpose specified in paragraph (a) or paragraph (b) of subsection (1) of [section 243](#DLM321684), as the case may be; and the provisions of that section shall apply accordingly with such modifications as may be necessary.
 
 <a id="DLM321692"></a>
 
 #### 245 Liquidator may dispense with meetings of creditors
 
-(1) A liquidator is not required to call a meeting of creditors under [section 243](#DLM321684) or [section 244](#DLM321691) of this Act, as the case may be, if—
+(1) A liquidator is not required to call a meeting of creditors under [section 243](#DLM321684) or [section 244](#DLM321691), as the case may be, if—
 
 - (a) the liquidator considers, having regard to the assets and liabilities of the company, the likely result of the liquidation of the company, and any other relevant matters, that no such meeting should be held; and
 - (b) the liquidator gives notice in writing to the creditors stating—
@@ -8605,9 +8574,9 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
 
 <a id="DLM321693"></a>
 
-#### 245A Power of Court where outcome of voting at meeting of creditors determined by related entity
+#### 245A Power of court where outcome of voting at meeting of creditors determined by related entity
 
-(1) This section applies if the Court is satisfied that—
+(1) This section applies if the court is satisfied that—
 
 - (a) a resolution at a meeting of creditors was passed, defeated, or required to be decided by a casting vote; and
 - (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
@@ -8618,12 +8587,12 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
     - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
     - (C) any other related matter.
 
-(2) The Court may, on the application of the liquidator or a creditor,—
+(2) The court may, on the application of the liquidator or a creditor,—
 
 - (a) order that the resolution be set aside:
 - (b) order that a new meeting be held to consider and vote on the resolution:
 - (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
-- (d) make any other orders that the Court thinks necessary.
+- (d) make any other orders that the court thinks necessary.
 
 (3) In this section,—
 
@@ -8646,7 +8615,7 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
 - (k) a company one of whose directors is also a director of the company in liquidation; or
 - (l) a trustee of a trust under which a person (**A**) is a beneficiary, if A is a related entity of the company in liquidation under this subsection.
 
-Corporations Act 2001 (Australia) s 600A
+Corporations Act 2001 s 600A (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -8658,21 +8627,23 @@ Corporations Act 2001 (Australia) s 600A
 
 #### 246 Interim liquidator
 
-(1) If an application has been made to the Court for an order that a company be put into liquidation, the Court may, if it is satisfied that it is necessary or expedient for the purpose of maintaining the value of assets owned or managed by the company, appoint a named person, or an Official Assignee for a named district, as interim liquidator.
+(1) If an application has been made to the court for an order that a company be put into liquidation, the court may, if it is satisfied that it is necessary or expedient for the purpose of maintaining the value of assets owned or managed by the company, appoint a named person, or an Official Assignee for a named district, as interim liquidator.
 
-(2) Subject to subsection (3) of this section, an interim liquidator has the rights and powers of a liquidator to the extent necessary or desirable to maintain the value of assets owned or managed by the company.
+(2) Subject to subsection (3), an interim liquidator has the rights and powers of a liquidator to the extent necessary or desirable to maintain the value of assets owned or managed by the company.
 
-(3) The Court may limit the rights and powers of an interim liquidator in such manner as it thinks fit.
+(3) The court may limit the rights and powers of an interim liquidator in such manner as it thinks fit.
 
 (4) The appointment of an interim liquidator takes effect on the date on which, and at the time at which, the order appointing that interim liquidator is made.
 
-(5) The Court must record in the order appointing the interim liquidator the date on which, and the time at which, the order was made.
+(5) The court must record in the order appointing the interim liquidator the date on which, and the time at which, the order was made.
 
 (6) If any question arises as to whether on the date on which an interim liquidator was appointed an act was done or a transaction was entered into or effected before or after the time at which the interim liquidator was appointed, that act or transaction is, in the absence of proof to the contrary, deemed to have been done or entered into or effected, as the case may be, after that time.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) to (6) were inserted, as from 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) Companies Amendment Act 1999 (1999 No 19).
+- Section 246(4): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 246(5): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 246(6): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -8680,12 +8651,12 @@ Corporations Act 2001 (Australia) s 600A
 
 #### 247 Power to stay or restrain certain proceedings against company
 
-At any time after the making of an application to the Court under [section 241(2)(c)](#DLM321678) of this Act to appoint a liquidator of a company and before a liquidator is appointed, the company or any creditor or shareholder of the company may,—
+At any time after the making of an application to the court under [section 241(2)(c)](#DLM321678) to appoint a liquidator of a company and before a liquidator is appointed, the company or any creditor or shareholder of the company may,—
 
-- (a) in the case of any application or proceeding against the company that is pending in the Court or Court of Appeal, apply to the Court or Court of Appeal, as the case may be, for a stay of the application or proceeding:
-- (b) in the case of any other application or proceeding pending against the company in any court or tribunal, apply to the Court to restrain the application or proceeding—
+- (a) in the case of any application or proceeding against the company that is pending in the court or Court of Appeal, apply to the court or Court of Appeal, as the case may be, for a stay of the application or proceeding:
+- (b) in the case of any other application or proceeding pending against the company in any court or tribunal, apply to the court to restrain the application or proceeding—
 
-and the Court or Court of Appeal, as the case may be, may stay or restrain the application or proceeding on such terms as it thinks fit.
+and the court or Court of Appeal, as the case may be, may stay or restrain the application or proceeding on such terms as it thinks fit.
 
 1955 No 63 s 221
 
@@ -8696,16 +8667,16 @@ and the Court or Court of Appeal, as the case may be, may stay or restrain the a
 (1) With effect from the commencement of the liquidation of a company,—
 
 - (a) the liquidator has custody and control of the company's assets:
-- (b) the directors remain in office but cease to have powers, functions, or duties other than those required or permitted to be exercised by this Part of this Act:
-- (c) unless the liquidator agrees or the Court orders otherwise, a person must not—
+- (b) the directors remain in office but cease to have powers, functions, or duties other than those required or permitted to be exercised by this Part:
+- (c) unless the liquidator agrees or the court orders otherwise, a person must not—
   - (i) commence or continue legal proceedings against the company or in relation to its property; or
   - (ii) exercise or enforce, or continue to exercise or enforce, a right or remedy over or against property of the company:
-- (d) unless the Court orders otherwise, a share in the company must not be transferred:
+- (d) unless the court orders otherwise, a share in the company must not be transferred:
 - (e) an alteration must not be made to the rights or liabilities of a shareholder of the company:
-- (f) a shareholder must not exercise a power under the constitution of the company or this Act except for the purposes of this Part of this Act:
+- (f) a shareholder must not exercise a power under the constitution of the company or this Act except for the purposes of this Part:
 - (g) the constitution of the company must not be altered.
 
-(2) Subsection (1) of this section does not affect the right of a secured creditor, subject to [section 305](#DLM322329) of this Act, to take possession of, and realise or otherwise deal with, property of the company over which that creditor has a charge.
+(2) Subsection (1) does not affect the right of a secured creditor, subject to [section 305](#DLM322329), to take possession of, and realise or otherwise deal with, property of the company over which that creditor has a charge.
 
 <a id="DLM321698"></a>
 
@@ -8713,10 +8684,10 @@ and the Court or Court of Appeal, as the case may be, may stay or restrain the a
 
 The liquidation of a company is completed when the liquidator—
 
-- (a) complies with [section 257(1)(b)](#DLM321914) of this Act; or
+- (a) complies with [section 257(1)(b)](#DLM321914); or
 - (b) delivers to the Registrar for registration—
-  - (i) a copy of any order made by the Court under [section 257(2)(a)](#DLM321914) of this Act; or
-  - (ii) a copy of any order made by the Court under [section 257(2)(b)](#DLM321914) of this Act together with any documents required to comply with the order,—
+  - (i) a copy of any order made by the court under [section 257(2)(a)](#DLM321914); or
+  - (ii) a copy of any order made by the court under [section 257(2)(b)](#DLM321914) together with any documents required to comply with the order,—
 
 as the case may be.
 
@@ -8724,7 +8695,7 @@ as the case may be.
 
 #### 250 Court may terminate liquidation
 
-(1) The Court may, at any time after the appointment of a liquidator of a company, if it is satisfied that it is just and equitable to do so, make an order terminating the liquidation of the company.
+(1) The court may, at any time after the appointment of a liquidator of a company, if it is satisfied that it is just and equitable to do so, make an order terminating the liquidation of the company.
 
 (2) An application under this section may be made by—
 
@@ -8735,22 +8706,22 @@ as the case may be.
 - (e) a creditor of the company; or
 - (f) the Registrar.
 
-(2A) On an application by a deed administrator, the Court must have regard to—
+(2A) On an application by a deed administrator, the court must have regard to—
 
 - (a) any misconduct by the company's officers reported by the deed administrator, the liquidator, or the Registrar; and
 - (b) the commercial decision of the creditors in accepting the deed of company arrangement; and
 - (c) whether the deed of company arrangement would leave the company insolvent; and
-- (d) any other matters that the Court thinks fit.
+- (d) any other matters that the court thinks fit.
 
-(3) The Court may require the liquidator of the company to furnish a report to the Court with respect to any facts or matters relevant to the application.
+(3) The court may require the liquidator of the company to furnish a report to the court with respect to any facts or matters relevant to the application.
 
-(4) The Court may, on making an order under subsection (1) of this section, or at any time thereafter, make such other order as it thinks fit in connection with the termination of the liquidation.
+(4) The court may, on making an order under subsection (1), or at any time thereafter, make such other order as it thinks fit in connection with the termination of the liquidation.
 
-(5) Where the Court makes an order under this section, the person who applied for the order must, within 10 working days after the order was made, deliver a copy of the order to the Registrar for registration.
+(5) Where the court makes an order under this section, the person who applied for the order must, within 10 working days after the order was made, deliver a copy of the order to the Registrar for registration.
 
-(6) Where the Court makes an order under subsection (1) of this section, the company ceases to be in liquidation and the liquidator ceases to hold office with effect on and from the making of the order or such other date as may be specified in the order.
+(6) Where the court makes an order under subsection (1), the company ceases to be in liquidation and the liquidator ceases to hold office with effect on and from the making of the order or such other date as may be specified in the order.
 
-(7) Every person who fails to comply with subsection (5) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(7) Every person who fails to comply with subsection (5) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
@@ -8765,18 +8736,18 @@ as the case may be.
 
 #### 251 Restriction on rights of creditors to complete execution, distraint, or attachment
 
-(1) Subject to subsection (3) of this section, a creditor is not entitled to retain the benefit of any execution process, distress, or attachment over or against the property of a company unless the execution process, distress, or attachment is completed before—
+(1) Subject to subsection (3), a creditor is not entitled to retain the benefit of any execution process, distress, or attachment over or against the property of a company unless the execution process, distress, or attachment is completed before—
 
 - (a) the passing of a special resolution under [section 241(2)(a)](#DLM321678) or a resolution under section 241(2)(d) appointing a liquidator of the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
-- (b) the passing of a resolution by the board of a company under [section 241(2)(b)](#DLM321678) of this Act appointing a liquidator or the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
-- (c) the making of an application to the Court under [section 241(2)(c)](#DLM321678) of this Act to appoint a liquidator of the company.
+- (b) the passing of a resolution by the board of a company under [section 241(2)(b)](#DLM321678) appointing a liquidator or the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
+- (c) the making of an application to the court under [section 241(2)(c)](#DLM321678) to appoint a liquidator of the company.
 
-(2) Notwithstanding subsection (1) of this section,—
+(2) Notwithstanding subsection (1),—
 
 - (a) a person who, in good faith, purchases property of a company from an officer charged with an execution process acquires a good title as against the liquidator of the company:
 - (b) a person who, in good faith, purchases property of a company on which distress has been levied acquires a good title as against the liquidator of the company.
 
-(3) The Court may set aside the application of subsection (1) of this section to such an extent and on such terms and conditions as the Court thinks fit.
+(3) The court may set aside the application of subsection (1) to such an extent and on such terms and conditions as the court thinks fit.
 
 (4) For the purposes of this section,—
 
@@ -8784,7 +8755,7 @@ as the case may be.
 - (b) an attachment of a debt is completed by receipt of the debt:
 - (c) an execution against land is completed by sale, and, in the case of an equitable interest, by the appointment of a receiver.
 
-(5) Nothing in this section limits or affects [section 292](#DLM321975) of this Act.
+(5) Nothing in this section limits or affects [section 292](#DLM321975).
 
 1955 No 63 s 314; 1980 No 43 s 29
 
@@ -8798,35 +8769,35 @@ as the case may be.
 
 #### 252 Duties of officer in execution process
 
-(1) Subject to subsection (6) of this section, where—
+(1) Subject to subsection (6), where—
 
 - (a) property of a company is taken in an execution process; and
 - (b) before completion of the execution process the officer charged with the execution process receives notice that a liquidator of the company has been appointed,—
 
 he or she must, on being required by the liquidator to do so, deliver or transfer the property and any money received in satisfaction or partial satisfaction of the execution or paid to avoid a sale of the property, as the case may be, to the liquidator.
 
-(2) The costs of the execution process are a first charge on any property or money delivered or transferred to the liquidator under subsection (1) of this section and the liquidator may sell all or some of the property to satisfy that charge.
+(2) The costs of the execution process are a first charge on any property or money delivered or transferred to the liquidator under subsection (1) and the liquidator may sell all or some of the property to satisfy that charge.
 
-(3) Subject to subsection (6) of this section, where—
+(3) Subject to subsection (6), where—
 
 - (a) property of a company is sold in an execution process in respect of a judgment for a sum exceeding $500; or
 - (b) money is paid to the officer charged with the execution process to avoid a sale of the property,—
 
 the officer must retain the proceeds of sale or the money so paid for 10 working days.
 
-(4) Subject to subsection (6) of this section, if,—
+(4) Subject to subsection (6), if,—
 
 - (a) within the period of 10 working days, the officer has notice of—
-  - (i) the calling of a meeting at which a special resolution is proposed to appoint a liquidator pursuant to [section 241(2)(a)](#DLM321678) of this Act; or
-  - (ii) the calling of a meeting of the board at which a resolution is proposed to appoint a liquidator pursuant to [section 241(2)(b)](#DLM321678) of this Act; or
-  - (iii) the making of an application to the Court to appoint a liquidator pursuant to [section 241(2)(c)](#DLM321678) of this Act; and
+  - (i) the calling of a meeting at which a special resolution is proposed to appoint a liquidator pursuant to [section 241(2)(a)](#DLM321678); or
+  - (ii) the calling of a meeting of the board at which a resolution is proposed to appoint a liquidator pursuant to [section 241(2)(b)](#DLM321678); or
+  - (iii) the making of an application to the court to appoint a liquidator pursuant to [section 241(2)(c)](#DLM321678); and
 - (b) the company is put into liquidation—
 
 the officer must deduct from the amount the costs of the execution process and pay the balance to the liquidator.
 
-(5) A liquidator to whom money is paid under subsection (4) of this section is entitled to retain it as against the execution creditor.
+(5) A liquidator to whom money is paid under subsection (4) is entitled to retain it as against the execution creditor.
 
-(6) The Court may set aside the application of this section to such extent and on such terms and conditions as it thinks fit.
+(6) The court may set aside the application of this section to such extent and on such terms and conditions as it thinks fit.
 
 1955 No 63 s 315
 
@@ -8836,10 +8807,10 @@ the officer must deduct from the amount the costs of the execution process and p
 
 #### 253 Principal duty of liquidator
 
-Subject to [section 254](#DLM321905) of this Act, the principal duty of a liquidator of a company is—
+Subject to [section 254](#DLM321905), the principal duty of a liquidator of a company is—
 
 - (a) to take possession of, protect, realise, and distribute the assets, or the proceeds of the realisation of the assets, of the company to its creditors in accordance with this Act; and
-- (b) if there are surplus assets remaining, to distribute them, or the proceeds of the realisation of the surplus assets, in accordance with [section 313(4)](#DLM322809) of this Act—
+- (b) if there are surplus assets remaining, to distribute them, or the proceeds of the realisation of the surplus assets, in accordance with [section 313(4)](#DLM322809)—
 
 in a reasonable and efficient manner.
 
@@ -8847,11 +8818,11 @@ in a reasonable and efficient manner.
 
 #### 254 Liquidator not required to act in certain cases
 
-Notwithstanding any other provisions of this Part of this Act,—
+Notwithstanding any other provisions of this Part,—
 
-- (a) except where the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329) of this Act, a liquidator may, but is not required to, carry out any duty or exercise any power in relation to property that is subject to a charge:
+- (a) except where the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329), a liquidator may, but is not required to, carry out any duty or exercise any power in relation to property that is subject to a charge:
 - (b) where—
-  - (i) a company is put into liquidation under [section 241(2)(c)](#DLM321678) of this Act; and
+  - (i) a company is put into liquidation under [section 241(2)(c)](#DLM321678); and
   - (ii) the Official Assignee is the liquidator of the company; and
   - (iii) the company has no assets available for distribution to creditors of the company,—
 
@@ -8859,7 +8830,7 @@ the Official Assignee shall not be required, without the consent of the Minister
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act” for the words “Minister of Justice”.
+- Section 254(b): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -8867,37 +8838,37 @@ the Official Assignee shall not be required, without the consent of the Minister
 
 #### 255 Other duties of liquidator
 
-(1) Without limiting [section 253](#DLM321904) of this Act, a liquidator has the other functions and duties specified in this Act.
+(1) Without limiting [section 253](#DLM321904), a liquidator has the other functions and duties specified in this Act.
 
-(2) Without limiting subsection (1) of this section, a liquidator must,—
+(2) Without limiting subsection (1), a liquidator must,—
 
 - (a) forthwith after being appointed or being notified of his or her appointment, give public notice of—
   - (i) the liquidator's appointment; and
   - (ii) the date and time of the commencement of the liquidation; and
   - (iii) the address and telephone number to which, during normal business hours, inquiries may be directed by a creditor or shareholder; and
 - (b) within 10 working days of being appointed or being notified of his or her appointment, deliver to the Registrar for registration a notice of the liquidator's appointment; and
-- (c) within the applicable period referred to in subsection (3) of this section,—
+- (c) within the applicable period referred to in subsection (3),—
   - (i) prepare a list of every known creditor of the company with each creditor's address (if known); and
   - (ii) prepare and send to every known creditor, every shareholder, and the Registrar for registration,—
     - (A) a report containing a statement of the company's affairs, proposals for conducting the liquidation, and, if practicable, the estimated date of its completion; and
-    - (B) a notice explaining the right of a creditor or shareholder to require the liquidator to call a meeting of creditors under [section 314](#DLM322811) of this Act; and
+    - (B) a notice explaining the right of a creditor or shareholder to require the liquidator to call a meeting of creditors under [section 314](#DLM322811); and
     - (C) the list of creditors referred to in subparagraph (i); and
-- (d) Within 20 working days of the end of each period of 6 months following the date of commencement of the liquidation, prepare and send to every known creditor and every shareholder, and send or deliver to the Registrar, a report—
+- (d) within 20 working days of the end of each period of 6 months following the date of commencement of the liquidation, prepare and send to every known creditor and every shareholder, and send or deliver to the Registrar, a report—
   - (i) on the conduct of the liquidation during the preceding 6 months; and
   - (ii) of any further proposals which the liquidator has for completing the liquidation.
 
-(3) For the purposes of subsection (2)(c) of this section, **applicable period** means,—
+(3) For the purposes of subsection (2)(c), **applicable period** means,—
 
 - (a) in the case of a liquidator appointed under [section 241(2)(a), (b), or (d)](#DLM321678), 5 working days after the liquidator's appointment; or
-- (b) in the case of a liquidator appointed under paragraph (c) of subsection (2) of [section 241](#DLM321678) of this Act, 25 working days after the liquidator's appointment; or
-- (c) in either case, such longer period as the Court may allow.
+- (b) in the case of a liquidator appointed under paragraph (c) of subsection (2) of [section 241](#DLM321678), 25 working days after the liquidator's appointment; or
+- (c) in either case, such longer period as the court may allow.
 
-(4) The Court may, on the application of a liquidator,—
+(4) The court may, on the application of a liquidator,—
 
-- (a) exempt the liquidator from compliance with the provisions of paragraph (c) or paragraph (d) of subsection (2) of this section; or
+- (a) exempt the liquidator from compliance with the provisions of paragraph (c) or paragraph (d) of subsection (2); or
 - (b) modify the application of those provisions in relation to the liquidator,—
 
-on such terms and conditions as the Court thinks fit.
+on such terms and conditions as the court thinks fit.
 
 (5) *\[Repealed\]*
 
@@ -8905,10 +8876,10 @@ on such terms and conditions as the Court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a)(ii) was amended, as from 26 April 1999, by [section 6(a)](../1999/19-companies-amendment-act-1999.md#DLM22773) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and time”.
+- Section 255(2)(a)(ii): amended, on 26 April 1999, by [section 6(a)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 255(2)(c)(i): substituted, on 1 November 2007, by [section 19(1)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(2)(c)(ii)(C): added, on 1 November 2007, by [section 19(2)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (2)(d) was amended, as from 26 April 1999, by [section 6(b)](../1999/19-companies-amendment-act-1999.md#DLM22773) Companies Amendment Act 1999 (1999 No 19) by inserting the words “date of”.
+- Section 255(2)(d): amended, on 26 April 1999, by [section 6(b)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 255(3)(a): amended, on 1 November 2007, by [section 12](../2006/56-companies-amendment-act-2006.md#DLM389212) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(5): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(6): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
@@ -8919,11 +8890,11 @@ on such terms and conditions as the Court thinks fit.
 
 #### 256 Duties in relation to accounts
 
-(1) Subject to subsection (2) of this section, the liquidator of a company must—
+(1) Subject to subsection (2), the liquidator of a company must—
 
 - (a) keep accounts and records of the liquidation and permit those accounts and records, and the accounts and records in the company, to be inspected by—
-  - (i) any liquidation committee appointed under [section 314](#DLM322811) of this Act, unless the liquidator believes on reasonable grounds that inspection would be prejudicial to the liquidation; and
-  - (ii) if the Court so orders, a creditor or shareholder; and
+  - (i) any liquidation committee appointed under [section 314](#DLM322811), unless the liquidator believes on reasonable grounds that inspection would be prejudicial to the liquidation; and
+  - (ii) if the court so orders, a creditor or shareholder; and
 - (b) retain the accounts and records of the liquidation and of the company for not less than 1 year after completion of the liquidation.
 
 (2) The Registrar may, whether before or after the completion of the liquidation,—
@@ -8933,7 +8904,7 @@ on such terms and conditions as the Court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was amended, as from 3 June 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Companies Amendment Act 1998 (1998 No 31) by inserting the word “any”.
+- Section 256(2)(b): amended, on 3 June 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -8949,15 +8920,15 @@ on such terms and conditions as the Court thinks fit.
     - (A) all known assets have been disclaimed, or realised, or distributed without realisation; and
     - (B) all proceeds of realisation have been distributed; and
     - (C) the company is ready to be removed from the New Zealand register; and
-  - (iii) a summary of the applicable grounds on which the creditor or shareholder may object to the removal of the company from the New Zealand register under [section 321](#DLM322846) of this Act:
-- (b) send or deliver copies of the documents referred to in paragraph (a) of this subsection to the Registrar for registration.
+  - (iii) a summary of the applicable grounds on which the creditor or shareholder may object to the removal of the company from the New Zealand register under [section 321](#DLM322846):
+- (b) send or deliver copies of the documents referred to in paragraph (a) to the Registrar for registration.
 
-(2) The Court may, on the application of a liquidator,—
+(2) The court may, on the application of a liquidator,—
 
-- (a) exempt the liquidator from compliance with the provisions of subsection (1) of this section; or
+- (a) exempt the liquidator from compliance with the provisions of subsection (1); or
 - (b) modify the application of those provisions in relation to the liquidator,—
 
-on such terms and conditions as the Court thinks fit.
+on such terms and conditions as the court thinks fit.
 
 <a id="DLM321915"></a>
 
@@ -8965,20 +8936,20 @@ on such terms and conditions as the Court thinks fit.
 
 (1) The liquidator must have regard to—
 
-- (a) the views of the shareholders by whom any special resolution was passed at a meeting held for the purposes of [section 241(2)(a)](#DLM321678) of this Act set out in a resolution passed at that meeting:
-- (b) the views of creditors set out in any resolution passed at a meeting held for the purposes of [section 243](#DLM321684) of this Act:
-- (c) the views of creditors or shareholders set out in a resolution passed at a meeting called in accordance with subsection (2) of this section:
+- (a) the views of the shareholders by whom any special resolution was passed at a meeting held for the purposes of [section 241(2)(a)](#DLM321678) set out in a resolution passed at that meeting:
+- (b) the views of creditors set out in any resolution passed at a meeting held for the purposes of [section 243](#DLM321684):
+- (c) the views of creditors or shareholders set out in a resolution passed at a meeting called in accordance with subsection (2):
 - (d) the views of any liquidation committee given in writing to the liquidator.
 
-(2) For the purposes of subsection (1) of this section, a liquidator—
+(2) For the purposes of subsection (1), a liquidator—
 
-- (a) must summon meetings of shareholders at such times as may be specified by any resolution of shareholders passed at a meeting held for the purposes of [section 241(2)(a)](#DLM321678) of this Act:
-- (b) must summon meetings of creditors at such times as may be specified by any resolution of creditors passed at a meeting held for the purposes of [section 243](#DLM321684) of this Act:
+- (a) must summon meetings of shareholders at such times as may be specified by any resolution of shareholders passed at a meeting held for the purposes of [section 241(2)(a)](#DLM321678):
+- (b) must summon meetings of creditors at such times as may be specified by any resolution of creditors passed at a meeting held for the purposes of [section 243](#DLM321684):
 - (c) must summon a meeting of shareholders forthwith when required to do so by notice in writing given by shareholders holding shares on which has been paid up not less than 10% of the total amount paid up on all shares issued by the company:
 - (d) must summon a meeting of creditors forthwith when required to do so by notice in writing given by creditors to whom is owed not less than 10% of the total amount owed to all creditors of the company:
 - (e) may, at his or her discretion, summon a meeting of shareholders or creditors of the company.
 
-(3) A liquidator who calls a meeting of creditors or shareholders must call such a meeting in accordance with [Schedule 1](#DLM323288) or, if applicable, [Schedule 5](#DLM323523) to this Act, as the case may be.
+(3) A liquidator who calls a meeting of creditors or shareholders must call such a meeting in accordance with [Schedule 1](#DLM323288) or, if applicable, [Schedule 5](#DLM323523), as the case may be.
 
 (4) Nothing in this section limits or prevents a liquidator from exercising his or her discretion in carrying out his or her functions and duties under this Act.
 
@@ -9003,7 +8974,7 @@ on such terms and conditions as the Court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 258A was inserted, as from 3 May 2001, by [section 12](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90187) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 258A: inserted, on 3 May 2001, by [section 12](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90187) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 258A(1)(ca): inserted, on 1 November 2007, by [section 20](../2006/56-companies-amendment-act-2006.md#DLM389231) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -9023,13 +8994,13 @@ Every document entered into, made, or issued by a liquidator of a company on beh
 - (a) necessary to carry out the functions and duties of a liquidator under this Act; and
 - (b) conferred on a liquidator by this Act.
 
-(2) Without limiting subsection (1) of this section, a liquidator has the powers set out in [Schedule 6](#DLM323543) to this Act.
+(2) Without limiting subsection (1), a liquidator has the powers set out in [Schedule 6](#DLM323543).
 
 <a id="DLM321920"></a>
 
 #### 260A Liquidator may assign right to sue under this Act
 
-(1) The liquidator may, if the Court has first approved it, assign any right to sue that is conferred on the liquidator by this Act.
+(1) The liquidator may, if the court has first approved it, assign any right to sue that is conferred on the liquidator by this Act.
 
 (2) The application for approval may be—
 
@@ -9057,36 +9028,36 @@ Every document entered into, made, or issued by a liquidator of a company on beh
 - (e) a receiver, accountant, auditor, bank officer, or other person having knowledge of the affairs of the company; or
 - (f) a person who is acting or who has at any time acted as a solicitor for the company—
 
-to do any of the things specified in subsection (3) of this section.
+to do any of the things specified in subsection (3).
 
-(3) A person referred to in subsection (2) of this section may be required—
+(3) A person referred to in subsection (2) may be required—
 
 - (a) to attend on the liquidator at such reasonable time or times and at such place as may be specified in the notice:
 - (b) to provide the liquidator with such information about the business, accounts, or affairs of the company as the liquidator requests:
 - (c) to be examined on oath or affirmation by the liquidator or by a barrister or solicitor acting on behalf of the liquidator on any matter relating to the business, accounts, or affairs of the company:
 - (d) assist in the liquidation to the best of the person's ability.
 
-(3A) Without limiting subsection (3)(a) of this section, a person may be required to attend on the liquidator under that subsection at a meeting of creditors of the company.
+(3A) Without limiting subsection (3)(a), a person may be required to attend on the liquidator under that subsection at a meeting of creditors of the company.
 
-(4) Without limiting subsection (5) of this section, the liquidator may pay to a person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2) of this section, not being an employee of the company, reasonable travelling and other expenses in complying with a requirement of the liquidator under subsection (3) of this section.
+(4) Without limiting subsection (5), the liquidator may pay to a person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2), not being an employee of the company, reasonable travelling and other expenses in complying with a requirement of the liquidator under subsection (3).
 
-(5) The Court may, on the application of the liquidator or a person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2) of this section, not being an employee of the company, order that that person is entitled to receive reasonable remuneration and travelling and other expenses in complying with a requirement of the liquidator under subsection (3) of this section.
+(5) The court may, on the application of the liquidator or a person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2), not being an employee of the company, order that that person is entitled to receive reasonable remuneration and travelling and other expenses in complying with a requirement of the liquidator under subsection (3).
 
-(6) A person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2) of this section is not entitled to refuse to comply with a requirement of the liquidator under subsection (3) of this section by reason only that—
+(6) A person referred to in paragraph (d) or paragraph (e) or paragraph (f) of subsection (2) is not entitled to refuse to comply with a requirement of the liquidator under subsection (3) by reason only that—
 
-- (a) an application to the Court to be paid remuneration or travelling and other expenses has not been made or determined; or
+- (a) an application to the court to be paid remuneration or travelling and other expenses has not been made or determined; or
 - (b) remuneration or travelling and other expenses to which that person is entitled have not been paid in advance; or
 - (c) the liquidator has not paid that person travelling or other expenses.
 
 (6A) A person who fails to comply with a notice given under this section commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231).
 
-(7) Nothing in this section limits or affects [section 260](#DLM321919) of this Act.
+(7) Nothing in this section limits or affects [section 260](#DLM321919).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 1994, by section 312(1) Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “, from time to time,”.
-- Subsection (3A) was inserted, as from 1 July 1994, by section 31(2) Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (6A) was inserted, as from 3 May 2001, by [section 13](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90189) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 261(2): amended, on 1 July 1994, by section 31(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 261(3A): inserted, on 1 July 1994, by section 31(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 261(6A): inserted, on 3 May 2001, by [section 13](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90189) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -9094,7 +9065,7 @@ to do any of the things specified in subsection (3) of this section.
 
 #### 262 Documents in possession of receiver
 
-(1) A receiver is not required to deliver to a liquidator under [section 261](#DLM321921) of this Act any books, records, or documents that the receiver requires for the purpose of exercising any powers or functions as receiver in relation to property of a company in liquidation.
+(1) A receiver is not required to deliver to a liquidator under [section 261](#DLM321921) any books, records, or documents that the receiver requires for the purpose of exercising any powers or functions as receiver in relation to property of a company in liquidation.
 
 (2) The liquidator may, from time to time, by notice in writing, require the receiver—
 
@@ -9103,7 +9074,7 @@ to do any of the things specified in subsection (3) of this section.
 
 (3) The liquidator may take copies of such books, records, and documents made available for inspection or extracts from them.
 
-(4) The liquidator must pay the reasonable expenses of the receiver in complying with a requirement of the liquidator under subsection (2) of this section.
+(4) The liquidator must pay the reasonable expenses of the receiver in complying with a requirement of the liquidator under subsection (2).
 
 <a id="DLM321926"></a>
 
@@ -9111,12 +9082,12 @@ to do any of the things specified in subsection (3) of this section.
 
 (1) A person is not entitled, as against the liquidator of a company, to claim or enforce a lien over books, records, or documents of the company.
 
-(2) If the lien arises in relation to a debt for the provision of services to the company before the commencement of the liquidation, the debt is a preferential claim against the company under [section 312](#DLM322807) of this Act to the extent of 10% of the total value of the debt, up to a maximum amount of $2,000.
+(2) If the lien arises in relation to a debt for the provision of services to the company before the commencement of the liquidation, the debt is a preferential claim against the company under [section 312](#DLM322807) to the extent of 10% of the total value of the debt, up to a maximum amount of $2,000.
 
-(3) Nothing in this section applies to a company that was put into liquidation pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act if—
+(3) Nothing in this section applies to a company that was put into liquidation pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) if—
 
-- (a) the board of the company passed a resolution of the kind referred to in [section 243(8)](#DLM321684) of this Act; and
-- (b) [section 244](#DLM321691) of this Act does not apply in relation to the company.
+- (a) the board of the company passed a resolution of the kind referred to in [section 243(8)](#DLM321684); and
+- (b) [section 244](#DLM321691) does not apply in relation to the company.
 
 <details><summary>Amendment history</summary>
 
@@ -9128,7 +9099,7 @@ to do any of the things specified in subsection (3) of this section.
 
 #### 264 Delivery of document creating charge over property
 
-(1) A person is required to deliver a document to a liquidator under [section 261](#DLM321921) of this Act even though possession of the document creates a charge over property of a company.
+(1) A person is required to deliver a document to a liquidator under [section 261](#DLM321921) even though possession of the document creates a charge over property of a company.
 
 (2) Production of the document to the liquidator does not prejudice the existence or priority of the charge, but the liquidator must make the document available to the person entitled to it for the purpose of dealing with or realising the charge or the secured property.
 
@@ -9136,33 +9107,33 @@ to do any of the things specified in subsection (3) of this section.
 
 #### 265 Examination by liquidator
 
-(1) A liquidator or a barrister or solicitor acting on behalf of the liquidator may administer an oath to, or take the affirmation of, a person required to be examined under [section 261](#DLM321921) of this Act.
+(1) A liquidator or a barrister or solicitor acting on behalf of the liquidator may administer an oath to, or take the affirmation of, a person required to be examined under [section 261](#DLM321921).
 
-(2) A person required to be examined under [section 261](#DLM321921) of this Act is entitled to be represented by a barrister or solicitor.
+(2) A person required to be examined under [section 261](#DLM321921) is entitled to be represented by a barrister or solicitor.
 
-(3) A liquidator or a barrister or solicitor acting on behalf of the liquidator who conducts an examination under [section 261](#DLM321921) of this Act must ensure that the examination is recorded in writing or by means of a tape recorder or other similar device.
+(3) A liquidator or a barrister or solicitor acting on behalf of the liquidator who conducts an examination under [section 261](#DLM321921) must ensure that the examination is recorded in writing or by means of a tape recorder or other similar device.
 
 <a id="DLM321929"></a>
 
-#### 266 Powers of Court
+#### 266 Powers of court
 
-(1) The Court may, on the application of the liquidator, order a person who has failed to comply with a requirement of the liquidator under [section 261](#DLM321921) of this Act to comply with that requirement.
+(1) The court may, on the application of the liquidator, order a person who has failed to comply with a requirement of the liquidator under [section 261](#DLM321921) to comply with that requirement.
 
-(2) The Court may, on the application of the liquidator, order a person to whom [section 261](#DLM321921) of this Act applies to—
+(2) The court may, on the application of the liquidator, order a person to whom [section 261](#DLM321921) applies to—
 
-- (a) attend before the Court and be examined on oath or affirmation by the Court or the liquidator or a barrister or solicitor acting on behalf of the liquidator on any matter relating to the business, accounts, or affairs of the company:
+- (a) attend before the court and be examined on oath or affirmation by the court or the liquidator or a barrister or solicitor acting on behalf of the liquidator on any matter relating to the business, accounts, or affairs of the company:
 - (b) produce any books, records, or documents relating to the business, accounts, or affairs of the company in that person's possession or under that person's control.
 
-(3) Where a person is examined under subsection (2)(a) of this section,—
+(3) Where a person is examined under subsection (2)(a),—
 
 - (a) the examination must be recorded in writing; and
 - (b) the person examined must sign the record.
 
-(4) Subject to any directions by the Court, a record of an examination under this section is admissible in evidence in any proceedings under this Part of this Act, [section 383](#DLM323252) of this Act, [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, or [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993.
+(4) Subject to any directions by the court, a record of an examination under this section is admissible in evidence in any proceedings under this Part, [section 383](#DLM323252), [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, or [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46) by substituting the words “, section 383 of this Act, section 60A of the Securities Act 1978, section 43F of the Securities Markets Act 1988, or section 44F of the Takeovers Act 1993” for the words “or section 383 of this Act”.
+- Section 266(4): amended, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -9170,7 +9141,7 @@ to do any of the things specified in subsection (3) of this section.
 
 #### 267 Self-incrimination
 
-(1) A person is not excused from answering a question in the course of being examined under [section 261](#DLM321921) or [section 266](#DLM321929) of this Act on the ground that the answer may incriminate or tend to incriminate that person.
+(1) A person is not excused from answering a question in the course of being examined under [section 261](#DLM321921) or [section 266](#DLM321929) on the ground that the answer may incriminate or tend to incriminate that person.
 
 (2) The testimony of the person examined is not admissible as evidence in criminal proceedings against that person except on a charge of perjury in relation to that testimony.
 
@@ -9183,13 +9154,13 @@ to do any of the things specified in subsection (3) of this section.
 - (a) if a shareholder is liable to calls, make calls on the shares held by that shareholder:
 - (b) if a shareholder or former shareholder is liable to the company, enforce that liability.
 
-(2) A call made under subsection (1)(a) of this section must be made in writing.
+(2) A call made under subsection (1)(a) must be made in writing.
 
 <a id="DLM321933"></a>
 
 #### 269 Power to disclaim onerous property
 
-(1) Subject to [section 270](#DLM321937) of this Act, a liquidator may disclaim onerous property even though the liquidator has taken possession of it, tried to sell it, or otherwise exercised rights of ownership in relation to it.
+(1) Subject to [section 270](#DLM321937), a liquidator may disclaim onerous property even though the liquidator has taken possession of it, tried to sell it, or otherwise exercised rights of ownership in relation to it.
 
 (2) For the purposes of this section, **onerous property**—
 
@@ -9211,19 +9182,19 @@ to do any of the things specified in subsection (3) of this section.
 
 (5) A person suffering loss or damage as a result of a disclaimer under this section may—
 
-- (a) claim as a creditor of the company for the amount of the loss or damage, taking account of the effect of an order made by the Court under paragraph (b) of this subsection:
-- (b) apply to the Court for an order that the disclaimed property be delivered to or vested in that person.
+- (a) claim as a creditor of the company for the amount of the loss or damage, taking account of the effect of an order made by the court under paragraph (b):
+- (b) apply to the court for an order that the disclaimed property be delivered to or vested in that person.
 
-(6) The Court may make an order under subsection (5)(b) of this section if it is satisfied that it is just that the property should be vested in the applicant.
+(6) The court may make an order under subsection (5)(b) if it is satisfied that it is just that the property should be vested in the applicant.
 
 1955 No 63 s 312
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 26 April 1999, by [section 7](../1999/19-companies-amendment-act-1999.md#DLM22774) Companies Amendment Act 1999 (1999 No 19).
+- Section 269(2): substituted, on 26 April 1999, by [section 7](../1999/19-companies-amendment-act-1999.md#DLM22774) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 269(2)(a)(ii): substituted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 269(2)(a)(iii): added, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (2)(b) was substituted, as from 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 269(2)(b): substituted, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 269(2)(b)(iii): amended, on 24 November 2009, by [section 19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498404) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
@@ -9238,12 +9209,12 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 271 Pooling of assets of related companies
 
-(1) On the application of the liquidator, or a creditor or shareholder, the Court, if satisfied that it is just and equitable to do so, may order that—
+(1) On the application of the liquidator, or a creditor or shareholder, the court, if satisfied that it is just and equitable to do so, may order that—
 
 - (a) a company that is, or has been, related to the company in liquidation must pay to the liquidator the whole or part of any or all of the claims made in the liquidation:
-- (b) where 2 or more related companies are in liquidation, the liquidations in respect of each company must proceed together as if they were 1 company to the extent that the Court so orders and subject to such terms and conditions as the Court may impose.
+- (b) where 2 or more related companies are in liquidation, the liquidations in respect of each company must proceed together as if they were 1 company to the extent that the court so orders and subject to such terms and conditions as the court may impose.
 
-(2) The Court may make such other order or give such directions to facilitate giving effect to an order under subsection (1) of this section as it thinks fit.
+(2) The court may make such other order or give such directions to facilitate giving effect to an order under subsection (1) as it thinks fit.
 
 1955 No 63 ss 315A, 315B; 1980 No 43 s 30
 
@@ -9251,7 +9222,7 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 271A Notice that application filed must be given to administrators and creditors
 
-(1) Unless the Court orders otherwise, an applicant for an order under [section 271(1)(b)](#DLM321938) must give notice that the application has been filed to the liquidator and each creditor of each related company in liquidation.
+(1) Unless the court orders otherwise, an applicant for an order under [section 271(1)(b)](#DLM321938) must give notice that the application has been filed to the liquidator and each creditor of each related company in liquidation.
 
 (2) An applicant need not give notice to himself or herself.
 
@@ -9273,22 +9244,22 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 272 Guidelines for orders
 
-(1) In deciding whether it is just and equitable to make an order under [section 271(1)(a)](#DLM321938) of this Act, the Court must have regard to the following matters:
+(1) In deciding whether it is just and equitable to make an order under [section 271(1)(a)](#DLM321938), the court must have regard to the following matters:
 
 - (a) the extent to which the related company took part in the management of the company in liquidation:
 - (b) the conduct of the related company towards the creditors of the company in liquidation:
 - (c) the extent to which the circumstances that gave rise to the liquidation of the company are attributable to the actions of the related company:
-- (d) such other matters as the Court thinks fit.
+- (d) such other matters as the court thinks fit.
 
-(2) In deciding whether it is just and equitable to make an order under [section 271(1)(b)](#DLM321938) of this Act, the Court must have regard to the following matters:
+(2) In deciding whether it is just and equitable to make an order under [section 271(1)(b)](#DLM321938), the court must have regard to the following matters:
 
 - (a) the extent to which any of the companies took part in the management of any of the other companies:
 - (b) the conduct of any of the companies towards the creditors of any of the other companies:
 - (c) the extent to which the circumstances that gave rise to the liquidation of any of the companies are attributable to the actions of any of the other companies:
 - (d) the extent to which the businesses of the companies have been combined:
-- (e) such other matters as the Court thinks fit.
+- (e) such other matters as the court thinks fit.
 
-(3) The fact that creditors of a company in liquidation relied on the fact that another company is, or was, related to it is not a ground for making an order under [section 271](#DLM321938) of this Act.
+(3) The fact that creditors of a company in liquidation relied on the fact that another company is, or was, related to it is not a ground for making an order under [section 271](#DLM321938).
 
 1955 No 63 s 315C; 1980 No 43 s 30
 
@@ -9296,16 +9267,16 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 273 Certain conduct prohibited
 
-(1) If a company is in liquidation, or an application has been made to the Court for an order that a company be put into liquidation, as the case may be, no person may—
+(1) If a company is in liquidation, or an application has been made to the court for an order that a company be put into liquidation, as the case may be, no person may—
 
 - (a) leave New Zealand with the intention of—
   - (i) avoiding payment of money due to the company; or
   - (ii) avoiding examination in relation to the affairs of the company; or
-  - (iii) avoiding compliance with an order of the Court or some other obligation under this Part of this Act in relation to the affairs of the company; or
+  - (iii) avoiding compliance with an order of the court or some other obligation under this Part in relation to the affairs of the company; or
 - (b) conceal or remove property of the company with the intention of preventing or delaying the liquidator taking custody or control of it; or
 - (c) destroy, conceal, or remove records or other documents of the company.
 
-(2) A person who contravenes subsection (1) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231) of this Act.
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231).
 
 <a id="DLM321942"></a>
 
@@ -9316,7 +9287,7 @@ If a person whose rights would be affected by the disclaimer of onerous property
 - (a) forthwith after the company is put into liquidation, give the liquidator details of property of the company in his or her possession or under his or her control; and
 - (b) on being required to do so by the liquidator, forthwith or within such time as may be specified by the liquidator, deliver the property to the liquidator or such other person as the liquidator may direct, or dispose of the property in such manner as the liquidator may direct.
 
-(2) A person who fails to comply with subsection (1) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231) of this Act.
+(2) A person who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231).
 
 <a id="DLM321943"></a>
 
@@ -9337,7 +9308,7 @@ If a person whose rights would be affected by the disclaimer of onerous property
 - (b) make it a condition of the supply of the service to a liquidator, or to a company in liquidation, that payment be made of outstanding charges due for the service in relation to a period before the commencement of the liquidation; or
 - (c) make it a condition of the supply of the service to a company in liquidation that the liquidator personally guarantees payment of the charges that would be incurred for the supply of the service.
 
-(4) The charges incurred by a liquidator for the supply of an essential service are an expense incurred by the liquidator for the purposes of [clause 1(1)(a)](#DLM323546) of Schedule 7 to this Act.
+(4) The charges incurred by a liquidator for the supply of an essential service are an expense incurred by the liquidator for the purposes of [clause 1(1)(a)](#DLM323546) of Schedule 7.
 
 <details><summary>Amendment history</summary>
 
@@ -9349,16 +9320,16 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 276 Remuneration of liquidators
 
-(1) Subject to [section 284(1)(e)](#DLM321958) of this Act, every liquidator, not being an Official Assignee, appointed under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) of this Act is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as liquidator.
+(1) Subject to [section 284(1)(e)](#DLM321958), every liquidator, not being an Official Assignee, appointed under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as liquidator.
 
-(2) Unless the Court otherwise orders, every Official Assignee who is appointed a liquidator under paragraph (a) of subsection (2) of [section 241](#DLM321678) of this Act and every liquidator appointed under paragraph (c) of that subsection shall charge remuneration either—
+(2) Unless the court otherwise orders, every Official Assignee who is appointed a liquidator under paragraph (a) of subsection (2) of [section 241](#DLM321678) and every liquidator appointed under paragraph (c) of that subsection shall charge remuneration either—
 
-- (a) of an amount equal to the amount fixed under [section 277](#DLM321948) of this Act; or
+- (a) of an amount equal to the amount fixed under [section 277](#DLM321948); or
 - (b) at, or in accordance with, such rate or rates as may be prescribed under that section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1994, by section 32 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “subsection (2)” for the expression “subsection (1)”.
+- Section 276(1): amended, on 1 July 1994, by section 32 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -9366,9 +9337,9 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 277 Rates of remuneration
 
-(1) The Governor-General may from time to time, by Order in Council, for the purposes of [section 276](#DLM321946) of this Act, make regulations fixing an amount or prescribing a rate or rates in respect of the remuneration of liquidators to which that section applies.
+(1) The Governor-General may from time to time, by Order in Council, for the purposes of [section 276](#DLM321946), make regulations fixing an amount or prescribing a rate or rates in respect of the remuneration of liquidators to which that section applies.
 
-(2) Without limiting subsection (1) of this section, such regulations may—
+(2) Without limiting subsection (1), such regulations may—
 
 - (a) prescribe an hourly or other rate or rates of remuneration and different rates may be prescribed in respect of work undertaken in the liquidation by different classes of persons:
 - (b) prescribe a rate or rates by reference to the net value of the assets realised by the liquidator, together with such other amounts as may be specified:
@@ -9385,9 +9356,9 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 #### 279 Liquidator ceases to hold office on completion of liquidation
 
-(1) A liquidator ceases to hold office on the completion of the liquidation in accordance with [section 249](#DLM321698) of this Act.
+(1) A liquidator ceases to hold office on the completion of the liquidation in accordance with [section 249](#DLM321698).
 
-(2) Subsection (1) of this section does not limit [section 284](#DLM321958) or [section 286](#DLM321964) of this Act.
+(2) Subsection (1) does not limit [section 284](#DLM321958) or [section 286](#DLM321964).
 
 ### Qualifications and supervision of liquidators
 
@@ -9395,7 +9366,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 #### 280 Qualifications of liquidators
 
-(1) Unless the Court orders otherwise, none of the following persons may be appointed or act as a liquidator of a company:
+(1) Unless the court orders otherwise, none of the following persons may be appointed or act as a liquidator of a company:
 
 - (a) a person less than 18 years old:
 - (b) a creditor of the company in liquidation:
@@ -9405,21 +9376,21 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (d) an undischarged bankrupt:
 - (e) a person who is, or is deemed to be, subject to a compulsory treatment order made under [Part 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (f) a person in respect of whom an order has been made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
-- (g) a person in respect of whom an order has been made under [section 286(5)](#DLM321964) of this Act:
+- (g) a person in respect of whom an order has been made under [section 286(5)](#DLM321964):
 - (h) a person in respect of whom an order has been made under [section 37(6)](122-receiverships-act-1993.md#DLM327767) of the Receiverships Act 1993:
 - (ha) a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
 - (i) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section 199K or section 199L of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
 - (j) a person who is prohibited from being an officer or promoter of, or being concerned or taking part in the management of, a company under section 199N of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
-- (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259) of this Act:
+- (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company.
+- (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 - (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
 
 (1A) Subsection (1)(ca) or (cb) does not apply if all the creditors consent to the appointment of the person in question.
 
 (2) A body corporate must not be appointed or act as a liquidator.
 
-(3) A person who contravenes subsection (1) or subsection (2) of this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(3) A person who contravenes subsection (1) or subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 (4) A person other than the Official Assignee must not be appointed a liquidator unless he or she has first certified in writing that he or she is not disqualified under subsection (1).
 
@@ -9427,8 +9398,8 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 - Section 280(1)(ca): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1)(cb): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (1)(ha) was inserted, as from 1 July 1994, by section 33 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (1)(ka) was inserted, as from 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 280(1)(ha): inserted, on 1 July 1994, by section 33 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 280(1)(m): added, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
@@ -9452,21 +9423,21 @@ The appointment of a person, other than an Official Assignee, as liquidator is o
 
 #### 283 Vacancies in office of liquidator
 
-(1) The office of liquidator becomes vacant if the person holding office resigns, dies, or becomes disqualified under [section 280](#DLM321952) of this Act.
+(1) The office of liquidator becomes vacant if the person holding office resigns, dies, or becomes disqualified under [section 280](#DLM321952).
 
 (2) A person, other than an Official Assignee, may resign from the office of liquidator by appointing another such person as his or her successor and sending or delivering notice in writing of the appointment of his or her successor to the Registrar for registration.
 
 (3) With the approval of the Official Assignee for New Zealand, an Official Assignee may resign from the office of liquidator by appointing another Official Assignee as his or her successor.
 
-(4) The Court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) of this Act to be the liquidator of the company.
+(4) The court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678)  to be the liquidator of the company.
 
 (5) If, for any reason other than resignation, a vacancy occurs in the office of liquidator, written notice of the vacancy must forthwith be sent or delivered to the Official Assignee for New Zealand by the person vacating office or, if that person is unable to act, by his or her personal representative.
 
 (6) If, as the result of the vacation of office by a liquidator, other than an Official Assignee, no person is acting as liquidator, the Official Assignee for New Zealand may appoint a person to act as liquidator until a successor is appointed under this section.
 
-(7) If a vacancy occurs in the office of the liquidator, or a liquidator has been appointed under subsection (6) of this section, as the case may be, the Court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, or the Official Assignee for New Zealand, appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) of this Act to be the liquidator of the company.
+(7) If a vacancy occurs in the office of the liquidator, or a liquidator has been appointed under subsection (6), as the case may be, the court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, or the Official Assignee for New Zealand, appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) to be the liquidator of the company.
 
-(8) A liquidator appointed under subsection (7) of this section must, within 10 working days of being appointed or being notified of his or her appointment, deliver a notice of his or her appointment to the Registrar for registration.
+(8) A liquidator appointed under subsection (7) must, within 10 working days of being appointed or being notified of his or her appointment, deliver a notice of his or her appointment to the Registrar for registration.
 
 (9) A person vacating the office of liquidator must, where practicable, provide such information and give such assistance to that person's successor as he or she reasonably requires in taking over the duties of liquidator.
 
@@ -9474,36 +9445,36 @@ The appointment of a person, other than an Official Assignee, as liquidator is o
 
 #### 284 Court supervision of liquidation
 
-(1) On the application of the liquidator, a liquidation committee, or, with the leave of the Court, a creditor, shareholder, other entitled person, or director of a company in liquidation, the Court may—
+(1) On the application of the liquidator, a liquidation committee, or, with the leave of the court, a creditor, shareholder, other entitled person, or director of a company in liquidation, the court may—
 
 - (a) give directions in relation to any matter arising in connection with the liquidation:
 - (b) confirm, reverse, or modify an act or decision of the liquidator:
 - (c) order an audit of the accounts of the liquidation:
 - (d) order the liquidator to produce the accounts and records of the liquidation for audit and to provide the auditor with such information concerning the conduct of the liquidation as the auditor requests:
 - (e) in respect of any period, review or fix the remuneration of the liquidator at a level which is reasonable in the circumstances:
-- (f) to the extent that an amount retained by the liquidator as remuneration is found by the Court to be unreasonable in the circumstances, order the liquidator to refund the amount:
+- (f) to the extent that an amount retained by the liquidator as remuneration is found by the court to be unreasonable in the circumstances, order the liquidator to refund the amount:
 - (g) declare whether or not the liquidator was validly appointed or validly assumed custody or control of property:
 - (h) make an order concerning the retention or the disposition of the accounts and records of the liquidation or of the company.
 
-(2) The powers given by subsection (1) of this section are in addition to any other powers a Court may exercise in its jurisdiction relating to liquidators under this Part of this Act, and may be exercised in relation to a matter occurring either before or after the commencement of the liquidation, or the removal of the company from the New Zealand register, and whether or not the liquidator has ceased to act as liquidator when the application or the order is made.
+(2) The powers given by subsection (1) are in addition to any other powers a court may exercise in its jurisdiction relating to liquidators under this Part, and may be exercised in relation to a matter occurring either before or after the commencement of the liquidation, or the removal of the company from the New Zealand register, and whether or not the liquidator has ceased to act as liquidator when the application or the order is made.
 
-(3) Subject to subsection (4) of this section, a liquidator who has—
+(3) Subject to subsection (4), a liquidator who has—
 
-- (a) obtained a direction of a Court with respect to a matter connected with the exercise of the powers or functions of liquidator; and
+- (a) obtained a direction of a court with respect to a matter connected with the exercise of the powers or functions of liquidator; and
 - (b) acted in accordance with the direction—
 
 is entitled to rely on having so acted as a defence to a claim in relation to anything done or not done in accordance with the direction.
 
-(4) A Court may, on the application of any person, order that, by reason of the circumstances in which a direction was obtained under subsection (1) of this section, the liquidator does not have the protection given by subsection (3) of this section.
+(4) A court may, on the application of any person, order that, by reason of the circumstances in which a direction was obtained under subsection (1), the liquidator does not have the protection given by subsection (3).
 
 <a id="DLM321959"></a>
 
 #### 285 Meaning of failure to comply
 
-(1) In [section 286](#DLM321964) of this Act unless the context otherwise requires, **failure to comply** means a failure of a liquidator to comply with a relevant duty arising—
+(1) In [section 286](#DLM321964) unless the context otherwise requires, **failure to comply** means a failure of a liquidator to comply with a relevant duty arising—
 
-- (a) under this or any other Act or rule of law or Rules of Court; or
-- (b) under any order or direction of a Court other than an order to comply made under that section;—
+- (a) under this or any other Act or rule of law or rules of court; or
+- (b) under any order or direction of a court other than an order to comply made under that section;—
 
 and **comply**, **compliance**, and **failed to comply** have corresponding meanings.
 
@@ -9530,22 +9501,22 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 - (g) if the liquidator is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
 - (h) an Official Assignee.
 
-(2) No application may be made to a Court by a person other than a liquidator in relation to a failure to comply unless notice of the failure to comply has been served on the liquidator not less than 5 working days before the date of the application and, as at the date of the application, there is a continuing failure to comply.
+(2) No application may be made to a court by a person other than a liquidator in relation to a failure to comply unless notice of the failure to comply has been served on the liquidator not less than 5 working days before the date of the application and, as at the date of the application, there is a continuing failure to comply.
 
-(3) If the Court is satisfied that there is, or has been, a failure to comply, the Court may—
+(3) If the court is satisfied that there is, or has been, a failure to comply, the court may—
 
 - (a) relieve the liquidator of the duty to comply wholly or in part; or
 - (b) without prejudice to any other remedy which may be available in relation to a breach of duty by the liquidator, order the liquidator to comply to the extent specified in the order.
 
-(4) A Court may, in relation to a person who fails to comply with an order made under subsection (3) of this section, or is or becomes disqualified under [section 280](#DLM321952) of this Act to become or remain a liquidator,—
+(4) A court may, in relation to a person who fails to comply with an order made under subsection (3), or is or becomes disqualified under [section 280](#DLM321952) to become or remain a liquidator,—
 
 - (a) remove the liquidator from office; or
-- (b) order that the person may be appointed and act, or may continue to act, as liquidator, notwithstanding the provisions of [section 280](#DLM321952) of this Act.
+- (b) order that the person may be appointed and act, or may continue to act, as liquidator, notwithstanding the provisions of [section 280](#DLM321952).
 
-(5) If the Court is satisfied that a person is unfit to act as a liquidator by reason of persistent failures to comply or the seriousness of a failure to comply,—
+(5) If the court is satisfied that a person is unfit to act as a liquidator by reason of persistent failures to comply or the seriousness of a failure to comply,—
 
-- (a) the Court must make a prohibition order; and
-- (b) the period of the order is a matter for the discretion of the Court but the Court may make a prohibition period for an indefinite period.
+- (a) the court must make a prohibition order; and
+- (b) the period of the order is a matter for the discretion of the court but the court may make a prohibition period for an indefinite period.
 
 (6) A person to whom a prohibition order applies must not—
 
@@ -9554,23 +9525,22 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 
 (7) Evidence that, on 2 or more occasions,—
 
-- (a) a Court has made an order to comply under this section in respect of the same person; or
+- (a) a court has made an order to comply under this section in respect of the same person; or
 - (b) an application for an order to comply under this section has been made in respect of the same person and that in each case the person has complied after the making of the application and before the hearing,—
 
 is, in the absence of special reasons to the contrary, evidence of persistent failures to comply for the purposes of this section.
 
-(8) In making an order under this section a Court may, if it thinks fit,—
+(8) In making an order under this section a court may, if it thinks fit,—
 
 - (a) make an order extending the time for compliance; or
 - (b) impose a term or condition; or
 - (c) make an ancillary order.
 
-(9) A copy of every order made under subsection (5) of this section must, within 10 working days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a file indexed by reference to the name of the liquidator concerned.
+(9) A copy of every order made under subsection (5) must, within 10 working days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a file indexed by reference to the name of the liquidator concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 286(1)(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Subsection (1)(f) was amended, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39), by substituting the words “Institute of Chartered Accountants of New Zealand” for the words “New Zealand Society of Accountants”.
 - Section 286(5): substituted, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -9582,26 +9552,26 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 
 #### 287 Meaning of inability to pay debts
 
-Unless the contrary is proved, and subject to [section 288](#DLM321969) of this Act, a company is presumed to be unable to pay its debts if—
+Unless the contrary is proved, and subject to [section 288](#DLM321969), a company is presumed to be unable to pay its debts if—
 
 - (a) the company has failed to comply with a statutory demand; or
 - (b) execution issued against the company in respect of a judgment debt has been returned unsatisfied in whole or in part; or
 - (c) a person entitled to a charge over all or substantially all of the property of the company has appointed a receiver under the instrument creating the charge; or
-- (d) a compromise between a company and its creditors has been put to a vote in accordance with [Part 14](#DLM321160) of this Act but has not been approved.
+- (d) a compromise between a company and its creditors has been put to a vote in accordance with [Part 14](#DLM321160) but has not been approved.
 
 <a id="DLM321969"></a>
 
 #### 288 Evidence and other matters
 
-(1) On an application to the Court for an order that a company be put into liquidation, evidence of failure to comply with a statutory demand is not admissible as evidence that a company is unable to pay its debts unless the application is made within 30 working days after the last date for compliance with the demand.
+(1) On an application to the court for an order that a company be put into liquidation, evidence of failure to comply with a statutory demand is not admissible as evidence that a company is unable to pay its debts unless the application is made within 30 working days after the last date for compliance with the demand.
 
-(2) [Section 287](#DLM321967) of this Act does not prevent proof by other means that a company is unable to pay its debts.
+(2) [Section 287](#DLM321967) does not prevent proof by other means that a company is unable to pay its debts.
 
-(3) Information or records acquired under [section 178](#DLM320841) of this Act or, if the Court so orders, under [section 179](#DLM320842) of this Act, may be received as evidence that a company is unable to pay its debts.
+(3) Information or records acquired under [section 178](#DLM320841) or, if the court so orders, under [section 179](#DLM320842), may be received as evidence that a company is unable to pay its debts.
 
 (4) In determining whether a company is unable to pay its debts, its contingent or prospective liabilities may be taken into account.
 
-(5) An application to the Court for an order that a company be put into liquidation on the ground that it is unable to pay its debts may be made by a contingent or prospective creditor only with the leave of the Court; and the Court may give such leave, with or without conditions, only if it is satisfied that a prima facie case has been made out that the company is unable to pay its debts.
+(5) An application to the court for an order that a company be put into liquidation on the ground that it is unable to pay its debts may be made by a contingent or prospective creditor only with the leave of the court; and the court may give such leave, with or without conditions, only if it is satisfied that a prima facie case has been made out that the company is unable to pay its debts.
 
 <a id="DLM321970"></a>
 
@@ -9614,45 +9584,45 @@ Unless the contrary is proved, and subject to [section 288](#DLM321969) of this 
 - (a) be in respect of a debt that is due and is not less than the prescribed amount; and
 - (b) be in writing; and
 - (c) be served on the company; and
-- (d) require the company to pay the debt, or enter into a compromise under [Part 14](#DLM321160) of this Act, or otherwise compound with the creditor, or give a charge over its property to secure payment of the debt, to the reasonable satisfaction of the creditor, within 15 working days of the date of service, or such longer period as the Court may order.
+- (d) require the company to pay the debt, or enter into a compromise under [Part 14](#DLM321160), or otherwise compound with the creditor, or give a charge over its property to secure payment of the debt, to the reasonable satisfaction of the creditor, within 15 working days of the date of service, or such longer period as the court may order.
 
 <a id="DLM321971"></a>
 
 #### 290 Court may set aside statutory demand
 
-(1) The Court may, on the application of the company, set aside a statutory demand.
+(1) The court may, on the application of the company, set aside a statutory demand.
 
 (2) The application must be—
 
 - (a) made within 10 working days of the date of service of the demand; and
 - (b) served on the creditor within 10 working days of the date of service of the demand.
 
-(3) No extension of time may be given for making or serving an application to have a statutory demand set aside, but, at the hearing of the application, the Court may extend the time for compliance with the statutory demand.
+(3) No extension of time may be given for making or serving an application to have a statutory demand set aside, but, at the hearing of the application, the court may extend the time for compliance with the statutory demand.
 
-(4) The Court may grant an application to set aside a statutory demand if it is satisfied that—
+(4) The court may grant an application to set aside a statutory demand if it is satisfied that—
 
 - (a) there is a substantial dispute whether or not the debt is owing or is due; or
 - (b) the company appears to have a counterclaim, set-off, or cross-demand and the amount specified in the demand less the amount of the counterclaim, set-off, or cross-demand is less than the prescribed amount; or
 - (c) the demand ought to be set aside on other grounds.
 
-(5) A demand must not be set aside by reason only of a defect or irregularity unless the Court considers that substantial injustice would be caused if it were not set aside.
+(5) A demand must not be set aside by reason only of a defect or irregularity unless the court considers that substantial injustice would be caused if it were not set aside.
 
-(6) In subsection (5) of this section, **defect** includes a material misstatement of the amount due to the creditor and a material misdescription of the debt referred to in the demand.
+(6) In subsection (5), **defect** includes a material misstatement of the amount due to the creditor and a material misdescription of the debt referred to in the demand.
 
 (7) An order under this section may be made subject to conditions.
 
 <a id="DLM321973"></a>
 
-#### 291 Additional powers of Court on application to set aside statutory demand
+#### 291 Additional powers of court on application to set aside statutory demand
 
-(1) If, on the hearing of an application under [section 290](#DLM321971) of this Act, the Court is satisfied that there is a debt due by the company to the creditor that is not the subject of a substantial dispute, or is not subject to a counterclaim, set-off, or cross-demand, the Court may—
+(1) If, on the hearing of an application under [section 290](#DLM321971), the court is satisfied that there is a debt due by the company to the creditor that is not the subject of a substantial dispute, or is not subject to a counterclaim, set-off, or cross-demand, the court may—
 
 - (a) order the company to pay the debt within a specified period and that, in default of payment, the creditor may make an application to put the company into liquidation; or
-- (b) dismiss the application and forthwith make an order under [section 241(4)](#DLM321678) of this Act putting the company into liquidation,—
+- (b) dismiss the application and forthwith make an order under [section 241(4)](#DLM321678) putting the company into liquidation,—
 
 on the ground that the company is unable to pay its debts.
 
-(2) For the purposes of the hearing of an application to put the company into liquidation pursuant to an order made under subsection (1)(a) of this section, the company is presumed to be unable to pay its debts if it failed to pay the debt within the specified period.
+(2) For the purposes of the hearing of an application to put the company into liquidation pursuant to an order made under subsection (1)(a), the company is presumed to be unable to pay its debts if it failed to pay the debt within the specified period.
 
 ### Voidable transactions
 
@@ -9696,22 +9666,22 @@ then—
 (5) For the purposes of subsections (1) and (4B), **specified period** means—
 
 - (a) the period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 (6) For the purposes of subsection (4A), **restricted period** means—
 
 - (a) the period of 6 months before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 1955 No 63 s 309; 1980 No 43 s 24(1); 1982 No 152 s 18
 
@@ -9725,17 +9695,17 @@ then—
 - Section 292(4A): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(4B): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(5): amended, on 1 November 2007, by [section 27(3)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (5)(a) was substituted, as from 26 April 1999, by [section 8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (5)(b) was amended, as from 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (5)(b) was further amended, as from 26 April 1999, by [section 8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (5)(c) was inserted, as from 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (5)(c) was further amended, as from 26 April 1999, by [section 8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 292(5)(a): substituted, on 26 April 1999, by [section 8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(5)(b): amended, on 26 April 1999, by [section 8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(5)(b): amended, on 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(5)(c): added, on 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(5)(c): amended, on 26 April 1999, by [section 8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(6): amended, on 1 November 2007, by [section 27(4)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (6)(a) was substituted, as from 26 April 1999, by [section 8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (6)(b) was amended, as from 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (6)(b) was amended, as from 26 April 1999, by [section 8(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (6)(c) was inserted, as from 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (6)(c) was amended, as from 26 April 1999, by [section 8(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 292(6)(a): substituted, on 26 April 1999, by [section 8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(6)(b): amended, on 26 April 1999, by [section 8(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(6)(b): amended, on 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(6)(c): added, on 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(6)(c): amended, on 26 April 1999, by [section 8(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -9760,33 +9730,33 @@ then—
 - (a) the amount secured by the substituted charge exceeds the amount secured by the existing charge; or
 - (b) the value of the property subject to the substituted charge at the date of the substitution exceeds the value of the property subject to the existing charge at that date.
 
-(4) Nothing in subsection (1) of this section applies to a charge given by a company that secures the unpaid purchase price of property, whether or not the charge is given over that property, if the instrument creating the charge is executed not later than 30 days after the sale of the property or, in the case of the sale of an estate or interest in land, not later than 30 days after the final settlement of the sale.
+(4) Nothing in subsection (1) applies to a charge given by a company that secures the unpaid purchase price of property, whether or not the charge is given over that property, if the instrument creating the charge is executed not later than 30 days after the sale of the property or, in the case of the sale of an estate or interest in land, not later than 30 days after the final settlement of the sale.
 
-(5) For the purposes of subsection (1A)(a) and subsection (4) of this section, where any charge was given by the company within the period specified in subsection (1) of this section, all payments received by the grantee of the charge after it was given shall be deemed to have been appropriated so far as may be necessary—
+(5) For the purposes of subsection (1A)(a) and subsection (4), where any charge was given by the company within the period specified in subsection (1), all payments received by the grantee of the charge after it was given shall be deemed to have been appropriated so far as may be necessary—
 
 - (a) towards repayment of money actually advanced or paid by the grantee to the company on or after the giving of the charge; or
 - (b) towards payment of the actual price or value of property sold by the grantee to the company on or after the giving of the charge; or
 - (c) towards payment of any other liability of the company to the grantee in respect of any other valuable consideration given in good faith on or after the giving of the charge.
 
-(6) For the purposes of subsection (1) of this section, **specified period** means—
+(6) For the purposes of subsection (1), **specified period** means—
 
 - (a) the period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
-(7) For the purposes of subsection (2) of this section, **restricted period** means—
+(7) For the purposes of subsection (2), **restricted period** means—
 
 - (a) the period of 6 months before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the Court was made; and.
+- (b) in the case of a company that was put into liquidation by the court, the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 <details><summary>Amendment history</summary>
 
@@ -9794,20 +9764,19 @@ then—
 - Section 293(1A): inserted, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(3): amended, on 1 November 2007, by [section 28(2)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(5): amended, on 1 November 2007, by [section 28(3)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 293(6): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 293(6a): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (6)(a) was substituted, as from 26 April 1999, by [section 8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
-- Section 293(6b): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (6)(b) was amended, as from 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (6)(b) was further amended, as from 26 April 1999, by [section 8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Section 293(6c): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (6)(c) was inserted, as from 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (6)(c) was further amended, as from 26 April 1999, by [section 8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
-- Subsection (7)(a) was substituted, as from 26 April 1999, by [section 8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (7)(b) was amended, as from 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (7)(b) was further amended, as from 26 April 1999, by [section 8(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (7)(c) was inserted, as from 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (7)(c) was further amended, as from 26 April 1999, by [section 8(3)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 293(6)(a): substituted, on 26 April 1999, by [section 9(1)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(6)(a): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(6)(b): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(6)(b): amended, on 26 April 1999, by [section 9(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(6)(b): amended, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(6)(c): added, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(6)(c): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(6)(c): amended, on 26 April 1999, by [section 9(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(a): substituted, on 26 April 1999, by [section 9(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(b): amended, on 26 April 1999, by [section 9(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(b): amended, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(7)(c): added, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(7)(c): amended, on 26 April 1999, by [section 9(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -9817,7 +9786,7 @@ then—
 
 (1) A liquidator who wishes to set aside a transaction or charge that is voidable under [section 292](#DLM321975) or [293](#DLM321989) must—
 
-- (a) file a notice with the Court that meets the requirements set out in subsection (2); and
+- (a) file a notice with the court that meets the requirements set out in subsection (2); and
 - (b) serve the notice as soon as practicable on—
   - (i) the other party to the transaction or the charge holder, as the case may be; and
   - (ii) any other party from whom the liquidator intends to recover.
@@ -9831,13 +9800,13 @@ then—
 - (e) state that the person named in the notice may object to the transaction or charge being set aside by sending to the liquidator a written notice of objection that is received by the liquidator at his or her postal, email, or street address within 20 working days after the liquidator's notice has been served on that person; and
 - (f) state that the written notice of objection must contain full particulars of the reasons for objecting and must identify any documents that evidence or substantiate the reasons for objecting; and
 - (g) state that the transaction or charge will be set aside as against the person named in the notice if that person does not object; and
-- (h) state that if the person named in the notice does object, the liquidator may apply to the Court for the transaction or charge to be set aside.
+- (h) state that if the person named in the notice does object, the liquidator may apply to the court for the transaction or charge to be set aside.
 
 (3) The transaction or charge is automatically set aside as against the person on whom the liquidator has served the liquidator's notice, if that person has not objected by sending to the liquidator a written notice of objection that is received by the liquidator at his or her postal, email, or street address within 20 working days after the liquidator's notice has been served on that person.
 
 (4) The notice of objection must contain full particulars of the reasons for objecting and must identify documents that evidence or substantiate the reasons for objecting.
 
-(5) A transaction or charge that is not automatically set aside may still be set aside by the Court on the liquidator's application.
+(5) A transaction or charge that is not automatically set aside may still be set aside by the court on the liquidator's application.
 
 <details><summary>Amendment history</summary>
 
@@ -9849,19 +9818,19 @@ then—
 
 #### 295 Other orders
 
-If a transaction or charge is set aside under [section 294](#DLM322302), the Court may make 1 or more of the following orders:
+If a transaction or charge is set aside under [section 294](#DLM322302), the court may make 1 or more of the following orders:
 
 - (a) an order that a person pay to the company an amount equal to some or all of the money that the company has paid under the transaction:
 - (b) an order that a person transfer to the company property that the company has transferred under the transaction:
-- (c) an order that a person pay to the company an amount that, in the Court's opinion, fairly represents some or all of the benefits that the person has received because of the transaction:
-- (d) an order that a person transfer to the company property that, in the Court's opinion, fairly represents the application of either or both of the following:
+- (c) an order that a person pay to the company an amount that, in the court's opinion, fairly represents some or all of the benefits that the person has received because of the transaction:
+- (d) an order that a person transfer to the company property that, in the court's opinion, fairly represents the application of either or both of the following:
   - (i) money that the company has paid under the transaction:
   - (ii) proceeds of property that the company has transferred under the transaction:
 - (e) an order releasing, in whole or in part, a charge given by the company:
 - (f) an order requiring security to be given for the discharge of an order made under this section:
 - (g) an order specifying the extent to which a person affected by the setting aside of a transaction or by an order made under this section is entitled to claim as a creditor in the liquidation.
 
-Corporations Act 2001 (Australia) s 588FF(1)(a)–(d)
+Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -9873,13 +9842,13 @@ Corporations Act 2001 (Australia) s 588FF(1)(a)–(d)
 
 #### 296 Additional provisions relating to setting aside transactions and charges
 
-(1) The setting aside of a transaction or an order made under [section 295](#DLM322303) of this Act does not affect the title or interest of a person in property which that person has acquired—
+(1) The setting aside of a transaction or an order made under [section 295](#DLM322303) does not affect the title or interest of a person in property which that person has acquired—
 
 - (a) from a person other than the company; and
 - (b) for valuable consideration; and
 - (c) without knowledge of the circumstances under which the property was acquired from the company.
 
-(2) The setting aside of a charge or an order made under [section 295](#DLM322303) of this Act does not affect the title or interest of a person in property which that person has acquired—
+(2) The setting aside of a charge or an order made under [section 295](#DLM322303)  does not affect the title or interest of a person in property which that person has acquired—
 
 - (a) as the result of the exercise of a power of sale by the grantee of the charge; and
 - (b) for valuable consideration; and
@@ -9887,11 +9856,11 @@ Corporations Act 2001 (Australia) s 588FF(1)(a)–(d)
 
 (3) A court must not order the recovery of property of a company (or its equivalent value) by a liquidator, whether under this Act, any other enactment, or in law or in equity, if the person from whom recovery is sought (**A**) proves that when A received the property—
 
-- (a) a acted in good faith; and
+- (a) A acted in good faith; and
 - (b) a reasonable person in A's position would not have suspected, and A did not have reasonable grounds for suspecting, that the company was, or would become, insolvent; and
-- (c) a gave value for the property or altered A's position in the reasonably held belief that the transfer of the property to A was valid and would not be set aside.
+- (c) A gave value for the property or altered A's position in the reasonably held belief that the transfer of the property to A was valid and would not be set aside.
 
-(4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section or [sections 292 to 295](#DLM321975) of this Act.
+(4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section or [sections 292 to 295](#DLM321975).
 
 <details><summary>Amendment history</summary>
 
@@ -9922,26 +9891,26 @@ Corporations Act 2001 (Australia) s 588FF(1)(a)–(d)
 - (a) **transaction** has the same meaning as in [section 292(3)](#DLM321975):
 - (b) **specified period** means—
   - (i) the period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-  - (ii) in the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
+  - (ii) in the case of a company that was put into liquidation by the court, the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the court was made; and
   - (iii) if—
-    - (A) an application was made to the Court to put a company into liquidation; and
-    - (B) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+    - (A) an application was made to the court to put a company into liquidation; and
+    - (B) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-    the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+    the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 <details><summary>Amendment history</summary>
 
 - Section 297(1): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(2): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(a): substituted, on 1 November 2007, by [section 32(2)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (3)(b)(i) was substituted, as from 26 April 1999, by [section 10(1)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19).
+- Section 297(3)(b)(i): substituted, on 26 April 1999, by [section 10(1)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 297(3)(b)(i): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(b)(ii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (3)(b)(ii) was amended, as from 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (3)(b)(ii) was further amended, as from 26 April 1999, by [section 10(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (3)(b)(iii) was inserted, as from 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) Companies Amendment Act 1998 (1998 No 31).
+- Section 297(3)(b)(ii): amended, on 26 April 1999, by [section 10(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 297(3)(b)(ii): amended, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 297(3)(b)(iii): added, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 297(3)(b)(iii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (3)(b)(iii) was amended, as from 26 April 1999, by [section 10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 297(3)(b)(iii): amended, on 26 April 1999, by [section 10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -9970,27 +9939,27 @@ the liquidator may recover from the person, relative, company, or related compan
 (3) For the purposes of this section,—
 
 - (a) the value of a business or property includes the value of any goodwill attaching to the business or property;
-- (b) the provisions of [section 7](#DLM320102) of this Act apply with such modifications as may be necessary to determine control of a company.
+- (b) the provisions of [section 7](#DLM320102) apply with such modifications as may be necessary to determine control of a company.
 
-(4) For the purposes of subsections (1) and (2) of this section, **specified period** means—
+(4) For the purposes of subsections (1) and (2), **specified period** means—
 
 - (a) the period of 3 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 3 years before the making of the application to the Court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 3 years before the making of the application to the court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 3 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 3 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 1955 No 63 s 311C; 1980 No 43 s 28
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4)(a) was substituted, as from 26 April 1999, by [section 11(1)](../1999/19-companies-amendment-act-1999.md#DLM22778) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (4)(b) was amended, as from 3 June 1998, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (4)(b) was further amended, as from 26 April 1999, by [section 11(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22778) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (4)(c) was inserted, as from 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (4)(c) was amended, as from 26 April 1999, by [section 11(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22778) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 298(4)(a): substituted, on 26 April 1999, by [section 11(1)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 298(4)(b): amended, on 26 April 1999, by [section 11(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 298(4)(b): amended, on 3 June 1998, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 298(4)(c): added, on 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 298(4)(c): amended, on 26 April 1999, by [section 11(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -9998,25 +9967,25 @@ the liquidator may recover from the person, relative, company, or related compan
 
 #### 299 Court may set aside certain securities and charges
 
-(1) Subject to subsection (2) of this section, if a company that is in liquidation is unable to meet all its debts, the Court, on the application of the liquidator, may order that a security or charge, or part of it, created by the company over any of its property or undertaking in favour of—
+(1) Subject to subsection (2), if a company that is in liquidation is unable to meet all its debts, the court, on the application of the liquidator, may order that a security or charge, or part of it, created by the company over any of its property or undertaking in favour of—
 
 - (a) a person who was, at the time the security or charge was created, a director of the company, or a nominee or relative of or a trustee for, or a trustee for a relative of, a director of the company; or
 - (b) a person, or a relative of a person, who, at the time when the security or charge was created, had control of the company; or
 - (c) another company that was, when the security or charge was created, controlled by a director of the company, or a nominee or relative of or a trustee for, or a trustee for a relative of, a director of the company; or
 - (d) another company, that at the time when the security or charge was created, was a related company,—
 
-shall, so far as any security on the property or undertaking is conferred, be set aside as against the liquidator of the company, if the Court considers that, having regard to the circumstances in which the security or charge was created, the conduct of the person, relative, company, or related company, as the case may be, in relation to the affairs of the company, and any other relevant circumstances, it is just and equitable to make the order.
+shall, so far as any security on the property or undertaking is conferred, be set aside as against the liquidator of the company, if the court considers that, having regard to the circumstances in which the security or charge was created, the conduct of the person, relative, company, or related company, as the case may be, in relation to the affairs of the company, and any other relevant circumstances, it is just and equitable to make the order.
 
-(2) Subsection (1) of this section does not apply to a security or charge that has been transferred by the person in whose favour it was originally created and has been purchased by another person (whether or not from the first-mentioned person) if,—
+(2) Subsection (1) does not apply to a security or charge that has been transferred by the person in whose favour it was originally created and has been purchased by another person (whether or not from the first-mentioned person) if,—
 
 - (a) at the time of the purchase, the purchaser was not a person specified in any of paragraphs (a) to (d) of that subsection; and
 - (b) the purchase was made in good faith and for valuable consideration.
 
-(3) The Court may make such other orders as it thinks proper for the purpose of giving effect to an order under this section.
+(3) The court may make such other orders as it thinks proper for the purpose of giving effect to an order under this section.
 
 (4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section.
 
-(5) The provisions of [section 7](#DLM320102) of this Act apply with such modifications as may be necessary to determine control of a company.
+(5) The provisions of [section 7](#DLM320102) apply with such modifications as may be necessary to determine control of a company.
 
 1955 No 63 s 311B; 1980 No 43 s 27
 
@@ -10024,25 +9993,25 @@ shall, so far as any security on the property or undertaking is conferred, be se
 
 #### 300 Liability if proper accounting records not kept
 
-(1) Subject to subsection (2) of this section, if—
+(1) Subject to subsection (2), if—
 
 - (a) a company that is in liquidation and is unable to pay all its debts has failed to comply with—
-  - (i) [section 194](#DLM320874) of this Act (which relates to the keeping of accounting records); or
+  - (i) [section 194](#DLM320874) (which relates to the keeping of accounting records); or
   - (ii) [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (which relates to the preparation of financial statements); and
-- (b) the Court considers that—
+- (b) the court considers that—
   - (i) the failure to comply has contributed to the company's inability to pay all its debts, or has resulted in substantial uncertainty as to the assets and liabilities of the company, or has substantially impeded the orderly liquidation; or
   - (ii) for any other reason it is proper to make a declaration under this section,—
 
-the Court, on the application of the liquidator, may, if it thinks it proper to do so, declare that any 1 or more of the directors and former directors of the company is, or are, personally responsible, without limitation of liability, for all or any part of the debts and other liabilities of the company as the Court may direct.
+the court, on the application of the liquidator, may, if it thinks it proper to do so, declare that any 1 or more of the directors and former directors of the company is, or are, personally responsible, without limitation of liability, for all or any part of the debts and other liabilities of the company as the court may direct.
 
-(2) The Court must not make a declaration under subsection (1) of this section in relation to a person if the Court considers that the person—
+(2) The court must not make a declaration under subsection (1) in relation to a person if the court considers that the person—
 
 - (a) took all reasonable steps to secure compliance by the company with the applicable provision referred to in paragraph (a) of that subsection; or
 - (b) had reasonable grounds to believe and did believe that a competent and reliable person was charged with the duty of seeing that that provision was complied with and was in a position to discharge that duty.
 
-(3) The Court may give any direction it thinks fit for the purpose of giving effect to the declaration.
+(3) The court may give any direction it thinks fit for the purpose of giving effect to the declaration.
 
-(4) The Court may make a declaration under this section even though the person concerned is liable to be convicted of an offence.
+(4) The court may make a declaration under this section even though the person concerned is liable to be convicted of an offence.
 
 (5) An order under this section is deemed to be a final judgment within the meaning of [section 17(1)(a)](../2006/55-insolvency-act-2006.md#DLM385882) of the Insolvency Act 2006.
 
@@ -10056,21 +10025,21 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 <a id="DLM322323"></a>
 
-#### 301 Power of Court to require persons to repay money or return property
+#### 301 Power of court to require persons to repay money or return property
 
-(1) If, in the course of the liquidation of a company, it appears to the Court that a person who has taken part in the formation or promotion of the company, or a past or present director, manager, administrator, liquidator, or receiver of the company, has misapplied, or retained, or become liable or accountable for, money or property of the company, or been guilty of negligence, default, or breach of duty or trust in relation to the company, the Court may, on the application of the liquidator or a creditor or shareholder,—
+(1) If, in the course of the liquidation of a company, it appears to the court that a person who has taken part in the formation or promotion of the company, or a past or present director, manager, administrator, liquidator, or receiver of the company, has misapplied, or retained, or become liable or accountable for, money or property of the company, or been guilty of negligence, default, or breach of duty or trust in relation to the company, the court may, on the application of the liquidator or a creditor or shareholder,—
 
 - (a) inquire into the conduct of the promoter, director, manager, administrator, liquidator, or receiver; and
 - (b) order that person—
-  - (i) to repay or restore the money or property or any part of it with interest at a rate the Court thinks just; or
-  - (ii) to contribute such sum to the assets of the company by way of compensation as the Court thinks just; or
-- (c) where the application is made by a creditor, order that person to pay or transfer the money or property or any part of it with interest at a rate the Court thinks just to the creditor.
+  - (i) to repay or restore the money or property or any part of it with interest at a rate the court thinks just; or
+  - (ii) to contribute such sum to the assets of the company by way of compensation as the court thinks just; or
+- (c) where the application is made by a creditor, order that person to pay or transfer the money or property or any part of it with interest at a rate the court thinks just to the creditor.
 
 (2) This section has effect even though the conduct may constitute an offence.
 
 (3) An order for payment of money under this section is deemed to be a final judgment within the meaning of [section 17(1)(a)](../2006/55-insolvency-act-2006.md#DLM385882) of the Insolvency Act 2006.
 
-(4) In making an order under subsection (1) against a past or present director, the Court must, where relevant, take into account any action that person took for the appointment of an administrator to the company under [Part 15A](#DLM321191).
+(4) In making an order under subsection (1) against a past or present director, the court must, where relevant, take into account any action that person took for the appointment of an administrator to the company under [Part 15A](#DLM321191).
 
 1955 No 63 s 321; 1980 No 43 s 33
 
@@ -10089,7 +10058,7 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 #### 302 Application of bankruptcy rules to liquidation of insolvent companies
 
-(1) Subject to this Part of this Act, the rules in force under the law of bankruptcy with respect to the estates of persons adjudged bankrupt apply in the liquidation of a company that is unable to pay its debts to—
+(1) Subject to this Part, the rules in force under the law of bankruptcy with respect to the estates of persons adjudged bankrupt apply in the liquidation of a company that is unable to pay its debts to—
 
 - (a) the rights of secured and unsecured creditors:
 - (b) claims by creditors:
@@ -10097,7 +10066,7 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 and all persons who in any such case would be entitled to make claims and receive payment in whole or in part are so entitled in the liquidation.
 
-(2) In applying in a liquidation the rules in force under the law of bankruptcy, a claim made under [section 304](#DLM322328) of this Act and admitted by a liquidator is to be treated as if it were a debt proved in accordance with the requirements of the Insolvency Act 2006.
+(2) In applying in a liquidation the rules in force under the law of bankruptcy, a claim made under [section 304](#DLM322328) and admitted by a liquidator is to be treated as if it were a debt proved in accordance with the requirements of the Insolvency Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -10109,13 +10078,13 @@ and all persons who in any such case would be entitled to make claims and receiv
 
 #### 303 Admissible claims
 
-(1) Subject to subsection (2) of this section, a debt or liability, present or future, certain or contingent, whether it is an ascertained debt or a liability for damages, may be admitted as a claim against a company in liquidation.
+(1) Subject to subsection (2), a debt or liability, present or future, certain or contingent, whether it is an ascertained debt or a liability for damages, may be admitted as a claim against a company in liquidation.
 
-(2) Fines, monetary penalties, and costs to which [section 308](#DLM322334) of this Act applies are not claims that may be admitted against a company in liquidation.
+(2) Fines, monetary penalties, and costs to which [section 308](#DLM322334) applies are not claims that may be admitted against a company in liquidation.
 
 <details><summary>Amendment history</summary>
 
-- Section 303 was substituted, as from 1 July 1994, by section 34 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 303: substituted, on 1 July 1994, by section 34 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10128,20 +10097,20 @@ and all persons who in any such case would be entitled to make claims and receiv
 - (a) contain full particulars of the claim; and
 - (b) identify any documents that evidence or substantiate the claim.
 
-(2) The liquidator may require the production of a document referred to in subsection (1)(b) of this section.
+(2) The liquidator may require the production of a document referred to in subsection (1)(b).
 
 (3) The liquidator must, as soon as practicable, either admit or reject a claim in whole or in part, and if the liquidator subsequently considers that a claim has been wrongly admitted or rejected in whole or in part, may revoke or amend that decision.
 
 (4) If a liquidator rejects a claim, whether in whole or in part, he or she must forthwith give notice in writing of the rejection to the creditor.
 
-(5) The costs of making a claim under subsection (1) of this section or producing a document under subsection (2) of this section must be met by the creditor making the claim.
+(5) The costs of making a claim under subsection (1) or producing a document under subsection (2) must be met by the creditor making the claim.
 
 (6) Every person who—
 
 - (a) makes, or authorises the making of, a claim under this section that is false or misleading in a material particular knowing it to be false or misleading; or
 - (b) omits, or authorises the omission, from a claim under this section of any matter knowing that the omission makes the claim false or misleading in a material particular—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 <a id="DLM322329"></a>
 
@@ -10153,11 +10122,11 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 - (b) value the property subject to the charge and claim in the liquidation as an unsecured creditor for the balance due, if any; or
 - (c) surrender the charge to the liquidator for the general benefit of creditors and claim in the liquidation as an unsecured creditor for the whole debt.
 
-(2) A secured creditor may exercise the power referred to in paragraph (a) of subsection (1) of this section whether or not the secured creditor has exercised the power referred to in paragraph (b) of that subsection.
+(2) A secured creditor may exercise the power referred to in paragraph (a) of subsection (1) whether or not the secured creditor has exercised the power referred to in paragraph (b) of that subsection.
 
 (3) A secured creditor who realises property subject to a charge—
 
-- (a) may, unless the liquidator has accepted a valuation and claim by the secured creditor under subsection (6) of this section, claim as an unsecured creditor for any balance due after deducting the net amount realised:
+- (a) may, unless the liquidator has accepted a valuation and claim by the secured creditor under subsection (6), claim as an unsecured creditor for any balance due after deducting the net amount realised:
 - (b) must account to the liquidator for any surplus remaining from the net amount realised after satisfaction of the debt, including interest payable in respect of that debt up to the time of its satisfaction, and after making any proper payments to the holder of any other charge over the property subject to the charge.
 
 (4) If a secured creditor values the security and claims as an unsecured creditor for the balance due, if any, the valuation and any claim must be made in the prescribed form and—
@@ -10166,9 +10135,9 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 - (b) contain full particulars of the charge including the date on which it was given; and
 - (c) identify any documents that substantiate the claim and the charge.
 
-(5) The liquidator may require production of any document referred to in subsection (4)(c) of this section.
+(5) The liquidator may require production of any document referred to in subsection (4)(c).
 
-(6) Where a claim is made by a secured creditor under subsection (4) of this section, the liquidator must—
+(6) Where a claim is made by a secured creditor under subsection (4), the liquidator must—
 
 - (a) accept the valuation and claim; or
 - (b) reject the valuation and claim in whole or in part, but—
@@ -10177,34 +10146,34 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 (7) Where the liquidator—
 
-- (a) accepts a valuation and claim under subsection (6)(a) of this section; or
-- (b) accepts a revised valuation and claim under subsection (6)(b)(i) of this section; or
-- (c) accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (6)(b)(ii) of this section,—
+- (a) accepts a valuation and claim under subsection (6)(a); or
+- (b) accepts a revised valuation and claim under subsection (6)(b)(i); or
+- (c) accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (6)(b)(ii),—
 
 the liquidator may, unless the secured creditor has realised the property, at any time, redeem the security on payment of the assessed value.
 
 (8) The liquidator may at any time, by notice in writing, require a secured creditor, within 20 working days after receipt of the notice, to—
 
-- (a) elect which of the powers referred to in subsection (1) of this section the creditor wishes to exercise; and
+- (a) elect which of the powers referred to in subsection (1) the creditor wishes to exercise; and
 - (b) if the creditor elects to exercise the power referred to in paragraph (b) or paragraph (c) of that subsection, exercise the power within that period.
 
-(9) A secured creditor on whom notice has been served under subsection (8) of this section who fails to comply with the notice, is to be taken as having surrendered the charge to the liquidator under subsection (1)(c) of this section for the general benefit of creditors, and may claim in the liquidation as an unsecured creditor for the whole debt.
+(9) A secured creditor on whom notice has been served under subsection (8) who fails to comply with the notice, is to be taken as having surrendered the charge to the liquidator under subsection (1)(c) for the general benefit of creditors, and may claim in the liquidation as an unsecured creditor for the whole debt.
 
-(10) A secured creditor who has surrendered a charge under subsection (1)(c) of this section or who is taken as having surrendered a charge under subsection (9) of this section may, with the leave of the Court or the liquidator and subject to such terms and conditions as the Court or the liquidator thinks fit, at any time before the liquidator has realised the property charged,—
+(10) A secured creditor who has surrendered a charge under subsection (1)(c) or who is taken as having surrendered a charge under subsection (9) may, with the leave of the court or the liquidator and subject to such terms and conditions as the court or the liquidator thinks fit, at any time before the liquidator has realised the property charged,—
 
 - (a) withdraw the surrender and rely on the charge; or
 - (b) submit a new claim under this section.
 
 (11) Every person who—
 
-- (a) makes, or authorises the making of, a claim under subsection (4) of this section that is false or misleading in a material particular knowing it to be false or misleading; or
+- (a) makes, or authorises the making of, a claim under subsection (4) that is false or misleading in a material particular knowing it to be false or misleading; or
 - (b) omits, or authorises the omission, from a claim under that subsection of any matter knowing that the omission makes the claim false or misleading in a material particular—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 1 July 1994, by section 35 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 305(4): substituted, on 1 July 1994, by section 35 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10214,11 +10183,11 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 (1) The amount of a claim must be ascertained as at the date and time of commencement of the liquidation.
 
-(2) The amount of a claim based on a debt or liability denominated in a currency other than New Zealand currency must be converted into New Zealand currency at the rate of exchange on the date of commencement of the liquidation, or, if there is more than one rate of exchange on that date, at the average of those rates.
+(2) The amount of a claim based on a debt or liability denominated in a currency other than New Zealand currency must be converted into New Zealand currency at the rate of exchange on the date of commencement of the liquidation, or, if there is more than 1 rate of exchange on that date, at the average of those rates.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 April 1999, by [section 12](../1999/19-companies-amendment-act-1999.md#DLM22779) Companies Amendment Act 1999 (1999 No 19) by inserting, after the word “date”, the words “and time”.
+- Section 306(1): amended, on 26 April 1999, by [section 12](../1999/19-companies-amendment-act-1999.md#DLM22779) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10229,15 +10198,15 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 (1) If a claim is subject to a contingency, or is for damages, or, if for some other reason, the amount of the claim is not certain, the liquidator may—
 
 - (a) make an estimate of the amount of the claim; or
-- (b) refer the matter to the Court for a decision on the amount of the claim.
+- (b) refer the matter to the court for a decision on the amount of the claim.
 
-(2) On the application of the liquidator, or of a claimant who is aggrieved by an estimate made by the liquidator, the Court shall determine the amount of the claim as it sees fit.
+(2) On the application of the liquidator, or of a claimant who is aggrieved by an estimate made by the liquidator, the court shall determine the amount of the claim as it sees fit.
 
 <a id="DLM322334"></a>
 
 #### 308 Fines and penalties
 
-Nothing in this Part of this Act limits or affects the recovery of—
+Nothing in this Part limits or affects the recovery of—
 
 - (a) a fine imposed on a company, whether before or after the commencement of the liquidation of the company, for the commission of an offence; or
 - (b) a monetary penalty payable to the Crown imposed on a company by a court, whether before or after the commencement of the liquidation of the company, for the breach of any enactment; or
@@ -10247,13 +10216,13 @@ Nothing in this Part of this Act limits or affects the recovery of—
 
 #### 309 Claims relating to debts payable after commencement of liquidation
 
-(1) A claim in respect of a debt that, but for the liquidation, would not be payable until a date that is 6 months, or later than 6 months, after the date of commencement of the liquidation is to be treated, for the purposes of this Part of this Act, as a claim for the present value of the debt.
+(1) A claim in respect of a debt that, but for the liquidation, would not be payable until a date that is 6 months, or later than 6 months, after the date of commencement of the liquidation is to be treated, for the purposes of this Part, as a claim for the present value of the debt.
 
-(2) For the purposes of subsection (1) of this section, the present value of a debt is to be determined by deducting from the amount of the debt interest at the prescribed rate (within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) for the period from the date on which the company is put into liquidation to the date when the debt is due.
+(2) For the purposes of subsection (1), the present value of a debt is to be determined by deducting from the amount of the debt interest at the prescribed rate (within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) for the period from the date on which the company is put into liquidation to the date when the debt is due.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 April 1999, by [section 13](../1999/19-companies-amendment-act-1999.md#DLM22780) Companies Amendment Act 1999 (1999 No 19) by inserting, before the word “commencement”, the words “date of”.
+- Section 309(1): amended, on 26 April 1999, by [section 13](../1999/19-companies-amendment-act-1999.md#DLM22780) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10288,38 +10257,38 @@ unless the related person proves that, at the time of the transaction or assignm
 
 (5) In this section, **related person** means a related company and includes a director of the company in liquidation.
 
-(6) For the purposes of subsection (2) of this section, **specified period** means—
+(6) For the purposes of subsection (2), **specified period** means—
 
 - (a) the period of 6 months before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+the period of 6 months before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
-(7) For the purposes of subsection (3) of this section, **restricted period** means—
+(7) For the purposes of subsection (3), **restricted period** means—
 
 - (a) the period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) in the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (b) in the case of a company that was put into liquidation by the court, the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the court was made; and
 - (c) if—
-  - (i) an application was made to the Court to put a company into liquidation; and
-  - (ii) after the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
+  - (i) an application was made to the court to put a company into liquidation; and
+  - (ii) after the making of the application to the court a liquidator was appointed under paragraph (a) or paragraph (b) of [section 241(2)](#DLM321678),—
 
-  the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6)(a) was substituted, as from 26 April 1999, by [section 14(1)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (6)(b) was amended, as from 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (6)(b) was further amended, as from 26 April 1999, by [section 14(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (6)(c) was inserted, as from 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (6)(c) was amended, as from 26 April 1999, by [section 14(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
-- Subsection (7)(a) was substituted, as from 26 April 1999, by [section 14(3)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19).
-- Subsection (7)(b) was amended, as from 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
-- Subsection (7)(b) was further amended, as from 26 April 1999, by [section 14(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
-- Subsection (7)(c) was inserted, as from 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (7)(c) was amended, as from 26 April 1999, by [section 14(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 310(6)(a): substituted, on 26 April 1999, by [section 14(1)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(6)(b): amended, on 26 April 1999, by [section 14(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(6)(b): amended, on 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(6)(c): added, on 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(6)(c): amended, on 26 April 1999, by [section 14(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(7)(a): substituted, on 26 April 1999, by [section 14(3)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(7)(b): amended, on 26 April 1999, by [section 14(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(7)(b): amended, on 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(7)(c): added, on 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(7)(c): amended, on 26 April 1999, by [section 14(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10329,7 +10298,7 @@ the period of 6 months before the making of the application to the Court togethe
 
 In this Act, unless the context otherwise requires,—
 
-**bank** means the Reserve Bank of New Zealand
+**Bank** means the Reserve Bank of New Zealand
 
 **bilateral netting agreement** means an agreement that provides, in respect of transactions between 2 persons to which the agreement applies,—
 
@@ -10337,7 +10306,7 @@ In this Act, unless the context otherwise requires,—
   - (i) an account taken of all money due between the parties in respect of the terminated transactions; and
   - (ii) all obligations in respect of that money satisfied by payment of the net amount due from or on behalf of the party having a net debit to or on behalf of the party having a net credit; or
 - (b) that each transaction is to be debited or credited to an account with the effect that the rights and obligations of each party that existed in respect of the relevant account prior to the transaction are extinguished and replaced by rights and obligations in respect of the net debit due on the relevant account after taking into account that transaction; or
-- (c) That amounts payable by each party to the other party are to be paid or satisfied by payment of the net amount of those obligations by the party having a net debit to the party having a net credit;—
+- (c) that amounts payable by each party to the other party are to be paid or satisfied by payment of the net amount of those obligations by the party having a net debit to the party having a net credit;—
 
 but does not include any bilateral netting agreement that is part of a multilateral netting agreement
 
@@ -10358,7 +10327,7 @@ but does not include any bilateral netting agreement that is part of a multilate
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310A: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10386,7 +10355,7 @@ but does not include any bilateral netting agreement that is part of a multilate
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310B: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10401,7 +10370,7 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310C: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10413,7 +10382,7 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310D: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10431,7 +10400,7 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310E: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10445,7 +10414,7 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310F: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10461,7 +10430,7 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310G: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 310G(2): amended, on 7 July 2010, by [section 6](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040607) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 
 </details>
@@ -10477,7 +10446,7 @@ Nothing in [section 248(1)](#DLM321697) affects, in respect of a company in liqu
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by section [15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310H: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10489,7 +10458,7 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310I: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10497,13 +10466,13 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 #### 310J Court may set aside bilateral netting agreement between company and related person
 
-(1) The Court may order, on the application of a liquidator, that a bilateral netting agreement entered into by a company be set aside as against the liquidator of the company if—
+(1) The court may order, on the application of a liquidator, that a bilateral netting agreement entered into by a company be set aside as against the liquidator of the company if—
 
 - (a) the netting agreement is between the company and a person who was a related person at the time that the netting agreement was entered into; and
 - (b) the netting agreement was entered into within the restricted period; and
 - (c) the related person does not prove that, at the time the netting agreement was entered into, the related person did not have reason to suspect that the company was unable to pay its debts as they became due.
 
-(2) The Court may make any other orders it thinks proper for the purpose of giving effect to an order under subsection (1).
+(2) The court may make any other orders it thinks proper for the purpose of giving effect to an order under subsection (1).
 
 (3) In this section, unless the context otherwise requires,—
 
@@ -10518,7 +10487,7 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310J: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10532,7 +10501,7 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310K: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10550,7 +10519,7 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310L: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10564,7 +10533,7 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310M: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10580,7 +10549,7 @@ The Bank must not revoke or vary a declaration made under [section 310K](#DLM322
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310N: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10595,7 +10564,7 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 <details><summary>Amendment history</summary>
 
-- Sections 310A to 310O were inserted, as from 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) Companies Amendment Act 1999 (1999 No 19).
+- Section 310O: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -10610,15 +10579,15 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 (2) If any surplus assets remain after the payment of all admitted claims, interest shall be paid at the prescribed rate on those claims from the date of commencement of the liquidation to the date on which each claim is paid, and if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
 
-(3) If any surplus assets remain after the payment of interest in accordance with subsection (2) of this section, interest shall be paid on all admitted claims referred to in subsection (1) of this section from the date of commencement of the liquidation to the date on which the claim is paid at a rate equal to the excess between the prescribed rate and the rate referred to in paragraph (a) or paragraph (b) of that subsection, as the case may be, and, if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
+(3) If any surplus assets remain after the payment of interest in accordance with subsection (2), interest shall be paid on all admitted claims referred to in subsection (1) from the date of commencement of the liquidation to the date on which the claim is paid at a rate equal to the excess between the prescribed rate and the rate referred to in paragraph (a) or paragraph (b) of that subsection, as the case may be, and, if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
 
 (4) For the purposes of this section, **prescribed rate** means the prescribed rate within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) Companies Amendment Act 1999 (1999 No 19) by inserting the words “date of”.
-- Subsection (3) was amended, as from 1 July 1994, by section 36 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “a rate equal to the excess between the prescribed rate and”.
-- Subsection (3) was further amended, as from 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) Companies Amendment Act 1999 (1999 No 19) by inserting the words “date of”.
+- Section 311(1): amended, on 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 311(3): amended, on 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 311(3): amended, on 1 July 1994, by section 36 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10626,9 +10595,9 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 #### 312 Preferential claims
 
-(1) The liquidator must pay out of the assets of the company the expenses, fees, and claims set out in [Schedule 7](#DLM323545) to this Act to the extent and in the order of priority specified in that Schedule and that Schedule applies to the payment of those expenses, fees, and claims according to its tenor.
+(1) The liquidator must pay out of the assets of the company the expenses, fees, and claims set out in [Schedule 7](#DLM323545) to the extent and in the order of priority specified in that schedule and that schedule applies to the payment of those expenses, fees, and claims according to its tenor.
 
-(2) Without limiting [clause 2(1)(b)](#DLM323545) of Schedule 7 to this Act, the term **assets** in subsection (1) of this section does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329) of this Act.
+(2) Without limiting [clause 2(1)(b)](#DLM323545) of Schedule 7, the term **assets** in subsection (1) does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329).
 
 <details><summary>Amendment history</summary>
 
@@ -10640,13 +10609,13 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 #### 313 Claims of other creditors and distribution of surplus assets
 
-(1) After paying preferential claims in accordance with [section 312](#DLM322807) of this Act, the liquidator must apply the assets of the company in satisfaction of all other claims.
+(1) After paying preferential claims in accordance with [section 312](#DLM322807), the liquidator must apply the assets of the company in satisfaction of all other claims.
 
-(2) The claims referred to in subsection (1) of this section rank equally among themselves and must be paid in full, unless the assets are insufficient to meet them, in which case payment shall abate rateably among all claims.
+(2) The claims referred to in subsection (1) rank equally among themselves and must be paid in full, unless the assets are insufficient to meet them, in which case payment shall abate rateably among all claims.
 
 (3) Where, before the commencement of a liquidation, a creditor agrees to accept a lower priority in respect of a debt than that which it would otherwise have under this section, nothing in this section prevents the agreement from having effect according to its terms.
 
-(4) Subject to [section 311](#DLM322802) of this Act, after paying the claims referred to in subsection (1) of this section, the liquidator must distribute the company's surplus assets—
+(4) Subject to [section 311](#DLM322802), after paying the claims referred to in subsection (1), the liquidator must distribute the company's surplus assets—
 
 - (a) in accordance with the provisions contained in the company's constitution; or
 - (b) if the company's constitution does not contain provisions for the distribution of surplus assets or, if the company does not have a constitution, in accordance with this Act.
@@ -10668,22 +10637,22 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 - (b) the request was not made in good faith; or
 - (c) except where a creditor or shareholder agrees to meet the costs, the costs of calling a meeting would be out of all proportion to the value of the company's assets.
 
-(3) The decision of a liquidator to decline the request may be reviewed by the Court on the application of any creditor or shareholder, as the case may be.
+(3) The decision of a liquidator to decline the request may be reviewed by the court on the application of any creditor or shareholder, as the case may be.
 
-(4) Subject to subsections (2) and (3) of this section, a liquidator who receives a request to call a meeting of creditors or of shareholders must forthwith call such a meeting in accordance with [Schedule 1](#DLM323288) or, if applicable, [Schedule 5](#DLM323523) to this Act as the case may be.
+(4) Subject to subsections (2) and (3), a liquidator who receives a request to call a meeting of creditors or of shareholders must forthwith call such a meeting in accordance with [Schedule 1](#DLM323288) or, if applicable, [Schedule 5](#DLM323523) as the case may be.
 
 (5) The members of a liquidation committee chosen by a meeting of creditors or of shareholders take office forthwith, but if there is a difference between the decisions of meetings of creditors and meetings of shareholders on—
 
 - (a) the question of appointing a liquidation committee; or
 - (b) the membership of a liquidation committee—
 
-the liquidator must refer the matter to the Court which may make such decision as it thinks fit.
+the liquidator must refer the matter to the court which may make such decision as it thinks fit.
 
 (6) The sole shareholder of a company may present to the liquidator a view on any matter which could have been decided at a meeting of shareholders under this section, and that view must, for all purposes, be treated as though it were a decision taken at a meeting of shareholders.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(c) was substituted, as from 1 July 1994, by section 37 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 314(2)(c): substituted, on 1 July 1994, by section 37 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10701,16 +10670,16 @@ the liquidator must refer the matter to the Court which may make such decision a
 
 - (a) call for reports from the liquidator on the progress of the liquidation:
 - (b) call a meeting of creditors or of shareholders:
-- (c) apply to the Court under [section 284](#DLM321958) and [section 286](#DLM321964) of this Act:
+- (c) apply to the court under [section 284](#DLM321958) and [section 286](#DLM321964):
 - (d) assist the liquidator as appropriate in the conduct of the liquidation.
 
-(3) The provisions set out in [Schedule 8](#DLM323585) to this Act govern proceedings at meetings of liquidation committees.
+(3) The provisions set out in [Schedule 8](#DLM323585) govern proceedings at meetings of liquidation committees.
 
-(4) A meeting of creditors called under subsection (2)(b) of this section shall be held in accordance with [Schedule 5](#DLM323523) to this Act.
+(4) A meeting of creditors called under subsection (2)(b) shall be held in accordance with [Schedule 5](#DLM323523).
 
-(5) Where, by reason of vacancies in a liquidation committee, the committee is unable to act, the liquidator must call attention to the situation in the next six-monthly report required to be prepared and sent under [section 255(2)(d)](#DLM321907) of this Act.
+(5) Where, by reason of vacancies in a liquidation committee, the committee is unable to act, the liquidator must call attention to the situation in the next 6-monthly report required to be prepared and sent under [section 255(2)(d)](#DLM321907).
 
-### Liquidation surplus account
+### Liquidation Surplus Account
 
 <a id="DLM322815"></a>
 
@@ -10737,8 +10706,11 @@ the liquidator must refer the matter to the Court which may make such decision a
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 3 June 1998, by [section 17](../1998/31-companies-amendment-act-1998.md#DLM426286) Companies Amendment Act 1998 (1998 No 31) by substituting the words “a liquidator” for the words “the Official Assignee”.
-- Subsections (1), (2), (5), and (6) were amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 316(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 316(1): amended, on 3 June 1998, by [section 17](../1998/31-companies-amendment-act-1998.md#DLM426286) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 316(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 316(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 316(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -10746,8 +10718,7 @@ the liquidator must refer the matter to the Court which may make such decision a
 
 <details><summary>Amendment history</summary>
 
-- Section 316A and the preceding heading were inserted, as from 1 July 1994, by section 38 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- This heading was substituted, as from 30 June 1997, by [section 17](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409555) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Heading: substituted, on 30 June 1997, by [section 17](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409555) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -10755,11 +10726,11 @@ the liquidator must refer the matter to the Court which may make such decision a
 
 #### 316A Transitional provision in relation to voidable transactions
 
-Where an existing company that reregisters as a company under this Act is put into liquidation, nothing in [sections 292 to 299](#DLM321975) of this Act shall apply in relation to any transaction entered into by the company before the commencement of this Act; but sections 309, 310, 311, 311A, 311B and 311C of the Companies Act 1955, as in force immediately before the commencement of this Act, shall continue to apply in respect of the transaction or matter as if this Act had not been passed.
+Where an existing company that reregisters as a company under this Act is put into liquidation, nothing in [sections 292 to 299](#DLM321975) shall apply in relation to any transaction entered into by the company before the commencement of this Act; but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force immediately before the commencement of this Act, shall continue to apply in respect of the transaction or matter as if this Act had not been passed.
 
 <details><summary>Amendment history</summary>
 
-- Section 316A and the preceding heading were inserted, as from 1 July 1994, by section 38 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 316A: inserted, on 1 July 1994, by section 38 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10769,12 +10740,12 @@ Where an existing company that reregisters as a company under this Act is put in
 
 On the repeal of the Companies Act 1955 by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993,—
 
-- (a) all money standing to the credit of the Liquidation Surplus Account established under section 290 of the Companies Act 1955 and representing unclaimed assets of an existing company is deemed to be money held in the Liquidation Surplus Account established under [section 316](#DLM322815) of this Act, and that section applies as if the money represented unclaimed assets of a company registered under this Act; and
-- (b) [section 316](#DLM322815) of this Act applies to all money to which section 290 of the Companies Act 1955 would have applied if the Companies Act 1955 had been in force, and [section 316](#DLM322815) of this Act applies as if the money represented unclaimed assets of a company registered under this Act.
+- (a) all money standing to the credit of the Liquidation Surplus Account established under section 290 of the Companies Act 1955 and representing unclaimed assets of an existing company is deemed to be money held in the Liquidation Surplus Account established under [section 316](#DLM322815), and that section applies as if the money represented unclaimed assets of a company registered under this Act; and
+- (b) [section 316](#DLM322815) applies to all money to which section 290 of the Companies Act 1955 would have applied if the Companies Act 1955 had been in force, and section 316 applies as if the money represented unclaimed assets of a company registered under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 316B was inserted, as from 30 June 1997, by [section 18](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409556) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 316B: inserted, on 30 June 1997, by [section 18](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409556) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -10794,58 +10765,58 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 (1) Subject to this section, the Registrar must remove a company from the New Zealand register if—
 
-- (a) the company is an amalgamating company, other than an amalgamated company, on the day on which the Registrar issues a certificate of amalgamation under [section 224](#DLM321152) of this Act; or
+- (a) the company is an amalgamating company, other than an amalgamated company, on the day on which the Registrar issues a certificate of amalgamation under [section 224](#DLM321152); or
 - (b) the Registrar is satisfied that—
   - (i) the company has ceased to carry on business; and
   - (ii) there is no other reason for the company to continue in existence; or
 - (c) the company has been put into liquidation, and—
   - (i) no liquidator is acting; or
-  - (ii) the documents referred to in [section 257(1)(a)](#DLM321914) of this Act have not been sent or delivered to the Registrar within 6 months after the liquidation of the company is completed; or
+  - (ii) the documents referred to in [section 257(1)(a)](#DLM321914) have not been sent or delivered to the Registrar within 6 months after the liquidation of the company is completed; or
 - (d) there is sent or delivered to the Registrar a request in the prescribed form made by—
   - (i) a shareholder authorised to make the request by a special resolution of shareholders entitled to vote and voting on the question; or
   - (ii) the board of directors or any other person, if the constitution of the company so requires or permits—
 
-  that the company be removed from the New Zealand register on either of the grounds specified in subsection (2) of this section; or
+  that the company be removed from the New Zealand register on either of the grounds specified in subsection (2); or
 
 - (e) a liquidator sends or delivers to the Registrar—
   - (i) the documents referred to in [section 257(1)(a)](#DLM321914); and
-  - (ii) a copy of the notice referred to in [section 320(4)](#DLM322841); or.
+  - (ii) a copy of the notice referred to in [section 320(4)](#DLM322841); or
 - (f) the company has failed to pay the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111).
 
-(2) A request that a company be removed from the New Zealand register under subsection (1)(d) of this section may be made on the grounds—
+(2) A request that a company be removed from the New Zealand register under subsection (1)(d) may be made on the grounds—
 
 - (a) that the company has ceased to carry on business, has discharged in full its liabilities to all its known creditors, and has distributed its surplus assets in accordance with its constitution and this Act; or
-- (b) that the company has no surplus assets after paying its debts in full or in part, and no creditor has applied to the Court under [section 241](#DLM321678) of this Act for an order putting the company into liquidation.
+- (b) that the company has no surplus assets after paying its debts in full or in part, and no creditor has applied to the court under [section 241](#DLM321678) for an order putting the company into liquidation.
 
-(3) A request that a company be removed from the New Zealand register under subsection (1)(d) of this section must be accompanied by a written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.
+(3) A request that a company be removed from the New Zealand register under subsection (1)(d) must be accompanied by a written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.
 
 (3A) The Registrar must remove a company from the New Zealand register under subsection (1)(f) if—
 
 - (a) the Registrar has complied with [section 319](#DLM322833); and
 - (b) the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111) has not been paid in full to the Registrar within 20 working days after the date of the notice given under [section 319](#DLM322833).
 
-(4) The Registrar must remove a company from the New Zealand register under subsection (1)(b) of this section only if—
+(4) The Registrar must remove a company from the New Zealand register under subsection (1)(b) only if—
 
-- (a) the Registrar has complied with [section 319](#DLM322833) of this Act; and
+- (a) the Registrar has complied with [section 319](#DLM322833); and
 - (b) the company has not satisfied the Registrar that it is carrying on business or that reason exists for the company to continue in existence; and
 - (c) the Registrar—
-  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846) of this Act; or
-  - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848) of this Act.
+  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846); or
+  - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848).
 
-(5) The Registrar must remove a company from the New Zealand register under paragraphs (c), (d), or (e) of subsection (1) of this section only if—
+(5) The Registrar must remove a company from the New Zealand register under paragraphs (c), (d), or (e) of subsection (1) only if—
 
-- (a) the Registrar is satisfied that notice has been given in accordance with [section 320](#DLM322841) of this Act; and
+- (a) the Registrar is satisfied that notice has been given in accordance with [section 320](#DLM322841); and
 - (b) the Registrar—
-  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846) of this Act; or
-  - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848) of this Act.
+  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846); or
+  - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(d)(i) was substituted, as from 1 July 1994, by section 39 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (1)(e) was substituted, as from 3 June 1998, by [section 18](../1998/31-companies-amendment-act-1998.md#DLM426287) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (1)(e) was amended, as from 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) Building Societies Amendment Act 2004 (2004 No 24) by inserting the expression “; or”.
-- Subsection (1)(f) was inserted, as from 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) Building Societies Amendment Act 2004 (2004 No 24).
-- Subsection (3A) was inserted, as from 15 April 2004, by [section 15(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) Building Societies Amendment Act 2004 (2004 No 24).
+- Section 318(1)(d)(i): substituted, on 1 July 1994, by section 39 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 318(1)(e): substituted, on 3 June 1998, by [section 18](../1998/31-companies-amendment-act-1998.md#DLM426287) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 318(1)(e)(ii): amended, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 318(1)(f): added, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 318(3A): inserted, on 15 April 2004, by [section 15(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -10853,37 +10824,37 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 319 Notice of intention to remove where company has ceased to carry on business or application fee not paid
 
-(1) Before a company can be removed from the New Zealand register under [section 318(1)(b) or (f)](#DLM322827) of this Act, the Registrar must—
+(1) Before a company can be removed from the New Zealand register under [section 318(1)(b) or (f)](#DLM322827), the Registrar must—
 
-- (a) give notice to the company in accordance with subsection (2) of this section; and
+- (a) give notice to the company in accordance with subsection (2); and
 - (b) give notice of the matters set out in subsection (3) to any person who is entitled to a security interest in respect of which a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); and
-- (c) give public notice of the matters set out in subsection (3) of this section.
+- (c) give public notice of the matters set out in subsection (3).
 
-(2) The notice to be given under subsection (1)(a) of this section must—
+(2) The notice to be given under subsection (1)(a) must—
 
 - (a) state the section under, and the grounds on which, it is intended to remove the company from the New Zealand register; and
 - (ab) if [section 318(1)(f)](#DLM322827) applies, state that, unless the fee prescribed by regulations for the application for registration of the company under [section 12](#DLM320111) is paid in full to the Registrar within 20 working days after the date of the notice, the company will be removed from the New Zealand register; and
 - (b) if [section 318(1)(b)](#DLM322827) applies, state that, unless—
   - (i) by the date specified in the notice, which shall not be less than 20 working days after the date of the notice, the company satisfies the Registrar by notice in writing that it is still carrying on business or there is other reason for it to continue in existence; or
-  - (ii) the Registrar does not, in accordance with [section 322](#DLM322848) of this Act, proceed to remove the company from the register,—
+  - (ii) the Registrar does not, in accordance with [section 322](#DLM322848), proceed to remove the company from the register,—
 
   the company will be removed from the New Zealand register.
 
-(3) The notice to be given under paragraph (b) and paragraph (c) of subsection (1) of this section must specify—
+(3) The notice to be given under paragraph (b) and paragraph (c) of subsection (1) must specify—
 
 - (a) the name of the company; and
 - (b) the section under, and the grounds on which, it is intended to remove the company from the New Zealand register; and
-- (c) if [section 318(1)(b)](#DLM322827) applies, the date by which an objection to the removal under [section 321](#DLM322846) of this Act must be delivered to the Registrar, which shall not be less than 20 working days after the date of the notice.
+- (c) if [section 318(1)(b)](#DLM322827) applies, the date by which an objection to the removal under [section 321](#DLM322846) must be delivered to the Registrar, which shall not be less than 20 working days after the date of the notice.
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 319 was amended, as from 15 April 2004, by [section 16(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “or application fee not paid”.
-- Subsection (1) was amended, as from 15 April 2004, by [section 16(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the expression “or (f)” after the expression “section 318(1)(b)”.
-- Subsection (1)(b) was substituted, as from 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* [Part 12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) Personal Property Securities Act Commencement Order 2002 (SR 2002/60).
-- Subsection (2)(ab) was inserted, as from 15 April 2004, by [section 16(3)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Subsection (2)(b) was amended, as from 15 April 2004, by [section 16(4)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “if section 318(1)(b) applies,” before the words “state that,”.
-- Subsection (3)(a) was amended, as from 30 June 1997, by [section 19](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409557) Companies Act 1993 Amendment Act 1997 (1997 No 27) by omitting the words “and its registered office”.
-- Subsection (3)(c) was amended, as from 15 April 2004, by [section 16(5)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the words “if section 318(1)(b) applies,” before the words “the date by which”.
+- Section 319 heading: amended, on 15 April 2004, by [section 16(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319(1): amended, on 15 April 2004, by [section 16(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319(1)(b): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 319(2)(ab): inserted, on 15 April 2004, by [section 16(3)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319(2)(b): amended, on 15 April 2004, by [section 16(4)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 319(3)(a): amended, on 30 June 1997, by [section 19](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409557) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 319(3)(c): amended, on 15 April 2004, by [section 16(5)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -10891,11 +10862,11 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 320 Notice of intention to remove in other cases
 
-(1) If a company is to be removed from the register under [section 318(1)(c) or (d)](#DLM322827) of this Act, the Registrar must give public notice of the matters set out in subsection (4) of this section.
+(1) If a company is to be removed from the register under [section 318(1)(c) or (d)](#DLM322827), the Registrar must give public notice of the matters set out in subsection (4).
 
 (2) If a company is to be removed from the register under [section 318(1)(e)](#DLM322827), the liquidator must give public notice of the matters set out in subsection (4).
 
-(3) If a company is to be removed from the register under [section 318(1)(c)](#DLM322827) of this Act, the Registrar, or, if it is to be removed from the register under section 318(1)(d) of this Act, the applicant, as the case may be, must also give notice of the matters set out in subsection (4) of this section to—
+(3) If a company is to be removed from the register under [section 318(1)(c)](#DLM322827), the Registrar, or, if it is to be removed from the register under section 318(1)(d), the applicant, as the case may be, must also give notice of the matters set out in subsection (4) to—
 
 - (a) the company; and
 - (b) a person who is entitled to a security interest in respect of which a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
@@ -10904,14 +10875,14 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 - (a) the name of the company; and
 - (b) the section under, and the grounds on which, it is intended to remove the company from the New Zealand register; and
-- (c) the date by which an objection to the removal under [section 321](#DLM322846) of this Act must be delivered to the Registrar, which shall be not less than 20 working days after the date of the notice.
+- (c) the date by which an objection to the removal under [section 321](#DLM322846) must be delivered to the Registrar, which shall be not less than 20 working days after the date of the notice.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 April 2004, by [section 17(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) Companies Amendment Act (No 2) 2004 (2004 No 24) by inserting the expression “or (d)” after the expression “section 318(1)(c)”.
-- Subsection (2) was substituted, as from 15 April 2004, by [section 17(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Subsection (3)(b) was substituted, as from 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* [Part 12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) Personal Property Securities Act Commencement Order 2002 (SR 2002/60).
-- Subsection (4)(a) was amended, as from 30 June 1997, by [section 20](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409558) Companies Act 1993 Amendment Act 1997 (1997 No 27) by omitting the words “and its registered office”.
+- Section 320(1): amended, on 15 April 2004, by [section 17(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 320(2): substituted, on 15 April 2004, by [section 17(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 320(3)(b): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 320(4)(a): amended, on 30 June 1997, by [section 20](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409558) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -10925,14 +10896,14 @@ A company is removed from the New Zealand register when a notice signed by the R
 - (b) that the company is a party to legal proceedings; or
 - (c) that the company is in receivership, or liquidation, or both; or
 - (d) that the person is a creditor, or a shareholder, or a person who has an undischarged claim against the company; or
-- (e) that the person believes that there exists, and intends to pursue, a right of action on behalf of the company under [Part 9](#DLM320817) of this Act; or
+- (e) that the person believes that there exists, and intends to pursue, a right of action on behalf of the company under [Part 9](#DLM320817); or
 - (f) that, for any other reason, it would not be just and equitable to remove the company from the New Zealand register.
 
-(2) For the purposes of subsection (1)(d) of this section,—
+(2) For the purposes of subsection (1)(d),—
 
 - (a) a claim by a creditor against a company is not an undischarged claim if—
   - (i) the claim has been paid in full; or
-  - (ii) the claim has been paid in part under a compromise entered into under [Part 14](#DLM321160) of this Act or by being otherwise compounded to the reasonable satisfaction of the creditor; or
+  - (ii) the claim has been paid in part under a compromise entered into under [Part 14](#DLM321160) or by being otherwise compounded to the reasonable satisfaction of the creditor; or
   - (iii) the claim has been paid in full or in part by a receiver or a liquidator in the course of a completed receivership or liquidation; or
   - (iv) a receiver or a liquidator has notified the creditor that the assets of the company are not sufficient to enable any payment to be made to the creditor; and
 - (b) a claim by a shareholder or any other person against a company is not an undischarged claim if—
@@ -10943,7 +10914,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 15 April 2004, by [section 18](../2004/24-companies-amendment-act-no-2-2004.md#DLM244143) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 321(3): added, on 15 April 2004, by [section 18](../2004/24-companies-amendment-act-no-2-2004.md#DLM244143) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -10951,44 +10922,44 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 322 Duties of Registrar if objection received
 
-(1) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(a), (b), or (c)](#DLM322846) of this Act, the Registrar must not proceed with the removal unless the Registrar is satisfied that—
+(1) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(a), (b), or (c)](#DLM322846), the Registrar must not proceed with the removal unless the Registrar is satisfied that—
 
 - (a) the objection has been withdrawn; or
 - (b) any facts on which the objection is based are not, or are no longer, correct; or
 - (c) the objection is frivolous or vexatious.
 
-(2) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(d), (e), or (f)](#DLM322846) of this Act, the Registrar must give notice to the person objecting that, unless notice of an application to the Court by that person for an order—
+(2) If an objection to the removal of a company from the New Zealand register is made on a ground specified in [section 321(1)(d), (e), or (f)](#DLM322846), the Registrar must give notice to the person objecting that, unless notice of an application to the court by that person for an order—
 
-- (a) under [section 241(2)(c)](#DLM321678) of this Act, that the company be put into liquidation; or
-- (b) under [section 323](#DLM322849) of this Act, that, on any ground specified in [section 321](#DLM322846) of this Act, the company not be removed from the New Zealand register—
+- (a) under [section 241(2)(c)](#DLM321678), that the company be put into liquidation; or
+- (b) under [section 323](#DLM322849), that, on any ground specified in [section 321](#DLM322846), the company not be removed from the New Zealand register—
 
 is served on the Registrar not later than 20 working days after the date of the notice, the Registrar intends to proceed with the removal.
 
 (3) If—
 
-- (a) notice of such an application to the Court is not served on the Registrar; or
+- (a) notice of such an application to the court is not served on the Registrar; or
 - (b) the application is withdrawn; or
-- (c) on the hearing of such an application, the Court refuses to grant either an order putting the company into liquidation or an order that the company not be removed from the New Zealand register,—
+- (c) on the hearing of such an application, the court refuses to grant either an order putting the company into liquidation or an order that the company not be removed from the New Zealand register,—
 
 the Registrar must proceed with the removal.
 
-(4) Every person who makes such an application must give the Registrar notice in writing of the decision of the Court within 5 working days of the decision being given.
+(4) Every person who makes such an application must give the Registrar notice in writing of the decision of the court within 5 working days of the decision being given.
 
 (5) The Registrar must send—
 
-- (a) a copy of an objection under [section 321](#DLM322846) of this Act; and
+- (a) a copy of an objection under [section 321](#DLM322846); and
 - (b) a copy of a notice given by or served on the Registrar under this section; and
 - (c) if the company is removed from the New Zealand register, notice of the removal—
 
-to a person who sent or delivered to the Registrar a request that the company be removed from the New Zealand register under [section 318(1)(d)](#DLM322827) of this Act or, while acting as liquidator, sent or delivered to the Registrar the documents referred to in section 318(1)(e) of this Act.
+to a person who sent or delivered to the Registrar a request that the company be removed from the New Zealand register under [section 318(1)(d)](#DLM322827) or, while acting as liquidator, sent or delivered to the Registrar the documents referred to in section 318(1)(e).
 
 <a id="DLM322849"></a>
 
-#### 323 Powers of Court
+#### 323 Powers of court
 
-(1) A person who gives a notice objecting to the removal of a company from the New Zealand register on a ground specified in [section 321(1)(d), (e), or (f)](#DLM322846) of this Act may apply to the Court for an order that the company not be removed from the register on any ground set out in that subsection.
+(1) A person who gives a notice objecting to the removal of a company from the New Zealand register on a ground specified in [section 321(1)(d), (e), or (f)](#DLM322846) may apply to the court for an order that the company not be removed from the register on any ground set out in that subsection.
 
-(2) On an application for an order under subsection (1) of this section, the Court may, if it is satisfied that the company should not be removed from the register on any of those grounds, make an order that the company is not to be removed from the register.
+(2) On an application for an order under subsection (1), the court may, if it is satisfied that the company should not be removed from the register on any of those grounds, make an order that the company is not to be removed from the register.
 
 <a id="DLM322850"></a>
 
@@ -11000,33 +10971,39 @@ to a person who sent or delivered to the Registrar a request that the company be
 
 (3) The Secretary to the Treasury must, forthwith on becoming aware of the vesting of the property, give public notice of the vesting, setting out the name of the former company and particulars of the property.
 
-(4) Where property is vested in the Crown under this section, a person who would have been entitled to receive all or part of the property, or payment from the proceeds of its realisation, if it had been in the hands of the company immediately before the removal of the company from the New Zealand register, or any other person claiming through that person, may apply to the Court for an order—
+(4) Where property is vested in the Crown under this section, a person who would have been entitled to receive all or part of the property, or payment from the proceeds of its realisation, if it had been in the hands of the company immediately before the removal of the company from the New Zealand register, or any other person claiming through that person, may apply to the court for an order—
 
 - (a) vesting all or part of the property in that person; or
 - (b) for payment to that person by the Crown of compensation of an amount not greater than the value of the property.
 
-(5) On an application made under subsection (4) of this section, the Court may—
+(5) On an application made under subsection (4), the court may—
 
 - (a) decide any question concerning the value of the property, the entitlement of any applicant to the property or to compensation, and the apportionment of the property or compensation among 2 or more applicants; or
 - (b) order that the hearing of 2 or more applications be consolidated; or
 - (c) order that an application be treated as an application on behalf of all persons, or all members of a class of persons, with an interest in the property; or
 - (d) make an ancillary order.
 
-(6) Compensation ordered to be paid under subsection (4) of this section shall be paid out of the Crown Bank Account without further appropriation than this section.
+(6) Compensation ordered to be paid under subsection (4) shall be paid out of a Crown Bank Account without further appropriation than this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 324(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM322851"></a>
 
 #### 325 Disclaimer of property by the Crown
 
-(1) The Secretary to the Treasury may, by notice in writing, disclaim the Crown's title to property vesting in the Crown under [section 324](#DLM322850) of this Act if the property is onerous property within the meaning of [section 269](#DLM321933) of this Act.
+(1) The Secretary to the Treasury may, by notice in writing, disclaim the Crown's title to property vesting in the Crown under [section 324](#DLM322850) if the property is onerous property within the meaning of [section 269](#DLM321933).
 
 (2) The Secretary must forthwith give public notice of the disclaimer.
 
-(3) Property that is disclaimed under this section shall be deemed not to have vested in the Crown under [section 324](#DLM322850) of this Act.
+(3) Property that is disclaimed under this section shall be deemed not to have vested in the Crown under [section 324](#DLM322850).
 
-(4) Subsections (3), (5), and (6) of [section 269](#DLM321933) of this Act apply to any property that is disclaimed under this section as if the property had been disclaimed under that section immediately before the company was removed from the New Zealand register.
+(4) Subsections (3), (5), and (6) of [section 269](#DLM321933) apply to any property that is disclaimed under this section as if the property had been disclaimed under that section immediately before the company was removed from the New Zealand register.
 
-(5) Subject to any order of the Court, the Secretary to the Treasury is not entitled to disclaim property unless—
+(5) Subject to any order of the court, the Secretary to the Treasury is not entitled to disclaim property unless—
 
 - (a) the property is disclaimed within 12 months after the vesting of the property in the Crown first comes to the notice of the Secretary; or
 - (b) if any person gives notice in writing to the Secretary requiring the Secretary to elect, before the close of such date as is stated in the notice, not being a date that is less than 60 working days after the date on which the notice is received by the Secretary, whether to disclaim the property, the property is disclaimed before the close of that date,—
@@ -11039,7 +11016,7 @@ whichever occurs first.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5)(b) was amended, as from 1 July 1994, by section 40 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “60” for the expression “20”.
+- Section 325(5)(b): amended, on 1 July 1994, by section 40 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11065,7 +11042,7 @@ The removal of a company from the New Zealand register does not affect the liabi
 
 #### 328 Registrar may restore company to New Zealand register
 
-(1) Subject to this section, the Registrar must, on the application of a person referred to in subsection (2) of this section, and may, on his or her own motion, restore a company that has been removed from the New Zealand register to the register if he or she is satisfied that, at the time the company was removed from the register,—
+(1) Subject to this section, the Registrar must, on the application of a person referred to in subsection (2), and may, on his or her own motion, restore a company that has been removed from the New Zealand register to the register if he or she is satisfied that, at the time the company was removed from the register,—
 
 - (a) the company was still carrying on business or other reason existed for the company to continue in existence; or
 - (b) the company was a party to legal proceedings; or
@@ -11077,7 +11054,7 @@ The removal of a company from the New Zealand register does not affect the liabi
 - (b) a creditor of the company; or
 - (c) a liquidator, or a receiver of the property, of the company—
 
-may make an application under subsection (1) of this section.
+may make an application under subsection (1).
 
 (3) Before the Registrar restores a company to the New Zealand register under this section,—
 
@@ -11086,7 +11063,7 @@ may make an application under subsection (1) of this section.
   - (ii) the name and address of the applicant; and
   - (iii) the section under, and the grounds on which, the application is made or the Registrar proposes to act, as the case may be; and
   - (iv) the date by which an objection to restoring the company to the register must be delivered to the Registrar, not being less than 20 working days after the date of the notice:
-- (b) In the case of a company that was removed from the New Zealand register under paragraph (d) or paragraph (e) of [section 318(1)](#DLM322827), the person who made the application under subsection (1) must give public notice setting out—
+- (b) in the case of a company that was removed from the New Zealand register under paragraph (d) or paragraph (e) of [section 318(1)](#DLM322827), the person who made the application under subsection (1) must give public notice setting out—
   - (i) the name of the company; and
   - (ii) the person's name and address; and
   - (iii) the section under, and the grounds on which, the application is made; and
@@ -11096,13 +11073,13 @@ may make an application under subsection (1) of this section.
 
 (5) Before the Registrar restores a company to the New Zealand register under this section, the Registrar may require any of the provisions of this Act or any regulations made under this Act, being provisions with which the company had failed to comply before it was removed from the register, to be complied with.
 
-(6) The Court may, on the application of the Registrar or the applicant, give such directions or make such orders as may be necessary or desirable for the purpose of placing a company that is restored to the New Zealand register under this section and any other persons as nearly as possible in the same position as if the company had not been removed from the register.
+(6) The court may, on the application of the Registrar or the applicant, give such directions or make such orders as may be necessary or desirable for the purpose of placing a company that is restored to the New Zealand register under this section and any other persons as nearly as possible in the same position as if the company had not been removed from the register.
 
-(7) Nothing in this section limits or affects [section 329](#DLM322857) of this Act.
+(7) Nothing in this section limits or affects [section 329](#DLM322857).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 328(3): substituted, on 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -11110,17 +11087,17 @@ may make an application under subsection (1) of this section.
 
 #### 329 Court may restore company to New Zealand register
 
-(1) The Court may, on the application of a person referred to in subsection (2) of this section, order that a company that has been removed from the New Zealand register be restored to the register if it is satisfied that,—
+(1) The court may, on the application of a person referred to in subsection (2), order that a company that has been removed from the New Zealand register be restored to the register if it is satisfied that,—
 
 - (a) at the time the company was removed from the register,—
   - (i) the company was still carrying on business or other reason existed for the company to continue in existence; or
   - (ii) the company was a party to legal proceedings; or
   - (iii) the company was in receivership, or liquidation, or both; or
   - (iv) the applicant was a creditor, or a shareholder, or a person who had an undischarged claim against the company; or
-  - (v) the applicant believed that a right of action existed, or intended to pursue a right of action, on behalf of the company under [Part 9](#DLM320817) of this Act; or
+  - (v) the applicant believed that a right of action existed, or intended to pursue a right of action, on behalf of the company under [Part 9](#DLM320817); or
 - (b) for any other reason it is just and equitable to restore the company to the New Zealand register.
 
-(2) The following persons may make an application under subsection (1) of this section:
+(2) The following persons may make an application under subsection (1):
 
 - (a) any person who, at the time the company was removed from the New Zealand register,—
   - (i) was a shareholder or director of the company; or
@@ -11129,11 +11106,11 @@ may make an application under subsection (1) of this section.
   - (iv) had an undischarged claim against the company; or
   - (v) was the liquidator, or a receiver of the property of, the company:
 - (b) the Registrar:
-- (c) with the leave of the Court, any other person.
+- (c) with the leave of the court, any other person.
 
-(3) Before the Court makes an order restoring a company to the New Zealand register under this section, it may require any provisions of this Act or any regulations made under this Act, being provisions with which the company had failed to comply before it was removed from the register, to be complied with.
+(3) Before the court makes an order restoring a company to the New Zealand register under this section, it may require any provisions of this Act or any regulations made under this Act, being provisions with which the company had failed to comply before it was removed from the register, to be complied with.
 
-(4) The Court may give such directions or make such orders as may be necessary or desirable for the purpose of placing the company and any other persons as nearly as possible in the same position as if the company had not been removed from the New Zealand register.
+(4) The court may give such directions or make such orders as may be necessary or desirable for the purpose of placing the company and any other persons as nearly as possible in the same position as if the company had not been removed from the New Zealand register.
 
 <a id="DLM322858"></a>
 
@@ -11147,24 +11124,30 @@ may make an application under subsection (1) of this section.
 
 #### 331 Vesting of property in company on restoration to register
 
-(1) Subject to this section, property of a company that is, at the time the company is restored to the New Zealand register, vested in the Crown pursuant to [section 324](#DLM322850) of this Act, shall, on the restoration of the company to the New Zealand register, vest in the company as if the company had not been removed from the register.
+(1) Subject to this section, property of a company that is, at the time the company is restored to the New Zealand register, vested in the Crown pursuant to [section 324](#DLM322850), shall, on the restoration of the company to the New Zealand register, vest in the company as if the company had not been removed from the register.
 
-(2) Nothing in subsection (1) of this section applies to any property vested in the Crown pursuant to [section 324](#DLM322850) of this Act if the Court has made an order for the payment of compensation to any person pursuant to section 324(4)(b) of this Act in respect of that property.
+(2) Nothing in subsection (1) applies to any property vested in the Crown pursuant to [section 324](#DLM322850) if the court has made an order for the payment of compensation to any person pursuant to section 324(4)(b) in respect of that property.
 
-(3) Nothing in subsection (1) of this section applies to land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) of this Act if transmission to the Crown of the land or that estate or interest in land has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Nothing in subsection (1) applies to land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) if transmission to the Crown of the land or that estate or interest in land has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-(4) Where transmission to the Crown of land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) of this Act has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Court may, on the application of the company, make an order—
+(4) Where transmission to the Crown of land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the court may, on the application of the company, make an order—
 
 - (a) for the transfer of the land or the estate or interest to the company; or
 - (b) for the payment by the Crown to the company of compensation—
   - (i) of an amount not greater than the value of the land or the estate or interest as at the date of registration of the transmission; or
   - (ii) if the land or the estate or interest has been sold or contracted to be sold, of an amount equal to the net amount received or receivable from the sale.
 
-(5) On an application under subsection (4) of this section, the Court may decide any question concerning the value of the land or the estate or interest.
+(5) On an application under subsection (4), the court may decide any question concerning the value of the land or the estate or interest.
 
-(6) Compensation ordered to be paid under subsection (4) of this section shall be paid out of the Crown Bank Account without further appropriation than this section.
+(6) Compensation ordered to be paid under subsection (4) shall be paid out of a Crown Bank Account without further appropriation than this section.
 
 1955 No 63 s 337
+
+<details><summary>Amendment history</summary>
+
+- Section 331(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM322860"></a>
 
@@ -11174,9 +11157,9 @@ may make an application under subsection (1) of this section.
 
 #### 332 Meaning of carrying on business
 
-For the purposes of this Part of this Act,—
+For the purposes of this Part,—
 
-- (a) a reference to an overseas company carrying on business in New Zealand includes a reference to the overseas company—
+- (a) a reference to an overseas company **carrying on business** in New Zealand includes a reference to the overseas company—
   - (i) establishing or using a share transfer office or a share registration office in New Zealand; or
   - (ii) administering, managing, or dealing with property in New Zealand as an agent, or personal representative, or trustee, and whether through its employees or an agent or in any other manner:
 - (b) an overseas company does not carry on business in New Zealand merely because in New Zealand it—
@@ -11190,7 +11173,7 @@ For the purposes of this Part of this Act,—
   - (viii) conducts an isolated transaction that is completed within a period of 31 days, not being one of a number of similar transactions repeated from time to time; or
   - (ix) invests its funds or holds property.
 
-Corporations Act 1989 (Aust) s 21(2), (3)
+Corporations Act 1989 s 21(2), (3) (Aust)
 
 <a id="DLM322863"></a>
 
@@ -11204,7 +11187,7 @@ Corporations Act 1989 (Aust) s 21(2), (3)
 
 <details><summary>Amendment history</summary>
 
-- Section 332A was inserted, as from 1 September 2007, by [section 11](../2006/62-companies-amendment-act-no-2-2006.md#DLM392169) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 332A: inserted, on 1 September 2007, by [section 11](../2006/62-companies-amendment-act-no-2-2006.md#DLM392169) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -11214,16 +11197,16 @@ Corporations Act 1989 (Aust) s 21(2), (3)
 
 (1) An overseas company must not carry on business in New Zealand on or after the commencement of this Act unless the name of the overseas company has been reserved.
 
-(2) Subsection (1) of this section does not apply to an overseas company that, immediately before the commencement of this Act, is registered under Part 12 of the Companies Act 1955.
+(2) Subsection (1) does not apply to an overseas company that, immediately before the commencement of this Act, is registered under Part 12 of the Companies Act 1955.
 
-(3) An overseas company registered under this Part of this Act that carries on business in New Zealand must not change its name unless the name has first been reserved.
+(3) An overseas company registered under this Part that carries on business in New Zealand must not change its name unless the name has first been reserved.
 
-(4) The provisions of [sections 20](#DLM320123), [21](#DLM320124), and [22](#DLM320125) of this Act apply subject to any necessary modifications to the reservation of the name of an overseas company, including reservation on a change of name, in the same way as they apply to the registration of companies under this Act and to the change of names of companies registered under this Act.
+(4) The provisions of [sections 20](#DLM320123), [21](#DLM320124), and [22](#DLM320125) apply subject to any necessary modifications to the reservation of the name of an overseas company, including reservation on a change of name, in the same way as they apply to the registration of companies under this Act and to the change of names of companies registered under this Act.
 
 (5) If an overseas company contravenes this section,—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 s 396A; 1983 No 53 s 23
 
@@ -11231,37 +11214,37 @@ Corporations Act 1989 (Aust) s 21(2), (3)
 
 #### 334 Overseas companies to register under this Act
 
-(1) An overseas company that, on or after the commencement of this Act, commences to carry on business in New Zealand must apply for registration under this Part of this Act in accordance with [section 336](#DLM322868) of this Act within 10 working days of commencing to carry on business.
+(1) An overseas company that, on or after the commencement of this Act, commences to carry on business in New Zealand must apply for registration under this Part in accordance with [section 336](#DLM322868) within 10 working days of commencing to carry on business.
 
-(2) An overseas company that, immediately before the commencement of this Act, was carrying on business in New Zealand and, on the commencement of this Act, continues to carry on business in New Zealand, must apply for registration under this Part of this Act in accordance with [section 336](#DLM322868) of this Act within 10 working days of the commencement of this Act.
+(2) An overseas company that, immediately before the commencement of this Act, was carrying on business in New Zealand and, on the commencement of this Act, continues to carry on business in New Zealand, must apply for registration under this Part in accordance with [section 336](#DLM322868) within 10 working days of the commencement of this Act.
 
-(3) An overseas company registered under Part 12 of the Companies Act 1955 immediately before the date of commencement of this Act is, on and from that date, deemed to be registered under this Part of this Act instead of under Part 12 of the Companies Act 1955.
+(3) An overseas company registered under Part 12 of the Companies Act 1955 immediately before the date of commencement of this Act is, on and from that date, deemed to be registered under this Part instead of under Part 12 of the Companies Act 1955.
 
-(4) An overseas company that is deemed to be registered under this Part of this Act must, within 20 working days of the commencement of this Act, deliver to the Registrar for registration, a notice in the prescribed form stating the full address of the principal place of business in New Zealand of the overseas company.
+(4) An overseas company that is deemed to be registered under this Part must, within 20 working days of the commencement of this Act, deliver to the Registrar for registration, a notice in the prescribed form stating the full address of the principal place of business in New Zealand of the overseas company.
 
 (5) An overseas company that changes its name must send or deliver to the Registrar a notice in the prescribed form of the change of name accompanied by the notice reserving the name within 10 working days of the change of name.
 
 (6) If an overseas company fails to comply with this section,—
 
-- (a) the overseas company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the overseas company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM322867"></a>
 
 #### 335 Validity of transactions not affected
 
-A failure by an overseas company to comply with [section 333](#DLM322865) or [section 334](#DLM322866) of this Act does not affect the validity or enforceability of any transaction entered into by the overseas company.
+A failure by an overseas company to comply with [section 333](#DLM322865) or [section 334](#DLM322866) does not affect the validity or enforceability of any transaction entered into by the overseas company.
 
 <a id="DLM322868"></a>
 
 #### 336 Application for registration
 
-(1) An application for registration of an overseas company under this Part of this Act must be delivered to the Registrar and must—
+(1) An application for registration of an overseas company under this Part must be delivered to the Registrar and must—
 
 - (a) be in the prescribed form; and
 - (b) be signed by or on behalf of the overseas company.
 
-(2) Without limiting subsection (1) of this section, the application must—
+(2) Without limiting subsection (1), the application must—
 
 - (a) state the name of the overseas company; and
 - (b) state the full names and residential addresses of the directors of the overseas company at the date of the application; and
@@ -11276,11 +11259,11 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 #### 337 Registration of overseas company
 
-(1) Where the Registrar receives a properly completed application for registration under this Part of this Act of an overseas company, the Registrar must forthwith register the application on the overseas register.
+(1) Where the Registrar receives a properly completed application for registration under this Part of an overseas company, the Registrar must forthwith register the application on the overseas register.
 
-(2) Where an overseas company is deemed to be registered under this Part of this Act by virtue of [section 334(3)](#DLM322866) of this Act, the Registrar must, forthwith after the commencement of this Act, transfer the registration of the overseas company to the overseas register.
+(2) Where an overseas company is deemed to be registered under this Part by virtue of [section 334(3)](#DLM322866), the Registrar must, forthwith after the commencement of this Act, transfer the registration of the overseas company to the overseas register.
 
-(3) Where the Registrar receives a notice of a change of name of an overseas company in accordance with [section 334(5)](#DLM322866) of this Act, the Registrar must register the change of name on the overseas register.
+(3) Where the Registrar receives a notice of a change of name of an overseas company in accordance with [section 334(5)](#DLM322866), the Registrar must register the change of name on the overseas register.
 
 <a id="DLM322870"></a>
 
@@ -11291,11 +11274,11 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 - (a) written communications sent by, or on behalf of, the company; and
 - (b) documents issued or signed by, or on behalf of, the company that evidence or create a legal obligation of the company.
 
-(2) For the purposes of subsection (1) of this section, a generally recognised abbreviation of a word or words may be used in the name of an overseas company if it is not misleading to do so.
+(2) For the purposes of subsection (1), a generally recognised abbreviation of a word or words may be used in the name of an overseas company if it is not misleading to do so.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 July 1994, by section 41 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the words “Written communications” for the word “Communications”.
+- Section 338(1)(a): amended, on 1 July 1994, by section 41 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11310,14 +11293,14 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 - (c) a change in the address of the place of business or principal place of business of the overseas company; or
 - (d) a change in any person or the address of any person authorised to accept service in New Zealand of documents on behalf of the overseas company.
 
-(2) If an overseas company fails to comply with subsection (1) of this section,—
+(2) If an overseas company fails to comply with subsection (1),—
 
-- (a) the overseas company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the overseas company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 1994, by section 42 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 339(1): substituted, on 1 July 1994, by section 42 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11331,7 +11314,7 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 <details><summary>Amendment history</summary>
 
-- Section 339A was inserted, as from 15 April 2004, by [section 19](../2004/24-companies-amendment-act-no-2-2004.md#DLM244144) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 339A: inserted, on 15 April 2004, by [section 19](../2004/24-companies-amendment-act-no-2-2004.md#DLM244144) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -11343,36 +11326,36 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 (2) The annual return must be dated as at a day within the month during which the return is required to be received by the Registrar.
 
-(3) On registration of an overseas company under this Part of this Act, the Registrar must allocate a month to the company for the purposes of this section.
+(3) On registration of an overseas company under this Part, the Registrar must allocate a month to the company for the purposes of this section.
 
-(4) The Registrar may, by written notice to an overseas company, alter the month allocated to the company under subsection (3) of this section.
+(4) The Registrar may, by written notice to an overseas company, alter the month allocated to the company under subsection (3).
 
-(5) Notwithstanding subsection (1) of this section, an overseas company, not being an overseas company that is deemed to be registered under this Part of this Act, need not make an annual return in the calendar year of its registration under this Part of this Act.
+(5) Notwithstanding subsection (1), an overseas company, not being an overseas company that is deemed to be registered under this Part, need not make an annual return in the calendar year of its registration under this Part.
 
-(6) If an overseas company fails to comply with subsection (1) or subsection (2) of this section,—
+(6) If an overseas company fails to comply with subsection (1) or subsection (2),—
 
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
-- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <a id="DLM322877"></a>
 
 #### 341 Overseas company ceasing to carry on business in New Zealand
 
-(1) An overseas company registered under this Part of this Act that intends to cease to carry on business in New Zealand must—
+(1) An overseas company registered under this Part that intends to cease to carry on business in New Zealand must—
 
 - (a) give public notice of that intention; and
-- (b) not earlier than 3 months after giving notice in accordance with paragraph (a) of this subsection, give notice to the Registrar in the prescribed form stating the date on which it will cease to carry on business in New Zealand.
+- (b) not earlier than 3 months after giving notice in accordance with paragraph (a), give notice to the Registrar in the prescribed form stating the date on which it will cease to carry on business in New Zealand.
 
 (2) The Registrar must remove an overseas company from the overseas register as soon as practicable after—
 
-- (a) the date specified in the notice given in accordance with subsection (1)(b) of this section; or
-- (b) receipt of a notice given by a liquidator in accordance with the provisions of [Schedule 9](#DLM323594) to this Act.
+- (a) the date specified in the notice given in accordance with subsection (1)(b); or
+- (b) receipt of a notice given by a liquidator in accordance with the provisions of [Schedule 9](#DLM323594).
 
 1955 No 63 s 405
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 July 1994, by section 43 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 341(2): substituted, on 1 July 1994, by section 43 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11380,19 +11363,19 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 #### 342 Liquidation of overseas company
 
-(1) An application may be made to the Court for the liquidation of “” an overseas company in accordance with [Part 16](#DLM321666) of this Act, subject to the modifications and exclusions set out in [Schedule 9](#DLM323594) to this Act.
+(1) An application may be made to the court for the liquidation of  an overseas company in accordance with [Part 16](#DLM321666), subject to the modifications and exclusions set out in [Schedule 9](#DLM323594).
 
-(2) An application may be made under subsection (1) of this section whether or not the overseas company—
+(2) An application may be made under subsection (1) whether or not the overseas company—
 
-- (a) is registered under this Part of this Act; or
-- (b) has given public notice of an intention to cease to carry on business in New Zealand in accordance with [section 341(1)(a)](#DLM322877) of this Act; or
-- (c) has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with [section 341(1)(b)](#DLM322877) of this Act; or
+- (a) is registered under this Part; or
+- (b) has given public notice of an intention to cease to carry on business in New Zealand in accordance with [section 341(1)(a)](#DLM322877); or
+- (c) has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with [section 341(1)(b)](#DLM322877); or
 - (d) has been dissolved, or otherwise ceased to exist as a company, under or by virtue of the laws of any other country.
 
 <details><summary>Amendment history</summary>
 
-- Section 342 heading: amended on 24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
-- Section 342(1): amended on 24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Section 342 heading: amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Section 342(1): amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 
 </details>
 
@@ -11400,7 +11383,7 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 #### 343 Attorneys of overseas companies
 
-(1) [Sections 19 to 21](../2007/91-property-law-act-2007.md#DLM969126) of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by an overseas company registered under this Part of this Act, to the same extent as if the company was a natural person and as if the commencement of the liquidation of the company was an event revoking the power of attorney within the meaning of those sections.
+(1) [Sections 19 to 21](../2007/91-property-law-act-2007.md#DLM969126) of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by an overseas company registered under this Part, to the same extent as if the company was a natural person and as if the commencement of the liquidation of the company was an event revoking the power of attorney within the meaning of those sections.
 
 (2) A declaration endorsed on or annexed to an instrument appointing, or appearing to appoint, an attorney of an overseas company, made or appearing to be made by one of the directors before a person authorised by [section 11](../1957/88-oaths-and-declarations-act-1957.md#DLM316109) of the Oaths and Declarations Act 1957 to take a declaration for use in New Zealand, in the country concerned, to the effect that—
 
@@ -11428,7 +11411,7 @@ An overseas company is not required to give information, notice of information, 
 
 <details><summary>Amendment history</summary>
 
-- Section 343A was inserted, as from 1 September 2007, by [section 12](../2006/62-companies-amendment-act-no-2-2006.md#DLM392171) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 343A: inserted, on 1 September 2007, by [section 12](../2006/62-companies-amendment-act-no-2-2006.md#DLM392171) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -11442,7 +11425,7 @@ An overseas company is not required to give information, notice of information, 
 
 #### 344 Overseas companies may be registered as companies under this Act
 
-Subject to this Part of this Act, an overseas company may be registered as a company under this Act.
+Subject to this Part, an overseas company may be registered as a company under this Act.
 
 <a id="DLM322886"></a>
 
@@ -11452,11 +11435,11 @@ Subject to this Part of this Act, an overseas company may be registered as a com
 
 - (a) a certified copy of its certificate of incorporation or other similar document that evidences its incorporation; and
 - (b) a certified copy of the documents defining its constitution; and
-- (c) evidence acceptable to the Registrar that the company is not prevented from being registered as a company under this Act by either [section 346](#DLM322887) or [section 347](#DLM322888) of this Act; and
-- (d) the documents and information that are required to register a company under [Part 2](#DLM320106) of this Act; and
+- (c) evidence acceptable to the Registrar that the company is not prevented from being registered as a company under this Act by either [section 346](#DLM322887) or [section 347](#DLM322888); and
+- (d) the documents and information that are required to register a company under [Part 2](#DLM320106); and
 - (e) any other documents and information the Registrar may require.
 
-(2) The Registrar may direct that a document that has been delivered to the Registrar or registered under [Part 18](#DLM322860) of this Act need not accompany the application.
+(2) The Registrar may direct that a document that has been delivered to the Registrar or registered under [Part 18](#DLM322860) need not accompany the application.
 
 <a id="DLM322887"></a>
 
@@ -11468,7 +11451,7 @@ An overseas company must not be registered as a company under this Act unless—
 - (b) the company has complied with the requirements of that law in relation to the transfer of its incorporation; and
 - (c) if that law does not require its shareholders, or a specified proportion of them, to consent to the transfer of its incorporation, the transfer has been consented to by not less than 75% of its shareholders entitled to vote and voting in person or by proxy at a meeting of which not less than 21 days notice is given specifying the intention to transfer the company's incorporation.
 
-Corporations Act 1989 (Aust) s 135
+Corporations Act 1989 s 135 (Aust)
 
 <a id="DLM322888"></a>
 
@@ -11487,7 +11470,7 @@ Corporations Act 1989 (Aust) s 135
 
 (2) An overseas company must not be registered as a company under this Act unless the overseas company would, immediately after becoming registered under this Act, satisfy the solvency test.
 
-Corporations Act 1989 (Aust) s 134
+Corporations Act 1989 s 134 (Aust)
 
 <a id="DLM322889"></a>
 
@@ -11495,7 +11478,7 @@ Corporations Act 1989 (Aust) s 134
 
 (1) As soon as the Registrar receives a properly completed application for registration of an overseas company as a company under this Act, the Registrar must—
 
-- (a) enter on the New Zealand register the particulars of the company required under [section 360](#DLM323203) of this Act; and
+- (a) enter on the New Zealand register the particulars of the company required under [section 360](#DLM323203); and
 - (b) issue a certificate of registration in the prescribed form.
 
 (2) A certificate of registration of a company issued under this section is conclusive evidence that—
@@ -11522,16 +11505,16 @@ Corporations Act 1989 (Aust) s 134
 
 #### 350 Companies may transfer incorporation
 
-Subject to this Part of this Act, a company may be removed from the New Zealand register in connection with becoming incorporated under the law in force in, or in any part of, another country.
+Subject to this Part, a company may be removed from the New Zealand register in connection with becoming incorporated under the law in force in, or in any part of, another country.
 
 <a id="DLM322893"></a>
 
 #### 351 Application to transfer incorporation
 
-(1) An application by a company for removal from the New Zealand register in connection with becoming incorporated under the law in force in, or in any part of, another country must be in the prescribed form and must be accompanied by—
+An application by a company for removal from the New Zealand register in connection with becoming incorporated under the law in force in, or in any part of, another country must be in the prescribed form and must be accompanied by—
 
-- (a) evidence acceptable to the Registrar that [sections 352](#DLM322894) and [353](#DLM322895) of this Act have been complied with; and
-- (b) evidence acceptable to the Registrar that the removal of the company from the New Zealand register is not prevented by [section 354](#DLM322896) of this Act; and
+- (a) evidence acceptable to the Registrar that [sections 352](#DLM322894) and [353](#DLM322895) have been complied with; and
+- (b) evidence acceptable to the Registrar that the removal of the company from the New Zealand register is not prevented by [section 354](#DLM322896); and
 - (c) written notice from the Commissioner of Inland Revenue that the Commissioner has no objection to the company being removed from the New Zealand register; and
 - (d) evidence acceptable to the Registrar that the company is incorporated under that law; and
 - (e) any other documents or information the Registrar may require.
@@ -11540,16 +11523,16 @@ Subject to this Part of this Act, a company may be removed from the New Zealand 
 
 #### 352 Approval of shareholders
 
-A company must not apply to be removed from the New Zealand register under [section 351](#DLM322893) of this Act unless the making of the application has been approved by special resolution.
+A company must not apply to be removed from the New Zealand register under [section 351](#DLM322893) unless the making of the application has been approved by special resolution.
 
 <a id="DLM322895"></a>
 
 #### 353 Company to give public notice
 
-A company must not apply to be removed from the New Zealand register under [section 351](#DLM322893) of this Act unless—
+A company must not apply to be removed from the New Zealand register under [section 351](#DLM322893) unless—
 
 - (a) the company gives public notice—
-  - (i) stating that it intends, after the date specified in the notice, which must not be less than 20 working days after the date of the notice, to apply under [section 351](#DLM322893) of this Act for the company to be removed from the New Zealand register in connection with the company becoming incorporated under the law in force in, or in any part of, another country; and
+  - (i) stating that it intends, after the date specified in the notice, which must not be less than 20 working days after the date of the notice, to apply under [section 351](#DLM322893) for the company to be removed from the New Zealand register in connection with the company becoming incorporated under the law in force in, or in any part of, another country; and
   - (ii) specifying the country or part of the country under the law of which it is proposed that the company will become incorporated; and
 - (b) the application is made after that date.
 
@@ -11557,20 +11540,20 @@ A company must not apply to be removed from the New Zealand register under [sect
 
 #### 354 Companies that cannot transfer incorporation
 
-(1) A company must not be removed from the New Zealand register under [section 355](#DLM322897) of this Act if—
+(1) A company must not be removed from the New Zealand register under [section 355](#DLM322897) if—
 
-- (a) the company is in liquidation or an application has been made to the Court under [section 241](#DLM321678) of this Act to put the company into liquidation; or
+- (a) the company is in liquidation or an application has been made to the court under [section 241](#DLM321678) to put the company into liquidation; or
 - (b) a receiver or manager has been appointed, whether by a court or not, in relation to the property of the company; or
-- (c) the company has entered into a compromise with creditors or a class of creditors under [Part 14](#DLM321160) of this Act or a compromise has been proposed under that Part of this Act in relation to the company; or
-- (d) a compromise has been approved by the Court under [Part 15](#DLM321178) of this Act in relation to the company or an application has been made to the Court to approve a compromise under that Part of this Act.
+- (c) the company has entered into a compromise with creditors or a class of creditors under [Part 14](#DLM321160) or a compromise has been proposed under that Part in relation to the company; or
+- (d) a compromise has been approved by the court under [Part 15](#DLM321178) in relation to the company or an application has been made to the court to approve a compromise under that Part.
 
-(2) A company must not be removed from the New Zealand register under [section 355](#DLM322897) of this Act unless the company would, immediately before it is removed from the register, satisfy the solvency test.
+(2) A company must not be removed from the New Zealand register under [section 355](#DLM322897) unless the company would, immediately before it is removed from the register, satisfy the solvency test.
 
 <a id="DLM322897"></a>
 
 #### 355 Removal from register
 
-(1) As soon as the Registrar receives a properly completed application under [section 351](#DLM322893) of this Act to remove a company from the New Zealand register, the Registrar must remove the company from the register.
+(1) As soon as the Registrar receives a properly completed application under [section 351](#DLM322893) to remove a company from the New Zealand register, the Registrar must remove the company from the register.
 
 (2) A company is removed from the New Zealand register when a notice signed by the Registrar stating that the company is removed from the New Zealand register is registered under this Act.
 
@@ -11578,17 +11561,17 @@ A company must not apply to be removed from the New Zealand register under [sect
 
 #### 356 Effect of removal from register
 
-(1) The removal of a company from the New Zealand register under [section 355](#DLM322897) of this Act does not—
+(1) The removal of a company from the New Zealand register under [section 355](#DLM322897) does not—
 
 - (a) prejudice or affect the identity of the body corporate that was constituted under this Act or its continuity as a legal person; or
 - (b) affect the property, rights, or obligations of that body corporate; or
 - (c) affect proceedings by or against that body corporate.
 
-(2) Proceedings that could have been commenced or continued by or against a company before the company was removed from the New Zealand register under [section 355](#DLM322897) of this Act may be commenced or continued by or against the body corporate that continues in existence after the removal of the company from the register.
+(2) Proceedings that could have been commenced or continued by or against a company before the company was removed from the New Zealand register under [section 355](#DLM322897) may be commenced or continued by or against the body corporate that continues in existence after the removal of the company from the register.
 
 <a id="DLM322899"></a>
 
-## Part 20 Registrar of companies
+## Part 20 Registrar of Companies
 
 <a id="DLM323200"></a>
 
@@ -11640,8 +11623,8 @@ Where, pursuant to this Act or any regulations under this Act, any action is req
 
 (1) The Registrar must ensure that—
 
-- (a) a register of companies registered under [Part 2](#DLM320106) of this Act or reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), as the case may be; and
-- (b) a register of overseas companies registered or deemed to be registered under [Part 18](#DLM322860) of this Act,—
+- (a) a register of companies registered under [Part 2](#DLM320106) or reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), as the case may be; and
+- (b) a register of overseas companies registered or deemed to be registered under [Part 18](#DLM322860),—
 
 is kept in New Zealand.
 
@@ -11678,26 +11661,26 @@ is kept in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Sections 360A and 360B were inserted, as from 15 April 2004, by [section 20](../2004/24-companies-amendment-act-no-2-2004.md#DLM244146) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 360A: inserted, on 15 April 2004, by [section 20](../2004/24-companies-amendment-act-no-2-2004.md#DLM244146) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
 <a id="DLM323206"></a>
 
-#### 360B Powers of Court
+#### 360B Powers of court
 
-(1) If an objection to a proposed rectification is received by the Registrar under [section 360A(3)](#DLM323204), the applicant for the rectification of the New Zealand register or the overseas register may apply to the Court for an order for rectification.
+(1) If an objection to a proposed rectification is received by the Registrar under [section 360A(3)](#DLM323204), the applicant for the rectification of the New Zealand register or the overseas register may apply to the court for an order for rectification.
 
 (2) If an application for an order is made under subsection (1),—
 
 - (a) the applicant must, as soon as practicable, serve notice of the application on the Registrar; and
 - (b) the Registrar may appear and be heard in relation to the application.
 
-(3) On an application for an order under subsection (1), the Court may, if it is satisfied that any information has been wrongly entered in, or omitted from, the New Zealand register or the overseas register, make an order that the New Zealand register or the overseas register be rectified.
+(3) On an application for an order under subsection (1), the court may, if it is satisfied that any information has been wrongly entered in, or omitted from, the New Zealand register or the overseas register, make an order that the New Zealand register or the overseas register be rectified.
 
 <details><summary>Amendment history</summary>
 
-- Sections 360A and 360B were inserted, as from 15 April 2004, by [section 20](../2004/24-companies-amendment-act-no-2-2004.md#DLM244146) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 360B: inserted, on 15 April 2004, by [section 20](../2004/24-companies-amendment-act-no-2-2004.md#DLM244146) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -11709,11 +11692,11 @@ is kept in New Zealand.
 
 (2) Except where the company has requested the transfer, the Registrar must not direct the transfer of any part of the New Zealand register or of any record relating to a particular company unless written notice of the proposed transfer is given to the company.
 
-(3) The Registrar must give notice in the *Gazette* of any transfer under subsection (1) of this section as soon as practicable after the transfer is made.
+(3) The Registrar must give notice in the *Gazette* of any transfer under subsection (1) as soon as practicable after the transfer is made.
 
-(4) Nothing in subsections (2) and (3) of this section applies to the transfer of part of the New Zealand register or of any record relating to a particular company from one place in New Zealand to another place in New Zealand if—
+(4) Nothing in subsections (2) and (3) applies to the transfer of part of the New Zealand register or of any record relating to a particular company from one place in New Zealand to another place in New Zealand if—
 
-- (a) the New Zealand register is kept by means of a device or facility referred to in [section 360(4)](#DLM323203) of this Act; and
+- (a) the New Zealand register is kept by means of a device or facility referred to in [section 360(4)](#DLM323203); and
 - (b) the transfer is of the whole of the register kept in that place.
 
 (5) All the records relating to a particular company must be kept in the same place.
@@ -11726,7 +11709,7 @@ is kept in New Zealand.
 
 (1) On receipt of a document for registration under this Act, the Registrar must,—
 
-- (a) subject to subsection (2) of this section, register the document in the New Zealand register or the overseas register, as the case may be; and
+- (a) subject to subsection (2), register the document in the New Zealand register or the overseas register, as the case may be; and
 - (b) in the case of a document that is not an annual return, give written advice of the registration to the person from whom the document was received.
 
 (2) If a document received by the Registrar for registration under this Act—
@@ -11734,7 +11717,7 @@ is kept in New Zealand.
 - (a) is not in the prescribed form, if any; or
 - (b) does not comply with this Act or regulations made under this Act; or
 - (c) is not printed or typewritten; or
-- (d) where the New Zealand register or the overseas register is kept wholly or partly by means of a device or facility referred to in [section 360(4)](#DLM323203) of this Act, is not in a form that enables particulars to be entered directly by electronic or other means in the device or facility; or
+- (d) where the New Zealand register or the overseas register is kept wholly or partly by means of a device or facility referred to in [section 360(4)](#DLM323203), is not in a form that enables particulars to be entered directly by electronic or other means in the device or facility; or
 - (e) has not been properly completed; or
 - (f) contains material that is not clearly legible,—
 
@@ -11746,13 +11729,13 @@ the Registrar may refuse to register the document, and in that event, must reque
 (3) For the purposes of this Act, a document is registered when—
 
 - (a) the document itself is constituted part of the New Zealand register or the overseas register; or
-- (b) particulars of the document are entered in any device or facility referred to in [section 360(4)](#DLM323203) of this Act.
+- (b) particulars of the document are entered in any device or facility referred to in [section 360(4)](#DLM323203).
 
 (4) Neither registration, nor refusal of registration, of a document by the Registrar affects, or creates a presumption as to, the validity or invalidity of the document or the correctness or otherwise of the information contained in it.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 30 June 1997, by [section 22](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409560) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “In the case of a document that is not an annual return, give” for the word “Give”.
+- Section 362(1)(b): amended, on 30 June 1997, by [section 22](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409560) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -11763,7 +11746,7 @@ the Registrar may refuse to register the document, and in that event, must reque
 (1) A person may, on payment of any fees that are prescribed, inspect—
 
 - (a) any document that constitutes part of the New Zealand register or the overseas register:
-- (b) particulars of any registered document that have been entered on any device or facility referred to in [section 360(4)](#DLM323203) of this Act:
+- (b) particulars of any registered document that have been entered on any device or facility referred to in [section 360(4)](#DLM323203):
 - (c) any registered document particulars of which have been entered in any such device or facility—
 
 during the hours when the office of the District Registrar is open to the public for the transaction of business on a working day.
@@ -11773,24 +11756,24 @@ during the hours when the office of the District Registrar is open to the public
 - (a) a certificate of incorporation of a company; or
 - (b) a certificate of reregistration of a company under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md); or
 - (c) a copy of, or extract from, a document that constitutes part of the New Zealand register or the overseas register; or
-- (d) particulars of any registered document that have been entered in any device or facility referred to in [section 360(4)](#DLM323203) of this Act; or
+- (d) particulars of any registered document that have been entered in any device or facility referred to in [section 360(4)](#DLM323203); or
 - (e) a copy of, or extract from, a registered document particulars of which have been entered in any such device or facility.
 
 (3) A process to compel the production of—
 
 - (a) a registered document kept by the Registrar; or
-- (b) evidence of the entry of particulars of a registered document in any device or facility referred to in [section 360(4)](#DLM323203) of this Act—
+- (b) evidence of the entry of particulars of a registered document in any device or facility referred to in [section 360(4)](#DLM323203)—
 
-must not issue from the Court without the leave of the Court and, if it does, it must have a statement attached to it that it is issued with the leave of the Court.
+must not issue from the court without the leave of the court and, if it does, it must have a statement attached to it that it is issued with the leave of the court.
 
 (4) A copy of, or extract from, a registered document—
 
 - (a) that constitutes part of the New Zealand register or the overseas register; or
-- (b) particulars of which have been entered in any device or facility referred to in [section 360(4)](#DLM323203) of this Act—
+- (b) particulars of which have been entered in any device or facility referred to in [section 360(4)](#DLM323203)—
 
 certified to be a true copy or extract by the Registrar is admissible in evidence in legal proceedings to the same extent as the original document.
 
-(5) An extract certified by the Registrar as containing particulars of a registered document that have been entered in any device or facility referred to in [section 360(4)](#DLM323203) of this Act is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.
+(5) An extract certified by the Registrar as containing particulars of a registered document that have been entered in any device or facility referred to in [section 360(4)](#DLM323203) is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.
 
 1955 No 63 s 9
 
@@ -11800,14 +11783,14 @@ certified to be a true copy or extract by the Registrar is admissible in evidenc
 
 (1) A notice that the Registrar is required by this Act to give to a natural person, must be given in writing and in a manner that the Registrar considers appropriate in the circumstances.
 
-(2) Without limiting subsection (1) of this section, the Registrar may give notice in writing to a natural person by—
+(2) Without limiting subsection (1), the Registrar may give notice in writing to a natural person by—
 
 - (a) having it delivered to that person; or
 - (b) posting it, or delivering it by courier, to that person at his or her last known address, or delivering it to a document exchange which that person is using at the time; or
 - (c) sending it by facsimile machine to a telephone number used by that person for transmission of documents by facsimile; or
 - (d) having it published in a newspaper or other publication in circulation in the area where that person lives or is believed to live.
 
-(3) [Section 392](#DLM323277) of this Act shall apply, with such modifications as may be necessary, in respect of the giving of notices by the Registrar.
+(3) [Section 392](#DLM323277) shall apply, with such modifications as may be necessary, in respect of the giving of notices by the Registrar.
 
 (4) A document that—
 
@@ -11837,16 +11820,16 @@ do any of the following:
 
 (2) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
-(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) of this section if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989).
+(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989).
 
-(4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1) of this section.
+(4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
 (5) Any person who—
 
-- (a) fails to comply with a requirement under subsection (1)(c) of this section; or
-- (b) acts in contravention of subsection (4) of this section—
+- (a) fails to comply with a requirement under subsection (1)(c); or
+- (b) acts in contravention of subsection (4)—
 
-commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 (6) In this section,—
 
@@ -11861,8 +11844,8 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
-- Subsection (5)(b) was amended, as from 1 July 1994, by section 44 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “(4)” for the expression “(3)”.
+- Section 365(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 365(5)(b): amended, on 1 July 1994, by section 44 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11870,7 +11853,7 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 
 #### 366 Disclosure of information and reports
 
-(1) A person authorised by the Registrar for the purpose of [section 365](#DLM323213) of this Act who has—
+(1) A person authorised by the Registrar for the purpose of [section 365](#DLM323213) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
@@ -11883,21 +11866,21 @@ must, if directed to do so by the Registrar, give the document, information, or 
 - (f) a liquidator for the purposes of the liquidation of a company; or
 - (g) any person authorised by the Registrar to receive the document, information, or report for the purposes of detecting offences against any Act.
 
-(2) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) of this Act who has—
+(2) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
 
 must give the document, information, or report to the Registrar, a Deputy Registrar, a District Registrar, or an Assistant Registrar when directed to do so by any person holding any of those offices.
 
-(3) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) of this Act who has—
+(3) A person authorised by the Registrar for the purposes of [section 365](#DLM323213) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
 
 must not disclose that document, information, or report except—
 
-- (c) in accordance with subsection (1) or subsection (2) of this section; or
+- (c) in accordance with subsection (1) or subsection (2); or
 - (d) subject to the approval of the Registrar, with the consent of the person to whom it relates; or
 - (e) subject to the approval of the Registrar, for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (f) to the extent that the information, or information contained in the document or report, is available under any Act or in a public document; or
@@ -11905,11 +11888,12 @@ must not disclose that document, information, or report except—
 - (h) in the course of criminal proceedings; or
 - (i) subject to the approval of the Registrar, for the purpose of detecting offences against any Act.
 
-(4) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+(4) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) and (d) were substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 366(1)(c): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 366(1)(d): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -11926,9 +11910,9 @@ must not disclose that document, information, or report except—
 - (e) a District Registrar; and
 - (f) an Assistant Registrar.
 
-(2) Notwithstanding the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a person to whom this section applies may refuse to disclose a document, information, or report in his or her possession obtained in making, or acquired as a result of, an inspection under [section 365](#DLM323213) of this Act, until the purpose for which the inspection is carried out has been satisfied.
+(2) Notwithstanding the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a person to whom this section applies may refuse to disclose a document, information, or report in his or her possession obtained in making, or acquired as a result of, an inspection under [section 365](#DLM323213), until the purpose for which the inspection is carried out has been satisfied.
 
-(3) Notwithstanding the Official Information Act 1982, where a person requests disclosure of whether an inspection under [section 365](#DLM323213) of this Act is being, or is proposed to be, or has been carried out, as the case may be, no person to whom this section applies is required to disclose that information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) unless—
+(3) Notwithstanding the Official Information Act 1982, where a person requests disclosure of whether an inspection under [section 365](#DLM323213) is being, or is proposed to be, or has been carried out, as the case may be, no person to whom this section applies is required to disclose that information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) unless—
 
 - (a) the disclosure of that information would not be likely to prejudice the commercial position of any person; and
 - (b) there is no other good reason for withholding that information under that Act.
@@ -11937,7 +11921,7 @@ must not disclose that document, information, or report except—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 367(1): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -11945,9 +11929,9 @@ must not disclose that document, information, or report except—
 
 #### 368 Appeals from decisions under section 367
 
-(1) A person who is aggrieved by a refusal to disclose a document, information, or report under [section 367](#DLM323222) of this Act may appeal to the Court within 15 working days after being notified of that refusal, or within such further time as the Court may allow.
+(1) A person who is aggrieved by a refusal to disclose a document, information, or report under [section 367](#DLM323222) may appeal to the court within 15 working days after being notified of that refusal, or within such further time as the court may allow.
 
-(2) On hearing the appeal, the Court may confirm the refusal, or give such directions, or make such determination in the matter as the Court thinks fit.
+(2) On hearing the appeal, the court may confirm the refusal, or give such directions, or make such determination in the matter as the court thinks fit.
 
 1955 No 63 s 9BA
 
@@ -11955,15 +11939,15 @@ must not disclose that document, information, or report except—
 
 #### 369 Inspector's report admissible in liquidation proceedings
 
-Notwithstanding any other Act or rule of law, a report prepared by a person in relation to an inspection carried out by him or her under [section 365](#DLM323213) of this Act is admissible in evidence at the hearing of an application to the Court to appoint a liquidator.
+Notwithstanding any other Act or rule of law, a report prepared by a person in relation to an inspection carried out by him or her under [section 365](#DLM323213) is admissible in evidence at the hearing of an application to the court to appoint a liquidator.
 
 <a id="DLM323226"></a>
 
 #### 370 Appeals from Registrar's decisions
 
-(1) A person who is aggrieved by an act or decision of the Registrar under this Act may appeal to the Court within 15 working days after the date of notification of the act or decision, or within such further time as the Court may allow.
+(1) A person who is aggrieved by an act or decision of the Registrar under this Act may appeal to the court within 15 working days after the date of notification of the act or decision, or within such further time as the court may allow.
 
-(2) On hearing the appeal, the Court may approve the Registrar's act or decision or may give such directions or make such determination in the matter as the Court thinks fit.
+(2) On hearing the appeal, the court may approve the Registrar's act or decision or may give such directions or make such determination in the matter as the court thinks fit.
 
 1955 No 63 s 9B(1), (2); 1973 No 13 s 5
 
@@ -11971,15 +11955,15 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 #### 371 Exercise of powers under section 365 not affected by appeal
 
-(1) Subject to subsection (2) of this section, but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the Court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213) of this Act, until a decision on the appeal or application is given,—
+(1) Subject to subsection (2), but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213), until a decision on the appeal or application is given,—
 
 - (a) the Registrar, or that person, may continue to exercise the powers under that section as if no such appeal or application had been made; and
 - (b) no person is excused from fulfilling an obligation under that section by reason of that appeal or application.
 
 (2) If the appeal or application is allowed or granted, as the case may be,—
 
-- (a) the Registrar must ensure that, forthwith after the decision of the Court is given, any copy of a document taken or retained by the Registrar, or by a person authorised by the Registrar in respect of that act or decision, is destroyed; and
-- (b) no information acquired under that section in relation to that act or decision is admissible in evidence in any proceedings unless the Court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
+- (a) the Registrar must ensure that, forthwith after the decision of the court is given, any copy of a document taken or retained by the Registrar, or by a person authorised by the Registrar in respect of that act or decision, is destroyed; and
+- (b) no information acquired under that section in relation to that act or decision is admissible in evidence in any proceedings unless the court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
 
 1955 No 63 s 9B(4); 1973 No 13 s 5; 1977 No 94 s 3
 
@@ -11995,11 +11979,11 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (2) The Registrar may refuse to perform a function or exercise a power until the prescribed fee or amount is paid.
 
-(3) Any Order in Council made under subsection (1) of this section may authorise the Registrar to waive, in whole or in part and on such conditions as may be prescribed, payment of any amount referred to in paragraph (b) of that subsection.
+(3) Any Order in Council made under subsection (1) may authorise the Registrar to waive, in whole or in part and on such conditions as may be prescribed, payment of any amount referred to in paragraph (b) of that subsection.
 
-(3A) If the Registrar declines to reserve a name or revokes the reservation of a name under [section 22](#DLM320125) of this Act, the Registrar may remit the fee payable in respect of a subsequent application on behalf of the company to reserve a name.
+(3A) If the Registrar declines to reserve a name or revokes the reservation of a name under [section 22](#DLM320125), the Registrar may remit the fee payable in respect of a subsequent application on behalf of the company to reserve a name.
 
-(3B) If the Registrar, under [section 24(1)](#DLM320128) of this Act, requires a company to change its name, no fee is payable in respect of an application for the reservation of a name or an application to change the name of the company.
+(3B) If the Registrar, under [section 24(1)](#DLM320128), requires a company to change its name, no fee is payable in respect of an application for the reservation of a name or an application to change the name of the company.
 
 (4) Any fee or amount payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
 
@@ -12007,7 +11991,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3A) and (3B) were inserted, as from 1 July 1994, by section 45 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 372(3A): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 372(3B): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -12054,7 +12039,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (2) A person convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $10,000:
 
-- (a) [section 34(3)](#DLM320140) (which relates to an alteration to the constitution of a company by the Court):
+- (a) [section 34(3)](#DLM320140) (which relates to an alteration to the constitution of a company by the court):
 - (b) [section 87(4)(a)](#DLM320447) (which relates to the obligation to keep a share register):
 - (c) [section 88(5)(a)](#DLM320448) (which relates to the place where the share register must be kept):
 - (d) [section 90(2)](#DLM320451) (which relates to the duties of directors in relation to the share register):
@@ -12075,7 +12060,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (r) [section 340(6)(a)](#DLM322876) (which relates to the filing of annual returns by overseas companies):
 - (s) [section 365(5)](#DLM323213) (which relates to the Registrar's powers of inspection):
 - (t) [section 366(4)](#DLM323220) (which relates to the disclosure of information and reports obtained during an investigation):
-- (u) [section 381](#DLM323248) (which relates to improper use of the word “limited”).
+- (u) [section 381](#DLM323248) (which relates to improper use of the word “Limited”).
 
 (3) A person convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years:
 
@@ -12092,17 +12077,19 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (e) [section 379](#DLM323246) (which relates to falsifying records):
 - (f) [section 380](#DLM323247) (which relates to carrying on business fraudulently):
 - (g) [section 382(4)](#DLM323249) (which relates to persons prohibited from managing companies):
-- (h) [section 383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the Court):
-- (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar).
+- (h) [section 383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the court):
+- (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar):
 - (j) [section 386A(2)](#DLM323263) (which relates to acting as a director of a phoenix company).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(2) was amended, as from 1 July 1994, by section 46 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “section 47(7)” for the expression “section 40(7)”.
+- Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 373(1)(27B): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (2)(ma) was inserted, as from 3 May 2001, by [section 14(1)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) Companies Act 1993 Amendment Act 2001 (2001 No 18).
-- Subsection (3)(a) and (b) was substituted, and subsection (3)(c) was inserted, as from 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(2)(ma): inserted, on 3 May 2001, by [section 14(1)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(3)(a): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(3)(b): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(3)(c): added, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(4)(j): added, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -12142,7 +12129,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (9) [section 87(4)(b)](#DLM320447) (which relates to the obligation to keep a share register):
 - (10) [section 88(5)(b)](#DLM320448) (which relates to the place where the share register must be kept):
 - (11) [section 159(3)](#DLM320802) (which relates to the obligation to give notice of a change of directors):
-- (12) [section 176(4)](#DLM320837) (which relates to alterations to the constitution of a company by the Court):
+- (12) [section 176(4)](#DLM320837) (which relates to alterations to the constitution of a company by the court):
 - (13) [section 189(5)(b)](#DLM320862) (which relates to company records):
 - (14) [section 190(3)](#DLM320865) (which relates to the form in which company records are kept):
 - (15) [section 194(4)](#DLM320874) (which relates to the keeping of accounting records):
@@ -12158,8 +12145,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (23) [section 214(10)](#DLM321131) (which relates to the obligation to file an annual return):
 - (24) [section 215(2)(b)](#DLM321136) (which relates to public inspection of company records):
 - (25) [section 216(2)(b)](#DLM321137) (which relates to inspection of company records by shareholders):
-- (26) [section 236(5)](#DLM321187) (which relates to the approval of arrangements, amalgamations, and compromises by the Court):
-- (27) [section 237(3)](#DLM321188) (which relates to the power of the Court to make additional orders in connection with the approval of an arrangement or amalgamation or compromise):
+- (26) [section 236(5)](#DLM321187) (which relates to the approval of arrangements, amalgamations, and compromises by the court):
+- (27) [section 237(3)](#DLM321188) (which relates to the power of the court to make additional orders in connection with the approval of an arrangement or amalgamation or compromise):
 - (28) [section 333(5)(b)](#DLM322865) (which relates to name reservation by overseas companies):
 - (29) [section 334(6)(b)](#DLM322866) (which relates to the registration of overseas companies):
 - (30) [section 339(2)(b)](#DLM322872) (which relates to changes in the constitution of an overseas company):
@@ -12167,12 +12154,11 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(1) was repealed, as from 1 July 1994, by section 47 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (2)(16A) was inserted, as from 15 April 2004, by [section 21(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244149) Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Subsection (2)(21) was substituted, as from 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Subsection (2)(22) was amended, as from 15 April 2004, by [section 21(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244149) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting “210(7)” for “210(2)”.
-- Subsection (2)(22) was substituted, as from 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Subsection (2)(22A) was inserted, as from 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) Companies Amendment Act (No 2) 2006 (2006 No 62). *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 374(2)(16A): inserted, on 15 April 2004, by [section 21(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244149) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 374(2)(21): substituted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(2)(22): substituted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(2)(22A): inserted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -12182,16 +12168,16 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (1) The offences specified in—
 
-- (a) subsections (1), (2), and (3) of [section 373](#DLM323231) of this Act; and
-- (b) [section 374](#DLM323235) of this Act—
+- (a) subsections (1), (2), and (3) of [section 373](#DLM323231); and
+- (b) [section 374](#DLM323235)—
 
 are triable summarily.
 
-(2) The offences specified in subsection (4) of [section 373](#DLM323231) of this Act are triable on indictment.
+(2) The offences specified in subsection (4) of [section 373](#DLM323231) are triable on indictment.
 
-(3) Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence referred to in subsection (1) of this section may be laid at any time within 3 years after the date of the offence.
+(3) Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence referred to in subsection (1) may be laid at any time within 3 years after the date of the offence.
 
-(4) Nothing in [sections 377 to 380](#DLM323244) of this Act affects the liability of any person under any other Act, but no person shall be convicted of an offence against any of those sections and a provision of any other Act in respect of the same conduct.
+(4) Nothing in [sections 377 to 380](#DLM323244) affects the liability of any person under any other Act, but no person shall be convicted of an offence against any of those sections and a provision of any other Act in respect of the same conduct.
 
 <a id="DLM323243"></a>
 
@@ -12218,7 +12204,7 @@ are triable summarily.
 - (a) makes, or authorises the making of, a statement in it that is false or misleading in a material particular knowing it to be false or misleading; or
 - (b) omits, or authorises the omission from it of, any matter knowing that the omission makes the document false or misleading in a material particular—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (2) Every director or employee of a company who makes or furnishes, or authorises or permits the making or furnishing of, a statement or report that relates to the affairs of the company and that is false or misleading in a material particular, to—
 
@@ -12227,7 +12213,7 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 - (c) if the company is a subsidiary, a director, employee, or auditor of its holding company; or
 - (d) a stock exchange or an officer of a stock exchange,—
 
-knowing it to be false or misleading, commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+knowing it to be false or misleading, commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (3) For the purposes of this section, a person who voted in favour of the making of a statement at a meeting is deemed to have authorised the making of the statement.
 
@@ -12242,7 +12228,7 @@ Every director, employee, or shareholder of a company who—
 - (a) fraudulently takes or applies property of the company for his or her own use or benefit, or for a use or purpose other than the use or purpose of the company; or
 - (b) fraudulently conceals or destroys property of the company—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 1955 No 63 s 461A; 1980 No 43 s 47
 
@@ -12255,14 +12241,14 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 - (a) destroys, parts with, mutilates, alters, or falsifies, or is a party to the destruction, mutilation, alteration, or falsification of any register, accounting records, book, paper, or other document belonging or relating to the company; or
 - (b) makes, or is a party to the making of, a false entry in any register, accounting records, book, paper, or other document belonging or relating to the company—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (2) Every person who, in relation to a mechanical, electronic, or other device used in connection with the keeping or preparation of any register, accounting or other records, index, book, paper, or other document for the purposes of a company or this Act,—
 
 - (a) records or stores in the device, or makes available to a person from the device, matter that he or she knows to be false or misleading in a material particular; or
 - (b) with intent to falsify or render misleading any such register, accounting or other records, index, book, paper, or other document, destroys, removes, or falsifies matter recorded or stored in the device, or fails or omits to record or store any matter in the device—
 
-commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 1955 No 63 s 461C; 1980 No 43 s 47
 
@@ -12270,7 +12256,7 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 #### 380 Carrying on business fraudulently
 
-(1) Every person who is knowingly a party to a company carrying on business with intent to defraud creditors of the company or any other person or for a fraudulent purpose commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+(1) Every person who is knowingly a party to a company carrying on business with intent to defraud creditors of the company or any other person or for a fraudulent purpose commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (2) Every director of a company who,—
 
@@ -12280,7 +12266,7 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
   - (ii) causes property to be given or transferred to any person; or
   - (iii) caused or was a party to execution being levied against property of the company—
 
-commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (3) Every director of a company commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231), who, with intent to defraud a creditor or creditors of the company, does any thing that causes material loss to any creditor.
 
@@ -12296,7 +12282,7 @@ commits an offence and is liable on conviction to the penalties set out in [sect
 
 #### 381 Improper use of “Limited”
 
-Any person who, not being incorporated with limited liability, whether alone or with other persons, carries on business under a name or title of which “Limited” or a contraction or imitation of that word is the last word, commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act.
+Any person who, not being incorporated with limited liability, whether alone or with other persons, carries on business under a name or title of which “Limited” or a contraction or imitation of that word is the last word, commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 1955 No 63 s 462
 
@@ -12307,23 +12293,22 @@ Any person who, not being incorporated with limited liability, whether alone or 
 (1) Where—
 
 - (a) a person has been convicted on indictment of any offence in connection with the promotion, formation, or management of a company; or
-- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) of this Act or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (c) *\[Repealed\]*
 
-that person shall not, during the period of 5 years after the conviction or the judgment, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company, unless that person first obtains the leave of the Court which may be given on such terms and conditions as the Court thinks fit.
+that person shall not, during the period of 5 years after the conviction or the judgment, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company, unless that person first obtains the leave of the court which may be given on such terms and conditions as the court thinks fit.
 
-(2) A person intending to apply for the leave of the Court under this section shall give to the Registrar not less than 10 days' notice of that person's intention to apply.
+(2) A person intending to apply for the leave of the court under this section shall give to the Registrar not less than 10 days' notice of that person's intention to apply.
 
-(3) The Registrar, and such other persons as the Court thinks fit, may attend and be heard at the hearing of any application under this section.
+(3) The Registrar, and such other persons as the court thinks fit, may attend and be heard at the hearing of any application under this section.
 
-(4) A person who acts in contravention of this section, or of any order made under this section, commits an offence and is liable on conviction to the penalty set out in [section 373(4)](#DLM323231) of this Act.
+(4) A person who acts in contravention of this section, or of any order made under this section, commits an offence and is liable on conviction to the penalty set out in [section 373(4)](#DLM323231).
 
 (5) In this section, the term **company** includes an overseas company that carries on business in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Section 382(1)(c): repealed, on 29 February 2008 by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Subsection (1)(c) was amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
+- Section 382(1)(c): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -12334,16 +12319,16 @@ that person shall not, during the period of 5 years after the conviction or the 
 (1) Where—
 
 - (a) a person has been convicted on indictment of an offence in connection with the promotion, formation, or management of a company, or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
-- (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part of this Act; or
+- (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
 - (c) a person has, while a director of a company and whether convicted or not,—
   - (i) persistently failed to comply with this Act or the Companies Act 1955, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
   - (ii) been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
   - (iii) acted in a reckless or incompetent manner in the performance of his or her duties as director; or
-- (ca) a person has been prohibited in a country, State, or territory outside New Zealand from carrying on activities that the Court is satisfied are substantially similar to being a director or promoter of or being concerned or taking part in the management of a body corporate; or
+- (ca) a person has been prohibited in a country, State, or territory outside New Zealand from carrying on activities that the court is satisfied are substantially similar to being a director or promoter of or being concerned or taking part in the management of a body corporate; or
 - (d) *\[Repealed\]*
 - (e) a person has become of unsound mind,—
 
-the Court may make an order that the person must not, without the leave of the Court, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company for such period not exceeding 10 years as may be specified in the order.
+the court may make an order that the person must not, without the leave of the court, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company for such period not exceeding 10 years as may be specified in the order.
 
 (2) A person intending to apply for an order under this section must give not less than 10 days' notice of that intention to the person against whom the order is sought, and on the hearing of the application the last-mentioned person may appear and give evidence or call witnesses.
 
@@ -12352,15 +12337,15 @@ the Court may make an order that the person must not, without the leave of the C
 - (a) an application for an order under this section by the Registrar or the Official Assignee or the liquidator; or
 - (b) an application for leave under this section by a person against whom an order has been made on the application of the Registrar, the Official Assignee, or the liquidator,—
 
-the Registrar, Official Assignee, or liquidator must appear and call the attention of the Court to any matters which seem to him or her to be relevant, and may give evidence or call witnesses.
+the Registrar, Official Assignee, or liquidator must appear and call the attention of the court to any matters which seem to him or her to be relevant, and may give evidence or call witnesses.
 
 (4) An order may be made under this section even though the person concerned may be criminally liable in respect of the matters on the ground of which the order is to be made.
 
 (4A) If conduct by a person constitutes grounds for making an order under any 1 or more of this section, [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, [section 44F](107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
-(5) The Registrar of the Court must, as soon as practicable after the making of an order under this section, give notice to the Registrar that the order has been made and the Registrar must give notice in the *Gazette* of the name of the person against whom the order is made.
+(5) The Registrar of the court must, as soon as practicable after the making of an order under this section, give notice to the Registrar that the order has been made and the Registrar must give notice in the *Gazette* of the name of the person against whom the order is made.
 
-(6) Every person who acts in contravention of an order under this section commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+(6) Every person who acts in contravention of an order under this section commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (7) In this section, **company** includes an overseas company.
 
@@ -12368,11 +12353,10 @@ the Registrar, Official Assignee, or liquidator must appear and call the attenti
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c)(i) was substituted, as from 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
-- Subsection (1)(ca) was inserted, as from 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 383(1)(d): repealed, on 29 February 2008 by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Subsection (1)(d) was amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
-- Subsection (4A) was inserted, as from 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 383(1)(c)(i): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(4A): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -12380,7 +12364,7 @@ the Registrar, Official Assignee, or liquidator must appear and call the attenti
 
 #### 384 Liability for contravening sections 382 and 383
 
-A person who acts as a director of a company in contravention of [section 382](#DLM323249) of this Act or an order made under [section 383](#DLM323252) of this Act is personally liable to—
+A person who acts as a director of a company in contravention of [section 382](#DLM323249) or an order made under [section 383](#DLM323252) is personally liable to—
 
 - (a) a liquidator of the company for every unpaid debt incurred by the company; and
 - (b) a creditor of the company for a debt to that creditor incurred by the company—
@@ -12405,10 +12389,10 @@ while that person was so acting.
 
 (3) The Registrar may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part, whether directly or indirectly, in the management of, a company during such period not exceeding 5 years after the date of the notice as is specified in the notice. Every notice shall be published in the *Gazette*.
 
-(4) The power conferred by subsection (3) of this section may be exercised in relation to—
+(4) The power conferred by subsection (3) may be exercised in relation to—
 
-- (a) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) of this section (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, a company in relation to which this section applies if the Registrar is also satisfied that the manner in which the affairs of it were managed was wholly or partly responsible for the company being a company in relation to which this section applies; or
-- (b) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) of this section (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, 2 or more companies to which this section applies, unless that person satisfies the Registrar—
+- (a) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, a company in relation to which this section applies if the Registrar is also satisfied that the manner in which the affairs of it were managed was wholly or partly responsible for the company being a company in relation to which this section applies; or
+- (b) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, 2 or more companies to which this section applies, unless that person satisfies the Registrar—
   - (i) that the manner in which the affairs of all, or all but one, of those companies were managed was not wholly or partly responsible for them being companies in relation to which this section applies; or
   - (ii) that it would not be just or equitable for the power to be exercised.
 
@@ -12417,18 +12401,18 @@ while that person was so acting.
 - (a) not less than 10 working days' notice of the fact that the Registrar intends to consider the exercise of it is given to the person; and
 - (b) the Registrar considers any representations made by the person.
 
-(6) No person to whom a notice under subsection (3) of this section applies shall be a director or promoter of a company, or be concerned or take part (whether directly or indirectly) in the management of a company.
+(6) No person to whom a notice under subsection (3) applies shall be a director or promoter of a company, or be concerned or take part (whether directly or indirectly) in the management of a company.
 
-(7) Where a person to whom the Registrar has issued a notice under subsection (3) of this section appeals against the issue of the notice under this Act or otherwise seeks judicial review of the notice, the notice remains in full force and effect pending the determination of the appeal or review, as the case may be.
+(7) Where a person to whom the Registrar has issued a notice under subsection (3) appeals against the issue of the notice under this Act or otherwise seeks judicial review of the notice, the notice remains in full force and effect pending the determination of the appeal or review, as the case may be.
 
-(8) The Registrar may, by notice in writing to a person to whom a notice under subsection (3) of this section has been given,—
+(8) The Registrar may, by notice in writing to a person to whom a notice under subsection (3) has been given,—
 
 - (a) revoke that notice; or
 - (b) exempt that person from the notice in relation to a specified company or companies.
 
 Every such notice shall be published in the *Gazette*.
 
-(9) Every person to whom a notice under subsection (3) of this section is given who fails to comply with the notice commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) of this Act.
+(9) Every person to whom a notice under subsection (3) is given who fails to comply with the notice commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 (10) In this section, **company** includes an overseas company that carries on business in New Zealand.
 
@@ -12437,7 +12421,7 @@ Every such notice shall be published in the *Gazette*.
 <details><summary>Amendment history</summary>
 
 - Section 385(1)(g): added, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (5) was substituted, as from 3 May 2001, by [section 15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 385(5): substituted, on 3 May 2001, by [section 15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -12445,7 +12429,7 @@ Every such notice shall be published in the *Gazette*.
 
 #### 386 Liability for contravening section 385
 
-A person who acts in contravention of a notice under [section 385](#DLM323259) of this Act is personally liable to—
+A person who acts in contravention of a notice under [section 385](#DLM323259) is personally liable to—
 
 - (a) a liquidator of the company for every unpaid debt incurred by the company; and
 - (b) a creditor of the company for a debt to that creditor incurred by the company—
@@ -12456,7 +12440,7 @@ while that person was so acting.
 
 #### 386A Director of failed company must not be director, etc, of phoenix company with same or substantially similar name
 
-(1) Except with the permission of the Court, or unless 1 of the exceptions in [sections 386D to 386F](#DLM323266) applies, a director of a failed company must not, for a period of 5 years after the date of commencement of the liquidation of the failed company,—
+(1) Except with the permission of the court, or unless one of the exceptions in [sections 386D to 386F](#DLM323266) applies, a director of a failed company must not, for a period of 5 years after the date of commencement of the liquidation of the failed company,—
 
 - (a) be a director of a phoenix company; or
 - (b) directly or indirectly be concerned in or take part in the promotion, formation, or management of a phoenix company; or
@@ -12464,7 +12448,7 @@ while that person was so acting.
 
 (2) A person who contravenes subsection (1) commits an offence and is liable on conviction on indictment to the penalty set out in [section 373(4)](#DLM323231).
 
-Insolvency Act 1986 (UK) s 216
+Insolvency Act 1986 s 216 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12487,13 +12471,13 @@ Insolvency Act 1986 (UK) s 216
 - (a) a pre-liquidation name of the failed company; or
 - (b) a similar name
 
-**pre-liquidation** name means any name (including any trading name) of a failed company in the 12 months before the commencement of that company's liquidation
+**pre-liquidation name** means any name (including any trading name) of a failed company in the 12 months before the commencement of that company's liquidation
 
-**similar name** means a name that is so similar to a preliquidation name of a failed company as to suggest an association with that company.
+**similar name** means a name that is so similar to a pre-liquidation name of a failed company as to suggest an association with that company.
 
 (2) For the purposes of [sections 386A to 386F](#DLM323263), a company is known by a name if that name is its registered name or if it carries on business, or carries on a part of its business, under that name.
 
-Insolvency Act 1986 (UK) s 216(6)
+Insolvency Act 1986 s 216(6) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12521,7 +12505,7 @@ Insolvency Act 1986 (UK) s 216(6)
 
 (5) For the purposes of this section, a person who, as a person involved in the management of a company, has at any time acted on instructions given by a person who he or she knew at the time to be in contravention of [section 386A](#DLM323263) is presumed, unless the contrary is shown, to have been willing at any later time to act on any instructions given by that person.
 
-Insolvency Act 1986 (UK) s 217
+Insolvency Act 1986 s 217 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12551,7 +12535,7 @@ Insolvency Act 1986 (UK) s 217
   - (ii) the duration of his or her directorship of the failed company; and
   - (iii) the extent of his or her involvement in the management of the failed company.
 
-Insolvency Rules 1986 (UK) rule 4.228
+Insolvency Rules 1986 rule 4.228 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12563,14 +12547,14 @@ Insolvency Rules 1986 (UK) rule 4.228
 
 #### 386E Exception for temporary period while application for exemption is made
 
-(1) A person does not contravene a prohibition in [section 386A](#DLM323263) for the temporary period set out in subsection (2) if that person applies to the Court within 5 working days after the commencement of the liquidation of the failed company for an order exempting that person from the prohibition in question.
+(1) A person does not contravene a prohibition in [section 386A](#DLM323263) for the temporary period set out in subsection (2) if that person applies to the court within 5 working days after the commencement of the liquidation of the failed company for an order exempting that person from the prohibition in question.
 
 (2) The temporary period in subsection (1) is the period beginning on the date of the commencement of the liquidation of the failed company and ending on the earlier of—
 
 - (a) the close of 6 weeks after the commencement of liquidation; and
-- (b) the date on which the Court makes an order of exemption.
+- (b) the date on which the court makes an order of exemption.
 
-Insolvency Rules 1986 (UK) rule 4.229
+Insolvency Rules 1986 rule 4.229 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12582,14 +12566,14 @@ Insolvency Rules 1986 (UK) rule 4.229
 
 #### 386F Exception in relation to non-dormant phoenix company known by pre-liquidation name of failed company for at least 12 months before liquidation
 
-(1) The prohibitions in [section 386A(1)(a) and (b)](#DLM323263) do not apply in respect of a phoenix company that has been known by a name or names that are the same as the failed company's preliquidation name or are similar names if—
+(1) The prohibitions in [section 386A(1)(a) and (b)](#DLM323263) do not apply in respect of a phoenix company that has been known by a name or names that are the same as the failed company's pre-liquidation name or are similar names if—
 
 - (a) it has been known by that name or those names for not less than the period of 12 months before liquidation commences; and
 - (b) it has not been dormant during those 12 months.
 
 (2) For the purposes of subsection (1), a company has not been dormant during the 12-month period if transactions that are required by [section 194(2)](#DLM320874) to be recorded in its accounting records have occurred throughout that period.
 
-Insolvency Rules 1986 (UK) rule 4.230
+Insolvency Rules 1986 rule 4.230 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -12614,12 +12598,12 @@ Insolvency Rules 1986 (UK) rule 4.230
 - (e) in accordance with an agreement made with the company; or
 - (f) by serving it at an address for service given in accordance with the rules of the court having jurisdiction in the proceedings or by such means as a solicitor has, in accordance with those rules, stated that the solicitor will accept service.
 
-(2) The methods of service specified in subsection (1) of this section are the only methods by which a document in legal proceedings may be served on a company in New Zealand.
+(2) The methods of service specified in subsection (1) are the only methods by which a document in legal proceedings may be served on a company in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(e) was amended, as from 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) Companies Amendment Act 1998 (1998 No 31) by inserting the expression “; or”.
-- Subsection (1)(f) was inserted, as from 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) Companies Amendment Act 1998 (1998 No 31).
+- Section 387(1)(e): amended, on 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 387(1)(f): added, on 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -12629,7 +12613,7 @@ Insolvency Rules 1986 (UK) rule 4.230
 
 A document, other than a document in any legal proceedings, may be served on a company as follows:
 
-- (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 387](#DLM323270) of this Act; or
+- (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 387](#DLM323270); or
 - (b) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange which the company is using at the time; or
 - (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or address for service or its head office or principal place of business.
 
@@ -12645,7 +12629,7 @@ A document, other than a document in any legal proceedings, may be served on a c
 - (d) by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceedings; or
 - (e) in accordance with an agreement made with the overseas company.
 
-(2) The methods of service specified in subsection (1) of this section are the only methods by which a document in legal proceedings may be served on an overseas company in New Zealand.
+(2) The methods of service specified in subsection (1) are the only methods by which a document in legal proceedings may be served on an overseas company in New Zealand.
 
 <a id="DLM323275"></a>
 
@@ -12653,7 +12637,7 @@ A document, other than a document in any legal proceedings, may be served on a c
 
 A document, other than a document in any legal proceedings, may be served on an overseas company as follows:
 
-- (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 389](#DLM323274) of this Act; or
+- (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 389](#DLM323274); or
 - (b) by posting it to the address of the overseas company's principal place of business in New Zealand or delivering it to a box at a document exchange which the overseas company is then using at the time; or
 - (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal place of business in New Zealand of the overseas company.
 
@@ -12673,7 +12657,7 @@ A document, other than a document in any legal proceedings, may be served on an 
 
 - (a) delivered to a person who is a principal officer of the body corporate; or
 - (b) delivered to an employee of the body corporate at the principal office or principal place of business of the body corporate; or
-- (c) delivered in such manner as the Court directs; or
+- (c) delivered in such manner as the court directs; or
 - (d) delivered in accordance with an agreement made with the body corporate; or
 - (e) posted to the address of the principal office of the body corporate or delivered to a box at a document exchange which the body corporate is using at the time; or
 - (f) sent by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal office or principal place of business of the body corporate.
@@ -12689,12 +12673,12 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 
 #### 392 Additional provisions relating to service
 
-(1) Subject to subsection (2) of this section, for the purposes of [sections 387 to 391](#DLM323270) of this Act,—
+(1) Subject to subsection (2), for the purposes of [sections 387 to 391](#DLM323270),—
 
 - (a) if a document is to be served by delivery to a natural person, service must be made—
   - (i) by handing the document to the person; or
   - (ii) if the person refuses to accept the document, by bringing it to the attention of, and leaving it in a place accessible to, the person:
-- (b) a document posted or delivered to a document exchange is deemed to be received 5 working days, or any shorter period as the Court may determine in a particular case, after it is posted or delivered:
+- (b) a document posted or delivered to a document exchange is deemed to be received 5 working days, or any shorter period as the court may determine in a particular case, after it is posted or delivered:
 - (c) a document sent by facsimile machine is deemed to have been received on the working day following the day on which it was sent:
 - (d) in proving service of a document by post or by delivery to a document exchange, it is sufficient to prove that—
   - (i) the document was properly addressed; and
@@ -12708,9 +12692,9 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 
 #### 393 Privileged communications
 
-(1) Subject to subsection (2) of this section, nothing in this Act requires a legal practitioner to disclose a privileged communication.
+(1) Subject to subsection (2), nothing in this Act requires a legal practitioner to disclose a privileged communication.
 
-(2) Nothing in subsection (1) of this section applies to a communication made to or by a person referred to in [section 261(2)(f)](#DLM321921) of this Act while acting or having acted as a solicitor for a company to which that section applies and which that person is required to disclose under section 261(3) of this Act.
+(2) Nothing in subsection (1) applies to a communication made to or by a person referred to in [section 261(2)(f)](#DLM321921) while acting or having acted as a solicitor for a company to which that section applies and which that person is required to disclose under section 261(3).
 
 (3) For the purposes of this section, a communication is a privileged communication only if—
 
@@ -12725,7 +12709,7 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 
 (4) If the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it is not a privileged communication if it is contained in, or comprises the whole or part of, a book, account, statement or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
-(5) The Court may, on the application of any person, determine whether or not a claim of privilege is valid and may, for that purpose, require the information or document to be produced.
+(5) The court may, on the application of any person, determine whether or not a claim of privilege is valid and may, for that purpose, require the information or document to be produced.
 
 (6) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
 
@@ -12768,8 +12752,11 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(ca) to (cd) was inserted, as from 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Subsection (2) was inserted, as from 22 November 2006, by [section 15(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(ca): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(cb): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(cc): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(cd): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(2): added, on 22 November 2006, by [section 15(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -12777,33 +12764,29 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 #### 396 Summary Proceedings Act 1957 amended
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to the Summary Proceedings Act 1957 is hereby amended by inserting, in its appropriate alphabetical order, the following item:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | The Companies Act 1993 | 304(6) | Claims by unsecured creditors |
-> |  | 305(11) | Rights and duties of secured creditors |
-> |  | 377 | False statements |
-> |  | 378 | Fraudulent use or destruction of property |
-> |  | 379 | Falsification of records |
-> |  | 380 | Carrying on business fraudulently |
-> |  | 382(4) | Persons prohibited from managing companies |
-> |  | 383(6) | Court may disqualify directors |
-> |  | 385(9) | Registrar may prohibit persons from managing companies. |
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
 
 <a id="DLM323286"></a>
 
 #### 397 Securities Transfer Act 1991 amended
 
-[Section 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991 is hereby amended by inserting, after paragraph (a), the following paragraph:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md).*
 
-> - (ab) sections 35, 39(1), and 84, of the Companies Act 1993:
+<a id="DLM3381401"></a>
 
-.
+#### 398 Act subject to application of Cape Town Convention and Aircraft Protocol
+
+(1) [Parts 14](#DLM321160), [15](#DLM321178), [15A](#DLM321191), and [16](#DLM321666) and all other provisions of this Act are subject to [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which implements the Cape Town Convention and the Aircraft Protocol).
+
+(2) In this section,—
+
+**Aircraft Protocol** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**Cape Town Convention** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
 
 <details><summary>Amendment history</summary>
 
-- Section 397 was substituted, as from 1 July 1994, by section 48 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 398: added, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 
 </details>
 
@@ -12821,7 +12804,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 (2) If no chairperson of the board has been elected or if, at any meeting of shareholders, the chairperson of the board is not present within 15 minutes of the time appointed for the commencement of the meeting, the shareholders present may choose one of their number to be chairperson of the meeting.
 
-(3) Subclauses (1) and (2) of this clause are subject to the constitution of the company.
+(3) Subclauses (1) and (2) are subject to the constitution of the company.
 
 <a id="DLM323290"></a>
 
@@ -12845,7 +12828,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 - Schedule 1 clause 2(2)(b): amended, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Schedule 1 clause 2(2)(c): added, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
-- Clause 2(3A) was inserted, as from 1 July 1994, by section 49 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Schedule 1 clause 2(3A): inserted, on 1 July 1994, by section 49 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -12862,27 +12845,27 @@ A meeting of shareholders may be held either—
 
 #### 4 Quorum
 
-(1) Subject to subclause (3) of this clause, no business may be transacted at a meeting of shareholders if a quorum is not present.
+(1) Subject to subclause (3), no business may be transacted at a meeting of shareholders if a quorum is not present.
 
 (2) Subject to the constitution of the company, a quorum for a meeting of shareholders is present if shareholders or their proxies are present or have cast postal votes who are between them able to exercise a majority of the votes to be cast on the business to be transacted by the meeting.
 
 (3) If a quorum is not present within 30 minutes after the time appointed for the meeting,—
 
-- (a) in the case of a meeting called under [section 121(b)](#DLM320618) of this Act, the meeting is dissolved:
+- (a) in the case of a meeting called under [section 121(b)](#DLM320618), the meeting is dissolved:
 - (b) in the case of any other meeting, the meeting is adjourned to the same day in the following week at the same time and place, or to such other date, time, and place as the directors may appoint, and, subject to the constitution of the company, if, at the adjourned meeting, a quorum is not present within 30 minutes after the time appointed for the meeting, the shareholders or their proxies present are a quorum.
 
 <a id="DLM323294"></a>
 
 #### 5 Voting
 
-(1) In the case of a meeting of shareholders held under [clause 3(a)](#DLM323293) of this Schedule, unless a poll is demanded, voting at the meeting shall be by whichever of the following methods is determined by the chairperson of the meeting:
+(1) In the case of a meeting of shareholders held under [clause 3(a)](#DLM323293), unless a poll is demanded, voting at the meeting shall be by whichever of the following methods is determined by the chairperson of the meeting:
 
 - (a) voting by voice; or
 - (b) voting by show of hands.
 
-(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323293) of this Schedule, unless a poll is demanded, voting at the meeting shall be by the shareholders signifying individually their assent or dissent by voice.
+(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323293), unless a poll is demanded, voting at the meeting shall be by the shareholders signifying individually their assent or dissent by voice.
 
-(3) A declaration by the chairperson of the meeting that a resolution is carried by the requisite majority is conclusive evidence of that fact unless a poll is demanded in accordance with subclause (4) of this clause.
+(3) A declaration by the chairperson of the meeting that a resolution is carried by the requisite majority is conclusive evidence of that fact unless a poll is demanded in accordance with subclause (4).
 
 (4) At a meeting of shareholders a poll may be demanded by—
 
@@ -12901,8 +12884,8 @@ A meeting of shareholders may be held either—
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(4)(c) was amended, as from 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) Companies Amendment Act 1998 (1998 No 31) by inserting the expression “; or”.
-- Clause 5(4)(d) was inserted, as from 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) Companies Amendment Act 1998 (1998 No 31).
+- Schedule 1 clause 5(4)(c): amended, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 1 clause 5(4)(d): added, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -12922,7 +12905,7 @@ A meeting of shareholders may be held either—
 
 <details><summary>Amendment history</summary>
 
-- Clause 6(3) was amended, as from 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) Companies Amendment Act 1998 (1998 No 31) by omitting the words “not exceeding 12 months”.
+- Schedule 1 clause 6(3): amended, on 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -12944,8 +12927,8 @@ A meeting of shareholders may be held either—
 - (b) in relation to each resolution to be voted on at the meeting, to count—
   - (i) the number of shareholders voting in favour of the resolution and the number of votes cast by each shareholder in favour of the resolution; and
   - (ii) the number of shareholders voting against the resolution, and the number of votes cast by each shareholder against the resolution; and
-- (c) to sign a certificate that he or she has carried out the duties set out in paragraphs (a) and (b) of this subclause and which sets out the results of the counts required by paragraph (b) of this subclause; and
-- (d) to ensure that the certificate required by paragraph (c) of this subclause is presented to the chairperson of the meeting.
+- (c) to sign a certificate that he or she has carried out the duties set out in paragraphs (a) and (b) and which sets out the results of the counts required by paragraph (b); and
+- (d) to ensure that the certificate required by paragraph (c) is presented to the chairperson of the meeting.
 
 (6) If a vote is taken at a meeting on a resolution on which postal votes have been cast, the chairperson of the meeting must—
 
@@ -12976,19 +12959,19 @@ A meeting of shareholders may be held either—
 
 (4) If the notice is received by the board less than 5 working days before the last day on which notice of the relevant meeting of shareholders is required to be given by the board, the board must, if practicable, and at the expense of the shareholder, give notice of the shareholder proposal and the text of any proposed resolution to all shareholders entitled to receive notice of the meeting.
 
-(5) If the directors intend that shareholders may vote on the proposal by proxy or by postal vote, they must give the proposing shareholder the right to include in or with the notice given by the board a statement of not more than 1000 words prepared by the proposing shareholder in support of the proposal, together with the name and address of the proposing shareholder.
+(5) If the directors intend that shareholders may vote on the proposal by proxy or by postal vote, they must give the proposing shareholder the right to include in or with the notice given by the board a statement of not more than 1 000 words prepared by the proposing shareholder in support of the proposal, together with the name and address of the proposing shareholder.
 
 (6) The board is not required to include in or with the notice given by the board—
 
 - (a) any part of a statement prepared by a shareholder that the directors consider to be defamatory (within the meaning of the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686)), frivolous, or vexatious; or
-- (b) any part of a proposal or resolution prepared by a share-holder that the directors consider to be defamatory (within the meaning of the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686)).
+- (b) any part of a proposal or resolution prepared by a shareholder that the directors consider to be defamatory (within the meaning of the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686)).
 
 (7) Where the costs of giving notice of the shareholder proposal and the text of any proposed resolution are required to be met by the proposing shareholder, the proposing shareholder must, on giving notice to the board, deposit with the company or tender to the company a sum sufficient to meet those costs.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 15 April 2004, by [section 22(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the words “the board must” for the words “the board may”.
-- Subclause (6) was substituted, as from 15 April 2004, by [section 22(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150)Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 1 clause 9(4): amended, on 15 April 2004, by [section 22(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 1 clause 9(6): substituted, on 15 April 2004, by [section 22(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -13014,7 +12997,7 @@ Subject to the constitution of a company, if a sum due to a company in respect o
 
 #### 13 Other proceedings
 
-Except as provided in this Schedule, and subject to the constitution of the company, a meeting of shareholders may regulate its own procedure.
+Except as provided in this schedule, and subject to the constitution of the company, a meeting of shareholders may regulate its own procedure.
 
 <a id="DLM323508"></a>
 
@@ -13047,7 +13030,7 @@ Except as provided in this Schedule, and subject to the constitution of the comp
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (da) was inserted, as from 15 April 2004, by [section 23](../2004/24-companies-amendment-act-no-2-2004.md#DLM244151) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 2 paragraph (da): inserted, on 15 April 2004, by [section 23](../2004/24-companies-amendment-act-no-2-2004.md#DLM244151) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -13098,7 +13081,7 @@ A meeting of the board may be held either—
 
 #### 5 Voting
 
-(1) Every director has one vote.
+(1) Every director has 1 vote.
 
 (2) The chairperson does not have a casting vote.
 
@@ -13126,7 +13109,7 @@ The board must ensure that minutes are kept of all proceedings at meetings of th
 
 #### 8 Other proceedings
 
-Except as provided in this Schedule, the board may regulate its own procedure.
+Except as provided in this schedule, the board may regulate its own procedure.
 
 <a id="DLM323519"></a>
 
@@ -13138,9 +13121,9 @@ Except as provided in this Schedule, the board may regulate its own procedure.
 - (b) the address for service of the company:
 - (c) the postal address of the company:
 - (d) if the share register is divided into 2 or more registers kept in different places, the place in which each register is kept:
-- (e) if any records are not kept at the company's registered office under [section 189(1)](#DLM320862) of this Act, details of those records and of the place or places where they are kept:
+- (e) if any records are not kept at the company's registered office under [section 189(1)](#DLM320862), details of those records and of the place or places where they are kept:
 - (f) the following information relating to the shares in the company:
-  - (i) the number of shares issued and, if there is more than one class of shares, the number of shares in each class:
+  - (i) the number of shares issued and, if there is more than 1 class of shares, the number of shares in each class:
   - (ii) the value of the consideration for each share issued:
   - (iii) where the full consideration was not payable or required to be provided in respect of the issue of the share, the value of that part of the consideration paid or provided in respect of the issue of the share:
   - (iv) the amount called up on each share:
@@ -13152,7 +13135,7 @@ Except as provided in this Schedule, the board may regulate its own procedure.
 - (g) the full names and residential addresses of the directors of the company:
 - (h) if the company is a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988), the names and addresses of, and the number of shares held by,—
   - (i) the persons holding the 10 largest numbers of shares; or
-  - (ii) if there is more than one class of shares, the persons holding the 10 largest numbers of shares in each class:
+  - (ii) if there is more than 1 class of shares, the persons holding the 10 largest numbers of shares in each class:
 - (i) if the company is not a party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988), the following information relating to past and present shareholders of the company:
   - (i) the names and addresses of all the shareholders of the company:
   - (ii) the names and addresses of all persons who ceased to be shareholders of the company—
@@ -13174,8 +13157,8 @@ Except as provided in this Schedule, the board may regulate its own procedure.
 
   [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993:
 
-- (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) of this Act that no auditor be appointed, the text and date of the resolution:
-- (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619) of this Act, the date on which the resolution was passed:
+- (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) that no auditor be appointed, the text and date of the resolution:
+- (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed:
 - (m) in the case of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that has not been required to hold an annual meeting under this Act,—
   - (i) the date of the last annual general meeting held under the Companies Act 1955; or
   - (ii) if the company avoided the need for an annual general meeting by doing everything required to be done at that meeting by entry in its minute book under section 362(2) of the Companies Act 1955, the date on which the last thing required to be done at that meeting was done under section 362(2) of the Companies Act 1955.
@@ -13184,18 +13167,19 @@ Except as provided in this Schedule, the board may regulate its own procedure.
 
 ##### **Notes**
 
-The information required by paragraph (f)(i) of this Schedule must show separately the number of shares issued for cash and the number of shares issued as fully or partly paid up for a consideration other than cash.
+The information required by paragraph (f)(i) must show separately the number of shares issued for cash and the number of shares issued as fully or partly paid up for a consideration other than cash.
 
-The information required under paragraph (i) of this Schedule need relate only to persons who have become shareholders or who have ceased to be shareholders since the date of an annual return filed under this Act for 1 of the 2 preceding years if that annual return contained the information required by that paragraph.
+The information required under paragraph (i) need relate only to persons who have become shareholders or who have ceased to be shareholders since the date of an annual return filed under this Act for one of the 2 preceding years if that annual return contained the information required by that paragraph.
 
-For the purpose of paragraph (j) of this Schedule, a statement whether or not a company was at any material time a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993 does not have to be included in the annual return unless a takeovers code is in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
+For the purpose of paragraph (j), a statement whether or not a company was at any material time a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993 does not have to be included in the annual return unless a takeovers code is in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
 
 <details><summary>Amendment history</summary>
 
-- Clauses (h) and (i) were amended, as from 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “stock exchange registered under the Sharebrokers Act 1908”.
+- Schedule 4 paragraph (h): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule 4 paragraph (i): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule 4 paragraph (j): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Schedule 4 Notes: amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
-- The notes were amended, as from 1 December 2002, by [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049) Takeovers Amendment Act 2002 (2002 No 45) by substituting the words “is in force under the Takeovers Act 1993” for the words “has been approved by Order in Council under section 28 of the Takeovers Act 1993 and is in force”.
+- Schedule 4 notes: amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Schedule 4 notes: amended, on 1 December 2002, by [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -13213,7 +13197,7 @@ A meeting of creditors may be held—
 
 - (a) by assembling together those creditors entitled to take part and who choose to attend at the place, date, and time appointed for the meeting; or
 - (b) by means of audio, or audio and visual, communication by which all creditors participating can simultaneously hear each other throughout the meeting; or
-- (c) by conducting a postal ballot in accordance with [clause 7](#DLM323299) of this Schedule of those creditors entitled to take part.
+- (c) by conducting a postal ballot in accordance with [clause 7](#DLM323299) of those creditors entitled to take part.
 
 <a id="DLM323525"></a>
 
@@ -13221,9 +13205,9 @@ A meeting of creditors may be held—
 
 (1) Written notice of—
 
-- (a) the time and place of every meeting to be held under [clause 1(a)](#DLM323524) of this Schedule; or
-- (b) the time and method of communication for every meeting to be held under [clause 1(b)](#DLM323524) of this Schedule; or
-- (c) the time and address for the return of voting papers for every meeting to be held under [clause 1(a) or (b) or (c)](#DLM323524) of this Schedule—
+- (a) the time and place of every meeting to be held under [clause 1(a)](#DLM323524); or
+- (b) the time and method of communication for every meeting to be held under [clause 1(b)](#DLM323524); or
+- (c) the time and address for the return of voting papers for every meeting to be held under [clause 1(a) or (b) or (c)](#DLM323524)—
 
 must be sent to every creditor entitled to attend the meeting, and to any liquidator not less than 5 working days before the meeting.
 
@@ -13246,12 +13230,12 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 (5) An adjourned meeting must be held in the same place unless another place is specified in the resolution for the adjournment.
 
-(6) If a meeting of creditors under [clause 1(a) or (b)](#DLM323524) of this Schedule is adjourned for less than 30 days, it is not necessary to give notice of the time and place of the adjourned meeting other than by announcement at the meeting which is adjourned.
+(6) If a meeting of creditors under [clause 1(a) or (b)](#DLM323524) is adjourned for less than 30 days, it is not necessary to give notice of the time and place of the adjourned meeting other than by announcement at the meeting which is adjourned.
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(2)(c) was amended, as from 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) Companies Amendment Act 1998 (1998 No 31) by inserting the expression “; and”.
-- Clause 2(2)(d) was inserted, as from 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 2(2)(c): amended, on 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 2(2)(d): added, on 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13259,17 +13243,18 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 #### 3 Chairperson
 
-(1) If a liquidator has been appointed and is present, or if the liquidator has appointed a nominee and the nominee is present, he or she must act as chairperson of a meeting held in accordance with [clause 1(a) or (b)](#DLM323524) of this Schedule.
+(1) If a liquidator has been appointed and is present, or if the liquidator has appointed a nominee and the nominee is present, he or she must act as chairperson of a meeting held in accordance with [clause 1(a) or (b)](#DLM323524).
 
-(2) At any meeting of creditors, not being a meeting held for the purposes of [section 230](#DLM321173), where neither the liquidator nor any nominee of the liquidator is present, the creditors participating must choose 1 of their number to act as chairperson of the meeting.
+(2) At any meeting of creditors, not being a meeting held for the purposes of [section 230](#DLM321173), where neither the liquidator nor any nominee of the liquidator is present, the creditors participating must choose one of their number to act as chairperson of the meeting.
 
-(2A) At any meeting of creditors held for the purposes of [section 230](#DLM321173) where there is no liquidator or neither the liquidator nor any nominee of the liquidator is present, the proponent of the compromise or the proponent's nominee must act as chairperson of the meeting; but if neither the proponent nor any nominee of the proponent is present, the creditors participating must choose 1 of their number to act as chairperson of the meeting.
+(2A) At any meeting of creditors held for the purposes of [section 230](#DLM321173) where there is no liquidator or neither the liquidator nor any nominee of the liquidator is present, the proponent of the compromise or the proponent's nominee must act as chairperson of the meeting; but if neither the proponent nor any nominee of the proponent is present, the creditors participating must choose one of their number to act as chairperson of the meeting.
 
-(3) The person convening a meeting under [clause 1(c)](#DLM323524) of this Schedule must do everything necessary that would otherwise be done by the person chairing a meeting.
+(3) The person convening a meeting under [clause 1(c)](#DLM323524) must do everything necessary that would otherwise be done by the person chairing a meeting.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, and subclause (2A) was inserted, as from 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 3(2): substituted, on 3 June 1998, by [section 21(2)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 3(2A): inserted, on 3 June 1998, by [section 21(2)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13288,15 +13273,16 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 #### 5 Voting
 
-(1) At any meeting of creditors or a class of creditors, not being a meeting held for the purposes of [section 230](#DLM321173) of this Act, a resolution is adopted if a majority in number and value of the creditors or the class of creditors voting in person or by proxy vote or by postal vote in favour of the resolution.
+(1) At any meeting of creditors or a class of creditors, not being a meeting held for the purposes of [section 230](#DLM321173), a resolution is adopted if a majority in number and value of the creditors or the class of creditors voting in person or by proxy vote or by postal vote in favour of the resolution.
 
-(2) At any meeting of creditors or a class of creditors held for the purposes of [section 230](#DLM321173) of this Act, a resolution is adopted if a majority in number representing 75% in value of the creditors or class of creditors voting in person or by proxy vote or by postal vote in favour of the resolution.
+(2) At any meeting of creditors or a class of creditors held for the purposes of [section 230](#DLM321173), a resolution is adopted if a majority in number representing 75% in value of the creditors or class of creditors voting in person or by proxy vote or by postal vote in favour of the resolution.
 
 (3) A creditor chairing the meeting does not have a casting vote.
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) were amended, as from 30 June 1997, by [section 23(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) Companies Act 1993 Amendment Act 1997 (1997 No 27) by inserting the words “or by postal vote”.
+- Schedule 5 clause 5(1): amended, on 30 June 1997, by [section 23(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Schedule 5 clause 5(2): amended, on 30 June 1997, by [section 23(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -13314,7 +13300,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 30 June 1997, by [section 23(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “not less than 2 working days” for the words “not later than 48 hours”.
+- Schedule 5 clause 6(4): amended, on 30 June 1997, by [section 23(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -13322,7 +13308,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 #### 7 Postal votes
 
-(1) A creditor entitled to vote at a meeting of creditors held in accordance with [clause 1(a) or (b) or (c)](#DLM323524) of this Schedule may exercise the right to vote by casting a postal vote in relation to a matter to be decided at that meeting.
+(1) A creditor entitled to vote at a meeting of creditors held in accordance with [clause 1(a) or (b) or (c)](#DLM323524) may exercise the right to vote by casting a postal vote in relation to a matter to be decided at that meeting.
 
 (1A) If a creditor votes by casting a postal vote in respect of a resolution that is to be submitted to the meeting and a different resolution is submitted to the meeting,—
 
@@ -13333,7 +13319,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 (3) If no person has been authorised to receive and count postal votes in relation to a meeting, or if no person is named as being so authorised in the notice of the meeting, every director, or if the company is in liquidation, the liquidator, is deemed to be so authorised.
 
-(4) A creditor may cast a postal vote on all or any of the matters to be voted on at the meeting by sending a marked voting paper to a person authorised to receive and count postal votes in relation to that meeting, so as to reach that person not less than 2 working days before the start of the meeting or, if the meeting is held under [clause 1(c)](#DLM323525) of this Schedule, not later than the date named for the return of the voting paper.
+(4) A creditor may cast a postal vote on all or any of the matters to be voted on at the meeting by sending a marked voting paper to a person authorised to receive and count postal votes in relation to that meeting, so as to reach that person not less than 2 working days before the start of the meeting or, if the meeting is held under [clause 1(c)](#DLM323525), not later than the date named for the return of the voting paper.
 
 (5) It is the duty of a person authorised to receive and count postal votes in relation to a meeting—
 
@@ -13342,18 +13328,18 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
   - (i) to count the number of creditors or creditors belonging to a class of creditors, as the case may be, voting in favour of the resolution and determine the total amount of the debts owed by the company to those creditors; and
   - (ii) to count the number of creditors or creditors belonging to a class of creditors, as the case may be, voting against the resolution and determine the total amount of the debts owed by the company to those creditors; and
 - (c) to sign a certificate—
-  - (i) that he or she has carried out the duties set out in paragraphs (a) and (b) of this subclause; and
-  - (ii) stating the results of the counts and determinations required by paragraph (b) of this subclause; and
-- (d) to ensure that the certificate required by paragraph (c) of this subclause is presented to the person chairing or convening the meeting.
+  - (i) that he or she has carried out the duties set out in paragraphs (a) and (b); and
+  - (ii) stating the results of the counts and determinations required by paragraph (b); and
+- (d) to ensure that the certificate required by paragraph (c) is presented to the person chairing or convening the meeting.
 
-(6) If a vote is taken at a meeting held under [clause 1(a) or (b)](#DLM323524) of this Schedule on a resolution on which postal votes have been cast, the person chairing the meeting must include the results of voting by all creditors who have sent in a voting paper duly marked as for or against the resolution.
+(6) If a vote is taken at a meeting held under [clause 1(a) or (b)](#DLM323524) on a resolution on which postal votes have been cast, the person chairing the meeting must include the results of voting by all creditors who have sent in a voting paper duly marked as for or against the resolution.
 
-(7) A certificate given under subclause (5) of this clause in relation to the postal votes cast in respect of a meeting of creditors must be annexed to the minutes of the meeting.
+(7) A certificate given under subclause (5) in relation to the postal votes cast in respect of a meeting of creditors must be annexed to the minutes of the meeting.
 
 <details><summary>Amendment history</summary>
 
-- Subclause 7(1A) was inserted, as from 3 June 1998, by [section 21(3)](../1998/31-companies-amendment-act-1998.md#DLM426290) Companies Amendment Act 1998 (1998 No 31).
-- Subclause (4) was amended, as from 30 June 1997, by [section 23(3)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) Companies Act 1993 Amendment Act 1997 (1997 No 27) by substituting the words “not less than 2 working days” for the words “not later than 24 hours”.
+- Schedule 5 clause 7(1A): inserted, on 3 June 1998, by [section 21(3)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 7(4): amended, on 30 June 1997, by [section 23(3)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409561) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -13361,7 +13347,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 #### 8 Minutes
 
-(1) The person chairing a meeting of creditors, or in the case of a meeting held under [clause 1(c)](#DLM323525) of this Schedule, the person convening the meeting, must ensure that minutes are kept of all proceedings.
+(1) The person chairing a meeting of creditors, or in the case of a meeting held under [clause 1(c)](#DLM323525), the person convening the meeting, must ensure that minutes are kept of all proceedings.
 
 (2) Minutes which have been signed correct by the person chairing or convening the meeting are prima facie evidence of the proceedings.
 
@@ -13375,19 +13361,19 @@ A body corporate which is a creditor may appoint a representative to attend a me
 
 #### 10 Other proceedings
 
-Except as provided in this Schedule and in any regulations made under this Act, a meeting of creditors may regulate its own procedure.
+Except as provided in this schedule and in any regulations made under this Act, a meeting of creditors may regulate its own procedure.
 
 <a id="DLM323541"></a>
 
 #### 11 Effect of irregularity or defect
 
-(1) An irregularity or defect in the proceedings at a meeting of creditors does not invalidate anything done by a meeting of creditors, unless the Court orders otherwise.
+(1) An irregularity or defect in the proceedings at a meeting of creditors does not invalidate anything done by a meeting of creditors, unless the court orders otherwise.
 
-(2) The Court may, on the application of the liquidator or a creditor of the company, make an order under subclause (1) if it is satisfied that substantial injustice would be caused if the order were not made.
+(2) The court may, on the application of the liquidator or a creditor of the company, make an order under subclause (1) if it is satisfied that substantial injustice would be caused if the order were not made.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11 was inserted, as from 3 June 1998, by [section 21(4)](../1998/31-companies-amendment-act-1998.md#DLM426290) Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 11: added, on 3 June 1998, by [section 21(4)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13420,7 +13406,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (o) was inserted, as from 15 April 2004, by [section 24](../2004/24-companies-amendment-act-no-2-2004.md#DLM244152) Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 6 paragraph (o): added, on 15 April 2004, by [section 24](../2004/24-companies-amendment-act-no-2-2004.md#DLM244152) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -13444,7 +13430,7 @@ A liquidator of a company has power to—
 
 - (a) the fees and expenses properly incurred by the liquidator in carrying out the duties and exercising the powers of the liquidator, and the remuneration of the liquidator; and
 - (b) the fees and expenses properly incurred by the administrator in carrying out the duties and exercising the powers of the administrator and the remuneration of the administrator; and
-- (c) the reasonable costs of a person who applied to the Court for an order that the company be put into liquidation, including the reasonable costs incurred between lawyer and client in procuring the order; and
+- (c) the reasonable costs of a person who applied to the court for an order that the company be put into liquidation, including the reasonable costs incurred between lawyer and client in procuring the order; and
 - (d) the actual out-of-pocket expenses necessarily incurred by a liquidation committee; and
 - (e) to any creditor who protects, preserves the value of, or recovers assets of the company for the benefit of the company's creditors by the payment of money or the giving of an indemnity,—
   - (i) the amount received by the liquidator by the realisation of those assets, up to the value of that creditor's unsecured debt; and
@@ -13477,11 +13463,9 @@ A liquidator of a company has power to—
 - (d) resident withholding tax deducted by the company under the RWT rules of the Income Tax Act 2004; and
 - (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-Schedule 49 of the Income Tax Act 2007 (2007 No 97) says to amend sch 7 clause 5 paras (b) to (d) of the Companies Act. As clause 5 does not have any paragraphs, it seems likely that the amendment was supposed to be to sch 7 clause 1(5) paras (b) to (d). Entered into queries database
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 1(2)(aa): inserted, on 7 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 7 clause 1(2)(aa): inserted, on 6 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -13547,8 +13531,6 @@ If a payment has been made to a person (**A**) on account of any preferential cl
 
 If a person has distrained on goods or effects of the company during the 20 working days before the commencement of the liquidation, the preferential claims set out in this schedule are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the person has the same rights of priority as that claimant.
 
-Amendments to be made by s ZA 2(1) of the ITA 2007 couldn't be made to this clause — incorrect reference (included in the QD). (CB)
-
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 5: amended, on 1 January 2008, by [section 370(2)](../2007/91-property-law-act-2007.md#DLM969650) of the Property Law Act 2007 (2007 No 91).
@@ -13608,7 +13590,7 @@ A vacancy in the committee may be filled by the appointment by the committee of�
 
 <details><summary>Amendment history</summary>
 
-- Clause (6)(b) was amended, as from 1 July 1994, by section 50 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the words “or representative”.
+- Schedule 8 clause 6(b): amended, on 1 July 1994, by section 50 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -13632,9 +13614,9 @@ The continuing members of the committee, if not less than 2, may act even though
 
 <a id="DLM323595"></a>
 
-#### 1 Modified application of Part 16 of this Act
+#### 1 Modified application of Part 16
 
-[Part 16](#DLM321666) of this Act applies to the liquidation of an overseas company, with the following modifications and exclusions:
+[Part 16](#DLM321666) applies to the liquidation of an overseas company, with the following modifications and exclusions:
 
 - (a) *\[Repealed\]*
 - (b) references to a company are to be taken as references to an overseas company:
@@ -13647,9 +13629,9 @@ The continuing members of the committee, if not less than 2, may act even though
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 1: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
-- Schedule 9 clause 1(a): repealed on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
-- Schedule 9 clause 1(e): repealed on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 1: amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 1(a): repealed, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 1(e): repealed, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 
 </details>
 
@@ -13657,14 +13639,14 @@ The continuing members of the committee, if not less than 2, may act even though
 
 #### 2 Rights of action not affected
 
-Nothing in this Act excludes the right of a creditor of an overseas company in relation to “”which a liquidator has been appointed—
+Nothing in this Act excludes the right of a creditor of an overseas company in relation to which a liquidator has been appointed—
 
 - (a) to bring proceedings outside New Zealand against the overseas company in relation to a debt not claimed in the liquidation or the balance of a debt remaining unpaid after the completion of a liquidation; or
 - (b) to bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of a liquidation.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 2: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 2: amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 
 </details>
 
@@ -13676,7 +13658,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Companies Amendment Act 2006.
+This Act is the [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946).
 
 #### 2 Commencement
 
@@ -13684,21 +13666,19 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Companies Amendment Act 2006 brought into force, on 1 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973490) of the Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297).
+- Section 2: Companies Amendment Act 2006 brought into force, on 1 November 2007, by the [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297).
 
 </details>
+
+#### 3 Principal Act amended
+
+This Act amends the Companies Act 1993.
 
 ### Qualifications and supervision of liquidators
 
 #### 24 Qualifications of liquidators
 
-(1) *Amendments incorporated in the principal Act*
-
-(2) *Amendment incorporated in the principal Act*
-
-(3) *Amendment incorporated in the principal Act*
-
-(4) *Amendment incorporated in the principal Act*
+(1)–(4) *Amendment(s) incorporated in the Act(s).*
 
 (5) Nothing in this section affects the qualification of a liquidator in office when this section came into force.
 
@@ -13706,13 +13686,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 27 Transactions having preferential effect
 
-(1) *Amendment incorporated in the principal Act*
-
-(2) *Amendments incorporated in the principal Act*
-
-(3) *Amendment incorporated in the principal Act*
-
-(4) *Amendment incorporated in the principal Act*
+(1)–(4) *Amendment(s) incorporated in the Act(s).*
 
 (5) Nothing in this section makes voidable a transaction that was completed before this section came into force, if that transaction would not have been voidable if this section had not come into force.
 
@@ -13720,29 +13694,149 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 40 Schedule 7 substituted
 
-(1) *Amendment incorporated in the principal Act*
+(1) *Amendment(s) incorporated in the Act(s).*
 
-(2) If a liquidator is appointed to a company before this section comes into force, the property of the company must be applied in accordance with the priorities stated in [Schedule 7](#DLM323545) as if this section had not come into force.
+(2) If a liquidator is appointed to a company before this section comes into force, the property of the company must be applied in accordance with the priorities stated in Schedule 7 as if this section had not come into force.
+
+**Companies Amendment Act (No 2) 2006**
+
+2006-11-21
+
+see section 2
+
+<a id="DLM3400324"></a>
+
+#### 1 Title
+
+This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amendment-act-no-2-2006.md#DLM392144).
+
+<a id="DLM3400325"></a>
+
+#### 2 Commencement
+
+(1) Sections 4(3), 5 to 13, 16, and 17, and the Schedule come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 4(3), 5–10, 13, 16(1), (2), and 17, and the Schedule brought into force, on 18 June 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 2(1): sections 11 and 12 brought into force, on 1 September 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435265) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 2(1): section 16(3) brought into force, on 29 February 2008, by the [Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061143) (SR 2007/370).
+
+</details>
+
+#### 3 Principal Act amended
+
+This Act amends the Companies Act 1993.
+
+<a id="DLM3400340"></a>
+
+#### 4 Interpretation
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies in respect of—
+
+- (a) accounting periods that have not ended at the commencement of that subsection; and
+- (b) accounting periods that commence after the commencement of that subsection.
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3400337"></a>
+
+#### 5 Qualifications of directors
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) If, immediately before the commencement of this section, a person is a director of a company and is subject to an order or notice of a kind referred to in section 151(2)(eb) of the principal Act (as inserted by this section), the person is not disqualified from being a director of that company under that paragraph by reason of that order or notice.
+
+**Companies (Minority Buy-out Rights) Amendment Act 2008**
+
+2008-09-16
+
+see section 2
+
+<a id="DLM3400308"></a>
+
+#### 1 Title
+
+This Act is the [Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513).
+
+<a id="DLM3400309"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Amendments to Companies Act 1993
+
+<a id="DLM3511702"></a>
+
+#### 3 Principal Act amended
+
+This Part amends the Companies Act 1993.
+
+## Part 2 Transitional provision and consequential amendments to other enactments
+
+<a id="DLM3400310"></a>
+
+#### 11 Application of amendments in Part 1
+
+The amendments in Part 1 do not apply to any special resolution passed under section 106(1) of the Companies Act 1993 before this Act comes into force.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Companies Amendment Act (No 2) 2010](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040600) (2010 No 53)
+
+Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
 [Companies Amendment Act 2010](../2010/13-companies-amendment-act-2010.md#DLM1594700) (2010 No 13)
 
@@ -13758,13 +13852,21 @@ Companies (Maximum Priority Amount) Order 2009 (SR 2009/227): [clause 3](https:/
 
 Limited Partnerships Act 2008 (2008 No 1): [section 119](../2008/1-limited-partnerships-act-2008.md#DLM1139294)
 
+[Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061143) (SR 2007/370).
+
 Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-act-2007.md#DLM969644), [370(2)](../2007/91-property-law-act-2007.md#DLM969650)
+
+[Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297)
 
 [Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
 
+[Companies Amendment Act (No 2) 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435265) (SR 2007/108).
+
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
+
+[Companies Amendment Act (No 2) 2006](../2006/62-companies-amendment-act-no-2-2006.md#DLM392144) (2006 No 62)
 
 Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647)
 
@@ -13772,6 +13874,48 @@ Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolve
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
+Takeovers Amendment Act 2006 (2006 No 48): [section 30(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384843)
+
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+
+[Companies Amendment Act (No 2) 2004](../2004/24-companies-amendment-act-no-2-2004.md#DLM244120) (2004 No 24)
+
+[Companies Amendment Act 2004](../2004/10-companies-amendment-act-2004.md#DLM240251) (2004 No 10)
+
+Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): section 48(1)
+
+Takeovers Amendment Act 2002 (2002 No 45): [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049)
+
+Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+[Companies Act 1993 Amendment Act 2001](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90171) (2001 No 18)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+[Companies Amendment Act 1999](../1999/19-companies-amendment-act-1999.md#DLM22763) (1999 No 19)
+
+[Companies Amendment Act 1998](../1998/31-companies-amendment-act-1998.md#DLM426265) (1998 No 31)
+
+[Companies Act 1993 Amendment Act 1997](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409534) (1997 No 27)
+
+Companies Act 1993 Amendment Act 1996 (1996 No 115)
+
+Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82)
+
+Companies Act 1993 Amendment Act 1994 (1994 No 6)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
