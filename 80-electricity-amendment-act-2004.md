@@ -9,9 +9,23 @@ assent: "2004-10-17"
 
 # Electricity Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/80-electricity-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/80-electricity-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/80/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/80-electricity-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/80-electricity-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/80/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 17 October 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Amendment Act 2004: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -901,8 +915,18 @@ Section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of the [Elec
 
 > (5) The **transitional period** ends on the close of 6 April 2004.
 
-**Legislative history**
+**Notes**
 
-12 October 2004 Divided from Electricity and Gas Industries Bill (Bill 86—2) as Bill 86—3A
+### 1 General
 
-13 October 2004 Third reading
+This is an eprint of the Electricity Amendment Act 2004. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
