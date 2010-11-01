@@ -10,9 +10,9 @@ gazetted: "2007-05-24"
 
 # Local Government (Watercare Services Limited) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/120/en/2010-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/120-local-government-watercare-services-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/120/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2010
+**Version as at:** 1 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Watercare Services Limited) Order 2007: revoked, on 1 November 2010, by [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 Pursuant to [section 707ZZZS(1)(f)](../../../act/public/1974/66-local-government-act-1974.md#DLM425024) of the Local Government Act 1974, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -75,7 +81,7 @@ Date of notification in *Gazette*: 24 May 2007.
 
 ### 1 General
 
-This is a reprint of the Local Government (Watercare Services Limited) Order 2007. The reprint incorporates all the amendments to the order as at 15 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Watercare Services Limited) Order 2007. The reprint incorporates all the amendments to the order as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -115,5 +121,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
