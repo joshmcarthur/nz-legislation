@@ -9,9 +9,15 @@ assent: "1907-11-23"
 
 # Auckland Harbour Board and Birkenhead Borough Empowering Act 1907
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/local/1907/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1907/19-auckland-harbour-board-and-birkenhead-borough-empowering-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/local/1907/19/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 23 November 1907
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to empower the Auckland Harbour Board to convey Little Shoal Bay of the Harbour of Auckland to the Birkenhead Borough for a Public Domain and Park and Recreation-ground.
 
@@ -43,18 +49,26 @@ In this Act, if not inconsistent with the context,—
 
 #### 3 Board may convey to borough
 
-The Board may and it is hereby authorised and empowered to convey to the Birkenhead Borough the land described in the Schedule hereto; provided that no riparian rights or rights of access by water shall vest in the said borough in respect thereof, and that such conveyance shall be subject to any riparian rights or rights of water-frontage appurtenant to any land adjoining or abutting on the land described in the Schedule hereto.
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM32731"></a>
 
 #### 4 Purposes for which borough to hold land
 
-The Birkenhead Borough shall hold such land for the purposes of a public park, domain, and recreation-ground within the meaning of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304), and subject to the laws for the time being in force relating to the management of public domains:
+The Auckland Council shall hold such land for the purposes of a public park, domain, and recreation-ground within the meaning of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304), and subject to the laws for the time being in force relating to the management of public domains:
 
-Provided that out of the said land the Birkenhead Borough may use so much as is required for the purpose of public roads to give access to the said park, and also so much as may be required for the purposes mentioned in section [seven](#DLM32736) of this Act.
+Provided that out of the said land the Auckland Council may use so much as is required for the purpose of public roads to give access to the said park, and also so much as may be required for the purposes mentioned in [section 7](#DLM32736).
 
 <details><summary>Amendment history</summary>
 
+- Section 4: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 proviso: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - A reference to the Public Reserves and Domains Act 1908 was substituted, as from 4 August 1908, for a reference to the Public Domains Act 1881 pursuant to section 1(2) Public Reserves and Domains Act 1908 (1908 No 156). That reference was in turn substituted, as from 9 October 1928, by a reference to the Public Reserves, Domains, and National Parks Act 1928 pursuant to section 103 Public Reserves, Domains, and National Parks Act 1928 (1928 No 36). That reference was in turn substituted, as from 1 April 1954, by a reference to the Reserves and Domains Act 1953 pursuant to section 107(1) Reserves and Domains Act 1953 (1953 No 69). That reference was in turn substituted, as from 1 April 1978, by a reference to the Reserves Act 1977 pursuant to section [125(1)](../../public/1977/66-reserves-act-1977.md#DLM445092) Reserves Act 1977 (1977 No 66).
 
 </details>
@@ -75,18 +89,31 @@ The acquiring of the said land and any rights appertaining thereto, or any part 
 
 #### 6 Borough and adjoining borough may effect joint ownership
 
-If within five years after the passing of this Act the inhabitants of Northcote form a borough, and the Council of such borough within such time desires to share in the control of such park or recreation-ground, the Birkenhead Borough shall, on payment to it within such period of five years of one-half the total cost and expenditure paid or incurred by the Birkenhead Borough in respect of this Act and of the said land, admit such new borough to joint ownership and control of the said land; and it shall be lawful for such boroughs from time to time to respectively execute such deeds and documents as may be considered expedient for vesting the said land in such boroughs jointly and for regulating the proper control thereof.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM32736"></a>
 
-#### 7 Borough may enter into contracts as regards water-frontage, & c
+#### 7 Auckland Council may enter into contracts as regards water-frontage, & c
 
-It shall be lawful for the borough or boroughs for the time being having control of the said land to enter into contracts for the surrender of any rights of water-frontage which are appurtenant to lands adjoining the said land described in the Schedule hereto, and for that purpose such borough or boroughs may—
+It shall be lawful for the Auckland Council to enter into contracts for the surrender of any rights of water-frontage which are appurtenant to lands adjoining the said land described in the Schedule hereto, and for that purpose such borough or boroughs may—
 
 - (a) Agree with any owner for the payment of and pay such sum of money as may be agreed on with such owner:
 - (b) Agree with any such owner as to the position of any boundary-line:
 - (c) Transfer to any such owner, as the consideration for such surrender and for the purpose of straightening or adjusting boundaries, part of the said land described in the Schedule hereto:
 - (d) Exchange with any such owner land on either side of any boundary-line.
+
+<details><summary>Amendment history</summary>
+
+- Section 7 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM32737"></a>
 
@@ -117,3 +144,19 @@ If the said site or any building now or hereafter to be erected thereon shall at
 ## Schedule
 
 ALL that part of the Waitemata Harbour known as Little Shoal Bay, containing by admeasurement 22 acres, more or less: bounded by a line commencing at the point where the north side of Northcote Terrace joins the Waitemata Harbour; towards the south generally by high-water mark of the sea forming the boundary of Subdivisions S and R of Allotment 13 of a subdivision of Allotments 58, 59, and 60 of the Parish of Takapuna, and part of Subdivision Q of aforesaid Allotment 13, to the boundary of Allotment 9 of said subdivision of Allotments 58, 59, and 60 of the Parish of Takapuna; thence towards the west generally by high-water mark of the sea forming the eastern boundary of Allotments 9, 8, and two parts of Allotment 7 of the said subdivision of Allotments 58, 59, and 60 of the Parish of Takapuna, to the abutment of a public road; thence by the abutment of the said public road and high-water mark of the sea forming the boundary of the other part of Allotment 7 and of Allotment 6 to the boundary of Allotment 56 of the Parish of Takapuna; thence towards the north generally by high-water mark of the sea forming the boundary of Allotment 56 and part of Allotment 55 of the Parish of Takapuna to the abutment of a public road; thence by the abutment of the said public road and the high-water mark of the sea forming the southern boundary of part of Allotment 55 and Lot 7 of Allotment 55 to the abutment of a public road; thence by the abutment of the said road and high-water mark of the sea forming the southern boundary of Lot 6 of Allotment 55, and two parts of Allotment 54, of the Parish of Takapuna, to the west boundary of Lot 24 of a subdivision of Allotment 51 of the Parish of Takapuna, and Lots 24 and 23 of Allotment 51 aforesaid; to the east by high-water mark of the sea forming the western boundary of Lot 22 of aforesaid Allotment 51, and by parts of Allotments Nos 51 and 52 of the Parish of Takapuna; thence towards the south by part of Allotment 52 of the Parish of Takapuna; thence again towards the east generally by high-water mark of the sea forming the western boundary of the other part of Allotment 52 of the Parish of Takapuna to the intersection of the southern boundary of a proposed road; thence towards the south by a right line forming the southern boundary of said proposed road bearing 77° 49′ a distance of 1030 links, as more particularly delineated on plan deposited at the Survey Office at Auckland, to the abutment of Northcote Terrace on to the Waitemata Harbour; thence by said abutment of Northcote Terrace to the point of commencement.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Harbour Board and Birkenhead Borough Empowering Act 1907. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
