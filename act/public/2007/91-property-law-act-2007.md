@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 4 October 2007
 
@@ -379,6 +379,24 @@ This Act binds the Crown.
 - (b) the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
 
 (6) This section applies subject to any other provision of this Act or of another enactment providing otherwise.
+
+<a id="DLM3377913"></a>
+
+#### 8A Act subject to application of Cape Town Convention and Aircraft Protocol
+
+(1) [Subparts 6](#DLM969308) and [7](#DLM969357) of Part 3 and all other provisions of this Act are subject to [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which implements the Cape Town Convention and the Aircraft Protocol).
+
+(2) In this section,—
+
+**Aircraft Protocol** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**Cape Town Convention** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+
+</details>
 
 <a id="DLM969114"></a>
 
@@ -8478,7 +8496,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8518,6 +8536,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 8](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925113)
 
