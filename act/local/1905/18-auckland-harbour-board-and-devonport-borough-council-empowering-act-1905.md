@@ -9,9 +9,15 @@ assent: "1905-09-23"
 
 # Auckland Harbour Board and Devonport Borough Council Empowering Act 1905
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/18-auckland-harbour-board-and-devonport-borough-council-empowering-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/18/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 23 September 1905
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to empower the Auckland Harbour Board to convey a certain Portion of Shoal Bay of the Harbour of Auckland to the Devonport Borough Council for a Public Domain and Park and Recreation-ground.
 
@@ -53,10 +59,32 @@ Provided that no riparian rights or rights of access by water shall vest in the 
 
 #### 4 Public domain and park
 
-The Devonport Borough Council shall hold such land for the purposes of a public domain and park and recreation-ground within the meaning of The Public Domains Act 1881, and its amendments, and subject to the law for the time being in force relating to the management of public domains.
+The Auckland Council shall hold such land for the purposes of a public domain and park and recreation-ground within the meaning of The Public Domains Act 1881, and its amendments, and subject to the law for the time being in force relating to the management of public domains.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM30626"></a>
 
 ## Schedule
 
 ALL that area in the Auckland Land District, containing by admeasurement 19 acres, more or less, being portion of Shoal Bay, Waitemata Harbour. Bounded by a line commencing at the intersection of the eastern side of Lytton Street, Borough of Devonport, with the high-water mark of Shoal Bay, and proceeding thence southerly along the abuttal of Lytton Street to Allotment No 134 of Lot 28, Parish of Takapuna; thence along the western boundary of the said Allotment No 134 and the western boundaries of Allotments Nos 133, 132, and 131 to Abbotsford Terrace; thence along the abuttal of Abbotsford Terrace to Allotment No 121 of the said Lot 28; thence along the western boundary of the said Allotment No 121 and the western boundary of Allotment No 122 to Mozely Avenue; thence along the abuttal of Mozely Avenue to Allotment No 83 of Lot 27 of Section No 2, Parish of Takapuna; thence along the western boundary of the said Allotment No 83 and the western boundary of Allotment No 82 to Cameron Street; thence along the abuttal of Cameron Street to Allotment No 53 of the said Lot 27; thence along the western boundary of the said Allotment No 53 to Alison Avenue; thence along the abuttal of Alison Avenue to Allotment No 23 of the said Lot 27; thence along the western boundary of the said Allotment No 23 to its south-western corner; thence north-westerly along the north-eastern boundary of Allotment No 125 of Lot 25 of the said Section No 2 to Shoal Bay Road; thence along the abuttal of Shoal Bay Road to Allotment No 58 of Lot 29 of the said Section No 2; thence along the north-eastern boundary of the said Allotment No 58 to Roslyn Terrace; thence along the abuttal of Roslyn Terrace to Allotment No 54 of the said Lot 29; thence along the north-eastern boundary of the said Allotment No 54 and the northern boundary of Allotment No 57 to Kiwi Road; thence westerly along the abuttal of Kiwi Road to Allotment No 26 of the said Lot 29; thence along the northern boundary of the said Allotment No 26 and the northern boundary of Allotment No 27 to Cautley Street; thence north-westerly along the abuttal of Cautley Street to Allotment No 52 of the said Lot 29; thence north-westerly along the north-eastern boundary of the said Allotment No 52 and the north-eastern boundaries of Allotments Nos 25, 26, 27, 28, and 29 of Lot 30 of Section No 2, Parish of Takapuna, to the northernmost corner of the last-mentioned allotment; thence north-easterly along a right line measuring 1780 links (a little more or less) to the intersection of high-water mark of Shoal Bay by the eastern side of Lytton Street, the point of commencement: as the same is delineated on the plan deposited in the District Survey Office at Auckland.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Harbour Board and Devonport Borough Council Empowering Act 1905. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2010.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
