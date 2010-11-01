@@ -9,13 +9,23 @@ assent: "1885-09-22"
 
 # Auckland Harbour Board Act 1885
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1885/2-auckland-harbour-board-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/2-auckland-harbour-board-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1885/2-auckland-harbour-board-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1885/2-auckland-harbour-board-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/2-auckland-harbour-board-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1885/2-auckland-harbour-board-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/2/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 22 September 1885
 
-An Act to reconstitute the Auckland Harbour Board
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Harbour Board Act 1885: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+An Act to reconstitute the Auckland Harbour Board
 
 <a id="DLM17728"></a>
 
@@ -272,3 +282,19 @@ Nothing in this section contained shall be construed to apply to or shall in any
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Harbour Board Act 1885. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
