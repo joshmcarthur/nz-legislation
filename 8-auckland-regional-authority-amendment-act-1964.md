@@ -9,9 +9,21 @@ assent: "1964-10-13"
 
 # Auckland Regional Authority Amendment Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/local/1964/8/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1964/8-auckland-regional-authority-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/local/1964/8/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 13 October 1964
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Regional Authority Amendment Act 1964: repealed, on 1 November 2010, pursuant to [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to amend the [Auckland Regional Authority Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/18-auckland-regional-authority-act-1963.md)
 
@@ -177,3 +189,19 @@ This Act may be cited as the Auckland Regional Authority Amendment Act 1964, and
 #### 14 Bylaws and acts of authority
 
 All bylaws, regulations, rules, ordinances, and other enactments of any body heretofore or hereafter taken over by the Authority, and subsisting and in force on the date when such body was or is hereafter taken over, shall be deemed to have continued in force, and shall continue in force, and may be enforced, amended, or repealed by the Authority; and all acts of authority done by any body aforesaid shall, after the date when such body was or is hereafter taken over, be deemed to have enured, and shall enure, for the purposes of the principal Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Regional Authority Amendment Act 1964. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
