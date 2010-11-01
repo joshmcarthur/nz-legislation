@@ -9,9 +9,21 @@ assent: "1900-10-20"
 
 # Auckland Harbour Board Empowering Act 1900
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/19-auckland-harbour-board-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/19/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 20 October 1900
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Harbour Board Empowering Act 1900: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to authorise the Auckland Harbour Board to alter the Allocation of the Sum of One Hundred and Eighty Thousand Dollars, part of the Sum of One Million Dollars authorised to be raised by The Auckland Harbour Board Loan Act 1886, and to authorise the Board to provide for the Payment to Lessees of the Board of Compensation for Buildings erected by such Lessees on Lands leased from the Board, to validate Leases granted by the Board, and to define the Means whereby Owners of Land deprived of Rights of Water-frontage may claim Compensation for Loss or Damage sustained by them.
 
@@ -32,8 +44,6 @@ WHEREAS by The Auckland Harbour Board Loan Act 1886, the Board was empowered to 
 - The words “one million dollars”, “four hundred thousand dollars”, “two hundred and twenty thousand dollars” and “one hundred and eighty thousand dollars” were substituted, as from 10 July 1967, for the words “five hundred thousand pounds”, “two hundred thousand pounds”, “one hundred and ten thousand pounds” and “ninety thousand pounds” respectively pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM27196"></a>
 
@@ -128,4 +138,20 @@ Section nine of The Auckland Harbour Improvement Act 1888, is hereby repealed.
 
 ### Auckland harbour board loan, 1900.
 
-![Image](19-auckland-harbour-board-empowering-act-1900/act_nzl_loc.1900_019_end_sch_frm.9_gph.10_v1.jpg) No. DEBENTURE for $, payable in , issued by the Auckland Harbour Board under an Act of the General Assembly of New Zealand intituled The Auckland Harbour Board Empowering Act 1900. Secured on the revenues of the Board. (NB—The holder of this debenture has no claim in respect thereof on the public revenue of New Zealand or the General Government thereof.) On presentation of this debenture at on or after the day of , 19 , the bearer thereof will be entitled to receive , and in the meantime interest thereon at the rate of by half-yearly payments payable at . Interest on this debenture will cease after the day when the payment falls due, unless default be made in payment. Issued under the seal of the Auckland Harbour Board. , Chairman of the Board. , Treasurer of the Board. , Agent or Agents of the Auckland Harbour Board.
+![Image](19-auckland-harbour-board-empowering-act-1900/act_nzl_loc.1900_019_end_sch_frm.9_gph.10_v1.jpg)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Harbour Board Empowering Act 1900. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
