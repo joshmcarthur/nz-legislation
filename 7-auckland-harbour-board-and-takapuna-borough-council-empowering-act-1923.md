@@ -9,13 +9,17 @@ assent: "1923-08-29"
 
 # Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/local/1923/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/local/1923/7/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 29 August 1923
 
-An Act to confer Additional Powers upon the Auckland Harbour Board and the Takapuna Borough Council.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to confer Additional Powers upon the Auckland Harbour Board and the Takapuna Borough Council.
 
 <a id="DLM43292"></a>
 
@@ -54,13 +58,25 @@ The transfer and vesting of such land and the issue of a certificate of title th
 
 #### 5 User of land in Schedule [1](#DLM43602)
 
-The Council or any body or person claiming through or under it shall use the land described in Schedule [1](#DLM43602) hereto as a site of and for the purposes of boating-sheds, public swimming-baths, social hall, or for any similar or incidental purpose, but so that the said parcel of land or any part thereof or any building thereon shall not be used for private gain.
+The Auckland Council or any body or person claiming through or under it shall use the land described in Schedule [1](#DLM43602) hereto as a site of and for the purposes of boating-sheds, public swimming-baths, social hall, or for any similar or incidental purpose, but so that the said parcel of land or any part thereof or any building thereon shall not be used for private gain.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM43601"></a>
 
 #### 6 Empowering Council to convey, transfer, grant, or lease land in Schedule [2](#DLM43603)
 
-Subject to the conditions and restrictions prescribed by this Act, the Council may convey, transfer, and grant, either absolutely or subject to such additional conditions, interests, and restrictions as it may resolve, or may from time to time lease for any term of years at a peppercorn rental, the land described in Schedule [2](#DLM43603) hereto to any incorporated club or society not constituted for the purpose of private gain.
+Subject to the conditions and restrictions prescribed by this Act, the Auckland Council may convey, transfer, and grant, either absolutely or subject to such additional conditions, interests, and restrictions as it may resolve, or may from time to time lease for any term of years at a peppercorn rental, the land described in Schedule [2](#DLM43603) hereto to any incorporated club or society not constituted for the purpose of private gain.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM43602"></a>
 
@@ -73,3 +89,19 @@ ALL that area of land, containing 1 rood 7.3 perches, more or less, at Bayswater
 ## Schedule 2
 
 ALL that area of land, containing 19.5 perches, more or less, situate at Bayswater, near Auckland, and being the south-eastern part of the land described in Schedule [1](#DLM43602) hereto: commencing at the north-eastern corner of the land comprised in such Schedule [1](#DLM43602); thence extending in a straight line, bearing 308° 28′, in a north-westerly direction, 67.06 links; thence in a straight line, bearing 218° 28′, at right angles to such last-mentioned line, in a south-westerly direction, 181.81 links; thence in a straight line, bearing 128° 28′, at right angles to such last-mentioned line, in a south-easterly direction, 67.06 links; thence in a straight line, bearing 38° 28′, at right angles to such last-mentioned line, in a north-easterly direction, 181.81 links, to the point of commencement: as the said piece of land is more particularly delineated, edged in green, on the said plan MD 5678.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
