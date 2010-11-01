@@ -9,9 +9,17 @@ assent: "2004-10-17"
 
 # Gas Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/83-gas-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/83-gas-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/83-gas-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/83-gas-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/83-gas-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/83-gas-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/83/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 17 October 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Commerce.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ The Parliament of New Zealand enacts as follows:
 (1) Subpart [3](../1992/124-gas-act-1992.md#DLM286282) of Part 4A of the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (as inserted by section [5](#DLM315529) of this Act) comes into force on a date to be appointed by the Governor-General by Order in Council on the recommendation of the Minister of Energy in accordance with section [3](#DLM315526) of this Act.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+OIC
+
+[Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411)
+
+Subpart 3 of Part 4A (ss 43ZZG to 43ZZQ) of the Gas Act 1992 (as inserted by section 5 of this Act) comes into force on a date to be appointed by the Governor-General by Order in Council on the recommendation of the Minister of Energy in accordance with section 3 of this Act
 
 <details><summary>Amendment history</summary>
 
@@ -915,23 +929,42 @@ The principal Act is amended by inserting, after section [43](../1992/122-electr
 >
 > (1) An Energy Commission is established.
 >
-> (2) The Energy Commission is the same body as the Electricity Commission that is continued under subpart 1 of Part 15 of the Electricity Act 1992.
+> (2) The Energy Commission is the same body as the Electricity Authority established by section 12 of the Electricity Industry Act 2010.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZH(2): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZI Continuation of Commission's functions, objectives, etc
 >
-> (1) The Electricity Commission continues under both the Electricity Act 1992 and this Act—
+> (1) The Electricity Authority continues under both the Electricity Industry Act 2010 and this Act—
 >
 > - (a) under the new name Energy Commission; and
 > - (b) with the additional objectives, specific outcomes, functions, powers, and duties specified in this Act; but
 > - (c) otherwise without any change in respect of its continuity, assets, rights, liabilities, and contracts.
 >
-> (2) All references to the Electricity Commission in any enactment or document must be read as references to the Energy Commission.
+> (2) All references to the Electricity Authority in any enactment or document must be read as references to the Energy Commission.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZI(1): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+> - Section 43ZZI(2): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZJ Additional principal objective of Energy Commission
 >
 > (1) The principal objective of the Energy Commission in relation to gas is to ensure that gas is delivered to existing and new customers in a safe, efficient, fair, reliable, and environmentally sustainable manner.
 >
-> (2) This objective in relation to gas ranks equally with the objective specified in section 172N of the Electricity Act 1992 in relation to electricity.
+> (2) This objective in relation to gas ranks equally with the objective specified in section 15 of the Electricity Industry Act 2010 in relation to electricity.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZJ(2): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZK Additional specific outcomes in relation to gas
 >
@@ -948,7 +981,13 @@ The principal Act is amended by inserting, after section [43](../1992/122-electr
 > - (i) consistency with the Government's gas safety regime is maintained:
 > - (j) the gas sector contributes to achieving the Government's climate change objectives by minimising gas losses and promoting demand-side management and energy efficiency.
 >
-> (2) These specific outcomes in relation to gas rank equally with the specific outcomes specified in section 172N of the Electricity Act 1992 in relation to electricity.
+> (2) *\[Repealed\]*
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZK(2): repealed, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZL Additional functions
 >
@@ -965,25 +1004,53 @@ The principal Act is amended by inserting, after section [43](../1992/122-electr
 >
 > (2) In performing its functions, the Energy Commission must promote its principal objective.
 >
-> (3) The functions in this section rank equally with the functions specified in section 172O of the Electricity Act 1992.
+> (3) The functions in this section rank equally with the functions specified in section 16 of the Electricity Industry Act 2010.
 >
-> #### 43ZZM Additional duties of members
+> <details><summary>Amendment history</summary>
 >
-> A member, when acting as a member, must not act as a representative of, or promote the interests or views of, any organisation to which the member belongs, a particular gas industry participant, or a particular group of gas industry participants.
+> - Section 43ZZL(3): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
+>
+> #### 43ZZM Additional members and their duties
+>
+> (1) The Minister may recommend, and the Governor-General may appoint, up to 2 additional persons as members of the Energy Commission, having regard to the need to ensure that the Commission has among its members knowledge and experience of, and capability in, the gas industry.
+>
+> (2) In that case, section 13(1) of the Electricity Industry Act 2010 must be read as if the Commission comprises between 5 and 9 members.
+>
+> (3) A member appointed under this section, when acting as a member, must not act as a representative of, or promote the interests or views of, any organisation, a particular gas industry participant, or a particular group of gas industry participants.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZM: substituted, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > ### Role of Energy Commission in relation to gas governance regulations and rules
 >
 > #### 43ZZN Objectives of recommendations
 >
-> In formulating recommendations for gas governance regulations and rules, the Commission must give effect to its principal objective and specific outcomes and its GPS objectives and outcomes.
+> In formulating recommendations for gas governance regulations and rules, the Commission must give effect to its principal objective and specific outcomes and have regard to its GPS objectives and outcomes.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZN: amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZO Consultation and accountability sections apply
 >
-> Sections 172Z and 172ZJ to 172ZQ of the Electricity Act 1992 apply equally in relation to the Energy Commission and in respect of gas.
+> Section 172Z of the Electricity Act 1992 applies (as if it had not been repealed) in relation to the Energy Commission in respect of gas.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZO: amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > #### 43ZZP Levy of industry participants
 >
-> (1) Section 172ZC of the Electricity Act 1992 applies—
+> (1) Section 128 of the Electricity Industry Act 2010 applies—
 >
 > - (a) as if references to industry participants applied equally to gas industry participants; and
 > - (b) as if gas industry participants were levied for the estimated costs of performing the Commission's gas-related functions, powers, and duties, and electricity industry participants were levied for the estimated costs of performing the Commission's electricity-related functions, powers, and duties; and
@@ -994,15 +1061,28 @@ The principal Act is amended by inserting, after section [43](../1992/122-electr
 > - (a) include in the levy amount or method any costs the Commission may have incurred in preparing to perform its gas-related functions, powers, and duties; and
 > - (b) provide for the transition from the industry body to the Commission.
 >
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZP(1): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
+>
 > #### 43ZZQ Amendments to Ombudsmen Act 1975 and Public Finance Act 1989
 >
-> (1) The Ombudsmen Act 1975 is amended by omitting from Part 2 of Schedule 1 the item relating to the Electricity Commission, and substituting, in its appropriate alphabetical order, the following item:
+> (1) The Ombudsmen Act 1975 is amended by omitting from Part 2 of Schedule 1 the item relating to the Electricity Authority, and substituting, in its appropriate alphabetical order, the following item:
 >
 > > Energy Commission and every subsidiary of the Energy Commission.
 >
-> (2) The Public Finance Act 1989 is amended by omitting from Schedules 4, 5, and 6 the item relating to the Electricity Commission, and substituting, in its appropriate alphabetical order, the following item:
+> (2) The Public Finance Act 1989 is amended by omitting from Schedules 4, 5, and 6 the item relating to the Electricity Authority, and substituting, in its appropriate alphabetical order, the following item:
 >
 > > Energy Commission.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 43ZZQ(1): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+> - Section 43ZZQ(2): amended, on 1 November 2010, pursuant to [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+>
+> </details>
 >
 > ### Subpart 4 Exemptions from restrictive trade practice provisions of Commerce Act 1986
 >
@@ -1018,8 +1098,18 @@ The principal Act is amended by inserting, after section [43](../1992/122-electr
 > - (b) anything done, or omitted to be done, by the industry body, the Energy Commission, the Rulings Panel, or an industry participant, that is reasonably necessary to comply with, enforce, or otherwise administer any gas governance regulations or rules:
 > - (c) the industry body's constitution and strategic plan and any amendments to those documents.
 
-**Legislative history**
+**Notes**
 
-12 October 2004 Divided from Electricity and Gas Industries Bill (Bill 86-2) as Bill 86-3D
+### 1 General
 
-13 October 2004 Third reading
+This is an eprint of the Gas Amendment Act 2004. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
