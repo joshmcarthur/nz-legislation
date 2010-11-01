@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 12 November 2003
 
@@ -112,15 +112,11 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **approved public organisation** means a public organisation approved under [section 23](#DLM227193)
 
-**ARTA** means the Auckland Regional Transport Authority established by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004
+**Auckland** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
 
-**Auckland local authority** has the same meaning as in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004
+**Auckland Council** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
 
-**Auckland Region** has the same meaning as in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004
-
-**Auckland Regional Council** means the Auckland Regional Council referred to in [Part 1](../2002/84-local-government-act-2002.md#DLM174259) of Schedule 2 of the Local Government Act 2002
-
-**Auckland territorial authority** has the same meaning as in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004
+**Auckland Transport** means the entity established under [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009
 
 **capital project**—
 
@@ -242,7 +238,11 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (e) a local authority:
 - (f) a council-controlled organisation
 
-**public road controlling authority**, in relation to a concession road or a toll road, means the Agency or a territorial authority, regardless of whether any other person is also a controlling authority for the road
+**public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
+
+- (a) the Agency; or
+- (b) a territorial authority; or
+- (c) Auckland Transport
 
 **public transport service** means the carriage of passengers for hire or reward by means of—
 
@@ -255,12 +255,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **regional council**—
 
-- (a) means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
+- (a) means a regional council within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; but
 - (b) when used in—
-  - (i) [Part 2](#DLM227127) or [3](#DLM227577), includes a unitary authority; and
-  - (ii) [Part 2](#DLM227127), excludes—
-    - (A) the Auckland Regional Council; and
-    - (B) the Waikato Regional Council in relation to that part of its region within the district of the Franklin District Council
+  - (i) [subparts 1](#DLM227128) and [2](#DLM227548) of Part 2, includes a unitary authority except the Auckland Council:
+  - (ii) [subpart 3](#DLM1472443) of Part 2 and [Part 3](#DLM227577), includes a unitary authority
 
 **regional land transport programme** means a regional land transport programme prepared under [Part 2](#DLM227127), as from time to time amended or varied
 
@@ -268,7 +266,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **regional public transport plan** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
 
-**regional transport committee** means a regional transport committee established under [section 105](#DLM228058) or [clause 11](#DLM1474997) of Schedule 7
+**regional transport committee** means a regional transport committee established under [section 105](#DLM228058)
 
 **registered owner**, in relation to a motor vehicle, means the person registered under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) as the owner of the vehicle
 
@@ -282,7 +280,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **road** includes a motorway
 
-**road controlling authority**, in relation to a road, means the Minister, Department of State, Crown entity, State enterprise, or territorial authority that controls the road
+**road controlling authority**,—
+
+- (a) in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road; but
+- (b) in relation to a road within Auckland that is controlled by Auckland Transport, means Auckland Transport
 
 **road tolling scheme** means a road tolling scheme established by Order in Council under [section 46](#DLM227550)
 
@@ -325,11 +326,14 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **Agency**: inserted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **approved organisation** paragraph (a): repealed, on 1 August 2008, by [section 6(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **approved safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) **ARTA**: inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) **Auckland local authority**: inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) **Auckland Region**: inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) **Auckland Regional Council**: inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) **Auckland territorial authority**: inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 5(1) **ARTA**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland Council**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland local authority**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland Region**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland Regional Council**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland territorial authority**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland Transport**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **Authority**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **board**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **board member**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -356,17 +360,19 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **Police**: amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) **public organisation** paragraph (c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) **public road controlling authority**: amended, on 1 August 2008, by [section 6(7)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **public transport service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) **regional council**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **regional council**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **regional land transport committee**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **regional land transport programme**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **regional land transport strategy**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **regional public transport plan**: inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) **regional transport committee**: inserted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **regional transport committee**: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **registered service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) **road** first definition paragraph (a): amended, on 1 August 2008, by [section 6(8)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **road** second definition: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **safety administration**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **State highway**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -541,15 +547,18 @@ where—
 - (f) approved public organisations’ activities or combinations of activities approved under [section 20](#DLM227180):
 - (g) expenses resulting from, and repayment of, any borrowing in accordance with subsection (1)(b).
 
-(4) A local authority whose activities or combinations of activities are included in a regional land transport programme approved by ARTA is not entitled to receive funds directly from the Agency.
+(4) *\[Repealed\]*
 
-(5) ARTA must, as soon as practicable and at no cost to the local authority, pay to an Auckland local authority the funds received by ARTA from the Agency for approved activities or combinations of activities to be carried out by the local authority.
+(5) *\[Repealed\]*
 
-(6) Despite subsection (4), the Auckland Regional Council may receive funds directly from the Agency in respect of activities or combinations of activities approved under [section 20](#DLM227180) in respect of the preparation (including consultation) and approval of a regional land transport strategy for the Auckland Region.
+(6) The Auckland Council may receive funds from the Agency only in respect of activities or combinations of activities approved under [section 20](#DLM227180) in respect of the preparation (including consultation) and approval of a regional land transport strategy for Auckland.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 1 August 2008, by [section 14](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313394) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(5): repealed, on  1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -596,7 +605,7 @@ where—
 - (a) a region’s outcomes that are identified in the relevant regional land transport strategy; and
 - (b) any outcomes, objectives and impacts identified by the Crown in any national land transport strategy or the relevant GPS.
 
-(2) Regional land transport programmes, which are prepared by regional transport committees (or, in the case of the Auckland Region, ARTA), include—
+(2) Regional land transport programmes, which are prepared by regional transport committees (or, in the case of Auckland, Auckland Transport), include—
 
 - (a) proposed activities and combinations of activities for 3 financial years; and
 - (b) an indication of significant activities for the following 3 financial years; and
@@ -607,6 +616,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 12(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -626,20 +636,17 @@ where—
 
 #### 13 Responsibility for preparing and approving regional land transport programmes
 
-(1) Every 3 financial years, each regional council, in the case of every region except the Auckland Region, must—
+(1) Every 3 financial years, each regional council, in the case of every region except Auckland, must—
 
 - (a) ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport programme; and
 - (b) approve the regional land transport programme by a date appointed by the Agency.
 
-(2) Every 3 financial years, ARTA (in the case of the Auckland Region) must—
+(2) Every 3 financial years, Auckland Transport, in the case of Auckland, must—
 
 - (a) prepare an Auckland regional land transport programme; and
 - (b) approve the Auckland regional land transport programme by a date appointed by the Agency.
 
-(3) Before ARTA prepares an Auckland regional land transport programme, ARTA must consult with the Auckland regional transport committee about—
-
-- (a) ARTA's proposed areas of focus for the programme; and
-- (b) the process ARTA intends to use in preparing the programme.
+(3) *\[Repealed\]*
 
 (4) A regional council or regional transport committee may—
 
@@ -651,6 +658,9 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(3): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -688,9 +698,9 @@ When a regional transport committee prepares a regional land transport programme
 
 <a id="DLM227164"></a>
 
-#### 15 Core requirements of regional land transport programmes prepared by ARTA
+#### 15 Core requirements of regional land transport programmes prepared by Auckland Transport
 
-ARTA must, in preparing an Auckland regional land transport programme,—
+Auckland Transport must, in preparing an Auckland regional land transport programme,—
 
 - (a) be satisfied that the Auckland regional land transport programme—
   - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
@@ -700,8 +710,8 @@ ARTA must, in preparing an Auckland regional land transport programme,—
     - (C) improving access and mobility:
     - (D) protecting and promoting public health:
     - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with the relevant GPS; and
-- (b) give effect to the matters in the Auckland regional land transport strategy, unless it is required to do otherwise by operational considerations that affect the sequencing and timing of activities, the funding available to it, or its statutory functions, duties, or powers; and
+  - (iii) is consistent with the relevant GPS and the Auckland regional land transport strategy; and
+- (b) *\[Repealed\]*
 - (c) take into account any—
   - (i) national land transport strategy; and
   - (ii) national energy efficiency and conservation strategy; and
@@ -712,6 +722,10 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 15 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15(a)(iii): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15(b): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 15(c)(iv): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 15(c)(v): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
@@ -719,9 +733,9 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
 <a id="DLM227168"></a>
 
-#### 16 Form and content of regional land transport programmes (for regions other than Auckland Region)
+#### 16 Form and content of regional land transport programmes (for regions other than Auckland)
 
-(1) For the purpose of seeking payment from the national land transport fund, a regional land transport programme (for regions other than the Auckland Region) must contain, for the 3 financial years to which the programme relates,—
+(1) For the purpose of seeking payment from the national land transport fund, a regional land transport programme (for regions other than Auckland) must contain, for the 3 financial years to which the programme relates,—
 
 - (a) activities or combinations of activities, identified by approved organisations in the region, relating to local road maintenance, local road renewals and local road minor capital works, and existing public transport services; and
 - (b) the following activities or combinations of activities that the regional transport committee decides to include in the regional land transport programme:
@@ -764,53 +778,62 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 <details><summary>Amendment history</summary>
 
 - Section 16: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
 <a id="DLM227169"></a>
 
-#### 17 Form and content of ARTA's regional land transport programmes
+#### 17 Form and content of Auckland Transport's regional land transport programmes
 
-(1) For the purpose of seeking payment from the national land transport fund, ARTA's regional land transport programme must contain, for the 3 financial years to which the programme relates,—
+(1) Auckland Transport's regional land transport programme must contain, for the 3 financial years to which the programme relates,—
 
-- (a) the following activities and combinations of activities that ARTA decides to include in ARTA's regional land transport programme:
-  - (i) activities or combinations of activities proposed by approved organisations in the region; and
+- (a) the following activities and combinations of activities that Auckland Transport decides to include in the programme:
+  - (i) activities or combinations of activities proposed by Auckland Transport or the governing body of the Auckland Council; and
   - (ii) activities or combinations of activities relating to State highways in the region that are proposed by the Agency; and
-  - (iii) activities or combinations of activities, other than those relating to State highways, that the Agency may propose for the region and the Agency wishes to see included in ARTA's regional land transport programme; and
-- (b) the order of priority, as determined by ARTA, of the activities or combinations of activities that ARTA decides to include in ARTA's regional land transport programme under paragraph (a); and
-- (c) an assessment of each activity or combination of activities, prepared in accordance with subsection (5) by the organisation that proposed the activity or combination of activities under paragraph (a), to include—
+  - (iii) activities or combinations of activities, other than those relating to State highways, that the Agency may propose for Auckland and that it wishes to see included in the programme; and
+- (b) any activities or combinations of activities that are proposed by the governing body of the Auckland Council or any other approved organisation to be—
+  - (i) included in the programme; and
+  - (ii) fully funded from sources other than the national land transport fund; and
+- (c) the order of priority, as determined by Auckland Transport, of the activities or combinations of activities that it decides to include in the programme under paragraph (a); and
+- (d) an assessment of each activity or combination of activities, prepared in accordance with subsection (5) by the organisation that proposed the activity or combination of activities under paragraph (a), which must include—
   - (i) the objective or objectives to be achieved; and
   - (ii) an estimate of the total cost and the cost for each year; and
   - (iii) the expected duration; and
-  - (iv) any proposed sources of funding other than the national land transport fund (including, but not limited to, tolls, regional fuel taxes, funding from approved organisations, and contributions from other parties); and
-  - (v) any other relevant information.
+  - (iv) any proposed sources of funding (including, but not limited to, the national land transport fund, tolls, funding from approved organisations, and contributions from other parties); and
+  - (v) any other relevant information; and
+- (e) an assessment of each activity or combination of activities, prepared in accordance with subsection (6) by the approved organisation that proposed the activity or combination of activities under paragraph (b), which must include—
+  - (i) an estimate of the total cost and the cost for each year; and
+  - (ii) the expected duration.
 
-(2) ARTA's regional land transport programme must contain assessments by ARTA of—
+(2) The programme must contain assessments by Auckland Transport of—
 
 - (a) how the programme complies with [section 15](#DLM227164); and
-- (b) the relationship of Police activities or combinations of Police activities to ARTA's regional land transport programme.
+- (b) the relationship of Police activities or combinations of Police activities to the programme.
 
-(3) ARTA's regional land transport programme must also include—
+(3) The programme must also include—
 
-- (a) a statement of transport priorities for the region for the 6 financial years from the start of the programme, for which funding will be sought from the national land transport fund; and
-- (b) all significant expenditure on land transport activities to be funded from sources other than the national land transport fund; and
-- (c) a list of each activity or combination of activities that have been approved under [section 20](#DLM227180) but are not yet completed; and
-- (d) an identification of those activities or combinations of activities (if any) that have inter-regional significance; and
-- (e) an explanation of the proposed action if it is proposed that an activity or combination of activities be varied, suspended, or abandoned; and
-- (f) an indication of any nationally or regionally significant activities that are likely to be recommended for inclusion in the national land transport programme over the 3 financial years following ARTA's regional land transport programme; and
-- (g) a financial forecast of anticipated revenue and expenditure on activities for the 10 financial years from the start of ARTA's regional land transport programme; and
-- (h) a description of how monitoring will be undertaken to assess implementation of ARTA's regional land transport programme; and
-- (i) a summary of the consultation carried out in the preparation of ARTA's regional land transport programme; and
-- (j) a summary of the policy relating to significance adopted by ARTA under [section 106](#DLM228060); and
-- (k) any other relevant matters.
+- (a) a statement of transport priorities for the region for the 6 financial years from the start of the programme; and
+- (b) a list of each activity or combination of activities that have been started but are not yet completed; and
+- (c) an identification of those activities or combinations of activities (if any) that have inter-regional significance; and
+- (d) an explanation of the proposed action if it is proposed that an activity or combination of activities be varied, suspended, or abandoned; and
+- (e) an indication of any nationally or regionally significant activities that are likely to be recommended for inclusion in the national land transport programme over the 3 financial years following the programme; and
+- (f) a financial forecast of revenue and expenditure on activities for the 10 financial years from the start of the programme; and
+- (g) a description of how monitoring will be undertaken to assess implementation of the programme; and
+- (h) a summary of the consultation carried out in the preparation of the programme; and
+- (i) a summary of the policy relating to significance adopted by Auckland Transport under [section 106(2)](#DLM228060); and
+- (j) any other relevant matters.
 
-(4) For the purpose of the inclusion of activities or combinations of activities in a national land transport programme, ARTA's regional land transport programme must be in the form and contain the detail that the Agency may prescribe in writing to ARTA.
+(4) To include activities or combinations of activities in a national land transport programme, the programme must be in the form and contain the detail that the Agency prescribes in writing to Auckland Transport.
 
-(5) The assessment under subsection (1)(c) must be in a form and contain the detail required by ARTA, taking account of any prescription made by the Agency under subsection (4).
+(5) The assessment under subsection (1)(d) must be in a form and contain the detail required by Auckland Transport, taking account of any prescription made by the Agency under subsection (4).
+
+(6) The assessment under subsection (1)(e) must be in a form and contain the detail required by Auckland Transport.
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 17: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -818,9 +841,10 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
 #### 18 Consultation requirements
 
-When preparing a regional land transport programme, a regional transport committee or ARTA (as the case may require) must consult—
+(1) When preparing a regional land transport programme, a regional transport committee or Auckland Transport (as the case may require) must consult—
 
 - (a) every affected regional council; and
+- (ab) the Auckland Council, if affected; and
 - (b) every affected territorial authority; and
 - (c) every affected approved public organisation; and
 - (d) the Agency; and
@@ -834,9 +858,14 @@ When preparing a regional land transport programme, a regional transport committ
 - (l) Māori of the region; and
 - (m) the public in the region.
 
+(2) If consulting the Auckland Council, a regional land transport committee or Auckland Transport must consult both the governing body and each affected local board of the Council.
+
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18(1)(ab): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18(2): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -844,18 +873,27 @@ When preparing a regional land transport programme, a regional transport committ
 
 #### 18A Consultation principles
 
-(1) In carrying out the consultation required under [section 18](#DLM227170), a regional transport committee or ARTA (as the case may require) must—
+(1) In carrying out the consultation required under [section 18](#DLM227170), a regional transport committee or Auckland Transport (as the case may require) must—
 
 - (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
 - (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
 
-(2) A regional transport committee or ARTA complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council’s consultation on its long-term council community plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(2) A regional transport committee complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
 
-(3) When consulting under [section 18](#DLM227170) and this section with respect to its regional land transport programme, ARTA need not consult any organisation or person referred to in section 18 about any activity or combination of activities in its regional land transport programme if an Auckland local authority has already consulted that organisation or person about the activity or combination of activities in the course of preparing that local authority’s current long-term council community plan or annual plan in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(3) Auckland Transport complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the Auckland Council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+
+(4) Auckland Transport is not required to consult, under section 18 and this section, any organisation or person referred to in section 18 if the Auckland Council has already consulted the organisation or person—
+
+- (a) in the course of preparing the Council's current long-term council community plan or annual plan; and
+- (b) in accordance with the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18A(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(3): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(4): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -899,13 +937,15 @@ When preparing a regional land transport programme, a regional transport committ
 
 <a id="DLM1471087"></a>
 
-#### 18C ARTA must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency
+#### 18C Auckland Transport must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency
 
-When forwarding its regional land transport programme to the Agency, ARTA must give the Agency written reasons for any decision not to include in its regional land transport programme an activity or combination of activities proposed by the Agency for inclusion in the programme.
+When forwarding its regional land transport programme to the Agency, Auckland Transport must give the Agency written reasons for any decision not to include in its regional land transport programme an activity or combination of activities proposed by the Agency for inclusion in the programme.
 
 <details><summary>Amendment history</summary>
 
 - Section 18C: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18C heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18C: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -913,28 +953,28 @@ When forwarding its regional land transport programme to the Agency, ARTA must g
 
 #### 18D Variation of regional land transport programmes
 
-(1) If good reason exists to do so, a regional transport committee or ARTA may prepare a variation to its regional land transport programme during the 3 years to which it applies.
+(1) If good reason exists to do so, a regional transport committee or Auckland Transport may prepare a variation to its regional land transport programme during the 3 years to which it applies.
 
 (2) A variation may be prepared by a regional transport committee—
 
 - (a) at the request of an approved organisation or the Agency; or
 - (b) on the regional transport committee’s own motion.
 
-(3) A variation may be prepared by ARTA—
+(3) A variation may be prepared by Auckland Transport—
 
 - (a) at the request of the Agency; or
-- (b) on ARTA’s own motion.
+- (b) on Auckland Transport's own motion.
 
-(4) The regional transport committee or ARTA must consider any variation request promptly.
+(4) The regional transport committee or Auckland Transport must consider any variation request promptly.
 
 (5) The provisions of this Act that apply to the preparation of a regional land transport programme apply with the necessary modifications to a variation of a regional land transport programme; however, consultation is not required for any variation that—
 
 - (a) is not significant; or
 - (b) arises from the declaration or revocation of a State highway.
 
-(6) [Section 18B](#DLM1471086) applies, with the necessary modifications, to the approval by a regional council or ARTA of a variation of a regional land transport programme.
+(6) [Section 18B](#DLM1471086) applies, with the necessary modifications, to the approval by a regional council or Auckland Transport of a variation of a regional land transport programme.
 
-(7) The Agency must consider promptly whether to vary the national land transport programme after receiving a varied regional land transport programme forwarded to it by a regional council or ARTA.
+(7) The Agency must consider promptly whether to vary the national land transport programme after receiving a varied regional land transport programme forwarded to it by a regional council or Auckland Transport.
 
 (8) A variation of a regional land transport programme does not create an obligation on the Agency to vary the national land transport programme, but the Agency must give written reasons for any decision not to do so.
 
@@ -943,6 +983,12 @@ When forwarding its regional land transport programme to the Agency, ARTA must g
 <details><summary>Amendment history</summary>
 
 - Section 18D: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18D(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(3)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -962,11 +1008,12 @@ When forwarding its regional land transport programme to the Agency, ARTA must g
 
 (6) If the Agency approves a variation under subsection (4), the relevant regional land transport programme is to be read as if the approved variation had been included in the approved programme.
 
-(7) This section does not apply to approved organisations in the Auckland Region.
+(7) This section does not apply to approved organisations in Auckland.
 
 <details><summary>Amendment history</summary>
 
 - Section 18E: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18E(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -974,7 +1021,7 @@ When forwarding its regional land transport programme to the Agency, ARTA must g
 
 #### 18F Availability of regional land transport programmes
 
-A regional council or ARTA (as the case may require) must, by a date or dates appointed by the Agency,—
+(1) A regional council or Auckland Transport (as the case may require) must, by a date or dates appointed by the Agency,—
 
 - (a) forward copies of its approved regional land transport programme to—
   - (i) the Secretary; and
@@ -983,9 +1030,16 @@ A regional council or ARTA (as the case may require) must, by a date or dates ap
   - (iv) approved organisations in the region; and
 - (b) make the approved regional land transport programme publicly available in accordance with [section 108](#DLM228062).
 
+(2) In addition, Auckland Transport must make available information about the current funding arrangements, or proposed funding arrangements, in respect of each activity or combination of activities included in its regional land transport programme—
+
+- (a) for inspection by the public, free of charge; and
+- (b) on an Internet site in a format that is readily accessible and, if practicable, that can be used by the visually impaired.
+
 <details><summary>Amendment history</summary>
 
 - Section 18F: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18F(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18F(2): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -1232,11 +1286,12 @@ A national land transport programme must include the following matters:
 - (a) a decision not to include an activity or a combination of activities in the national land transport programme:
 - (b) a decision to include an activity or a combination of activities in the national land transport programme, but at a different level of priority to that accorded to the activity or combination of activities in the relevant regional land transport programme.
 
-(2) If this section applies, the Agency must give the relevant regional transport committee or ARTA (as the case may require) written advice of the Agency’s decision and its reasons for making that decision.
+(2) If this section applies, the Agency must give the relevant regional transport committee or Auckland Transport (as the case may require) written advice of the Agency’s decision and its reasons for making that decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 19D: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19D(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -1442,12 +1497,12 @@ The Agency must set the rate of funding assistance from the national land transp
 - (a) grant an approval in relation to particular land transport purposes:
 - (b) grant an approval subject to conditions specified in the order.
 
-(4) The Department of Conservation and the Waitangi National Trust Board and ARTA are deemed to be approved public organisations under this section.
+(4) The Department of Conservation and the Waitangi National Trust Board and Auckland Transport are deemed to be approved public organisations under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 23(1)(a): amended, on 1 August 2008, by [section 21](../2008/47-land-transport-management-amendment-act-2008.md#DLM1407703) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(4): amended, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 23(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -1529,7 +1584,7 @@ The Agency must set the rate of funding assistance from the national land transp
   - (i) approved by the Agency; and
   - (ii) undertaken by the Agency or an approved organisation using the Agency's or approved organisation’s own staff and assets; or
 - (d) made under the land transport disbursement account of an approved organisation if the payment is made to the land transport disbursement account of another approved organisation to enable that other organisation to exercise delegated functions and powers under this Act of that first-mentioned approved organisation; or
-- (da) made from ARTA's land transport disbursement account if the payment is made to the land transport disbursement account of another approved organisation; or
+- (da) made from Auckland Transport's land transport disbursement account if the payment is made to the Auckland Council's land transport disbursement account; or
 - (e) made in respect of any registered service of any public transport operator in relation to any 12-month period that follows—
   - (i) the withdrawal or proposed withdrawal of that operator from the provision of the service; or
   - (ii) the withdrawal of any other operator from the provision of the same or a similar service; or
@@ -1548,7 +1603,7 @@ The Agency must set the rate of funding assistance from the national land transp
 - Section 26(c)(i): amended, on 1 August 2008, by [section 24(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313460) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 26(c)(i): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 26(c)(ii): substituted, on 1 August 2008, by [section 24(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313460) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(da): inserted, on 1 December 2004, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 26(da): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 26(e): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
 </details>
@@ -1683,14 +1738,14 @@ If the Agency grants itself an exemption under [section 26(a)](#DLM227502) or ap
 
 #### 35 Needs of transport disadvantaged must be considered
 
-In preparing any programme under this Part, the Agency, the Commissioner, the Secretary, every local authority, ARTA, and every approved public organisation must consider the needs of persons who are transport disadvantaged.
+In preparing any programme under this Part, the Agency, the Commissioner, the Secretary, every local authority, Auckland Transport, and every approved public organisation must consider the needs of persons who are transport disadvantaged.
 
 [1989 No 75](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [s 42K](../1989/75-transit-new-zealand-act-1989.md#DLM175215)
 
 <details><summary>Amendment history</summary>
 
+- Section 35: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 35: amended, on 1 August 2008, by [section 28(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313462) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 35: amended, on 1 August 2008, by [section 28(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313462) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 35: amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 </details>
@@ -1776,7 +1831,7 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 (3) A requirement under this section must be made in writing, and the information required must be provided as soon as practicable after the requirement is received and be in a readily understandable form.
 
-(4) It is the duty of the Secretary, the Agency, and approved organisations to give reasonable assistance to each other to enable them to perform their respective functions and duties, and exercise their respective powers under this Act.
+(4) *\[Repealed\]*
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) [s 594ZZJ](../1974/66-local-government-act-1974.md#DLM422869): [1989 No 75](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [ss 34](../1989/75-transit-new-zealand-act-1989.md#DLM174933), [42J](../1989/75-transit-new-zealand-act-1989.md#DLM175212)
 
@@ -1784,7 +1839,23 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 - Section 38(1): amended, on 1 August 2008, by [section 31(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313465) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 38(1): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 38(4): added, on 1 August 2008, by [section 31(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313465) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 38(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+<a id="DLM3350119"></a>
+
+#### 38AA Duty to co-operate
+
+(1) It is the duty of the Secretary, the Agency, and approved organisations to give reasonable assistance to each other to enable them to perform their respective functions and duties, and exercise their respective powers, under this Act.
+
+(2) In acting under this Act, the Agency, Auckland Transport, and the Auckland Council must work co-operatively with each other and the New Zealand Railways Corporation, the Police, and other organisations that have responsibilities in relation to the Auckland transport system and State highways and railways within Auckland, to help ensure a co-ordinated approach to decision making about Auckland transport.
+
+(3) In subsection (2), **Auckland transport system** has the same meaning as in [section 37(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044960) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 38AA: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -1794,11 +1865,12 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 (1) The Agency may refuse a request for information under [section 78(4)](#DLM228011) or [83(2)](#DLM228023) or [clause 10(2)](#DLM1474996) of Schedule 7 only if the information may, in the Agency's opinion, be withheld under [section 6](../1982/156-official-information-act-1982.md#DLM65366) or [section 9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
 
-(2) Subsection (1) applies only if the Agency is satisfied that the reason for the refusal is not outweighed by the regional transport committee's or ARTA's need to have the information in order to discharge its functions.
+(2) Subsection (1) applies only if the Agency is satisfied that the reason for the refusal is not outweighed by the regional transport committee's or Auckland Transport's need to have the information in order to discharge its functions.
 
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 1 August 2008, by [section 32](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313466) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 38A(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2420,12 +2492,14 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) an approved organisation:
 - (b) in the case of a capital project for railway infrastructure (within the meaning of [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005), the New Zealand Railways Corporation:
-- (c) in the case of a capital project for a State highway, the Agency:
-- (d) in the case of Auckland, and despite [sections 9(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) and [32(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004, includes the Auckland Regional Council
+- (c) in the case of a capital project for a State highway, the Agency
+- (d) *\[Repealed\]*
 
 **regional fuel tax** means the regional fuel tax that is payable under this subpart exclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 **regional fuel tax scheme** or **scheme** means a regional fuel tax scheme established by Order in Council made under [section 65O(1)](#DLM1472482)
+
+**regional transport committee**, in relation to Auckland, means the Auckland Council
 
 **responsible Ministers** means the Minister of Finance and the Minister responsible for this Act
 
@@ -2434,6 +2508,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 65C: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65C **project agency** paragraph (d): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65C **regional transport committee**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2448,16 +2524,15 @@ In this subpart, unless the context otherwise requires,—
 (3) For the purposes of subsection (2), **region**—
 
 - (a) has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but
-- (b) means, in relation to Auckland, the Auckland Region as defined in the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md).
+- (b) in relation to Auckland, means Auckland (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
 
-(4) To avoid doubt, all of the district of the Franklin District Council is—
-
-- (a) included in the Auckland Region; and
-- (b) excluded from the Waikato region.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65D(3)(b): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65D(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2480,21 +2555,18 @@ In this subpart, unless the context otherwise requires,—
 
 (2) If this section applies, a proposed regional fuel tax scheme may be prepared by the relevant regional transport committee on behalf of the relevant regional council.
 
-(3) The Auckland Regional Council may, having regard to the views of the Auckland regional transport committee, prepare a proposed regional fuel tax scheme for the Auckland Region if the Auckland Regional Council considers that—
+(3) *\[Repealed\]*
 
-- (a) its region needs funding for 1 or more capital projects that it considers are a priority for the region, which may include capital projects located in another region; and
-- (b) full funding for those capital projects from any other source is not reasonably available within the time frame desired by the regional council.
+(4) *\[Repealed\]*
 
-(4) The Auckland regional transport committee is responsible for reviewing, varying, or replacing a regional fuel tax scheme prepared under subsection (3), and for preparing any subsequent scheme.
-
-(5) If subsection (3) applies,—
-
-- (a) all references to a regional transport committee in [sections 65E to 65P](#DLM1472472) are to be treated as references to the Auckland Regional Council, with all necessary modifications; and
-- (b) [sections 65K(1)(b) and (3)](#DLM1472478)and [65N(2)](#DLM1472481) do not apply.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65E: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65E(3): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65E(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65E(5): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2530,7 +2602,7 @@ A proposed regional fuel tax scheme must—
   - (iii) must allow for a reasonable period in which retailers may prepare for the introduction of a regional fuel tax scheme; and
 - (c) provide the date that the proposed scheme ends; and
 - (d) state the rate or rates of regional fuel tax that are required under the proposed scheme, which,—
-  - (i) in the case of the Auckland Region, may not exceed 5 cents per litre of fuel for all of the capital projects that have been identified by the Auckland Region as priorities for that region, subject to [section 65M](#DLM1472480); and
+  - (i) in the case of Auckland, may not exceed 5 cents per litre of fuel for all of the capital projects that have been identified by Auckland as priorities for that region, subject to [section 65M](#DLM1472480); and
   - (ii) in every other case, may not exceed 10 cents per litre of fuel for all of the capital projects that have been identified by any other region as priorities for that region; and
 - (e) provide the date that the rate applies (if there is only 1 rate) or the dates that each of the rates applies (if there is more than 1 rate), provided that the rate or rates may only apply from the first day of January, April, July, or October; and
 - (f) state the duration of the regional fuel tax contribution to each capital project that is included in the proposed scheme; and
@@ -2551,6 +2623,7 @@ A proposed regional fuel tax scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 65G: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65G(1)(d)(i): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2560,7 +2633,7 @@ A proposed regional fuel tax scheme must—
 
 When preparing a proposed regional fuel tax scheme, a regional transport committee must consult—
 
-- (a) every affected approved organisation (which, for the avoidance of doubt, in the Auckland Region includes ARTA); and
+- (a) every affected approved organisation (which, for the avoidance of doubt, in Auckland, includes Auckland Transport); and
 - (b) the Agency; and
 - (c) the Commissioner; and
 - (d) the Ministry of Health; and
@@ -2576,6 +2649,7 @@ When preparing a proposed regional fuel tax scheme, a regional transport committ
 <details><summary>Amendment history</summary>
 
 - Section 65H: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65H(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2669,20 +2743,24 @@ The Agency’s functions under this subpart include—
 
 <a id="DLM1472480"></a>
 
-#### 65M Additional capital projects may be included in proposed regional fuel tax scheme for Auckland Region
+#### 65M Additional capital projects may be included in proposed regional fuel tax scheme for Auckland
 
-(1) If the proposed regional fuel tax scheme that is lodged with the responsible Ministers under [section 65K](#DLM1472478) is for the Auckland Region, the responsible Ministers may amend the proposed scheme by including 1 or more capital projects that the responsible Ministers have identified as priorities for the Auckland Region, provided that the responsible Ministers are satisfied that the projects are consistent with the Auckland regional land transport strategy.
+(1) If the proposed regional fuel tax scheme that is lodged with the responsible Ministers under [section 65K](#DLM1472478) is for Auckland, the responsible Ministers may amend the proposed scheme by including 1 or more capital projects that the responsible Ministers have identified as priorities for Auckland, provided that the responsible Ministers are satisfied that the projects are consistent with the Auckland regional land transport strategy.
 
-(2) However, the rate of regional fuel tax at any one time under a regional fuel tax scheme for the Auckland Region may not exceed 10 cents per litre of fuel, which is made up as follows:
+(2) However, the rate of regional fuel tax at any one time under a regional fuel tax scheme for Auckland may not exceed 10 cents per litre of fuel, which is made up as follows:
 
 - (a) a maximum of 5 cents per litre of fuel for capital projects specified by the relevant region; and
 - (b) a maximum of 5 cents per litre of fuel for any capital projects specified by the responsible Ministers.
 
-(3) Despite subsection (2), no more than a combined maximum of 5 cents per litre of fuel may be used for carriageways for general traffic in the Auckland Region.
+(3) Despite subsection (2), no more than a combined maximum of 5 cents per litre of fuel may be used for carriageways for general traffic in Auckland.
 
 <details><summary>Amendment history</summary>
 
 - Section 65M: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65M heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65M(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65M(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65M(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3282,13 +3360,14 @@ As soon as practicable after completing a national land transport strategy, the 
 
 #### 73 Overview of regional land transport strategy
 
-(1) A regional land transport strategy, which (for regions other than Auckland) is prepared by the relevant regional transport committee for each region on behalf of the relevant regional council every 6 financial years and covers a period of at least 30 financial years, enables each regional council to provide guidance on the land transport outcomes sought by the region.
+(1) A regional land transport strategy, which is prepared by the relevant regional transport committee for each region on behalf of the relevant regional council (or by the Auckland Council for Auckland) every 6 financial years and covers a period of at least 30 financial years, enables each regional council to provide guidance on the land transport outcomes sought by the region.
 
 (2) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
 
 <details><summary>Amendment history</summary>
 
 - Section 73: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 73(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3296,25 +3375,29 @@ As soon as practicable after completing a national land transport strategy, the 
 
 #### 74 Responsibility for preparing and approving regional land transport strategies
 
-(1) At least once in every 6 financial years, each regional council must—
+(1) At least once in every 6 financial years, each regional council except the Auckland Council must—
 
 - (a) ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport strategy that covers a period of at least 30 financial years; and
 - (b) approve the regional land transport strategy.
 
-(2) For the purposes of this section and of [sections 75 to 83](#DLM228007), that part of the district of the Franklin District Council that is within the region of the Waikato Regional Council is to be treated—
+(2) At least once in every 6 financial years, the Auckland Council must prepare and approve a regional land transport strategy for Auckland that covers a period of at least 30 financial years.
 
-- (a) as not being part of the region of the Waikato Regional Council; but
-- (b) as being part of the region of the Auckland Regional Council.
+(3) The Auckland Council must appoint a representative of the Agency (nominated by the Agency) to be a special adviser to the Council when preparing the strategy.
 
-(3) Nothing in this section or in [sections 75 to 83](#DLM228007) applies to the Auckland Regional Council or to Auckland’s regional land transport strategy.
+(4) The special adviser may attend any meetings of the Council or any meetings of any subcommittee of the Council relating to the preparation or approval of the strategy and, for this purpose, must be—
 
-(4) Despite subsection (3), [Schedule 7](#DLM1474985) applies to the Auckland Regional Council and to Auckland’s regional land transport strategy.
+- (a) given reasonable notice of the time and place of every meeting of the Council or the subcommittee and given any documents that relate to the meeting; and
+- (b) treated as a non-voting member of the Council or subcommittee.
 
 1998 No 110 [s 175(5)](../1998/110-land-transport-act-1998.md#DLM435433)
 
 <details><summary>Amendment history</summary>
 
 - Section 74: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 74(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 74(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 74(3): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 74(4): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3361,7 +3444,7 @@ A regional transport committee must, when preparing a regional land transport st
 
 #### 76 Other matters that must be taken into account
 
-When preparing a regional land transport strategy on behalf of a regional council, a regional transport committee must also take into account—
+When a regional transport committee or the Auckland Council prepares a regional land transport strategy, it must also take into account—
 
 - (a) any guidelines issued by the Minister for regional land transport strategies; and
 - (b) the land transport funding likely to be available within the region for implementing the strategy during the period covered by the strategy; and
@@ -3376,6 +3459,7 @@ When preparing a regional land transport strategy on behalf of a regional counci
 <details><summary>Amendment history</summary>
 
 - Section 76: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3396,8 +3480,8 @@ A regional land transport strategy must contain the following matters:
 - (i) a statement that identifies any strategic option for which co-operation is required with other regions; and
 - (j) a statement that identifies persons or organisations who should be involved in the further development of strategic options; and
 - (k) measurable targets to be achieved to meet the outcomes of the regional land transport strategy; and
-- (l) a statement provided by an independent auditor of how the process followed by the regional transport committee complied with the requirements of this Act; and
-- (m) a summary of the policy relating to significance adopted by the regional transport committee under [section 106](#DLM228060).
+- (l) a statement provided by an independent auditor of how the process followed by the regional transport committee or the Auckland Council complied with the requirements of this Act; and
+- (m) a summary of the policy relating to significance adopted by the regional transport committee or the Auckland Council under [section 106](#DLM228060).
 
 1998 No 110 [s 175(2)(j)–(p)](../1998/110-land-transport-act-1998.md#DLM435433); 2004 No 57 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
 
@@ -3405,6 +3489,8 @@ A regional land transport strategy must contain the following matters:
 
 - Section 77: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(h): repealed, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 77(l): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 77(m): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3412,7 +3498,7 @@ A regional land transport strategy must contain the following matters:
 
 #### 78 Consultation requirements
 
-(1) When preparing a proposed regional land transport strategy on behalf of a regional council, a regional transport committee must consult—
+(1) When a regional transport committee or the Auckland Council prepares a proposed regional land transport strategy, it must consult—
 
 - (a) the adjoining regional councils and territorial authorities; and
 - (b) the approved organisations in the region; and
@@ -3429,20 +3515,26 @@ A regional land transport strategy must contain the following matters:
 - (m) Māori of the region; and
 - (n) the public in the region.
 
-(2) In carrying out the consultation required by subsection (1), a regional transport committee must—
+(2) In carrying out the consultation required by subsection (1), a regional transport committee or the Auckland Council must—
 
 - (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
 - (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
 
 (3) A regional transport committee complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the relevant regional council’s consultation on its long-term council community plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(4) An approved organisation and the Agency must assist a regional transport committee that is preparing a regional land transport strategy by giving the regional transport committee any reasonably requested information that the regional transport committee needs in order to prepare the regional land transport strategy.
+(3A) The Auckland Council complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+
+(4) When a regional transport committee or the Auckland Council is preparing a regional land transport strategy, an approved organisation and the Agency must assist the committee or the Council by giving it any reasonably requested information that it needs in order to prepare its strategy.
 
 1998 No 110 [s 179](../1998/110-land-transport-act-1998.md#DLM435448)
 
 <details><summary>Amendment history</summary>
 
 - Section 78: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 78(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78(4): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -3539,11 +3631,11 @@ As soon as practicable after it has approved a regional land transport strategy,
 
 #### 83 Progress reports on regional land transport strategy
 
-(1) Every 3 financial years a regional transport committee must prepare a progress report on the implementation of any regional land transport strategy in place during the previous 3 financial years.
+(1) Every 3 financial years a regional transport committee and the Auckland Council must prepare a progress report on the implementation of any regional land transport strategy in place during the previous 3 financial years.
 
-(2) The Secretary, the Agency, the Commissioner, and the approved organisations in the relevant region must supply to the regional transport committee such information within its or his or her possession or control as may be reasonably requested by the regional transport committee for the purposes of preparing its progress report.
+(2) The Secretary, the Agency, the Commissioner, and the approved organisations in the relevant region must supply to the regional transport committee, or the Auckland Council, as the case may be, such information within its or his or her possession or control as may be reasonably requested by the regional transport committee or the Auckland Council for the purposes of preparing its progress report.
 
-(3) Within 3 months after the close of the third financial year to which its progress report relates, the regional transport committee, on behalf of the relevant regional council, must—
+(3) Within 3 months after the close of the third financial year to which its progress report relates, the regional transport committee, on behalf of the relevant regional council or the Auckland Council, must—
 
 - (a) forward copies of the report to—
   - (i) the Secretary; and
@@ -3557,6 +3649,9 @@ As soon as practicable after it has approved a regional land transport strategy,
 <details><summary>Amendment history</summary>
 
 - Section 83: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 83(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 83(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 83(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -4067,7 +4162,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (7) Subsection (6) does not limit the ability of the Agency to take similar action in respect of any other population group.
 
-(8) Before making a recommendation under subsection (1), the Agency must consult with any regional council or territorial authority that may be affected by the proposed declaration or revocation.
+(8) Before making a recommendation under subsection (1), the Agency must consult with any regional council or territorial authority that may be affected by the proposed declaration or revocation and, if the road concerned is within Auckland, the Agency must also consult Auckland Transport.
 
 (9) A declaration, variation, or revocation made under this section comes into force on a date to be specified in the relevant *Gazette* notice.
 
@@ -4076,6 +4171,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 103: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 103(8): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -4156,22 +4252,22 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (10) If a regional transport committee is established under subsection (9), any reference in [Part 2](#DLM227127) to a regional council is to be read as a reference to each of the regional councils that have established the committee.
 
-(11) If the area of a territorial authority (other than a territorial authority in the Auckland Region) falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
+(11) If the area of a territorial authority falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
 
 (12) If subsection (11) applies, and a territorial authority fails to decide to join a regional transport committee, the Minister must direct the territorial authority to be represented by a particular regional transport committee.
 
 (13) If subsection (11) applies, the regional land transport programme and regional land transport strategy prepared by the regional transport committee that it joins applies to the entire area of the territorial authority.
 
-(14) For the purposes of subsection (11), **region**—
+(14) For the purposes of subsection (11), **region** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
-- (a) has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but
-- (b) means, in relation to Auckland, the Auckland Region as defined in the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md).
-
-(15) Nothing in this section or in [sections 106](#DLM228060) and [107](#DLM228061) applies to the Auckland Regional Council or to Auckland's regional transport committee.
+(15) Nothing in this section applies to the Auckland Council or Auckland.
 
 <details><summary>Amendment history</summary>
 
 - Section 105: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(11): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(14): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(15): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -4186,11 +4282,12 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (c) a regional fuel tax scheme for its region if the regional transport committee decides to recommend a scheme; and
 - (d) to provide the regional council with any advice and assistance the regional council may request in relation to its transport responsibilities.
 
-(2) Each regional transport committee and ARTA must adopt a policy that determines significance in respect of variations made to regional land transport programmes and regional land transport strategies under [sections 18D](#DLM1471088) and [81](#DLM228019) (as the case may require).
+(2) Each regional transport committee and, in the case of Auckland, the Auckland Council and Auckland Transport must adopt a policy that determines significance in respect of variations made to regional land transport programmes and regional land transport strategies under [sections 18D](#DLM1471088) and [81](#DLM228019) (as the case may require).
 
 <details><summary>Amendment history</summary>
 
 - Section 106: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 106(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -4234,9 +4331,9 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (a) the *Gazette*; and
 - (b) 1 or more daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Tauranga, Hawke's Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill.
 
-(3) Subsection (4) applies if a regional council, ARTA, or the Auckland regional transport committee is required under this Act to make a document publicly available.
+(3) Subsection (4) applies if a regional council or Auckland Transport is required under this Act to make a document publicly available.
 
-(4) If this subsection applies, the relevant regional council, ARTA, or the Auckland regional transport committee (as the case may be) must give notice in the relevant local and regional newspapers.
+(4) If this subsection applies, the relevant regional council or Auckland Transport must give notice in the relevant local and regional newspapers.
 
 (5) A notice given under subsection (2) or (4) must state—
 
@@ -4256,6 +4353,8 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 108: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 108(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -4406,236 +4505,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7: added, on 1 August 2008, by [section 46](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313612) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 7: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
-
-<a id="DLM1474987"></a>
-
-#### 1 Overview of Auckland’s regional land transport strategy
-
-(1) Auckland’s regional land transport strategy, which is prepared by the Auckland regional transport committee on behalf of the Auckland Regional Council every 6 financial years and covers a period of at least 30 financial years, enables the Auckland Regional Council to provide guidance on the land transport outcomes sought by the Auckland Region.
-
-(2) This clause is intended by way of explanation only, and if this clause is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
-
-<a id="DLM1474988"></a>
-
-#### 2 Responsibility for preparing and approving Auckland’s regional land transport strategy
-
-(1) At least once in every 6 financial years, the Auckland Regional Council must—
-
-- (a) ensure that the Auckland regional transport committee, which is established under [clause 11](#DLM1474997), prepares, on the regional council’s behalf, a regional land transport strategy for the Auckland Region that covers a period of at least 30 financial years; and
-- (b) after considering the strategy prepared by the regional transport committee, approve Auckland’s regional land transport strategy.
-
-(2) For the purposes of this schedule, that part of the district of the Franklin District Council that is within the region of the Waikato Regional Council is to be treated—
-
-- (a) as not being part of the region of the Waikato Regional Council; but
-- (b) as being part of the region of the Auckland Regional Council.
-
-1998 No 110[s 175(5)](../1998/110-land-transport-act-1998.md#DLM435433)
-
-<a id="DLM1474989"></a>
-
-#### 3 Core requirements for Auckland’s regional land transport strategy
-
-The Auckland regional transport committee must, in preparing Auckland’s regional land transport strategy on behalf of the Auckland Regional Council,—
-
-- (a) be satisfied that Auckland’s regional land transport strategy—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with any—
-    - (A) national land transport strategy; and
-    - (B) relevant national policy statement or relevant regional policy statement or regional plan that is for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (iv) avoids, to the extent reasonable in the circumstances, adverse effects on the environment; and
-- (b) take into account—
-  - (i) the relevant GPS; and
-  - (ii) any national energy efficiency and conservation strategy; and
-  - (iii) any relevant district plans.
-
-1998 No 110 [s 175(2)(e)](../1998/110-land-transport-act-1998.md#DLM435433), (3), (4)
-
-<a id="DLM1474990"></a>
-
-#### 4 Other matters that must be taken into account
-
-When preparing Auckland’s regional land transport strategy on behalf of the Auckland Regional Council, the Auckland regional transport committee must also take into account—
-
-- (a) any guidelines issued by the Minister for regional land transport strategies; and
-- (b) the land transport funding likely to be available within the region during the period covered by the strategy; and
-- (c) the views of affected communities; and
-- (d) the views of land transport network providers; and
-- (e) the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in [clause 3(a)(iv)](#DLM1474989) and paragraph (c); and
-- (f) the need to provide early and full opportunities for persons and organisations listed in [clause 6(1)](#DLM1474992) to contribute to the development of its regional land transport strategy.
-
-1998 No 110 [s 175(2)(b)–(d), (f)–(i), (q)](../1998/110-land-transport-act-1998.md#DLM435433)
-
-<a id="DLM1474991"></a>
-
-#### 5 Contents of Auckland’s regional land transport strategy
-
-(1) Subject to subclause (2), Auckland's land transport strategy must contain the following matters:
-
-- (a) inter-regional and intra-regional transport outcomes relevant to the region; and
-- (b) the strategic options for achieving those outcomes; and
-- (c) an assessment as to how the regional land transport strategy complies with [clauses 3](#DLM1474989) and [4](#DLM1474990); and
-- (d) a statement of any relevant regional economic or land-use considerations, and the likely funding of any land transport infrastructure associated with those considerations; and
-- (e) a demand management strategy; and
-- (f) an assessment of the appropriate role for each land transport mode in the region; and
-- (g) an assessment of the role of education and enforcement in contributing to land transport outcomes; and
-- (h) a statement that identifies any strategic option for which co-operation is required with other regions; and
-- (i) a statement that identifies persons or organisations who should be involved in the further development of strategic options; and
-- (j) measurable targets to be achieved to meet the outcomes of the regional land transport strategy; and
-- (k) a statement provided by an independent auditor of how the process followed by the regional transport committee complied with the requirements of this Act; and
-- (l) a summary of the policy relating to significance adopted by the regional transport committee in the Auckland Region under [clause 11(6)](#DLM1474997).
-
-(2) Despite subclause (1), Auckland’s regional land transport strategy must not—
-
-- (a) include reference to activities or their prioritisation unless those activities have high regional significance; or
-- (b) include any matters other than those specified in subclause (1); and
-- (c) include any regional public transport plan.
-
-1998 No 110 [s 175(2)(j)–(p)](../1998/110-land-transport-act-1998.md#DLM435433); 2004 No 57 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 clause 5(2)(c): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-
-</details>
-
-<a id="DLM1474992"></a>
-
-#### 6 Consultation requirements for preparation of Auckland’s regional land transport strategy
-
-(1) When preparing a proposed regional land transport strategy on behalf of the Auckland Regional Council, the Auckland regional transport committee must consult—
-
-- (a) the approved organisations in the region (which, for the avoidance of doubt, includes ARTA); and
-- (b) the adjoining regional councils and territorial authorities; and
-- (c) the Secretary; and
-- (d) the Agency; and
-- (e) the Commissioner; and
-- (f) the New Zealand Historic Places Trust; and
-- (g) the New Zealand Railways Corporation; and
-- (h) representative groups of land transport users and providers (including representative groups of coastal shipping users and providers); and
-- (i) the Ministry of Health; and
-- (j) the Accident Compensation Corporation; and
-- (k) the district health boards in the region; and
-- (l) affected communities; and
-- (m) Māori of the region; and
-- (n) the public in the region; and
-- (o) every affected approved public organisation in the region.
-
-(2) In carrying out the consultation required by subclause (1), the Auckland regional transport committee must—
-
-- (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
-
-(3) The Auckland regional transport committee complies with subclause (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Auckland Regional Council’s consultation on its long-term council community plan or its annual plan under the[Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
-
-(4) When preparing a regional land transport strategy, the Auckland regional transport committee may require from any territorial authority within its region such information as the committee considers it requires in order to properly perform its functions under this Act in relation to that strategy, and the territorial authority must promptly comply with that requirement.
-
-1998 No 110 [s 179](../1998/110-land-transport-act-1998.md#DLM435448)
-
-<a id="DLM1474993"></a>
-
-#### 7 Availability of Auckland’s regional land transport strategy
-
-As soon as practicable after it has approved Auckland’s regional land transport strategy, the Auckland Regional Council must—
-
-- (a) forward copies of it to—
-  - (i) the Secretary; and
-  - (ii) the Agency; and
-  - (iii) the Commissioner; and
-  - (iv) the approved organisations in the region; and
-- (b) make it publicly available in accordance with [section 108](#DLM228062).
-
-1998 No 110 [s 177](../1998/110-land-transport-act-1998.md#DLM435439)
-
-<a id="DLM1474994"></a>
-
-#### 8 Variation of regional land transport strategy
-
-(1) The Auckland Regional Council may vary Auckland’s regional land transport strategy at any time.
-
-(2) The provisions of this schedule that apply to the preparation and approval of Auckland’s regional land transport strategy apply, with the necessary modifications, to a variation of Auckland’s regional land transport strategy.
-
-(3) A variation forms part of the Auckland regional land transport strategy that it varies.
-
-(4) Subclause (2) does not apply to any variations that are not significant.
-
-(5) The Auckland Regional Council must—
-
-- (a) monitor its regional land transport strategy; and
-- (b) promptly vary its regional land transport strategy if necessary to ensure that it is consistent with the national land transport strategy.
-
-1998 No 110 [s 176](../1998/110-land-transport-act-1998.md#DLM435436)
-
-<a id="DLM1474995"></a>
-
-#### 9 Effect of Auckland’s regional land transport strategy
-
-(1) The Secretary must ensure that the actions of the Ministry take into account Auckland’s regional land transport strategy.
-
-(2) In exercising its powers or performing its functions and duties, the Agency must ensure that it takes into account Auckland’s regional land transport strategy.
-
-(3) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising or performing his or her functions, duties, and powers he or she takes into account Auckland’s regional land transport strategies.
-
-1998 No 110 [s 181](../1998/110-land-transport-act-1998.md#DLM435452)
-
-<a id="DLM1474996"></a>
-
-#### 10 Three-year reports on regional land transport strategy
-
-(1) Every 3 financial years, the Auckland regional transport committee must prepare a progress report on the implementation of the Auckland regional land transport strategy in place during the previous 3 financial years.
-
-(2) The Secretary, the Agency, the Commissioner, and approved organisations in the region must supply to the regional transport committee such information within its or his or her possession or control as may be reasonably requested by the Auckland regional transport committee for the purposes of preparing its progress report.
-
-(3) Within 3 months after the close of the third financial year to which its 3-year report relates, the Auckland regional transport committee on behalf of the Auckland Regional Council must—
-
-- (a) forward copies of the report to—
-  - (i) the Secretary; and
-  - (ii) the Agency; and
-  - (iii) the Commissioner; and
-  - (iv) approved organisations in the region; and
-- (b) make a copy of the report publicly available in accordance with [section 108](#DLM228062).
-
-1998 No 110 [s 182](../1998/110-land-transport-act-1998.md#DLM435455)
-
-<a id="DLM1474997"></a>
-
-#### 11 Regional transport committee
-
-(1) The Auckland Regional Council must establish a regional transport committee under this clause for the Auckland Region.
-
-(2) The Auckland regional transport committee consists of suitable persons appointed by the Auckland Regional Council to represent—
-
-- (a) the objectives of economic development, safety and personal security, public health, access and mobility, and environmental sustainability; and
-- (b) cultural interests; and
-- (c) the Auckland Regional Council; and
-- (d) other territorial authorities in the region; and
-- (e) the Agency.
-
-(3) The Auckland Regional Council must appoint a sufficient number of persons to enable all of the objectives specified in subclause (2)(a) to be adequately represented.
-
-(4) A person appointed with respect to subclause (2)(a) or (b)—
-
-- (a) must be from the wider regional community; and
-- (b) must not be a representative of the Auckland Regional Council, any other territorial authority in the Auckland Region, or the Agency.
-
-(5) The functions of the regional transport committee in the Auckland Region are to—
-
-- (a) prepare a regional land transport strategy for the Auckland Region for approval by the Auckland Regional Council, and to prepare any variations to, and reports on, the strategy:
-- (b) carry out the responsibilities of the committee set out in [section 65E(3)](#DLM1472472) and (4) in respect of the regional fuel tax scheme for the Auckland Region.
-
-(6) The regional transport committee in the Auckland Region must adopt a policy that determines significance in respect of variations made to regional land transport strategies under [clause 8](#DLM1474994).
-
-(7) The provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) concerning the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the Auckland regional transport committee.
-
-1998 No 110 [s 178](../1998/110-land-transport-act-1998.md#DLM435441)
 
 **Land Transport Management Amendment Act 2008**
 
@@ -5346,9 +5218,9 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5358,7 +5230,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5386,6 +5258,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
