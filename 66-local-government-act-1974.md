@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 8 November 1974
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Department of Internal Affairs.
+This Act is administered by the Department of Internal Affairs.
 
 An Act to consolidate and amend the law relating to the reorganisation of the districts and functions of local authorities, to make better provision for the administration of those functions which can most effectively be carried out on a regional basis, and to make provision for the establishment of united councils, regional councils, district councils, district community councils, and community councils, and to consolidate and amend the Municipal Corporations Act 1954, the Counties Act 1956, the Local Authorities (Petroleum Tax) Act 1970, and provisions of other Acts of the Parliament of New Zealand relating to the powers and functions of regional councils, united councils, and territorial local authorities
 
@@ -1828,88 +1828,59 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 ### Auckland regional growth strategy
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM416613"></a>
 
 #### 37SE Auckland regional growth strategy
 
-(1) The Auckland Regional Council must prepare and adopt a regional growth strategy for its region.
-
-(2) The objective of the strategy for the Auckland Region will be to ensure growth is accommodated in a way that meets the best interests of the inhabitants of the Auckland Region.
-
-(3) The regional growth strategy prepared under this section may include (but need not be limited to)—
-
-- (a) identification of the anticipated and preferred locations of growth within the Auckland Region:
-- (b) a statement of key values for considering growth issues:
-- (c) information about future growth to assist regional providers of infrastructure to plan to meet future requirements:
-- (d) such other matters as are considered appropriate.
-
-(4) A regional growth strategy must not be inconsistent with any regional policy statement that is for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any proposed regional policy statement under that Act.
-
-(5) The Auckland Regional Council may amend the regional growth strategy from time to time to reflect any significant change in the circumstances that existed when the strategy was prepared or was last amended.
-
 <details><summary>Amendment history</summary>
 
-- Section 37SE and the heading “Auckland Regional Growth Strategy” were inserted, as from 30 July 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
+- Section 37SE: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM416615"></a>
 
 #### 37SF Copies of regional growth strategy
 
-The Auckland Regional Council, once a regional growth strategy, or any amendment to a regional growth strategy, has been adopted by it,—
-
-- (a) must make that strategy or amendment available for public inspection at the offices of the Auckland Regional Council and at such other places as the Regional Council appoints in the area to which the strategy or amendment applies; and
-- (b) must make copies of that strategy or amendment available to the public—
-  - (i) free of charge; or
-  - (ii) at a reasonable charge; and
-- (c) must, within 20 working days after approving that strategy or amendment, send copies of that strategy or amendment to the Auckland Regional Transport Authority (as established by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004), Auckland Regional Holdings (as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004),) and each territorial authority in the Auckland Region.
-
 <details><summary>Amendment history</summary>
 
-- Sections 37SF to 37SH were inserted, as from 30 July 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
-- Paragraph (c) was amended, as from 1 July 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) Local Government (Auckland) Amendment Act 2004 (2004 No 57) by substituting the words “the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004), Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004),” for the words “Infrastructure Auckland (as established by section 707ZZJ)”.
+- Section 37SF: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM416618"></a>
 
 #### 37SG Regional growth forum
 
-(1) The Auckland Regional Council must establish a regional growth forum under this section for its region.
-
-(2) The regional growth forum is to consist of such persons as may from time to time be appointed by the Auckland Regional Council, and, in making such appointments, the Auckland Regional Council may appoint such persons as it considers to be suitable.
-
-(3) The persons appointed under subsection (2) must include (but are not to be limited to) representatives of—
-
-- (a) the Auckland Regional Council:
-- (b) all of the territorial authorities wholly or partly within the region.
-
-(4) The function of the regional growth forum is to advise on and approve the regional growth strategy prepared under [section 37SE](#DLM416613) and any amendment to that strategy before any such strategy or amendment is adopted by the Auckland Regional Council.
-
-(5) The provisions of this Act and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) relating to the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the regional growth forum.
-
 <details><summary>Amendment history</summary>
 
-- Sections 37SF to 37SH were inserted, as from 30 July 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
+- Section 37SG: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM416620"></a>
 
 #### 37SH Consultation
 
-(1) The preparation and adoption of the regional growth strategy or any amendment to that strategy, must be carried out by the Auckland Regional Council in accordance with the special consultative procedure.
-
-(2) The Auckland Regional Council may require from any territorial authority within its region such information as the Auckland Regional Council considers it requires in order to properly perform its functions under this Act in relation to that strategy; and the territorial authority must supply promptly the information required.
-
-(3) Anything done by the Auckland Regional Council before the commencement of the [Local Government Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) in relation to the preparation of the regional growth strategy (including, but not limited to, the public release of a draft regional growth strategy in July 1998) which, if it had been done after the commencement of that Act, would have been done in accordance with [section 37SE](#DLM416613) and the special consultative procedure, is to be treated as if it had been done in accordance with that section and procedure.
-
 <details><summary>Amendment history</summary>
 
-- Sections 37SF to 37SH were inserted, as from 30 July 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89).
+- Section 37SH: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM416622"></a>
 
@@ -20733,7 +20704,7 @@ A regional council is entitled to retain all infringement fees received by it in
 
 <details><summary>Amendment history</summary>
 
-- Part 44A (comprising sections 707A to 707M) was inserted, as from 9 November 1986, by [section 3(1)](../1986/24-local-government-amendment-act-no-2-1986.md#DLM92860) Local Government Amendment Act (No 2) 1986 (1986 No 24).
+- Part 44A: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -20741,25 +20712,13 @@ A regional council is entitled to retain all infringement fees received by it in
 
 #### 707A Application of provisions to Auckland Regional Council
 
-(1) Except as provided in subsection (2), in the event of any inconsistency between any provision of this Act and any provision of—
-
-- (a) the [Auckland Regional Authority Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/18-auckland-regional-authority-act-1963.md); or
-- (b) the [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md); or
-- (c) the Auckland Transport Board Act 1928; or
-- (d) any local Act applying specifically to the Auckland Region or the Auckland Regional Council; or
-- (e) any Act or instrument pursuant to or by which the Auckland Regional Council has been appointed to be a refuse disposal authority,—
-
-the provision of the Act or instrument specified in paragraphs (a) to (e) shall prevail over the inconsistent provision of this Act.
-
-(2) Nothing in subsection (1) shall derogate from any provision of [Part 2BC](#DLM417217) or [Part 44C](#DLM424796)in its application to the Auckland Region or the Auckland Regional Council or from any Order in Council under Part 2BC applying to that region or that Council.
-
 <details><summary>Amendment history</summary>
 
-- Part 44A (comprising sections 707A to 707M) was inserted, as from 9 November 1986, by [section 3(1)](../1986/24-local-government-amendment-act-no-2-1986.md#DLM92860) Local Government Amendment Act (No 2) 1986 (1986 No 24).
-- Section 707A was substituted, as from 1 July 1992, by [section 67(1)](../1992/42-local-government-amendment-act-1992.md#DLM261841) Local Government Amendment Act 1992 (1992 No 42).
-- Subsection (2) was amended, as from 1 October 1998, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89) by substituting the expression “Part 44C” for the expression “Part 44B”.
+- Section 707A: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM424337"></a>
 
@@ -20767,7 +20726,7 @@ the provision of the Act or instrument specified in paragraphs (a) to (e) shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 707AA was amended, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- Section 707AA: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -22106,128 +22065,25 @@ the provision of the Act or instrument specified in paragraphs (a) to (e) shall 
 
 #### 707ZZZR Vesting of shares in Watercare Services Limited
 
-(1) On 1 October 1998, all the shares in the capital of Watercare Services Limited are divided between the territorial authorities specified in subsection (3) and each of those territorial authorities becomes the owner of the number of shares specified opposite its name in that subsection.
-
-(2) On 1 October 1998, the number of shares in the capital of Watercare Services Limited that is specified in subsection (3) opposite the name of a territorial authority are, by this section, vested in that territorial authority.
-
-(3) The territorial authorities between which the shares are divided by subsection (1) and the number of shares of which each of those territorial authorities becomes the owner under subsection (1) are as follows:
-
-|  |  |
-| --- | --- |
-| **Name of Territorial Authority** | **Number of Shares in Watercare Services Limited** |
-| Auckland City Council | 108 551 635 |
-| Manukau City Council | 65 481 895 |
-| North Shore City Council | 29 988 909 |
-| Papakura District Council | 9 667 225 |
-| Rodney District Council | 3 602 651 |
-| Waitakere City Council | 43 400 849 |
-
-(4) Any shares issued by Watercare Services Limited after the commencement of the [Local Government Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) must be issued to the territorial authorities specified in subsection (3), and must be issued so that their shareholdings are in the same proportions as the shareholdings specified in that subsection.
-
-(5) Each territorial authority that, under subsection (1), becomes the owner of shares in Watercare Services Limited—
-
-- (a) must retain not only those shares but also any other shares in Watercare Services Limited that are held by that territorial authority in the future; and
-- (b) must ensure that Watercare Services Limited does not dispose of its undertaking or any material part or parts thereof which is or are necessary to the conduct of its business; and
-- (c) must, in its capacity as the owner of shares in Watercare Services Limited, act in the best interests of the inhabitants of the Auckland Region.
-
-(6) No person who is a member or employee of a local authority may hold office as a director of Watercare Services Limited.
-
-(7) The shareholders of Watercare Services Limited must, not later than 30 September 1998, enter into an agreement—
-
-- (a) specifying an objective process to be used by them in selecting persons for appointment as directors of Watercare Services Limited; and
-- (b) requiring persons appointed as directors of Watercare Services Limited to be both—
-  - (i) persons who, together, have relevant knowledge and experience of water and wastewater management in New Zealand; and
-  - (ii) persons who, in the opinion of the shareholders, will assist Watercare Services Limited to achieve its principal objective; and
-- (c) specifying the process for determining the terms of office and remuneration of the directors of Watercare Services Limited and the matters to be taken into account in that process; and
-- (d) specifying how shareholders will approve—
-  - (i) the statement of corporate intent of Watercare Services Limited; and
-  - (ii) any major acquisitions by Watercare Services Limited; and
-  - (iii) the distribution of surpluses by Watercare Services Limited to its customers.
-
-(8) For the purposes of subsection (7)(a), the objective process must involve—
-
-- (a) the preparation and publication of a job description; and
-- (b) an advertised recruitment process.
-
-(9) An agreement under subsection (7), and any amendment to it, has no effect until approved by the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89). *See* [section 707ZZH](#DLM424799) as to that Part coming into force as from 1 October 1998. [Sections 707ZZS to 707ZZZA](#DLM424837), [707ZZZL(4)](#DLM425000), and [707ZZZR(4)](#DLM425021) came into force as from 30 July 1998.
+- Section 707ZZZR: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM425024"></a>
 
 #### 707ZZZS Water services
 
-(1) Notwithstanding anything in this Act or any other Act, Watercare Services Limited—
-
-- (a) must manage its business efficiently with a view to maintaining prices for water and wastewater services at the minimum levels consistent with the effective conduct of that business and the maintenance of the long-term integrity of its assets:
-- (b) may, in accordance with its current statement of corporate intent, fund its business requirements—
-  - (i) by including the cost of its business requirements in its prices and charges for any relevant services; or
-  - (ii) notwithstanding paragraph (e), by borrowing or by entering into any financial instrument, financial arrangement, or financial transaction of a debt-raising nature; or
-  - (iii) by using any or all of the methods described in subparagraphs (i) and (ii):
-- (c) subject to subsection (2), must not pay any dividend or distribute any surplus in any way, directly or indirectly, to its owners or any shareholder:
-- (d) subject to subsection (2), must decide promptly in respect of any year in which a surplus arises, whether or not to return that surplus to its customers and, if it is to do so, to determine and implement the method by which that surplus may be returned, whether by way of rebate, discount, price adjustment calculated by reference to prior or future charges to those customers, or otherwise:
-- (e) is limited to the performance of functions, and the conduct of business, in relation to waterworks, bulk water-supply, sewerage, and the treatment and disposal of sewage and trade wastes, but has authority to exercise—
-  - (i) such powers ancillary to those functions as were, immediately before the commencement of [section 68](../1992/42-local-government-amendment-act-1992.md#DLM261842) of the Local Government Amendment Act 1992, powers that could have been exercised by the Auckland Regional Council in relation to the water services assets; and
-  - (ii) such powers as it agrees, with all territorial authorities in the Auckland Region, to perform for those territorial authorities or in conjunction with them:
-- (ea) subject to subsection (2A), may, at the request of any territorial authority that holds shares in Watercare Services Limited, operate, repair, and maintain waterworks necessary to distribute water to consumers within such area within that territorial authority's district, and on such terms and conditions, as it agrees with that territorial authority:
-- (f) is entitled to—
-  - (i) apply the provisions of the Auckland Regional Council Trade Waste Bylaw 1991; and
-  - (ii) exercise the powers under the [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) that relate directly to the water services assets, as if it were and always had been the Auckland Regional Council,—
-
-  until the close of 30 June 1999 or such later date as the Governor-General may, by Order in Council, specify from time to time:
-
-- (g) is not required to comply with [section 594T(f)](#DLM422597) but must instead specify the means by which any residual surplus is to be returned to its customers:
-- (h) is not required to comply with [section 594Z(5)(b)](#DLM422616):
-- (i) must, in its financial statements, identify clearly and separately—
-  - (i) the financial position of its waterworks and bulk water-supply activities; and
-  - (ii) the financial position of its activities in relation to sewerage and the collection, treatment, and disposal of sewage and trade wastes:
-- (j) must ensure that its water and drainage services are costed and priced separately:
-- (k) must, at least 4 months before the end of each financial year, prepare and supply to each shareholder an indicative asset management plan for the next financial year, which asset management plan must describe the projected condition of its significant assets at the commencement of that year and outline the rationale for and nature, extent, and estimated costs of its proposed activities in respect of—
-  - (i) the maintenance and repair of existing assets; and
-  - (ii) the renewal of existing assets; and
-  - (iii) the upgrading or extension of the performance or capacity of existing assets; and
-  - (iv) the acquisition or construction of new assets:
-- (l) must, at least 4 months before the end of each financial year, prepare and supply to each shareholder, after undertaking a comparative assessment of different funding options, an indicative funding plan for the next financial year, which funding plan must identify for the next financial year the nature and scope of the activities proposed to be undertaken (including, but not limited to, operational requirements, renewals, and significant new projects), and its planned funding requirements and funding sources, showing—
-  - (i) how the prices and charges proposed in the plan have been calculated:
-  - (ii) a summary of the results of the comparative assessment of different funding options:
-  - (iii) an appropriate debt to equity ratio:
-  - (iv) how any surplus from the previous financial year is proposed to be applied, or any deficit from the previous financial year is proposed to be managed:
-- (m) must, in preparing its draft statement of corporate intent under [section 594S](#DLM422594),—
-  - (i) consider any written submissions made by shareholders on the asset management plan prepared under paragraph (k) or the funding plan prepared under paragraph (l) within 40 working days of the supply of that plan; and
-  - (ii) include in that draft statement of corporate intent a summary of its proposals in respect of the matters dealt with in the plans referred to in subparagraph (i):
-- (n) must include in the statement of corporate intent completed under [section 594U](#DLM422600) its decisions in respect of the matters dealt with in the plans referred to in paragraph (m)(i):
-- (o) must give written notice to all shareholders of any proposed modifications of its then current statement of corporate intent and consider comments on the proposed modifications made by any of them.
-
-(2) Nothing in subsection (1)(c) or (d)—
-
-- (a) limits the right of any person who is both a customer and a shareholder to participate in any surplus returned to customers pursuant to subsection (1)(d):
-- (b) prevents Watercare Services Limited from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
-
-(2A) Watercare Services Limited may only enter into an agreement under subsection (1)(ea) if that agreement is supported by territorial authorities that hold 75% or more of the shares in Watercare Services Limited.
-
-(3) Watercare Services Limited is deemed to be a local authority for the purposes of [Parts 1 to 6](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122284) and [Part 8](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123611) of the Local Government Official Information and Meetings Act 1987.
-
-(4) [Parts 1 to 6](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122284) and [Part 8](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123611) of the Local Government Official Information and Meetings Act 1987 apply, for the purposes of subsection (3), with all necessary modifications and as if—
-
-- (a) every reference to a local authority were a reference to Watercare Services Limited; and
-- (b) every reference to a member of a local authority were a reference to a director of Watercare Services Limited; and
-- (c) every reference to the principal administrative officer of a local authority were a reference to the chief executive of Watercare Services Limited.
-
-(5) Notwithstanding [section 594ZP](#DLM422676), a shareholder may give a guarantee, indemnity, or security in respect of the performance of any obligation by Watercare Services Limited.
-
 <details><summary>Amendment history</summary>
 
-- Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89). *See* [section 707ZZH](#DLM424799) as to that Part coming into force as from 1 October 1998. [Sections 707ZZS to 707ZZZA](#DLM424837), [707ZZZL(4)](#DLM425000), and [707ZZZR(4)](#DLM425021) came into force as from 30 July 1998.
-- Subsection (1)(ea) was inserted, as from 1 July 2002, by [section 263(1)](../2002/84-local-government-act-2002.md#DLM174089) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
-- Section 707ZZZS(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(b) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (2A) was inserted, as from 1 July 2002, by [section 263(2)](../2002/84-local-government-act-2002.md#DLM174089) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- Section 707ZZZS: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM425029"></a>
 
@@ -22245,13 +22101,13 @@ the provision of the Act or instrument specified in paragraphs (a) to (e) shall 
 
 #### 707ZZZU Expiry
 
-[Section 707ZZZT](#DLM425029) expires and is repealed on the close of 31 March 2007.
-
 <details><summary>Amendment history</summary>
 
-- Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89). *See* [section 707ZZH](#DLM424799) as to that Part coming into force as from 1 October 1998. [Sections 707ZZS to 707ZZZA](#DLM424837), [707ZZZL(4)](#DLM425000), and [707ZZZR(4)](#DLM425021) came into force as from 30 July 1998.
+- Section 707ZZZU: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
+
+*\[Repealed\]*
 
 ### Dissolution of regional treasury management limited
 
@@ -23003,7 +22859,7 @@ the provision of the Act or instrument specified in paragraphs (a) to (e) shall 
 | **Tax area** | **Component districts (“(D)” indicates the distribution authority)** |
 | --- | --- |
 | 1. Northland | Far North District<br>Whangarei District (D)<br>Kaipara District |
-| 2. Auckland | Rodney District<br>Waitakere City<br>North Shore City<br>Auckland City (D)<br>Manukau City<br>Papakura District<br>Franklin District |
+| 2. Auckland | Auckland |
 | 3. Waikato–Coromandel | Waikato District<br>Hamilton City (D)<br>Thames-Coromandel District<br>Hauraki District<br>Matamata-Piako District<br>South Waikato District<br>Waipa District |
 | 4. Bay of Plenty | Western Bay of Plenty District<br>Tauranga District<br>Rotorua District (D)<br>Whakatane District<br>Kawerau District<br>Opotiki District<br>Taupo District |
 | 5. King Country | Otorohanga District (D)<br>Waitomo District<br>Ruapehu District |
@@ -23023,6 +22879,12 @@ the provision of the Act or instrument specified in paragraphs (a) to (e) shall 
 | 19. Coastal Otago | Waitaki District<br>Dunedin City (D)<br>Clutha District |
 | 20. Central Otago | Central Otago District (D)<br>Queenstown-Lakes District |
 | 21. Southland | Southland District<br>Invercargill City (D)<br>Gore District. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 item 2: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM425586"></a>
 
@@ -23575,15 +23437,17 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Act as at 6 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [section 27](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924944)
 
