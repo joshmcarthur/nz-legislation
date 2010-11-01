@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 November 2010
 
 **Assent:** 23 June 1998
 
@@ -123,28 +123,28 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **annual value**: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **annual value** paragraph (a): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **annual value** paragraph (b): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **district**: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **equalisation adjustment**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **equalisation certificate**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **general revaluation**: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **improvements**: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **improvements** paragraph (a): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **local authority**: substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **occupier**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **owner**: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **ratepayer**: inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **rates**: substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **rates-postponement value**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **rating unit**: inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **annual value**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **annual value** paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **annual value** paragraph (b): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **district**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **equalisation adjustment**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **equalisation certificate**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **general revaluation**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **improvements**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **improvements** paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **local authority**: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **occupier**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **owner**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **ratepayer**: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **rates**: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **rates-postponement value**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **rating unit**: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **special purpose authority**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **special rateable value**: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **special purpose authority**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **special rateable value**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **valuation services** paragraph (a)(i): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 **valuation services** paragraph (a)(iii): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **valuation services** paragraph (a)(i): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **valuation services** paragraph (a)(iii): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -181,7 +181,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2)(a): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 4(2)(a): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -224,10 +224,10 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(c): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 5(1)(ca): inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 5(1)(e): repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 5(1)(f): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(c): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(ca): inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(e): repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -245,7 +245,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5A: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -277,7 +277,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 5B: inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5B: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -322,7 +322,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 5C: inserted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5C: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -336,7 +336,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 6: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 6: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -358,8 +358,8 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 7(4): repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 7(2): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 7(4): repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -387,7 +387,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 9(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -413,7 +413,7 @@ A territorial authority must supply to the Valuer-General, within the time requi
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 11(2): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -434,7 +434,7 @@ A territorial authority must supply to the Valuer-General, within the time requi
 
 <details><summary>Amendment history</summary>
 
-- Section 12(3): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 12(3): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -451,8 +451,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 13: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 13(b): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 13: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 13(b): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -478,10 +478,10 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 14(2): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 14(2)(b): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 14(3): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(2): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(2)(b): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(3): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -500,7 +500,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 15: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -525,8 +525,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 16(4): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 16(1): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 16(4): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -543,7 +543,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 17: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -551,7 +551,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Heading: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -561,7 +561,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 18: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 18: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -573,7 +573,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 19: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 19: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -597,8 +597,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 20(2): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 20(3): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 20(2): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 20(3): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -615,8 +615,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 21(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 21(2): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 21(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 21(2): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -626,7 +626,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 22: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 22: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -638,7 +638,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 23: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 23: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -650,7 +650,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 24: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 24: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -662,7 +662,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 25: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 25: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -674,7 +674,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 26: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 26: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -686,7 +686,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 27: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 27: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -698,7 +698,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 28: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 28: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -710,7 +710,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 29: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 29: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -722,7 +722,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 30: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 30: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -734,7 +734,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 31: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 31: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -756,8 +756,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 32 heading: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 32(1): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 32 heading: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 32(1): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -773,8 +773,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 33(3): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 33(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 33(3): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -800,7 +800,7 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 34(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 34(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -827,8 +827,8 @@ A territorial authority must give to the owner of each rating unit and ratepayer
 
 <details><summary>Amendment history</summary>
 
-- Section 35(2): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 35(3)(a): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 35(2): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 35(3)(a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -846,7 +846,7 @@ Any affected person (including the territorial authority) who is dissatisfied wi
 
 <details><summary>Amendment history</summary>
 
-- Section 36(c): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 36(c): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -870,8 +870,8 @@ Any affected person (including the territorial authority) who is dissatisfied wi
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(b)(ii): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 37(2)(b)(iii): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 37(2)(b)(ii): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 37(2)(b)(iii): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -917,8 +917,8 @@ Except in any case where there is an appeal lodged against a Tribunal's decision
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 40(2): repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 40(1): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 40(2): repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -940,7 +940,7 @@ Except in any case where there is an appeal lodged against a Tribunal's decision
 
 <details><summary>Amendment history</summary>
 
-- Section 41(3): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 41(3): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -984,8 +984,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 43(3) formula item c: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 43(5): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 43(3) formula item c: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 43(5): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -995,7 +995,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 44: repealed, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 44: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -1065,11 +1065,11 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 46(3): substituted, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 46(4): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 46(5): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 46(6): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 46(7): added, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 46(3): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 46(4): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 46(5): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 46(6): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 46(7): added (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -1135,7 +1135,7 @@ Nothing in the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
 <details><summary>Amendment history</summary>
 
-- Section 51: amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 51: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -1167,7 +1167,7 @@ Nothing in the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
 <details><summary>Amendment history</summary>
 
-- Section 52(1)(f): amended, on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 52(1)(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -1265,10 +1265,16 @@ The repeal of the Valuation of Land Amendment Act (No 2) 1970 by [section 53](#D
 
 (2) Subsection (1) does not apply to—
 
-- (a) any territorial authority if and to the extent that it is exempted from that subsection by the Valuer-General by notice in the *Gazette* made under [section 61](#DLM427726):
-- (b) the Auckland City Council.
+- (a) any territorial authority if and to the extent that it is exempted from that subsection by the Valuer-General by notice in the *Gazette* made under [section 61](#DLM427726).
+- (b) *\[Repealed\]*
 
 (3) For such time as a territorial authority is required to use the valuation services of Valuation New Zealand Limited under subsection (1), the date as at which a general revaluation of its district valuation roll must be undertaken is 1 September or such other date as the Valuer-General determines.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(b): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM427726"></a>
 
@@ -1276,10 +1282,7 @@ The repeal of the Valuation of Land Amendment Act (No 2) 1970 by [section 53](#D
 
 (1) The Valuer-General and the New Zealand Local Government Association Incorporated may from time to time consult with each other and agree on how many and which territorial authorities are to be exempt from the requirements of [section 60(1)](#DLM427725).
 
-(2) The number of such exemptions—
-
-- (a) is to be not fewer than 2 (in addition to the Auckland City Council), for territorial authorities whose next general revaluation is required to involve revaluations as at 1 September 1999:
-- (b) is to be not fewer than 6 (in addition to the Auckland City Council), for territorial authorities whose next general revaluation is required to involve revaluations as at 1 September 2000.
+(2) *\[Repealed\]*
 
 (3) If the Valuer-General and the Association cannot agree by 1 July in the relevant year as to the number and identity of territorial authorities to be exempt from [section 60(1)](#DLM427725), those questions are to be decided by the Valuer-General.
 
@@ -1290,6 +1293,12 @@ The repeal of the Valuation of Land Amendment Act (No 2) 1970 by [section 53](#D
 - (c) any other details relating to the exemption.
 
 (5) Any exemption under this section may exclude from its ambit matters (including the undertaking and completion of objections) relating to valuation services that relate back to valuations made pursuant to an earlier contract between Valuation New Zealand Limited and the relevant territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM427727"></a>
 
@@ -1599,7 +1608,7 @@ This Act is the Local Government (Rating) Act 2002.
 
 ### 1 General
 
-This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1639,6 +1648,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
