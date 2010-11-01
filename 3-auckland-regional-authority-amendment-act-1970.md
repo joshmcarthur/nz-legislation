@@ -9,9 +9,21 @@ assent: "1970-08-07"
 
 # Auckland Regional Authority Amendment Act 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/local/1970/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1970/3-auckland-regional-authority-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/local/1970/3/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 7 August 1970
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Regional Authority Amendment Act 1970: repealed, on 1 November 2010, pursuant to [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to amend the [Auckland Regional Authority Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/18-auckland-regional-authority-act-1963.md)
 
@@ -174,3 +186,19 @@ Whereas by subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (3) The debentures which the Authority is deemed to have issued and given in pursuance of subsection [(1)](#DLM66781) or subsection [(2)](#DLM66781) of this section shall, in addition, be deemed to secure to the Council payment of all interest accruing after the dates mentioned in such subsections under the series of debentures or stock issued by it in respect of the indebtedness referred to therein respectively, and all other money for which the Council is liable thereunder and such debentures which the Authority is deemed to have issued and given as aforesaid shall be deemed to have been issued and given identical in terms with the respective series of debentures or stock issued by the Council to the end and intent that the Council shall be entitled to receive from the Authority by virtue of the debentures which the Authority is deemed to have issued and given as aforesaid, all principal, interest, and other money which the Council is liable to pay in connection with its aforesaid indebtedness at the times, and in the manner, at and in which the Council is liable to pay the same respectively.
 - (4) The provisions of sections 57, 66 to 84, and 122 of the Local Authorities Loans Act 1956 shall not apply to the debentures which the Authority is deemed to have issued and given in pursuance of subsection [(1)](#DLM66781) or subsection [(2)](#DLM66781) of this section, but the remaining provisions of such Act shall where applicable and with any necessary modifications apply to such debentures.
 - (5) Nothing contained or implied in section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/18-auckland-regional-authority-act-1963.md) of the principal Act shall apply to the debentures deemed to have been issued and given pursuant to subsection [(1)](#DLM66781) or subsection [(2)](#DLM66781) of this section.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Regional Authority Amendment Act 1970. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
