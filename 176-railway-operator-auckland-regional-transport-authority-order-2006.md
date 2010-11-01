@@ -10,9 +10,9 @@ gazetted: "2006-07-06"
 
 # Railway Operator (Auckland Regional Transport Authority) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/176/en/2008-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/176-railway-operator-auckland-regional-transport-authority-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/176/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2008
+**Version as at:** 1 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Railway Operator (Auckland Regional Transport Authority) Order 2006 is administered by the Treasury.
+This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Railway Operator (Auckland Regional Transport Authority) Order 2006: revoked, on 1 November 2010, by [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 Pursuant to [section 2(1)](../../../act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -81,7 +87,7 @@ Date of notification in *Gazette*: 6 July 2006.
 
 ### 1 General
 
-This is a reprint of the Railway Operator (Auckland Regional Transport Authority) Order 2006. The reprint incorporates all the amendments to the Railway Operator (Auckland Regional Transport Authority) Order 2006 as at 4 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Railway Operator (Auckland Regional Transport Authority) Order 2006. The reprint incorporates all the amendments to order as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -121,3 +127,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
