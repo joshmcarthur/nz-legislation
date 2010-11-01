@@ -9,13 +9,19 @@ assent: "2008-09-25"
 
 # Public Transport Management Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 25 September 2008
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
 
 <a id="DLM1179942"></a>
 
@@ -67,14 +73,11 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **approved public organisation** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
 
-**ARTA** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
+**Auckland** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-**Auckland region**—
+**Auckland Council** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-- (a) means the Auckland region as defined in the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md); and
-- (b) to avoid doubt, includes all the district of the Franklin District Council
-
-**Auckland Regional Council** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
+**Auckland Transport** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
 **commercial public transport service**—
 
@@ -206,12 +209,10 @@ For the purposes of this Act, unless the context otherwise requires,—
 **regional council** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 and, in relation to this Act,—
 
 - (a) includes—
-  - (i) ARTA, in relation to the Auckland region; and
+  - (i) Auckland Transport, in relation to Auckland; and
   - (ii) any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under this Act; and
   - (iii) a unitary authority; but
-- (b) does not include—
-  - (i) the Auckland Regional Council; and
-  - (ii) the Waikato Regional Council in relation to that part of its region that is within the district of the Franklin District Council
+- (b) does not include the Auckland Council
 
 **regional transport committee** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
 
@@ -262,6 +263,19 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **working day** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **ARTA**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland Council**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland region**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland Regional Council**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **Auckland Transport**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **regional council** paragraph (a)(i): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **regional council** paragraph (b): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1180032"></a>
 
 #### 5 Act binds the Crown
@@ -274,9 +288,16 @@ This Act binds the Crown.
 
 <a id="DLM1180034"></a>
 
-#### 6 Application of certain provisions of Local Government Act 2002 to ARTA
+#### 6 Application of certain provisions of Local Government Act 2002 to Auckland Transport
 
-For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-act-2002.md#DLM172319), [87,](../2002/84-local-government-act-2002.md#DLM172336) and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002 apply, with any necessary modifications, to ARTA as if it were a local authority.
+For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-act-2002.md#DLM172319), [87](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002 apply, with any necessary modifications, to Auckland Transport as if it were a local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 6 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 6: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1180035"></a>
 
@@ -298,11 +319,17 @@ The purpose of a regional public transport plan is to—
 The validity of a regional public transport plan is not affected by—
 
 - (a) the approval or variation of a regional land transport strategy; or
-- (b) a failure by a regional council (or in the case of the Auckland region, the Auckland Regional Council) to approve a regional land transport strategy within the time required by [section 74](../2003/118-land-transport-management-act-2003.md#DLM228004) of the Land Transport Management Act 2003; or
+- (b) a failure by a regional council (or in the case of Auckland, the Auckland Council) to approve a regional land transport strategy within the time required by [section 74](../2003/118-land-transport-management-act-2003.md#DLM228004) of the Land Transport Management Act 2003; or
 - (c) the failure of a regional council to complete the review of the regional public transport plan within the time required by [section 21(1)(b)](#DLM1465953); or
 - (d) the inclusion of any matter that—
   - (i) is not referred to in a regional land transport strategy; and
   - (ii) is not inconsistent with a provision in that strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### General requirements
 
@@ -327,7 +354,13 @@ The validity of a regional public transport plan is not affected by—
 
 (5) A regional council (or a territorial authority to which the responsibility is transferred under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) may not delegate the responsibility for adopting, varying, or renewing a regional public transport plan to a committee or other subordinate decision-making body, or a member or an officer of the council (or territorial authority, as the case may be), or any other person.
 
-(6) If a territorial authority (other than a territorial authority in the Auckland region) has joined a regional transport committee under [section 105(11)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003, the plan applying in the region of the regional transport committee applies to the entire area of the territorial authority.
+(6) If a territorial authority  has joined a regional transport committee under [section 105(11)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003, the plan applying in the region of the regional transport committee applies to the entire area of the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1180040"></a>
 
@@ -396,14 +429,22 @@ The validity of a regional public transport plan is not affected by—
     - (C) the Minister of Education:
     - (D) territorial authorities in the region:
     - (E) the relevant regional transport committee:
-    - (F) in the case of a plan, a variation, or transitional arrangements adopted by ARTA, the Auckland Regional Council; and
+    - (F) in the case of a plan, a variation, or transitional arrangements adopted by Auckland Transport, the Auckland Council; and
   - (ii) ensure that—
     - (A) copies of the plan, variation, or transitional arrangements are kept at the regional council’s principal office and such other places that the regional council appoints and made available for public inspection, free of charge, and for purchase at a reasonable price; and
     - (B) a copy of the plan, variation, or transitional arrangements is made available on the regional council’s Internet site.
 
-(2) A regional council (except ARTA) may publish any of a regional public transport plan, a regional land transport programme and a regional land transport strategy as a single document.
+(2) A regional council (except Auckland Transport) may publish any of a regional public transport plan, a regional land transport programme and a regional land transport strategy as a single document.
 
-(3) ARTA may publish a regional public transport plan and a regional land transport programme as a single document.
+(3) Auckland Transport may publish a regional public transport plan and a regional land transport programme as a single document.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(c)(i)(F): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 11(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 11(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1465945"></a>
 
@@ -520,7 +561,7 @@ The validity of a regional public transport plan is not affected by—
 - (a) to the regional council's professional advisers; or
 - (b) to those persons and organisations engaged by the regional council to carry out public transport planning, contracting, or monitoring; or
 - (c) to the Agency, in accordance with [section 22](#DLM1465954); or
-- (d) in the case of the Auckland region, to the Auckland Regional Council, in accordance with [section 22](#DLM1465954); or
+- (d) in the case of Auckland, to the Auckland Council, in accordance with [section 22](#DLM1465954); or
 - (e) subject to subsection (4), in response to a request made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); or
 - (f) where the information was provided to the regional council 5 years or more before the date of the disclosure; or
 - (g) where—
@@ -532,6 +573,12 @@ The validity of a regional public transport plan is not affected by—
 - (a) the regional council must make all reasonable efforts to notify immediately the person who provided the information to the regional council that a request to release the information has been received; and
 - (b) the person must, within 10 working days after receiving the notice, advise the regional council whether that person believes that the information should be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of that Act and give reasons for that belief; and
 - (c) the regional council may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person's response (if any), the regional council cannot identify any reason that would permit it to refuse the request under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3)(d): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1465949"></a>
 
@@ -634,7 +681,7 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 
 (1) When preparing a statement of proposal under [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 to adopt a regional public transport plan, a regional council must consult—
 
-- (a) the relevant regional transport committee (and, in the case of ARTA, the Auckland Regional Council); and
+- (a) the relevant regional transport committee (or, in the case of Auckland Transport, the Auckland Council); and
 - (b) the Agency; and
 - (c) every operator of a public transport service in the region; and
 - (d) every person who has notified the regional council of a proposal to operate a commercial public transport service in the region; and
@@ -663,7 +710,7 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 - (a) to the regional council's professional advisers; or
 - (b) to those persons and organisations engaged by the regional council to carry out public transport planning, contracting, or monitoring; or
 - (c) to the Agency, in accordance with [section 22](#DLM1465954); or
-- (d) in the case of the Auckland region, to the Auckland Regional Council, in accordance with [section 22](#DLM1465954); or
+- (d) in the case of Auckland, to the Auckland Council, in accordance with [section 22](#DLM1465954); or
 - (e) subject to subsection (4), in response to a request made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); or
 - (f) where the submission was provided to the regional council 5 years or more before the date of the disclosure; or
 - (g) where—
@@ -678,14 +725,26 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 
 (5) A regional council that is preparing a regional public transport plan may request any information from any territorial authority within its region that the regional council considers necessary to perform its functions under this Act in relation to that plan, and the territorial authority must promptly comply with that request.
 
-(6) For the purposes of this section, [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987 applies to ARTA as if it were a local authority.
+(6) For the purposes of this section, [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987 applies to Auckland Transport as if it were a local authority.
 
-(7) Except in the Auckland region, a regional council may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with the relevant regional transport committee’s consultation on its regional land transport programme or regional land transport strategy under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+(7) Except in Auckland, a regional council may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with the relevant regional transport committee’s consultation on its regional land transport programme or regional land transport strategy under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
 
-(8) In the Auckland region, ARTA may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with—
+(8) In Auckland, Auckland Transport may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with—
 
-- (a) ARTA’s consultation on its regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
-- (b) the Auckland Regional Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+- (a) Auckland Transport's consultation on its regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (b) the Auckland  Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(3)(d): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1465953"></a>
 
@@ -728,12 +787,12 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 
 (2) If the Agency requires the regional council to provide information under subsection (1), the regional council must provide the information as soon as is reasonably practicable.
 
-(3) The Auckland Regional Council may require ARTA to provide it with any information (including information provided to ARTA under [section 14](#DLM1465948)) related to the preparation of ARTA's regional public transport plan that is necessary to enable the Auckland Regional Council to perform its functions of—
+(3) The Auckland Council may require Auckland Transport to provide it with any information (including information provided to Auckland Transport under [section 14](#DLM1465948)) related to the preparation of Auckland Transport's regional public transport plan that is necessary to enable the Auckland Council to perform its functions of—
 
 - (a) approving its regional land transport strategy; and
-- (b) providing funds to ARTA for land transport purposes in the Auckland region under the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md).
+- (b) providing funds to Auckland Transport for land transport purposes in the Auckland region under the [Local Government (Auckland Council) Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md).
 
-(4) If the Auckland Regional Council requires ARTA to provide any information under subsection (3), ARTA must provide the information as soon as is reasonably practicable.
+(4) If the Auckland Council requires Auckland Transport to provide any information under subsection (3), Auckland Transport must provide the information as soon as is reasonably practicable.
 
 (5) If the Agency receives under subsection (1) information from a regional council that was provided by an operator of a commercial public transport service under [section 14](#DLM1465948) or [20](#DLM1465952) and the information may, in the Agency's opinion, be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 or has been described by the operator as commercially sensitive, the Agency must not disclose that information without the operator's consent except—
 
@@ -750,20 +809,35 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 - (b) the person must, within 10 working days after receiving the notice, advise the Agency whether that person believes that the information should be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of that Act and give reasons for that belief; and
 - (c) the Agency may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person's response (if any), the Agency cannot identify any reason that would permit it to refuse the request under that Act.
 
-(7) If the Auckland Regional Council receives under subsection (3) information from ARTA that was provided by an operator of a commercial public transport service under [section 14](#DLM1465948) or [20](#DLM1465952) and the information may, in the Auckland Regional Council's opinion, be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 or has been described by the operator as commercially sensitive, the Auckland Regional Council must not disclose the information without the operator's consent except—
+(7) If the Auckland Council receives under subsection (3) information from Auckland Transport that was provided by an operator of a commercial public transport service under [section 14](#DLM1465948) or [20](#DLM1465952) and the information may, in the Auckland Council's opinion, be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 or has been described by the operator as commercially sensitive, the Auckland Council must not disclose the information without the operator's consent except—
 
-- (a) to the Auckland Regional Council's professional advisers; or
+- (a) to the Auckland Council's professional advisers; or
 - (b) subject to subsection (8), in response to a request made under the [Local Government Official Information and Meetings Act 1987;](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or
-- (c) where the information received from ARTA was provided to ARTA 5 years or more before the date of the Auckland Regional Council's disclosure; or
+- (c) where the information received from Auckland Transport was provided to Auckland Transport 5 years or more before the date of the Auckland Council's disclosure; or
 - (d) where—
   - (i) the operator of the commercial public transport service (the **former operator**) no longer exists; and
   - (ii) the former operator's public transport business has not been disposed of as a going concern to any other person.
 
-(8) If the Auckland Regional Council receives a request under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) to release any information described in subsection (7),—
+(8) If the Auckland Council receives a request under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) to release any information described in subsection (7),—
 
-- (a) the Auckland Regional Council must make all reasonable efforts to notify immediately the person who provided the information to ARTA that a request to release the information has been received by the Council; and
-- (b) the person must, within 10 working days after receiving the notice, advise the Auckland Regional Council whether that person believes that the information should be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of that Act and give reasons for that belief; and
-- (c) the Auckland Regional Council may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person's response (if any), the Council cannot identify any reason that would permit it to refuse the request under that Act.
+- (a) the Auckland Council must make all reasonable efforts to notify immediately the person who provided the information to Auckland Transport that a request to release the information has been received by the Council; and
+- (b) the person must, within 10 working days after receiving the notice, advise the Auckland Council whether that person believes that the information should be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of that Act and give reasons for that belief; and
+- (c) the Auckland Council may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person's response (if any), the Council cannot identify any reason that would permit it to refuse the request under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(3)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(7)(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(7)(c): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(8): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(8)(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(8)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(8)(c): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### Incorporation by reference
 
@@ -1568,20 +1642,28 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 #### 66 Transitional provision for existing regional passenger transport plans
 
-(1) Except in the Auckland region, a regional council must adopt a regional public transport plan under [section 9](#DLM1180039) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+(1) Except in Auckland, a regional council must adopt a regional public transport plan under [section 9](#DLM1180039) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
 
-(2) In the Auckland region, ARTA must adopt a regional public transport plan under [section 9](#DLM1180039) as soon as is reasonably practicable after the Auckland Regional Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+(2) In Auckland, Auckland Transport must adopt a regional public transport plan under [section 9](#DLM1180039) as soon as is reasonably practicable after the Auckland Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
 
 (3) A regional passenger transport plan prepared by a regional council under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires when the regional council adopts a regional public transport plan in accordance with subsection (1) or (2) or 3 years after the commencement of this Act, whichever is earlier.
 
 (4) Subject to subsection (5) or (6), until a regional council’s regional passenger transport plan prepared under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires under subsection (3), that regional passenger transport plan remains in effect as if that Act (immediately before the commencement of this Act) was still in force.
 
-(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under section 13.
+(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under [section 13](#DLM1465946).
 
-(6) [Sections 14(a)(iii)(B)](../2003/118-land-transport-management-act-2003.md#DLM227162), [18J(2)(c)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471095), [19B(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), 20(3)(c), 48(1)(c)(i), 58(1)(c), [65J(b)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1472477), [82](../2003/118-land-transport-management-act-2003.md#DLM228022), [105(13)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of that Act were not repealed under [section 63(2)](#DLM1180107) if a regional passenger transport plan (other than a plan that relates to the Auckland region) continues in effect under subsection (4) and—
+(6) [Sections 14(a)(iii)(B)](../2003/118-land-transport-management-act-2003.md#DLM227162), [18J(2)(c)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471095), [19B(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), [20(3)(c)](../2003/118-land-transport-management-act-2003.md#DLM227180), [48(1)(c)(i)](../2003/118-land-transport-management-act-2003.md#DLM227552), [58(1)(c)](../2003/118-land-transport-management-act-2003.md#DLM227565), [65J(b)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1472477), [82](../2003/118-land-transport-management-act-2003.md#DLM228022), [105(13)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of that Act were not repealed under [section 63(2)](#DLM1180107) if a regional passenger transport plan (other than a plan that relates to Auckland) continues in effect under subsection (4) and—
 
 - (a) is or, immediately before the commencement of this Act, was contained in a regional land transport strategy that has been approved or continued in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
 - (b) would have been required to be contained in a regional land transport strategy but for the repeal of [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of the Land Transport Management Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 66(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 66(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1180113"></a>
 
@@ -1595,15 +1677,19 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 #### 68 Transitional provisions for regional councils and ARTA
 
-(1) Except in the Auckland region, a regional council may adopt a regional public transport plan for the first time under this Act at the same time as it approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+<details><summary>Amendment history</summary>
 
-(2) ARTA may prepare and adopt a regional public transport plan for the first time under this Act at the same time as it prepares and approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+- Section 68: repealed, on 1 November 2010, by [section 113](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1180114"></a>
 
 ## Schedule 1 Acts consequentially amended
 
-s [63(2)](#DLM1180107)
+[s 63(2)](#DLM1180107)
 
 <a id="DLM1180116"></a>
 
@@ -1782,7 +1868,7 @@ Schedule 3: omit “Transport Services Licensing Act 1989”.
 
 ## Schedule 2 Land Transport Rule: Operator Licensing 2007 (81001) consequentially amended
 
-s [63(3)](#DLM1180107)
+[s 63(3)](#DLM1180107)
 
 Rule 5.4(4): revoke and substitute:
 
@@ -1837,22 +1923,49 @@ Definition of **registered service** in Part 2: revoke and substitute:
 
 .
 
-**Legislative history**
+**Notes**
 
-2007-10-02 Introduction (Bill 155–1)
+### 1 General
 
-2007-10-16 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Public Transport Management Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-2008-08-04 Reported from Transport and Industrial Relations Committee (Bill 155–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2008-09-02 Second reading
+### 2 Status of reprints
 
-2008-09-09 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-09-10 Reported from committee of the whole House
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-09-10 Third reading
+### 3 How reprints are prepared
 
-2008-09-25 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Ministry of Transport.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
