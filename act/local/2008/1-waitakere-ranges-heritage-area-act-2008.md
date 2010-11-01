@@ -9,11 +9,17 @@ assent: "2008-04-08"
 
 # Waitakere Ranges Heritage Area Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2008-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 8 April 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM1076037"></a>
 
@@ -49,8 +55,6 @@ Listen all of the assembled tribes, to this the talk of olden times, this land i
 - (d) managing activities adjacent to the boundary between urban and rural areas (particularly in relation to the Metropolitan Urban Limit boundary):
 - (e) protecting heritage features:
 
-The Parliament of New Zealand therefore enacts as follows:
-
 <a id="DLM1076040"></a>
 
 #### 1 Title
@@ -82,7 +86,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (b) states its national significance; and
 - (c) defines its heritage features; and
 - (d) specifies the objectives of establishing and maintaining the heritage area; and
-- (e) provides additional matters for Auckland Regional Council, Rodney District Council, Waitakere City Council, and certain other persons to consider when making a decision, exercising a power, or carrying out a duty that relates to the heritage area.
+- (e) provides additional matters for the Auckland Council and certain other persons to consider when making a decision, exercising a power, or carrying out a duty that relates to the heritage area.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(e): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076045"></a>
 
@@ -90,7 +100,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) In this Act, unless the context otherwise requires,—
 
-**ARC** means the Auckland Regional Council
+**Council** means the Auckland Council established by [section 6(1)](../../public/2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009
 
 **deed of acknowledgement** means a deed of acknowledgement entered into under section 29
 
@@ -100,15 +110,21 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **LAP** means a local area plan prepared and adopted under [section 25](#DLM1076110)
 
-**local authority** means ARC or a territorial authority
-
 **objectives** means the objectives of establishing and maintaining the heritage area as specified in [section 8](#DLM1076076)
 
-**territorial authority** means Rodney District Council or Waitakere City Council
-
-**Waitakere Ranges Regional Park** means the Waitakere Ranges Regional Park managed by ARC.
+**Waitakere Ranges Regional Park** means the Waitakere Ranges Regional Park managed by the Council.
 
 (2) Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), have the same meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **ARC**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(1) **Council**: inserted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(1) **local authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(1) **territorial authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(1) **Waitakere Ranges Regional Park**: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076070"></a>
 
@@ -137,13 +153,20 @@ This Act comes into force on the day after the date on which it receives the Roy
   - (ii) has a contiguous boundary with the heritage area; and
   - (iii) has features that are consistent with 1 or more of the heritage features; and
 - (b) the person makes a written request to the territorial authority concerned to include the land in the heritage area; and
-- (c) ARC and the territorial authority are satisfied of the matters in paragraph (a).
+- (c) the Council is satisfied of the matters in paragraph (a).
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister of Local Government, alter or substitute [Schedules 1 and 2](#DLM1076128) to extend the boundary of the heritage area to include any land to which subsection (1) applies.
 
-(3) The Minister must not make a recommendation under subsection (2) unless he or she has first received from ARC and the territorial authority written notice of the matters in subsection (1).
+(3) The Minister must not make a recommendation under subsection (2) unless he or she has first received from the Council written notice of the matters in subsection (1).
 
 (4) An Order in Council made under this section may not be amended (except to correct an error) or revoked, and land included in the heritage area under this section cannot be excluded from it except by an Act of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(c): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 6(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076075"></a>
 
@@ -226,43 +249,65 @@ The objectives of establishing and maintaining the heritage area are—
 
 #### 10 Regional policy statements and regional plans
 
-(1) When preparing or reviewing a regional policy statement or regional plan that affects the heritage area, ARC must give effect to the purpose of this Act and the objectives.
+(1) When preparing or reviewing a regional policy statement or regional plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
 
 (2) The requirements in subsection (1) are in addition to the requirements in [sections 61](../../public/1991/69-resource-management-act-1991.md#DLM233389), [66](../../public/1991/69-resource-management-act-1991.md#DLM233620), and [79](../../public/1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991.
 
-(3) When evaluating a proposed policy statement, or proposed plan, change, or variation that affects the heritage area, ARC must also examine whether the statement, plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+(3) When evaluating a proposed policy statement, or proposed plan, change, or variation that affects the heritage area, the Council must also examine whether the statement, plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
 
 (4) The requirements in subsection (3) are in addition to the requirements in [section 32(3)](../../public/1991/69-resource-management-act-1991.md#DLM232582) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076082"></a>
 
 #### 11 District plans
 
-(1) When preparing or reviewing a district plan that affects the heritage area, a territorial authority must give effect to the purpose of this Act and the objectives.
+(1) When preparing or reviewing a district plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
 
 (2) The requirements in subsection (1) are in addition to the requirements in [sections 74](../../public/1991/69-resource-management-act-1991.md#DLM233671), [75](../../public/1991/69-resource-management-act-1991.md#DLM233681), and [79](../../public/1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991.
 
-(3) When evaluating a proposed district plan, change, or variation that affects the heritage area, a territorial authority must examine whether the plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+(3) When evaluating a proposed district plan, change, or variation that affects the heritage area, the Council must examine whether the plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
 
 (4) The requirements in subsection (3) are in addition to the requirements in [section 32(3)](../../public/1991/69-resource-management-act-1991.md#DLM232582) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 11(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076084"></a>
 
 #### 12 Requests for plan changes
 
-(1) A local authority may reject a request, in whole or in part, if the request is inconsistent with the purpose of this Act or the objectives.
+(1) The Council may reject a request, in whole or in part, if the request is inconsistent with the purpose of this Act or the objectives.
 
-(2) To assist the local authority in deciding whether to act under subsection (1), the person making the request must explain how it is consistent with the purpose of this Act and the objectives.
+(2) To assist the Council in deciding whether to act under subsection (1), the person making the request must explain how it is consistent with the purpose of this Act and the objectives.
 
 (3) For the purposes of this section, an explanation under subsection (2) must be—
 
 - (a) treated as if it were information required under [clause 22 of Schedule 1](../../public/1991/69-resource-management-act-1991.md#DLM241518) of the Resource Management Act 1991; and
-- (b) supplied to the local authority in accordance with that clause.
+- (b) supplied to the Council in accordance with that clause.
 
 (4) In this section, **request** means a request under section [65(4)](../../public/1991/69-resource-management-act-1991.md#DLM233606) or [73(2)](../../public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991—
 
 - (a) to change a regional or district plan; and
 - (b) that relates to the heritage area or a part of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 12(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 12(3)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076087"></a>
 
@@ -277,7 +322,13 @@ The objectives of establishing and maintaining the heritage area are—
 
 (2) The requirements in subsection (1)(a)(i) are in addition to the requirements in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(3) When considering an application for resource consent for a controlled activity or a restricted discretionary activity in the heritage area, a consent authority must consider the purpose of this Act and the relevant objectives as if they were matters specified in the plan or proposed plan over which the local authority has reserved its control or has restricted the exercise of its discretion.
+(3) When considering an application for resource consent for a controlled activity or a restricted discretionary activity in the heritage area, a consent authority must consider the purpose of this Act and the relevant objectives as if they were matters specified in the plan or proposed plan over which the Council has reserved its control or has restricted the exercise of its discretion.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076088"></a>
 
@@ -319,30 +370,42 @@ If a consent authority grants resource consent for an activity in the heritage a
 
 #### 17 Application of section 77 of Local Government Act 2002 to this Act
 
-If, in complying with [section 76](../../public/2002/84-local-government-act-2002.md#DLM172319) of the Local Government Act 2002, a local authority identifies an option under [section 77](../../public/2002/84-local-government-act-2002.md#DLM172320) of that Act that involves a decision that relates to the heritage area, the local authority must,—
+If, in complying with [section 76](../../public/2002/84-local-government-act-2002.md#DLM172319) of the Local Government Act 2002, the Council identifies an option under [section 77](../../public/2002/84-local-government-act-2002.md#DLM172320) of that Act that involves a decision that relates to the heritage area, the Council must,—
 
 - (a) in addition to doing the things required by[section 77(1)](../../public/2002/84-local-government-act-2002.md#DLM172320) of the Local Government Act 2002, have regard to the purpose of this Act and the objectives in the course of the decision-making process; but
 - (b) paragraph (a) must be read subject to [section 79](../../public/2002/84-local-government-act-2002.md#DLM172322) of the Local Government Act 2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1076097"></a>
 
-#### 18 Auckland Regional Growth Strategy
+#### 18 Auckland spatial plan
 
-(1) To the extent of any inconsistency, this Act prevails over the Auckland Regional Growth Strategy prepared under [section 37SE](../../public/1974/66-local-government-act-1974.md#DLM416613) of the Local Government Act 1974 (the **strategy**).
+(1) To the extent of any inconsistency, this Act prevails over the Auckland spatial plan prepared under [section 79](../../public/2009/32-local-government-auckland-council-act-2009.md#DLM3338660) of the Local Government (Auckland Council) Act 2009.
 
-(2) When amending the strategy, ARC must ensure that its provisions are not inconsistent with the purpose of this Act or the objectives.
+(2) When adopting or amending the Auckland spatial plan, the Auckland Council must ensure that its provisions are not inconsistent with the purpose of this Act or the objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076101"></a>
 
 #### 19 Management plan for Waitakere Ranges Regional Park
 
-(1) ARC must prepare, adopt, and maintain a management plan for the integrated management of the Waitakere Ranges Regional Park.
+(1) The Council must prepare, adopt, and maintain a management plan for the integrated management of the Waitakere Ranges Regional Park.
 
-(2) In acting under subsection (1), ARC must give effect to the purpose of this Act and the objectives.
+(2) In acting under subsection (1), the Council must give effect to the purpose of this Act and the objectives.
 
-(3) Before adopting or amending the management plan, ARC must use the special consultative procedure set out in [section 83](../../public/2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
+(3) Before adopting or amending the management plan, the Council must use the special consultative procedure set out in [section 83](../../public/2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
 
-(4) The management plan may form part of a comprehensive management plan for all regional park land managed by ARC.
+(4) The management plan may form part of a comprehensive management plan for all regional park land managed by the Council.
 
 (5) The Regional Parks Management Plan 2003 must be treated as if it were the management plan prepared and adopted under subsection (1)—
 
@@ -351,41 +414,67 @@ If, in complying with [section 76](../../public/2002/84-local-government-act-200
 
 (6) For the avoidance of doubt, any part of the management plan that relates to a reserve (within the meaning of [section 2(1)](../../public/1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) must satisfy the management plan requirements of [section 41](../../public/1977/66-reserves-act-1977.md#DLM444680) of the Reserves Act 1977.
 
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 19(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1076102"></a>
 
 #### 20 Management plan must be reviewed every 10 years
 
-(1) ARC must review the management plan prepared and adopted under [section 19(1)](#DLM1076101)—
+(1) The Council must review the management plan prepared and adopted under [section 19(1)](#DLM1076101)—
 
 - (a) not later than 10 years after the date on which the plan was adopted; and
 - (b) after the first review, at intervals of not more than 10 years.
 
 (2) Subsection (1) does not limit or affect [section 19(6)](#DLM1076101).
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1076103"></a>
 
 #### 21 Watercare Services Limited
 
-(1) This Act does not limit or affect the responsibilities or powers of Watercare Services Limited that relate to the heritage area under the [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) or [section 707ZZZS](../../public/1974/66-local-government-act-1974.md#DLM425024) of the Local Government Act 1974.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) is for the avoidance of doubt.
+- Section 21: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+*\[Repealed\]*
 
 ### Matters relating to other enactments
 
 <a id="DLM1076106"></a>
 
-#### 22 Local authority must have particular regard to purpose and objectives of this Act when acting under Schedule 3 enactments
+#### 22 Council must have particular regard to purpose and objectives of this Act when acting under Schedule 3 enactments
 
-A local authority must have particular regard to the purpose of this Act and the objectives when exercising a power or carrying out a function—
+The Council must have particular regard to the purpose of this Act and the objectives when exercising a power or carrying out a function—
 
 - (a) under an enactment specified in [Schedule 3](#DLM1076132); and
 - (b) in relation to the heritage area.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076107"></a>
 
 #### 23 Waitakere Ranges heritage area covenants
 
-(1) If an owner of land in the heritage area agrees to manage all or a part of the land in a manner that contributes to achieving the purpose of this Act and the objectives, the local authority concerned may enter into a covenant with the owner (to be known as a Waitakere Ranges heritage area covenant)—
+(1) If an owner of land in the heritage area agrees to manage all or a part of the land in a manner that contributes to achieving the purpose of this Act and the objectives, the Council may enter into a covenant with the owner (to be known as a Waitakere Ranges heritage area covenant)—
 
 - (a) to provide for the management of the land; and
 - (b) on the terms and conditions as they may agree.
@@ -393,6 +482,12 @@ A local authority must have particular regard to the purpose of this Act and the
 (2) The covenant may include conditions specifying contributions to be made by the local authority to assist with the management of the covenanted area.
 
 (3) A covenant that has been entered into under this section must be treated as if it were a covenant that had been entered into under [section 77](../../public/1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, and that Act applies accordingly, with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076108"></a>
 
@@ -406,7 +501,7 @@ This Act does not limit or affect the [Foreshore and Seabed Act 2004](https://gi
 
 #### 25 Local area plans
 
-(1) A territorial authority may prepare and adopt a local area plan for a local area that is within its district and the heritage area.
+(1) The Council may prepare and adopt a local area plan for a local area that is within the heritage area.
 
 (2) The purpose of a LAP is to—
 
@@ -428,44 +523,71 @@ This Act does not limit or affect the [Foreshore and Seabed Act 2004](https://gi
 
 (4) A LAP may identify issues relating to the provision of future services in the local area to which the LAP applies.
 
-(5) The territorial authority may amend, revoke, or replace a LAP.
+(5) The Council may amend, revoke, or replace a LAP.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): substituted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 25(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076111"></a>
 
 #### 26 Preparation, amendment, revocation, and replacement of LAPs
 
-In preparing, amending, revoking, or replacing a LAP, the territorial authority concerned may decide for itself the process that it uses but, in doing so, it must—
+In preparing, amending, revoking, or replacing a LAP, the Council may decide for itself the process that it uses but, in doing so, it must—
 
 - (a) ensure that the process encourages interested or affected persons to participate in and contribute to the LAP’s preparation, amendment, revocation, or replacement; and
 - (b) comply with the principles of consultation in [section 82](../../public/2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
 - (c) if the LAP is for a local area that is adjacent to or includes a part of the Waitakere Ranges Regional Park, have regard to the current management plan for the Park prepared under [section 19](#DLM1076101); and
 - (d) consult with tangata whenua, namely Ngati Whatua and Te Kawerau A Maki.
 
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM1076112"></a>
 
 #### 27 Effect of LAP
 
-(1) The adoption of a LAP by a territorial authority does not constitute a decision by it to act on any specific matter included in the LAP.
+(1) The adoption of a LAP by the Council does not constitute a decision by it to act on any specific matter included in the LAP.
 
-(2) However, if a decision of the territorial authority is significantly inconsistent with, or is anticipated to have consequences that will be significantly inconsistent with, a LAP it has adopted, it must, when making the decision, clearly identify—
+(2) However, if a decision of the Council is significantly inconsistent with, or is anticipated to have consequences that will be significantly inconsistent with, a LAP it has adopted, it must, when making the decision, clearly identify—
 
 - (a) the inconsistency; and
 - (b) the reasons for the inconsistency; and
 - (c) any intention it has to amend the LAP to accommodate the decision.
 
-(3) No person is entitled to require a territorial authority or any other person to implement a LAP or any provision of it.
+(3) No person is entitled to require the Council or any other person to implement a LAP or any provision of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076113"></a>
 
 #### 28 Relationship between LAP and Resource Management Act 1991
 
-(1) A territorial authority may include in its district plan any part of a LAP that relates to managing the use, development, or protection of natural and physical resources.
+(1) The Council may include in its district plan any part of a LAP that relates to managing the use, development, or protection of natural and physical resources.
 
 (2) For the purposes of subsection (1), the LAP or the parts of the LAP must be treated as a proposed plan change, and Part 1 of [Schedule 1](../../public/1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 applies accordingly, with any necessary modification.
 
 (3) For the avoidance of doubt, a LAP or a provision of a LAP has no effect on any decision under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
 (4) Subsection (3) is subject to subsections (1) and (2), and the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### Deeds of acknowledgement
 
@@ -475,7 +597,7 @@ In preparing, amending, revoking, or replacing a LAP, the territorial authority 
 
 (1) A deed of acknowledgement will acknowledge the particular historical, traditional, cultural, or spiritual relationship of tangata whenua of the heritage area, namely Ngati Whatua and Te Kawerau A Maki, with any land in the heritage area.
 
-(2) Parties to a deed of acknowledgement will be the Crown or a local authority and tangata whenua of the heritage area.
+(2) Parties to a deed of acknowledgement will be the Crown or the Council and tangata whenua of the heritage area.
 
 (3) A deed of acknowledgement will be entered into after consultation with, and with the agreement of, the parties to that deed.
 
@@ -483,7 +605,7 @@ In preparing, amending, revoking, or replacing a LAP, the territorial authority 
 
 - (a) relate to—
   - (i) any water; or
-  - (ii) land that is held in fee simple by any person, other than the Crown or the local authority; or
+  - (ii) land that is held in fee simple by any person, other than the Crown or the Council; or
 - (b) be inconsistent with any registered interest in land to which it relates.
 
 (5) The deed of acknowledgement—
@@ -491,15 +613,23 @@ In preparing, amending, revoking, or replacing a LAP, the territorial authority 
 - (a) records the Crown or relevant local authority’s acknowledgement referred to in subsection (1); and
 - (b) must identify the land to which it relates; and
 - (c) may acknowledge, if appropriate, any statement of relationship by any others who claim tangata whenua status with the same land; and
-- (d) without limiting [section 30](#DLM1076117), must identify any specific opportunities for contribution by the tangata whenua to whom the deed relates to the management of the land by the Crown or the local authority concerned.
+- (d) without limiting [section 30](#DLM1076117), must identify any specific opportunities for contribution by the tangata whenua to whom the deed relates to the management of the land by the Crown or the Council.
 
 (6) The deed of acknowledgement may be amended or revoked by agreement between the parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(4)(a)(ii): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29(5)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076117"></a>
 
 #### 30 Purpose and effect of deed of acknowledgement
 
-(1) The only purpose of a deed of acknowledgement is to identify opportunities for contribution by tangata whenua to the management of the land concerned by the Crown or the local authority concerned.
+(1) The only purpose of a deed of acknowledgement is to identify opportunities for contribution by tangata whenua to the management of the land concerned by the Crown or the Council.
 
 (2) A deed of acknowledgement—
 
@@ -508,6 +638,12 @@ In preparing, amending, revoking, or replacing a LAP, the territorial authority 
 - (c) does not permit any person, when considering any matter or making any decision or recommendation under any enactment, to give any greater or lesser weight to the statement of relationship concerned than the person would give under the enactment if the deed did not exist:
 - (d) does not affect the lawful rights or interests of any person:
 - (e) does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind in relation to, any land referred to in the deed.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076120"></a>
 
@@ -536,9 +672,16 @@ A deed of acknowledgement entered into by the Crown or a local authority with ta
 
 #### 33 Consultation processes with tangata whenua
 
-(1) In addition to any specific opportunities for contribution identified in a deed of acknowledgement under [section 29(5)(d)](#DLM1076115), a local authority must establish and maintain processes to provide opportunities for Ngati Whatua and Te Kawerau A Maki to contribute to the decision-making processes of the local authority in its implementation of this Act.
+(1) In addition to any specific opportunities for contribution identified in a deed of acknowledgement under [section 29(5)(d)](#DLM1076115), the Council must establish and maintain processes to provide opportunities for Ngati Whatua and Te Kawerau A Maki to contribute to the decision-making processes of the Council in its implementation of this Act.
 
-(2) For the avoidance of doubt, subsection (1) does not apply to a decision of a local authority in relation to land that is held in fee simple by any person other than the Crown or a local authority (for example, a decision in relation to a consent, permit, or authorisation).
+(2) For the avoidance of doubt, subsection (1) does not apply to a decision of the Council in relation to land that is held in fee simple by any person other than the Crown or the Council (for example, a decision in relation to a consent, permit, or authorisation).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 33(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076123"></a>
 
@@ -546,20 +689,29 @@ A deed of acknowledgement entered into by the Crown or a local authority with ta
 
 <a id="DLM1076124"></a>
 
-#### 34 Local authorities must monitor and report on certain matters relating to heritage area
+#### 34 Council must monitor and report on certain matters relating to heritage area
 
-(1) The local authorities must jointly monitor—
+(1) The local Council must monitor—
 
 - (a) the state of the environment in the heritage area; and
 - (b) the progress made towards achieving the objectives; and
 - (c) the funding impact arising from activities to be undertaken specifically to give effect to this Act.
 
-(2) The local authorities must jointly produce, and each adopt, a report on the monitoring undertaken under subsection (1)—
+(2) The local Council must produce, and adopt, a report on the monitoring undertaken under subsection (1)—
 
 - (a) not later than 5 years after the commencement of this Act; and
 - (b) after the first report, at intervals of not more than 5 years.
 
-(3) The local authorities must give public notice of having adopted a report by publishing a notice in 1 or more daily newspapers circulating in the heritage area.
+(3) The Council must give public notice of having adopted a report by publishing a notice in 1 or more daily newspapers circulating in the heritage area.
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 34(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM1076125"></a>
 
@@ -620,20 +772,49 @@ The Waitakere Ranges heritage area is all those areas identified as:
 | [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304) |
 | [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) |
 
-**Legislative History**
+**Notes**
 
-2006-02-01 Introduction (Bill 15–1)
+### 1 General
 
-2006-02-22 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Waitakere Ranges Heritage Area Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-2007-05-24 Reported from Local Government and Environment Committee (Bill 15–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2007-08-19 Second reading
+### 2 Status of reprints
 
-2008-02-20 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-03-12 Reported from committee of the whole House (Bill 15–3)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-04-02 Third reading
+### 3 How reprints are prepared
 
-2008-04-08 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
