@@ -9,9 +9,21 @@ assent: "1950-09-29"
 
 # Auckland City Council and Auckland Harbour Board Empowering Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/local/1950/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1950/7-auckland-city-council-and-auckland-harbour-board-empowering-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/local/1950/7/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 29 September 1950
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland City Council and Auckland Harbour Board Empowering Act 1950: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to validate the reclamation by the Auckland City Council of certain tidal lands in the bed of the Waitemata Harbour, and to empower the Auckland City Council to reclaim other tidal lands in the bed of the said Harbour, and further to empower the Auckland Harbour Board to transfer certain of such tidal lands to the Corporation of the City of Auckland.
 
@@ -82,3 +94,19 @@ All that parcel of land situated in Block VIII, Rangitoto Survey District, conta
 ## Schedule 3
 
 All that parcel of land situated in Block VIII, Rangitoto Survey District, containing by admeasurement 8 perches, more or less, being land below mean high water mark, Auckland Harbour, bounded, commencing at a point being the eastern end of the northern boundary of the land described in Schedule [2](#DLM53632) hereto: thence generally in a westerly direction along the aforesaid northern boundary for a distance of 322 links: thence by right lines bearing 6° 52′ for 15.2 links, 96° 52′ for 290 links, 122° 13′ for 35.5 links, to the point of commencement; as the same is more particularly delineated on a plan marked MD 9022 (sheets 1 and 3), deposited in the Head Office of the Marine Department at Wellington, and thereon coloured blue. (Auckland SO Plan 36081.)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland City Council and Auckland Harbour Board Empowering Act 1950. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
