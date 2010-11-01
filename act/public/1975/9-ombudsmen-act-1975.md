@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 July 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 26 June 1975
 
@@ -928,6 +928,8 @@ The Ministry of Pacific Island Affairs.
 
 The Ministry of Research, Science, and Technology.
 
+Ministry of Science and Innovation
+
 The Ministry of Transport.
 
 The Ministry of Women's Affairs.
@@ -954,6 +956,7 @@ The Treasury.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 November 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) of the Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010 (SR 2010/246).
 - Schedule 1 Part 1: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894891) of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 - The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - The Ministry of Agriculture: this item was omitted, as from 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
@@ -1118,7 +1121,7 @@ The Earthquake Commission
 
 The Electoral Commission
 
-Electricity Commission and every subsidiary of the Electricity Commission
+Electricity Authority
 
 The Electricity Corporation of New Zealand
 
@@ -1324,6 +1327,7 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 2: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109812) of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
 - Schedule 1 Part 2: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967011) of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
 - Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
@@ -1641,6 +1645,8 @@ Airport Authorities.
 
 Area Welfare Executive Committees established under [section 7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
+Auckland Council
+
 Catchment Boards.
 
 Chatham Islands Council.
@@ -1695,8 +1701,6 @@ Transitional Fish and Game Councils.
 
 The Aotea Centre Board of Management.
 
-The Auckland Regional Authority.
-
 The Canterbury Museum Trust Board.
 
 The Christchurch Drainage Board.
@@ -1735,6 +1739,7 @@ The Wellington Regional Water Board.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - America's Cup Planning Authority: this item was omitted, as from 1 August 1990, by [section 2(2)](../1990/76-americas-cup-planning-act-repeal-act-1990.md#DLM214603) America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
 - Approved organisations under the Dog Control and Hydatids Act 1982: amended, as from 1 March 1983, by substituting the Dog Control and Hydatids Act 1982 for the repealed Hydatids Act 1968.
 - Approved organisations under the Dog Control and Hydatids Act 1982: this item was omitted, as from 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
@@ -1914,7 +1919,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 30 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1923,6 +1928,12 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
+
+[Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) (SR 2010/246)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 [Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109806) (SR 2010/211)
 
