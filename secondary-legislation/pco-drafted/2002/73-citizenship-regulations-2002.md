@@ -10,9 +10,9 @@ gazetted: "2002-03-21"
 
 # Citizenship Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2006-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2006
+**Version as at:** 1 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -94,7 +94,15 @@ An application under [section 21](../../../act/public/1977/61-citizenship-act-19
 
 (1) The oath of allegiance set out in [Schedule 1](../../../act/public/1977/61-citizenship-act-1977.md#DLM444038) of the Act, or an affirmation to the same effect, may be taken—
 
-- (a) in New Zealand, before a District Court Judge, a solicitor of the High Court of New Zealand, a Justice of the Peace, a member of Parliament, the mayor or deputy mayor of a territorial authority, the chairperson or deputy chairperson of a regional council, or the Secretary:
+- (a) in New Zealand, before—
+  - (i) a District Court Judge; or
+  - (ii) a solicitor of the High Court of New Zealand; or
+  - (iii) a Justice of the Peace; or
+  - (iv) a member of Parliament; or
+  - (v) the mayor or deputy mayor of a territorial authority; or
+  - (vi) the chairperson or deputy chairperson of a regional council; or
+  - (vii) the chairperson of a local board of the Auckland Council; or
+  - (viii) the Secretary:
 - (b) in any island of Tokelau, before the person elected as the Faipule for that island:
 - (c) in any other country, before a New Zealand representative or such other British overseas representative as is authorised for the purpose by the Minister.
 
@@ -110,6 +118,12 @@ An application under [section 21](../../../act/public/1977/61-citizenship-act-19
 - (a) the Secretary must advise the applicant in writing of the requirement; and
 - (b) the oath must be taken or the affirmation made within 1 year of the date of that letter; and
 - (c) if the oath is not taken or the affirmation is not made within that time or within any further time that the Minister may allow, the grant of citizenship lapses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a): substituted, on 1 November 2010, by [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 ### Renunciation and deprivation of citizenship
 
@@ -389,9 +403,9 @@ Date of notification in *Gazette*: 21 March 2002.
 
 ### 1 General
 
-This is a reprint of the Citizenship Regulations 2002. The reprint incorporates all the amendments to the regulations as at 16 November 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizenship Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -401,7 +415,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -429,6 +443,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 [Citizenship Amendment Regulations (No 2) 2006](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415686) (SR 2006/341)
 
