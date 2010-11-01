@@ -9,9 +9,9 @@ assent: "1995-07-25"
 
 # Auckland City Council (St Heliers Bay Reserve) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/local/1995/4/en/1995-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/local/1995/4/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 July 1995
+**Version as at:** 1 November 2010
 
 **Assent:** 25 July 1995
 
@@ -57,13 +57,13 @@ Subject to [sections 3](#DLM82695), [5](#DLM82697), and [6](#DLM82698), the said
 
 #### 5 Validation of previous occupancies
 
-Any licence or right to occupy or use any part of parts of the reserve granted to or exercised by any of the clubs before the coming into force of this Act is hereby validated and declared to have been lawfully granted and exercised.
+Any licence or right to occupy or use any part or parts of the reserve granted to or exercised by any of the clubs before the coming into force of this Act is hereby validated and declared to have been lawfully granted and exercised.
 
 <a id="DLM82698"></a>
 
 #### 6 Occupancy of reserve
 
-Notwithstanding anything to the contrary in this Act—
+(1) Notwithstanding anything to the contrary in this Act—
 
 - (a) the Council may grant leases under [section 54(1)(c)](../../public/1977/66-reserves-act-1977.md#DLM444717) of the Reserves Act 1977 (but not under any other provision of that Act or any other Act) to any of the clubs of those parts of the reserve as are identified on SO Plan 66921 as being occupied by the clubs at the date of coming into force of this Act, but any such lease shall not be transferable:
 - (b) if any lease granted pursuant to paragraph (a) is forfeited, surrendered, or otherwise terminated, the Council shall have no power to lease or grant any other right of occupancy of the land concerned to any other person or body; and, upon any such forfeiture, surrender, or termination, the Council shall as soon as practicable restore, at its cost, the section of the reserve concerned as recreation grounds (public open space) in accordance with the said memorandum of agreement dated 23 September 1904:
@@ -79,6 +79,14 @@ Notwithstanding anything to the contrary in this Act—
 
 - (f) any management plan which is prepared by the Council in relation to the reserve shall reflect and provide for the provisions contained in this section.
 
+(2) In this section, **Council** means the Auckland Council established by [section 6(1)](../../public/2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): added, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM82699"></a>
 
 ## Schedule
@@ -91,7 +99,7 @@ All that piece of land containing 3.3750 hectares, more or less, being part of A
 
 ### 1 General
 
-This is a reprint of the Auckland City Council (St Heliers Bay Reserve) Act 1995. The reprint incorporates all the amendments to the Act as at 26 July 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland City Council (St Heliers Bay Reserve) Act 1995. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -131,3 +139,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
