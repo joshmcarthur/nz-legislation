@@ -2,6 +2,7 @@
 title: "Electricity Governance Amendment Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/337"
 number: "SR 2005/337"
+made: "2005-12-12"
 gazetted: "2005-12-15"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2005-12-15"
 
 # Electricity Governance Amendment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/337/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/337/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 1 November 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Governance Amendment Regulations 2005: revoked, on 1 November 2010, pursuant to [section 166](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 Pursuant to subpart [2](../../../act/public/1992/122-electricity-act-1992.md#DLM283396) of Part 14 of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy made in accordance with section [172E](../../../act/public/1992/122-electricity-act-1992.md#DLM283733) of that Act, makes the following regulations.
 
@@ -155,3 +168,19 @@ In October, Company A breaches a relevant rule while providing voltage support d
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 December 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Governance Amendment Regulations 2005. The eprint incorporates all the amendments to the regulations as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634629)
