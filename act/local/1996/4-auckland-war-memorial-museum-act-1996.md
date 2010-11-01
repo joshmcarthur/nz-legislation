@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Auckland War Memorial Museum Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 November 2010
 
 **Assent:** 2 September 1996
 
@@ -39,17 +39,15 @@ In this Act, unless the context otherwise requires,—
 
 **annual plan** means the annual plan described in [section 22](#DLM83623)
 
+**Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
+
 **Auckland Museum Enterprises Limited** means the company of that name incorporated under the Companies Act 1955 as a wholly owned subsidiary of the Auckland Institute and Museum Trust Board
 
 **Auckland Museum Institute** and **Institute** means the learned society and membership body previously called the Auckland Institute and Museum and referred to in [section 14](#DLM83613)
 
 **Board** means the Auckland Museum Trust Board referred to in [section 3](#DLM83602)
 
-**contributing authorities** means the territorial authorities listed in the first column of the [Schedule](#DLM83640)
-
 **Director** means the chief executive of the Museum appointed pursuant to [section 17](#DLM83616)
-
-**Electoral College** and **Auckland Museum Electoral College** means the electoral college of territorial local authority representatives established by [section 13](#DLM83612)
 
 **establishment day** means the day 6 weeks after the date on which this Act comes into force
 
@@ -63,6 +61,14 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the area known as the First World War Sanctuary, being that space located at the northern end of level 2 of the Auckland War Memorial Museum occupying 4 sides of the open atrium and containing the names of the Auckland Provincial war dead and a shrine in their honour; and
 - (b) the area known as the Second World War and Asian Wars Sanctuary and as the Hall of Memories, being that space running east/west at the midpoint of level 2 of the Auckland War Memorial Museum containing the names of the Auckland Provincial war dead of the Second World War, the names of war dead from the Asian Wars, and a shrine in their honour.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Auckland Council**: inserted, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 2 **contributing authorities**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 2 **Electoral College** and **Auckland Museum Electoral College**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83602"></a>
 
@@ -82,23 +88,32 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Board shall consist of 10 members of whom—
 
-- (a) 5 shall be appointed (and reappointed or replaced in accordance with [section 5](#DLM83604)) by the contributing authorities in accordance with [section 13](#DLM83612):
+- (a) 5 shall be appointed (and reappointed or replaced in accordance with [section 5](#DLM83604)) by the Auckland Council:
 - (b) 4 shall be appointed (and reappointed or replaced in accordance with [section 5](#DLM83604)) by the Auckland Museum Institute in accordance with [section 14](#DLM83613):
 - (c) 1 shall be a representative who shall be appointed (and reappointed or replaced in accordance with [section 5](#DLM83604)) by the Taumata-a-Iwi in accordance with [section 16](#DLM83615).
 
 (2) The members of the Board appointed pursuant to this section shall be persons who, in the opinion of those appointing them, have the management skills, experience, and professional judgment necessary for the carrying out of the Museum's functions and achievement of the objectives as set out in [sections 11](#DLM83610) and [12](#DLM83611).
 
-(3) No person who is currently an elected or appointed member of a contributing authority, the principal administrative officer of a contributing authority, an employee of a contributing authority who reports directly to the principal administrative officer, a member or employee of the Institute Council or the Taumata-a-Iwi, or a member of the Museum staff may be appointed or remain a member of the Board.
+(3) No person who is currently an elected or appointed member of the Auckland Council, the chief executive of the Auckland Council, an employee of the Auckland Council who reports directly to the chief executive, a member or employee of the Institute Council or the Taumata-a-Iwi, or a member of the Museum staff may be appointed or remain a member of the Board.
 
-(4) The first appointments to be made under paragraph (a) and paragraph (b) of subsection (1) shall be made before the establishment day but if at least 5 members have been appointed by the establishment day the powers of the Board shall not be affected by any failure to appoint the remaining members.
+(4) *\[Repealed\]*
 
-(5) The term of office of the existing Trustees of the Auckland Institute and Museum Trust Board shall cease on the establishment day or (should fewer than 5 members have been appointed to the Board by the establishment day) then on the date by which not less than 5 members have been appointed.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(4): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4(5): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83604"></a>
 
 #### 5 Term of office of Board members
 
-(1) Subject to subsection (4) and [section 6](#DLM83605), every Board member shall be appointed for a term of 2 years commencing on the expiry of the previous term of appointment to that office.
+(1) Subject to [section 6](#DLM83605), every Board member shall be appointed for a term of 2 years commencing on the expiry of the previous term of appointment to that office.
 
 (2) Every member shall be eligible for reappointment from time to time.
 
@@ -107,13 +122,17 @@ In this Act, unless the context otherwise requires,—
 - (a) that member is reappointed; or
 - (b) a successor to that member is appointed.
 
-(4) With respect to the first members appointed by the contributing authorities and by the Auckland Museum Institute, the following provisions shall apply:
+(4) *\[Repealed\]*
 
-- (a) 3 of the members appointed by the contributing authorities shall hold office for a term of 1 year and 2 shall hold office for a term of 2 years:
-- (b) 2 of the members appointed by the Auckland Museum Institute shall hold office for a term of 1 year and 2 shall hold office for a term of 2 years:
-- (c) the term of each of the members so appointed shall (unless they otherwise agree among themselves) be determined by lot.
+(5) *\[Repealed\]*
 
-(5) The term of office of Board members appointed pursuant to [section 4(1)](#DLM83603) and to whom subsection (4) of this section applies, shall end on the first or second (as the case may be) anniversary of the establishment day.
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(4): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(5): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83605"></a>
 
@@ -155,8 +174,15 @@ In this Act, unless the context otherwise requires,—
 
 (8) Notwithstanding the provisions of subsections (4), (5), and (7) or any other provision of this Act, in the case of all meetings held for the purpose of considering and preparing the draft annual plan,—
 
-- (a) such meetings shall consist of a committee of the Board comprising Board members appointed by the Board of whom not less than half shall be Board members appointed by the Electoral College pursuant to [section 13](#DLM83612):
-- (b) that committee shall appoint as chairperson for such meetings a member who is an appointee of the Electoral College, and that chairperson shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
+- (a) such meetings shall consist of a committee of the Board comprising Board members appointed by the Board of whom not less than half shall be Board members appointed by the Auckland Council:
+- (b) that committee shall appoint as chairperson for such meetings a member who is an appointee of the Auckland Council, and that chairperson shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(8)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 7(8)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83607"></a>
 
@@ -216,7 +242,7 @@ In carrying out its functions under [section 12](#DLM83611), the Board shall rec
 - (c) to observe and encourage the spirit of partnership and goodwill envisaged by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), the implications of mana Maori and elements in the care of Maori cultural property which only Maori can provide:
 - (d) to adequately maintain, manage, and develop the Museum:
 - (e) to take such actions as it considers necessary or desirable to further the objectives set out in [section 11](#DLM83610):
-- (f) to develop appropriate sources of income additional to funding by the contributing authorities:
+- (f) to develop appropriate sources of income additional to funding by the Auckland Council:
 - (g) to consult with the Taumata-a-Iwi on all matters set out in [section 16(8)](#DLM83615), and to take due regard of the advice given:
 - (h) to support the Auckland Museum Institute:
 - (i) to exercise the power of appointment of a Director in accordance with [section 17](#DLM83616):
@@ -228,27 +254,23 @@ In carrying out its functions under [section 12](#DLM83611), the Board shall rec
 
 (4) On and from the establishment day, no person or body other than the Board shall be responsible for the maintenance, management, and development of the Museum building, its contents, and assets.
 
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(f): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
 <a id="DLM83612"></a>
 
 #### 13 Appointment of members by contributing authorities
 
-(1) There is hereby constituted an Electoral College to be called the Auckland Museum Electoral College.
+<details><summary>Amendment history</summary>
 
-(2) The contributing authorities shall each appoint and from time to time reappoint to the Electoral College the number of representatives set out against their respective names in the third column of the [Schedule](#DLM83640).
+- Section 13: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-(3) Representatives of the contributing authorities on the Electoral College shall hold office at the pleasure of the contributing authority by which they are appointed.
+</details>
 
-(4) The contributing authorities shall each appoint their representatives, and the Director shall call the first meeting of the Electoral College, as soon as practicable after the commencement of this Act.
-
-(5) At its first meeting, the Electoral College shall elect a chairperson from its members. The chairperson shall preside at all meetings of the Electoral College at which he or she is present. In the absence of the chairperson from any meeting the representatives present shall appoint one of their number to be the chairperson of that meeting.
-
-(6) At any meeting of the Electoral College 7 members shall form a quorum.
-
-(7) The powers of the Electoral College shall not be affected by any vacancy in its membership.
-
-(8) The Electoral College shall make the appointments to the Museum Board required by [section 4(1)(a)](#DLM83603). All appointments shall be by majority vote and, in the case of an equality of votes, the person presiding shall have a casting vote as well as a deliberative vote.
-
-(9) Subject to the provisions of this Act, the Electoral College shall regulate its own proceedings.
+*\[Repealed\]*
 
 <a id="DLM83613"></a>
 
@@ -341,7 +363,13 @@ The Director shall be responsible to the Board for—
 - (d) ensuring the effective, efficient, and economic management of the activities and planning of the Board in accordance with the objectives set out in [section 11](#DLM83610):
 - (e) ensuring that obligations imposed by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) as they affect the Museum are taken into account:
 - (f) carrying out such other functions as may be delegated to him or her by the Board:
-- (g) maintaining liaison with, and giving administrative support to, the Electoral College.
+- (g) maintaining liaison with the Auckland Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(g): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83618"></a>
 
@@ -429,66 +457,83 @@ The Director shall be responsible to the Board for—
   - (i) any member of the Board, pursuant to [section 9(2)](#DLM83608); and
   - (ii) any member of the Taumata-a-Iwi, pursuant to [section 16(7)](#DLM83615).
 
-(3) During the preparation of, and before the publication of the draft annual plan, the chairperson of the committee shall meet with the chairperson of the Electoral College as often as may be necessary to determine if aspects of the annual plan, including the amount of the proposed levy, should be referred to a meeting or meetings of the committee and the Electoral College, either jointly or separately, for consideration before the draft annual plan is published.
+(3) During the preparation of, and before the publication of the draft annual plan, the chairperson of the committee shall meet with a person appointed by the Auckland Council for the purpose as often as may be necessary to determine if aspects of the annual plan, including the amount of the proposed levy, should be referred to a meeting or meetings of the committee and the Auckland Council, either jointly or separately, for consideration before the draft annual plan is published.
 
 (4) A draft annual plan under this section shall include an explanation of any significant changes between the policies, objectives, activities, and performance targets proposed in the draft annual plan and those specified in the annual plan adopted for the immediately preceding financial year.
 
-(5) The draft annual plan shall, immediately after it has been prepared to the satisfaction of the committee, be reported to the Board, and be made available to the general public and forwarded to each of the contributing authorities, the Taumata-a-Iwi, and the Institute Council.
+(5) The draft annual plan shall, immediately after it has been prepared to the satisfaction of the committee, be reported to the Board, and be made available to the general public and forwarded to the Auckland Council, the Taumata-a-Iwi, and the Institute Council.
 
-(6) Any person, including any contributing authority, the Taumata-a-Iwi, the Institute Council, and the Electoral College, may within 1 month after publication of the draft annual plan, make a written submission to the Board in relation to any matters contained in the draft annual plan.
+(6) Any person, including the Auckland Council, the Taumata-a-Iwi, and the Institute Council, may within 1 month after publication of the draft annual plan, make a written submission to the Board in relation to any matters contained in the draft annual plan.
 
-(7) Where any contributing authority makes a submission under subsection (6), that authority shall also send a copy of that submission to the Electoral College.
+(7) *\[Repealed\]*
 
 (8) The Board shall give to every person making a submission under subsection (6) a reasonable opportunity to appear and be heard in relation to that submission.
 
 (9) Subject to [section 8(3)](#DLM83607), every meeting of the Board (or of any committee of the Board) at which submissions are heard or at which the Board deliberates on the proposed annual plan shall be open to the public.
 
-(10) After considering the submissions and making such modifications to the draft annual plan as the Board may consider appropriate in the light of the submissions, the Board shall refer the draft annual plan to the Electoral College for approval of the levy.
+(10) After considering the submissions and making such modifications to the draft annual plan as the Board may consider appropriate in the light of the submissions, the Board shall refer the draft annual plan to the Auckland Council for approval of the levy.
 
-(11) If the Board and the Electoral College cannot reach agreement on the amount of the levy, the dispute shall be referred to an independent arbitrator appointed by them both, (or by the Minister of Local Government if they are unable to agree on the person to be appointed) who will determine the levy taking into account the minimum obligations placed on the Board by this Act and the submissions of both parties and the levy so determined shall be the levy to be made for that financial year under [section 23(1)](#DLM83625).
+(11) If the Board and the Auckland Council cannot reach agreement on the amount of the levy, the dispute shall be referred to an independent arbitrator appointed by them both, (or by the Minister of Local Government if they are unable to agree on the person to be appointed) who will determine the levy taking into account the minimum obligations placed on the Board by this Act and the submissions of both parties and the levy so determined shall be the levy to be made for that financial year under [section 23(1)](#DLM83625).
 
-(12) Every determination pursuant to subsection (11) of this section shall be made in time for the Board to comply with its responsibilities under subsection (5) of [section 23](#DLM83625) on or before 30 April immediately preceding the commencement of the financial year to which the levy relates and it shall be incumbent upon the committee, the Electoral College and the Board to comply with the requirements of subsections (2) to (11) of this section by such dates as will enable the requirements of this subsection to be met.
+(12) Every determination pursuant to subsection (11) of this section shall be made in time for the Board to comply with its responsibilities under subsection (5) of [section 23](#DLM83625) on or before 30 April immediately preceding the commencement of the financial year to which the levy relates and it shall be incumbent upon the committee, the Auckland Council and the Board to comply with the requirements of subsections (2) to (11) of this section by such dates as will enable the requirements of this subsection to be met.
 
-(13) After approval of the levy (either in the amount stipulated in the draft annual plan referred to the Electoral College under subsection (10) or in such other amount as may subsequently be agreed upon between the Board and the Electoral College) or determination of the levy pursuant to subsection (11), the Board shall adopt the draft annual plan as referred to the Electoral College under subsection (10), subject to any modifications required by any difference in the amount of the levy agreed with the Electoral College or determined pursuant to subsection (11).
+(13) After approval of the levy (either in the amount stipulated in the draft annual plan referred to the Auckland Council under subsection (10) or in such other amount as may subsequently be agreed upon between the Board and the Auckland Council) or determination of the levy pursuant to subsection (11), the Board shall adopt the draft annual plan as referred to the Auckland Council under subsection (10), subject to any modifications required by any difference in the amount of the levy agreed with the Auckland Council or determined pursuant to subsection (11).
 
 (14) The annual plan shall be adopted by the Board no later than 30 April immediately preceding the commencement of the financial year to which the annual plan applies.
 
 (15) Where the Board adopts an annual plan under this section it shall—
 
 - (a) make that annual plan available for public inspection at its office; and
-- (b) within 20 days of its adoption, send copies of the annual plan to each contributing authority, the Taumata-a-Iwi, and the Institute Council.
+- (b) within 20 days of its adoption, send copies of the annual plan to the Auckland Council, the Taumata-a-Iwi, and the Institute Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(6): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(7): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(10): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(11): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(12): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(13): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 22(15)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83625"></a>
 
-#### 23 Contributions by local authorities to Museum funding
+#### 23 Contributions by Auckland Council to Museum funding
 
-(1) Subject to the provisions of subsection (7) and [section 25](#DLM83631), the Board may, for each financial year, for the purposes of funding its activities (including maintenance, operations, and development) under this Act, by resolution make a levy against the contributing authorities of such amount and in such manner as is authorised or is required by this Act.
+(1) Subject to the provisions of subsection (7) and [section 25](#DLM83631), the Board may, for each financial year, for the purposes of funding its activities (including maintenance, operations, and development) under this Act, by resolution make a levy against the Auckland Council of such amount and in such manner as is authorised or is required by this Act.
 
 (2) For the purposes of this section—
 
-- (a) the capital value of a rating unit within the district of each contributing authority must be treated as being the capital value of the unit at a date as near as is reasonably practicable to the last day of the financial year that preceded by 1 year the financial year in respect of which the levy will be made:
-- (b) the population of the district of each contributing authority shall be that which is ascertained or calculated by the Government Statistician as at a date as near as is reasonably practicable to the last day of the financial year preceding by 1 year the financial year in respect of which the levy is to be made, and a certificate by the Government Statistician shall be conclusive evidence in that respect.
+- (a) the capital value of a rating unit within the district of the Auckland Council must be treated as being the capital value of the unit at a date as near as is reasonably practicable to the last day of the financial year that preceded by 1 year the financial year in respect of which the levy will be made:
+- (b) the population of the district of the Auckland Council shall be that which is ascertained or calculated by the Government Statistician as at a date as near as is reasonably practicable to the last day of the financial year preceding by 1 year the financial year in respect of which the levy is to be made, and a certificate by the Government Statistician shall be conclusive evidence in that respect.
 
-(3) An adjustment of the capital value of rating units and of the population of the district of each contributing authority, each calculated as aforesaid, shall be made by multiplying that capital value and that population by the differential factor shown opposite the name of each contributing authority in the [Schedule](#DLM83640).
+(3) *\[Repealed\]*
 
-(4) The total amount of the levy against each contributing authority shall not exceed in any year 1/50 c in the dollar on the total capital value of rating units in its district (adjusted as aforesaid) plus 2.5 c per person of the population of its district (adjusted as aforesaid).
+(4) The total amount of the levy shall not exceed in any year 1/50 c in the dollar on the total capital value of rating units in the Auckland Council's district plus 2.5 c per person of the population of the Auckland Council's district.
 
-(5) The Board shall, in the resolution referred to in subsection (1), or, if the levy is fixed by arbitration, in a separate resolution for that purpose, fix the amount to be levied against each of the contributing authorities, and a copy of the resolution shall be forwarded to each of the contributing authorities on or before 30 April preceding the financial year in respect of which the levy is made. The relevant amount so levied shall be due and payable by each contributing authority on 1 July next following, and shall be paid out of the general revenues of the contributing authority.
+(5) The Board shall, in the resolution referred to in subsection (1), or, if the levy is fixed by arbitration, in a separate resolution for that purpose, fix the amount to be levied against the Auckland Council, and a copy of the resolution shall be forwarded to the Auckland Council on or before 30 April preceding the financial year in respect of which the levy is made. The relevant amount so levied shall be due and payable by the Auckland Council on 1 July next following, and shall be paid out of the general revenues of the Auckland Council.
 
-(6) If the district of a contributing authority is altered as the result of the total or partial absorption thereof by any other local authority (whether or not that local authority is a contributing authority) or as the result of the contributing authority absorbing the whole or part of the district of any other local authority (whether or not that local authority is a contributing authority) or as the result of the amalgamation of a contributing authority with any other local authority (whether or not that local authority is a contributing authority) or as the result of the division of a contributing authority into 2 or more local authorities, the area that was hitherto subject to a levy in terms of this Act shall continue to be so subject, but upon the terms and conditions following:
-
-- (a) the area or areas previously subject to the levy shall continue to be so subject and the differential factor previously applicable thereto shall continue to apply unless an area is absorbed into the district of another contributing authority, in which case the differential factor applicable to the latter shall apply to the area for the year after the happening of that event and thereafter:
-- (b) no account shall be taken of the fact that the foregoing circumstances may result in part only of the district of a local authority being levied:
-- (c) nothing in paragraphs (a) and (b) shall enable the Board to impose a levy upon any area that, at the date on which this Act came into force, is outside the districts of the contributing authorities:
-- (d) notwithstanding the provisions of paragraphs (a) and (b), the Local Government Commission is hereby empowered, in the exercise of its jurisdiction in regard to the constitution, alteration, union, or abolition of the district of a territorial authority, to review the effect of the said paragraphs upon the matter before it, and to make such other provision in that behalf and for such period as it may think appropriate.
+(6) *\[Repealed\]*
 
 (7) The Board shall not make any levy under this section until the annual plan for that financial year has been adopted under [section 22(14)](#DLM83623).
 
 <details><summary>Amendment history</summary>
 
+- Section 23 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 23(2)(a): substituted, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 23(3): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 23(2)(a): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(2)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(3): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(4): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 23(4): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 23(5): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(5): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 23(6): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -522,9 +567,16 @@ Notwithstanding any other provision of this Act but without limiting its powers 
 
 #### 27 Audit and accounts
 
-(1) An auditor shall be appointed by the Board on the recommendation of the Electoral College.
+(1) An auditor shall be appointed by the Board on the recommendation of the Auckland Council.
 
-(2) The provisions of [section 223F](../../public/1974/66-local-government-act-1974.md#DLM419619) of the Local Government Act 1974 shall apply to the Board as if it were a local authority constituted under that Act.
+(2) The provisions of [section 223F](../../public/1974/66-local-government-act-1974.md#DLM419619) of the Local Government Act 1974 shall apply to the Board as if it were a local authority constituted under that Act and as if that section were not repealed by the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 27(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83634"></a>
 
@@ -551,13 +603,26 @@ Notwithstanding any other provision of this Act but without limiting its powers 
 (5) Where the Board adopts a report under this section, it shall—
 
 - (a) make that report available for public inspection at its office; and
-- (b) within 20 working days of its adoption, send copies of the report to each contributing authority and the Institute Council.
+- (b) within 20 working days of its adoption, send copies of the report to the Auckland Council and the Institute Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(5)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83635"></a>
 
-#### 29 Contributing authorities to report on involvement
+#### 29 Auckland Council to report on involvement
 
-Each contributing authority shall include in its annual report prepared under [section 223E](../../public/1974/66-local-government-act-1974.md#DLM419610) of the Local Government Act 1974, in respect of each financial year, information concerning its involvement with, and its financial contributions to, the Board.
+The Auckland Council must include in its annual report prepared under section 98 of the Local Government Act 2002, in respect of each financial year, information concerning its involvement with, and its financial contributions to, the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 29: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 <a id="DLM83636"></a>
 
@@ -612,15 +677,11 @@ Between the coming into force of this Act and the establishment day, the Council
 
 [s 13(2)](#DLM83612)
 
-| **Name of contributing authority** | **Differential factor** | **Members of Electoral College** |
-| --- | --- | --- |
-| Rodney District Council | 0.6 | 1 appointee |
-| North Shore City Council | 1.0 | 2 appointees |
-| Waitakere City Council | 1.0 | 2 appointees |
-| Auckland City Council | 1.0 | 3 appointees |
-| Manukau City Council | 1.0 | 3 appointees |
-| Papakura District Council | 1.0 | 1 appointee |
-| Franklin District Council | 0.6 | 1 appointee |
+<details><summary>Amendment history</summary>
+
+- Schedule: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 **Local Government (Rating) Act 2002**
 
@@ -670,7 +731,7 @@ This Act is the Local Government (Rating) Act 2002.
 
 ### 1 General
 
-This is a reprint of the Auckland War Memorial Museum Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland War Memorial Museum Act 1996. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -710,6 +771,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
 
