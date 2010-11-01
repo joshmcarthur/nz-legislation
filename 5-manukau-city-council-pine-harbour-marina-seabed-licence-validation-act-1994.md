@@ -9,9 +9,9 @@ assent: "1994-11-29"
 
 # Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/local/1994/5/en/1994-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/local/1994/5/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 1994
+**Version as at:** 1 November 2010
 
 **Assent:** 29 November 1994
 
@@ -20,6 +20,12 @@ assent: "1994-11-29"
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+<details><summary>Amendment history</summary>
+
+- Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to—
 
@@ -75,7 +81,7 @@ For the avoidance of doubt, it is hereby declared that section 6 of the Foreshor
 
 ### 1 General
 
-This is a reprint of the Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994. The reprint incorporates all the amendments to the Act as at 30 November 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -115,3 +121,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37) [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
