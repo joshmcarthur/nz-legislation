@@ -9,9 +9,23 @@ assent: "1998-07-30"
 
 # Local Government Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/89-local-government-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/89-local-government-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/89/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/89-local-government-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/89-local-government-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/89/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 30 July 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Amendment Act 1998: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to amend the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) for the purpose of making better provision in relation to the infrastructure of the Auckland Region by—
 
@@ -350,3 +364,19 @@ Section [10](#DLM428813); Section [707ZZZC](../1974/66-local-government-act-1974
 >
 > - (a) On deposit with any bank which is operating in New Zealand and which is a bank within the meaning of the Public Finance Act 1989; or
 > - (b) In public securities within the meaning of the Public Finance Act 1989.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Amendment Act 1998. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
