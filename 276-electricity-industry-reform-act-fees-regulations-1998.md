@@ -10,9 +10,9 @@ gazetted: "1998-09-22"
 
 # Electricity Industry Reform Act (Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/276/en/2008-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/276-electricity-industry-reform-act-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/276/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2008
+**Version as at:** 1 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Industry Reform Act (Fees) Regulations 1998: revoked, on 1 November 2010, by [section 166](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 Pursuant to [section 87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -117,7 +123,7 @@ Date of notification in *Gazette*: 22 September 1998.
 
 ### 1 General
 
-This is a reprint of the Electricity Industry Reform Act (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 30 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Industry Reform Act (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -157,5 +163,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634629)
 
 [Electricity Industry Reform Act (Fees) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/354-electricity-industry-reform-act-fees-amendment-regulations-2008.md) (SR 2008/354)
