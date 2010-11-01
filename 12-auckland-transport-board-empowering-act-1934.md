@@ -9,9 +9,21 @@ assent: "1934-11-13"
 
 # Auckland Transport Board Empowering Act 1934
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/local/1934/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1934/12-auckland-transport-board-empowering-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/local/1934/12/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 13 November 1934
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Transport Board Empowering Act 1934: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the  Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to empower the Governor-General to make Provision for the Alteration of Representation of any Constituency on the Auckland Transport Board; to authorize the said Board to adopt a System of Voting at Elections by the Marking of a Cross; to validate a certain Agreement made between the said Board of the one Part and Thomas Henry Bonnett and Others of the other Part regarding the Running of certain Motor-omnibus Passenger-services and to authorize the said Board to make Similar Contracts; and to authorize the Use of certain Sinking Funds and the Raising of Special Loans for the purchase of certain Debentures.
 
@@ -20,8 +32,6 @@ An Act to empower the Governor-General to make Provision for the Alteration of R
 ## Preamble
 
 WHEREAS there is no provision under the Auckland Transport Board Act 1928, or any amendment thereof, for the alteration of representation of any constituency on the Auckland Transport Board which may be necessary by reason of any merger, union, division, or any other alteration of any constituent district, and it is desirable to empower the Governor-General to make such provision: And whereas pursuant to section [five](../1932/8-auckland-city-empowering-act-193233.md#DLM48594) of the [Auckland City Empowering Act 1932-33](../1932/8-auckland-city-empowering-act-193233.md#DLM48583), the Auckland City Council has passed a resolution determining that at elections for Mayor and Councillors of the City of Auckland and at all polls taken by the Council the method of voting shall be marking a cross: And whereas, in order to avoid as far as possible a dual system of voting in any one district, it is desirable to authorize the Board to adopt for elections and polls in the Auckland Transport District and also certain other local authorities the system of voting by marking a cross instead of striking out names or words: And whereas it is desirable to validate a certain agreement made between the Board of the one part and Thomas Henry Bonnett and others of the other part, and to authorize the Board to make similar contracts: And whereas by section [two](../1932/8-auckland-city-empowering-act-193233.md#DLM48591) of the [Auckland Transport Board Empowering Act 1932-33](../1932/8-auckland-city-empowering-act-193233.md#DLM48583), the Board was authorized to purchase certain debentures of loans raised by the Auckland City Council: And whereas it is desirable to authorize the Board to use certain sinking funds, and, if necessary, to raise a special loan or loans for the purpose of enabling the Board to purchase such debentures:
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM49076"></a>
 
@@ -298,3 +308,19 @@ If during the term of this agreement any one of the said Thomas Henry Bonnett, J
 | E H POTTER, Deputy Chairman. |  |  |
 | W H NAGLE, Member. |  |  |
 | W StJ CLARKE, Secretary. |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Transport Board Empowering Act 1934. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
