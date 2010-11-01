@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 November 2010
 
 **Assent:** 21 December 2004
 
@@ -2840,7 +2840,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Crown Health Financing Agency |  |  |  |  |  |
 | District Health Boards |  |  |  |  |  |
 | Earthquake Commission | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| Electricity Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |
 | Foundation for Research, Science, and Technology |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |
@@ -2865,6 +2864,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 Crown Health Financing Agency: inserted, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
@@ -2920,6 +2920,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Children's Commissioner |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |
+| Electricity Authority |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |
@@ -2934,6 +2935,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -3655,7 +3657,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3695,6 +3697,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
 
 [Crown Entities Amendment Act 2010](../2010/60-crown-entities-amendment-act-2010.md#DLM3041600) (2010 No 60)
 
