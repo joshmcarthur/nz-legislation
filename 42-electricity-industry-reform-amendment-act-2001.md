@@ -9,11 +9,23 @@ assent: "2001-08-07"
 
 # Electricity Industry Reform Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/42/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 7 August 2001
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Industry Reform Amendment Act 2001: repealed, on 1 November 2010, pursuant to [section 165](../2010/116-electricity-industry-act-2010.md#DLM2634627) of the Electricity Industry Act 2010 (2010 No 116).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -299,10 +311,18 @@ Section [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 > - (a) any business, involvement, or interest, or class of business, involvement, or interest, from the application of this Act; or
 > - (b) any person or class of persons from compliance with any provisions of this Act or any regulations made under it.
 
-**Legislative history**
+**Notes**
 
-25 July 2001 Divided from Electricity Industry Bill (Bill 86-1), (Bill 86-2C)
+### 1 General
 
-31 July 2001 Third reading
+This is an eprint of the Electricity Industry Reform Amendment Act 2001. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-7 August 2001 Royal assent
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Act 2010 (2010 No 116): [section 165](../2010/116-electricity-industry-act-2010.md#DLM2634627)
