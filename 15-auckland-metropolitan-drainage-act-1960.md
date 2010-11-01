@@ -9,9 +9,21 @@ assent: "1960-10-28"
 
 # Auckland Metropolitan Drainage Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/local/1960/15/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/local/1960/15/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 28 October 1960
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Auckland Metropolitan Drainage Act 1960: repealed (sections 75, 77, 79, 81, and 84 continue in force for certain purposes until 1 July 2015, unless Auckland Council makes a new trade waste bylaw before 1 July 2015), on 1 November 2010  by [section 114(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016881) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 An Act to provide for the drainage of the City of Auckland and the suburbs thereof.
 
@@ -1540,3 +1552,51 @@ Section [101](#DLM59298)
 - 1948, No 1 (Local)— The Auckland Metropolitan Drainage Amendment Act 1948.
 - 1951, No 18 (Local)— The Auckland Metropolitan Drainage Amendment Act 1951, except sections 1 and 10(1)(c).
 - 1955, No 9 (Local)— The Auckland Metropolitan Drainage Amendment Act 1955.
+
+**Local Government (Auckland Transitional Provisions) Act 2010**
+
+2010-06-14
+
+see section 2
+
+<a id="DLM3378700"></a>
+
+#### 1 Title
+
+This Act is the [Local Government (Auckland Transitional Provisions) Act 2010](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606).
+
+<a id="DLM3378701"></a>
+
+#### 2 Commencement
+
+(1) Parts 1 and 3 (except section 113(2)) come into force on 1 November 2010.
+
+(2) Section 113(2) comes into force on 1 July 2012.
+
+(3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 3 Amendments and repeals
+
+#### 114 Repeal of Auckland Metropolitan Drainage Act 1960
+
+(1) The Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L)) is repealed.
+
+(2) Despite subsection (1), sections 75, 77, 79, 81, and 84 of that Act continue in force for the purposes of section 25 of this Act until 1 July 2015 as if every reference to the Board were a reference to Watercare Services Limited.
+
+(3) However, if the Auckland Council makes a new trade waste bylaw before 1 July 2015, subsection (2) ceases to apply.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Metropolitan Drainage Act 1960. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 114(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016881)
