@@ -9,13 +9,23 @@ assent: "1983-08-13"
 
 # North Shore Drainage Amendment Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/local/1983/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1983/3-north-shore-drainage-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/local/1983/3/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2010
 
 **Assent:** 13 August 1983
 
-An Act to amend the North Shore Drainage Act 1963
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- North Shore Drainage Amendment Act 1983: repealed, on 1 November 2010, pursuant to [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
+
+An Act to amend the North Shore Drainage Act 1963
 
 <a id="DLM76105"></a>
 
@@ -370,3 +380,19 @@ Every act or omission of the Board on or after the 1st day of August 1974 (being
 #### 24 Amendment to Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md)
 
 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md) to the principal Act is hereby amended by omitting the words “the City of Takapuna, the Boroughs of East Coast Bays, Northcote, and Birkenhead, and part of the County of Waitemata,”, and substituting the words “part of the City of Takapuna, the Cities of Birkenhead and East Coast Bays, the Borough of Northcote, and part of the County of Rodney,”.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the North Shore Drainage Amendment Act 1983. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
