@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2010-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2010-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2010
+**Version as at:** 2 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -2562,7 +2562,7 @@ The amount of the deposit that must accompany a petition under [section 93](../.
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+- Heading: revoked, on 2 November 2010, pursuant to [regulation 3](#DLM49299).
 
 </details>
 
@@ -2570,57 +2570,25 @@ The amount of the deposit that must accompany a petition under [section 93](../.
 
 #### 141 Background
 
-(1) The [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044900) establishes an Auckland Council. The Council is effectively the amalgamation and reorganisation of 8 local authorities and their jurisdictions. [Regulation 16](#DLM55158) of these regulations requires an electoral officer for a local government area to send an enrolment confirmation form to the person or persons listed on the valuation roll as the ratepayer or ratepayers of certain rating units within the local government area to confirm the enrolment of any person as a ratepayer elector of those rating units. This confirmation process is inappropriate for dealing with the first triennial general elections for Auckland (October 2010) as the boundary changes effected by the reorganisation mean that the elections will be conducted in new local government areas.
-
-(2) Accordingly, for the purpose of entering any ratepayer electors on the first electoral roll for Auckland, and only for that purpose, [regulation 142](#DLM2916618) applies.
-
-(3) The normal process of confirming the enrolment of ratepayer electors (contained in [regulations 16](#DLM55158) and [17](#DLM55162)) will apply in relation to subsequent elections for Auckland.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 141: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+- Regulation 141: revoked, on 2 November 2010, by [regulation 3](#DLM49299).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2916618"></a>
 
 #### 142 Enrolment as ratepayer elector for Auckland
 
-(1) The electoral officer for Auckland must, before 30 April 2010, send an enrolment form to the person or persons listed as the ratepayer or ratepayers of each rating unit—
-
-- (a) for which the name of any person is, on 1 March 2010, entered on the electoral roll of an existing local authority as a ratepayer elector:
-- (b) for which a person has, before the close of 1 March 2010, applied for enrolment on the electoral roll of an existing local authority as a ratepayer elector:
-- (c) for which a person has, before the close of 1 March 2010, been nominated under [regulation 18](#DLM55164) to have his or her name entered on the electoral roll of an existing local authority as a ratepayer elector.
-
-(2) Each enrolment form must be in the enrolment form set out in [Schedule 1](#DLM57545).
-
-(3) The electoral officer must send with each enrolment form—
-
-- (a) explanatory material about the changed local government areas for Auckland; and
-- (b) a statement that a ratepayer elector is entitled to be included on the electoral roll if, before the close of 6 July 2010, he or she is qualified as a ratepayer elector under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
-
-(4) If 2 or more persons are listed on the relevant valuation roll as the ratepayer of a rating unit of an existing local authority, it is sufficient for the purposes of subclause (1) if the electoral officer sends an enrolment form (and the additional information) to 1 of those persons.
-
-(5) In this regulation,—
-
-**Auckland** has the same meaning as in [section 4(1)](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
-
-**existing local authority** means the local government areas of the following local authorities as those areas are contained within Auckland:
-
-- (a) Auckland Regional Council:
-- (b) Auckland City Council:
-- (c) Franklin District Council:
-- (d) Manukau City Council:
-- (e) North Shore City Council:
-- (f) Papakura District Council:
-- (g) Rodney District Council:
-- (h) Waitakere City Council.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 142: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+- Regulation 142: revoked, on 2 November 2010, by [regulation 3](#DLM49299).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM57125"></a>
 
@@ -3374,7 +3342,7 @@ Date of notification in *Gazette*: 28 June 2001.
 
 ### 1 General
 
-This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 22 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 2 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3414,6 +3382,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Electoral Regulations 2001 (SR 2001/145): [regulation 3](#DLM49299)
 
 [Local Electoral Amendment Regulations 2010](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811200) (SR 2010/69)
 
