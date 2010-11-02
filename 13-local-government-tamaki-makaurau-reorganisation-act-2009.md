@@ -9,9 +9,9 @@ assent: "2009-05-23"
 
 # Local Government (Tamaki Makaurau Reorganisation) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2010-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2010-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2010
+**Version as at:** 2 November 2010
 
 **Assent:** 23 May 2009
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Tamaki Makaurau Reorganisation) Act 2009: repealed, on 2 November 2010, by [section 8](#DLM2044538).
+
+</details>
 
 <a id="DLM2044511"></a>
 
@@ -2253,7 +2259,7 @@ A sign must be erected in a way that, in the opinion of an officer authorised by
 
 ### 1 General
 
-This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Act 2009. The reprint incorporates all the amendments to the Act as at 31 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Act 2009. The reprint incorporates all the amendments to the Act as at 2 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2293,6 +2299,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 8](#DLM2044538)
 
 [Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) (SR 2010/359)
 
