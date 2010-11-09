@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 9 November 2010
 
 **Assent:** 26 June 1975
 
@@ -22,8 +22,6 @@ A general outline of these changes is set out in the notes at the end of this ep
 This Act is administered in the Ministry of Justice.
 
 An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1962
-
-Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM430988"></a>
 
@@ -1147,6 +1145,8 @@ The Health and Disability Commissioner
 
 Health Benefits Limited
 
+Health Quality and Safety Commission
+
 Health Research Council of New Zealand
 
 The Health Sponsorship Council
@@ -1327,6 +1327,7 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 9 November 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Schedule 1 Part 2: amended, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 2: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109812) of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
 - Schedule 1 Part 2: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967011) of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
@@ -1919,7 +1920,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 9 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1928,6 +1929,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md)
 
 Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
 
