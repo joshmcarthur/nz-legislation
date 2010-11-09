@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2010-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2010-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2010
+**Version as at:** 9 November 2010
 
 **Assent:** 14 December 2000
 
@@ -107,6 +107,8 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 (7) A statutory entity called the Crown Health Financing Agency (**CHFA**) is continued (Part 4—[sections 57 to 59](#DLM81210), and [sections 61 to 69](#DLM81227), and [Schedule 6](#DLM82833)), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
 
+(7A) A statutory entity called the Health Quality and Safety Commission (**HQSC**) is established (Part 4—[sections 59A to 59E](#DLM3397613), [60](#DLM81224), [61](#DLM81227), [66](#DLM81244), [67](#DLM81248), and [69](#DLM81253) and [Schedule 6](#DLM82833)), and has functions that relate to the improvement of the quality and safety of health and disability support services.
+
 (8) Inquiry boards may be appointed by the Minister of Health to conduct an inquiry into, and report to the Minister on, matters like the funding or provision of health services or disability support services, or the management of any publicly-owned health and disability organisation (Part 5—[sections 72 to 86](#DLM81267)).
 
 (9) The Health Funding Authority (**HFA**) is dissolved, and its functions, employees, and assets and liabilities transferred to the Crown, acting through the Ministry of Health ([Part 7](#DLM81601)). However, funding of the provision of health services or disability support services may be further devolved under this Act.
@@ -121,6 +123,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 5(6): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(7): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 5(7): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(7A): inserted, on 9 November 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -184,6 +187,8 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **hospital advisory committee** means a committee established under [section 36](#DLM80840)
 
+**HQSC** means the Health Quality and Safety Commission established by [section 59A(1)](#DLM3397613)
+
 **inquiry board** has the meaning specified in [section 72(1)](#DLM81267)
 
 **Maori**, in [sections 29(4)](#DLM80824), [34](#DLM80838), [35](#DLM80839), and [36](#DLM80840), and [clause 38(2)](#DLM82502) of Schedule 3, means a person of the Maori race of New Zealand, and includes any descendant of such a person
@@ -230,7 +235,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, and CHFA
+**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, CHFA, and HQSC
 
 **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in [Schedule 1](#DLM81650))
 
@@ -277,8 +282,9 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **good employer**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **health professional body**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **HQSC**: inserted, on 9 November 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 6(1) **publicly-owned health and disability organisation**: amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **RHMU**: repealed, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 6(1) **sitting day**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **spouse**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -627,6 +633,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 - (a) to improve, promote, and protect the health of people and communities:
 - (b) to promote the integration of health services, especially primary and secondary health services:
+- (ba) to seek the optimum arrangement for the most effective and efficient delivery of health services in order to meet local, regional, and national needs:
 - (c) to promote effective care or support for those in need of personal health services or disability support services:
 - (d) to promote the inclusion and participation in society and independence of people with disabilities:
 - (e) to reduce health disparities by improving health outcomes for Maori and other population groups:
@@ -641,6 +648,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(ba): inserted, on 9 November 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 22(1)(k): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 22(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -654,6 +662,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 - (a) to ensure the provision of services for its resident population and for other people as specified in its Crown funding agreement:
 - (b) to actively investigate, facilitate, sponsor, and develop co-operative and collaborative arrangements with persons in the health and disability sector or in any other sector to improve, promote, and protect the health of people, and to promote the inclusion and participation in society and independence of people with disabilities:
+- (ba) to collaborate with relevant organisations to plan and co-ordinate at local, regional, and national levels for the most effective and efficient delivery of health services:
 - (c) to issue relevant information to the resident population, persons in the health and disability sector, and persons in any other sector working to improve, promote, and protect the health of people for the purposes of paragraphs (a) and (b):
 - (d) to establish and maintain processes to enable Maori to participate in, and contribute to, strategies for Maori health improvement:
 - (e) to continue to foster the development of Maori capacity for participating in the health and disability sector and for providing for the needs of Maori:
@@ -679,10 +688,14 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 (7) In performing any of its functions in relation to the supply of pharmaceuticals, a DHB must not act inconsistently with the pharmaceutical schedule.
 
+(8) In subsection (1)(ba), **relevant organisations** means 1 or more organisations that a DHB considers relevant to the provision of health services at a local, regional, or national level (for example, a DHB, the Ministry of Health, or an organisation that provides services under a service agreement).
+
 <details><summary>Amendment history</summary>
 
+- Section 23(1)(ba): inserted, on 9 November 2010, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 23(1)(j): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(1)(l): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(8): added, on 9 November 2010, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -1405,6 +1418,126 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 </details>
 
+### Health Quality and Safety Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
+<a id="DLM3397613"></a>
+
+#### 59A Health Quality and Safety Commission
+
+(1) An organisation called the Health Quality and Safety Commission (**HQSC**) is established.
+
+(2) HQSC is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to HQSC except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
+<a id="DLM3397614"></a>
+
+#### 59B Objectives of HQSC
+
+The objectives of HQSC are to lead and co-ordinate work across the health and disability sector for the purposes of—
+
+- (a) monitoring and improving the quality and safety of health and disability support services; and
+- (b) helping providers across the health and disability sector to improve the quality and safety of health and disability support services.
+
+<details><summary>Amendment history</summary>
+
+- Section 59B: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
+<a id="DLM3397615"></a>
+
+#### 59C Functions of HQSC
+
+(1) The functions of HQSC are—
+
+- (a) to advise the Minister on how quality and safety in health and disability support services may be improved; and
+- (b) to advise the Minister on any matter relating to—
+  - (i) health epidemiology and quality assurance; or
+  - (ii) mortality; and
+- (c) to determine quality and safety indicators (such as serious and sentinel events) for use in measuring the quality and safety of health and disability support services; and
+- (d) to provide public reports on the quality and safety of health and disability support services as measured against—
+  - (i) the quality and safety indicators; and
+  - (ii) any other information that HQSC considers relevant for the purpose of the report; and
+- (e) to promote and support better quality and safety in health and disability support services; and
+- (f) to disseminate information about the quality and safety of health and disability support services; and
+- (g) to perform any other function that—
+  - (i) relates to the quality and safety of health and disability support services; and
+  - (ii) HQSC is for the time being authorised to perform by the Minister by written notice to HQSC after consultation with it.
+
+(2) In performing its functions HQSC must, to the extent it considers appropriate, work collaboratively with—
+
+- (a) the Ministry of Health; and
+- (b) the Health and Disability Commissioner; and
+- (c) providers; and
+- (d) any groups representing the interests of consumers of health or disability support services; and
+- (e) any other organisations, groups, or individuals that HQSC considers have an interest in, or will be affected by, its work.
+
+(3) The Minister must, as soon as practicable after giving a notice to HQSC under subsection (1)(g)(ii), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 59C: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
+<a id="DLM3397616"></a>
+
+#### 59D Membership of board
+
+The board of HQSC consists of at least 7 members appointed under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 59D: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
+<a id="DLM3397617"></a>
+
+#### 59E HQSC may appoint mortality review committees
+
+(1) HQSC may appoint 1 or more committees to carry out any of the following functions that HQSC specifies by notice to the committee:
+
+- (a) to review and report to HQSC on specified classes of deaths of persons, or deaths of persons of specified classes, with a view to reducing the numbers of deaths of those classes or persons, and to continuous quality improvement through the promotion of ongoing quality assurance programmes:
+- (b) to advise on any other matters related to mortality that HQSC specifies in the notice.
+
+(2) A committee appointed under subsection (1) (a **mortality review committee**) must develop strategic plans and methodologies that—
+
+- (a) are designed to reduce morbidity and mortality; and
+- (b) are relevant to the committee's functions.
+
+(3) HQSC—
+
+- (a) must, at least annually, provide the Minister with a report on the progress of mortality review committees; and
+- (b) must include each such report in HQSC's next annual report.
+
+(4) The provisions of [Schedule 5](#DLM82811) apply in relation to a mortality review committee.
+
+(5) Every person who fails, without reasonable excuse, to comply with a requirement imposed under [Schedule 5](#DLM82811) by the chairperson of a mortality review committee commits an offence and is liable to a fine not exceeding $10,000.
+
+(6) Every person who discloses information contrary to [Schedule 5](#DLM82811) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+
+(7) Any member of a registered occupational profession who commits an offence under subsection (5) or (6) is liable to any disciplinary proceedings of that profession in respect of the offence, whether or not he or she is fined under that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 59E: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
+
 ### Other provisions
 
 <a id="DLM81224"></a>
@@ -1415,11 +1548,13 @@ In [sections 61 to 69](#DLM81227), **organisation** means each of the following 
 
 - (a) Pharmac:
 - (b) NZBS:
-- (c) CHFA.
+- (c) CHFA:
+- (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
 - Section 60(c): substituted, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 60(d): added, on 9 November 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -1517,23 +1652,19 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 
 <a id="DLM81244"></a>
 
-#### 66 Pharmac, NZBS, and CHFA to operate in financially responsible manner
+#### 66 Pharmac, NZBS, CHFA to operate in financially responsible manner
 
-(1) Every organisation must operate in a financially responsible manner and for this purpose must—
+(1) Every organisation must operate in a financially responsible manner and for this purpose must endeavour to cover all its annual costs (including the cost of capital) from its net annual income.
 
-- (a) *\[Repealed\]*
-- (b) endeavour to cover all its annual costs (including the cost of capital) from its net annual income; and
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
+(1A) Subsection (1) does not apply to HQSC in respect of costs, which are to be met by the Ministry of Health in a financially responsible manner that allows HQSC to carry out its functions to a high standard.
 
 (2) This section does not limit [section 51](../2004/115-crown-entities-act-2004.md#DLM329980) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 66 heading: amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 66(1)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 66(1)(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 66(1)(d): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 66 heading: amended, on 9 November 2010, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 66(1): substituted, on 9 November 2010, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 66(1A): inserted, on 9 November 2010, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 66(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -1586,11 +1717,11 @@ The statements of intent, annual financial statements, and annual reports of an 
 
 #### 70 Further provisions
 
-The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBS, and CHFA.
+The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBS, CHFA, and HQSC.
 
 <details><summary>Amendment history</summary>
 
-- Section 70: amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 70: amended, on 9 November 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -2726,7 +2857,15 @@ In this schedule, unless the context otherwise requires,—
 Elected members of the board of a DHB,—
 
 - (a) if they have not ceased to hold that office earlier and are not re-elected in the next triennial election of members of boards, cease to hold that office when the members elected in that election come into office:
-- (b) are not to hold office as an elected or appointed member of the board of any other DHB.
+- (b) are not to hold office as elected members of the board of any other DHB:
+- (c) may hold office as appointed members of the board of 1 or more other DHBs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(b): substituted, on 9 November 2010, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Schedule 3 clause 3(c): added, on 9 November 2010, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
 
 <a id="DLM82043"></a>
 
@@ -3280,7 +3419,7 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 (1) A board of a DHB may—
 
-- (a) establish 1 or more committees of the board for a particular purpose or purposes:
+- (a) after first obtaining the Minister's approval establish 1 or more committees of the board for a particular purpose or purposes:
 - (b) appoint, as members of a committee of the board, or as the chairperson or deputy chairperson of any such committee, either members of the board, or other persons, or both:
 - (c) dismiss any member, or chairperson, or deputy chairperson, of a committee of the board:
 - (d) dissolve any committee of the board.
@@ -3301,6 +3440,12 @@ The following provisions apply when all or any part of a meeting of a board is r
 (7) Nothing in this clause applies in respect of the community and public health advisory committee, or disability support advisory committee, or hospital advisory committee, of the board of any DHB.
 
 (8) [Clauses 38](#DLM82807) and [39](#DLM82810) of Schedule 4 apply to every committee established under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 38(1)(a): amended, on 9 November 2010, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
 
 ### Delegations
 
@@ -4167,7 +4312,13 @@ The following provisions apply when all or any part of a meeting of a committee 
 
 ## Schedule 5 Provisions applying to mortality review committees
 
-[s 18(5)](#DLM80800)
+[s 59E](#DLM3397617)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 9 November 2010, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
 
 ### Interpretation
 
@@ -4284,13 +4435,13 @@ A mortality review committee may regulate its procedure, at its meetings and oth
 
 <a id="DLM82833"></a>
 
-## Schedule 6 Further provisions applying to Pharmac, NZBS, and CHFA
+## Schedule 6 Further provisions applying to Pharmac, NZBS, CHFA, and HQSC
 
 [s 70](#DLM81258)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 heading: amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 6 heading: amended, on 9 November 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -4304,11 +4455,13 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 
 - (a) Pharmac:
 - (b) NZBS:
-- (c) CHFA.
+- (c) CHFA:
+- (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 1(c): substituted, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 6 clause 1(d): added, on 9 November 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
 
@@ -5298,7 +5451,7 @@ An organisation (other than NZBS) is a public office for the purposes of the [Pu
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 1 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 9 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5338,6 +5491,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) (2010 No 118)
 
 Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md)
 
