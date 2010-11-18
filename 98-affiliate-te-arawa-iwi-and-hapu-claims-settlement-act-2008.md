@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2009-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2010-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2009
+**Version as at:** 18 November 2010
 
 **Assent:** 29 September 2008
 
@@ -41,7 +41,7 @@ This Act is administered by the Office of Treaty Settlements.
 
 (7) By the late 1920s, many Maori owned small, fragmented, and uneconomic interests in a number of blocks throughout their rohe as a result of individualisation and partition of land interests. The Crown attempted to resolve this by introducing consolidation schemes and providing funds for development schemes to utilise land. Landowners’ rights were significantly affected while their land was tied up in development schemes. The Affiliate placed land into over 25 development schemes between 1929 and the mid-1980s. By the early 1990s, most scheme lands in the Rotorua area had been released from Crown control. Some schemes were successful while others struggled to fulfil expectations:
 
-(8) The Crown acquired lands of particular significance to the Affiliate through public works and scenery preservation legislation. In the nineteenth century, land was compulsorily acquired for public works purposes, including roading and railway. In the twentieth century, land was taken for internal communications, electricity generation, scenic reserves, forest plantation, and an aerodrome. Compensation was generally paid for the taking of lands. However, some Affiliate lands were used for roading purposes without compensation. Over time, through purchases and public works takings, the Affiliate lost ownership of some important geothermal lands and wahi tapu. The loss of these lands has impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands:
+(8) The Crown acquired lands of particular significance to the Affiliate through public works and scenery preservation legislation. In the nineteenth century, land was compulsorily acquired for public works purposes, including roading and railway. In the twentieth century, land was taken for internal communications, electricity generation, scenic reserves, forest plantation, and an aerodrome. Compensation was generally paid for the taking of lands. However, some Affiliate lands were used for roading purposes without compensation. Over time, through purchases and public works takings, the Affiliate lost ownership of some important geothermal lands and wahi tapu. The loss of these lands has impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands.
 
 <a id="DLM1375534"></a>
 
@@ -59,6 +59,7 @@ This Act is the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): sections 107 and 108 brought into force, on 18 November 2010, by the [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md#DLM3291806) (SR 2010/364).
 - Section 2(2): Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (except sections 107 and 108) brought into force, on 4 June 2009, by the [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011400) (SR 2009/115).
 
 </details>
@@ -1814,9 +1815,9 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 OIC SR 2010/364 2010-11-18
 
-[Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
+[Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060)
 
-See 108(3) above for Tourist and Health Resorts Control Act 1908; and 108(4) for Reserves Act 1977
+See 108(3) above for Tourist and Health Resorts Control Act 1908
 
 ### School sites
 
@@ -3027,9 +3028,9 @@ The historical CNI forests land claims (as defined in [section 4](99-central-nor
 
 ### 1 General
 
-This is a reprint of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008. The reprint incorporates all the amendments to the Act as at 4 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008. The reprint incorporates all the amendments to the Act as at 18 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3067,5 +3068,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md#DLM3291806) (SR 2010/364)
 
 [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011400) (SR 2009/115)
