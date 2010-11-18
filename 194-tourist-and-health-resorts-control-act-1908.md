@@ -9,13 +9,17 @@ assent: "1908-08-04"
 
 # Tourist and Health Resorts Control Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/194/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/194/en/2010-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 November 2010
 
 **Assent:** 4 August 1908
 
-An Act to consolidate certain enactments of the General Assembly relating to the administration and control of tourist and health resorts and reserves
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to consolidate certain enactments of the General Assembly relating to the administration and control of tourist and health resorts and reserves
 
 <a id="DLM175065"></a>
 
@@ -200,12 +204,29 @@ Section [5](#DLM175080)
 | Pukeroa Domain, Rotorua. |  |
 | Kuirua Domain, Rotorua. | Aorangi Domain. |
 | Medical Officer's Reserve, Rotorua. | Te Ana Domain. |
-| Whakarewarewa Thermal Springs Reserve. |  |
+|  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 18 November 2010, by [section 108(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375881) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - The words “Piha Domain” were omitted by section [13(10)](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM188763) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916.
 - The words “Pukaki Domain” were omitted by section [17(3)](../1963/128-reserves-and-other-lands-disposal-act-1963.md#DLM349989) Reserves and Other Lands Disposal Act 1963.
 - The words “Resolution Island” were omitted by section 62(2) National Parks Act 1952.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Tourist and Health Resorts Control Act 1908. The eprint incorporates all the amendments to the Act as at 18 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98): [section 108(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375881)
