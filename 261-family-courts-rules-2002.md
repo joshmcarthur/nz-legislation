@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2010-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 22 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -2624,20 +2624,44 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 - (c) giving or serving a notice; or
 - (d) the doing of an act.
 
-(2) The time may be reduced or extended by consent of each person or party affected, or by an order made by the court or Registrar—
+(2) An order reducing the time may be made by—
 
-- (a) on an interlocutory application for the purpose; and
-- (b) subject to any terms or conditions the court or Registrar thinks fit.
+- (a) a Judge on such terms and conditions (if any) the Judge thinks fit if—
+  - (i) each person or party affected consents; or
+  - (ii) whether or not an interlocutory application for the purpose is filed, the Judge considers it appropriate in the circumstances to avoid undue hardship or a risk of harm to any person; or
+- (b) a Registrar on such terms and conditions (if any) the Registrar thinks fit if—
+  - (i) each person or party affected consents; or
+  - (ii) an interlocutory application for the purpose is filed and the Registrar considers it appropriate in the circumstances to avoid undue hardship or a risk of harm to any person.
 
-(3) An order extending the time may be made even though the application for the order is made after the time has expired.
+(3) An order extending the time may be made before or after the time has expired by—
 
-(4) The court or Registrar may, on an interlocutory application for the purpose, vary an order extending or reducing the time.
+- (a) a Judge on such terms and conditions (if any) the Judge thinks fit if—
+  - (i) each person or party affected consents; or
+  - (ii) whether or not an interlocutory application for the purpose is filed, the Judge is satisfied that it is in the interests of justice to make the order; or
+- (b) a Registrar on such terms and conditions (if any) the Registrar thinks fit if—
+  - (i) each person or party affected consents; or
+  - (ii) an interlocutory application for the purpose is filed and the Registrar is satisfied that it is in the interests of justice to make the order.
 
-(5) No order extending the time may be made if it appears to the court or Registrar that the application for the order was made with the main object of delaying the proceedings to the detriment of another or the other party.
+(4) An order varying an order made under subclause (2) or (3) may be made by a Judge or Registrar on such terms and conditions (if any) the Judge or Registrar thinks fit if—
 
-(6) This rule is subject to every Act and each other of these rules.
+- (a) each person or party affected consents; or
+- (b) an interlocutory application for the purpose is filed (whether before or after the time has expired) and the Judge or Registrar considers it appropriate in the circumstances.
+
+(5) An interlocutory application filed under this rule may be made without notice.
+
+(6) This rule is subject to every Act and any other of these rules.
 
 SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 [r 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 132(2): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(3): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(4): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(5): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(6): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+
+</details>
 
 ### Striking out and adding parties
 
@@ -8467,6 +8491,10 @@ Children affected by the application:
 
 Previous applications: \[*give the file number of any previous applications between the parties, and the court where they were filed*\]
 
+Existing orders between the parties: \[*give details of any existing order between the parties, including the date the order was made, the court that made the order, and the court file number*\]
+
+Existing orders relating to any child: \[*give details of any existing order relating to any child affected by the application, including the date the order was made, the court that made the order, and the court file number*\]
+
 Date stamp:
 
 The accompanying applications are filed by:
@@ -8478,6 +8506,7 @@ Email address:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 7: substituted, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Schedule 1 form G 7: amended, on 22 November 2010, by [rule 5](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298508) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 
 </details>
 
@@ -20218,7 +20247,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 22 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -20258,6 +20287,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Amendment Rules (No 3) 2010](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298500) (SR 2010/368)
 
 [Family Courts Amendment Rules (No 2) 2010](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976763) (SR 2010/122)
 
