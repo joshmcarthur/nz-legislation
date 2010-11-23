@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 23 November 2010
 
 **Assent:** 1 November 2007
 
@@ -7653,16 +7653,18 @@ beneficiary income , bonus issue , dividend , exempt income , fully imputed , pa
 
 <a id="DLM1513181"></a>
 
-#### CW 16 Income of Governor-General
+#### CW 16 Allowance of Governor-General and other benefits and privileges
 
 The following are exempt income:
 
-- (a) the salary and allowance of the Governor-General paid under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md):
-- (b) the salary of a person acting as the Administrator of the Government paid under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md).
+- (a) the allowance of the Governor-General, paid under [section 6](../2010/122-governor-general-act-2010.md#DLM2999123) of the Governor-General Act 2010:
+- (b) any benefit or privilege provided under an agreement made under [section 11(1)](../2010/122-governor-general-act-2010.md#DLM2999128) of the Governor-General Act 2010 or an agreement referred to in [section 28(1)(d)](../2010/122-governor-general-act-2010.md#DLM2999154) of that Act.
 
-exempt income , pay
+<details><summary>Amendment history</summary>
 
-2004 No 35 s [CW 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- Section CW 16: substituted, on 23 November 2010, by [section 23](../2010/122-governor-general-act-2010.md#DLM2999145)of the Governor-General Act 2010 (2010 No 122).
+
+</details>
 
 <a id="DLM1513183"></a>
 
@@ -7929,7 +7931,7 @@ amount , company , employer , exempt income , income , New Zealand , non-residen
 - (a) is a crew member of a pleasure craft; and
 - (b) is a non-resident, a matter determined without applying [section YD 1(3)](#DLM1523134) (Residence of natural persons); and
 - (c) is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
-- (d) is not in New Zealand unlawfully under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+- (d) is not in New Zealand unlawfully under the Immigration Act 2007
 
 **pleasure craft** is defined in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
@@ -77446,12 +77448,15 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 
 (4) A periodic payment of a pension, allowance, or annuity made to a person or their spouse, civil union partner, de facto partner, child, or dependant in connection with the past employment of the person is included in their salary or wages.
 
-**Payments to members of Parliament and judicial officers**
+**Payments to Governor-General, members of Parliament, and judicial officers**
 
 (5) The following payments made under a determination of the Remuneration Authority are included in salary or wages
 
+- (aa) salary made to the Governor-General:
 - (a) salary or allowances made to a member of Parliament:
 - (b) salary and principal allowances made to a judicial officer.
+
+(5B) A payment to a person made under [section 7](../2010/122-governor-general-act-2010.md#DLM2999124) of the Governor-General Act 2010 is included in the salary and wages of that person.
 
 **Certain benefits and grants**
 
@@ -77486,6 +77491,9 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by [section 133](110-taxation-kiwisaver-act-2007.md#DLM1107426) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)(d): added, on 1 April 2008, by [section 133](110-taxation-kiwisaver-act-2007.md#DLM1107426) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 5(5) heading: amended, on 23 November 2010, by [section 24(1)](../2010/122-governor-general-act-2010.md#DLM2999147) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5)(aa): inserted, on 23 November 2010, by [section 24(2)](../2010/122-governor-general-act-2010.md#DLM2999147) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5B): inserted, on 23 November 2010, by [section 24(3)](../2010/122-governor-general-act-2010.md#DLM2999147) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(6)(b): substituted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -84712,7 +84720,7 @@ In this Act, unless the context requires otherwise,—
 
 **employment** has a meaning corresponding to the meaning of**employee** , and—
 
-- (a) includes the activities performed by a member of Parliament or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
+- (a) includes the activities performed by the Governor-General, a member of Parliament, or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
 - (b) is defined in [section ME 2(1)](#DLM1518572) (Meaning of employment for this subpart) for the purposes of subpart [ME](#DLM1518563) (Minimum family tax credit) and the definition of **full-time earner**
 
 **employment income** means an amount that is income under [section CE 1](#DLM1512779) (Amounts derived in connection with employment)
@@ -88270,6 +88278,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer sponsored group policy**: inserted, on 1 July 2010, by [section 557(56)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer's superannuation cash contribution** : inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employment**: amended, on 23 November 2010, by [section 25](../2010/122-governor-general-act-2010.md#DLM2999148) of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by [section 550(13)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **entering partner**: inserted, on 1 April 2008, by [section 23(5)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -111571,7 +111580,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 23 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -111580,6 +111589,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Governor-General Act 2010 (2010 No 122): [sections 22–25](../2010/122-governor-general-act-2010.md#DLM2999144)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 5–11](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101), [14](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323), [15](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955105), [17–67](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106), [69–87](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186415), [89–93](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341), [95](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343), [97–113](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955166), [115](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178), [116](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179), [117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349), [118–124](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375)
 
