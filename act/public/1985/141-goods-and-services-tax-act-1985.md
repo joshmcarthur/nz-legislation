@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 23 November 2010
 
 **Assent:** 3 December 1985
 
@@ -966,7 +966,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
   Provided that where any person, in carrying on any taxable activity, accepts any office, any services supplied by that person as the holder of that office shall be deemed to be supplied in the course or furtherance of that taxable activity; or
 
 - (c) any engagement, occupation, or employment—
-  - (i) pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md):
+  - (i) pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) or the Governor-General Act 2010:
   - (ii) as a Judge, Solicitor-General, Controller and Auditor-General, or Ombudsman:
   - (iia) pursuant to an appointment made by the Governor-General or the Governor-General in Council and evidenced by a warrant or by an Order in Council or by a notice published in the *Gazette* in accordance with [section 2(2)](../1919/18-official-appointments-and-documents-act-1919.md#DLM190788) of the Official Appointments and Documents Act 1919:
   - (iii) as a Chairman or member of any local authority or any statutory board, council, committee, or other body; or
@@ -978,6 +978,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 - Section 6(2): substituted, by [section 87(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70881) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)(a): amended, on 3 December 1985, by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(aa) and (c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(3)(c)(i): amended, on 23 November 2010, by [section 21(2)](../2010/122-governor-general-act-2010.md#DLM3324300) of the Governor-General Act 2010 (2010 No 122).
 - Section 6(3)(c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 
 </details>
@@ -5733,7 +5734,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 23 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5742,6 +5743,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Governor-General Act 2010 (2010 No 122): [section 21(2)](../2010/122-governor-general-act-2010.md#DLM3324300)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
