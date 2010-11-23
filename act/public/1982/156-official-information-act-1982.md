@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2010
+**Version as at:** 23 November 2010
 
 **Assent:** 17 December 1982
 
@@ -1574,6 +1574,8 @@ Representation Commission
 
 Reserve Bank of New Zealand
 
+Rugby World Cup Authority
+
 Securities Commission
 
 Sentencing Council
@@ -1736,6 +1738,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Related companies of State enterprises (within the meaning of section 2(1A)): inserted, on 10 April 1992, by section 3 of the Official Information Amendment Act 1992 (1992 No 24).
 - Schedule 1 Remuneration Authority: inserted, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 1 Rugby World Cup Authority: inserted, on 23 November 2010, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
 - Schedule 1 Rural Electrical Reticulation Council: repealed, on 1 April 1997, by [section 56(1)](../1992/122-electricity-act-1992.md#DLM282825) of the Electricity Act 1992 (1992 No 122).
 - Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
@@ -1839,7 +1842,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 23 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 23 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1879,6 +1882,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md)
 
 Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): [section 16](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636)
 
