@@ -10,9 +10,9 @@ gazetted: "2003-06-23"
 
 # Corporations (Investigation and Management) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/136/en/2003-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/136-corporations-investigation-and-management-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/136/en/2010-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2003
+**Version as at:** 25 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Corporations (Investigation and Management) Order 2003: revoked, at 11.30 am on 25 November 2010, by [clause 5](../2010/377-corporations-investigation-and-management-order-no-5-2010.md#DLM3306620) of the Corporations (Investigation and Management) Order (No 5) 2010 (SR 2010/377).
+
+</details>
 
 Pursuant to [section 38](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144942) of the Corporations (Investigation and Management) Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Commerce given in accordance with a recommendation of the Securities Commission, makes the following order.
 
@@ -82,16 +88,6 @@ Sleinad Finance Company Limited
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-<a id="DLM192598"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force at 1 pm on 20 June 2003, declares that CH Finance Limited (In Liquidation), ICMG Leasing Limited (In Liquidation), The Independent Creative Management Group Limited (In Liquidation), Toi Te Atatu Limited, Opol Limited, ICMG Holding Limited, ICMG Property Company Limited, and Sleinad Finance Company Limited are subject to statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) (the **Act**).
-
-The order appoints statutory managers in respect of each of those corporations and empowers the statutory managers to exercise individually the powers conferred by [Part 3](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Act.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 June 2003.
@@ -100,9 +96,9 @@ Date of notification in *Gazette*: 23 June 2003.
 
 ### 1 General
 
-This is a reprint of the Corporations (Investigation and Management) Order 2003. The reprint incorporates all the amendments to the order as at 24 June 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corporations (Investigation and Management) Order 2003. The reprint incorporates all the amendments to the order as at 25 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -112,7 +108,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -140,3 +136,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corporations (Investigation and Management) Order (No 5) 2010 (SR 2010/377): [clause 5](../2010/377-corporations-investigation-and-management-order-no-5-2010.md#DLM3306620)
