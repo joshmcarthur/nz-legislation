@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2010-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 25 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -131,7 +131,10 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 (1) In the event of any inconsistency between these regulations and any other regulations made under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), these regulations prevail over such other regulations.
 
-(1A) However, these regulations do not limit any regulations made under [section 74](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, to the extent that the later regulations relate to included species in the Te Arawa fisheries area.
+(1A) However, these regulations do not limit any regulations made under—
+
+- (a) [section 74](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, to the extent to which the later regulations relate to included species in the Te Arawa fisheries area:
+- (b) [section 93(3)](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010.
 
 (2) Until the Minister confirms a Tangata Kaitiaki/Tiaki for an area/rohe moana in accordance with [regulation 9](#DLM268634) of these regulations, [regulations 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) and [27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 apply to the taking of fisheries resources for customary food gathering purposes from that area/rohe moana.
 
@@ -139,7 +142,7 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1A): inserted, on 26 September 2006, by [section 100(3)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Regulation 4(1A): substituted, on 25 November 2010, by [section 96](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 - Regulation 4(2): amended, on 1 March 2006, by [regulation 3](../2005/342-fisheries-kaimoana-customary-fishing-amendment-regulations-2005.md#DLM364552) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2005 (SR 2005/342).
 
 </details>
@@ -898,9 +901,9 @@ Date of notification in *Gazette*: 10 December 1998.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Kaimoana Customary Fishing) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 20 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Kaimoana Customary Fishing) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 25 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -910,7 +913,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -938,6 +941,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24): [section 96](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172)
 
 [Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2008](../2008/400-fisheries-kaimoana-customary-fishing-amendment-regulations-2008.md#DLM1688800) (SR 2008/400)
 
