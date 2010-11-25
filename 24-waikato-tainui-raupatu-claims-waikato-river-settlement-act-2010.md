@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2010-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2010-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2010
+**Version as at:** 25 November 2010
 
 **Assent:** 7 May 2010
 
@@ -113,13 +113,12 @@ This Act comes into force as follows:
 
 OIC SR 2010/379 2010-11-25
 
-[Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](#DLM1630000)
-
 sections 22 to 34, 88 to 91, and 96 and Schedules 4 to 6 and 8
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22 to 34, 88 to 91, and 96 and Schedules 4 to 6 and 8 brought into force, on 24 September 2010, by the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266).
+- Section 2(b): Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 24 September 2010, by the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266).
+- Section 2(b): sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 25 November 2010, by [clause 2(a)](../../../secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md#DLM3298405) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act and Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act Commencement Order 2010 (SR 2010/379).
 
 </details>
 
@@ -3315,7 +3314,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 ### 1 General
 
-This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 24 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 25 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3355,5 +3354,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act and Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act Commencement Order 2010 (SR 2010/379): [clause 2(a)](../../../secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md#DLM3298405)
 
 [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266)
