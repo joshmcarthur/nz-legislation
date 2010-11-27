@@ -10,9 +10,9 @@ gazetted: "2010-02-25"
 
 # Social Security (Rates of Benefits and Allowances) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/21/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/21/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 27 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -45,6 +45,12 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2010.
 (1) This order (except [clause 6](#DLM2748902) and [Schedule 3](#DLM2748904)) comes into force on 1 April 2010.
 
 (2) [Clause 6](#DLM2748902) and [Schedule 3](#DLM2748904) come into force immediately after the commencement of the rest of this order.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order 2010: validated and confirmed, on 27 November 2010, by [section 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md) of the Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127).
+
+</details>
 
 <a id="DLM2748928"></a>
 
@@ -215,7 +221,7 @@ Date of notification in *Gazette*: 25 February 2010.
 
 ### 1 General
 
-This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2010. The reprint incorporates all the amendments to the order as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2010. The reprint incorporates all the amendments to the order as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -255,5 +261,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127): [section 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md)
 
 Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md)
