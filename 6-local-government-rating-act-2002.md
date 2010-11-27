@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 27 November 2010
 
 **Assent:** 30 March 2002
 
@@ -134,8 +134,8 @@ In this Act, unless the context otherwise requires,—
 
 **funding impact statement** means,—
 
-- (a) in relation to the first financial year to which a long-term council community plan relates, the funding impact statement included in the plan under [clause 10](84-local-government-act-2002.md#DLM176058) of Schedule 10 of the Local Government Act 2002; and
-- (b) in relation to any other year, means the funding impact statement included, under [clause 13](84-local-government-act-2002.md#DLM176066) of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under [section 95](84-local-government-act-2002.md#DLM172347) of that Act
+- (a) in relation to the first financial year to which a long-term plan relates, the funding impact statement included in the plan under [clause 15](84-local-government-act-2002.md#DLM3419224) of Schedule 10 of the Local Government Act 2002; and
+- (b) in relation to any other year, means the funding impact statement included, under [clause 20](84-local-government-act-2002.md#DLM3419230) of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under [section 95](84-local-government-act-2002.md#DLM172347) of that Act
 
 **general rate** means a rate set under [section 13](#DLM132218)
 
@@ -147,7 +147,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** means a territorial authority or a regional council
 
-**long-term council community plan** means a long-term council community plan under [section 93](84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002
+**long-term plan** means a long-term plan under [section 93](84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002
 
 **lump sum contribution** has the meaning set out in [section 117A](#DLM133116)
 
@@ -216,7 +216,10 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **capital project**: inserted, on 28 June 2006, by [section 4(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **funding impact statement**: inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 5 **long-term council community plan**: inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **funding impact statement** paragraph (a): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 **funding impact statement** paragraph (b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 **long-term council community plan**: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 **long-term plan**: inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **lump sum contribution**: inserted, on 28 June 2006, by [section 4(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 **postponement policy**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **rate** paragraph (b): amended, on 28 June 2006, by [section 4(2)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
@@ -517,17 +520,17 @@ Two or more rating units must be treated as 1 unit for setting a rate if those u
 (2) Rates set by a local authority must—
 
 - (a) relate to a financial year or part of a financial year; and
-- (b) be set in accordance with the relevant provisions of the local authority’s long-term council community plan and funding impact statement for that financial year.
+- (b) be set in accordance with the relevant provisions of the local authority’s long-term plan and funding impact statement for that financial year.
 
-(3) A local authority may set a rate that is not provided for in its long-term council community plan and funding impact statement only if—
+(3) A local authority may set a rate that is not provided for in its long-term plan and funding impact statement only if—
 
-- (a) the local authority is satisfied that the rate is required to meet an unforeseen and urgent need for revenue that cannot reasonably be met by any other means, having regard to the manner in which it has, in its long-term council community plan and funding impact statement allocated the costs of the activities or groups of activities to which the need for revenue relates; and
+- (a) the local authority is satisfied that the rate is required to meet an unforeseen and urgent need for revenue that cannot reasonably be met by any other means, having regard to the manner in which it has, in its long-term plan and funding impact statement allocated the costs of the activities or groups of activities to which the need for revenue relates; and
 - (b) the local authority has given at least 14 days’ public notice of its intention to set the rate.
 
 (4) Notice under subsection (3)(b) must include—
 
 - (a) the information in relation to the rate that would otherwise have been required to be included in the local authority’s funding impact statement; and
-- (b) a statement of the nature of the unforeseen and urgent need for revenue and the reasons why that need cannot reasonably be met by any other means, having regard to the manner in which the local authority has, in its long-term council community plan, allocated the costs of the activities or groups of activities to which the need for revenue relates.
+- (b) a statement of the nature of the unforeseen and urgent need for revenue and the reasons why that need cannot reasonably be met by any other means, having regard to the manner in which the local authority has, in its long-term plan, allocated the costs of the activities or groups of activities to which the need for revenue relates.
 
 (5) The local authority must, within 20 working days after making a resolution, send a copy of it to the Secretary of Local Government.
 
@@ -536,8 +539,12 @@ Two or more rating units must be treated as 1 unit for setting a rate if those u
 <details><summary>Amendment history</summary>
 
 - Section 23(2)(b): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 23(2)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(3): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 23(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(3)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(4): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 23(4)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -1284,7 +1291,7 @@ If the rates invoice is not delivered at least 14 days before the due date, the 
 (2) A policy adopted under subsection (1)—
 
 - (a) must be adopted using the special consultative procedure; and
-- (b) may be included in the long-term council community plan.
+- (b) may be included in the long-term plan.
 
 (3) A policy adopted under this section may provide for the local authority to discount the amount of the rates if payment is made by a specified date before the due date or dates.
 
@@ -1292,6 +1299,7 @@ If the rates invoice is not delivered at least 14 days before the due date, the 
 
 <details><summary>Amendment history</summary>
 
+- Section 55(2)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 55(2)(b): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -2282,7 +2290,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 
 (1) A local authority may remit all or part of the rates (including penalties for unpaid rates) on Māori freehold land if—
 
-- (a) its policy on the remission and postponement of rates on Māori freehold land adopted under [section 102(4)(f)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 includes provision for the remission of the rates; and
+- (a) its policy on the remission and postponement of rates on Māori freehold land adopted under [section 102(1)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 includes provision for the remission of the rates; and
 - (b) the local authority is satisfied that the conditions and criteria in the policy are met.
 
 (2) [Sections 85(2)](#DLM132755) and [86](#DLM132757) apply to a remission made under subsection (1).
@@ -2294,6 +2302,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 <details><summary>Amendment history</summary>
 
 - Section 114(1)(a): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 114(1)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2303,7 +2312,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 
 (1) A local authority must postpone the requirement to pay all or part of the rates on Māori freehold land (including penalties for unpaid rates) if—
 
-- (a) its policy on the remission and postponement of rates on Māori freehold land adopted under [section 102(4)(f)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 includes provision for the postponement of the requirement to pay rates; and
+- (a) its policy on the remission and postponement of rates on Māori freehold land adopted under [section 102(1)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 includes provision for the postponement of the requirement to pay rates; and
 - (b) the ratepayer has applied in writing for a postponement; and
 - (c) the local authority is satisfied that the conditions and criteria in the policy are met.
 
@@ -2316,6 +2325,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 <details><summary>Amendment history</summary>
 
 - Section 115(1)(a): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 115(1)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2329,7 +2339,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 
 (3) In determining whether to consent to an order under subsection (1) or whether to seek an order under subsection (2), the local authority must consider—
 
-- (a) the provisions of the policy on the remission and postponement of rates on Māori freehold land adopted by the local authority under [section 102(4)(f)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002; and
+- (a) the provisions of the policy on the remission and postponement of rates on Māori freehold land adopted by the local authority under [section 102(1)](84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002; and
 - (b) the objectives set out in [Schedule 11](84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002.
 
 1988 No 97 s 182
@@ -2337,6 +2347,7 @@ The Māori Land Court must cancel an order made under [section 108(2)](#DLM13279
 <details><summary>Amendment history</summary>
 
 - Section 116(3)(a): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 116(3)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 116(3)(b): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -2405,7 +2416,7 @@ In this Part, unless the context otherwise requires,—
 - (b) contain the matters required under [section 117E(1)](#DLM133138); and
 - (c) be adopted as part of the local authority’s—
   - (i) annual plan; or
-  - (ii) long-term council community plan (or as an amendment to its long-term council community plan).
+  - (ii) long-term plan (or as an amendment to its long-term plan).
 
 (4) In developing a funding plan, a local authority must give equal weight to the financial interests of those ratepayers who may elect to make a lump sum contribution and those who may decide not to do so.
 
@@ -2414,6 +2425,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 117B: inserted, on 28 June 2006, by [section 10](../2006/28-local-government-rating-amendment-act-2006.md#DLM374314) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 117B(3)(c)(ii): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2798,7 +2810,7 @@ In this subpart, unless the context otherwise requires,—
 
 (4) Notice under subsection (3) must include—
 
-- (a) the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority’s long-term council community plan or annual plan; and
+- (a) the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority’s long-term plan or annual plan; and
 - (b) a statement of the reason why the local authority has determined that it is desirable to set the rate again.
 
 (5) If setting the rate again results in a change to the amount of rates to be assessed to any rating unit,—
@@ -2808,6 +2820,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 119(4)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 119(4)(a): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -3143,13 +3156,14 @@ A Judge, Justice, or Community Magistrate must not be treated as interested in a
 
 (2) Subsection (1) applies until the close of 30 June 2004.
 
-(2A) Despite subsection (2), a local authority that has adopted a long-term council community plan for a period beginning on 1 July 2003 may remit rates, as if the Rating Powers Act 1988 were in force, until the close of 30 June 2005.
+(2A) Despite subsection (2), a local authority that has adopted a long-term plan for a period beginning on 1 July 2003 may remit rates, as if the Rating Powers Act 1988 were in force, until the close of 30 June 2005.
 
 (3) Rates that are remitted under subsection (1) must be treated as if they are remitted rates under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 139(2A): inserted, on 7 July 2004, by [section 11](../2004/66-local-government-rating-amendment-act-2004.md#DLM304047) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 139(2A): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -4610,9 +4624,9 @@ Any amendments made by this Act that have the effect of requiring an amendment t
 
 ### 1 General
 
-This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4622,7 +4636,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4650,6 +4664,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010: [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Local Government (Rating) Amendment Act 2006 (2006 No 28)](../2006/28-local-government-rating-amendment-act-2006.md#DLM373996)
 
