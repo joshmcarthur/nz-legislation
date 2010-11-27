@@ -10,9 +10,9 @@ gazetted: "2010-08-19"
 
 # Road User Charges (Rates) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/243/en/2010-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/243/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 October 2010
+**Version as at:** 27 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -47,6 +47,12 @@ This order comes into force on 1 October 2010.
 2010-10-01
 
 [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges (Rates) Order 2010: confirmed, on 27 November 2010, by [section 14(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md) of the Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127).
+
+</details>
 
 <a id="DLM3150138"></a>
 
@@ -359,7 +365,7 @@ Date of notification in *Gazette*: 19 August 2010.
 
 ### 1 General
 
-This is a reprint of the Road User Charges (Rates) Order 2010. The reprint incorporates all the amendments to the order as at 15 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges (Rates) Order 2010. The reprint incorporates all the amendments to the order as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -399,5 +405,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127): [section 14(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md)
 
 Road User Charges (Rates) Order (No 2) 2010 (SR 2010/287): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/287-road-user-charges-rates-order-no-2-2010.md)
