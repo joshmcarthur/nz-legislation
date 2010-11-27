@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 27 November 2010
 
 **Assent:** 22 September 2009
 
@@ -104,7 +104,7 @@ The purpose of this Act is—
 
 **Local Government Commission** means the Local Government Commission continued under [section 28](../2002/84-local-government-act-2002.md#DLM171839) of the Local Government Act 2002
 
-**LTCCP** means the Auckland Council long-term council community plan
+**LTP** means the Auckland Council long-term plan
 
 **mana whenua group** means an iwi or hapu that—
 
@@ -147,6 +147,8 @@ and **water supply or wastewater services**, **water supply services**, and **wa
 - Section 4(1) **Auckland Transport**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **Auckland water organisation**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **local board plan**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **LTCCP**: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 4(1) **LTP**: inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 4(1) **mana whenua group**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **mataawaka**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **selection body**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
@@ -237,7 +239,7 @@ Part 2 of schedule 2 amended by subs (4) of this section
 
 (2) Without limiting subsection (1), it is the role of the mayor to—
 
-- (a) lead the development of Council plans (including the LTCCP and the annual plan), policies, and budgets for consideration by the governing body; and
+- (a) lead the development of Council plans (including the LTP and the annual plan), policies, and budgets for consideration by the governing body; and
 - (b) ensure there is effective engagement between the Auckland Council and the people of Auckland, including those too young to vote.
 
 (3) For the purposes of subsections (1) and (2), the mayor has the following powers:
@@ -267,6 +269,7 @@ Part 2 of schedule 2 amended by subs (4) of this section
 
 <details><summary>Amendment history</summary>
 
+- Section 9(2)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 9(2)(b): amended, on 1 November 2010, by [section 11(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016045) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 9(7)(a): amended, on 1 November 2010, by [section 11(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016045) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
@@ -411,9 +414,15 @@ A local board must be established for each local board area for the purposes of�
 
 (2) Unlike other local authorities, both the governing body and the local boards are responsible and democratically accountable for the decision making of the Auckland Council. Whether responsibility for making any particular decision rests with the governing body or 1 or more or all of the local boards depends on the nature of the decision being made.
 
-(3) [Section 15](#DLM2322321) sets out the classes of decisions that the governing body must make. [Section 16](#DLM2322322) sets out the classes of decisions that local boards must make. Both sections include a class of decisions in respect of non-regulatory activities of the Council. The governing body allocates responsibility for any particular decision in this class of decisions to either itself or the local boards by applying the principles set out in [section 17](#DLM2322323). The results of the allocation must then be set out in the LTCCP and annual plans of the Council so that the people of Auckland, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the Council.
+(3) [Section 15](#DLM2322321) sets out the classes of decisions that the governing body must make. [Section 16](#DLM2322322) sets out the classes of decisions that local boards must make. Both sections include a class of decisions in respect of non-regulatory activities of the Council. The governing body allocates responsibility for any particular decision in this class of decisions to either itself or the local boards by applying the principles set out in [section 17](#DLM2322323). The results of the allocation must then be set out in the LTP and annual plans of the Council so that the people of Auckland, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the Council.
 
 (4) To determine local wishes and priorities in relation to the non-regulatory activities for which a local board is allocated responsibility, the board must consult its communities. The local board does this by preparing a local board plan under [section 20](#DLM2322328). This plan is used as a basis for the board to develop an annual local board agreement with the governing body under [section 21](#DLM2322333) in which the nature, levels, and funding of the activities are set out.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM2322321"></a>
 
@@ -491,13 +500,25 @@ A local board must be established for each local board area for the purposes of�
 
 <a id="DLM2322324"></a>
 
-#### 18 Local activities must be identified in LTCCP and annual plan
+#### 18 Local activities must be identified in LTP and annual plan
 
-(1) The LTCCP and each annual plan must identify the non-regulatory activities of the Auckland Council for which decision-making responsibility is allocated to local boards under [section 17](#DLM2322323).
+(1) The LTP and each annual plan must identify the non-regulatory activities of the Auckland Council for which decision-making responsibility is allocated to local boards under [section 17](#DLM2322323).
 
-(2) For the purposes of [clause 2](../2002/84-local-government-act-2002.md#DLM176049) of Schedule 10 of the Local Government Act 2002, the activities must be grouped together (whether in 1 or more groups) separately from any other activity or group of activities of the Council.
+(2) For the purposes of [clauses 2 to 5](../2002/84-local-government-act-2002.md#DLM176049) of Schedule 10 of the Local Government Act 2002, the activities must be grouped together (whether in 1 or more groups) separately from any other activity or group of activities of the Council.
 
-(3) The matters in subsection (1) must first be identified in the LTCCP adopted for the period beginning 1 July 2012, and in each subsequent LTCCP.
+(2A) However, each group of activities specified in clause 2(2) of Schedule 10 of the Local Government Act 2002 must be identified separately from any other activities or group of activities.
+
+(3) The matters in subsection (1) must first be identified in the LTP adopted for the period beginning 1 July 2012, and in each subsequent LTP.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18(2A): inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 ### Local boards funding policy
 
@@ -511,7 +532,7 @@ A local board must be established for each local board area for the purposes of�
 
 #### 19 Local boards funding policy
 
-(1) To provide predictability and certainty about levels of funding for local boards, the Auckland Council must adopt a local boards funding policy.
+(1) To provide predictability and certainty about levels of funding for local boards, the Auckland Council must adopt a local boards funding policy as part of its long-term plan.
 
 (2) The local boards funding policy must set—
 
@@ -534,27 +555,39 @@ A local board must be established for each local board area for the purposes of�
 - (c) any other factor identified by the Auckland Council as significantly affecting the operational costs of each local board; and
 - (d) the funding amount allocated to each local board under subsection (4).
 
-(6) For the purposes of adopting a funding policy under subsection (1), [section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies, with any necessary modifications, and as if the following paragraph were added to subsection (4) of that section:
+(6) For the purposes of adopting a funding policy under subsection (1), [section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies, with any necessary modifications, and as if the following paragraph were added to subsection (2) of that section:
 
-> - (g) a local boards funding policy
+> - (f) a local board's funding policy.
 
-.
+(6A) If the Auckland Council amends its local board's funding policy under [section 93(4)](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 84(4) and 94 of that Act.
 
-(7) The Auckland Council must adopt its first policy under this section no later than the date that the LTCCP for the period commencing 1 July 2012 is adopted.
+(7) The Auckland Council must adopt its first policy under this section no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6A): inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(7): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3337903"></a>
 
-#### 19A Estimated local board funding allocation must be included in LTCCP and annual plan
+#### 19A Estimated local board funding allocation must be included in LTP and annual plan
 
-(1) The LTCCP and each annual plan of the Auckland Council must include the estimated local board funding allocation for each local board for each year to which the plans relate.
+(1) The LTP and each annual plan of the Auckland Council must include the estimated local board funding allocation for each local board for each year to which the plans relate.
 
-(2) The Auckland Council must include its first estimated local board funding allocation under this section in the plans no later than the date that the LTCCP for the period commencing 1 July 2012 is adopted.
+(2) The Auckland Council must include its first estimated local board funding allocation under this section in the plans no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
 
 (3) In this section, **local board funding allocation** means the total funds in respect of which a local board has decision-making discretion, allocated in accordance with the Council's local boards funding policy adopted under [section 19](#DLM2322326).
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 November 2010, by [section 20](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016055) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 19A heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19A(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19A(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -574,7 +607,7 @@ A local board must be established for each local board area for the purposes of�
 - (a) to reflect the priorities and preferences of the communities within the local board area in respect of the level and nature of local activities to be provided by the Auckland Council over the next 3 years; and
 - (b) to identify and describe the interests and preferences of the people within the local board area for the purposes of enabling the local board to communicate those interests and preferences for the purposes of [section 16(1)(b)](#DLM2322322); and
 - (c) to provide a basis for developing the local board agreement for each of the next 3 years; and
-- (d) to inform the development of the next LTCCP, particularly in relation to the identification of the non-regulatory activities of the Council for which decision-making responsibility should be allocated to the local board; and
+- (d) to inform the development of the next LTP, particularly in relation to the identification of the non-regulatory activities of the Council for which decision-making responsibility should be allocated to the local board; and
 - (e) to provide a basis for accountability of the local board to the communities in the local board area; and
 - (f) to provide an opportunity for people to participate in decision-making processes on the nature and level of local activities to be provided by the Council within the local board area.
 
@@ -591,11 +624,11 @@ A local board must be established for each local board area for the purposes of�
 
 - (a) the local board were a local authority and the local board area were the district of the local authority; and
 - (b) the statement of proposal referred to in subsection (1)(a) of that section required the inclusion of—
-  - (i) the information that is required by [clause 2(2)](../2002/84-local-government-act-2002.md#DLM176049) of Schedule 10 of that Act to be included in the LTCPP—
+  - (i) the information that is required by clauses 4 and 5 of Schedule 10 of that Act to be included in the LTP—
     - (A) in relation to local activities; and
     - (B) for the following year; and
   - (ii) a description of any variation from the default levels of service provided for in the local board agreement for the current year; and
-  - (iii) the estimated funding allocation for the local board for the following year included in the LTCCP under [section 19A](#DLM3337903); and
+  - (iii) the estimated funding allocation for the local board for the following year included in the LTP under [section 19A](#DLM3337903); and
   - (iv) the draft local board plan.
 
 (5) In this section,—
@@ -603,7 +636,7 @@ A local board must be established for each local board area for the purposes of�
 **default levels of service** means the levels of service provision for local activities across Auckland that are—
 
 - (a) funded in each local board funding allocation; and
-- (b) specified in the LTCCP (in accordance with [clause 2(2)(a)](../2002/84-local-government-act-2002.md#DLM176049) of Schedule 10 of the Local Government Act 2002)
+- (b) specified in the LTP (in accordance with clause 4 of Schedule 10 of the Local Government Act 2002).
 
 **following year** means the year commencing on the next 1 July.
 
@@ -616,11 +649,14 @@ A local board must be established for each local board area for the purposes of�
 <details><summary>Amendment history</summary>
 
 - Section 20(1)(a): amended, on 1 November 2010, by [section 21(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(2)(d): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(3): substituted, on 1 November 2010, by [section 21(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(i): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(4)(b)(ii): amended, on 1 November 2010, by [section 21(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 20(4)(b)(iii): substituted, on 1 November 2010, by [section 21(4)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(iii): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 20(5) **default levels of service**: substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(5) **standard levels of service**: repealed, on 1 November 2010, by [section 21(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 20(5) **default levels of service**: inserted, on 1 November 2010, by [section 21(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 20(6): added, on 1 November 2010, by [section 21(6)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016058)of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 </details>
@@ -645,23 +681,28 @@ A local board must be established for each local board area for the purposes of�
 
 (4) A local board agreement must not be inconsistent with the adopted strategies, plans, policies, and objectives of the governing body.
 
-(5) For the purposes of subsection (2)(a), a local board agreement must state, in relation to the local activities to be provided in the local board area in the year to which the agreement relates,—
+(5) For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
 
-- (a) the intended levels of service provision for each activity, including the performance targets and other measures by which the actual levels of service provision may meaningfully be assessed; and
-- (b) the estimated expenses of achieving and maintaining the intended levels of service provision, including the estimated expenses associated with maintaining the service capacity and the integrity of assets; and
-- (c) how any expenses in excess of the local board's estimated funding allocation under [section 19A](#DLM3337903) are to be met (including the estimated revenue levels, the other sources of funds, and the rationale for their selection in terms of [section 101(3)](../2002/84-local-government-act-2002.md#DLM172358) of the Local Government Act 2002).
+- (a) a statement of the intended levels of service provision that specifies—
+  - (i) any performance measures specified in a rule made under [section 261B](../2002/84-local-government-act-2002.md#DLM3415420) of the Local Government Act 2002 for each activity described in [clause 2(2)](../2002/84-local-government-act-2002.md#DLM3419211) of Schedule 10 of that Act; and
+  - (ii) the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under paragraph (a); and
+  - (iii) the performance target or targets set by the Auckland Council for each performance measure; and
+  - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
+- (b) a funding impact statement in the form prescribed under the Local Government Act 2002 for inclusion in an annual plan under [clause 20(2)](../2002/84-local-government-act-2002.md#DLM3419246) of Schedule 10; and
+- (c) a statement of how any expenses in excess of the local board's estimated funding allocation under [section 19A](#DLM3337903) of this Act are to be met (including estimated revenue levels and the other sources of funding).
 
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 1 November 2010, by [section 22](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016063) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 21(5): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
 <a id="DLM2322334"></a>
 
-#### 22 Local board agreements must be included in LTCCP and annual plan
+#### 22 Local board agreements must be included in LTP and annual plan
 
-(1) The LTCCP and each annual plan of the Auckland Council must include the local board agreement for each local board area.
+(1) The LTP and each annual plan of the Auckland Council must include the local board agreement for each local board area.
 
 (2) For the purposes of subsection (1), the Council must prepare a different statement of proposal for the annual plan for each local board area that includes in the draft annual plan—
 
@@ -674,7 +715,9 @@ A local board must be established for each local board area for the purposes of�
 
 <details><summary>Amendment history</summary>
 
+- Section 22 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 22 heading: amended, on 1 November 2010, by [section 23(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016065) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 22(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 22(4): repealed, on 1 November 2010, by [section 23(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016065) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 </details>
@@ -685,12 +728,19 @@ A local board must be established for each local board area for the purposes of�
 
 (1) Each local board must monitor the implementation of the local board agreement for its local board area.
 
-(2) Each annual report of the Auckland Council must include, in respect of local activities for each local board area,—
+(2) Each annual report of the Auckland Council must include, in respect of local activities for each local board area, an audited statement that—
 
-- (a) a comparison between the actual levels of service provision of the activities and the intended levels of service provision of the activities (as stated in the local board agreement for that year); and
-- (b) the reasons for any significant variance between the actual and the expected service provision.
+- (a) compares the level of service achieved in relation to the activities with the performance target or targets for the activities (as stated in the local board agreement for that year); and
+- (b) specifies whether any intended changes to the level of service have been achieved; and
+- (c) gives the reasons for any significant variation between the level of service achieved and the intended level of service.
 
 (3) Each local board must comment on the matters included in the annual report under subsection (2) in respect of its local board area and the Council must include those comments in the annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 ### Bylaws
 
@@ -1553,9 +1603,9 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 <a id="DLM3338631"></a>
 
-#### 58 Auckland water organisation must give effect to LTCCP and act consistently with other specified plans and strategies of Council
+#### 58 Auckland water organisation must give effect to LTP and act consistently with other specified plans and strategies of Council
 
-(1) An Auckland water organisation must give effect to the relevant aspects of the LTCCP.
+(1) An Auckland water organisation must give effect to the relevant aspects of the LTP.
 
 (2) An Auckland water organisation must act consistently with the relevant aspects of any other plan (including a local board plan) or strategy of the Council to the extent specified in writing by the governing body of the Council.
 
@@ -1564,6 +1614,8 @@ Auckland Transport must not borrow any funds without the written agreement of th
 <details><summary>Amendment history</summary>
 
 - Section 58: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 58 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 58(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -1964,11 +2016,12 @@ A person who wilfully or negligently destroys, damages, stops, obstructs, or oth
 
 (1) Subsection (2) applies to the Council when carrying out its duty under [section 125](../2002/84-local-government-act-2002.md#DLM172925) of the Local Government Act 2002 to assess the provision within Auckland of water and other sanitary services.
 
-(2) In addition to acting under [section 128](../2002/84-local-government-act-2002.md#DLM172929) of that Act, the Council must consult each Auckland water organisation that is not a local authority in making its assessment.
+(2) The Council must consult each Auckland water organisation that is not a local authority in making its assessment.
 
 <details><summary>Amendment history</summary>
 
 - Section 78: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 78(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2264,13 +2317,16 @@ This Part establishes a board whose purpose is to assist the Auckland Council to
 
 (3) A policy under this section—
 
-- (a) may be adopted by the Council as part of its LTCCP:
-- (b) must be included in the Council's LTCCP:
-- (c) may be amended only as an amendment to the LTCCP.
+- (a) may be adopted by the Council as part of its LTP:
+- (b) must be included in the Council's LTP:
+- (c) may be amended only as an amendment to the LTP.
 
 <details><summary>Amendment history</summary>
 
 - Section 90: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 90(3)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 90(3)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 90(3)(c): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2301,15 +2357,17 @@ This Part establishes a board whose purpose is to assist the Auckland Council to
 
 <a id="DLM3338676"></a>
 
-#### 92 Substantive council-controlled organisations must give effect to LTCCP and act consistently with other specified plans and strategies of Council
+#### 92 Substantive council-controlled organisations must give effect to LTP and act consistently with other specified plans and strategies of Council
 
-(1) Each substantive council-controlled organisation must give effect to the relevant aspects of the LTCCP.
+(1) Each substantive council-controlled organisation must give effect to the relevant aspects of the LTP.
 
 (2) Each substantive council-controlled organisation must act consistently with the relevant aspects of any other plan (including a local board plan) or strategy of the Council to the extent specified in writing by the governing body of the Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 92: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 92 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 92(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2447,14 +2505,17 @@ A director of a substantive council-controlled organisation who is elected to be
 
 (6) Subsection (7) applies if—
 
-- (a) the Commission is required to determine a matter that relates to the content of an adopted LTCCP; and
-- (b) the Commission determines that the LTCCP should be amended.
+- (a) the Commission is required to determine a matter that relates to the content of an adopted LTP; and
+- (b) the Commission determines that the LTP should be amended.
 
-(7) The Council must amend the LTCCP to the extent necessary to give effect to the determination and may do so without further authority than this section.
+(7) The Council must amend the LTP to the extent necessary to give effect to the determination and may do so without further authority than this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 98: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 98(6)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 98(6)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 98(7): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -3245,7 +3306,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3285,5 +3346,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 24): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Local Government (Auckland Council) Amendment Act 2010](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016016) (2010 No 36)
