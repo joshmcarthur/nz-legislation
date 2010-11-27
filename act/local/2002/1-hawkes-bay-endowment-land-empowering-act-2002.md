@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Hawke's Bay Endowment Land Empowering Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2006-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2006
+**Version as at:** 27 November 2010
 
 **Assent:** 30 March 2002
 
@@ -44,14 +44,16 @@ The purpose of this Act is—
   - (i) Napier harbour; or
   - (ii) the coastal marine area in the Councils' region or district; but
 - (c) to provide that—
-  - (i) all money received by the Councils from the sale of the land on or after the commencement of this Act may be used for any purpose specified in their long-term council community plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
-  - (ii) one-half of all money (excluding any money referred to in subparagraph (i)) received by the Councils in relation to the land before 1 July 2003 may be used for specific regional or district projects specified in the Councils' long-term council community plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
+  - (i) all money received by the Councils from the sale of the land on or after the commencement of this Act may be used for any purpose specified in their long-term plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
+  - (ii) one-half of all money (excluding any money referred to in subparagraph (i)) received by the Councils in relation to the land before 1 July 2003 may be used for specific regional or district projects specified in the Councils' long-term plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
 - (d) to clarify the terms and conditions on which the Councils may sell the land; and
 - (e) to provide for the valuation of the land to be sold by the Councils.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(c)(i): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 3(c)(i): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3(c)(ii): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 3(c)(ii): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -97,12 +99,14 @@ In this Act, unless the context otherwise requires,—
 
 (4) However, an owner holds and may use—
 
-- (a) all money received from the sale of the land on or after the commencement of this Act for any purpose specified in the owner's long-term council community plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002; and
-- (b) one-half of all money (excluding any money referred to in paragraph (a)) received in relation to land before 1 July 2003 for specific regional or district projects specified in the owner's long-term council community plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
+- (a) all money received from the sale of the land on or after the commencement of this Act for any purpose specified in the owner's long-term plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002; and
+- (b) one-half of all money (excluding any money referred to in paragraph (a)) received in relation to land before 1 July 2003 for specific regional or district projects specified in the owner's long-term plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(4)(a): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(4)(a): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(4)(b): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(4)(b): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1700,9 +1704,9 @@ Hawke's Bay Harbour Board Empowering Act 1989.
 
 ### 1 General
 
-This is a reprint of the Hawke's Bay Endowment Land Empowering Act 2002. The reprint incorporates all the amendments to the Act as at 27 July 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hawke's Bay Endowment Land Empowering Act 2002. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1712,7 +1716,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1740,6 +1744,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Hawke's Bay Endowment Land Empowering Act (Schedule 1) Order 2006](../../../secondary-legislation/pco-drafted/2006/165-hawkes-bay-endowment-land-empowering-act-schedule-1-order-2006.md#DLM390359) (SR 2006/165)
 
